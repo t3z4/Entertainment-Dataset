@@ -1,0 +1,7022 @@
+{
+  "locale": "en",
+  "category": "trivia-sports",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TSPORT-0001",
+      "no": 1,
+      "concept": "sports:many-soccer-players-one-team-field-11-players",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football",
+        "team-size"
+      ],
+      "prompt": "How many soccer players from one team are on the field at the start of a match?",
+      "choices": [
+        "11 players",
+        "9 players",
+        "10 players",
+        "12 players"
+      ],
+      "answer": "11 players",
+      "aliases": [
+        "11 players",
+        "11"
+      ],
+      "explanation": "A soccer team fields eleven players including the goalkeeper."
+    },
+    {
+      "id": "TSPORT-0002",
+      "no": 2,
+      "concept": "sports:many-points-one-made-free-throw-1-point",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball",
+        "scoring"
+      ],
+      "prompt": "How many points is one made free throw worth in basketball?",
+      "choices": [
+        "2 points",
+        "1 point",
+        "3 points",
+        "4 points"
+      ],
+      "answer": "1 point",
+      "aliases": [
+        "1 point",
+        "1"
+      ],
+      "explanation": "A made free throw is worth one point."
+    },
+    {
+      "id": "TSPORT-0003",
+      "no": 3,
+      "concept": "sports:surface-wimbledon-played-grass",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tennis",
+        "wimbledon",
+        "surface"
+      ],
+      "prompt": "On what surface is Wimbledon played?",
+      "choices": [
+        "Clay",
+        "Hard court",
+        "Grass",
+        "Carpet"
+      ],
+      "answer": "Grass",
+      "aliases": [
+        "grass"
+      ],
+      "explanation": "Wimbledon is the Grand Slam tournament played on grass."
+    },
+    {
+      "id": "TSPORT-0004",
+      "no": 4,
+      "concept": "sports:many-rings-olympic-symbol-5-rings",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "olympics",
+        "rings"
+      ],
+      "prompt": "How many rings are in the Olympic symbol?",
+      "choices": [
+        "4 rings",
+        "6 rings",
+        "7 rings",
+        "5 rings"
+      ],
+      "answer": "5 rings",
+      "aliases": [
+        "5 rings",
+        "5"
+      ],
+      "explanation": "The Olympic symbol consists of five interlocking rings."
+    },
+    {
+      "id": "TSPORT-0005",
+      "no": 5,
+      "concept": "sports:many-indoor-volleyball-players-one-team-6-players",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "volleyball",
+        "team-size"
+      ],
+      "prompt": "How many indoor volleyball players from one team are on the court?",
+      "choices": [
+        "6 players",
+        "5 players",
+        "7 players",
+        "9 players"
+      ],
+      "answer": "6 players",
+      "aliases": [
+        "6 players",
+        "6"
+      ],
+      "explanation": "An indoor volleyball team plays with six players on the court."
+    },
+    {
+      "id": "TSPORT-0006",
+      "no": 6,
+      "concept": "sports:flag-waved-mark-end-formula-1-chequered-flag",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "formula-1",
+        "flags"
+      ],
+      "prompt": "Which flag is waved to mark the end of a Formula 1 race?",
+      "choices": [
+        "Red flag",
+        "Chequered flag",
+        "Yellow flag",
+        "Blue flag"
+      ],
+      "answer": "Chequered flag",
+      "aliases": [
+        "chequered flag"
+      ],
+      "explanation": "The chequered flag marks the end of the race."
+    },
+    {
+      "id": "TSPORT-0007",
+      "no": 7,
+      "concept": "sports:shape-boxing-ring-square",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "boxing",
+        "ring"
+      ],
+      "prompt": "What shape is a boxing ring?",
+      "choices": [
+        "Circle",
+        "Triangle",
+        "Square",
+        "Hexagon"
+      ],
+      "answer": "Square",
+      "aliases": [
+        "square"
+      ],
+      "explanation": "A boxing ring is square despite its name."
+    },
+    {
+      "id": "TSPORT-0008",
+      "no": 8,
+      "concept": "sports:long-olympic-swimming-pool-50-metres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "swimming",
+        "pool"
+      ],
+      "prompt": "How long is an Olympic swimming pool?",
+      "choices": [
+        "25 metres",
+        "33 metres",
+        "100 metres",
+        "50 metres"
+      ],
+      "answer": "50 metres",
+      "aliases": [
+        "50 metres",
+        "50"
+      ],
+      "explanation": "An Olympic pool is 50 metres long."
+    },
+    {
+      "id": "TSPORT-0009",
+      "no": 9,
+      "concept": "sports:often-men-s-fifa-world-cup-every-4-years",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football",
+        "world-cup"
+      ],
+      "prompt": "How often is the men's FIFA World Cup held?",
+      "choices": [
+        "Every 4 years",
+        "Every 2 years",
+        "Every 3 years",
+        "Every 5 years"
+      ],
+      "answer": "Every 4 years",
+      "aliases": [
+        "every 4 years"
+      ],
+      "explanation": "The men's FIFA World Cup is held every four years."
+    },
+    {
+      "id": "TSPORT-0010",
+      "no": 10,
+      "concept": "sports:many-points-basketball-shot-made-beyond-3-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball",
+        "scoring"
+      ],
+      "prompt": "How many points is a basketball shot made from beyond the three-point arc worth?",
+      "choices": [
+        "1 point",
+        "3 points",
+        "2 points",
+        "4 points"
+      ],
+      "answer": "3 points",
+      "aliases": [
+        "3 points",
+        "3"
+      ],
+      "explanation": "A shot from beyond the arc is worth three points."
+    },
+    {
+      "id": "TSPORT-0011",
+      "no": 11,
+      "concept": "sports:tennis-scoring-word-used-zero-love",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tennis",
+        "scoring"
+      ],
+      "prompt": "In tennis scoring, what word is used for zero?",
+      "choices": [
+        "Deuce",
+        "Ace",
+        "Love",
+        "Let"
+      ],
+      "answer": "Love",
+      "aliases": [
+        "love"
+      ],
+      "explanation": "Zero in tennis is called love."
+    },
+    {
+      "id": "TSPORT-0012",
+      "no": 12,
+      "concept": "sports:badminton-rally-scoring-basic-number-points-21-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "badminton",
+        "scoring"
+      ],
+      "prompt": "In badminton rally scoring, what is the basic number of points needed to win a game?",
+      "choices": [
+        "11 points",
+        "15 points",
+        "25 points",
+        "21 points"
+      ],
+      "answer": "21 points",
+      "aliases": [
+        "21 points",
+        "21"
+      ],
+      "explanation": "A badminton game is basically played to 21 points."
+    },
+    {
+      "id": "TSPORT-0013",
+      "no": 13,
+      "concept": "sports:official-marathon-distance-42-195-kilometres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics",
+        "marathon"
+      ],
+      "prompt": "What is the official marathon distance?",
+      "choices": [
+        "42.195 kilometres",
+        "26.2 kilometres",
+        "40 kilometres",
+        "50 kilometres"
+      ],
+      "answer": "42.195 kilometres",
+      "aliases": [
+        "42.195 kilometres",
+        "42.195"
+      ],
+      "explanation": "The official marathon distance is 42.195 kilometres."
+    },
+    {
+      "id": "TSPORT-0014",
+      "no": 14,
+      "concept": "sports:high-basketball-hoop-above-floor-3-05-metres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball",
+        "hoop"
+      ],
+      "prompt": "How high is a basketball hoop above the floor?",
+      "choices": [
+        "2.75 metres",
+        "3.05 metres",
+        "3.25 metres",
+        "3.50 metres"
+      ],
+      "answer": "3.05 metres",
+      "aliases": [
+        "3.05 metres",
+        "3.05"
+      ],
+      "explanation": "The basketball hoop is 3.05 metres, or 10 feet, above the floor."
+    },
+    {
+      "id": "TSPORT-0015",
+      "no": 15,
+      "concept": "sports:many-tennis-grand-slam-tournaments-there-4-tournaments",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis",
+        "grand-slam"
+      ],
+      "prompt": "How many tennis Grand Slam tournaments are there each year?",
+      "choices": [
+        "3 tournaments",
+        "5 tournaments",
+        "4 tournaments",
+        "6 tournaments"
+      ],
+      "answer": "4 tournaments",
+      "aliases": [
+        "4 tournaments",
+        "4"
+      ],
+      "explanation": "The four Grand Slams are the Australian Open, French Open, Wimbledon, and US Open."
+    },
+    {
+      "id": "TSPORT-0016",
+      "no": 16,
+      "concept": "sports:far-penalty-spot-goal-line-soccer-11-metres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football",
+        "penalty"
+      ],
+      "prompt": "How far is the penalty spot from the goal line in soccer?",
+      "choices": [
+        "9 metres",
+        "10 metres",
+        "12 metres",
+        "11 metres"
+      ],
+      "answer": "11 metres",
+      "aliases": [
+        "11 metres",
+        "11"
+      ],
+      "explanation": "The penalty spot is 11 metres from the goal line."
+    },
+    {
+      "id": "TSPORT-0017",
+      "no": 17,
+      "concept": "sports:swimming-stroke-starts-water-backstroke",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "swimming",
+        "backstroke"
+      ],
+      "prompt": "Which swimming stroke starts from in the water?",
+      "choices": [
+        "Backstroke",
+        "Freestyle",
+        "Breaststroke",
+        "Butterfly"
+      ],
+      "answer": "Backstroke",
+      "aliases": [
+        "backstroke"
+      ],
+      "explanation": "Backstroke swimmers start in the water holding the wall."
+    },
+    {
+      "id": "TSPORT-0018",
+      "no": 18,
+      "concept": "sports:many-events-men-s-decathlon-10-events",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics",
+        "decathlon"
+      ],
+      "prompt": "How many events are in the men's decathlon?",
+      "choices": [
+        "7 events",
+        "10 events",
+        "8 events",
+        "12 events"
+      ],
+      "answer": "10 events",
+      "aliases": [
+        "10 events",
+        "10"
+      ],
+      "explanation": "The decathlon consists of ten athletics events."
+    },
+    {
+      "id": "TSPORT-0019",
+      "no": 19,
+      "concept": "sports:many-players-one-beach-volleyball-team-2-players",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "volleyball",
+        "beach"
+      ],
+      "prompt": "How many players are on one beach volleyball team?",
+      "choices": [
+        "3 players",
+        "4 players",
+        "2 players",
+        "6 players"
+      ],
+      "answer": "2 players",
+      "aliases": [
+        "2 players",
+        "2"
+      ],
+      "explanation": "Beach volleyball is played two against two."
+    },
+    {
+      "id": "TSPORT-0020",
+      "no": 20,
+      "concept": "sports:many-futsal-players-one-team-court-5-players",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football",
+        "futsal"
+      ],
+      "prompt": "How many futsal players from one team are on the court?",
+      "choices": [
+        "4 players",
+        "6 players",
+        "7 players",
+        "5 players"
+      ],
+      "answer": "5 players",
+      "aliases": [
+        "5 players",
+        "5"
+      ],
+      "explanation": "A futsal team plays with five players including the goalkeeper."
+    },
+    {
+      "id": "TSPORT-0021",
+      "no": 21,
+      "concept": "sports:boxing-abbreviation-ko-mean-knockout",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "boxing",
+        "knockout"
+      ],
+      "prompt": "In boxing, what does the abbreviation KO mean?",
+      "choices": [
+        "Knockout",
+        "Points win",
+        "Disqualification",
+        "Draw"
+      ],
+      "answer": "Knockout",
+      "aliases": [
+        "knockout"
+      ],
+      "explanation": "KO is short for knockout."
+    },
+    {
+      "id": "TSPORT-0022",
+      "no": 22,
+      "concept": "sports:city-year-first-modern-olympic-games-athens-in-1896",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "olympics",
+        "history"
+      ],
+      "prompt": "In which city and year were the first modern Olympic Games held?",
+      "choices": [
+        "Paris in 1900",
+        "Athens in 1896",
+        "London in 1908",
+        "Rome in 1896"
+      ],
+      "answer": "Athens in 1896",
+      "aliases": [
+        "athens in 1896"
+      ],
+      "explanation": "The first modern Olympics were held in Athens in 1896."
+    },
+    {
+      "id": "TSPORT-0023",
+      "no": 23,
+      "concept": "sports:surface-french-open-played-clay",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis",
+        "french-open",
+        "surface"
+      ],
+      "prompt": "On what surface is the French Open played?",
+      "choices": [
+        "Grass",
+        "Hard court",
+        "Clay",
+        "Carpet"
+      ],
+      "answer": "Clay",
+      "aliases": [
+        "clay"
+      ],
+      "explanation": "The French Open is the clay court Grand Slam."
+    },
+    {
+      "id": "TSPORT-0024",
+      "no": 24,
+      "concept": "sports:many-seconds-nba-shot-clock-24-seconds",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball",
+        "nba",
+        "shot-clock"
+      ],
+      "prompt": "How many seconds is the NBA shot clock?",
+      "choices": [
+        "14 seconds",
+        "30 seconds",
+        "35 seconds",
+        "24 seconds"
+      ],
+      "answer": "24 seconds",
+      "aliases": [
+        "24 seconds",
+        "24"
+      ],
+      "explanation": "An NBA team has 24 seconds to attempt a shot that hits the rim."
+    },
+    {
+      "id": "TSPORT-0025",
+      "no": 25,
+      "concept": "sports:thomas-cup-contested-national-badminton-teams-men-s-teams",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton",
+        "thomas-cup"
+      ],
+      "prompt": "The Thomas Cup is contested by national badminton teams in which category?",
+      "choices": [
+        "Men's teams",
+        "Women's teams",
+        "Mixed teams",
+        "Junior teams"
+      ],
+      "answer": "Men's teams",
+      "aliases": [
+        "men's teams"
+      ],
+      "explanation": "The Thomas Cup is the men's world team badminton championship."
+    },
+    {
+      "id": "TSPORT-0026",
+      "no": 26,
+      "concept": "sports:formula-1-drs-stand-drag-reduction-system",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "formula-1",
+        "drs"
+      ],
+      "prompt": "In Formula 1, what does DRS stand for?",
+      "choices": [
+        "Dynamic Racing System",
+        "Drag Reduction System",
+        "Downforce Rear Spoiler",
+        "Driver Response System"
+      ],
+      "answer": "Drag Reduction System",
+      "aliases": [
+        "drag reduction system"
+      ],
+      "explanation": "DRS opens the rear wing to reduce drag while overtaking."
+    },
+    {
+      "id": "TSPORT-0027",
+      "no": 27,
+      "concept": "sports:usain-bolt-s-men-s-100-9-58-seconds",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "athletics",
+        "sprint",
+        "world-record"
+      ],
+      "prompt": "What was Usain Bolt's men's 100 metres world record time set in 2009?",
+      "choices": [
+        "9.63 seconds",
+        "9.69 seconds",
+        "9.58 seconds",
+        "9.72 seconds"
+      ],
+      "answer": "9.58 seconds",
+      "aliases": [
+        "9.58 seconds",
+        "9.58"
+      ],
+      "explanation": "Bolt ran 9.58 seconds in Berlin in 2009."
+    },
+    {
+      "id": "TSPORT-0028",
+      "no": 28,
+      "concept": "sports:main-role-libero-indoor-volleyball-defensive-specialist",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "volleyball",
+        "libero"
+      ],
+      "prompt": "What is the main role of the libero in indoor volleyball?",
+      "choices": [
+        "Main attacker",
+        "Main setter",
+        "Middle blocker",
+        "Defensive specialist"
+      ],
+      "answer": "Defensive specialist",
+      "aliases": [
+        "defensive specialist"
+      ],
+      "explanation": "The libero is a defensive specialist who plays in the back row."
+    },
+    {
+      "id": "TSPORT-0029",
+      "no": 29,
+      "concept": "sports:invented-basketball-james-naismith",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "basketball",
+        "history"
+      ],
+      "prompt": "Who invented basketball?",
+      "choices": [
+        "James Naismith",
+        "Walter Camp",
+        "William Morgan",
+        "Pierre de Coubertin"
+      ],
+      "answer": "James Naismith",
+      "aliases": [
+        "james naismith"
+      ],
+      "explanation": "James Naismith created basketball in 1891."
+    },
+    {
+      "id": "TSPORT-0030",
+      "no": 30,
+      "concept": "sports:known-founder-modern-olympic-games-pierre-de-coubertin",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "olympics",
+        "history"
+      ],
+      "prompt": "Who is known as the founder of the modern Olympic Games?",
+      "choices": [
+        "James Naismith",
+        "Pierre de Coubertin",
+        "Jules Rimet",
+        "William Morgan"
+      ],
+      "answer": "Pierre de Coubertin",
+      "aliases": [
+        "pierre de coubertin"
+      ],
+      "explanation": "Pierre de Coubertin led the revival of the modern Olympics."
+    },
+    {
+      "id": "TSPORT-0031",
+      "no": 31,
+      "concept": "sports:country-won-2022-fifa-world-cup-argentina",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "football",
+        "world-cup",
+        "2022"
+      ],
+      "prompt": "Which country won the 2022 FIFA World Cup?",
+      "choices": [
+        "France",
+        "Croatia",
+        "Argentina",
+        "Morocco"
+      ],
+      "answer": "Argentina",
+      "aliases": [
+        "argentina"
+      ],
+      "explanation": "Argentina beat France in the 2022 World Cup final."
+    },
+    {
+      "id": "TSPORT-0032",
+      "no": 32,
+      "concept": "sports:many-olympic-gold-medals-michael-phelps-23-gold-medals",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "swimming",
+        "olympics",
+        "phelps"
+      ],
+      "prompt": "How many Olympic gold medals did Michael Phelps win in his career?",
+      "choices": [
+        "18 gold medals",
+        "20 gold medals",
+        "28 gold medals",
+        "23 gold medals"
+      ],
+      "answer": "23 gold medals",
+      "aliases": [
+        "23 gold medals",
+        "23"
+      ],
+      "explanation": "Phelps won 23 golds among 28 total Olympic medals."
+    },
+    {
+      "id": "TSPORT-0033",
+      "no": 33,
+      "concept": "sports:tennis-ace-a-legal-serve-untouched-by-the-receiver",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "tennis",
+        "serve"
+      ],
+      "prompt": "In tennis, what is an ace?",
+      "choices": [
+        "A legal serve untouched by the receiver",
+        "A serve that clips the net and goes in",
+        "A lob that lands in",
+        "A volley at the net"
+      ],
+      "answer": "A legal serve untouched by the receiver",
+      "aliases": [
+        "a legal serve untouched by the receiver"
+      ],
+      "explanation": "An ace is a legal serve the receiver cannot touch."
+    },
+    {
+      "id": "TSPORT-0034",
+      "no": 34,
+      "concept": "sports:object-handed-between-runners-relay-race-baton",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "athletics",
+        "relay"
+      ],
+      "prompt": "What object is handed between runners in a relay race?",
+      "choices": [
+        "Ball",
+        "Baton",
+        "Ribbon",
+        "Small flag"
+      ],
+      "answer": "Baton",
+      "aliases": [
+        "baton"
+      ],
+      "explanation": "Relay runners hand over the baton in the changeover zone."
+    },
+    {
+      "id": "TSPORT-0035",
+      "no": 35,
+      "concept": "sports:southpaw-boxer-leads-hand-foot-the-right-side",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "boxing",
+        "stance"
+      ],
+      "prompt": "A southpaw boxer leads with which hand and foot?",
+      "choices": [
+        "The left side",
+        "Both sides alternately",
+        "The right side",
+        "No lead side"
+      ],
+      "answer": "The right side",
+      "aliases": [
+        "the right side"
+      ],
+      "explanation": "A southpaw stands with the right foot and hand in front."
+    },
+    {
+      "id": "TSPORT-0036",
+      "no": 36,
+      "concept": "sports:men-s-world-cup-var-first-2018",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "football",
+        "var",
+        "world-cup"
+      ],
+      "prompt": "At which men's World Cup was VAR first used?",
+      "choices": [
+        "2014",
+        "2022",
+        "2010",
+        "2018"
+      ],
+      "answer": "2018",
+      "aliases": [
+        "2018"
+      ],
+      "explanation": "VAR debuted at the 2018 World Cup in Russia."
+    },
+    {
+      "id": "TSPORT-0037",
+      "no": 37,
+      "concept": "sports:high-top-badminton-net-posts-1-55-metres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "badminton",
+        "net"
+      ],
+      "prompt": "How high is the top of a badminton net at the posts?",
+      "choices": [
+        "1.55 metres",
+        "1.43 metres",
+        "1.65 metres",
+        "2.24 metres"
+      ],
+      "answer": "1.55 metres",
+      "aliases": [
+        "1.55 metres",
+        "1.55"
+      ],
+      "explanation": "A badminton net is 1.55 metres at the posts and 1.524 metres at the centre."
+    },
+    {
+      "id": "TSPORT-0038",
+      "no": 38,
+      "concept": "sports:high-men-s-indoor-volleyball-net-2-43-metres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "volleyball",
+        "net"
+      ],
+      "prompt": "How high is the men's indoor volleyball net?",
+      "choices": [
+        "2.24 metres",
+        "2.43 metres",
+        "2.35 metres",
+        "2.55 metres"
+      ],
+      "answer": "2.43 metres",
+      "aliases": [
+        "2.43 metres",
+        "2.43"
+      ],
+      "explanation": "The men's net is 2.43 metres, while the women's net is 2.24 metres."
+    },
+    {
+      "id": "TSPORT-0039",
+      "no": 39,
+      "concept": "sports:stroke-order-individual-medley-butterfly-backstroke-breaststroke-freestyle",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "swimming",
+        "medley"
+      ],
+      "prompt": "What is the stroke order in the individual medley?",
+      "choices": [
+        "Backstroke, breaststroke, butterfly, freestyle",
+        "Freestyle, backstroke, breaststroke, butterfly",
+        "Butterfly, backstroke, breaststroke, freestyle",
+        "Breaststroke, butterfly, freestyle, backstroke"
+      ],
+      "answer": "Butterfly, backstroke, breaststroke, freestyle",
+      "aliases": [
+        "butterfly, backstroke, breaststroke, freestyle"
+      ],
+      "explanation": "The individual medley goes butterfly, backstroke, breaststroke, then freestyle."
+    },
+    {
+      "id": "TSPORT-0040",
+      "no": 40,
+      "concept": "sports:year-first-formula-1-world-championship-1950",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "formula-1",
+        "history"
+      ],
+      "prompt": "In which year was the first Formula 1 World Championship held?",
+      "choices": [
+        "1946",
+        "1955",
+        "1960",
+        "1950"
+      ],
+      "answer": "1950",
+      "aliases": [
+        "1950"
+      ],
+      "explanation": "The first Formula 1 World Championship season was held in 1950."
+    },
+    {
+      "id": "TSPORT-0041",
+      "no": 41,
+      "concept": "sports:year-wimbledon-first-held-1877",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "tennis",
+        "wimbledon",
+        "history"
+      ],
+      "prompt": "In which year was Wimbledon first held?",
+      "choices": [
+        "1877",
+        "1881",
+        "1900",
+        "1922"
+      ],
+      "answer": "1877",
+      "aliases": [
+        "1877"
+      ],
+      "explanation": "The first Wimbledon Championships were held in 1877."
+    },
+    {
+      "id": "TSPORT-0042",
+      "no": 42,
+      "concept": "sports:event-closes-men-s-decathlon-1500-metres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "athletics",
+        "decathlon"
+      ],
+      "prompt": "Which event closes the men's decathlon?",
+      "choices": [
+        "400 metres",
+        "1500 metres",
+        "Javelin throw",
+        "Pole vault"
+      ],
+      "answer": "1500 metres",
+      "aliases": [
+        "1500 metres",
+        "1500"
+      ],
+      "explanation": "The decathlon ends with the 1500 metres."
+    },
+    {
+      "id": "TSPORT-0043",
+      "no": 43,
+      "concept": "sports:real-madrid-won-number-european-cup-their-15th-title",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "football",
+        "champions-league",
+        "2024"
+      ],
+      "prompt": "Real Madrid won which number European Cup or Champions League title in 2024?",
+      "choices": [
+        "Their 13th title",
+        "Their 14th title",
+        "Their 15th title",
+        "Their 16th title"
+      ],
+      "answer": "Their 15th title",
+      "aliases": [
+        "their 15th title"
+      ],
+      "explanation": "Real Madrid won their 15th European title in 2024."
+    },
+    {
+      "id": "TSPORT-0044",
+      "no": 44,
+      "concept": "sports:first-winter-olympic-games-held-chamonix-in-1924",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "olympics",
+        "winter",
+        "history"
+      ],
+      "prompt": "Where and when were the first Winter Olympic Games held?",
+      "choices": [
+        "St. Moritz in 1928",
+        "Lake Placid in 1932",
+        "Oslo in 1952",
+        "Chamonix in 1924"
+      ],
+      "answer": "Chamonix in 1924",
+      "aliases": [
+        "chamonix in 1924"
+      ],
+      "explanation": "The first Winter Olympics were held in Chamonix, France, in 1924."
+    },
+    {
+      "id": "TSPORT-0045",
+      "no": 45,
+      "concept": "sports:season-formula-1-s-v6-turbo-2014",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "formula-1",
+        "engine"
+      ],
+      "prompt": "In which season did Formula 1's V6 turbo hybrid engine era begin?",
+      "choices": [
+        "2014",
+        "2009",
+        "2011",
+        "2017"
+      ],
+      "answer": "2014",
+      "aliases": [
+        "2014"
+      ],
+      "explanation": "Formula 1 switched to V6 turbo hybrid power units in 2014."
+    },
+    {
+      "id": "TSPORT-0046",
+      "no": 46,
+      "concept": "sports:sudirman-cup-contested-national-badminton-teams-mixed-teams",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "badminton",
+        "sudirman-cup"
+      ],
+      "prompt": "The Sudirman Cup is contested by national badminton teams in which category?",
+      "choices": [
+        "Men's teams",
+        "Mixed teams",
+        "Women's teams",
+        "Junior teams"
+      ],
+      "answer": "Mixed teams",
+      "aliases": [
+        "mixed teams"
+      ],
+      "explanation": "The Sudirman Cup is the mixed team world badminton championship."
+    },
+    {
+      "id": "TSPORT-0047",
+      "no": 47,
+      "concept": "sports:distance-olympic-open-water-swimming-marathon-10-kilometres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "swimming",
+        "open-water",
+        "olympics"
+      ],
+      "prompt": "What is the distance of the Olympic open water swimming marathon?",
+      "choices": [
+        "5 kilometres",
+        "15 kilometres",
+        "10 kilometres",
+        "25 kilometres"
+      ],
+      "answer": "10 kilometres",
+      "aliases": [
+        "10 kilometres",
+        "10"
+      ],
+      "explanation": "The Olympic swimming marathon is 10 kilometres in open water."
+    },
+    {
+      "id": "TSPORT-0048",
+      "no": 48,
+      "concept": "sports:basketball-triple-double-double-figures-in-three-statistical-categories-in-one-game",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "basketball",
+        "statistics"
+      ],
+      "prompt": "In basketball, what is a triple-double?",
+      "choices": [
+        "Three straight three-pointers",
+        "Three dunks in one game",
+        "Double-figure scoring in three straight games",
+        "Double figures in three statistical categories in one game"
+      ],
+      "answer": "Double figures in three statistical categories in one game",
+      "aliases": [
+        "double figures in three statistical categories in one game"
+      ],
+      "explanation": "A triple-double means reaching double figures in three statistical categories in one game."
+    },
+    {
+      "id": "TSPORT-0049",
+      "no": 49,
+      "concept": "sports:year-davis-cup-first-contested-1900",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "tennis",
+        "davis-cup",
+        "history"
+      ],
+      "prompt": "In which year was the Davis Cup first contested?",
+      "choices": [
+        "1900",
+        "1877",
+        "1920",
+        "1946"
+      ],
+      "answer": "1900",
+      "aliases": [
+        "1900"
+      ],
+      "explanation": "The Davis Cup was first played in 1900 between the United States and Great Britain."
+    },
+    {
+      "id": "TSPORT-0050",
+      "no": 50,
+      "concept": "sports:standard-marathon-distance-set-based-city-london",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "athletics",
+        "marathon",
+        "history"
+      ],
+      "prompt": "The standard marathon distance was set based on which city's 1908 Olympics?",
+      "choices": [
+        "Athens",
+        "London",
+        "Paris",
+        "Stockholm"
+      ],
+      "answer": "London",
+      "aliases": [
+        "london"
+      ],
+      "explanation": "London's 1908 distance of 26 miles 385 yards became the marathon standard."
+    },
+    {
+      "id": "TSPORT-0051",
+      "no": 51,
+      "concept": "sports:year-queensberry-rules-published-1867",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "boxing",
+        "rules",
+        "history"
+      ],
+      "prompt": "In which year were the Queensberry Rules published?",
+      "choices": [
+        "1838",
+        "1882",
+        "1867",
+        "1901"
+      ],
+      "answer": "1867",
+      "aliases": [
+        "1867"
+      ],
+      "explanation": "The Queensberry Rules were published in 1867 and required gloves."
+    },
+    {
+      "id": "TSPORT-0052",
+      "no": 52,
+      "concept": "sports:year-fiba-founded-1932",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "basketball",
+        "fiba",
+        "history"
+      ],
+      "prompt": "In which year was FIBA founded?",
+      "choices": [
+        "1920",
+        "1946",
+        "1950",
+        "1932"
+      ],
+      "answer": "1932",
+      "aliases": [
+        "1932"
+      ],
+      "explanation": "FIBA was founded in Geneva in 1932."
+    },
+    {
+      "id": "TSPORT-0053",
+      "no": 53,
+      "concept": "sports:year-world-swimming-federation-founded-fina-1908",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "swimming",
+        "world-aquatics",
+        "history"
+      ],
+      "prompt": "In which year was the world swimming federation founded as FINA?",
+      "choices": [
+        "1908",
+        "1896",
+        "1924",
+        "1948"
+      ],
+      "answer": "1908",
+      "aliases": [
+        "1908"
+      ],
+      "explanation": "FINA was founded in London in 1908 and is now called World Aquatics."
+    },
+    {
+      "id": "TSPORT-0054",
+      "no": 54,
+      "concept": "sports:city-bwf-headquarters-located-kuala-lumpur",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "badminton",
+        "bwf"
+      ],
+      "prompt": "In which city is the BWF headquarters located?",
+      "choices": [
+        "Jakarta",
+        "Kuala Lumpur",
+        "Copenhagen",
+        "Beijing"
+      ],
+      "answer": "Kuala Lumpur",
+      "aliases": [
+        "kuala lumpur"
+      ],
+      "explanation": "The BWF headquarters is in Kuala Lumpur, Malaysia."
+    },
+    {
+      "id": "TSPORT-0055",
+      "no": 55,
+      "concept": "sports:created-volleyball-year-william-g-morgan-in-1895",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "volleyball",
+        "history"
+      ],
+      "prompt": "Who created volleyball and in which year?",
+      "choices": [
+        "James Naismith in 1891",
+        "Walter Camp in 1880",
+        "William G. Morgan in 1895",
+        "Pierre de Coubertin in 1896"
+      ],
+      "answer": "William G. Morgan in 1895",
+      "aliases": [
+        "william g. morgan in 1895"
+      ],
+      "explanation": "William G. Morgan created volleyball in Holyoke in 1895."
+    },
+    {
+      "id": "TSPORT-0056",
+      "no": 56,
+      "concept": "sports:year-word-communiter-added-olympic-motto-2021",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "olympics",
+        "motto"
+      ],
+      "prompt": "In which year was the word Communiter added to the Olympic motto?",
+      "choices": [
+        "2016",
+        "2020",
+        "2024",
+        "2021"
+      ],
+      "answer": "2021",
+      "aliases": [
+        "2021"
+      ],
+      "explanation": "The word Communiter, meaning together, was added in 2021."
+    },
+    {
+      "id": "TSPORT-0057",
+      "no": 57,
+      "concept": "sports:country-hosted-first-fifa-world-cup-uruguay",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "football",
+        "world-cup",
+        "history"
+      ],
+      "prompt": "Which country hosted the first FIFA World Cup in 1930?",
+      "choices": [
+        "Uruguay",
+        "Brazil",
+        "Italy",
+        "Argentina"
+      ],
+      "answer": "Uruguay",
+      "aliases": [
+        "uruguay"
+      ],
+      "explanation": "Uruguay hosted and won the first World Cup in 1930."
+    },
+    {
+      "id": "TSPORT-0058",
+      "no": 58,
+      "concept": "sports:first-runner-break-four-minutes-mile-roger-bannister",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "athletics",
+        "mile",
+        "history"
+      ],
+      "prompt": "Who was the first runner to break four minutes for the mile, in 1954?",
+      "choices": [
+        "Paavo Nurmi",
+        "Roger Bannister",
+        "Emil Zatopek",
+        "Sebastian Coe"
+      ],
+      "answer": "Roger Bannister",
+      "aliases": [
+        "roger bannister"
+      ],
+      "explanation": "Roger Bannister ran 3 minutes 59.4 seconds on 6 May 1954."
+    },
+    {
+      "id": "TSPORT-0059",
+      "no": 59,
+      "concept": "sports:first-formula-1-world-drivers-champion-giuseppe-farina",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "formula-1",
+        "champion",
+        "history"
+      ],
+      "prompt": "Who was the first Formula 1 World Drivers' Champion in 1950?",
+      "choices": [
+        "Juan Manuel Fangio",
+        "Alberto Ascari",
+        "Giuseppe Farina",
+        "Stirling Moss"
+      ],
+      "answer": "Giuseppe Farina",
+      "aliases": [
+        "giuseppe farina"
+      ],
+      "explanation": "Giuseppe Farina won the first world title in 1950 with Alfa Romeo."
+    },
+    {
+      "id": "TSPORT-0060",
+      "no": 60,
+      "concept": "sports:male-tennis-player-achieved-calendar-grand-rod-laver",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "tennis",
+        "grand-slam",
+        "history"
+      ],
+      "prompt": "Which male tennis player achieved the calendar Grand Slam in 1969?",
+      "choices": [
+        "Roy Emerson",
+        "Ken Rosewall",
+        "Arthur Ashe",
+        "Rod Laver"
+      ],
+      "answer": "Rod Laver",
+      "aliases": [
+        "rod laver"
+      ],
+      "explanation": "Rod Laver won all four Grand Slams in 1969, repeating his 1962 feat."
+    },
+    {
+      "id": "TSPORT-0061",
+      "no": 61,
+      "concept": "sports:golf-standard-round-18-holes",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "How many holes are in a standard round of golf?",
+      "choices": [
+        "18 holes",
+        "9 holes",
+        "12 holes",
+        "24 holes"
+      ],
+      "answer": "18 holes",
+      "aliases": [
+        "18 holes"
+      ],
+      "explanation": "A standard round of golf has 18 holes."
+    },
+    {
+      "id": "TSPORT-0062",
+      "no": 62,
+      "concept": "sports:rugby-union-15-players",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "How many players does one rugby union team field?",
+      "choices": [
+        "13 players",
+        "15 players",
+        "11 players",
+        "7 players"
+      ],
+      "answer": "15 players",
+      "aliases": [
+        "15 players"
+      ],
+      "explanation": "Rugby union is played 15 against 15."
+    },
+    {
+      "id": "TSPORT-0063",
+      "no": 63,
+      "concept": "sports:ice-hockey-6-players-on-ice",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ice-hockey"
+      ],
+      "prompt": "How many players does one ice hockey team have on the ice including the goalie?",
+      "choices": [
+        "5 players",
+        "7 players",
+        "6 players",
+        "11 players"
+      ],
+      "answer": "6 players",
+      "aliases": [
+        "6 players"
+      ],
+      "explanation": "An ice hockey team ices six players including the goalie."
+    },
+    {
+      "id": "TSPORT-0064",
+      "no": 64,
+      "concept": "sports:table-tennis-game-11-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "table-tennis"
+      ],
+      "prompt": "How many points are basically needed to win a table tennis game?",
+      "choices": [
+        "21 points",
+        "15 points",
+        "7 points",
+        "11 points"
+      ],
+      "answer": "11 points",
+      "aliases": [
+        "11 points"
+      ],
+      "explanation": "A table tennis game is won at 11 points with a two-point lead."
+    },
+    {
+      "id": "TSPORT-0065",
+      "no": 65,
+      "concept": "sports:archery-outermost-ring-white",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "archery"
+      ],
+      "prompt": "What color is the outermost ring of an Olympic archery target?",
+      "choices": [
+        "White",
+        "Black",
+        "Blue",
+        "Yellow"
+      ],
+      "answer": "White",
+      "aliases": [
+        "white"
+      ],
+      "explanation": "The outermost archery target ring is white."
+    },
+    {
+      "id": "TSPORT-0066",
+      "no": 66,
+      "concept": "sports:tour-de-france-yellow-jersey",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "The yellow jersey at the Tour de France is worn by whom?",
+      "choices": [
+        "The last stage winner",
+        "The general classification leader",
+        "The youngest rider",
+        "The king of the mountains"
+      ],
+      "answer": "The general classification leader",
+      "aliases": [
+        "the general classification leader"
+      ],
+      "explanation": "The yellow jersey marks the overall race leader."
+    },
+    {
+      "id": "TSPORT-0067",
+      "no": 67,
+      "concept": "sports:snooker-15-red-balls",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "snooker"
+      ],
+      "prompt": "How many red balls are used in snooker?",
+      "choices": [
+        "10 balls",
+        "21 balls",
+        "15 balls",
+        "7 balls"
+      ],
+      "answer": "15 balls",
+      "aliases": [
+        "15 balls"
+      ],
+      "explanation": "Snooker uses 15 red balls."
+    },
+    {
+      "id": "TSPORT-0068",
+      "no": 68,
+      "concept": "sports:bowling-10-pins",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "bowling"
+      ],
+      "prompt": "How many pins are set up in bowling?",
+      "choices": [
+        "9 pins",
+        "12 pins",
+        "15 pins",
+        "10 pins"
+      ],
+      "answer": "10 pins",
+      "aliases": [
+        "10 pins"
+      ],
+      "explanation": "Bowling uses ten pins."
+    },
+    {
+      "id": "TSPORT-0069",
+      "no": 69,
+      "concept": "sports:darts-bullseye-50-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "darts"
+      ],
+      "prompt": "How many points is the inner bullseye worth in darts?",
+      "choices": [
+        "50 points",
+        "25 points",
+        "100 points",
+        "20 points"
+      ],
+      "answer": "50 points",
+      "aliases": [
+        "50 points"
+      ],
+      "explanation": "The inner bullseye is worth 50 points."
+    },
+    {
+      "id": "TSPORT-0070",
+      "no": 70,
+      "concept": "sports:weightlifting-snatch-clean-jerk",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weightlifting"
+      ],
+      "prompt": "What are the two lifts in Olympic weightlifting?",
+      "choices": [
+        "Deadlift and squat",
+        "Snatch and clean and jerk",
+        "Bench press and snatch",
+        "Clean and jerk and deadlift"
+      ],
+      "answer": "Snatch and clean and jerk",
+      "aliases": [
+        "snatch and clean and jerk"
+      ],
+      "explanation": "Olympic weightlifting consists of the snatch and the clean and jerk."
+    },
+    {
+      "id": "TSPORT-0071",
+      "no": 71,
+      "concept": "sports:judo-ippon-ends-match",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "judo"
+      ],
+      "prompt": "In judo, which score immediately ends the match?",
+      "choices": [
+        "Waza-ari",
+        "Yuko",
+        "Ippon",
+        "Shido"
+      ],
+      "answer": "Ippon",
+      "aliases": [
+        "ippon"
+      ],
+      "explanation": "An ippon immediately ends a judo match."
+    },
+    {
+      "id": "TSPORT-0072",
+      "no": 72,
+      "concept": "sports:taekwondo-origin-korea",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "martial-arts"
+      ],
+      "prompt": "Taekwondo originated in which country?",
+      "choices": [
+        "Japan",
+        "China",
+        "Thailand",
+        "Korea"
+      ],
+      "answer": "Korea",
+      "aliases": [
+        "korea"
+      ],
+      "explanation": "Taekwondo is a Korean martial art."
+    },
+    {
+      "id": "TSPORT-0073",
+      "no": 73,
+      "concept": "sports:uber-cup-womens-badminton-teams",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "The Uber Cup is contested by national badminton teams in which category?",
+      "choices": [
+        "Women's teams",
+        "Men's teams",
+        "Mixed teams",
+        "Junior teams"
+      ],
+      "answer": "Women's teams",
+      "aliases": [
+        "women's teams"
+      ],
+      "explanation": "The Uber Cup is the women's team championship."
+    },
+    {
+      "id": "TSPORT-0074",
+      "no": 74,
+      "concept": "sports:sepak-takraw-feet",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sepak-takraw"
+      ],
+      "prompt": "Sepak takraw is mainly played using which part of the body?",
+      "choices": [
+        "Hands",
+        "Feet",
+        "Head only",
+        "Shoulders only"
+      ],
+      "answer": "Feet",
+      "aliases": [
+        "feet"
+      ],
+      "explanation": "Sepak takraw is played mainly with the feet, chest, and head."
+    },
+    {
+      "id": "TSPORT-0075",
+      "no": 75,
+      "concept": "sports:first-asian-games-1951-new-delhi",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "asian-games",
+        "history"
+      ],
+      "prompt": "The first Asian Games were held in which city in 1951?",
+      "choices": [
+        "Manila",
+        "Tokyo",
+        "New Delhi",
+        "Jakarta"
+      ],
+      "answer": "New Delhi",
+      "aliases": [
+        "new delhi"
+      ],
+      "explanation": "The first Asian Games took place in New Delhi in 1951."
+    },
+    {
+      "id": "TSPORT-0076",
+      "no": 76,
+      "concept": "sports:susi-susanti-first-indonesia-olympic-gold-1992",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton",
+        "olympics"
+      ],
+      "prompt": "Who won Indonesia's first Olympic gold medal in 1992?",
+      "choices": [
+        "Alan Budikusuma",
+        "Mia Audina",
+        "Rexy Mainaky",
+        "Susi Susanti"
+      ],
+      "answer": "Susi Susanti",
+      "aliases": [
+        "susi susanti"
+      ],
+      "explanation": "Susi Susanti won women's singles badminton gold in 1992."
+    },
+    {
+      "id": "TSPORT-0077",
+      "no": 77,
+      "concept": "sports:greysia-apriyani-gold-tokyo-2020",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton",
+        "olympics"
+      ],
+      "prompt": "Greysia Polii and Apriyani Rahayu won Tokyo 2020 Olympic gold in which event?",
+      "choices": [
+        "Women's doubles",
+        "Mixed doubles",
+        "Women's singles",
+        "Men's doubles"
+      ],
+      "answer": "Women's doubles",
+      "aliases": [
+        "women's doubles"
+      ],
+      "explanation": "They won the women's doubles badminton title."
+    },
+    {
+      "id": "TSPORT-0078",
+      "no": 78,
+      "concept": "sports:cricket-odi-50-overs",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "How many overs does each team play in a cricket ODI?",
+      "choices": [
+        "20 overs",
+        "50 overs",
+        "40 overs",
+        "60 overs"
+      ],
+      "answer": "50 overs",
+      "aliases": [
+        "50 overs"
+      ],
+      "explanation": "An ODI is 50 overs per side."
+    },
+    {
+      "id": "TSPORT-0079",
+      "no": 79,
+      "concept": "sports:baseball-9-innings",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "How many innings are in a regulation baseball game?",
+      "choices": [
+        "7 innings",
+        "10 innings",
+        "9 innings",
+        "12 innings"
+      ],
+      "answer": "9 innings",
+      "aliases": [
+        "9 innings"
+      ],
+      "explanation": "A regulation baseball game has nine innings."
+    },
+    {
+      "id": "TSPORT-0080",
+      "no": 80,
+      "concept": "sports:american-football-touchdown-6-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "How many points is a touchdown worth in American football?",
+      "choices": [
+        "3 points",
+        "7 points",
+        "2 points",
+        "6 points"
+      ],
+      "answer": "6 points",
+      "aliases": [
+        "6 points"
+      ],
+      "explanation": "A touchdown is worth six points before the extra point try."
+    },
+    {
+      "id": "TSPORT-0081",
+      "no": 81,
+      "concept": "sports:goalkeeper-handles-ball-own-penalty-area",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "Which player may handle the ball inside their own penalty area in soccer?",
+      "choices": [
+        "The goalkeeper",
+        "The captain",
+        "The striker",
+        "Any defender"
+      ],
+      "answer": "The goalkeeper",
+      "aliases": [
+        "the goalkeeper"
+      ],
+      "explanation": "Only the goalkeeper may handle the ball in their own penalty area."
+    },
+    {
+      "id": "TSPORT-0082",
+      "no": 82,
+      "concept": "sports:soccer-regulation-match-90-minutes",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "How long is a regulation soccer match, excluding stoppage time?",
+      "choices": [
+        "60 minutes",
+        "90 minutes",
+        "80 minutes",
+        "100 minutes"
+      ],
+      "answer": "90 minutes",
+      "aliases": [
+        "90 minutes"
+      ],
+      "explanation": "A regulation match has two halves of 45 minutes."
+    },
+    {
+      "id": "TSPORT-0083",
+      "no": 83,
+      "concept": "sports:yellow-card-meaning-caution",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "In soccer, what does a yellow card shown by the referee mean?",
+      "choices": [
+        "A goal",
+        "A substitution",
+        "A caution",
+        "The end of the match"
+      ],
+      "answer": "A caution",
+      "aliases": [
+        "a caution"
+      ],
+      "explanation": "A yellow card is a formal caution for misconduct."
+    },
+    {
+      "id": "TSPORT-0084",
+      "no": 84,
+      "concept": "sports:red-card-player-sent-off",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "What happens to a soccer player who receives a red card?",
+      "choices": [
+        "They take a penalty",
+        "They become captain",
+        "They rest for five minutes",
+        "They are sent off"
+      ],
+      "answer": "They are sent off",
+      "aliases": [
+        "they are sent off"
+      ],
+      "explanation": "A red card means the player is dismissed from the match."
+    },
+    {
+      "id": "TSPORT-0085",
+      "no": 85,
+      "concept": "sports:corner-kick-defender-last-touch",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football"
+      ],
+      "prompt": "When is a corner kick awarded in soccer?",
+      "choices": [
+        "When a defending player last touches the ball before it crosses their goal line without a goal",
+        "When the ball crosses the halfway line",
+        "When a goalkeeper catches the ball",
+        "When a player is offside"
+      ],
+      "answer": "When a defending player last touches the ball before it crosses their goal line without a goal",
+      "aliases": [
+        "when a defending player last touches the ball before it crosses their goal line without a goal"
+      ],
+      "explanation": "A corner kick restarts play after a defending player, including the goalkeeper, last touches the ball over their own goal line without a goal."
+    },
+    {
+      "id": "TSPORT-0086",
+      "no": 86,
+      "concept": "sports:throw-in-ball-crosses-touchline",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "How is play restarted when the ball fully crosses the touchline in soccer?",
+      "choices": [
+        "With a corner kick",
+        "With a throw-in",
+        "With a penalty kick",
+        "With a dropped ball at midfield"
+      ],
+      "answer": "With a throw-in",
+      "aliases": [
+        "with a throw-in"
+      ],
+      "explanation": "A throw-in is awarded to the opponents of the team that last touched the ball."
+    },
+    {
+      "id": "TSPORT-0087",
+      "no": 87,
+      "concept": "sports:fifa-founded-1904",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "football"
+      ],
+      "prompt": "In which year was FIFA founded?",
+      "choices": [
+        "1888",
+        "1930",
+        "1904",
+        "1954"
+      ],
+      "answer": "1904",
+      "aliases": [
+        "1904"
+      ],
+      "explanation": "FIFA was founded in Paris in 1904."
+    },
+    {
+      "id": "TSPORT-0088",
+      "no": 88,
+      "concept": "sports:first-womens-world-cup-1991",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "football"
+      ],
+      "prompt": "In which year was the first FIFA Women's World Cup held?",
+      "choices": [
+        "1971",
+        "1986",
+        "2003",
+        "1991"
+      ],
+      "answer": "1991",
+      "aliases": [
+        "1991"
+      ],
+      "explanation": "The first FIFA Women's World Cup was held in China in 1991."
+    },
+    {
+      "id": "TSPORT-0089",
+      "no": 89,
+      "concept": "sports:hat-trick-three-goals-one-match",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "In soccer, what is a hat-trick?",
+      "choices": [
+        "Three goals by one player in one match",
+        "Three assists by one player",
+        "Three yellow cards in one match",
+        "Three penalties in one match"
+      ],
+      "answer": "Three goals by one player in one match",
+      "aliases": [
+        "three goals by one player in one match"
+      ],
+      "explanation": "A hat-trick is three goals scored by the same player in a match."
+    },
+    {
+      "id": "TSPORT-0090",
+      "no": 90,
+      "concept": "sports:clean-sheet-no-goals-conceded",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football"
+      ],
+      "prompt": "In soccer, what does keeping a clean sheet mean?",
+      "choices": [
+        "Scoring in every half",
+        "Conceding no goals in a match",
+        "Making no substitutions",
+        "Winning by three goals"
+      ],
+      "answer": "Conceding no goals in a match",
+      "aliases": [
+        "conceding no goals in a match"
+      ],
+      "explanation": "A clean sheet means a team or goalkeeper concedes no goals."
+    },
+    {
+      "id": "TSPORT-0091",
+      "no": 91,
+      "concept": "sports:own-goal-into-own-net",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "What is an own goal in soccer?",
+      "choices": [
+        "A goal from the halfway line",
+        "A goal scored by the captain",
+        "A goal scored when a player puts the ball into their own team's net",
+        "A goal in extra time"
+      ],
+      "answer": "A goal scored when a player puts the ball into their own team's net",
+      "aliases": [
+        "a goal scored when a player puts the ball into their own team's net"
+      ],
+      "explanation": "An own goal is credited to the opposing team."
+    },
+    {
+      "id": "TSPORT-0092",
+      "no": 92,
+      "concept": "sports:extra-time-two-15-minute-periods",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football"
+      ],
+      "prompt": "In many knockout soccer matches, how is extra time structured?",
+      "choices": [
+        "One period of 10 minutes",
+        "Two periods of 5 minutes",
+        "Four periods of 10 minutes",
+        "Two periods of 15 minutes"
+      ],
+      "answer": "Two periods of 15 minutes",
+      "aliases": [
+        "two periods of 15 minutes"
+      ],
+      "explanation": "Extra time normally consists of two 15-minute periods."
+    },
+    {
+      "id": "TSPORT-0093",
+      "no": 93,
+      "concept": "sports:ballon-dor-france-football",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "football"
+      ],
+      "prompt": "As of 2024, which magazine awards the Ballon d'Or?",
+      "choices": [
+        "France Football",
+        "World Soccer",
+        "FourFourTwo",
+        "Kicker"
+      ],
+      "answer": "France Football",
+      "aliases": [
+        "france football"
+      ],
+      "explanation": "The Ballon d'Or is presented by France Football magazine."
+    },
+    {
+      "id": "TSPORT-0094",
+      "no": 94,
+      "concept": "sports:premier-league-country-england",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "football"
+      ],
+      "prompt": "The Premier League is the top soccer league of which country?",
+      "choices": [
+        "Spain",
+        "England",
+        "Italy",
+        "Germany"
+      ],
+      "answer": "England",
+      "aliases": [
+        "england"
+      ],
+      "explanation": "The Premier League is England's top division."
+    },
+    {
+      "id": "TSPORT-0095",
+      "no": 95,
+      "concept": "sports:brazil-five-world-cup-titles-2022",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football"
+      ],
+      "prompt": "How many men's FIFA World Cup titles had Brazil won as of the 2022 tournament?",
+      "choices": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": "Five",
+      "aliases": [
+        "five"
+      ],
+      "explanation": "Brazil had won five men's World Cups as of 2022."
+    },
+    {
+      "id": "TSPORT-0096",
+      "no": 96,
+      "concept": "sports:south-africa-first-world-cup-africa-2010",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football"
+      ],
+      "prompt": "Which country hosted the first men's FIFA World Cup held in Africa, in 2010?",
+      "choices": [
+        "Morocco",
+        "Egypt",
+        "Nigeria",
+        "South Africa"
+      ],
+      "answer": "South Africa",
+      "aliases": [
+        "south africa"
+      ],
+      "explanation": "South Africa hosted the 2010 men's World Cup."
+    },
+    {
+      "id": "TSPORT-0097",
+      "no": 97,
+      "concept": "sports:golden-boot-world-cup-top-scorer",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "football"
+      ],
+      "prompt": "At the men's FIFA World Cup, the Golden Boot is awarded to whom?",
+      "choices": [
+        "The top goalscorer",
+        "The best goalkeeper",
+        "The youngest player",
+        "The best defender"
+      ],
+      "answer": "The top goalscorer",
+      "aliases": [
+        "the top goalscorer"
+      ],
+      "explanation": "The Golden Boot goes to the tournament's top goalscorer."
+    },
+    {
+      "id": "TSPORT-0098",
+      "no": 98,
+      "concept": "sports:basketball-dunk-through-hoop",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "In basketball, what is a dunk?",
+      "choices": [
+        "Shooting from halfway",
+        "Forcing the ball down through the hoop with a hand",
+        "Passing behind the back",
+        "Blocking a shot"
+      ],
+      "answer": "Forcing the ball down through the hoop with a hand",
+      "aliases": [
+        "forcing the ball down through the hoop with a hand"
+      ],
+      "explanation": "A dunk scores by putting the ball directly through the hoop."
+    },
+    {
+      "id": "TSPORT-0099",
+      "no": 99,
+      "concept": "sports:basketball-assist-pass-to-score",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "In basketball, what is an assist?",
+      "choices": [
+        "A blocked shot",
+        "A free throw",
+        "A pass that directly leads to a teammate's basket",
+        "A rebound after a miss"
+      ],
+      "answer": "A pass that directly leads to a teammate's basket",
+      "aliases": [
+        "a pass that directly leads to a teammate's basket"
+      ],
+      "explanation": "An assist is credited for a pass directly leading to a made basket."
+    },
+    {
+      "id": "TSPORT-0100",
+      "no": 100,
+      "concept": "sports:basketball-rebound-after-missed-shot",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "In basketball, what is a rebound?",
+      "choices": [
+        "Dribbling past a defender",
+        "Shooting from beyond the arc",
+        "Calling a timeout",
+        "Gaining possession after a missed shot"
+      ],
+      "answer": "Gaining possession after a missed shot",
+      "aliases": [
+        "gaining possession after a missed shot"
+      ],
+      "explanation": "A rebound follows a missed field goal or free throw."
+    },
+    {
+      "id": "TSPORT-0101",
+      "no": 101,
+      "concept": "sports:nba-foul-out-six-personal-fouls",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "In the NBA, after how many personal fouls is a player disqualified from a game?",
+      "choices": [
+        "Six",
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "answer": "Six",
+      "aliases": [
+        "six"
+      ],
+      "explanation": "An NBA player fouls out on the sixth personal foul."
+    },
+    {
+      "id": "TSPORT-0102",
+      "no": 102,
+      "concept": "sports:nba-quarter-12-minutes",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "How long is one quarter in an NBA game?",
+      "choices": [
+        "8 minutes",
+        "12 minutes",
+        "10 minutes",
+        "15 minutes"
+      ],
+      "answer": "12 minutes",
+      "aliases": [
+        "12 minutes"
+      ],
+      "explanation": "NBA games have four 12-minute quarters."
+    },
+    {
+      "id": "TSPORT-0103",
+      "no": 103,
+      "concept": "sports:fiba-quarter-10-minutes",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "How long is one quarter in a standard FIBA basketball game?",
+      "choices": [
+        "8 minutes",
+        "12 minutes",
+        "10 minutes",
+        "15 minutes"
+      ],
+      "answer": "10 minutes",
+      "aliases": [
+        "10 minutes"
+      ],
+      "explanation": "FIBA games have four 10-minute quarters."
+    },
+    {
+      "id": "TSPORT-0104",
+      "no": 104,
+      "concept": "sports:michael-jordan-chicago-bulls-titles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "With which team did Michael Jordan win his six NBA championships in the 1990s?",
+      "choices": [
+        "Los Angeles Lakers",
+        "Boston Celtics",
+        "Miami Heat",
+        "Chicago Bulls"
+      ],
+      "answer": "Chicago Bulls",
+      "aliases": [
+        "chicago bulls"
+      ],
+      "explanation": "Jordan won six NBA titles with the Chicago Bulls."
+    },
+    {
+      "id": "TSPORT-0105",
+      "no": 105,
+      "concept": "sports:lebron-james-drafted-2003-cavaliers",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "Which team drafted LeBron James first overall in 2003?",
+      "choices": [
+        "Cleveland Cavaliers",
+        "Miami Heat",
+        "Los Angeles Lakers",
+        "Chicago Bulls"
+      ],
+      "answer": "Cleveland Cavaliers",
+      "aliases": [
+        "cleveland cavaliers"
+      ],
+      "explanation": "Cleveland selected James first overall in the 2003 NBA draft."
+    },
+    {
+      "id": "TSPORT-0106",
+      "no": 106,
+      "concept": "sports:kareem-skyhook-shot",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "Kareem Abdul-Jabbar was famous for which shot?",
+      "choices": [
+        "The fadeaway three-pointer",
+        "The skyhook",
+        "The underhand free throw",
+        "The finger roll from half court"
+      ],
+      "answer": "The skyhook",
+      "aliases": [
+        "the skyhook"
+      ],
+      "explanation": "The skyhook was Abdul-Jabbar's signature shot."
+    },
+    {
+      "id": "TSPORT-0107",
+      "no": 107,
+      "concept": "sports:stephen-curry-golden-state-warriors",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "Stephen Curry won his first four NBA championships, through 2022, with which team?",
+      "choices": [
+        "Phoenix Suns",
+        "Dallas Mavericks",
+        "Golden State Warriors",
+        "Denver Nuggets"
+      ],
+      "answer": "Golden State Warriors",
+      "aliases": [
+        "golden state warriors"
+      ],
+      "explanation": "Curry won four titles with Golden State through 2022."
+    },
+    {
+      "id": "TSPORT-0108",
+      "no": 108,
+      "concept": "sports:wnba-first-season-1997",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "In which year was the first WNBA season played?",
+      "choices": [
+        "1985",
+        "2005",
+        "2012",
+        "1997"
+      ],
+      "answer": "1997",
+      "aliases": [
+        "1997"
+      ],
+      "explanation": "The WNBA began play in 1997."
+    },
+    {
+      "id": "TSPORT-0109",
+      "no": 109,
+      "concept": "sports:basketball-rim-diameter-45-centimetres",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "About what is the inside diameter of a standard basketball rim?",
+      "choices": [
+        "45 centimetres",
+        "30 centimetres",
+        "60 centimetres",
+        "75 centimetres"
+      ],
+      "answer": "45 centimetres",
+      "aliases": [
+        "45 centimetres"
+      ],
+      "explanation": "A standard rim is about 45 centimetres, or 18 inches, across."
+    },
+    {
+      "id": "TSPORT-0110",
+      "no": 110,
+      "concept": "sports:basketball-traveling-violation",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "In basketball, what is traveling?",
+      "choices": [
+        "Shooting from too far away",
+        "Moving illegally with the ball without dribbling",
+        "Touching the rim",
+        "Passing to a teammate"
+      ],
+      "answer": "Moving illegally with the ball without dribbling",
+      "aliases": [
+        "moving illegally with the ball without dribbling"
+      ],
+      "explanation": "Traveling is illegal movement of the pivot foot while holding the ball."
+    },
+    {
+      "id": "TSPORT-0111",
+      "no": 111,
+      "concept": "sports:basketball-alley-oop",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "In basketball, what is an alley-oop?",
+      "choices": [
+        "A shot from behind the backboard",
+        "A pass through a defender's legs",
+        "A pass caught in the air and scored before landing",
+        "A free throw off the rim"
+      ],
+      "answer": "A pass caught in the air and scored before landing",
+      "aliases": [
+        "a pass caught in the air and scored before landing"
+      ],
+      "explanation": "An alley-oop is caught and scored in mid-air."
+    },
+    {
+      "id": "TSPORT-0112",
+      "no": 112,
+      "concept": "sports:dream-team-gold-barcelona-1992",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "The United States men's basketball 'Dream Team' won Olympic gold in which year?",
+      "choices": [
+        "1984",
+        "2000",
+        "2008",
+        "1992"
+      ],
+      "answer": "1992",
+      "aliases": [
+        "1992"
+      ],
+      "explanation": "The Dream Team won gold at Barcelona 1992."
+    },
+    {
+      "id": "TSPORT-0113",
+      "no": 113,
+      "concept": "sports:boston-celtics-18-titles-2024",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "How many NBA championships had the Boston Celtics won after their 2024 title?",
+      "choices": [
+        "18",
+        "16",
+        "17",
+        "19"
+      ],
+      "answer": "18",
+      "aliases": [
+        "18"
+      ],
+      "explanation": "Boston's 2024 title was the franchise's 18th NBA championship."
+    },
+    {
+      "id": "TSPORT-0114",
+      "no": 114,
+      "concept": "sports:basketball-3x3-olympic-debut-tokyo-2020",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "basketball"
+      ],
+      "prompt": "At which Olympic Games did 3x3 basketball make its debut?",
+      "choices": [
+        "London 2012",
+        "Tokyo 2020",
+        "Rio 2016",
+        "Paris 2024"
+      ],
+      "answer": "Tokyo 2020",
+      "aliases": [
+        "tokyo 2020"
+      ],
+      "explanation": "3x3 basketball debuted at Tokyo 2020, held in 2021."
+    },
+    {
+      "id": "TSPORT-0115",
+      "no": 115,
+      "concept": "sports:tennis-deuce-40-40",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "In tennis, what is the score called when both players have 40?",
+      "choices": [
+        "Advantage",
+        "Tiebreak",
+        "Deuce",
+        "Match point"
+      ],
+      "answer": "Deuce",
+      "aliases": [
+        "deuce"
+      ],
+      "explanation": "At 40-40 the score is deuce."
+    },
+    {
+      "id": "TSPORT-0116",
+      "no": 116,
+      "concept": "sports:tennis-advantage-after-deuce",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "In tennis, what is the next point after deuce called for the player who wins it?",
+      "choices": [
+        "Break point",
+        "Set point",
+        "Love",
+        "Advantage"
+      ],
+      "answer": "Advantage",
+      "aliases": [
+        "advantage"
+      ],
+      "explanation": "Winning the point after deuce gives advantage."
+    },
+    {
+      "id": "TSPORT-0117",
+      "no": 117,
+      "concept": "sports:tennis-break-point-receiver",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "In tennis, what is a break point?",
+      "choices": [
+        "A point where the receiver can win the game against serve",
+        "A point after a broken string",
+        "The first point of a set",
+        "A point won with an ace"
+      ],
+      "answer": "A point where the receiver can win the game against serve",
+      "aliases": [
+        "a point where the receiver can win the game against serve"
+      ],
+      "explanation": "A break point lets the receiver break serve."
+    },
+    {
+      "id": "TSPORT-0118",
+      "no": 118,
+      "concept": "sports:tennis-tiebreak-at-six-all",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "In many tennis sets, what is played when the score reaches six games all?",
+      "choices": [
+        "A deciding doubles game",
+        "A tiebreak",
+        "An extra full set",
+        "A coin toss"
+      ],
+      "answer": "A tiebreak",
+      "aliases": [
+        "a tiebreak"
+      ],
+      "explanation": "A tiebreak usually decides a set at 6-6."
+    },
+    {
+      "id": "TSPORT-0119",
+      "no": 119,
+      "concept": "sports:mens-grand-slam-best-of-five-sets",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "Men's singles matches at Grand Slam tournaments are normally best of how many sets?",
+      "choices": [
+        "Three",
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "answer": "Five",
+      "aliases": [
+        "five"
+      ],
+      "explanation": "Men's Grand Slam singles is best of five sets."
+    },
+    {
+      "id": "TSPORT-0120",
+      "no": 120,
+      "concept": "sports:australian-open-hard-court",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "On what type of surface is the Australian Open played?",
+      "choices": [
+        "Grass",
+        "Clay",
+        "Carpet",
+        "Hard court"
+      ],
+      "answer": "Hard court",
+      "aliases": [
+        "hard court"
+      ],
+      "explanation": "The Australian Open is a hard-court Grand Slam."
+    },
+    {
+      "id": "TSPORT-0121",
+      "no": 121,
+      "concept": "sports:roland-garros-french-open-name",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "Roland Garros is another name for which tennis tournament?",
+      "choices": [
+        "The French Open",
+        "Wimbledon",
+        "The US Open",
+        "The Australian Open"
+      ],
+      "answer": "The French Open",
+      "aliases": [
+        "the french open"
+      ],
+      "explanation": "Roland Garros hosts the French Open in Paris."
+    },
+    {
+      "id": "TSPORT-0122",
+      "no": 122,
+      "concept": "sports:federer-eight-wimbledon-titles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "How many Wimbledon men's singles titles did Roger Federer win in his career?",
+      "choices": [
+        "Five",
+        "Eight",
+        "Six",
+        "Seven"
+      ],
+      "answer": "Eight",
+      "aliases": [
+        "eight"
+      ],
+      "explanation": "Federer won eight Wimbledon singles titles."
+    },
+    {
+      "id": "TSPORT-0123",
+      "no": 123,
+      "concept": "sports:nadal-14-french-open-titles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "How many French Open men's singles titles did Rafael Nadal win in his career?",
+      "choices": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": "14",
+      "aliases": [
+        "14"
+      ],
+      "explanation": "Nadal won 14 French Open singles titles."
+    },
+    {
+      "id": "TSPORT-0124",
+      "no": 124,
+      "concept": "sports:djokovic-24-grand-slam-singles-2024",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "How many Grand Slam singles titles had Novak Djokovic won as of the end of 2024?",
+      "choices": [
+        "20",
+        "22",
+        "26",
+        "24"
+      ],
+      "answer": "24",
+      "aliases": [
+        "24"
+      ],
+      "explanation": "Djokovic had 24 Grand Slam singles titles by the end of 2024."
+    },
+    {
+      "id": "TSPORT-0125",
+      "no": 125,
+      "concept": "sports:serena-williams-23-grand-slam-singles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "How many Grand Slam singles titles did Serena Williams win in her career?",
+      "choices": [
+        "23",
+        "18",
+        "20",
+        "25"
+      ],
+      "answer": "23",
+      "aliases": [
+        "23"
+      ],
+      "explanation": "Serena Williams won 23 Grand Slam singles titles."
+    },
+    {
+      "id": "TSPORT-0126",
+      "no": 126,
+      "concept": "sports:steffi-graf-golden-slam-1988",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "Which tennis player completed the Golden Slam by winning all four Grand Slams and Olympic gold in 1988?",
+      "choices": [
+        "Martina Navratilova",
+        "Steffi Graf",
+        "Monica Seles",
+        "Chris Evert"
+      ],
+      "answer": "Steffi Graf",
+      "aliases": [
+        "steffi graf"
+      ],
+      "explanation": "Steffi Graf achieved the Golden Slam in 1988."
+    },
+    {
+      "id": "TSPORT-0127",
+      "no": 127,
+      "concept": "sports:tennis-let-serve-touches-net",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "In tennis, what is a let on serve?",
+      "choices": [
+        "A serve that hits the umpire",
+        "A serve with no bounce",
+        "A serve that touches the net and lands in the correct service box",
+        "A serve from the baseline"
+      ],
+      "answer": "A serve that touches the net and lands in the correct service box",
+      "aliases": [
+        "a serve that touches the net and lands in the correct service box"
+      ],
+      "explanation": "A let serve is replayed."
+    },
+    {
+      "id": "TSPORT-0128",
+      "no": 128,
+      "concept": "sports:tennis-double-fault-loses-point",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "In tennis, what happens after a double fault?",
+      "choices": [
+        "The server serves again",
+        "The receiver loses the point",
+        "The game ends",
+        "The server loses the point"
+      ],
+      "answer": "The server loses the point",
+      "aliases": [
+        "the server loses the point"
+      ],
+      "explanation": "Two faults in a row lose the point."
+    },
+    {
+      "id": "TSPORT-0129",
+      "no": 129,
+      "concept": "sports:tennis-net-height-centre-0914",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "How high is a tennis net at its centre?",
+      "choices": [
+        "0.914 metres",
+        "1.07 metres",
+        "1.25 metres",
+        "0.75 metres"
+      ],
+      "answer": "0.914 metres",
+      "aliases": [
+        "0.914 metres"
+      ],
+      "explanation": "The net is 0.914 metres high at the centre."
+    },
+    {
+      "id": "TSPORT-0130",
+      "no": 130,
+      "concept": "sports:atp-association-tennis-professionals",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "In men's tennis, what does ATP stand for?",
+      "choices": [
+        "All Tennis Players",
+        "Association of Tennis Professionals",
+        "American Tennis Program",
+        "Association of Tournament Players"
+      ],
+      "answer": "Association of Tennis Professionals",
+      "aliases": [
+        "association of tennis professionals"
+      ],
+      "explanation": "ATP stands for Association of Tennis Professionals."
+    },
+    {
+      "id": "TSPORT-0131",
+      "no": 131,
+      "concept": "sports:hawk-eye-tennis-line-calling",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tennis"
+      ],
+      "prompt": "Hawk-Eye technology in tennis is mainly used for what?",
+      "choices": [
+        "Measuring serve speed only",
+        "Stringing rackets",
+        "Checking whether balls landed in or out",
+        "Timing changeovers"
+      ],
+      "answer": "Checking whether balls landed in or out",
+      "aliases": [
+        "checking whether balls landed in or out"
+      ],
+      "explanation": "Hawk-Eye tracks ball trajectory for line calls."
+    },
+    {
+      "id": "TSPORT-0132",
+      "no": 132,
+      "concept": "sports:shuttlecock-16-feathers",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "How many feathers does a standard feather shuttlecock have?",
+      "choices": [
+        "10",
+        "12",
+        "20",
+        "16"
+      ],
+      "answer": "16",
+      "aliases": [
+        "16"
+      ],
+      "explanation": "A feather shuttlecock has 16 feathers."
+    },
+    {
+      "id": "TSPORT-0133",
+      "no": 133,
+      "concept": "sports:badminton-smash-powerful-downward",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In badminton, what is a smash?",
+      "choices": [
+        "A powerful overhead shot hit steeply downward",
+        "A soft shot just over the net",
+        "A high shot to the back",
+        "A serve under the arm"
+      ],
+      "answer": "A powerful overhead shot hit steeply downward",
+      "aliases": [
+        "a powerful overhead shot hit steeply downward"
+      ],
+      "explanation": "A smash is an attacking overhead shot."
+    },
+    {
+      "id": "TSPORT-0134",
+      "no": 134,
+      "concept": "sports:badminton-clear-high-deep-back",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In badminton, what is a clear?",
+      "choices": [
+        "A flat shot at the net",
+        "A high shot sent deep to the opponent's back court",
+        "A spinning serve",
+        "A shot into the net"
+      ],
+      "answer": "A high shot sent deep to the opponent's back court",
+      "aliases": [
+        "a high shot sent deep to the opponent's back court"
+      ],
+      "explanation": "A clear pushes the opponent to the rear court."
+    },
+    {
+      "id": "TSPORT-0135",
+      "no": 135,
+      "concept": "sports:badminton-drop-shot-near-net",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In badminton, what is a drop shot?",
+      "choices": [
+        "A powerful jump smash",
+        "A high defensive lift",
+        "A soft shot that falls close to the net on the opponent's side",
+        "A drive down the line"
+      ],
+      "answer": "A soft shot that falls close to the net on the opponent's side",
+      "aliases": [
+        "a soft shot that falls close to the net on the opponent's side"
+      ],
+      "explanation": "A drop shot lands near the net."
+    },
+    {
+      "id": "TSPORT-0136",
+      "no": 136,
+      "concept": "sports:badminton-drive-flat-fast",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In badminton, what is a drive?",
+      "choices": [
+        "A slow high serve",
+        "A shot under the net",
+        "A backhand clear",
+        "A fast, flat shot travelling just over the net"
+      ],
+      "answer": "A fast, flat shot travelling just over the net",
+      "aliases": [
+        "a fast, flat shot travelling just over the net"
+      ],
+      "explanation": "A drive is flat and fast."
+    },
+    {
+      "id": "TSPORT-0137",
+      "no": 137,
+      "concept": "sports:badminton-service-diagonal-court",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In badminton, a serve must be hit into which service court?",
+      "choices": [
+        "The diagonally opposite service court",
+        "The court directly ahead",
+        "Either court",
+        "The back tramlines only"
+      ],
+      "answer": "The diagonally opposite service court",
+      "aliases": [
+        "the diagonally opposite service court"
+      ],
+      "explanation": "Badminton serves go diagonally across the net."
+    },
+    {
+      "id": "TSPORT-0138",
+      "no": 138,
+      "concept": "sports:badminton-deuce-20-all-two-point-lead",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In badminton, if the score reaches 20-all, what is normally needed to win the game?",
+      "choices": [
+        "One more point only",
+        "A two-point lead, up to a cap of 30",
+        "A coin toss",
+        "Five more points"
+      ],
+      "answer": "A two-point lead, up to a cap of 30",
+      "aliases": [
+        "a two-point lead, up to a cap of 30"
+      ],
+      "explanation": "At 20-all a side needs a two-point lead, capped at 30."
+    },
+    {
+      "id": "TSPORT-0139",
+      "no": 139,
+      "concept": "sports:badminton-interval-at-11-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In a badminton game, an interval is allowed when the leading score first reaches what?",
+      "choices": [
+        "7 points",
+        "15 points",
+        "11 points",
+        "20 points"
+      ],
+      "answer": "11 points",
+      "aliases": [
+        "11 points"
+      ],
+      "explanation": "Players may take an interval at 11 points."
+    },
+    {
+      "id": "TSPORT-0140",
+      "no": 140,
+      "concept": "sports:badminton-match-best-of-three-games",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "A standard badminton match is the best of how many games?",
+      "choices": [
+        "Two",
+        "Five",
+        "Seven",
+        "Three"
+      ],
+      "answer": "Three",
+      "aliases": [
+        "three"
+      ],
+      "explanation": "A match is best of three games."
+    },
+    {
+      "id": "TSPORT-0141",
+      "no": 141,
+      "concept": "sports:all-england-badminton-first-1899",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In which year was the All England badminton tournament first held?",
+      "choices": [
+        "1899",
+        "1900",
+        "1920",
+        "1949"
+      ],
+      "answer": "1899",
+      "aliases": [
+        "1899"
+      ],
+      "explanation": "The All England began in 1899."
+    },
+    {
+      "id": "TSPORT-0142",
+      "no": 142,
+      "concept": "sports:lin-dan-two-olympic-golds",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "Lin Dan of China won Olympic men's singles gold in which two years?",
+      "choices": [
+        "2004 and 2008",
+        "2008 and 2012",
+        "2012 and 2016",
+        "2000 and 2004"
+      ],
+      "answer": "2008 and 2012",
+      "aliases": [
+        "2008 and 2012"
+      ],
+      "explanation": "Lin Dan won Olympic gold in 2008 and 2012."
+    },
+    {
+      "id": "TSPORT-0143",
+      "no": 143,
+      "concept": "sports:lee-chong-wei-malaysia",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "Badminton star Lee Chong Wei represented which country?",
+      "choices": [
+        "Indonesia",
+        "China",
+        "Malaysia",
+        "Denmark"
+      ],
+      "answer": "Malaysia",
+      "aliases": [
+        "malaysia"
+      ],
+      "explanation": "Lee Chong Wei represented Malaysia."
+    },
+    {
+      "id": "TSPORT-0144",
+      "no": 144,
+      "concept": "sports:viktor-axelsen-denmark-olympic-gold",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "Viktor Axelsen, Olympic men's singles champion at Tokyo 2020 and Paris 2024, represented which country as of 2024?",
+      "choices": [
+        "Norway",
+        "Sweden",
+        "Netherlands",
+        "Denmark"
+      ],
+      "answer": "Denmark",
+      "aliases": [
+        "denmark"
+      ],
+      "explanation": "Axelsen represents Denmark."
+    },
+    {
+      "id": "TSPORT-0145",
+      "no": 145,
+      "concept": "sports:taufik-hidayat-gold-athens-2004",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "Indonesian badminton player Taufik Hidayat won Olympic men's singles gold at which Games?",
+      "choices": [
+        "Athens 2004",
+        "Sydney 2000",
+        "Beijing 2008",
+        "London 2012"
+      ],
+      "answer": "Athens 2004",
+      "aliases": [
+        "athens 2004"
+      ],
+      "explanation": "Taufik Hidayat won gold at Athens 2004."
+    },
+    {
+      "id": "TSPORT-0146",
+      "no": 146,
+      "concept": "sports:bwf-world-championships-first-1977",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In which year were the first BWF World Championships held?",
+      "choices": [
+        "1960",
+        "1977",
+        "1985",
+        "2005"
+      ],
+      "answer": "1977",
+      "aliases": [
+        "1977"
+      ],
+      "explanation": "The first World Championships were held in 1977."
+    },
+    {
+      "id": "TSPORT-0147",
+      "no": 147,
+      "concept": "sports:badminton-singles-court-narrower-doubles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "How does a badminton singles court compare with the doubles court?",
+      "choices": [
+        "It is wider",
+        "It is longer",
+        "It is narrower",
+        "It has no net"
+      ],
+      "answer": "It is narrower",
+      "aliases": [
+        "it is narrower"
+      ],
+      "explanation": "Singles uses the inner sidelines, making the court narrower."
+    },
+    {
+      "id": "TSPORT-0148",
+      "no": 148,
+      "concept": "sports:badminton-touching-net-fault",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "badminton"
+      ],
+      "prompt": "In badminton, what happens if a player touches the net with their racket during a rally?",
+      "choices": [
+        "Play continues",
+        "They win the rally",
+        "The rally is always replayed",
+        "It is a fault"
+      ],
+      "answer": "It is a fault",
+      "aliases": [
+        "it is a fault"
+      ],
+      "explanation": "Touching the net during play is a fault."
+    },
+    {
+      "id": "TSPORT-0149",
+      "no": 149,
+      "concept": "sports:volleyball-spike-attack-downward",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In volleyball, what is a spike?",
+      "choices": [
+        "An attacking hit directed sharply downward into the opponent's court",
+        "A serve from behind the line",
+        "A defensive dive",
+        "A pass to the setter"
+      ],
+      "answer": "An attacking hit directed sharply downward into the opponent's court",
+      "aliases": [
+        "an attacking hit directed sharply downward into the opponent's court"
+      ],
+      "explanation": "A spike is a powerful attacking hit."
+    },
+    {
+      "id": "TSPORT-0150",
+      "no": 150,
+      "concept": "sports:volleyball-block-at-net",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In volleyball, what is a block?",
+      "choices": [
+        "Serving underarm",
+        "Jumping at the net to stop or deflect the opponent's attack",
+        "Setting the ball high",
+        "Rotating positions"
+      ],
+      "answer": "Jumping at the net to stop or deflect the opponent's attack",
+      "aliases": [
+        "jumping at the net to stop or deflect the opponent's attack"
+      ],
+      "explanation": "A block is a defensive play at the net."
+    },
+    {
+      "id": "TSPORT-0151",
+      "no": 151,
+      "concept": "sports:volleyball-dig-defensive-save",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In volleyball, what is a dig?",
+      "choices": [
+        "A jump serve",
+        "A two-handed set",
+        "A defensive play that keeps an attacked ball in play",
+        "A block touch"
+      ],
+      "answer": "A defensive play that keeps an attacked ball in play",
+      "aliases": [
+        "a defensive play that keeps an attacked ball in play"
+      ],
+      "explanation": "A dig saves a hard-driven ball."
+    },
+    {
+      "id": "TSPORT-0152",
+      "no": 152,
+      "concept": "sports:volleyball-set-second-contact",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In volleyball, the set is usually which contact by a team?",
+      "choices": [
+        "The first",
+        "The third",
+        "The fourth",
+        "The second"
+      ],
+      "answer": "The second",
+      "aliases": [
+        "the second"
+      ],
+      "explanation": "The setter usually takes the second contact."
+    },
+    {
+      "id": "TSPORT-0153",
+      "no": 153,
+      "concept": "sports:volleyball-max-three-touches",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "Excluding a block touch, how many touches may a volleyball team make before sending the ball over the net?",
+      "choices": [
+        "Three",
+        "Two",
+        "Four",
+        "Unlimited"
+      ],
+      "answer": "Three",
+      "aliases": [
+        "three"
+      ],
+      "explanation": "A team has up to three touches, and a block touch does not count toward them."
+    },
+    {
+      "id": "TSPORT-0154",
+      "no": 154,
+      "concept": "sports:volleyball-set-25-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In indoor volleyball, how many points are normally needed to win each of the first four sets?",
+      "choices": [
+        "15",
+        "25",
+        "21",
+        "30"
+      ],
+      "answer": "25",
+      "aliases": [
+        "25"
+      ],
+      "explanation": "The first four sets are played to 25 points, win by two."
+    },
+    {
+      "id": "TSPORT-0155",
+      "no": 155,
+      "concept": "sports:volleyball-fifth-set-15-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In indoor volleyball, the deciding fifth set is normally played to how many points?",
+      "choices": [
+        "21",
+        "25",
+        "15",
+        "11"
+      ],
+      "answer": "15",
+      "aliases": [
+        "15"
+      ],
+      "explanation": "The fifth set is played to 15 points, win by two."
+    },
+    {
+      "id": "TSPORT-0156",
+      "no": 156,
+      "concept": "sports:volleyball-rotation-clockwise",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In indoor volleyball, in which direction does a team rotate when it gains the serve?",
+      "choices": [
+        "Counterclockwise",
+        "It does not rotate",
+        "Toward the net only",
+        "Clockwise"
+      ],
+      "answer": "Clockwise",
+      "aliases": [
+        "clockwise"
+      ],
+      "explanation": "Teams rotate clockwise on gaining serve."
+    },
+    {
+      "id": "TSPORT-0157",
+      "no": 157,
+      "concept": "sports:handball-seven-players",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "handball"
+      ],
+      "prompt": "How many players does one handball team field at a time, including the goalkeeper?",
+      "choices": [
+        "5 players",
+        "6 players",
+        "7 players",
+        "9 players"
+      ],
+      "answer": "7 players",
+      "aliases": [
+        "7 players"
+      ],
+      "explanation": "A handball team fields six court players and one goalkeeper."
+    },
+    {
+      "id": "TSPORT-0158",
+      "no": 158,
+      "concept": "sports:volleyball-antenna-sideline-boundary",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In volleyball, what do the antennae on the net mark?",
+      "choices": [
+        "The centre of the court",
+        "The sideline boundaries above the net",
+        "The serving zone",
+        "The libero position"
+      ],
+      "answer": "The sideline boundaries above the net",
+      "aliases": [
+        "the sideline boundaries above the net"
+      ],
+      "explanation": "The ball must cross between the antennae."
+    },
+    {
+      "id": "TSPORT-0159",
+      "no": 159,
+      "concept": "sports:libero-different-coloured-jersey",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "How can a volleyball libero usually be identified on court?",
+      "choices": [
+        "By wearing a cap",
+        "By holding the ball",
+        "By a different-coloured jersey",
+        "By standing outside the court"
+      ],
+      "answer": "By a different-coloured jersey",
+      "aliases": [
+        "by a different-coloured jersey"
+      ],
+      "explanation": "The libero wears a contrasting jersey."
+    },
+    {
+      "id": "TSPORT-0160",
+      "no": 160,
+      "concept": "sports:fivb-founded-1947",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In which year was the FIVB, volleyball's world governing body, founded?",
+      "choices": [
+        "1924",
+        "1964",
+        "1980",
+        "1947"
+      ],
+      "answer": "1947",
+      "aliases": [
+        "1947"
+      ],
+      "explanation": "The FIVB was founded in 1947."
+    },
+    {
+      "id": "TSPORT-0161",
+      "no": 161,
+      "concept": "sports:indoor-volleyball-olympic-debut-1964",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "Indoor volleyball made its Olympic debut at which Games?",
+      "choices": [
+        "Tokyo 1964",
+        "Mexico City 1968",
+        "Munich 1972",
+        "Los Angeles 1984"
+      ],
+      "answer": "Tokyo 1964",
+      "aliases": [
+        "tokyo 1964"
+      ],
+      "explanation": "Indoor volleyball debuted at Tokyo 1964."
+    },
+    {
+      "id": "TSPORT-0162",
+      "no": 162,
+      "concept": "sports:beach-volleyball-olympic-debut-1996",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "Beach volleyball made its Olympic debut at which Games?",
+      "choices": [
+        "Barcelona 1992",
+        "Atlanta 1996",
+        "Sydney 2000",
+        "Athens 2004"
+      ],
+      "answer": "Atlanta 1996",
+      "aliases": [
+        "atlanta 1996"
+      ],
+      "explanation": "Beach volleyball debuted at Atlanta 1996."
+    },
+    {
+      "id": "TSPORT-0163",
+      "no": 163,
+      "concept": "sports:volleyball-float-serve-no-spin",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In volleyball, what is a float serve?",
+      "choices": [
+        "A serve from the floor",
+        "A serve with heavy topspin",
+        "A serve hit with little or no spin so it moves unpredictably",
+        "An underarm serve only"
+      ],
+      "answer": "A serve hit with little or no spin so it moves unpredictably",
+      "aliases": [
+        "a serve hit with little or no spin so it moves unpredictably"
+      ],
+      "explanation": "A float serve has minimal spin."
+    },
+    {
+      "id": "TSPORT-0164",
+      "no": 164,
+      "concept": "sports:volleyball-setter-runs-offence",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "volleyball"
+      ],
+      "prompt": "In volleyball, which player mainly runs the offence by setting attackers?",
+      "choices": [
+        "The libero",
+        "The middle blocker only",
+        "The referee",
+        "The setter"
+      ],
+      "answer": "The setter",
+      "aliases": [
+        "the setter"
+      ],
+      "explanation": "The setter directs the attack."
+    },
+    {
+      "id": "TSPORT-0165",
+      "no": 165,
+      "concept": "sports:sprint-starting-blocks",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "Sprinters in track races usually start from what equipment?",
+      "choices": [
+        "Starting blocks",
+        "A trampoline",
+        "A starting gate",
+        "Roller skates"
+      ],
+      "answer": "Starting blocks",
+      "aliases": [
+        "starting blocks"
+      ],
+      "explanation": "Sprinters push off from starting blocks."
+    },
+    {
+      "id": "TSPORT-0166",
+      "no": 166,
+      "concept": "sports:mens-110-metres-hurdles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "What is the men's sprint hurdles distance at the Olympics?",
+      "choices": [
+        "100 metres",
+        "110 metres",
+        "120 metres",
+        "400 metres"
+      ],
+      "answer": "110 metres",
+      "aliases": [
+        "110 metres"
+      ],
+      "explanation": "Men race over 110 metres hurdles."
+    },
+    {
+      "id": "TSPORT-0167",
+      "no": 167,
+      "concept": "sports:womens-100-metres-hurdles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "What is the women's sprint hurdles distance at the Olympics?",
+      "choices": [
+        "80 metres",
+        "110 metres",
+        "100 metres",
+        "400 metres"
+      ],
+      "answer": "100 metres",
+      "aliases": [
+        "100 metres"
+      ],
+      "explanation": "Women race over 100 metres hurdles."
+    },
+    {
+      "id": "TSPORT-0168",
+      "no": 168,
+      "concept": "sports:steeplechase-water-jump",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "Which athletics event includes barriers and a water jump?",
+      "choices": [
+        "The long jump",
+        "The 400 metres",
+        "The shot put",
+        "The steeplechase"
+      ],
+      "answer": "The steeplechase",
+      "aliases": [
+        "the steeplechase"
+      ],
+      "explanation": "The steeplechase includes a water jump."
+    },
+    {
+      "id": "TSPORT-0169",
+      "no": 169,
+      "concept": "sports:triple-jump-hop-step-jump",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "What are the three phases of the triple jump, in order?",
+      "choices": [
+        "Hop, step, jump",
+        "Jump, hop, step",
+        "Step, jump, hop",
+        "Hop, jump, step"
+      ],
+      "answer": "Hop, step, jump",
+      "aliases": [
+        "hop, step, jump"
+      ],
+      "explanation": "The triple jump phases are hop, step and jump."
+    },
+    {
+      "id": "TSPORT-0170",
+      "no": 170,
+      "concept": "sports:fosbury-flop-high-jump",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "The Fosbury flop is a technique used in which athletics event?",
+      "choices": [
+        "Pole vault",
+        "High jump",
+        "Long jump",
+        "Javelin throw"
+      ],
+      "answer": "High jump",
+      "aliases": [
+        "high jump"
+      ],
+      "explanation": "The Fosbury flop is a back-first high jump technique."
+    },
+    {
+      "id": "TSPORT-0171",
+      "no": 171,
+      "concept": "sports:hammer-throw-ball-wire-handle",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "In athletics, the hammer consists of a ball attached to what?",
+      "choices": [
+        "A rope and hook",
+        "A wooden shaft",
+        "A wire and handle",
+        "A chain and glove"
+      ],
+      "answer": "A wire and handle",
+      "aliases": [
+        "a wire and handle"
+      ],
+      "explanation": "The hammer is a ball on a wire with a handle."
+    },
+    {
+      "id": "TSPORT-0172",
+      "no": 172,
+      "concept": "sports:standard-track-400-metres-lap",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "How long is one lap of a standard outdoor athletics track?",
+      "choices": [
+        "200 metres",
+        "300 metres",
+        "500 metres",
+        "400 metres"
+      ],
+      "answer": "400 metres",
+      "aliases": [
+        "400 metres"
+      ],
+      "explanation": "A standard track lap is 400 metres."
+    },
+    {
+      "id": "TSPORT-0173",
+      "no": 173,
+      "concept": "sports:1500-metres-metric-mile",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "Which athletics distance is nicknamed the metric mile?",
+      "choices": [
+        "1500 metres",
+        "800 metres",
+        "3000 metres",
+        "10000 metres"
+      ],
+      "answer": "1500 metres",
+      "aliases": [
+        "1500 metres"
+      ],
+      "explanation": "The 1500 metres is called the metric mile."
+    },
+    {
+      "id": "TSPORT-0174",
+      "no": 174,
+      "concept": "sports:womens-heptathlon-seven-events",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "How many events are in the women's heptathlon?",
+      "choices": [
+        "Five",
+        "Seven",
+        "Eight",
+        "Ten"
+      ],
+      "answer": "Seven",
+      "aliases": [
+        "seven"
+      ],
+      "explanation": "The heptathlon has seven events."
+    },
+    {
+      "id": "TSPORT-0175",
+      "no": 175,
+      "concept": "sports:jesse-owens-four-golds-1936",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "How many gold medals did Jesse Owens win at the Berlin 1936 Olympics?",
+      "choices": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": "Four",
+      "aliases": [
+        "four"
+      ],
+      "explanation": "Owens won four gold medals in 1936."
+    },
+    {
+      "id": "TSPORT-0176",
+      "no": 176,
+      "concept": "sports:florence-griffith-joyner-100-record-1049",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "Florence Griffith Joyner's women's 100 metres time from 1988, still the world record as of 2024, is what?",
+      "choices": [
+        "10.79 seconds",
+        "11.00 seconds",
+        "9.99 seconds",
+        "10.49 seconds"
+      ],
+      "answer": "10.49 seconds",
+      "aliases": [
+        "10.49 seconds"
+      ],
+      "explanation": "Griffith Joyner ran 10.49 seconds in 1988."
+    },
+    {
+      "id": "TSPORT-0177",
+      "no": 177,
+      "concept": "sports:wayde-van-niekerk-400-record-4303",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "Wayde van Niekerk set the men's 400 metres world record of 43.03 seconds at which Olympics?",
+      "choices": [
+        "Rio 2016",
+        "London 2012",
+        "Tokyo 2020",
+        "Beijing 2008"
+      ],
+      "answer": "Rio 2016",
+      "aliases": [
+        "rio 2016"
+      ],
+      "explanation": "Van Niekerk ran 43.03 at Rio 2016."
+    },
+    {
+      "id": "TSPORT-0178",
+      "no": 178,
+      "concept": "sports:world-athletics-formerly-iaaf-2019",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "World Athletics, renamed in 2019, was formerly known by which initials?",
+      "choices": [
+        "FIFA",
+        "IAAF",
+        "FIBA",
+        "FINA"
+      ],
+      "answer": "IAAF",
+      "aliases": [
+        "iaaf"
+      ],
+      "explanation": "The IAAF became World Athletics in 2019."
+    },
+    {
+      "id": "TSPORT-0179",
+      "no": 179,
+      "concept": "sports:wind-legal-limit-plus-20",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "For records in sprint races up to 200 metres and horizontal jumps in athletics, what is the maximum legal tailwind?",
+      "choices": [
+        "+1.0 metres per second",
+        "+3.0 metres per second",
+        "+2.0 metres per second",
+        "+5.0 metres per second"
+      ],
+      "answer": "+2.0 metres per second",
+      "aliases": [
+        "+2.0 metres per second"
+      ],
+      "explanation": "Records allow a tailwind up to +2.0 metres per second."
+    },
+    {
+      "id": "TSPORT-0180",
+      "no": 180,
+      "concept": "sports:kipchoge-sub-two-hour-marathon-2019",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "athletics"
+      ],
+      "prompt": "Eliud Kipchoge ran a marathon in under two hours in a special 2019 event in which city?",
+      "choices": [
+        "Berlin",
+        "London",
+        "Nairobi",
+        "Vienna"
+      ],
+      "answer": "Vienna",
+      "aliases": [
+        "vienna"
+      ],
+      "explanation": "Kipchoge ran 1:59:40 in Vienna in 2019."
+    },
+    {
+      "id": "TSPORT-0181",
+      "no": 181,
+      "concept": "sports:olympics-sydney-host-2000",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Which city hosted the 2000 Summer Olympic Games?",
+      "choices": [
+        "Sydney",
+        "Melbourne",
+        "Auckland",
+        "Brisbane"
+      ],
+      "answer": "Sydney",
+      "aliases": [
+        "sydney"
+      ],
+      "explanation": "Sydney hosted the 2000 Summer Olympics."
+    },
+    {
+      "id": "TSPORT-0182",
+      "no": 182,
+      "concept": "sports:olympics-los-angeles-host-2028",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Which city is scheduled to host the 2028 Summer Olympic Games?",
+      "choices": [
+        "New York",
+        "Los Angeles",
+        "Chicago",
+        "San Francisco"
+      ],
+      "answer": "Los Angeles",
+      "aliases": [
+        "los angeles"
+      ],
+      "explanation": "Los Angeles is scheduled to host the 2028 Summer Olympics."
+    },
+    {
+      "id": "TSPORT-0183",
+      "no": 183,
+      "concept": "sports:olympics-barcelona-host-1992",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Which city hosted the 1992 Summer Olympic Games?",
+      "choices": [
+        "Madrid",
+        "Seville",
+        "Barcelona",
+        "Valencia"
+      ],
+      "answer": "Barcelona",
+      "aliases": [
+        "barcelona"
+      ],
+      "explanation": "Barcelona hosted the 1992 Summer Olympics."
+    },
+    {
+      "id": "TSPORT-0184",
+      "no": 184,
+      "concept": "sports:olympics-rio-host-2016",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Which city hosted the 2016 Summer Olympic Games?",
+      "choices": [
+        "Sao Paulo",
+        "Buenos Aires",
+        "Santiago",
+        "Rio de Janeiro"
+      ],
+      "answer": "Rio de Janeiro",
+      "aliases": [
+        "rio de janeiro"
+      ],
+      "explanation": "Rio de Janeiro hosted the 2016 Summer Olympics."
+    },
+    {
+      "id": "TSPORT-0185",
+      "no": 185,
+      "concept": "sports:olympics-vancouver-winter-2010",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Which city hosted the 2010 Winter Olympic Games?",
+      "choices": [
+        "Vancouver",
+        "Toronto",
+        "Calgary",
+        "Montreal"
+      ],
+      "answer": "Vancouver",
+      "aliases": [
+        "vancouver"
+      ],
+      "explanation": "Vancouver hosted the 2010 Winter Olympics."
+    },
+    {
+      "id": "TSPORT-0186",
+      "no": 186,
+      "concept": "sports:olympics-lillehammer-winter-1994",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Which town hosted the 1994 Winter Olympic Games?",
+      "choices": [
+        "Oslo",
+        "Lillehammer",
+        "Bergen",
+        "Trondheim"
+      ],
+      "answer": "Lillehammer",
+      "aliases": [
+        "lillehammer"
+      ],
+      "explanation": "Lillehammer in Norway hosted the 1994 Winter Olympics."
+    },
+    {
+      "id": "TSPORT-0187",
+      "no": 187,
+      "concept": "sports:olympics-flame-lit-olympia",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Where is the Olympic flame traditionally lit before each Games?",
+      "choices": [
+        "Mount Olympus",
+        "Delphi",
+        "Olympia in Greece",
+        "Sparta"
+      ],
+      "answer": "Olympia in Greece",
+      "aliases": [
+        "olympia in greece"
+      ],
+      "explanation": "The flame is lit at Olympia, site of the ancient Games."
+    },
+    {
+      "id": "TSPORT-0188",
+      "no": 188,
+      "concept": "sports:olympics-first-paralympic-year-1960",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "In which year were the first official Paralympic Games held?",
+      "choices": [
+        "1948",
+        "1976",
+        "1984",
+        "1960"
+      ],
+      "answer": "1960",
+      "aliases": [
+        "1960"
+      ],
+      "explanation": "The first official Paralympic Games were held in 1960."
+    },
+    {
+      "id": "TSPORT-0189",
+      "no": 189,
+      "concept": "sports:olympics-women-first-competed-1900",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "In which year did women first compete at the modern Olympic Games?",
+      "choices": [
+        "1900",
+        "1896",
+        "1928",
+        "1948"
+      ],
+      "answer": "1900",
+      "aliases": [
+        "1900"
+      ],
+      "explanation": "Women first competed at the 1900 Games."
+    },
+    {
+      "id": "TSPORT-0190",
+      "no": 190,
+      "concept": "sports:olympics-motto-latin",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "What is the original Latin Olympic motto, before a fourth word was added in 2021?",
+      "choices": [
+        "Veni, Vidi, Vici",
+        "Citius, Altius, Fortius",
+        "Carpe Diem",
+        "Mens Sana in Corpore Sano"
+      ],
+      "answer": "Citius, Altius, Fortius",
+      "aliases": [
+        "citius, altius, fortius"
+      ],
+      "explanation": "It means Faster, Higher, Stronger."
+    },
+    {
+      "id": "TSPORT-0191",
+      "no": 191,
+      "concept": "sports:olympics-ioc-founded-1894",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "In which year was the International Olympic Committee founded?",
+      "choices": [
+        "1896",
+        "1900",
+        "1894",
+        "1924"
+      ],
+      "answer": "1894",
+      "aliases": [
+        "1894"
+      ],
+      "explanation": "The IOC was founded in 1894."
+    },
+    {
+      "id": "TSPORT-0192",
+      "no": 192,
+      "concept": "sports:olympics-brisbane-host-2032",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "Which city has been awarded the 2032 Summer Olympic Games?",
+      "choices": [
+        "Perth",
+        "Adelaide",
+        "Hobart",
+        "Brisbane"
+      ],
+      "answer": "Brisbane",
+      "aliases": [
+        "brisbane"
+      ],
+      "explanation": "Brisbane was awarded the 2032 Summer Olympics."
+    },
+    {
+      "id": "TSPORT-0193",
+      "no": 193,
+      "concept": "sports:swimming-butterfly-both-arms",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "In butterfly stroke, how do the arms move?",
+      "choices": [
+        "Both arms move together",
+        "Arms alternate",
+        "Only one arm moves",
+        "Arms stay underwater"
+      ],
+      "answer": "Both arms move together",
+      "aliases": [
+        "both arms move together"
+      ],
+      "explanation": "Butterfly uses a simultaneous two-arm pull."
+    },
+    {
+      "id": "TSPORT-0194",
+      "no": 194,
+      "concept": "sports:swimming-breaststroke-frog-kick",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "The breaststroke kick is often compared to which animal's kick?",
+      "choices": [
+        "A dolphin",
+        "A frog",
+        "A horse",
+        "A duck"
+      ],
+      "answer": "A frog",
+      "aliases": [
+        "a frog"
+      ],
+      "explanation": "It is commonly called a frog kick."
+    },
+    {
+      "id": "TSPORT-0195",
+      "no": 195,
+      "concept": "sports:swimming-front-crawl-fastest",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "Which stroke is generally the fastest in competitive swimming?",
+      "choices": [
+        "Breaststroke",
+        "Backstroke",
+        "Front crawl",
+        "Butterfly"
+      ],
+      "answer": "Front crawl",
+      "aliases": [
+        "front crawl"
+      ],
+      "explanation": "Front crawl, used in freestyle, is generally fastest."
+    },
+    {
+      "id": "TSPORT-0196",
+      "no": 196,
+      "concept": "sports:swimming-mark-spitz-seven-golds-1972",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "How many gold medals did Mark Spitz win at the 1972 Olympics?",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Spitz won seven gold medals in 1972."
+    },
+    {
+      "id": "TSPORT-0197",
+      "no": 197,
+      "concept": "sports:swimming-ian-thorpe-nickname",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "Australian swimmer Ian Thorpe was nicknamed what?",
+      "choices": [
+        "Thorpedo",
+        "The Shark",
+        "Torpedo Man",
+        "Aussie Ace"
+      ],
+      "answer": "Thorpedo",
+      "aliases": [
+        "thorpedo"
+      ],
+      "explanation": "His nickname was the Thorpedo."
+    },
+    {
+      "id": "TSPORT-0198",
+      "no": 198,
+      "concept": "sports:triathlon-order-swim-bike-run",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "triathlon"
+      ],
+      "prompt": "What is the usual order of disciplines in a triathlon?",
+      "choices": [
+        "Run, swim, cycle",
+        "Swim, cycle, run",
+        "Cycle, run, swim",
+        "Swim, run, cycle"
+      ],
+      "answer": "Swim, cycle, run",
+      "aliases": [
+        "swim, cycle, run"
+      ],
+      "explanation": "Triathletes swim first, then cycle, and finish with the run."
+    },
+    {
+      "id": "TSPORT-0199",
+      "no": 199,
+      "concept": "sports:swimming-dolphin-kick-butterfly",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "The dolphin kick is the leg kick of which stroke?",
+      "choices": [
+        "Breaststroke",
+        "Backstroke",
+        "Butterfly",
+        "Sidestroke"
+      ],
+      "answer": "Butterfly",
+      "aliases": [
+        "butterfly"
+      ],
+      "explanation": "The dolphin kick is the leg kick used in butterfly."
+    },
+    {
+      "id": "TSPORT-0200",
+      "no": 200,
+      "concept": "sports:swimming-olympic-final-lanes-8",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "How many lanes are used in an Olympic swimming final?",
+      "choices": [
+        "6 lanes",
+        "10 lanes",
+        "12 lanes",
+        "8 lanes"
+      ],
+      "answer": "8 lanes",
+      "aliases": [
+        "8 lanes"
+      ],
+      "explanation": "Olympic finals use eight lanes."
+    },
+    {
+      "id": "TSPORT-0201",
+      "no": 201,
+      "concept": "sports:swimming-backstroke-flags-5m",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "How far from each end wall are backstroke flags hung?",
+      "choices": [
+        "5 metres",
+        "3 metres",
+        "7 metres",
+        "10 metres"
+      ],
+      "answer": "5 metres",
+      "aliases": [
+        "5 metres"
+      ],
+      "explanation": "Backstroke flags hang 5 metres from each wall."
+    },
+    {
+      "id": "TSPORT-0202",
+      "no": 202,
+      "concept": "sports:swimming-ledecky-1500-first-champion",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "swimming"
+      ],
+      "prompt": "Who became the first women's Olympic 1500 metres freestyle champion at Tokyo 2020?",
+      "choices": [
+        "Ariarne Titmus",
+        "Katie Ledecky",
+        "Emma McKeon",
+        "Sarah Sjostrom"
+      ],
+      "answer": "Katie Ledecky",
+      "aliases": [
+        "katie ledecky"
+      ],
+      "explanation": "Ledecky won the inaugural women's 1500m freestyle at Tokyo 2020."
+    },
+    {
+      "id": "TSPORT-0203",
+      "no": 203,
+      "concept": "sports:cycling-tour-de-france-first-1903",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "In which year was the Tour de France first held?",
+      "choices": [
+        "1896",
+        "1920",
+        "1903",
+        "1947"
+      ],
+      "answer": "1903",
+      "aliases": [
+        "1903"
+      ],
+      "explanation": "The first Tour de France was held in 1903."
+    },
+    {
+      "id": "TSPORT-0204",
+      "no": 204,
+      "concept": "sports:cycling-giro-pink-jersey",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "As of 2024, what colour jersey does the overall leader wear at the Giro d'Italia?",
+      "choices": [
+        "Red",
+        "Yellow",
+        "Green",
+        "Pink"
+      ],
+      "answer": "Pink",
+      "aliases": [
+        "pink"
+      ],
+      "explanation": "The Giro leader wears the pink jersey."
+    },
+    {
+      "id": "TSPORT-0205",
+      "no": 205,
+      "concept": "sports:cycling-vuelta-red-jersey",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "As of 2024, what colour jersey does the overall leader wear at the Vuelta a Espana?",
+      "choices": [
+        "Red",
+        "Pink",
+        "Blue",
+        "White"
+      ],
+      "answer": "Red",
+      "aliases": [
+        "red"
+      ],
+      "explanation": "The Vuelta leader wears the red jersey."
+    },
+    {
+      "id": "TSPORT-0206",
+      "no": 206,
+      "concept": "sports:cycling-tour-green-jersey-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "As of 2024, at the Tour de France, the green jersey is for which classification?",
+      "choices": [
+        "Mountains",
+        "Points",
+        "Young rider",
+        "Overall time"
+      ],
+      "answer": "Points",
+      "aliases": [
+        "points"
+      ],
+      "explanation": "The green jersey rewards the points classification."
+    },
+    {
+      "id": "TSPORT-0207",
+      "no": 207,
+      "concept": "sports:cycling-tour-polka-dot-mountains",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "As of 2024, at the Tour de France, the polka-dot jersey is for which classification?",
+      "choices": [
+        "Points",
+        "Sprint finish",
+        "Mountains",
+        "Best team"
+      ],
+      "answer": "Mountains",
+      "aliases": [
+        "mountains"
+      ],
+      "explanation": "The polka-dot jersey is for the mountains classification."
+    },
+    {
+      "id": "TSPORT-0208",
+      "no": 208,
+      "concept": "sports:cycling-peloton-main-group",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "In road cycling, what is the main group of riders called?",
+      "choices": [
+        "The pack horse",
+        "The convoy",
+        "The bunch sprint",
+        "The peloton"
+      ],
+      "answer": "The peloton",
+      "aliases": [
+        "the peloton"
+      ],
+      "explanation": "The main group is called the peloton."
+    },
+    {
+      "id": "TSPORT-0209",
+      "no": 209,
+      "concept": "sports:cycling-velodrome-track-venue",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "A velodrome is a venue for which kind of cycling?",
+      "choices": [
+        "Track cycling",
+        "Mountain biking",
+        "BMX freestyle",
+        "Road racing"
+      ],
+      "answer": "Track cycling",
+      "aliases": [
+        "track cycling"
+      ],
+      "explanation": "Velodromes host track cycling."
+    },
+    {
+      "id": "TSPORT-0210",
+      "no": 210,
+      "concept": "sports:cycling-keirin-origin-japan",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "Keirin track cycling originated in which country?",
+      "choices": [
+        "France",
+        "Japan",
+        "Italy",
+        "Netherlands"
+      ],
+      "answer": "Japan",
+      "aliases": [
+        "japan"
+      ],
+      "explanation": "Keirin originated in Japan."
+    },
+    {
+      "id": "TSPORT-0211",
+      "no": 211,
+      "concept": "sports:cycling-bmx-meaning",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "What does BMX stand for?",
+      "choices": [
+        "Bike motor cross-country",
+        "Bicycle mountain extreme",
+        "Bicycle motocross",
+        "British motocross"
+      ],
+      "answer": "Bicycle motocross",
+      "aliases": [
+        "bicycle motocross"
+      ],
+      "explanation": "BMX stands for bicycle motocross."
+    },
+    {
+      "id": "TSPORT-0212",
+      "no": 212,
+      "concept": "sports:cycling-paris-roubaix-cobbles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cycling"
+      ],
+      "prompt": "Paris-Roubaix is famous for racing over which surface?",
+      "choices": [
+        "Sand dunes",
+        "Ice",
+        "Gravel beaches",
+        "Cobblestones"
+      ],
+      "answer": "Cobblestones",
+      "aliases": [
+        "cobblestones"
+      ],
+      "explanation": "Its rough cobblestone sectors define Paris-Roubaix."
+    },
+    {
+      "id": "TSPORT-0213",
+      "no": 213,
+      "concept": "sports:motorsport-hamilton-seven-titles-2020",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "How many Formula 1 world titles had Lewis Hamilton won by the end of 2020?",
+      "choices": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Hamilton reached seven titles in 2020."
+    },
+    {
+      "id": "TSPORT-0214",
+      "no": 214,
+      "concept": "sports:motorsport-senna-three-titles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "How many Formula 1 world titles did Ayrton Senna win?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "3",
+      "aliases": [
+        "3"
+      ],
+      "explanation": "Senna won titles in 1988, 1990 and 1991."
+    },
+    {
+      "id": "TSPORT-0215",
+      "no": 215,
+      "concept": "sports:motorsport-monaco-street-circuit",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "The Monaco Grand Prix is raced on what kind of circuit?",
+      "choices": [
+        "A permanent oval",
+        "A dirt track",
+        "A street circuit",
+        "An airport runway"
+      ],
+      "answer": "A street circuit",
+      "aliases": [
+        "a street circuit"
+      ],
+      "explanation": "Monaco uses narrow public streets."
+    },
+    {
+      "id": "TSPORT-0216",
+      "no": 216,
+      "concept": "sports:motorsport-le-mans-24-hours",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "motorsport"
+      ],
+      "prompt": "How long does the Le Mans endurance race last?",
+      "choices": [
+        "12 hours",
+        "6 hours",
+        "48 hours",
+        "24 hours"
+      ],
+      "answer": "24 hours",
+      "aliases": [
+        "24 hours"
+      ],
+      "explanation": "Le Mans is a 24-hour race."
+    },
+    {
+      "id": "TSPORT-0217",
+      "no": 217,
+      "concept": "sports:motorsport-pole-position-qualifying",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "In motorsport, pole position is usually earned by what?",
+      "choices": [
+        "Fastest qualifying lap",
+        "Winning the previous race",
+        "Drawing lots",
+        "Most overtakes"
+      ],
+      "answer": "Fastest qualifying lap",
+      "aliases": [
+        "fastest qualifying lap"
+      ],
+      "explanation": "Pole usually goes to the fastest qualifier, before any grid penalties."
+    },
+    {
+      "id": "TSPORT-0218",
+      "no": 218,
+      "concept": "sports:motorsport-constructors-championship-teams",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "Formula 1's Constructors' Championship is contested by whom?",
+      "choices": [
+        "Drivers only",
+        "Teams",
+        "Tyre suppliers",
+        "Circuit owners"
+      ],
+      "answer": "Teams",
+      "aliases": [
+        "teams"
+      ],
+      "explanation": "It is the teams' championship."
+    },
+    {
+      "id": "TSPORT-0219",
+      "no": 219,
+      "concept": "sports:motorsport-verstappen-first-title-2021",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "In which year did Max Verstappen win his first Formula 1 world title?",
+      "choices": [
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "answer": "2021",
+      "aliases": [
+        "2021"
+      ],
+      "explanation": "Verstappen won his first title in 2021."
+    },
+    {
+      "id": "TSPORT-0220",
+      "no": 220,
+      "concept": "sports:motorsport-vettel-four-straight-titles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "Sebastian Vettel won four straight Formula 1 titles in which period?",
+      "choices": [
+        "2007 to 2010",
+        "2014 to 2017",
+        "2011 to 2014",
+        "2010 to 2013"
+      ],
+      "answer": "2010 to 2013",
+      "aliases": [
+        "2010 to 2013"
+      ],
+      "explanation": "Vettel won from 2010 through 2013."
+    },
+    {
+      "id": "TSPORT-0221",
+      "no": 221,
+      "concept": "sports:motorsport-fangio-five-titles",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "How many Formula 1 world titles did Juan Manuel Fangio win in the 1950s?",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": "5",
+      "aliases": [
+        "5"
+      ],
+      "explanation": "Fangio won five titles in the 1950s."
+    },
+    {
+      "id": "TSPORT-0222",
+      "no": 222,
+      "concept": "sports:motorsport-indy500-laps-200",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "motorsport"
+      ],
+      "prompt": "How many laps make up the Indianapolis 500?",
+      "choices": [
+        "100 laps",
+        "200 laps",
+        "150 laps",
+        "500 laps"
+      ],
+      "answer": "200 laps",
+      "aliases": [
+        "200 laps"
+      ],
+      "explanation": "The 500 miles are covered in 200 laps."
+    },
+    {
+      "id": "TSPORT-0223",
+      "no": 223,
+      "concept": "sports:motorsport-rally-codriver-pace-notes",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "motorsport"
+      ],
+      "prompt": "In rallying, what does the co-driver read aloud to the driver?",
+      "choices": [
+        "Lap times",
+        "Weather radar",
+        "Pace notes",
+        "Pit boards"
+      ],
+      "answer": "Pace notes",
+      "aliases": [
+        "pace notes"
+      ],
+      "explanation": "Co-drivers read pace notes describing the road."
+    },
+    {
+      "id": "TSPORT-0224",
+      "no": 224,
+      "concept": "sports:motorsport-f1-win-points-25",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "formula-1"
+      ],
+      "prompt": "From 2010 through 2024, how many points did a Formula 1 Grand Prix winner score for the win itself?",
+      "choices": [
+        "10 points",
+        "20 points",
+        "30 points",
+        "25 points"
+      ],
+      "answer": "25 points",
+      "aliases": [
+        "25 points"
+      ],
+      "explanation": "In that period a Grand Prix win scored 25 points."
+    },
+    {
+      "id": "TSPORT-0225",
+      "no": 225,
+      "concept": "sports:boxing-ali-foreman-rumble-jungle-1974",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "boxing"
+      ],
+      "prompt": "Muhammad Ali beat George Foreman in the 1974 Rumble in the Jungle in which country?",
+      "choices": [
+        "Zaire, now DR Congo",
+        "Nigeria",
+        "Ghana",
+        "Kenya"
+      ],
+      "answer": "Zaire, now DR Congo",
+      "aliases": [
+        "zaire, now dr congo"
+      ],
+      "explanation": "The fight was held in Kinshasa, Zaire."
+    },
+    {
+      "id": "TSPORT-0226",
+      "no": 226,
+      "concept": "sports:boxing-tyson-youngest-heavyweight-1986",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "boxing"
+      ],
+      "prompt": "Mike Tyson became the youngest heavyweight champion in 1986 at what age?",
+      "choices": [
+        "18 years old",
+        "20 years old",
+        "22 years old",
+        "24 years old"
+      ],
+      "answer": "20 years old",
+      "aliases": [
+        "20 years old"
+      ],
+      "explanation": "Tyson won the title at age 20."
+    },
+    {
+      "id": "TSPORT-0227",
+      "no": 227,
+      "concept": "sports:boxing-mayweather-50-0-2017",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "boxing"
+      ],
+      "prompt": "Floyd Mayweather retired in 2017 with which professional record?",
+      "choices": [
+        "49 wins, 1 loss",
+        "50 wins, 1 loss",
+        "50 wins, 0 losses",
+        "48 wins, 0 losses"
+      ],
+      "answer": "50 wins, 0 losses",
+      "aliases": [
+        "50 wins, 0 losses"
+      ],
+      "explanation": "Mayweather retired undefeated at 50-0."
+    },
+    {
+      "id": "TSPORT-0228",
+      "no": 228,
+      "concept": "sports:boxing-pacquiao-eight-divisions",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "boxing"
+      ],
+      "prompt": "As of 2024, Manny Pacquiao had won world titles in how many weight divisions?",
+      "choices": [
+        "5 divisions",
+        "6 divisions",
+        "10 divisions",
+        "8 divisions"
+      ],
+      "answer": "8 divisions",
+      "aliases": [
+        "8 divisions"
+      ],
+      "explanation": "Pacquiao is an eight-division world champion."
+    },
+    {
+      "id": "TSPORT-0229",
+      "no": 229,
+      "concept": "sports:mma-ufc-founded-1993",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mma"
+      ],
+      "prompt": "In which year was the UFC founded?",
+      "choices": [
+        "1993",
+        "1989",
+        "1997",
+        "2001"
+      ],
+      "answer": "1993",
+      "aliases": [
+        "1993"
+      ],
+      "explanation": "The UFC was founded in 1993."
+    },
+    {
+      "id": "TSPORT-0230",
+      "no": 230,
+      "concept": "sports:mma-octagon-eight-sides",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mma"
+      ],
+      "prompt": "How many sides does the UFC Octagon have?",
+      "choices": [
+        "6 sides",
+        "8 sides",
+        "10 sides",
+        "12 sides"
+      ],
+      "answer": "8 sides",
+      "aliases": [
+        "8 sides"
+      ],
+      "explanation": "An octagon has eight sides."
+    },
+    {
+      "id": "TSPORT-0231",
+      "no": 231,
+      "concept": "sports:mma-tap-out-submission",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mma"
+      ],
+      "prompt": "In MMA, tapping out signals what?",
+      "choices": [
+        "A request for water",
+        "The end of a round",
+        "Submission and giving up",
+        "A foul by the opponent"
+      ],
+      "answer": "Submission and giving up",
+      "aliases": [
+        "submission and giving up"
+      ],
+      "explanation": "Tapping signals submission."
+    },
+    {
+      "id": "TSPORT-0232",
+      "no": 232,
+      "concept": "sports:boxing-ten-point-must-system",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "boxing"
+      ],
+      "prompt": "Boxing judges usually score rounds using which system?",
+      "choices": [
+        "5-point system",
+        "100-point system",
+        "Winner-takes-all",
+        "10-point must system"
+      ],
+      "answer": "10-point must system",
+      "aliases": [
+        "10-point must system"
+      ],
+      "explanation": "The round winner usually receives 10 points."
+    },
+    {
+      "id": "TSPORT-0233",
+      "no": 233,
+      "concept": "sports:mma-mcgregor-two-division-2016",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "mma"
+      ],
+      "prompt": "Who became the UFC's first simultaneous two-division champion in 2016?",
+      "choices": [
+        "Conor McGregor",
+        "Jon Jones",
+        "Anderson Silva",
+        "Georges St-Pierre"
+      ],
+      "answer": "Conor McGregor",
+      "aliases": [
+        "conor mcgregor"
+      ],
+      "explanation": "McGregor held featherweight and lightweight titles in 2016."
+    },
+    {
+      "id": "TSPORT-0234",
+      "no": 234,
+      "concept": "sports:boxing-jab-lead-hand",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "boxing"
+      ],
+      "prompt": "A jab in boxing is thrown with which hand?",
+      "choices": [
+        "The rear hand",
+        "The lead hand",
+        "Both hands",
+        "Whichever hand is free"
+      ],
+      "answer": "The lead hand",
+      "aliases": [
+        "the lead hand"
+      ],
+      "explanation": "The jab is a straight lead-hand punch."
+    },
+    {
+      "id": "TSPORT-0235",
+      "no": 235,
+      "concept": "sports:golf-masters-augusta-national",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "The Masters Tournament is played at which course?",
+      "choices": [
+        "St Andrews",
+        "Pebble Beach",
+        "Augusta National",
+        "Royal Birkdale"
+      ],
+      "answer": "Augusta National",
+      "aliases": [
+        "augusta national"
+      ],
+      "explanation": "The Masters is held at Augusta National."
+    },
+    {
+      "id": "TSPORT-0236",
+      "no": 236,
+      "concept": "sports:golf-birdie-one-under-par",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "In golf, a birdie is a score of what on a hole?",
+      "choices": [
+        "One over par",
+        "Two under par",
+        "Exactly par",
+        "One under par"
+      ],
+      "answer": "One under par",
+      "aliases": [
+        "one under par"
+      ],
+      "explanation": "A birdie is one stroke under par."
+    },
+    {
+      "id": "TSPORT-0237",
+      "no": 237,
+      "concept": "sports:golf-eagle-two-under-par",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "In golf, an eagle is a score of what on a hole?",
+      "choices": [
+        "Two under par",
+        "One under par",
+        "Two over par",
+        "Three under par"
+      ],
+      "answer": "Two under par",
+      "aliases": [
+        "two under par"
+      ],
+      "explanation": "An eagle is two strokes under par."
+    },
+    {
+      "id": "TSPORT-0238",
+      "no": 238,
+      "concept": "sports:golf-bogey-one-over-par",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "In golf, a bogey is a score of what on a hole?",
+      "choices": [
+        "One under par",
+        "One over par",
+        "Two over par",
+        "Exactly par"
+      ],
+      "answer": "One over par",
+      "aliases": [
+        "one over par"
+      ],
+      "explanation": "A bogey is one stroke over par."
+    },
+    {
+      "id": "TSPORT-0239",
+      "no": 239,
+      "concept": "sports:golf-tiger-woods-15-majors-2019",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "How many major titles had Tiger Woods won after his 2019 Masters victory?",
+      "choices": [
+        "12",
+        "14",
+        "15",
+        "18"
+      ],
+      "answer": "15",
+      "aliases": [
+        "15"
+      ],
+      "explanation": "The 2019 Masters was Woods' 15th major."
+    },
+    {
+      "id": "TSPORT-0240",
+      "no": 240,
+      "concept": "sports:golf-nicklaus-18-majors",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "Jack Nicklaus won how many major golf titles in his career?",
+      "choices": [
+        "15",
+        "16",
+        "20",
+        "18"
+      ],
+      "answer": "18",
+      "aliases": [
+        "18"
+      ],
+      "explanation": "Nicklaus won 18 majors."
+    },
+    {
+      "id": "TSPORT-0241",
+      "no": 241,
+      "concept": "sports:golf-ryder-cup-europe-usa",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "The Ryder Cup is contested between which two sides?",
+      "choices": [
+        "Europe and the United States",
+        "England and Scotland",
+        "Asia and Europe",
+        "Australia and the United States"
+      ],
+      "answer": "Europe and the United States",
+      "aliases": [
+        "europe and the united states"
+      ],
+      "explanation": "The Ryder Cup pits Europe against the USA."
+    },
+    {
+      "id": "TSPORT-0242",
+      "no": 242,
+      "concept": "sports:golf-fore-warning-shout",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "What do golfers shout to warn others of a stray ball?",
+      "choices": [
+        "Heads up, ball!",
+        "Fore!",
+        "Watch out below!",
+        "Incoming!"
+      ],
+      "answer": "Fore!",
+      "aliases": [
+        "fore!"
+      ],
+      "explanation": "Golfers shout Fore as a warning."
+    },
+    {
+      "id": "TSPORT-0243",
+      "no": 243,
+      "concept": "sports:golf-open-championship-oldest-major-1860",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "Which is the oldest of golf's major championships, first played in 1860?",
+      "choices": [
+        "The Masters",
+        "The US Open",
+        "The Open Championship",
+        "The PGA Championship"
+      ],
+      "answer": "The Open Championship",
+      "aliases": [
+        "the open championship"
+      ],
+      "explanation": "The Open began in 1860."
+    },
+    {
+      "id": "TSPORT-0244",
+      "no": 244,
+      "concept": "sports:golf-green-jacket-masters",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "golf"
+      ],
+      "prompt": "The winner of the Masters receives which item of clothing?",
+      "choices": [
+        "A red blazer",
+        "A tartan cap",
+        "A gold belt",
+        "A green jacket"
+      ],
+      "answer": "A green jacket",
+      "aliases": [
+        "a green jacket"
+      ],
+      "explanation": "Masters champions receive a green jacket."
+    },
+    {
+      "id": "TSPORT-0245",
+      "no": 245,
+      "concept": "sports:baseball-home-run-four-bases",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "A home run lets the batter circle how many bases to score?",
+      "choices": [
+        "4 bases",
+        "3 bases",
+        "2 bases",
+        "1 base"
+      ],
+      "answer": "4 bases",
+      "aliases": [
+        "4 bases"
+      ],
+      "explanation": "The batter touches all four bases including home."
+    },
+    {
+      "id": "TSPORT-0246",
+      "no": 246,
+      "concept": "sports:baseball-strikeout-three-strikes",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "How many strikes make a strikeout in baseball?",
+      "choices": [
+        "2 strikes",
+        "3 strikes",
+        "4 strikes",
+        "5 strikes"
+      ],
+      "answer": "3 strikes",
+      "aliases": [
+        "3 strikes"
+      ],
+      "explanation": "Three strikes retire the batter."
+    },
+    {
+      "id": "TSPORT-0247",
+      "no": 247,
+      "concept": "sports:baseball-walk-four-balls",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "How many balls give a batter a walk to first base?",
+      "choices": [
+        "3 balls",
+        "5 balls",
+        "4 balls",
+        "6 balls"
+      ],
+      "answer": "4 balls",
+      "aliases": [
+        "4 balls"
+      ],
+      "explanation": "Four balls earn a base on balls."
+    },
+    {
+      "id": "TSPORT-0248",
+      "no": 248,
+      "concept": "sports:baseball-bases-90-feet",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "How far apart are the bases on a baseball diamond?",
+      "choices": [
+        "60 feet",
+        "75 feet",
+        "100 feet",
+        "90 feet"
+      ],
+      "answer": "90 feet",
+      "aliases": [
+        "90 feet"
+      ],
+      "explanation": "Bases are 90 feet apart."
+    },
+    {
+      "id": "TSPORT-0249",
+      "no": 249,
+      "concept": "sports:baseball-world-series-mlb-champion",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "The World Series decides the champion of which league?",
+      "choices": [
+        "Major League Baseball",
+        "Minor League Baseball",
+        "College baseball",
+        "Little League"
+      ],
+      "answer": "Major League Baseball",
+      "aliases": [
+        "major league baseball"
+      ],
+      "explanation": "It crowns the MLB champion."
+    },
+    {
+      "id": "TSPORT-0250",
+      "no": 250,
+      "concept": "sports:baseball-babe-ruth-714-home-runs",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "How many career home runs did Babe Ruth hit?",
+      "choices": [
+        "660",
+        "714",
+        "755",
+        "762"
+      ],
+      "answer": "714",
+      "aliases": [
+        "714"
+      ],
+      "explanation": "Ruth hit 714 career home runs."
+    },
+    {
+      "id": "TSPORT-0251",
+      "no": 251,
+      "concept": "sports:baseball-jackie-robinson-1947",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "Who broke Major League Baseball's colour barrier in 1947?",
+      "choices": [
+        "Satchel Paige",
+        "Hank Aaron",
+        "Jackie Robinson",
+        "Willie Mays"
+      ],
+      "answer": "Jackie Robinson",
+      "aliases": [
+        "jackie robinson"
+      ],
+      "explanation": "Robinson debuted for Brooklyn in 1947."
+    },
+    {
+      "id": "TSPORT-0252",
+      "no": 252,
+      "concept": "sports:baseball-perfect-game-no-batter-reaches",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "In a perfect game, what must the pitcher prevent?",
+      "choices": [
+        "Any home run",
+        "Any strikeout",
+        "Any foul ball",
+        "Any opposing batter reaching base"
+      ],
+      "answer": "Any opposing batter reaching base",
+      "aliases": [
+        "any opposing batter reaching base"
+      ],
+      "explanation": "No batter may reach base in a perfect game."
+    },
+    {
+      "id": "TSPORT-0253",
+      "no": 253,
+      "concept": "sports:baseball-grand-slam-four-runs",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "A grand slam home run scores how many runs?",
+      "choices": [
+        "4 runs",
+        "2 runs",
+        "3 runs",
+        "5 runs"
+      ],
+      "answer": "4 runs",
+      "aliases": [
+        "4 runs"
+      ],
+      "explanation": "With bases loaded, four runs score."
+    },
+    {
+      "id": "TSPORT-0254",
+      "no": 254,
+      "concept": "sports:baseball-yankees-27-world-series-2024",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "baseball"
+      ],
+      "prompt": "How many World Series titles had the New York Yankees won through 2024?",
+      "choices": [
+        "24",
+        "27",
+        "28",
+        "30"
+      ],
+      "answer": "27",
+      "aliases": [
+        "27"
+      ],
+      "explanation": "The Yankees had 27 titles through 2024."
+    },
+    {
+      "id": "TSPORT-0255",
+      "no": 255,
+      "concept": "sports:lacrosse-crosse-stick",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "lacrosse"
+      ],
+      "prompt": "In which sport do players carry the ball in a netted stick called a crosse?",
+      "choices": [
+        "Lacrosse",
+        "Field hockey",
+        "Hurling",
+        "Shinty"
+      ],
+      "answer": "Lacrosse",
+      "aliases": [
+        "lacrosse"
+      ],
+      "explanation": "Lacrosse players use a crosse to catch, carry, and throw the ball."
+    },
+    {
+      "id": "TSPORT-0256",
+      "no": 256,
+      "concept": "sports:karate-origin-okinawa",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "karate"
+      ],
+      "prompt": "Karate developed on which Japanese island?",
+      "choices": [
+        "Hokkaido",
+        "Okinawa",
+        "Shikoku",
+        "Kyushu"
+      ],
+      "answer": "Okinawa",
+      "aliases": [
+        "okinawa"
+      ],
+      "explanation": "Karate developed in the Ryukyu Kingdom, centred on Okinawa."
+    },
+    {
+      "id": "TSPORT-0257",
+      "no": 257,
+      "concept": "sports:american-football-super-bowl-nfl",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "The Super Bowl decides the champion of which league?",
+      "choices": [
+        "The NFL",
+        "The NBA",
+        "The NHL",
+        "The MLS"
+      ],
+      "answer": "The NFL",
+      "aliases": [
+        "the nfl"
+      ],
+      "explanation": "The Super Bowl is the NFL championship game."
+    },
+    {
+      "id": "TSPORT-0258",
+      "no": 258,
+      "concept": "sports:american-football-four-downs-ten-yards",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "An offence usually has four downs to gain how many yards for a first down?",
+      "choices": [
+        "5 yards",
+        "10 yards",
+        "15 yards",
+        "20 yards"
+      ],
+      "answer": "10 yards",
+      "aliases": [
+        "10 yards"
+      ],
+      "explanation": "Ten yards earns a new set of downs."
+    },
+    {
+      "id": "TSPORT-0259",
+      "no": 259,
+      "concept": "sports:american-football-end-zone-10-yards",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "How deep is each end zone in the NFL?",
+      "choices": [
+        "5 yards",
+        "15 yards",
+        "10 yards",
+        "20 yards"
+      ],
+      "answer": "10 yards",
+      "aliases": [
+        "10 yards"
+      ],
+      "explanation": "Each NFL end zone is 10 yards deep."
+    },
+    {
+      "id": "TSPORT-0260",
+      "no": 260,
+      "concept": "sports:american-football-brady-seven-super-bowls",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "How many Super Bowls did Tom Brady win in his career?",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Brady won seven Super Bowls."
+    },
+    {
+      "id": "TSPORT-0261",
+      "no": 261,
+      "concept": "sports:american-football-quarterback-throws",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "Which player usually throws forward passes in American football?",
+      "choices": [
+        "The quarterback",
+        "The kicker",
+        "The centre",
+        "The punter"
+      ],
+      "answer": "The quarterback",
+      "aliases": [
+        "the quarterback"
+      ],
+      "explanation": "The quarterback leads the passing offence."
+    },
+    {
+      "id": "TSPORT-0262",
+      "no": 262,
+      "concept": "sports:american-football-nfl-founded-1920",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "In which year was the NFL founded, originally as the APFA?",
+      "choices": [
+        "1905",
+        "1920",
+        "1933",
+        "1960"
+      ],
+      "answer": "1920",
+      "aliases": [
+        "1920"
+      ],
+      "explanation": "The league was founded in 1920."
+    },
+    {
+      "id": "TSPORT-0263",
+      "no": 263,
+      "concept": "sports:american-football-heisman-college",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "american-football"
+      ],
+      "prompt": "The Heisman Trophy is awarded to the outstanding player in which level of American football?",
+      "choices": [
+        "High school football",
+        "Professional football",
+        "College football",
+        "Arena football"
+      ],
+      "answer": "College football",
+      "aliases": [
+        "college football"
+      ],
+      "explanation": "The Heisman honours the top college player."
+    },
+    {
+      "id": "TSPORT-0264",
+      "no": 264,
+      "concept": "sports:rugby-try-five-points-union",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "How many points is a try worth in rugby union?",
+      "choices": [
+        "4 points",
+        "3 points",
+        "7 points",
+        "5 points"
+      ],
+      "answer": "5 points",
+      "aliases": [
+        "5 points"
+      ],
+      "explanation": "A try scores five points in union."
+    },
+    {
+      "id": "TSPORT-0265",
+      "no": 265,
+      "concept": "sports:rugby-conversion-two-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "How many points is a conversion kick worth in rugby union?",
+      "choices": [
+        "2 points",
+        "1 point",
+        "3 points",
+        "5 points"
+      ],
+      "answer": "2 points",
+      "aliases": [
+        "2 points"
+      ],
+      "explanation": "A conversion adds two points."
+    },
+    {
+      "id": "TSPORT-0266",
+      "no": 266,
+      "concept": "sports:pickleball-solid-paddle",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pickleball"
+      ],
+      "prompt": "What do pickleball players use to hit the ball?",
+      "choices": [
+        "A strung racket",
+        "A solid paddle",
+        "A wooden bat",
+        "A gloved hand"
+      ],
+      "answer": "A solid paddle",
+      "aliases": [
+        "a solid paddle"
+      ],
+      "explanation": "Pickleball is played with a solid paddle and a perforated plastic ball."
+    },
+    {
+      "id": "TSPORT-0267",
+      "no": 267,
+      "concept": "sports:rugby-all-blacks-new-zealand",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "The All Blacks are the national rugby union team of which country?",
+      "choices": [
+        "Australia",
+        "South Africa",
+        "New Zealand",
+        "Wales"
+      ],
+      "answer": "New Zealand",
+      "aliases": [
+        "new zealand"
+      ],
+      "explanation": "The All Blacks represent New Zealand."
+    },
+    {
+      "id": "TSPORT-0268",
+      "no": 268,
+      "concept": "sports:rugby-haka-before-matches",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "What is the Maori challenge performed by the All Blacks before matches called?",
+      "choices": [
+        "The siva tau",
+        "The cibi",
+        "The war dance of Samoa",
+        "The haka"
+      ],
+      "answer": "The haka",
+      "aliases": [
+        "the haka"
+      ],
+      "explanation": "It is called the haka."
+    },
+    {
+      "id": "TSPORT-0269",
+      "no": 269,
+      "concept": "sports:rugby-world-cup-first-1987",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "In which year was the first Rugby World Cup held?",
+      "choices": [
+        "1987",
+        "1975",
+        "1991",
+        "1995"
+      ],
+      "answer": "1987",
+      "aliases": [
+        "1987"
+      ],
+      "explanation": "The first Rugby World Cup was in 1987."
+    },
+    {
+      "id": "TSPORT-0270",
+      "no": 270,
+      "concept": "sports:rugby-springboks-won-2023",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "Which team won the 2023 Rugby World Cup?",
+      "choices": [
+        "New Zealand",
+        "South Africa",
+        "France",
+        "England"
+      ],
+      "answer": "South Africa",
+      "aliases": [
+        "south africa"
+      ],
+      "explanation": "South Africa beat New Zealand in the 2023 final."
+    },
+    {
+      "id": "TSPORT-0271",
+      "no": 271,
+      "concept": "sports:rugby-italy-joined-six-nations-2000",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "rugby"
+      ],
+      "prompt": "Which country joined the Five Nations in 2000 to make it the Six Nations?",
+      "choices": [
+        "Spain",
+        "Georgia",
+        "Italy",
+        "Portugal"
+      ],
+      "answer": "Italy",
+      "aliases": [
+        "italy"
+      ],
+      "explanation": "Italy joined in 2000."
+    },
+    {
+      "id": "TSPORT-0272",
+      "no": 272,
+      "concept": "sports:cricket-wicket-three-stumps",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "How many stumps make up a cricket wicket?",
+      "choices": [
+        "2 stumps",
+        "4 stumps",
+        "5 stumps",
+        "3 stumps"
+      ],
+      "answer": "3 stumps",
+      "aliases": [
+        "3 stumps"
+      ],
+      "explanation": "A wicket has three stumps."
+    },
+    {
+      "id": "TSPORT-0273",
+      "no": 273,
+      "concept": "sports:cricket-over-six-balls",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "How many legal balls are bowled in one cricket over?",
+      "choices": [
+        "6 balls",
+        "4 balls",
+        "8 balls",
+        "10 balls"
+      ],
+      "answer": "6 balls",
+      "aliases": [
+        "6 balls"
+      ],
+      "explanation": "An over contains six legal balls."
+    },
+    {
+      "id": "TSPORT-0274",
+      "no": 274,
+      "concept": "sports:cricket-century-100-runs",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "In cricket, a century is a score of at least how many runs by one batter?",
+      "choices": [
+        "50 runs",
+        "100 runs",
+        "75 runs",
+        "150 runs"
+      ],
+      "answer": "100 runs",
+      "aliases": [
+        "100 runs"
+      ],
+      "explanation": "A century is 100 runs or more by one batter."
+    },
+    {
+      "id": "TSPORT-0275",
+      "no": 275,
+      "concept": "sports:cricket-duck-out-zero",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "In cricket, being out for a duck means scoring how many runs?",
+      "choices": [
+        "1 run",
+        "10 runs",
+        "0 runs",
+        "50 runs"
+      ],
+      "answer": "0 runs",
+      "aliases": [
+        "0 runs"
+      ],
+      "explanation": "A duck is a score of zero."
+    },
+    {
+      "id": "TSPORT-0276",
+      "no": 276,
+      "concept": "sports:cricket-test-match-five-days",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "A Test cricket match is scheduled for up to how many days?",
+      "choices": [
+        "3 days",
+        "4 days",
+        "7 days",
+        "5 days"
+      ],
+      "answer": "5 days",
+      "aliases": [
+        "5 days"
+      ],
+      "explanation": "Tests are scheduled over five days."
+    },
+    {
+      "id": "TSPORT-0277",
+      "no": 277,
+      "concept": "sports:cricket-ashes-england-australia",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "The Ashes is a Test cricket series between which two countries?",
+      "choices": [
+        "England and Australia",
+        "India and Pakistan",
+        "England and India",
+        "Australia and New Zealand"
+      ],
+      "answer": "England and Australia",
+      "aliases": [
+        "england and australia"
+      ],
+      "explanation": "The Ashes is England against Australia."
+    },
+    {
+      "id": "TSPORT-0278",
+      "no": 278,
+      "concept": "sports:cricket-tendulkar-100-centuries",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "Sachin Tendulkar scored how many international centuries in his career?",
+      "choices": [
+        "85",
+        "100",
+        "90",
+        "110"
+      ],
+      "answer": "100",
+      "aliases": [
+        "100"
+      ],
+      "explanation": "Tendulkar reached 100 international centuries."
+    },
+    {
+      "id": "TSPORT-0279",
+      "no": 279,
+      "concept": "sports:cricket-t20-20-overs",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "How many overs does each side normally bat in a T20 cricket match?",
+      "choices": [
+        "10 overs",
+        "30 overs",
+        "20 overs",
+        "50 overs"
+      ],
+      "answer": "20 overs",
+      "aliases": [
+        "20 overs"
+      ],
+      "explanation": "T20 means 20 overs per side."
+    },
+    {
+      "id": "TSPORT-0280",
+      "no": 280,
+      "concept": "sports:cricket-first-world-cup-1975-west-indies",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cricket"
+      ],
+      "prompt": "Which team won the first Cricket World Cup in 1975?",
+      "choices": [
+        "Australia",
+        "England",
+        "India",
+        "West Indies"
+      ],
+      "answer": "West Indies",
+      "aliases": [
+        "west indies"
+      ],
+      "explanation": "West Indies won the inaugural 1975 World Cup."
+    },
+    {
+      "id": "TSPORT-0281",
+      "no": 281,
+      "concept": "sports:pencak-silat-unesco-2019",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesia",
+        "traditional",
+        "pencak-silat"
+      ],
+      "prompt": "In which year was Indonesian pencak silat inscribed on UNESCO's Representative List of Intangible Cultural Heritage?",
+      "choices": [
+        "2009",
+        "2014",
+        "2019",
+        "2024"
+      ],
+      "answer": "2019",
+      "aliases": [
+        "2019"
+      ],
+      "explanation": "Pencak silat was inscribed by UNESCO in 2019."
+    },
+    {
+      "id": "TSPORT-0282",
+      "no": 282,
+      "concept": "sports:pacu-jalur-riau",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesia",
+        "traditional",
+        "rowing"
+      ],
+      "prompt": "Pacu jalur, a traditional long-boat race, comes from which region?",
+      "choices": [
+        "Kuantan Singingi, Riau",
+        "Banjarmasin, South Kalimantan",
+        "Makassar, South Sulawesi",
+        "Palembang, South Sumatra"
+      ],
+      "answer": "Kuantan Singingi, Riau",
+      "aliases": [
+        "kuantan singingi, riau"
+      ],
+      "explanation": "Pacu jalur is held on the Kuantan River in Kuantan Singingi, Riau."
+    },
+    {
+      "id": "TSPORT-0283",
+      "no": 283,
+      "concept": "sports:karapan-sapi-madura",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesia",
+        "traditional"
+      ],
+      "prompt": "Karapan sapi from Madura is a racing tradition using which animal?",
+      "choices": [
+        "Horses",
+        "Goats",
+        "Buffalo",
+        "Bulls"
+      ],
+      "answer": "Bulls",
+      "aliases": [
+        "bulls"
+      ],
+      "explanation": "A pair of bulls pulls a wooden sled controlled by a jockey."
+    },
+    {
+      "id": "TSPORT-0284",
+      "no": 284,
+      "concept": "sports:lompat-batu-nias",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesia",
+        "traditional"
+      ],
+      "prompt": "The stone-jumping tradition, in which young men leap over a tall stone structure, comes from which island?",
+      "choices": [
+        "Bali",
+        "Lombok",
+        "Nias",
+        "Flores"
+      ],
+      "answer": "Nias",
+      "aliases": [
+        "nias"
+      ],
+      "explanation": "Stone jumping is a tradition of the Nias people in North Sumatra."
+    },
+    {
+      "id": "TSPORT-0285",
+      "no": 285,
+      "concept": "sports:pasola-sumba",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "indonesia",
+        "traditional"
+      ],
+      "prompt": "In the pasola tradition of Sumba, horsemen throw what at each other?",
+      "choices": [
+        "Rattan balls",
+        "Wooden spears",
+        "Bamboo arrows",
+        "River stones"
+      ],
+      "answer": "Wooden spears",
+      "aliases": [
+        "wooden spears"
+      ],
+      "explanation": "Pasola is a ritual war game played with blunt wooden spears on horseback."
+    },
+    {
+      "id": "TSPORT-0286",
+      "no": 286,
+      "concept": "sports:veddriq-leonardo-paris-2024-speed-climbing",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesia",
+        "climbing"
+      ],
+      "prompt": "Veddriq Leonardo won gold at the Paris 2024 Olympics in which climbing event?",
+      "choices": [
+        "Boulder",
+        "Lead",
+        "Men's speed",
+        "Boulder and lead combined"
+      ],
+      "answer": "Men's speed",
+      "aliases": [
+        "men's speed"
+      ],
+      "explanation": "Veddriq Leonardo won the men's speed event at Paris 2024."
+    },
+    {
+      "id": "TSPORT-0287",
+      "no": 287,
+      "concept": "sports:rizki-juniansyah-paris-2024-73kg",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesia",
+        "weightlifting"
+      ],
+      "prompt": "Rizki Juniansyah won weightlifting gold at the Paris 2024 Olympics in which class?",
+      "choices": [
+        "61 kg",
+        "67 kg",
+        "73 kg",
+        "89 kg"
+      ],
+      "answer": "73 kg",
+      "aliases": [
+        "73 kg"
+      ],
+      "explanation": "Rizki Juniansyah won the men's 73 kg class at Paris 2024."
+    },
+    {
+      "id": "TSPORT-0288",
+      "no": 288,
+      "concept": "sports:olympic-rings-five",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "olympics"
+      ],
+      "prompt": "How many rings appear on the Olympic flag?",
+      "choices": [
+        "Five",
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "answer": "Five",
+      "aliases": [
+        "five"
+      ],
+      "explanation": "The Olympic flag shows five interlaced rings."
+    },
+    {
+      "id": "TSPORT-0289",
+      "no": 289,
+      "concept": "sports:biathlon-ski-shooting",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "winter"
+      ],
+      "prompt": "Biathlon combines cross-country skiing with which sport?",
+      "choices": [
+        "Archery",
+        "Ski jumping",
+        "Figure skating",
+        "Rifle shooting"
+      ],
+      "answer": "Rifle shooting",
+      "aliases": [
+        "rifle shooting"
+      ],
+      "explanation": "Biathletes stop at a shooting range to shoot targets with a rifle."
+    },
+    {
+      "id": "TSPORT-0290",
+      "no": 290,
+      "concept": "sports:skeleton-head-first",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "winter"
+      ],
+      "prompt": "What is the main difference between skeleton and luge?",
+      "choices": [
+        "Athletes slide head-first",
+        "Athletes slide feet-first",
+        "Athletes stand on a board",
+        "Athletes sit facing backwards"
+      ],
+      "answer": "Athletes slide head-first",
+      "aliases": [
+        "athletes slide head-first"
+      ],
+      "explanation": "In skeleton athletes lie face down head-first, while luge is feet-first."
+    },
+    {
+      "id": "TSPORT-0291",
+      "no": 291,
+      "concept": "sports:curling-sweeping-purpose",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "winter",
+        "curling"
+      ],
+      "prompt": "In curling, sweeping the ice in front of the stone mainly aims to do what?",
+      "choices": [
+        "Stop the stone immediately",
+        "Reduce friction so the stone travels farther",
+        "Cool the stone down",
+        "Change the colour of the ice lane"
+      ],
+      "answer": "Reduce friction so the stone travels farther",
+      "aliases": [
+        "reduce friction so the stone travels farther"
+      ],
+      "explanation": "Sweeping warms the ice surface and reduces friction in front of the stone."
+    },
+    {
+      "id": "TSPORT-0292",
+      "no": 292,
+      "concept": "sports:chess-en-passant",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chess"
+      ],
+      "prompt": "In chess, en passant is a way of capturing which piece?",
+      "choices": [
+        "Rook",
+        "Knight",
+        "Pawn",
+        "Bishop"
+      ],
+      "answer": "Pawn",
+      "aliases": [
+        "pawn"
+      ],
+      "explanation": "En passant captures an opposing pawn that has just moved two squares as if it moved one."
+    },
+    {
+      "id": "TSPORT-0293",
+      "no": 293,
+      "concept": "sports:chess-stalemate-draw",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "chess"
+      ],
+      "prompt": "In chess, what is the result when stalemate occurs?",
+      "choices": [
+        "The player to move wins",
+        "The game is a draw",
+        "The player to move loses",
+        "The game restarts from the beginning"
+      ],
+      "answer": "The game is a draw",
+      "aliases": [
+        "the game is a draw"
+      ],
+      "explanation": "Stalemate occurs when a player has no legal move but their king is not in check, so it is a draw."
+    },
+    {
+      "id": "TSPORT-0294",
+      "no": 294,
+      "concept": "sports:archery-quiver",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "archery"
+      ],
+      "prompt": "In archery, what is the container used to carry arrows called?",
+      "choices": [
+        "Finger tab",
+        "Bow case",
+        "Target butt",
+        "Quiver"
+      ],
+      "answer": "Quiver",
+      "aliases": [
+        "quiver"
+      ],
+      "explanation": "A quiver is a container for carrying arrows."
+    },
+    {
+      "id": "TSPORT-0295",
+      "no": 295,
+      "concept": "sports:archery-centre-ten-points",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "archery"
+      ],
+      "prompt": "On a standard archery target, how many points is the innermost ring worth?",
+      "choices": [
+        "5 points",
+        "8 points",
+        "9 points",
+        "10 points"
+      ],
+      "answer": "10 points",
+      "aliases": [
+        "10 points"
+      ],
+      "explanation": "The innermost ring of an archery target is worth 10 points."
+    },
+    {
+      "id": "TSPORT-0296",
+      "no": 296,
+      "concept": "sports:weightlifting-hook-grip",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "weightlifting"
+      ],
+      "prompt": "In weightlifting, a hook grip means the thumb is in which position?",
+      "choices": [
+        "Outside all the fingers",
+        "Trapped under the other fingers",
+        "Not touching the bar",
+        "On top of the index finger only"
+      ],
+      "answer": "Trapped under the other fingers",
+      "aliases": [
+        "trapped under the other fingers"
+      ],
+      "explanation": "In a hook grip, the thumb wraps around the bar and is locked down by the other fingers."
+    },
+    {
+      "id": "TSPORT-0297",
+      "no": 297,
+      "concept": "sports:climbing-bouldering-no-rope",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "climbing"
+      ],
+      "prompt": "What is the main feature of bouldering in climbing?",
+      "choices": [
+        "Short routes without a rope over mats",
+        "Very long routes with a rope",
+        "Climbing frozen waterfalls",
+        "Racing up a 15-metre wall"
+      ],
+      "answer": "Short routes without a rope over mats",
+      "aliases": [
+        "short routes without a rope over mats"
+      ],
+      "explanation": "Bouldering is climbing short routes without a rope, with safety mats below."
+    },
+    {
+      "id": "TSPORT-0298",
+      "no": 298,
+      "concept": "sports:surfing-hang-ten",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "surfing"
+      ],
+      "prompt": "In longboard surfing, hang ten means the surfer does what?",
+      "choices": [
+        "Puts all ten toes over the front tip of the board",
+        "Stands on one foot",
+        "Jumps ten times",
+        "Holds their breath for ten seconds"
+      ],
+      "answer": "Puts all ten toes over the front tip of the board",
+      "aliases": [
+        "puts all ten toes over the front tip of the board"
+      ],
+      "explanation": "Hang ten is standing on the nose of a longboard with all ten toes over its tip."
+    },
+    {
+      "id": "TSPORT-0299",
+      "no": 299,
+      "concept": "sports:skateboarding-goofy-stance",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "skateboarding"
+      ],
+      "prompt": "In skateboarding, a goofy stance means which foot is in front?",
+      "choices": [
+        "Left foot",
+        "Right foot",
+        "Both feet side by side",
+        "It changes with every trick"
+      ],
+      "answer": "Right foot",
+      "aliases": [
+        "right foot"
+      ],
+      "explanation": "Goofy means the right foot is in front, while regular means the left foot is in front."
+    },
+    {
+      "id": "TSPORT-0300",
+      "no": 300,
+      "concept": "sports:tony-hawk-900-1999",
+      "category": "trivia-sports",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "skateboarding"
+      ],
+      "prompt": "The 900 first landed by Tony Hawk at the 1999 X Games is a rotation of how much?",
+      "choices": [
+        "360 degrees",
+        "540 degrees",
+        "720 degrees",
+        "900 degrees"
+      ],
+      "answer": "900 degrees",
+      "aliases": [
+        "900 degrees"
+      ],
+      "explanation": "A 900 is two and a half rotations, totalling 900 degrees."
+    }
+  ]
+}

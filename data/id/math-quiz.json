@@ -1,0 +1,7108 @@
+{
+  "locale": "id",
+  "category": "math-quiz",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "MATH-0001",
+      "no": 1,
+      "concept": "math:discount-25-percent-of-200000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Sebuah tas seharga Rp200.000 mendapat diskon 25%. Berapa harga yang harus dibayar?",
+      "choices": [
+        "Rp160.000",
+        "Rp130.000",
+        "Rp150.000",
+        "Rp140.000"
+      ],
+      "answer": "Rp150.000",
+      "aliases": [
+        "rp150.000"
+      ],
+      "explanation": "Diskonnya Rp50.000, jadi yang dibayar Rp200.000 - Rp50.000 = Rp150.000."
+    },
+    {
+      "id": "MATH-0002",
+      "no": 2,
+      "concept": "math:discount-20-percent-of-150000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Sebuah tas seharga Rp150.000 mendapat diskon 20%. Berapa harga yang harus dibayar?",
+      "choices": [
+        "Rp120.000",
+        "Rp100.000",
+        "Rp130.000",
+        "Rp110.000"
+      ],
+      "answer": "Rp120.000",
+      "aliases": [
+        "rp120.000"
+      ],
+      "explanation": "Diskonnya Rp30.000, jadi yang dibayar Rp150.000 - Rp30.000 = Rp120.000."
+    },
+    {
+      "id": "MATH-0003",
+      "no": 3,
+      "concept": "math:discount-15-percent-of-80000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Sebuah tas seharga Rp80.000 mendapat diskon 15%. Berapa harga yang harus dibayar?",
+      "choices": [
+        "Rp78.000",
+        "Rp58.000",
+        "Rp68.000",
+        "Rp48.000"
+      ],
+      "answer": "Rp68.000",
+      "aliases": [
+        "rp68.000"
+      ],
+      "explanation": "Diskonnya Rp12.000, jadi yang dibayar Rp80.000 - Rp12.000 = Rp68.000."
+    },
+    {
+      "id": "MATH-0004",
+      "no": 4,
+      "concept": "math:discount-30-percent-of-120000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Sebuah tas seharga Rp120.000 mendapat diskon 30%. Berapa harga yang harus dibayar?",
+      "choices": [
+        "Rp94.000",
+        "Rp64.000",
+        "Rp84.000",
+        "Rp74.000"
+      ],
+      "answer": "Rp84.000",
+      "aliases": [
+        "rp84.000"
+      ],
+      "explanation": "Diskonnya Rp36.000, jadi yang dibayar Rp120.000 - Rp36.000 = Rp84.000."
+    },
+    {
+      "id": "MATH-0005",
+      "no": 5,
+      "concept": "math:discount-10-percent-of-500000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Sebuah tas seharga Rp500.000 mendapat diskon 10%. Berapa harga yang harus dibayar?",
+      "choices": [
+        "Rp430.000",
+        "Rp440.000",
+        "Rp460.000",
+        "Rp450.000"
+      ],
+      "answer": "Rp450.000",
+      "aliases": [
+        "rp450.000"
+      ],
+      "explanation": "Diskonnya Rp50.000, jadi yang dibayar Rp500.000 - Rp50.000 = Rp450.000."
+    },
+    {
+      "id": "MATH-0006",
+      "no": 6,
+      "concept": "math:change-buy-3-at-7000-pay-50000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu membeli 3 buku seharga Rp7.000 per buku dan membayar dengan Rp50.000. Berapa kembaliannya?",
+      "choices": [
+        "Rp34.000",
+        "Rp29.000",
+        "Rp24.000",
+        "Rp39.000"
+      ],
+      "answer": "Rp29.000",
+      "aliases": [
+        "rp29.000"
+      ],
+      "explanation": "Total belanja 3 x Rp7.000 = Rp21.000, kembaliannya Rp50.000 - Rp21.000 = Rp29.000."
+    },
+    {
+      "id": "MATH-0007",
+      "no": 7,
+      "concept": "math:change-buy-4-at-12000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu membeli 4 buku seharga Rp12.000 per buku dan membayar dengan Rp100.000. Berapa kembaliannya?",
+      "choices": [
+        "Rp52.000",
+        "Rp57.000",
+        "Rp47.000",
+        "Rp62.000"
+      ],
+      "answer": "Rp52.000",
+      "aliases": [
+        "rp52.000"
+      ],
+      "explanation": "Total belanja 4 x Rp12.000 = Rp48.000, kembaliannya Rp100.000 - Rp48.000 = Rp52.000."
+    },
+    {
+      "id": "MATH-0008",
+      "no": 8,
+      "concept": "math:change-buy-5-at-9000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu membeli 5 buku seharga Rp9.000 per buku dan membayar dengan Rp100.000. Berapa kembaliannya?",
+      "choices": [
+        "Rp50.000",
+        "Rp65.000",
+        "Rp60.000",
+        "Rp55.000"
+      ],
+      "answer": "Rp55.000",
+      "aliases": [
+        "rp55.000"
+      ],
+      "explanation": "Total belanja 5 x Rp9.000 = Rp45.000, kembaliannya Rp100.000 - Rp45.000 = Rp55.000."
+    },
+    {
+      "id": "MATH-0009",
+      "no": 9,
+      "concept": "math:change-buy-2-at-35000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu membeli 2 buku seharga Rp35.000 per buku dan membayar dengan Rp100.000. Berapa kembaliannya?",
+      "choices": [
+        "Rp30.000",
+        "Rp35.000",
+        "Rp40.000",
+        "Rp25.000"
+      ],
+      "answer": "Rp30.000",
+      "aliases": [
+        "rp30.000"
+      ],
+      "explanation": "Total belanja 2 x Rp35.000 = Rp70.000, kembaliannya Rp100.000 - Rp70.000 = Rp30.000."
+    },
+    {
+      "id": "MATH-0010",
+      "no": 10,
+      "concept": "math:change-buy-6-at-8000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu membeli 6 buku seharga Rp8.000 per buku dan membayar dengan Rp100.000. Berapa kembaliannya?",
+      "choices": [
+        "Rp47.000",
+        "Rp52.000",
+        "Rp57.000",
+        "Rp62.000"
+      ],
+      "answer": "Rp52.000",
+      "aliases": [
+        "rp52.000"
+      ],
+      "explanation": "Total belanja 6 x Rp8.000 = Rp48.000, kembaliannya Rp100.000 - Rp48.000 = Rp52.000."
+    },
+    {
+      "id": "MATH-0011",
+      "no": 11,
+      "concept": "math:unit-price-4-16000-vs-6-27000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Paket A berisi 4 pensil seharga Rp16.000. Paket B berisi 6 pensil seharga Rp27.000. Paket mana yang lebih murah per pensil?",
+      "choices": [
+        "Sama murah",
+        "Paket A",
+        "Paket B",
+        "Tidak bisa ditentukan"
+      ],
+      "answer": "Paket A",
+      "aliases": [
+        "paket a"
+      ],
+      "explanation": "Harga per pensil A adalah Rp4.000 dan B adalah Rp4.500, jadi paket A lebih murah."
+    },
+    {
+      "id": "MATH-0012",
+      "no": 12,
+      "concept": "math:unit-price-3-18000-vs-5-25000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Paket A berisi 3 pensil seharga Rp18.000. Paket B berisi 5 pensil seharga Rp25.000. Paket mana yang lebih murah per pensil?",
+      "choices": [
+        "Paket B",
+        "Paket A",
+        "Sama murah",
+        "Tidak bisa ditentukan"
+      ],
+      "answer": "Paket B",
+      "aliases": [
+        "paket b"
+      ],
+      "explanation": "Harga per pensil A adalah Rp6.000 dan B adalah Rp5.000, jadi paket B lebih murah."
+    },
+    {
+      "id": "MATH-0013",
+      "no": 13,
+      "concept": "math:unit-price-2-12000-vs-4-28000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Paket A berisi 2 pensil seharga Rp12.000. Paket B berisi 4 pensil seharga Rp28.000. Paket mana yang lebih murah per pensil?",
+      "choices": [
+        "Tidak bisa ditentukan",
+        "Paket A",
+        "Sama murah",
+        "Paket B"
+      ],
+      "answer": "Paket A",
+      "aliases": [
+        "paket a"
+      ],
+      "explanation": "Harga per pensil A adalah Rp6.000 dan B adalah Rp7.000, jadi paket A lebih murah."
+    },
+    {
+      "id": "MATH-0014",
+      "no": 14,
+      "concept": "math:unit-price-5-40000-vs-8-56000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Paket A berisi 5 pensil seharga Rp40.000. Paket B berisi 8 pensil seharga Rp56.000. Paket mana yang lebih murah per pensil?",
+      "choices": [
+        "Sama murah",
+        "Paket A",
+        "Tidak bisa ditentukan",
+        "Paket B"
+      ],
+      "answer": "Paket B",
+      "aliases": [
+        "paket b"
+      ],
+      "explanation": "Harga per pensil A adalah Rp8.000 dan B adalah Rp7.000, jadi paket B lebih murah."
+    },
+    {
+      "id": "MATH-0015",
+      "no": 15,
+      "concept": "math:unit-price-6-24000-vs-10-45000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Paket A berisi 6 pensil seharga Rp24.000. Paket B berisi 10 pensil seharga Rp45.000. Paket mana yang lebih murah per pensil?",
+      "choices": [
+        "Paket A",
+        "Sama murah",
+        "Paket B",
+        "Tidak bisa ditentukan"
+      ],
+      "answer": "Paket A",
+      "aliases": [
+        "paket a"
+      ],
+      "explanation": "Harga per pensil A adalah Rp4.000 dan B adalah Rp4.500, jadi paket A lebih murah."
+    },
+    {
+      "id": "MATH-0016",
+      "no": 16,
+      "concept": "math:fraction-remaining-3-of-8-from-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "Sebuah kue dipotong menjadi 24 bagian sama besar. Sebanyak 3/8 kue dimakan. Berapa potong yang tersisa?",
+      "choices": [
+        "19 potong",
+        "13 potong",
+        "17 potong",
+        "15 potong"
+      ],
+      "answer": "15 potong",
+      "aliases": [
+        "15 potong"
+      ],
+      "explanation": "Yang dimakan 3/8 x 24 = 9 potong, tersisa 24 - 9 = 15 potong."
+    },
+    {
+      "id": "MATH-0017",
+      "no": 17,
+      "concept": "math:fraction-remaining-2-of-5-from-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "Sebuah kue dipotong menjadi 30 bagian sama besar. Sebanyak 2/5 kue dimakan. Berapa potong yang tersisa?",
+      "choices": [
+        "20 potong",
+        "16 potong",
+        "22 potong",
+        "18 potong"
+      ],
+      "answer": "18 potong",
+      "aliases": [
+        "18 potong"
+      ],
+      "explanation": "Yang dimakan 2/5 x 30 = 12 potong, tersisa 30 - 12 = 18 potong."
+    },
+    {
+      "id": "MATH-0018",
+      "no": 18,
+      "concept": "math:fraction-remaining-5-of-6-from-36",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "Sebuah kue dipotong menjadi 36 bagian sama besar. Sebanyak 5/6 kue dimakan. Berapa potong yang tersisa?",
+      "choices": [
+        "4 potong",
+        "6 potong",
+        "10 potong",
+        "8 potong"
+      ],
+      "answer": "6 potong",
+      "aliases": [
+        "6 potong"
+      ],
+      "explanation": "Yang dimakan 5/6 x 36 = 30 potong, tersisa 36 - 30 = 6 potong."
+    },
+    {
+      "id": "MATH-0019",
+      "no": 19,
+      "concept": "math:fraction-remaining-1-of-4-from-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "Sebuah kue dipotong menjadi 20 bagian sama besar. Sebanyak 1/4 kue dimakan. Berapa potong yang tersisa?",
+      "choices": [
+        "19 potong",
+        "13 potong",
+        "15 potong",
+        "17 potong"
+      ],
+      "answer": "15 potong",
+      "aliases": [
+        "15 potong"
+      ],
+      "explanation": "Yang dimakan 1/4 x 20 = 5 potong, tersisa 20 - 5 = 15 potong."
+    },
+    {
+      "id": "MATH-0020",
+      "no": 20,
+      "concept": "math:fraction-remaining-4-of-9-from-45",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "Sebuah kue dipotong menjadi 45 bagian sama besar. Sebanyak 4/9 kue dimakan. Berapa potong yang tersisa?",
+      "choices": [
+        "29 potong",
+        "25 potong",
+        "23 potong",
+        "27 potong"
+      ],
+      "answer": "25 potong",
+      "aliases": [
+        "25 potong"
+      ],
+      "explanation": "Yang dimakan 4/9 x 45 = 20 potong, tersisa 45 - 20 = 25 potong."
+    },
+    {
+      "id": "MATH-0021",
+      "no": 21,
+      "concept": "math:percent-increase-80-by-25",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Jumlah anggota klub naik 25% dari 80 orang. Berapa jumlah anggota sekarang?",
+      "choices": [
+        "90 orang",
+        "95 orang",
+        "100 orang",
+        "105 orang"
+      ],
+      "answer": "100 orang",
+      "aliases": [
+        "100 orang"
+      ],
+      "explanation": "Kenaikannya 25% x 80 = 20 orang, jadi totalnya 80 + 20 = 100 orang."
+    },
+    {
+      "id": "MATH-0022",
+      "no": 22,
+      "concept": "math:percent-increase-120-by-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Jumlah anggota klub naik 10% dari 120 orang. Berapa jumlah anggota sekarang?",
+      "choices": [
+        "132 orang",
+        "122 orang",
+        "127 orang",
+        "137 orang"
+      ],
+      "answer": "132 orang",
+      "aliases": [
+        "132 orang"
+      ],
+      "explanation": "Kenaikannya 10% x 120 = 12 orang, jadi totalnya 120 + 12 = 132 orang."
+    },
+    {
+      "id": "MATH-0023",
+      "no": 23,
+      "concept": "math:percent-increase-200-by-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Jumlah anggota klub naik 15% dari 200 orang. Berapa jumlah anggota sekarang?",
+      "choices": [
+        "235 orang",
+        "220 orang",
+        "230 orang",
+        "225 orang"
+      ],
+      "answer": "230 orang",
+      "aliases": [
+        "230 orang"
+      ],
+      "explanation": "Kenaikannya 15% x 200 = 30 orang, jadi totalnya 200 + 30 = 230 orang."
+    },
+    {
+      "id": "MATH-0024",
+      "no": 24,
+      "concept": "math:percent-increase-60-by-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Jumlah anggota klub naik 50% dari 60 orang. Berapa jumlah anggota sekarang?",
+      "choices": [
+        "95 orang",
+        "90 orang",
+        "80 orang",
+        "85 orang"
+      ],
+      "answer": "90 orang",
+      "aliases": [
+        "90 orang"
+      ],
+      "explanation": "Kenaikannya 50% x 60 = 30 orang, jadi totalnya 60 + 30 = 90 orang."
+    },
+    {
+      "id": "MATH-0025",
+      "no": 25,
+      "concept": "math:percent-increase-150-by-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Jumlah anggota klub naik 20% dari 150 orang. Berapa jumlah anggota sekarang?",
+      "choices": [
+        "185 orang",
+        "170 orang",
+        "180 orang",
+        "175 orang"
+      ],
+      "answer": "180 orang",
+      "aliases": [
+        "180 orang"
+      ],
+      "explanation": "Kenaikannya 20% x 150 = 30 orang, jadi totalnya 150 + 30 = 180 orang."
+    },
+    {
+      "id": "MATH-0026",
+      "no": 26,
+      "concept": "math:speed-120-km-in-2-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Sebuah bus menempuh 120 km dalam 2 jam dengan kecepatan tetap. Berapa kecepatan bus itu?",
+      "choices": [
+        "65 km/jam",
+        "50 km/jam",
+        "55 km/jam",
+        "60 km/jam"
+      ],
+      "answer": "60 km/jam",
+      "aliases": [
+        "60 km/jam"
+      ],
+      "explanation": "Kecepatan = jarak dibagi waktu = 120 / 2 = 60 km/jam."
+    },
+    {
+      "id": "MATH-0027",
+      "no": 27,
+      "concept": "math:speed-150-km-in-3-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Sebuah bus menempuh 150 km dalam 3 jam dengan kecepatan tetap. Berapa kecepatan bus itu?",
+      "choices": [
+        "50 km/jam",
+        "55 km/jam",
+        "45 km/jam",
+        "40 km/jam"
+      ],
+      "answer": "50 km/jam",
+      "aliases": [
+        "50 km/jam"
+      ],
+      "explanation": "Kecepatan = jarak dibagi waktu = 150 / 3 = 50 km/jam."
+    },
+    {
+      "id": "MATH-0028",
+      "no": 28,
+      "concept": "math:speed-90-km-in-1.5-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Sebuah bus menempuh 90 km dalam 1,5 jam dengan kecepatan tetap. Berapa kecepatan bus itu?",
+      "choices": [
+        "55 km/jam",
+        "60 km/jam",
+        "50 km/jam",
+        "65 km/jam"
+      ],
+      "answer": "60 km/jam",
+      "aliases": [
+        "60 km/jam"
+      ],
+      "explanation": "Kecepatan = jarak dibagi waktu = 90 / 1,5 = 60 km/jam."
+    },
+    {
+      "id": "MATH-0029",
+      "no": 29,
+      "concept": "math:speed-280-km-in-4-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Sebuah bus menempuh 280 km dalam 4 jam dengan kecepatan tetap. Berapa kecepatan bus itu?",
+      "choices": [
+        "65 km/jam",
+        "70 km/jam",
+        "75 km/jam",
+        "60 km/jam"
+      ],
+      "answer": "70 km/jam",
+      "aliases": [
+        "70 km/jam"
+      ],
+      "explanation": "Kecepatan = jarak dibagi waktu = 280 / 4 = 70 km/jam."
+    },
+    {
+      "id": "MATH-0030",
+      "no": 30,
+      "concept": "math:speed-100-km-in-1.25-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Sebuah bus menempuh 100 km dalam 1,25 jam dengan kecepatan tetap. Berapa kecepatan bus itu?",
+      "choices": [
+        "70 km/jam",
+        "80 km/jam",
+        "75 km/jam",
+        "85 km/jam"
+      ],
+      "answer": "80 km/jam",
+      "aliases": [
+        "80 km/jam"
+      ],
+      "explanation": "Kecepatan = jarak dibagi waktu = 100 / 1,25 = 80 km/jam."
+    },
+    {
+      "id": "MATH-0031",
+      "no": 31,
+      "concept": "math:round-trip-average-speed-40-60",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Seseorang pergi dengan kecepatan 40 km/jam dan pulang lewat jalan yang sama dengan kecepatan 60 km/jam. Berapa kecepatan rata-rata seluruh perjalanan?",
+      "choices": [
+        "52 km/jam",
+        "44 km/jam",
+        "48 km/jam",
+        "40 km/jam"
+      ],
+      "answer": "48 km/jam",
+      "aliases": [
+        "48 km/jam"
+      ],
+      "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 40 x 60 / (40 + 60) = 48 km/jam."
+    },
+    {
+      "id": "MATH-0032",
+      "no": 32,
+      "concept": "math:round-trip-average-speed-30-60",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Seseorang pergi dengan kecepatan 30 km/jam dan pulang lewat jalan yang sama dengan kecepatan 60 km/jam. Berapa kecepatan rata-rata seluruh perjalanan?",
+      "choices": [
+        "32 km/jam",
+        "40 km/jam",
+        "36 km/jam",
+        "44 km/jam"
+      ],
+      "answer": "40 km/jam",
+      "aliases": [
+        "40 km/jam"
+      ],
+      "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 30 x 60 / (30 + 60) = 40 km/jam."
+    },
+    {
+      "id": "MATH-0033",
+      "no": 33,
+      "concept": "math:round-trip-average-speed-20-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Seseorang pergi dengan kecepatan 20 km/jam dan pulang lewat jalan yang sama dengan kecepatan 30 km/jam. Berapa kecepatan rata-rata seluruh perjalanan?",
+      "choices": [
+        "24 km/jam",
+        "20 km/jam",
+        "16 km/jam",
+        "28 km/jam"
+      ],
+      "answer": "24 km/jam",
+      "aliases": [
+        "24 km/jam"
+      ],
+      "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 20 x 30 / (20 + 30) = 24 km/jam."
+    },
+    {
+      "id": "MATH-0034",
+      "no": 34,
+      "concept": "math:round-trip-average-speed-25-100",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Seseorang pergi dengan kecepatan 25 km/jam dan pulang lewat jalan yang sama dengan kecepatan 100 km/jam. Berapa kecepatan rata-rata seluruh perjalanan?",
+      "choices": [
+        "36 km/jam",
+        "32 km/jam",
+        "44 km/jam",
+        "40 km/jam"
+      ],
+      "answer": "40 km/jam",
+      "aliases": [
+        "40 km/jam"
+      ],
+      "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 25 x 100 / (25 + 100) = 40 km/jam."
+    },
+    {
+      "id": "MATH-0035",
+      "no": 35,
+      "concept": "math:round-trip-average-speed-60-120",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Seseorang pergi dengan kecepatan 60 km/jam dan pulang lewat jalan yang sama dengan kecepatan 120 km/jam. Berapa kecepatan rata-rata seluruh perjalanan?",
+      "choices": [
+        "80 km/jam",
+        "84 km/jam",
+        "76 km/jam",
+        "72 km/jam"
+      ],
+      "answer": "80 km/jam",
+      "aliases": [
+        "80 km/jam"
+      ],
+      "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 60 x 120 / (60 + 120) = 80 km/jam."
+    },
+    {
+      "id": "MATH-0036",
+      "no": 36,
+      "concept": "math:work-together-6-and-3-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi bisa mengecat ruangan dalam 6 jam, Budi dalam 3 jam. Jika bekerja bersama dengan kecepatan tetap, berapa lama ruangan selesai?",
+      "choices": [
+        "4 jam",
+        "3 jam",
+        "1 jam",
+        "2 jam"
+      ],
+      "answer": "2 jam",
+      "aliases": [
+        "2 jam"
+      ],
+      "explanation": "Dalam 1 jam mereka menyelesaikan 1/6 + 1/3 = 1/2 ruangan, jadi seluruh ruangan selesai dalam 2 jam."
+    },
+    {
+      "id": "MATH-0037",
+      "no": 37,
+      "concept": "math:work-together-4-and-12-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi bisa mengecat ruangan dalam 4 jam, Budi dalam 12 jam. Jika bekerja bersama dengan kecepatan tetap, berapa lama ruangan selesai?",
+      "choices": [
+        "3 jam",
+        "5 jam",
+        "4 jam",
+        "2 jam"
+      ],
+      "answer": "3 jam",
+      "aliases": [
+        "3 jam"
+      ],
+      "explanation": "Dalam 1 jam mereka menyelesaikan 1/4 + 1/12 = 1/3 ruangan, jadi seluruh ruangan selesai dalam 3 jam."
+    },
+    {
+      "id": "MATH-0038",
+      "no": 38,
+      "concept": "math:work-together-5-and-20-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi bisa mengecat ruangan dalam 5 jam, Budi dalam 20 jam. Jika bekerja bersama dengan kecepatan tetap, berapa lama ruangan selesai?",
+      "choices": [
+        "4 jam",
+        "3 jam",
+        "5 jam",
+        "6 jam"
+      ],
+      "answer": "4 jam",
+      "aliases": [
+        "4 jam"
+      ],
+      "explanation": "Dalam 1 jam mereka menyelesaikan 1/5 + 1/20 = 1/4 ruangan, jadi seluruh ruangan selesai dalam 4 jam."
+    },
+    {
+      "id": "MATH-0039",
+      "no": 39,
+      "concept": "math:work-together-8-and-8-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi bisa mengecat ruangan dalam 8 jam, Budi dalam 8 jam. Jika bekerja bersama dengan kecepatan tetap, berapa lama ruangan selesai?",
+      "choices": [
+        "6 jam",
+        "3 jam",
+        "4 jam",
+        "5 jam"
+      ],
+      "answer": "4 jam",
+      "aliases": [
+        "4 jam"
+      ],
+      "explanation": "Dalam 1 jam mereka menyelesaikan 1/8 + 1/8 = 1/4 ruangan, jadi seluruh ruangan selesai dalam 4 jam."
+    },
+    {
+      "id": "MATH-0040",
+      "no": 40,
+      "concept": "math:work-together-10-and-15-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi bisa mengecat ruangan dalam 10 jam, Budi dalam 15 jam. Jika bekerja bersama dengan kecepatan tetap, berapa lama ruangan selesai?",
+      "choices": [
+        "5 jam",
+        "7 jam",
+        "6 jam",
+        "8 jam"
+      ],
+      "answer": "6 jam",
+      "aliases": [
+        "6 jam"
+      ],
+      "explanation": "Dalam 1 jam mereka menyelesaikan 1/10 + 1/15 = 1/6 ruangan, jadi seluruh ruangan selesai dalam 6 jam."
+    },
+    {
+      "id": "MATH-0041",
+      "no": 41,
+      "concept": "math:age-parent-40-child-10-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "Sekarang seorang anak berumur 10 tahun dan ayahnya 40 tahun. Berapa tahun lagi umur ayah tepat dua kali umur anak?",
+      "choices": [
+        "22 tahun",
+        "20 tahun",
+        "18 tahun",
+        "16 tahun"
+      ],
+      "answer": "20 tahun",
+      "aliases": [
+        "20 tahun"
+      ],
+      "explanation": "Setelah 20 tahun anak berumur 30 dan ayah 60, tepat dua kalinya."
+    },
+    {
+      "id": "MATH-0042",
+      "no": 42,
+      "concept": "math:age-parent-36-child-12-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "Sekarang seorang anak berumur 12 tahun dan ayahnya 36 tahun. Berapa tahun lagi umur ayah tepat dua kali umur anak?",
+      "choices": [
+        "10 tahun",
+        "8 tahun",
+        "14 tahun",
+        "12 tahun"
+      ],
+      "answer": "12 tahun",
+      "aliases": [
+        "12 tahun"
+      ],
+      "explanation": "Setelah 12 tahun anak berumur 24 dan ayah 48, tepat dua kalinya."
+    },
+    {
+      "id": "MATH-0043",
+      "no": 43,
+      "concept": "math:age-parent-32-child-8-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "Sekarang seorang anak berumur 8 tahun dan ayahnya 32 tahun. Berapa tahun lagi umur ayah tepat dua kali umur anak?",
+      "choices": [
+        "14 tahun",
+        "16 tahun",
+        "12 tahun",
+        "18 tahun"
+      ],
+      "answer": "16 tahun",
+      "aliases": [
+        "16 tahun"
+      ],
+      "explanation": "Setelah 16 tahun anak berumur 24 dan ayah 48, tepat dua kalinya."
+    },
+    {
+      "id": "MATH-0044",
+      "no": 44,
+      "concept": "math:age-parent-45-child-15-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "Sekarang seorang anak berumur 15 tahun dan ayahnya 45 tahun. Berapa tahun lagi umur ayah tepat dua kali umur anak?",
+      "choices": [
+        "13 tahun",
+        "11 tahun",
+        "15 tahun",
+        "17 tahun"
+      ],
+      "answer": "15 tahun",
+      "aliases": [
+        "15 tahun"
+      ],
+      "explanation": "Setelah 15 tahun anak berumur 30 dan ayah 60, tepat dua kalinya."
+    },
+    {
+      "id": "MATH-0045",
+      "no": 45,
+      "concept": "math:age-parent-39-child-9-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "Sekarang seorang anak berumur 9 tahun dan ayahnya 39 tahun. Berapa tahun lagi umur ayah tepat dua kali umur anak?",
+      "choices": [
+        "23 tahun",
+        "21 tahun",
+        "17 tahun",
+        "19 tahun"
+      ],
+      "answer": "21 tahun",
+      "aliases": [
+        "21 tahun"
+      ],
+      "explanation": "Setelah 21 tahun anak berumur 30 dan ayah 60, tepat dua kalinya."
+    },
+    {
+      "id": "MATH-0046",
+      "no": 46,
+      "concept": "math:fence-perimeter-12-by-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun persegi panjang berukuran 12 m x 8 m akan dipagari di semua sisinya. Berapa panjang pagar yang dibutuhkan?",
+      "choices": [
+        "44 m",
+        "30 m",
+        "40 m",
+        "36 m"
+      ],
+      "answer": "40 m",
+      "aliases": [
+        "40 m"
+      ],
+      "explanation": "Kelilingnya 2 x (12 + 8) = 40 m."
+    },
+    {
+      "id": "MATH-0047",
+      "no": 47,
+      "concept": "math:fence-perimeter-15-by-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun persegi panjang berukuran 15 m x 10 m akan dipagari di semua sisinya. Berapa panjang pagar yang dibutuhkan?",
+      "choices": [
+        "40 m",
+        "54 m",
+        "46 m",
+        "50 m"
+      ],
+      "answer": "50 m",
+      "aliases": [
+        "50 m"
+      ],
+      "explanation": "Kelilingnya 2 x (15 + 10) = 50 m."
+    },
+    {
+      "id": "MATH-0048",
+      "no": 48,
+      "concept": "math:fence-perimeter-20-by-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun persegi panjang berukuran 20 m x 6 m akan dipagari di semua sisinya. Berapa panjang pagar yang dibutuhkan?",
+      "choices": [
+        "48 m",
+        "52 m",
+        "56 m",
+        "42 m"
+      ],
+      "answer": "52 m",
+      "aliases": [
+        "52 m"
+      ],
+      "explanation": "Kelilingnya 2 x (20 + 6) = 52 m."
+    },
+    {
+      "id": "MATH-0049",
+      "no": 49,
+      "concept": "math:fence-perimeter-9-by-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun persegi panjang berukuran 9 m x 7 m akan dipagari di semua sisinya. Berapa panjang pagar yang dibutuhkan?",
+      "choices": [
+        "22 m",
+        "32 m",
+        "36 m",
+        "28 m"
+      ],
+      "answer": "32 m",
+      "aliases": [
+        "32 m"
+      ],
+      "explanation": "Kelilingnya 2 x (9 + 7) = 32 m."
+    },
+    {
+      "id": "MATH-0050",
+      "no": 50,
+      "concept": "math:fence-perimeter-25-by-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun persegi panjang berukuran 25 m x 15 m akan dipagari di semua sisinya. Berapa panjang pagar yang dibutuhkan?",
+      "choices": [
+        "80 m",
+        "84 m",
+        "70 m",
+        "76 m"
+      ],
+      "answer": "80 m",
+      "aliases": [
+        "80 m"
+      ],
+      "explanation": "Kelilingnya 2 x (25 + 15) = 80 m."
+    },
+    {
+      "id": "MATH-0051",
+      "no": 51,
+      "concept": "math:tiles-area-6-by-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Lantai berukuran 6 m x 4 m akan ditutup ubin 1 m x 1 m. Berapa ubin yang dibutuhkan?",
+      "choices": [
+        "24 ubin",
+        "30 ubin",
+        "18 ubin",
+        "22 ubin"
+      ],
+      "answer": "24 ubin",
+      "aliases": [
+        "24 ubin"
+      ],
+      "explanation": "Luas lantai 6 x 4 = 24 meter persegi, jadi perlu 24 ubin."
+    },
+    {
+      "id": "MATH-0052",
+      "no": 52,
+      "concept": "math:tiles-area-8-by-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Lantai berukuran 8 m x 5 m akan ditutup ubin 1 m x 1 m. Berapa ubin yang dibutuhkan?",
+      "choices": [
+        "38 ubin",
+        "46 ubin",
+        "34 ubin",
+        "40 ubin"
+      ],
+      "answer": "40 ubin",
+      "aliases": [
+        "40 ubin"
+      ],
+      "explanation": "Luas lantai 8 x 5 = 40 meter persegi, jadi perlu 40 ubin."
+    },
+    {
+      "id": "MATH-0053",
+      "no": 53,
+      "concept": "math:tiles-area-10-by-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Lantai berukuran 10 m x 3 m akan ditutup ubin 1 m x 1 m. Berapa ubin yang dibutuhkan?",
+      "choices": [
+        "28 ubin",
+        "36 ubin",
+        "30 ubin",
+        "24 ubin"
+      ],
+      "answer": "30 ubin",
+      "aliases": [
+        "30 ubin"
+      ],
+      "explanation": "Luas lantai 10 x 3 = 30 meter persegi, jadi perlu 30 ubin."
+    },
+    {
+      "id": "MATH-0054",
+      "no": 54,
+      "concept": "math:tiles-area-7-by-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Lantai berukuran 7 m x 7 m akan ditutup ubin 1 m x 1 m. Berapa ubin yang dibutuhkan?",
+      "choices": [
+        "55 ubin",
+        "47 ubin",
+        "49 ubin",
+        "43 ubin"
+      ],
+      "answer": "49 ubin",
+      "aliases": [
+        "49 ubin"
+      ],
+      "explanation": "Luas lantai 7 x 7 = 49 meter persegi, jadi perlu 49 ubin."
+    },
+    {
+      "id": "MATH-0055",
+      "no": 55,
+      "concept": "math:tiles-area-12-by-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Lantai berukuran 12 m x 4 m akan ditutup ubin 1 m x 1 m. Berapa ubin yang dibutuhkan?",
+      "choices": [
+        "54 ubin",
+        "46 ubin",
+        "48 ubin",
+        "42 ubin"
+      ],
+      "answer": "48 ubin",
+      "aliases": [
+        "48 ubin"
+      ],
+      "explanation": "Luas lantai 12 x 4 = 48 meter persegi, jadi perlu 48 ubin."
+    },
+    {
+      "id": "MATH-0056",
+      "no": 56,
+      "concept": "math:triangle-third-angle-50-60",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Dua sudut segitiga besarnya 50 derajat dan 60 derajat. Berapa besar sudut ketiga?",
+      "choices": [
+        "65 derajat",
+        "60 derajat",
+        "75 derajat",
+        "70 derajat"
+      ],
+      "answer": "70 derajat",
+      "aliases": [
+        "70 derajat"
+      ],
+      "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 50 - 60 = 70 derajat."
+    },
+    {
+      "id": "MATH-0057",
+      "no": 57,
+      "concept": "math:triangle-third-angle-35-85",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Dua sudut segitiga besarnya 35 derajat dan 85 derajat. Berapa besar sudut ketiga?",
+      "choices": [
+        "55 derajat",
+        "60 derajat",
+        "50 derajat",
+        "65 derajat"
+      ],
+      "answer": "60 derajat",
+      "aliases": [
+        "60 derajat"
+      ],
+      "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 35 - 85 = 60 derajat."
+    },
+    {
+      "id": "MATH-0058",
+      "no": 58,
+      "concept": "math:triangle-third-angle-90-40",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Dua sudut segitiga besarnya 90 derajat dan 40 derajat. Berapa besar sudut ketiga?",
+      "choices": [
+        "50 derajat",
+        "55 derajat",
+        "40 derajat",
+        "45 derajat"
+      ],
+      "answer": "50 derajat",
+      "aliases": [
+        "50 derajat"
+      ],
+      "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 90 - 40 = 50 derajat."
+    },
+    {
+      "id": "MATH-0059",
+      "no": 59,
+      "concept": "math:triangle-third-angle-65-65",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Dua sudut segitiga besarnya 65 derajat dan 65 derajat. Berapa besar sudut ketiga?",
+      "choices": [
+        "40 derajat",
+        "55 derajat",
+        "45 derajat",
+        "50 derajat"
+      ],
+      "answer": "50 derajat",
+      "aliases": [
+        "50 derajat"
+      ],
+      "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 65 - 65 = 50 derajat."
+    },
+    {
+      "id": "MATH-0060",
+      "no": 60,
+      "concept": "math:triangle-third-angle-45-75",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Dua sudut segitiga besarnya 45 derajat dan 75 derajat. Berapa besar sudut ketiga?",
+      "choices": [
+        "55 derajat",
+        "60 derajat",
+        "65 derajat",
+        "50 derajat"
+      ],
+      "answer": "60 derajat",
+      "aliases": [
+        "60 derajat"
+      ],
+      "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 45 - 75 = 60 derajat."
+    },
+    {
+      "id": "MATH-0061",
+      "no": 61,
+      "concept": "math:circle-circumference-diameter-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Sebuah roda berdiameter 10 cm. Dengan pi = 3,14, berapa keliling roda itu?",
+      "choices": [
+        "34,54 cm",
+        "25,12 cm",
+        "31,4 cm",
+        "28,26 cm"
+      ],
+      "answer": "31,4 cm",
+      "aliases": [
+        "31,4 cm"
+      ],
+      "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 10 = 31,4 cm."
+    },
+    {
+      "id": "MATH-0062",
+      "no": 62,
+      "concept": "math:circle-circumference-diameter-14",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Sebuah roda berdiameter 14 cm. Dengan pi = 3,14, berapa keliling roda itu?",
+      "choices": [
+        "37,68 cm",
+        "43,96 cm",
+        "40,82 cm",
+        "47,1 cm"
+      ],
+      "answer": "43,96 cm",
+      "aliases": [
+        "43,96 cm"
+      ],
+      "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 14 = 43,96 cm."
+    },
+    {
+      "id": "MATH-0063",
+      "no": 63,
+      "concept": "math:circle-circumference-diameter-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Sebuah roda berdiameter 20 cm. Dengan pi = 3,14, berapa keliling roda itu?",
+      "choices": [
+        "65,94 cm",
+        "56,52 cm",
+        "59,66 cm",
+        "62,8 cm"
+      ],
+      "answer": "62,8 cm",
+      "aliases": [
+        "62,8 cm"
+      ],
+      "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 20 = 62,8 cm."
+    },
+    {
+      "id": "MATH-0064",
+      "no": 64,
+      "concept": "math:circle-circumference-diameter-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Sebuah roda berdiameter 7 cm. Dengan pi = 3,14, berapa keliling roda itu?",
+      "choices": [
+        "21,98 cm",
+        "25,12 cm",
+        "15,7 cm",
+        "18,84 cm"
+      ],
+      "answer": "21,98 cm",
+      "aliases": [
+        "21,98 cm"
+      ],
+      "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 7 = 21,98 cm."
+    },
+    {
+      "id": "MATH-0065",
+      "no": 65,
+      "concept": "math:circle-circumference-diameter-28",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Sebuah roda berdiameter 28 cm. Dengan pi = 3,14, berapa keliling roda itu?",
+      "choices": [
+        "91,06 cm",
+        "87,92 cm",
+        "84,78 cm",
+        "81,64 cm"
+      ],
+      "answer": "87,92 cm",
+      "aliases": [
+        "87,92 cm"
+      ],
+      "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 28 = 87,92 cm."
+    },
+    {
+      "id": "MATH-0066",
+      "no": 66,
+      "concept": "math:dice-probability-sum-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Dua dadu adil dilempar. Berapa peluang jumlah mata dadu tepat 7?",
+      "choices": [
+        "1/9",
+        "1/12",
+        "5/36",
+        "1/6"
+      ],
+      "answer": "1/6",
+      "aliases": [
+        "1/6"
+      ],
+      "explanation": "Ada 6 pasangan dari 36 kemungkinan yang jumlahnya 7, jadi peluangnya 6/36 = 1/6."
+    },
+    {
+      "id": "MATH-0067",
+      "no": 67,
+      "concept": "math:dice-probability-sum-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Dua dadu adil dilempar. Berapa peluang jumlah mata dadu tepat 6?",
+      "choices": [
+        "1/12",
+        "1/6",
+        "1/9",
+        "5/36"
+      ],
+      "answer": "5/36",
+      "aliases": [
+        "5/36"
+      ],
+      "explanation": "Ada 5 pasangan dari 36 kemungkinan yang jumlahnya 6, jadi peluangnya 5/36."
+    },
+    {
+      "id": "MATH-0068",
+      "no": 68,
+      "concept": "math:dice-probability-sum-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Dua dadu adil dilempar. Berapa peluang jumlah mata dadu tepat 8?",
+      "choices": [
+        "1/9",
+        "5/36",
+        "1/6",
+        "1/12"
+      ],
+      "answer": "5/36",
+      "aliases": [
+        "5/36"
+      ],
+      "explanation": "Ada 5 pasangan dari 36 kemungkinan yang jumlahnya 8, jadi peluangnya 5/36."
+    },
+    {
+      "id": "MATH-0069",
+      "no": 69,
+      "concept": "math:dice-probability-sum-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Dua dadu adil dilempar. Berapa peluang jumlah mata dadu tepat 5?",
+      "choices": [
+        "1/12",
+        "5/36",
+        "1/9",
+        "1/6"
+      ],
+      "answer": "1/9",
+      "aliases": [
+        "1/9"
+      ],
+      "explanation": "Ada 4 pasangan dari 36 kemungkinan yang jumlahnya 5, jadi peluangnya 4/36 = 1/9."
+    },
+    {
+      "id": "MATH-0070",
+      "no": 70,
+      "concept": "math:dice-probability-sum-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Dua dadu adil dilempar. Berapa peluang jumlah mata dadu tepat 9?",
+      "choices": [
+        "1/9",
+        "1/12",
+        "1/6",
+        "5/36"
+      ],
+      "answer": "1/9",
+      "aliases": [
+        "1/9"
+      ],
+      "explanation": "Ada 4 pasangan dari 36 kemungkinan yang jumlahnya 9, jadi peluangnya 4/36 = 1/9."
+    },
+    {
+      "id": "MATH-0071",
+      "no": 71,
+      "concept": "math:marble-probability-3-red-5-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Kantong berisi 3 kelereng merah dan 5 kelereng biru. Satu kelereng diambil acak. Berapa peluang mendapat merah?",
+      "choices": [
+        "1/3",
+        "2/5",
+        "3/8",
+        "1/2"
+      ],
+      "answer": "3/8",
+      "aliases": [
+        "3/8"
+      ],
+      "explanation": "Ada 3 kelereng merah dari total 8, jadi peluangnya 3/8."
+    },
+    {
+      "id": "MATH-0072",
+      "no": 72,
+      "concept": "math:marble-probability-4-red-6-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Kantong berisi 4 kelereng merah dan 6 kelereng biru. Satu kelereng diambil acak. Berapa peluang mendapat merah?",
+      "choices": [
+        "3/10",
+        "1/2",
+        "1/3",
+        "2/5"
+      ],
+      "answer": "2/5",
+      "aliases": [
+        "2/5"
+      ],
+      "explanation": "Ada 4 kelereng merah dari total 10, jadi peluangnya 4/10 = 2/5."
+    },
+    {
+      "id": "MATH-0073",
+      "no": 73,
+      "concept": "math:marble-probability-2-red-8-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Kantong berisi 2 kelereng merah dan 8 kelereng biru. Satu kelereng diambil acak. Berapa peluang mendapat merah?",
+      "choices": [
+        "2/5",
+        "1/5",
+        "1/3",
+        "1/2"
+      ],
+      "answer": "1/5",
+      "aliases": [
+        "1/5"
+      ],
+      "explanation": "Ada 2 kelereng merah dari total 10, jadi peluangnya 2/10 = 1/5."
+    },
+    {
+      "id": "MATH-0074",
+      "no": 74,
+      "concept": "math:marble-probability-5-red-5-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Kantong berisi 5 kelereng merah dan 5 kelereng biru. Satu kelereng diambil acak. Berapa peluang mendapat merah?",
+      "choices": [
+        "1/3",
+        "3/10",
+        "1/2",
+        "2/5"
+      ],
+      "answer": "1/2",
+      "aliases": [
+        "1/2"
+      ],
+      "explanation": "Ada 5 kelereng merah dari total 10, jadi peluangnya 5/10 = 1/2."
+    },
+    {
+      "id": "MATH-0075",
+      "no": 75,
+      "concept": "math:marble-probability-6-red-9-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Kantong berisi 6 kelereng merah dan 9 kelereng biru. Satu kelereng diambil acak. Berapa peluang mendapat merah?",
+      "choices": [
+        "1/2",
+        "1/3",
+        "2/5",
+        "3/10"
+      ],
+      "answer": "2/5",
+      "aliases": [
+        "2/5"
+      ],
+      "explanation": "Ada 6 kelereng merah dari total 15, jadi peluangnya 6/15 = 2/5."
+    },
+    {
+      "id": "MATH-0076",
+      "no": 76,
+      "concept": "math:handshakes-5-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Dalam sebuah pertemuan, 5 orang saling berjabat tangan tepat satu kali dengan setiap orang lain. Berapa kali jabat tangan terjadi?",
+      "choices": [
+        "12 kali",
+        "8 kali",
+        "10 kali",
+        "5 kali"
+      ],
+      "answer": "10 kali",
+      "aliases": [
+        "10 kali"
+      ],
+      "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 5 x 4 / 2 = 10."
+    },
+    {
+      "id": "MATH-0077",
+      "no": 77,
+      "concept": "math:handshakes-6-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Dalam sebuah pertemuan, 6 orang saling berjabat tangan tepat satu kali dengan setiap orang lain. Berapa kali jabat tangan terjadi?",
+      "choices": [
+        "13 kali",
+        "15 kali",
+        "9 kali",
+        "17 kali"
+      ],
+      "answer": "15 kali",
+      "aliases": [
+        "15 kali"
+      ],
+      "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 6 x 5 / 2 = 15."
+    },
+    {
+      "id": "MATH-0078",
+      "no": 78,
+      "concept": "math:handshakes-8-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Dalam sebuah pertemuan, 8 orang saling berjabat tangan tepat satu kali dengan setiap orang lain. Berapa kali jabat tangan terjadi?",
+      "choices": [
+        "30 kali",
+        "20 kali",
+        "26 kali",
+        "28 kali"
+      ],
+      "answer": "28 kali",
+      "aliases": [
+        "28 kali"
+      ],
+      "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 8 x 7 / 2 = 28."
+    },
+    {
+      "id": "MATH-0079",
+      "no": 79,
+      "concept": "math:handshakes-10-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Dalam sebuah pertemuan, 10 orang saling berjabat tangan tepat satu kali dengan setiap orang lain. Berapa kali jabat tangan terjadi?",
+      "choices": [
+        "47 kali",
+        "45 kali",
+        "43 kali",
+        "35 kali"
+      ],
+      "answer": "45 kali",
+      "aliases": [
+        "45 kali"
+      ],
+      "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 10 x 9 / 2 = 45."
+    },
+    {
+      "id": "MATH-0080",
+      "no": 80,
+      "concept": "math:handshakes-12-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Dalam sebuah pertemuan, 12 orang saling berjabat tangan tepat satu kali dengan setiap orang lain. Berapa kali jabat tangan terjadi?",
+      "choices": [
+        "66 kali",
+        "68 kali",
+        "64 kali",
+        "54 kali"
+      ],
+      "answer": "66 kali",
+      "aliases": [
+        "66 kali"
+      ],
+      "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 12 x 11 / 2 = 66."
+    },
+    {
+      "id": "MATH-0081",
+      "no": 81,
+      "concept": "math:outfits-3-2-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Kamu punya 3 kemeja, 2 celana, dan 2 pasang sepatu. Berapa kombinasi pakaian berbeda yang bisa dibuat?",
+      "choices": [
+        "18 kombinasi",
+        "12 kombinasi",
+        "10 kombinasi",
+        "6 kombinasi"
+      ],
+      "answer": "12 kombinasi",
+      "aliases": [
+        "12 kombinasi"
+      ],
+      "explanation": "Setiap pilihan dikalikan: 3 x 2 x 2 = 12 kombinasi."
+    },
+    {
+      "id": "MATH-0082",
+      "no": 82,
+      "concept": "math:outfits-4-3-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Kamu punya 4 kemeja, 3 celana, dan 2 pasang sepatu. Berapa kombinasi pakaian berbeda yang bisa dibuat?",
+      "choices": [
+        "18 kombinasi",
+        "30 kombinasi",
+        "24 kombinasi",
+        "22 kombinasi"
+      ],
+      "answer": "24 kombinasi",
+      "aliases": [
+        "24 kombinasi"
+      ],
+      "explanation": "Setiap pilihan dikalikan: 4 x 3 x 2 = 24 kombinasi."
+    },
+    {
+      "id": "MATH-0083",
+      "no": 83,
+      "concept": "math:outfits-5-2-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Kamu punya 5 kemeja, 2 celana, dan 3 pasang sepatu. Berapa kombinasi pakaian berbeda yang bisa dibuat?",
+      "choices": [
+        "36 kombinasi",
+        "28 kombinasi",
+        "30 kombinasi",
+        "24 kombinasi"
+      ],
+      "answer": "30 kombinasi",
+      "aliases": [
+        "30 kombinasi"
+      ],
+      "explanation": "Setiap pilihan dikalikan: 5 x 2 x 3 = 30 kombinasi."
+    },
+    {
+      "id": "MATH-0084",
+      "no": 84,
+      "concept": "math:outfits-3-3-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Kamu punya 3 kemeja, 3 celana, dan 3 pasang sepatu. Berapa kombinasi pakaian berbeda yang bisa dibuat?",
+      "choices": [
+        "21 kombinasi",
+        "27 kombinasi",
+        "25 kombinasi",
+        "33 kombinasi"
+      ],
+      "answer": "27 kombinasi",
+      "aliases": [
+        "27 kombinasi"
+      ],
+      "explanation": "Setiap pilihan dikalikan: 3 x 3 x 3 = 27 kombinasi."
+    },
+    {
+      "id": "MATH-0085",
+      "no": 85,
+      "concept": "math:outfits-6-4-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Kamu punya 6 kemeja, 4 celana, dan 2 pasang sepatu. Berapa kombinasi pakaian berbeda yang bisa dibuat?",
+      "choices": [
+        "48 kombinasi",
+        "42 kombinasi",
+        "54 kombinasi",
+        "46 kombinasi"
+      ],
+      "answer": "48 kombinasi",
+      "aliases": [
+        "48 kombinasi"
+      ],
+      "explanation": "Setiap pilihan dikalikan: 6 x 4 x 2 = 48 kombinasi."
+    },
+    {
+      "id": "MATH-0086",
+      "no": 86,
+      "concept": "math:seating-arrangements-4-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Berapa cara 4 orang duduk berjajar dalam satu baris kursi?",
+      "choices": [
+        "12 cara",
+        "0 cara",
+        "48 cara",
+        "24 cara"
+      ],
+      "answer": "24 cara",
+      "aliases": [
+        "24 cara"
+      ],
+      "explanation": "Kursi pertama punya 4 pilihan, berikutnya 3, dan seterusnya, jadi totalnya 4! = 24 cara."
+    },
+    {
+      "id": "MATH-0087",
+      "no": 87,
+      "concept": "math:seating-arrangements-5-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Berapa cara 5 orang duduk berjajar dalam satu baris kursi?",
+      "choices": [
+        "108 cara",
+        "96 cara",
+        "144 cara",
+        "120 cara"
+      ],
+      "answer": "120 cara",
+      "aliases": [
+        "120 cara"
+      ],
+      "explanation": "Kursi pertama punya 5 pilihan, berikutnya 4, dan seterusnya, jadi totalnya 5! = 120 cara."
+    },
+    {
+      "id": "MATH-0088",
+      "no": 88,
+      "concept": "math:seating-arrangements-6-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Berapa cara 6 orang duduk berjajar dalam satu baris kursi?",
+      "choices": [
+        "720 cara",
+        "708 cara",
+        "696 cara",
+        "744 cara"
+      ],
+      "answer": "720 cara",
+      "aliases": [
+        "720 cara"
+      ],
+      "explanation": "Kursi pertama punya 6 pilihan, berikutnya 5, dan seterusnya, jadi totalnya 6! = 720 cara."
+    },
+    {
+      "id": "MATH-0089",
+      "no": 89,
+      "concept": "math:seating-arrangements-3-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Berapa cara 3 orang duduk berjajar dalam satu baris kursi?",
+      "choices": [
+        "8 cara",
+        "30 cara",
+        "6 cara",
+        "7 cara"
+      ],
+      "answer": "6 cara",
+      "aliases": [
+        "6 cara"
+      ],
+      "explanation": "Kursi pertama punya 3 pilihan, berikutnya 2, dan seterusnya, jadi totalnya 3! = 6 cara."
+    },
+    {
+      "id": "MATH-0090",
+      "no": 90,
+      "concept": "math:seating-arrangements-7-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "Berapa cara 7 orang duduk berjajar dalam satu baris kursi?",
+      "choices": [
+        "5.016 cara",
+        "5.064 cara",
+        "5.040 cara",
+        "5.028 cara"
+      ],
+      "answer": "5.040 cara",
+      "aliases": [
+        "5.040 cara"
+      ],
+      "explanation": "Kursi pertama punya 7 pilihan, berikutnya 6, dan seterusnya, jadi totalnya 7! = 5040 cara."
+    },
+    {
+      "id": "MATH-0091",
+      "no": 91,
+      "concept": "math:savings-sequence-start-10000-step-5000-weeks-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina menabung Rp10.000 pada minggu pertama, lalu menambah tabungan mingguannya sebesar Rp5.000 setiap minggu. Berapa total tabungannya setelah 6 minggu?",
+      "choices": [
+        "Rp145.000",
+        "Rp115.000",
+        "Rp125.000",
+        "Rp135.000"
+      ],
+      "answer": "Rp135.000",
+      "aliases": [
+        "rp135.000"
+      ],
+      "explanation": "Tabungan tiap minggunya Rp10.000 + Rp15.000 + Rp20.000 + Rp25.000 + Rp30.000 + Rp35.000 = Rp135.000."
+    },
+    {
+      "id": "MATH-0092",
+      "no": 92,
+      "concept": "math:savings-sequence-start-20000-step-10000-weeks-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina menabung Rp20.000 pada minggu pertama, lalu menambah tabungan mingguannya sebesar Rp10.000 setiap minggu. Berapa total tabungannya setelah 5 minggu?",
+      "choices": [
+        "Rp190.000",
+        "Rp210.000",
+        "Rp180.000",
+        "Rp200.000"
+      ],
+      "answer": "Rp200.000",
+      "aliases": [
+        "rp200.000"
+      ],
+      "explanation": "Tabungan tiap minggunya Rp20.000 + Rp30.000 + Rp40.000 + Rp50.000 + Rp60.000 = Rp200.000."
+    },
+    {
+      "id": "MATH-0093",
+      "no": 93,
+      "concept": "math:savings-sequence-start-5000-step-5000-weeks-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina menabung Rp5.000 pada minggu pertama, lalu menambah tabungan mingguannya sebesar Rp5.000 setiap minggu. Berapa total tabungannya setelah 8 minggu?",
+      "choices": [
+        "Rp190.000",
+        "Rp180.000",
+        "Rp170.000",
+        "Rp160.000"
+      ],
+      "answer": "Rp180.000",
+      "aliases": [
+        "rp180.000"
+      ],
+      "explanation": "Tabungan tiap minggunya Rp5.000 + Rp10.000 + Rp15.000 + Rp20.000 + Rp25.000 + Rp30.000 + Rp35.000 + Rp40.000 = Rp180.000."
+    },
+    {
+      "id": "MATH-0094",
+      "no": 94,
+      "concept": "math:savings-sequence-start-15000-step-5000-weeks-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina menabung Rp15.000 pada minggu pertama, lalu menambah tabungan mingguannya sebesar Rp5.000 setiap minggu. Berapa total tabungannya setelah 7 minggu?",
+      "choices": [
+        "Rp200.000",
+        "Rp210.000",
+        "Rp190.000",
+        "Rp220.000"
+      ],
+      "answer": "Rp210.000",
+      "aliases": [
+        "rp210.000"
+      ],
+      "explanation": "Tabungan tiap minggunya Rp15.000 + Rp20.000 + Rp25.000 + Rp30.000 + Rp35.000 + Rp40.000 + Rp45.000 = Rp210.000."
+    },
+    {
+      "id": "MATH-0095",
+      "no": 95,
+      "concept": "math:savings-sequence-start-30000-step-10000-weeks-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina menabung Rp30.000 pada minggu pertama, lalu menambah tabungan mingguannya sebesar Rp10.000 setiap minggu. Berapa total tabungannya setelah 4 minggu?",
+      "choices": [
+        "Rp160.000",
+        "Rp190.000",
+        "Rp170.000",
+        "Rp180.000"
+      ],
+      "answer": "Rp180.000",
+      "aliases": [
+        "rp180.000"
+      ],
+      "explanation": "Tabungan tiap minggunya Rp30.000 + Rp40.000 + Rp50.000 + Rp60.000 = Rp180.000."
+    },
+    {
+      "id": "MATH-0096",
+      "no": 96,
+      "concept": "math:bacteria-doubling-100-for-5-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Koloni bakteri berjumlah 100 dan berlipat ganda setiap jam. Berapa jumlahnya setelah 5 jam?",
+      "choices": [
+        "3.100 bakteri",
+        "3.200 bakteri",
+        "3.400 bakteri",
+        "3.000 bakteri"
+      ],
+      "answer": "3.200 bakteri",
+      "aliases": [
+        "3.200 bakteri"
+      ],
+      "explanation": "Setiap jam dikali 2, jadi setelah 5 jam jumlahnya 100 x 2^5 = 3.200."
+    },
+    {
+      "id": "MATH-0097",
+      "no": 97,
+      "concept": "math:bacteria-doubling-50-for-6-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Koloni bakteri berjumlah 50 dan berlipat ganda setiap jam. Berapa jumlahnya setelah 6 jam?",
+      "choices": [
+        "3.150 bakteri",
+        "3.200 bakteri",
+        "3.100 bakteri",
+        "3.300 bakteri"
+      ],
+      "answer": "3.200 bakteri",
+      "aliases": [
+        "3.200 bakteri"
+      ],
+      "explanation": "Setiap jam dikali 2, jadi setelah 6 jam jumlahnya 50 x 2^6 = 3.200."
+    },
+    {
+      "id": "MATH-0098",
+      "no": 98,
+      "concept": "math:bacteria-doubling-200-for-5-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Koloni bakteri berjumlah 200 dan berlipat ganda setiap jam. Berapa jumlahnya setelah 5 jam?",
+      "choices": [
+        "6.800 bakteri",
+        "6.000 bakteri",
+        "6.400 bakteri",
+        "6.200 bakteri"
+      ],
+      "answer": "6.400 bakteri",
+      "aliases": [
+        "6.400 bakteri"
+      ],
+      "explanation": "Setiap jam dikali 2, jadi setelah 5 jam jumlahnya 200 x 2^5 = 6.400."
+    },
+    {
+      "id": "MATH-0099",
+      "no": 99,
+      "concept": "math:bacteria-doubling-10-for-7-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Koloni bakteri berjumlah 10 dan berlipat ganda setiap jam. Berapa jumlahnya setelah 7 jam?",
+      "choices": [
+        "1.270 bakteri",
+        "1.280 bakteri",
+        "1.260 bakteri",
+        "1.300 bakteri"
+      ],
+      "answer": "1.280 bakteri",
+      "aliases": [
+        "1.280 bakteri"
+      ],
+      "explanation": "Setiap jam dikali 2, jadi setelah 7 jam jumlahnya 10 x 2^7 = 1.280."
+    },
+    {
+      "id": "MATH-0100",
+      "no": 100,
+      "concept": "math:bacteria-doubling-1000-for-4-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Koloni bakteri berjumlah 1.000 dan berlipat ganda setiap jam. Berapa jumlahnya setelah 4 jam?",
+      "choices": [
+        "16.000 bakteri",
+        "15.000 bakteri",
+        "14.000 bakteri",
+        "18.000 bakteri"
+      ],
+      "answer": "16.000 bakteri",
+      "aliases": [
+        "16.000 bakteri"
+      ],
+      "explanation": "Setiap jam dikali 2, jadi setelah 4 jam jumlahnya 1.000 x 2^4 = 16.000."
+    },
+    {
+      "id": "MATH-0101",
+      "no": 101,
+      "concept": "math:which-is-prime-21-29-33-39",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Bilangan mana yang merupakan bilangan prima: 21, 29, 33, 39?",
+      "choices": [
+        "33",
+        "39",
+        "21",
+        "29"
+      ],
+      "answer": "29",
+      "aliases": [
+        "29"
+      ],
+      "explanation": "21 = 3 x 7, 33 = 3 x 11, 39 = 3 x 13, sedangkan 29 hanya bisa dibagi 1 dan dirinya sendiri, jadi 29 yang prima."
+    },
+    {
+      "id": "MATH-0102",
+      "no": 102,
+      "concept": "math:which-is-prime-49-51-53-57",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Bilangan mana yang merupakan bilangan prima: 49, 51, 53, 57?",
+      "choices": [
+        "51",
+        "49",
+        "53",
+        "57"
+      ],
+      "answer": "53",
+      "aliases": [
+        "53"
+      ],
+      "explanation": "49 = 7 x 7, 51 = 3 x 17, 57 = 3 x 19, sedangkan 53 hanya bisa dibagi 1 dan dirinya sendiri, jadi 53 yang prima."
+    },
+    {
+      "id": "MATH-0103",
+      "no": 103,
+      "concept": "math:which-is-prime-63-65-67-69",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Bilangan mana yang merupakan bilangan prima: 63, 65, 67, 69?",
+      "choices": [
+        "65",
+        "69",
+        "67",
+        "63"
+      ],
+      "answer": "67",
+      "aliases": [
+        "67"
+      ],
+      "explanation": "63 = 3 x 21, 65 = 5 x 13, 69 = 3 x 23, sedangkan 67 hanya bisa dibagi 1 dan dirinya sendiri, jadi 67 yang prima."
+    },
+    {
+      "id": "MATH-0104",
+      "no": 104,
+      "concept": "math:which-is-prime-77-79-81-85",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Bilangan mana yang merupakan bilangan prima: 77, 79, 81, 85?",
+      "choices": [
+        "85",
+        "79",
+        "77",
+        "81"
+      ],
+      "answer": "79",
+      "aliases": [
+        "79"
+      ],
+      "explanation": "77 = 7 x 11, 81 = 3 x 27, 85 = 5 x 17, sedangkan 79 hanya bisa dibagi 1 dan dirinya sendiri, jadi 79 yang prima."
+    },
+    {
+      "id": "MATH-0105",
+      "no": 105,
+      "concept": "math:which-is-prime-87-89-91-95",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Bilangan mana yang merupakan bilangan prima: 87, 89, 91, 95?",
+      "choices": [
+        "95",
+        "89",
+        "91",
+        "87"
+      ],
+      "answer": "89",
+      "aliases": [
+        "89"
+      ],
+      "explanation": "87 = 3 x 29, 91 = 7 x 13, 95 = 5 x 19, sedangkan 89 hanya bisa dibagi 1 dan dirinya sendiri, jadi 89 yang prima."
+    },
+    {
+      "id": "MATH-0106",
+      "no": 106,
+      "concept": "math:number-of-factors-of-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Berapa banyak faktor positif yang dimiliki bilangan 12?",
+      "choices": [
+        "5 faktor",
+        "4 faktor",
+        "6 faktor",
+        "7 faktor"
+      ],
+      "answer": "6 faktor",
+      "aliases": [
+        "6 faktor"
+      ],
+      "explanation": "Faktor positif 12 adalah 1, 2, 3, 4, 6, 12, ada 6 bilangan."
+    },
+    {
+      "id": "MATH-0107",
+      "no": 107,
+      "concept": "math:number-of-factors-of-18",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Berapa banyak faktor positif yang dimiliki bilangan 18?",
+      "choices": [
+        "5 faktor",
+        "6 faktor",
+        "4 faktor",
+        "7 faktor"
+      ],
+      "answer": "6 faktor",
+      "aliases": [
+        "6 faktor"
+      ],
+      "explanation": "Faktor positif 18 adalah 1, 2, 3, 6, 9, 18, ada 6 bilangan."
+    },
+    {
+      "id": "MATH-0108",
+      "no": 108,
+      "concept": "math:number-of-factors-of-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Berapa banyak faktor positif yang dimiliki bilangan 24?",
+      "choices": [
+        "7 faktor",
+        "6 faktor",
+        "9 faktor",
+        "8 faktor"
+      ],
+      "answer": "8 faktor",
+      "aliases": [
+        "8 faktor"
+      ],
+      "explanation": "Faktor positif 24 adalah 1, 2, 3, 4, 6, 8, 12, 24, ada 8 bilangan."
+    },
+    {
+      "id": "MATH-0109",
+      "no": 109,
+      "concept": "math:number-of-factors-of-36",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Berapa banyak faktor positif yang dimiliki bilangan 36?",
+      "choices": [
+        "7 faktor",
+        "8 faktor",
+        "9 faktor",
+        "10 faktor"
+      ],
+      "answer": "9 faktor",
+      "aliases": [
+        "9 faktor"
+      ],
+      "explanation": "Faktor positif 36 adalah 1, 2, 3, 4, 6, 9, 12, 18, 36, ada 9 bilangan."
+    },
+    {
+      "id": "MATH-0110",
+      "no": 110,
+      "concept": "math:number-of-factors-of-48",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Berapa banyak faktor positif yang dimiliki bilangan 48?",
+      "choices": [
+        "10 faktor",
+        "9 faktor",
+        "11 faktor",
+        "8 faktor"
+      ],
+      "answer": "10 faktor",
+      "aliases": [
+        "10 faktor"
+      ],
+      "explanation": "Faktor positif 48 adalah 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, ada 10 bilangan."
+    },
+    {
+      "id": "MATH-0111",
+      "no": 111,
+      "concept": "math:lcm-bells-6-and-8-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Lonceng A berbunyi setiap 6 menit dan lonceng B setiap 8 menit. Keduanya baru saja berbunyi bersama. Berapa menit lagi keduanya berbunyi bersama?",
+      "choices": [
+        "18 menit",
+        "30 menit",
+        "24 menit",
+        "22 menit"
+      ],
+      "answer": "24 menit",
+      "aliases": [
+        "24 menit"
+      ],
+      "explanation": "Kelipatan 6: 6, 12, 18, 24. Kelipatan 8: 8, 16, 24. Kelipatan persekutuan terkecilnya 24, jadi keduanya berbunyi bersama lagi setelah 24 menit."
+    },
+    {
+      "id": "MATH-0112",
+      "no": 112,
+      "concept": "math:lcm-bells-4-and-10-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Lonceng A berbunyi setiap 4 menit dan lonceng B setiap 10 menit. Keduanya baru saja berbunyi bersama. Berapa menit lagi keduanya berbunyi bersama?",
+      "choices": [
+        "18 menit",
+        "20 menit",
+        "14 menit",
+        "26 menit"
+      ],
+      "answer": "20 menit",
+      "aliases": [
+        "20 menit"
+      ],
+      "explanation": "Kelipatan 4: 4, 8, 12, 16, 20. Kelipatan 10: 10, 20. Kelipatan persekutuan terkecilnya 20, jadi keduanya berbunyi bersama lagi setelah 20 menit."
+    },
+    {
+      "id": "MATH-0113",
+      "no": 113,
+      "concept": "math:lcm-bells-9-and-12-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Lonceng A berbunyi setiap 9 menit dan lonceng B setiap 12 menit. Keduanya baru saja berbunyi bersama. Berapa menit lagi keduanya berbunyi bersama?",
+      "choices": [
+        "30 menit",
+        "42 menit",
+        "34 menit",
+        "36 menit"
+      ],
+      "answer": "36 menit",
+      "aliases": [
+        "36 menit"
+      ],
+      "explanation": "Kelipatan 9: 9, 18, 27, 36. Kelipatan 12: 12, 24, 36. Kelipatan persekutuan terkecilnya 36, jadi keduanya berbunyi bersama lagi setelah 36 menit."
+    },
+    {
+      "id": "MATH-0114",
+      "no": 114,
+      "concept": "math:lcm-bells-15-and-20-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Lonceng A berbunyi setiap 15 menit dan lonceng B setiap 20 menit. Keduanya baru saja berbunyi bersama. Berapa menit lagi keduanya berbunyi bersama?",
+      "choices": [
+        "60 menit",
+        "58 menit",
+        "54 menit",
+        "66 menit"
+      ],
+      "answer": "60 menit",
+      "aliases": [
+        "60 menit"
+      ],
+      "explanation": "Kelipatan 15: 15, 30, 45, 60. Kelipatan 20: 20, 40, 60. Kelipatan persekutuan terkecilnya 60, jadi keduanya berbunyi bersama lagi setelah 60 menit."
+    },
+    {
+      "id": "MATH-0115",
+      "no": 115,
+      "concept": "math:lcm-bells-8-and-12-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Lonceng A berbunyi setiap 8 menit dan lonceng B setiap 12 menit. Keduanya baru saja berbunyi bersama. Berapa menit lagi keduanya berbunyi bersama?",
+      "choices": [
+        "18 menit",
+        "22 menit",
+        "24 menit",
+        "30 menit"
+      ],
+      "answer": "24 menit",
+      "aliases": [
+        "24 menit"
+      ],
+      "explanation": "Kelipatan 8: 8, 16, 24. Kelipatan 12: 12, 24. Kelipatan persekutuan terkecilnya 24, jadi keduanya berbunyi bersama lagi setelah 24 menit."
+    },
+    {
+      "id": "MATH-0116",
+      "no": 116,
+      "concept": "math:gcd-ribbon-24-and-36-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Dua pita sepanjang 24 cm dan 36 cm dipotong menjadi potongan sama panjang tanpa sisa, sepanjang mungkin. Berapa panjang tiap potongan?",
+      "choices": [
+        "12 cm",
+        "10 cm",
+        "14 cm",
+        "8 cm"
+      ],
+      "answer": "12 cm",
+      "aliases": [
+        "12 cm"
+      ],
+      "explanation": "24 = 12 x 2 dan 36 = 12 x 3, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 12 cm."
+    },
+    {
+      "id": "MATH-0117",
+      "no": 117,
+      "concept": "math:gcd-ribbon-18-and-30-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Dua pita sepanjang 18 cm dan 30 cm dipotong menjadi potongan sama panjang tanpa sisa, sepanjang mungkin. Berapa panjang tiap potongan?",
+      "choices": [
+        "2 cm",
+        "6 cm",
+        "4 cm",
+        "8 cm"
+      ],
+      "answer": "6 cm",
+      "aliases": [
+        "6 cm"
+      ],
+      "explanation": "18 = 6 x 3 dan 30 = 6 x 5, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 6 cm."
+    },
+    {
+      "id": "MATH-0118",
+      "no": 118,
+      "concept": "math:gcd-ribbon-40-and-60-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Dua pita sepanjang 40 cm dan 60 cm dipotong menjadi potongan sama panjang tanpa sisa, sepanjang mungkin. Berapa panjang tiap potongan?",
+      "choices": [
+        "18 cm",
+        "16 cm",
+        "22 cm",
+        "20 cm"
+      ],
+      "answer": "20 cm",
+      "aliases": [
+        "20 cm"
+      ],
+      "explanation": "40 = 20 x 2 dan 60 = 20 x 3, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 20 cm."
+    },
+    {
+      "id": "MATH-0119",
+      "no": 119,
+      "concept": "math:gcd-ribbon-27-and-45-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Dua pita sepanjang 27 cm dan 45 cm dipotong menjadi potongan sama panjang tanpa sisa, sepanjang mungkin. Berapa panjang tiap potongan?",
+      "choices": [
+        "7 cm",
+        "5 cm",
+        "11 cm",
+        "9 cm"
+      ],
+      "answer": "9 cm",
+      "aliases": [
+        "9 cm"
+      ],
+      "explanation": "27 = 9 x 3 dan 45 = 9 x 5, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 9 cm."
+    },
+    {
+      "id": "MATH-0120",
+      "no": 120,
+      "concept": "math:gcd-ribbon-56-and-84-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Dua pita sepanjang 56 cm dan 84 cm dipotong menjadi potongan sama panjang tanpa sisa, sepanjang mungkin. Berapa panjang tiap potongan?",
+      "choices": [
+        "30 cm",
+        "24 cm",
+        "26 cm",
+        "28 cm"
+      ],
+      "answer": "28 cm",
+      "aliases": [
+        "28 cm"
+      ],
+      "explanation": "56 = 28 x 2 dan 84 = 28 x 3, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 28 cm."
+    },
+    {
+      "id": "MATH-0121",
+      "no": 121,
+      "concept": "math:parity-case-1",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Tanpa menghitung, hasil kali dua bilangan ganjil pasti bilangan apa?",
+      "choices": [
+        "genap",
+        "prima",
+        "negatif",
+        "ganjil"
+      ],
+      "answer": "ganjil",
+      "aliases": [
+        "ganjil"
+      ],
+      "explanation": "Ganjil dikali ganjil selalu ganjil, misalnya 3 x 5 = 15."
+    },
+    {
+      "id": "MATH-0122",
+      "no": 122,
+      "concept": "math:parity-case-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Tanpa menghitung, jumlah dua bilangan ganjil pasti bilangan apa?",
+      "choices": [
+        "prima",
+        "ganjil",
+        "negatif",
+        "genap"
+      ],
+      "answer": "genap",
+      "aliases": [
+        "genap"
+      ],
+      "explanation": "Ganjil ditambah ganjil selalu genap, misalnya 3 + 5 = 8."
+    },
+    {
+      "id": "MATH-0123",
+      "no": 123,
+      "concept": "math:parity-case-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Tanpa menghitung, jumlah bilangan genap dan bilangan ganjil pasti bilangan apa?",
+      "choices": [
+        "ganjil",
+        "genap",
+        "negatif",
+        "prima"
+      ],
+      "answer": "ganjil",
+      "aliases": [
+        "ganjil"
+      ],
+      "explanation": "Genap ditambah ganjil selalu ganjil, misalnya 4 + 5 = 9."
+    },
+    {
+      "id": "MATH-0124",
+      "no": 124,
+      "concept": "math:parity-case-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Tanpa menghitung, hasil kali bilangan genap dan bilangan bulat apa pun pasti bilangan apa?",
+      "choices": [
+        "prima",
+        "ganjil",
+        "genap",
+        "negatif"
+      ],
+      "answer": "genap",
+      "aliases": [
+        "genap"
+      ],
+      "explanation": "Bilangan genap mengandung faktor 2, jadi hasil kalinya selalu genap."
+    },
+    {
+      "id": "MATH-0125",
+      "no": 125,
+      "concept": "math:parity-case-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Tanpa menghitung, selisih dua bilangan genap pasti bilangan apa?",
+      "choices": [
+        "negatif",
+        "ganjil",
+        "prima",
+        "genap"
+      ],
+      "answer": "genap",
+      "aliases": [
+        "genap"
+      ],
+      "explanation": "Genap dikurangi genap selalu genap, misalnya 10 - 4 = 6."
+    },
+    {
+      "id": "MATH-0126",
+      "no": 126,
+      "concept": "math:paper-folding-5-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Selembar kertas dilipat dua sebanyak 5 kali. Berapa lapis kertas yang terbentuk?",
+      "choices": [
+        "16 lapis",
+        "48 lapis",
+        "32 lapis",
+        "24 lapis"
+      ],
+      "answer": "32 lapis",
+      "aliases": [
+        "32 lapis"
+      ],
+      "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^5 = 32 lapis."
+    },
+    {
+      "id": "MATH-0127",
+      "no": 127,
+      "concept": "math:paper-folding-6-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Selembar kertas dilipat dua sebanyak 6 kali. Berapa lapis kertas yang terbentuk?",
+      "choices": [
+        "64 lapis",
+        "56 lapis",
+        "48 lapis",
+        "80 lapis"
+      ],
+      "answer": "64 lapis",
+      "aliases": [
+        "64 lapis"
+      ],
+      "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^6 = 64 lapis."
+    },
+    {
+      "id": "MATH-0128",
+      "no": 128,
+      "concept": "math:paper-folding-7-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Selembar kertas dilipat dua sebanyak 7 kali. Berapa lapis kertas yang terbentuk?",
+      "choices": [
+        "128 lapis",
+        "120 lapis",
+        "144 lapis",
+        "112 lapis"
+      ],
+      "answer": "128 lapis",
+      "aliases": [
+        "128 lapis"
+      ],
+      "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^7 = 128 lapis."
+    },
+    {
+      "id": "MATH-0129",
+      "no": 129,
+      "concept": "math:paper-folding-8-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Selembar kertas dilipat dua sebanyak 8 kali. Berapa lapis kertas yang terbentuk?",
+      "choices": [
+        "248 lapis",
+        "272 lapis",
+        "256 lapis",
+        "240 lapis"
+      ],
+      "answer": "256 lapis",
+      "aliases": [
+        "256 lapis"
+      ],
+      "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^8 = 256 lapis."
+    },
+    {
+      "id": "MATH-0130",
+      "no": 130,
+      "concept": "math:paper-folding-10-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "Selembar kertas dilipat dua sebanyak 10 kali. Berapa lapis kertas yang terbentuk?",
+      "choices": [
+        "1.024 lapis",
+        "1.016 lapis",
+        "1.008 lapis",
+        "1.040 lapis"
+      ],
+      "answer": "1.024 lapis",
+      "aliases": [
+        "1.024 lapis"
+      ],
+      "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^10 = 1024 lapis."
+    },
+    {
+      "id": "MATH-0131",
+      "no": 131,
+      "concept": "math:square-garden-side-area-81",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun berbentuk persegi mempunyai luas 81 meter persegi. Berapa panjang sisi kebun itu?",
+      "choices": [
+        "9 m",
+        "8 m",
+        "6 m",
+        "12 m"
+      ],
+      "answer": "9 m",
+      "aliases": [
+        "9 m"
+      ],
+      "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 81 = 9 m."
+    },
+    {
+      "id": "MATH-0132",
+      "no": 132,
+      "concept": "math:square-garden-side-area-144",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun berbentuk persegi mempunyai luas 144 meter persegi. Berapa panjang sisi kebun itu?",
+      "choices": [
+        "15 m",
+        "11 m",
+        "12 m",
+        "9 m"
+      ],
+      "answer": "12 m",
+      "aliases": [
+        "12 m"
+      ],
+      "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 144 = 12 m."
+    },
+    {
+      "id": "MATH-0133",
+      "no": 133,
+      "concept": "math:square-garden-side-area-225",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun berbentuk persegi mempunyai luas 225 meter persegi. Berapa panjang sisi kebun itu?",
+      "choices": [
+        "15 m",
+        "18 m",
+        "14 m",
+        "12 m"
+      ],
+      "answer": "15 m",
+      "aliases": [
+        "15 m"
+      ],
+      "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 225 = 15 m."
+    },
+    {
+      "id": "MATH-0134",
+      "no": 134,
+      "concept": "math:square-garden-side-area-400",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun berbentuk persegi mempunyai luas 400 meter persegi. Berapa panjang sisi kebun itu?",
+      "choices": [
+        "23 m",
+        "20 m",
+        "17 m",
+        "19 m"
+      ],
+      "answer": "20 m",
+      "aliases": [
+        "20 m"
+      ],
+      "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 400 = 20 m."
+    },
+    {
+      "id": "MATH-0135",
+      "no": 135,
+      "concept": "math:square-garden-side-area-625",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kebun berbentuk persegi mempunyai luas 625 meter persegi. Berapa panjang sisi kebun itu?",
+      "choices": [
+        "24 m",
+        "28 m",
+        "22 m",
+        "25 m"
+      ],
+      "answer": "25 m",
+      "aliases": [
+        "25 m"
+      ],
+      "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 625 = 25 m."
+    },
+    {
+      "id": "MATH-0136",
+      "no": 136,
+      "concept": "math:recipe-scale-200g-for-4-to-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Resep untuk 4 orang membutuhkan 200 gram tepung. Berapa gram tepung untuk 10 orang dengan resep yang sama?",
+      "choices": [
+        "450 gram",
+        "500 gram",
+        "400 gram",
+        "550 gram"
+      ],
+      "answer": "500 gram",
+      "aliases": [
+        "500 gram"
+      ],
+      "explanation": "Per orang perlu 50 gram, jadi untuk 10 orang perlu 10 x 50 = 500 gram."
+    },
+    {
+      "id": "MATH-0137",
+      "no": 137,
+      "concept": "math:recipe-scale-150g-for-2-to-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Resep untuk 2 orang membutuhkan 150 gram tepung. Berapa gram tepung untuk 6 orang dengan resep yang sama?",
+      "choices": [
+        "350 gram",
+        "400 gram",
+        "500 gram",
+        "450 gram"
+      ],
+      "answer": "450 gram",
+      "aliases": [
+        "450 gram"
+      ],
+      "explanation": "Per orang perlu 75 gram, jadi untuk 6 orang perlu 6 x 75 = 450 gram."
+    },
+    {
+      "id": "MATH-0138",
+      "no": 138,
+      "concept": "math:recipe-scale-300g-for-6-to-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Resep untuk 6 orang membutuhkan 300 gram tepung. Berapa gram tepung untuk 9 orang dengan resep yang sama?",
+      "choices": [
+        "450 gram",
+        "400 gram",
+        "500 gram",
+        "350 gram"
+      ],
+      "answer": "450 gram",
+      "aliases": [
+        "450 gram"
+      ],
+      "explanation": "Per orang perlu 50 gram, jadi untuk 9 orang perlu 9 x 50 = 450 gram."
+    },
+    {
+      "id": "MATH-0139",
+      "no": 139,
+      "concept": "math:recipe-scale-400g-for-8-to-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Resep untuk 8 orang membutuhkan 400 gram tepung. Berapa gram tepung untuk 6 orang dengan resep yang sama?",
+      "choices": [
+        "350 gram",
+        "250 gram",
+        "300 gram",
+        "200 gram"
+      ],
+      "answer": "300 gram",
+      "aliases": [
+        "300 gram"
+      ],
+      "explanation": "Per orang perlu 50 gram, jadi untuk 6 orang perlu 6 x 50 = 300 gram."
+    },
+    {
+      "id": "MATH-0140",
+      "no": 140,
+      "concept": "math:recipe-scale-250g-for-5-to-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Resep untuk 5 orang membutuhkan 250 gram tepung. Berapa gram tepung untuk 12 orang dengan resep yang sama?",
+      "choices": [
+        "500 gram",
+        "650 gram",
+        "550 gram",
+        "600 gram"
+      ],
+      "answer": "600 gram",
+      "aliases": [
+        "600 gram"
+      ],
+      "explanation": "Per orang perlu 50 gram, jadi untuk 12 orang perlu 12 x 50 = 600 gram."
+    },
+    {
+      "id": "MATH-0141",
+      "no": 141,
+      "concept": "math:map-scale-1cm-5km-distance-4cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pada peta, 1 cm mewakili 5 km. Dua kota berjarak 4 cm pada peta. Berapa jarak sebenarnya?",
+      "choices": [
+        "25 km",
+        "10 km",
+        "15 km",
+        "20 km"
+      ],
+      "answer": "20 km",
+      "aliases": [
+        "20 km"
+      ],
+      "explanation": "Jarak sebenarnya 4 x 5 = 20 km."
+    },
+    {
+      "id": "MATH-0142",
+      "no": 142,
+      "concept": "math:map-scale-1cm-2km-distance-7cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pada peta, 1 cm mewakili 2 km. Dua kota berjarak 7 cm pada peta. Berapa jarak sebenarnya?",
+      "choices": [
+        "4 km",
+        "19 km",
+        "9 km",
+        "14 km"
+      ],
+      "answer": "14 km",
+      "aliases": [
+        "14 km"
+      ],
+      "explanation": "Jarak sebenarnya 7 x 2 = 14 km."
+    },
+    {
+      "id": "MATH-0143",
+      "no": 143,
+      "concept": "math:map-scale-1cm-10km-distance-3cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pada peta, 1 cm mewakili 10 km. Dua kota berjarak 3 cm pada peta. Berapa jarak sebenarnya?",
+      "choices": [
+        "35 km",
+        "30 km",
+        "20 km",
+        "25 km"
+      ],
+      "answer": "30 km",
+      "aliases": [
+        "30 km"
+      ],
+      "explanation": "Jarak sebenarnya 3 x 10 = 30 km."
+    },
+    {
+      "id": "MATH-0144",
+      "no": 144,
+      "concept": "math:map-scale-1cm-4km-distance-6cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pada peta, 1 cm mewakili 4 km. Dua kota berjarak 6 cm pada peta. Berapa jarak sebenarnya?",
+      "choices": [
+        "24 km",
+        "14 km",
+        "29 km",
+        "19 km"
+      ],
+      "answer": "24 km",
+      "aliases": [
+        "24 km"
+      ],
+      "explanation": "Jarak sebenarnya 6 x 4 = 24 km."
+    },
+    {
+      "id": "MATH-0145",
+      "no": 145,
+      "concept": "math:map-scale-1cm-8km-distance-5cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pada peta, 1 cm mewakili 8 km. Dua kota berjarak 5 cm pada peta. Berapa jarak sebenarnya?",
+      "choices": [
+        "40 km",
+        "45 km",
+        "30 km",
+        "35 km"
+      ],
+      "answer": "40 km",
+      "aliases": [
+        "40 km"
+      ],
+      "explanation": "Jarak sebenarnya 5 x 8 = 40 km."
+    },
+    {
+      "id": "MATH-0146",
+      "no": 146,
+      "concept": "math:ribbon-3m-minus-120cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "Pita sepanjang 3 meter dipotong 120 cm. Berapa cm pita yang tersisa?",
+      "choices": [
+        "140 cm",
+        "200 cm",
+        "160 cm",
+        "180 cm"
+      ],
+      "answer": "180 cm",
+      "aliases": [
+        "180 cm"
+      ],
+      "explanation": "3 meter = 300 cm, tersisa 300 - 120 = 180 cm."
+    },
+    {
+      "id": "MATH-0147",
+      "no": 147,
+      "concept": "math:ribbon-5m-minus-275cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "Pita sepanjang 5 meter dipotong 275 cm. Berapa cm pita yang tersisa?",
+      "choices": [
+        "205 cm",
+        "245 cm",
+        "225 cm",
+        "185 cm"
+      ],
+      "answer": "225 cm",
+      "aliases": [
+        "225 cm"
+      ],
+      "explanation": "5 meter = 500 cm, tersisa 500 - 275 = 225 cm."
+    },
+    {
+      "id": "MATH-0148",
+      "no": 148,
+      "concept": "math:ribbon-2m-minus-85cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "Pita sepanjang 2 meter dipotong 85 cm. Berapa cm pita yang tersisa?",
+      "choices": [
+        "135 cm",
+        "115 cm",
+        "75 cm",
+        "95 cm"
+      ],
+      "answer": "115 cm",
+      "aliases": [
+        "115 cm"
+      ],
+      "explanation": "2 meter = 200 cm, tersisa 200 - 85 = 115 cm."
+    },
+    {
+      "id": "MATH-0149",
+      "no": 149,
+      "concept": "math:ribbon-4m-minus-160cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "Pita sepanjang 4 meter dipotong 160 cm. Berapa cm pita yang tersisa?",
+      "choices": [
+        "240 cm",
+        "220 cm",
+        "260 cm",
+        "200 cm"
+      ],
+      "answer": "240 cm",
+      "aliases": [
+        "240 cm"
+      ],
+      "explanation": "4 meter = 400 cm, tersisa 400 - 160 = 240 cm."
+    },
+    {
+      "id": "MATH-0150",
+      "no": 150,
+      "concept": "math:ribbon-6m-minus-340cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "Pita sepanjang 6 meter dipotong 340 cm. Berapa cm pita yang tersisa?",
+      "choices": [
+        "240 cm",
+        "220 cm",
+        "260 cm",
+        "280 cm"
+      ],
+      "answer": "260 cm",
+      "aliases": [
+        "260 cm"
+      ],
+      "explanation": "6 meter = 600 cm, tersisa 600 - 340 = 260 cm."
+    },
+    {
+      "id": "MATH-0151",
+      "no": 151,
+      "concept": "math:estimate-product-49-times-21",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Tanpa kalkulator, perkiraan terdekat untuk 49 x 21 adalah berapa?",
+      "choices": [
+        "500",
+        "1.000",
+        "1.500",
+        "800"
+      ],
+      "answer": "1.000",
+      "aliases": [
+        "1.000"
+      ],
+      "explanation": "49 kira-kira 50 dan 21 kira-kira 20, hasil kalinya sekitar 1.000."
+    },
+    {
+      "id": "MATH-0152",
+      "no": 152,
+      "concept": "math:estimate-product-198-times-51",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Tanpa kalkulator, perkiraan terdekat untuk 198 x 51 adalah berapa?",
+      "choices": [
+        "10.500",
+        "9.800",
+        "9.500",
+        "10.000"
+      ],
+      "answer": "10.000",
+      "aliases": [
+        "10.000"
+      ],
+      "explanation": "198 kira-kira 200 dan 51 kira-kira 50, hasil kalinya sekitar 10.000."
+    },
+    {
+      "id": "MATH-0153",
+      "no": 153,
+      "concept": "math:estimate-product-79-times-32",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Tanpa kalkulator, perkiraan terdekat untuk 79 x 32 adalah berapa?",
+      "choices": [
+        "1.900",
+        "2.400",
+        "2.200",
+        "2.900"
+      ],
+      "answer": "2.400",
+      "aliases": [
+        "2.400"
+      ],
+      "explanation": "79 kira-kira 80 dan 32 kira-kira 30, hasil kalinya sekitar 2.400."
+    },
+    {
+      "id": "MATH-0154",
+      "no": 154,
+      "concept": "math:estimate-product-305-times-19",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Tanpa kalkulator, perkiraan terdekat untuk 305 x 19 adalah berapa?",
+      "choices": [
+        "6.000",
+        "5.200",
+        "6.500",
+        "5.500"
+      ],
+      "answer": "6.000",
+      "aliases": [
+        "6.000"
+      ],
+      "explanation": "305 kira-kira 300 dan 19 kira-kira 20, hasil kalinya sekitar 6.000."
+    },
+    {
+      "id": "MATH-0155",
+      "no": 155,
+      "concept": "math:estimate-product-62-times-48",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Tanpa kalkulator, perkiraan terdekat untuk 62 x 48 adalah berapa?",
+      "choices": [
+        "2.800",
+        "3.000",
+        "3.500",
+        "2.500"
+      ],
+      "answer": "3.000",
+      "aliases": [
+        "3.000"
+      ],
+      "explanation": "62 kira-kira 60 dan 48 kira-kira 50, hasil kalinya sekitar 3.000."
+    },
+    {
+      "id": "MATH-0156",
+      "no": 156,
+      "concept": "math:unknown-number-3x-plus-5-equals-26",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "Sebuah bilangan dikali 3 lalu ditambah 5 hasilnya 26. Berapa bilangan itu?",
+      "choices": [
+        "10",
+        "6",
+        "4",
+        "7"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Balikkan operasinya: (26 - 5) / 3 = 7."
+    },
+    {
+      "id": "MATH-0157",
+      "no": 157,
+      "concept": "math:unknown-number-4x-plus-7-equals-39",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "Sebuah bilangan dikali 4 lalu ditambah 7 hasilnya 39. Berapa bilangan itu?",
+      "choices": [
+        "5",
+        "7",
+        "8",
+        "11"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Balikkan operasinya: (39 - 7) / 4 = 8."
+    },
+    {
+      "id": "MATH-0158",
+      "no": 158,
+      "concept": "math:unknown-number-5x-plus-4-equals-44",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "Sebuah bilangan dikali 5 lalu ditambah 4 hasilnya 44. Berapa bilangan itu?",
+      "choices": [
+        "11",
+        "8",
+        "5",
+        "7"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Balikkan operasinya: (44 - 4) / 5 = 8."
+    },
+    {
+      "id": "MATH-0159",
+      "no": 159,
+      "concept": "math:unknown-number-2x-plus-13-equals-41",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "Sebuah bilangan dikali 2 lalu ditambah 13 hasilnya 41. Berapa bilangan itu?",
+      "choices": [
+        "14",
+        "11",
+        "13",
+        "17"
+      ],
+      "answer": "14",
+      "aliases": [
+        "14"
+      ],
+      "explanation": "Balikkan operasinya: (41 - 13) / 2 = 14."
+    },
+    {
+      "id": "MATH-0160",
+      "no": 160,
+      "concept": "math:unknown-number-6x-plus-3-equals-51",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "Sebuah bilangan dikali 6 lalu ditambah 3 hasilnya 51. Berapa bilangan itu?",
+      "choices": [
+        "7",
+        "8",
+        "5",
+        "11"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Balikkan operasinya: (51 - 3) / 6 = 8."
+    },
+    {
+      "id": "MATH-0161",
+      "no": 161,
+      "concept": "math:budget-max-items-100000-at-12000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu punya Rp100.000 dan harga satu buku Rp12.000. Berapa buku terbanyak yang bisa dibeli?",
+      "choices": [
+        "8 buku",
+        "9 buku",
+        "7 buku",
+        "6 buku"
+      ],
+      "answer": "8 buku",
+      "aliases": [
+        "8 buku"
+      ],
+      "explanation": "8 buku berharga Rp96.000, sedangkan 9 buku melebihi uangmu, jadi maksimum 8 buku."
+    },
+    {
+      "id": "MATH-0162",
+      "no": 162,
+      "concept": "math:budget-max-items-75000-at-11000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu punya Rp75.000 dan harga satu buku Rp11.000. Berapa buku terbanyak yang bisa dibeli?",
+      "choices": [
+        "4 buku",
+        "6 buku",
+        "5 buku",
+        "7 buku"
+      ],
+      "answer": "6 buku",
+      "aliases": [
+        "6 buku"
+      ],
+      "explanation": "6 buku berharga Rp66.000, sedangkan 7 buku melebihi uangmu, jadi maksimum 6 buku."
+    },
+    {
+      "id": "MATH-0163",
+      "no": 163,
+      "concept": "math:budget-max-items-200000-at-30000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu punya Rp200.000 dan harga satu buku Rp30.000. Berapa buku terbanyak yang bisa dibeli?",
+      "choices": [
+        "6 buku",
+        "4 buku",
+        "7 buku",
+        "5 buku"
+      ],
+      "answer": "6 buku",
+      "aliases": [
+        "6 buku"
+      ],
+      "explanation": "6 buku berharga Rp180.000, sedangkan 7 buku melebihi uangmu, jadi maksimum 6 buku."
+    },
+    {
+      "id": "MATH-0164",
+      "no": 164,
+      "concept": "math:budget-max-items-50000-at-7000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu punya Rp50.000 dan harga satu buku Rp7.000. Berapa buku terbanyak yang bisa dibeli?",
+      "choices": [
+        "5 buku",
+        "6 buku",
+        "8 buku",
+        "7 buku"
+      ],
+      "answer": "7 buku",
+      "aliases": [
+        "7 buku"
+      ],
+      "explanation": "7 buku berharga Rp49.000, sedangkan 8 buku melebihi uangmu, jadi maksimum 7 buku."
+    },
+    {
+      "id": "MATH-0165",
+      "no": 165,
+      "concept": "math:budget-max-items-150000-at-22000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "Kamu punya Rp150.000 dan harga satu buku Rp22.000. Berapa buku terbanyak yang bisa dibeli?",
+      "choices": [
+        "7 buku",
+        "6 buku",
+        "4 buku",
+        "5 buku"
+      ],
+      "answer": "6 buku",
+      "aliases": [
+        "6 buku"
+      ],
+      "explanation": "6 buku berharga Rp132.000, sedangkan 7 buku melebihi uangmu, jadi maksimum 6 buku."
+    },
+    {
+      "id": "MATH-0166",
+      "no": 166,
+      "concept": "math:compare-fractions-3-4-vs-5-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan mana yang lebih besar, 3/4 atau 5/8?",
+      "choices": [
+        "Tidak bisa dibandingkan",
+        "Sama besar",
+        "5/8",
+        "3/4"
+      ],
+      "answer": "3/4",
+      "aliases": [
+        "3/4"
+      ],
+      "explanation": "Samakan penyebutnya: 3/4 = 24/32 dan 5/8 = 20/32, jadi 3/4 lebih besar."
+    },
+    {
+      "id": "MATH-0167",
+      "no": 167,
+      "concept": "math:compare-fractions-2-3-vs-3-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan mana yang lebih besar, 2/3 atau 3/5?",
+      "choices": [
+        "Sama besar",
+        "Tidak bisa dibandingkan",
+        "2/3",
+        "3/5"
+      ],
+      "answer": "2/3",
+      "aliases": [
+        "2/3"
+      ],
+      "explanation": "Samakan penyebutnya: 2/3 = 10/15 dan 3/5 = 9/15, jadi 2/3 lebih besar."
+    },
+    {
+      "id": "MATH-0168",
+      "no": 168,
+      "concept": "math:compare-fractions-5-6-vs-7-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan mana yang lebih besar, 5/6 atau 7/9?",
+      "choices": [
+        "7/9",
+        "Tidak bisa dibandingkan",
+        "5/6",
+        "Sama besar"
+      ],
+      "answer": "5/6",
+      "aliases": [
+        "5/6"
+      ],
+      "explanation": "Samakan penyebutnya: 5/6 = 45/54 dan 7/9 = 42/54, jadi 5/6 lebih besar."
+    },
+    {
+      "id": "MATH-0169",
+      "no": 169,
+      "concept": "math:compare-fractions-4-7-vs-3-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan mana yang lebih besar, 4/7 atau 3/5?",
+      "choices": [
+        "Sama besar",
+        "Tidak bisa dibandingkan",
+        "4/7",
+        "3/5"
+      ],
+      "answer": "3/5",
+      "aliases": [
+        "3/5"
+      ],
+      "explanation": "Samakan penyebutnya: 4/7 = 20/35 dan 3/5 = 21/35, jadi 3/5 lebih besar."
+    },
+    {
+      "id": "MATH-0170",
+      "no": 170,
+      "concept": "math:compare-fractions-7-10-vs-2-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan mana yang lebih besar, 7/10 atau 2/3?",
+      "choices": [
+        "Sama besar",
+        "2/3",
+        "7/10",
+        "Tidak bisa dibandingkan"
+      ],
+      "answer": "7/10",
+      "aliases": [
+        "7/10"
+      ],
+      "explanation": "Samakan penyebutnya: 7/10 = 21/30 dan 2/3 = 20/30, jadi 7/10 lebih besar."
+    },
+    {
+      "id": "MATH-0171",
+      "no": 171,
+      "concept": "math:equivalent-fraction-2-3-denominator-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan 2/3 sama dengan berapa per 12? Isi pembilang yang hilang.",
+      "choices": [
+        "6",
+        "10",
+        "4",
+        "8"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Penyebut dikali 4, jadi pembilang juga dikali 4: 2 x 4 = 8."
+    },
+    {
+      "id": "MATH-0172",
+      "no": 172,
+      "concept": "math:equivalent-fraction-3-5-denominator-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan 3/5 sama dengan berapa per 15? Isi pembilang yang hilang.",
+      "choices": [
+        "9",
+        "11",
+        "5",
+        "7"
+      ],
+      "answer": "9",
+      "aliases": [
+        "9"
+      ],
+      "explanation": "Penyebut dikali 3, jadi pembilang juga dikali 3: 3 x 3 = 9."
+    },
+    {
+      "id": "MATH-0173",
+      "no": 173,
+      "concept": "math:equivalent-fraction-4-7-denominator-35",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan 4/7 sama dengan berapa per 35? Isi pembilang yang hilang.",
+      "choices": [
+        "18",
+        "16",
+        "22",
+        "20"
+      ],
+      "answer": "20",
+      "aliases": [
+        "20"
+      ],
+      "explanation": "Penyebut dikali 5, jadi pembilang juga dikali 5: 4 x 5 = 20."
+    },
+    {
+      "id": "MATH-0174",
+      "no": 174,
+      "concept": "math:equivalent-fraction-5-8-denominator-32",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan 5/8 sama dengan berapa per 32? Isi pembilang yang hilang.",
+      "choices": [
+        "20",
+        "22",
+        "16",
+        "18"
+      ],
+      "answer": "20",
+      "aliases": [
+        "20"
+      ],
+      "explanation": "Penyebut dikali 4, jadi pembilang juga dikali 4: 5 x 4 = 20."
+    },
+    {
+      "id": "MATH-0175",
+      "no": 175,
+      "concept": "math:equivalent-fraction-3-4-denominator-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Pecahan 3/4 sama dengan berapa per 24? Isi pembilang yang hilang.",
+      "choices": [
+        "14",
+        "18",
+        "16",
+        "20"
+      ],
+      "answer": "18",
+      "aliases": [
+        "18"
+      ],
+      "explanation": "Penyebut dikali 6, jadi pembilang juga dikali 6: 3 x 6 = 18."
+    },
+    {
+      "id": "MATH-0176",
+      "no": 176,
+      "concept": "math:mean-of-70-80-90-100",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Nilai ulangan seorang siswa adalah 70, 80, 90, 100. Berapa nilai rata-ratanya?",
+      "choices": [
+        "85",
+        "83",
+        "80",
+        "87"
+      ],
+      "answer": "85",
+      "aliases": [
+        "85"
+      ],
+      "explanation": "Jumlah nilainya 340 dibagi 4 ulangan = 85."
+    },
+    {
+      "id": "MATH-0177",
+      "no": 177,
+      "concept": "math:mean-of-60-75-85-80",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Nilai ulangan seorang siswa adalah 60, 75, 85, 80. Berapa nilai rata-ratanya?",
+      "choices": [
+        "77",
+        "70",
+        "75",
+        "73"
+      ],
+      "answer": "75",
+      "aliases": [
+        "75"
+      ],
+      "explanation": "Jumlah nilainya 300 dibagi 4 ulangan = 75."
+    },
+    {
+      "id": "MATH-0178",
+      "no": 178,
+      "concept": "math:mean-of-90-85-95-80-100",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Nilai ulangan seorang siswa adalah 90, 85, 95, 80, 100. Berapa nilai rata-ratanya?",
+      "choices": [
+        "90",
+        "85",
+        "88",
+        "92"
+      ],
+      "answer": "90",
+      "aliases": [
+        "90"
+      ],
+      "explanation": "Jumlah nilainya 450 dibagi 5 ulangan = 90."
+    },
+    {
+      "id": "MATH-0179",
+      "no": 179,
+      "concept": "math:mean-of-72-84-90-78",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Nilai ulangan seorang siswa adalah 72, 84, 90, 78. Berapa nilai rata-ratanya?",
+      "choices": [
+        "76",
+        "83",
+        "79",
+        "81"
+      ],
+      "answer": "81",
+      "aliases": [
+        "81"
+      ],
+      "explanation": "Jumlah nilainya 324 dibagi 4 ulangan = 81."
+    },
+    {
+      "id": "MATH-0180",
+      "no": 180,
+      "concept": "math:mean-of-88-92-84-96-90",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Nilai ulangan seorang siswa adalah 88, 92, 84, 96, 90. Berapa nilai rata-ratanya?",
+      "choices": [
+        "85",
+        "92",
+        "88",
+        "90"
+      ],
+      "answer": "90",
+      "aliases": [
+        "90"
+      ],
+      "explanation": "Jumlah nilainya 450 dibagi 5 ulangan = 90."
+    },
+    {
+      "id": "MATH-0181",
+      "no": 181,
+      "concept": "math:median-of-12-7-20-15-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa median dari data 12, 7, 20, 15, 9?",
+      "choices": [
+        "10",
+        "12",
+        "8",
+        "14"
+      ],
+      "answer": "12",
+      "aliases": [
+        "12"
+      ],
+      "explanation": "Setelah diurutkan menjadi 7, 9, 12, 15, 20, nilai tengahnya adalah 12."
+    },
+    {
+      "id": "MATH-0182",
+      "no": 182,
+      "concept": "math:median-of-30-18-25-40-22",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa median dari data 30, 18, 25, 40, 22?",
+      "choices": [
+        "25",
+        "23",
+        "27",
+        "21"
+      ],
+      "answer": "25",
+      "aliases": [
+        "25"
+      ],
+      "explanation": "Setelah diurutkan menjadi 18, 22, 25, 30, 40, nilai tengahnya adalah 25."
+    },
+    {
+      "id": "MATH-0183",
+      "no": 183,
+      "concept": "math:median-of-5-9-3-11-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa median dari data 5, 9, 3, 11, 7?",
+      "choices": [
+        "5",
+        "7",
+        "3",
+        "9"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Setelah diurutkan menjadi 3, 5, 7, 9, 11, nilai tengahnya adalah 7."
+    },
+    {
+      "id": "MATH-0184",
+      "no": 184,
+      "concept": "math:median-of-100-80-90-70-110",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa median dari data 100, 80, 90, 70, 110?",
+      "choices": [
+        "92",
+        "88",
+        "86",
+        "90"
+      ],
+      "answer": "90",
+      "aliases": [
+        "90"
+      ],
+      "explanation": "Setelah diurutkan menjadi 70, 80, 90, 100, 110, nilai tengahnya adalah 90."
+    },
+    {
+      "id": "MATH-0185",
+      "no": 185,
+      "concept": "math:median-of-14-6-18-10-22-16",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa median dari data 14, 6, 18, 10, 22, 16?",
+      "choices": [
+        "15",
+        "11",
+        "17",
+        "13"
+      ],
+      "answer": "15",
+      "aliases": [
+        "15"
+      ],
+      "explanation": "Setelah diurutkan menjadi 6, 10, 14, 16, 18, 22, dua nilai tengahnya 14 dan 16, jadi mediannya (14 + 16) / 2 = 15."
+    },
+    {
+      "id": "MATH-0186",
+      "no": 186,
+      "concept": "math:range-of-45-78-62-90",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa jangkauan (range) dari data 45, 78, 62, 90?",
+      "choices": [
+        "40",
+        "50",
+        "35",
+        "45"
+      ],
+      "answer": "45",
+      "aliases": [
+        "45"
+      ],
+      "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 90 - 45 = 45."
+    },
+    {
+      "id": "MATH-0187",
+      "no": 187,
+      "concept": "math:range-of-120-85-200-160",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa jangkauan (range) dari data 120, 85, 200, 160?",
+      "choices": [
+        "105",
+        "120",
+        "110",
+        "115"
+      ],
+      "answer": "115",
+      "aliases": [
+        "115"
+      ],
+      "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 200 - 85 = 115."
+    },
+    {
+      "id": "MATH-0188",
+      "no": 188,
+      "concept": "math:range-of-7-19-3-25",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa jangkauan (range) dari data 7, 19, 3, 25?",
+      "choices": [
+        "27",
+        "17",
+        "12",
+        "22"
+      ],
+      "answer": "22",
+      "aliases": [
+        "22"
+      ],
+      "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 25 - 3 = 22."
+    },
+    {
+      "id": "MATH-0189",
+      "no": 189,
+      "concept": "math:range-of-340-290-410-365",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa jangkauan (range) dari data 340, 290, 410, 365?",
+      "choices": [
+        "120",
+        "110",
+        "115",
+        "125"
+      ],
+      "answer": "120",
+      "aliases": [
+        "120"
+      ],
+      "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 410 - 290 = 120."
+    },
+    {
+      "id": "MATH-0190",
+      "no": 190,
+      "concept": "math:range-of-58-73-49-96-81",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "Berapa jangkauan (range) dari data 58, 73, 49, 96, 81?",
+      "choices": [
+        "52",
+        "37",
+        "47",
+        "42"
+      ],
+      "answer": "47",
+      "aliases": [
+        "47"
+      ],
+      "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 96 - 49 = 47."
+    },
+    {
+      "id": "MATH-0191",
+      "no": 191,
+      "concept": "math:pi-concept-1",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Pi adalah perbandingan antara apa pada sebuah lingkaran?",
+      "choices": [
+        "Keliling terhadap diameter",
+        "Keliling terhadap luas",
+        "Diameter terhadap jari-jari",
+        "Luas terhadap jari-jari"
+      ],
+      "answer": "Keliling terhadap diameter",
+      "aliases": [
+        "keliling terhadap diameter"
+      ],
+      "explanation": "Untuk lingkaran mana pun, keliling dibagi diameter selalu sama dengan pi."
+    },
+    {
+      "id": "MATH-0192",
+      "no": 192,
+      "concept": "math:pi-concept-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Nilai pi kira-kira berapa?",
+      "choices": [
+        "2,71",
+        "3,14",
+        "4,13",
+        "1,61"
+      ],
+      "answer": "3,14",
+      "aliases": [
+        "3,14"
+      ],
+      "explanation": "Pi kira-kira 3,14159, biasanya dibulatkan menjadi 3,14."
+    },
+    {
+      "id": "MATH-0193",
+      "no": 193,
+      "concept": "math:pi-concept-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Jika diameter lingkaran digandakan, kelilingnya menjadi bagaimana?",
+      "choices": [
+        "Menjadi empat kali lipat",
+        "Menjadi dua kali lipat",
+        "Tetap sama",
+        "Menjadi setengahnya"
+      ],
+      "answer": "Menjadi dua kali lipat",
+      "aliases": [
+        "menjadi dua kali lipat"
+      ],
+      "explanation": "Keliling = pi x diameter, jadi diameter dua kali lipat membuat keliling dua kali lipat."
+    },
+    {
+      "id": "MATH-0194",
+      "no": 194,
+      "concept": "math:pi-concept-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Jika jari-jari lingkaran digandakan, luasnya menjadi bagaimana?",
+      "choices": [
+        "Menjadi empat kali lipat",
+        "Menjadi delapan kali lipat",
+        "Menjadi dua kali lipat",
+        "Tetap sama"
+      ],
+      "answer": "Menjadi empat kali lipat",
+      "aliases": [
+        "menjadi empat kali lipat"
+      ],
+      "explanation": "Luas = pi x jari-jari kuadrat, jadi jari-jari dua kali lipat membuat luas empat kali lipat."
+    },
+    {
+      "id": "MATH-0195",
+      "no": 195,
+      "concept": "math:pi-concept-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Bilangan pi termasuk bilangan apa?",
+      "choices": [
+        "Bulat",
+        "Irasional",
+        "Rasional",
+        "Prima"
+      ],
+      "answer": "Irasional",
+      "aliases": [
+        "irasional"
+      ],
+      "explanation": "Desimal pi tidak berakhir dan tidak berulang, jadi pi irasional."
+    },
+    {
+      "id": "MATH-0196",
+      "no": 196,
+      "concept": "math:pythagoras-ladder-3-and-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tangga bersandar pada dinding. Kaki tangga 3 m dari dinding dan tangga mencapai ketinggian 4 m. Berapa panjang tangga itu?",
+      "choices": [
+        "2 m",
+        "4 m",
+        "8 m",
+        "5 m"
+      ],
+      "answer": "5 m",
+      "aliases": [
+        "5 m"
+      ],
+      "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 3 kuadrat + 4 kuadrat = 5 m."
+    },
+    {
+      "id": "MATH-0197",
+      "no": 197,
+      "concept": "math:pythagoras-ladder-6-and-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tangga bersandar pada dinding. Kaki tangga 6 m dari dinding dan tangga mencapai ketinggian 8 m. Berapa panjang tangga itu?",
+      "choices": [
+        "9 m",
+        "10 m",
+        "13 m",
+        "7 m"
+      ],
+      "answer": "10 m",
+      "aliases": [
+        "10 m"
+      ],
+      "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 6 kuadrat + 8 kuadrat = 10 m."
+    },
+    {
+      "id": "MATH-0198",
+      "no": 198,
+      "concept": "math:pythagoras-ladder-5-and-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tangga bersandar pada dinding. Kaki tangga 5 m dari dinding dan tangga mencapai ketinggian 12 m. Berapa panjang tangga itu?",
+      "choices": [
+        "10 m",
+        "12 m",
+        "13 m",
+        "16 m"
+      ],
+      "answer": "13 m",
+      "aliases": [
+        "13 m"
+      ],
+      "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 5 kuadrat + 12 kuadrat = 13 m."
+    },
+    {
+      "id": "MATH-0199",
+      "no": 199,
+      "concept": "math:pythagoras-ladder-9-and-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tangga bersandar pada dinding. Kaki tangga 9 m dari dinding dan tangga mencapai ketinggian 12 m. Berapa panjang tangga itu?",
+      "choices": [
+        "18 m",
+        "15 m",
+        "12 m",
+        "14 m"
+      ],
+      "answer": "15 m",
+      "aliases": [
+        "15 m"
+      ],
+      "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 9 kuadrat + 12 kuadrat = 15 m."
+    },
+    {
+      "id": "MATH-0200",
+      "no": 200,
+      "concept": "math:pythagoras-ladder-8-and-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tangga bersandar pada dinding. Kaki tangga 8 m dari dinding dan tangga mencapai ketinggian 15 m. Berapa panjang tangga itu?",
+      "choices": [
+        "17 m",
+        "14 m",
+        "20 m",
+        "16 m"
+      ],
+      "answer": "17 m",
+      "aliases": [
+        "17 m"
+      ],
+      "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 8 kuadrat + 15 kuadrat = 17 m."
+    },
+    {
+      "id": "MATH-0201",
+      "no": 201,
+      "concept": "math:mathematician-1",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Siapa matematikawan yang terkenal dengan teorema tentang sisi segitiga siku-siku?",
+      "choices": [
+        "Gauss",
+        "Euclid",
+        "Pythagoras",
+        "Euler"
+      ],
+      "answer": "Pythagoras",
+      "aliases": [
+        "pythagoras"
+      ],
+      "explanation": "Teorema Pythagoras menghubungkan kuadrat sisi-sisi segitiga siku-siku."
+    },
+    {
+      "id": "MATH-0202",
+      "no": 202,
+      "concept": "math:mathematician-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Kata 'aljabar' berasal dari karya matematikawan siapa?",
+      "choices": [
+        "Descartes",
+        "Al-Khwarizmi",
+        "Archimedes",
+        "Newton"
+      ],
+      "answer": "Al-Khwarizmi",
+      "aliases": [
+        "al-khwarizmi"
+      ],
+      "explanation": "Al-Khwarizmi menulis kitab al-jabr, asal kata aljabar dan algoritma."
+    },
+    {
+      "id": "MATH-0203",
+      "no": 203,
+      "concept": "math:mathematician-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Siapa yang dijuluki Pangeran Matematika dan konon menjumlahkan 1 sampai 100 dengan cepat saat kecil?",
+      "choices": [
+        "Leonhard Euler",
+        "Blaise Pascal",
+        "Isaac Newton",
+        "Carl Friedrich Gauss"
+      ],
+      "answer": "Carl Friedrich Gauss",
+      "aliases": [
+        "carl friedrich gauss"
+      ],
+      "explanation": "Gauss memasangkan 1 + 100, 2 + 99, dan seterusnya menjadi 50 pasangan yang masing-masing berjumlah 101, totalnya 50 x 101 = 5050."
+    },
+    {
+      "id": "MATH-0204",
+      "no": 204,
+      "concept": "math:mathematician-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Siapa penulis Elements, buku geometri klasik dari Yunani kuno?",
+      "choices": [
+        "Euclid",
+        "Aristotle",
+        "Thales",
+        "Plato"
+      ],
+      "answer": "Euclid",
+      "aliases": [
+        "euclid"
+      ],
+      "explanation": "Elements karya Euclid menjadi dasar geometri selama lebih dari dua ribu tahun."
+    },
+    {
+      "id": "MATH-0205",
+      "no": 205,
+      "concept": "math:mathematician-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Siapa yang berteriak 'Eureka' setelah menemukan cara mengukur volume benda tak beraturan?",
+      "choices": [
+        "Pythagoras",
+        "Archimedes",
+        "Heron",
+        "Euclid"
+      ],
+      "answer": "Archimedes",
+      "aliases": [
+        "archimedes"
+      ],
+      "explanation": "Archimedes menyadari air yang tumpah sama dengan volume benda yang dicelupkan."
+    },
+    {
+      "id": "MATH-0206",
+      "no": 206,
+      "concept": "math:order-operations-3-packs-4-plus-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "Kamu membeli 3 pak permen berisi 4 permen, lalu mendapat 5 permen lagi dari teman. Berapa permenmu sekarang?",
+      "choices": [
+        "20 permen",
+        "14 permen",
+        "17 permen",
+        "11 permen"
+      ],
+      "answer": "17 permen",
+      "aliases": [
+        "17 permen"
+      ],
+      "explanation": "Hitung paknya dulu: 3 x 4 = 12, lalu tambah 5 menjadi 17."
+    },
+    {
+      "id": "MATH-0207",
+      "no": 207,
+      "concept": "math:order-operations-5-packs-6-plus-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "Kamu membeli 5 pak permen berisi 6 permen, lalu mendapat 7 permen lagi dari teman. Berapa permenmu sekarang?",
+      "choices": [
+        "40 permen",
+        "37 permen",
+        "34 permen",
+        "31 permen"
+      ],
+      "answer": "37 permen",
+      "aliases": [
+        "37 permen"
+      ],
+      "explanation": "Hitung paknya dulu: 5 x 6 = 30, lalu tambah 7 menjadi 37."
+    },
+    {
+      "id": "MATH-0208",
+      "no": 208,
+      "concept": "math:order-operations-2-packs-9-plus-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "Kamu membeli 2 pak permen berisi 9 permen, lalu mendapat 4 permen lagi dari teman. Berapa permenmu sekarang?",
+      "choices": [
+        "22 permen",
+        "16 permen",
+        "25 permen",
+        "19 permen"
+      ],
+      "answer": "22 permen",
+      "aliases": [
+        "22 permen"
+      ],
+      "explanation": "Hitung paknya dulu: 2 x 9 = 18, lalu tambah 4 menjadi 22."
+    },
+    {
+      "id": "MATH-0209",
+      "no": 209,
+      "concept": "math:order-operations-7-packs-3-plus-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "Kamu membeli 7 pak permen berisi 3 permen, lalu mendapat 6 permen lagi dari teman. Berapa permenmu sekarang?",
+      "choices": [
+        "24 permen",
+        "30 permen",
+        "27 permen",
+        "21 permen"
+      ],
+      "answer": "27 permen",
+      "aliases": [
+        "27 permen"
+      ],
+      "explanation": "Hitung paknya dulu: 7 x 3 = 21, lalu tambah 6 menjadi 27."
+    },
+    {
+      "id": "MATH-0210",
+      "no": 210,
+      "concept": "math:order-operations-4-packs-8-plus-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "Kamu membeli 4 pak permen berisi 8 permen, lalu mendapat 3 permen lagi dari teman. Berapa permenmu sekarang?",
+      "choices": [
+        "29 permen",
+        "32 permen",
+        "35 permen",
+        "38 permen"
+      ],
+      "answer": "35 permen",
+      "aliases": [
+        "35 permen"
+      ],
+      "explanation": "Hitung paknya dulu: 4 x 8 = 32, lalu tambah 3 menjadi 35."
+    },
+    {
+      "id": "MATH-0211",
+      "no": 211,
+      "concept": "math:temperature-from--5-change-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "Suhu pagi hari -5 derajat Celsius, lalu naik 12 derajat. Berapa suhu sekarang?",
+      "choices": [
+        "7 derajat",
+        "2 derajat",
+        "12 derajat",
+        "9 derajat"
+      ],
+      "answer": "7 derajat",
+      "aliases": [
+        "7 derajat"
+      ],
+      "explanation": "Mulai dari -5 lalu bergerak 12 pada garis bilangan, hasilnya 7 derajat."
+    },
+    {
+      "id": "MATH-0212",
+      "no": 212,
+      "concept": "math:temperature-from-3-change--9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "Suhu pagi hari 3 derajat Celsius, lalu turun 9 derajat. Berapa suhu sekarang?",
+      "choices": [
+        "-6 derajat",
+        "-1 derajat",
+        "-4 derajat",
+        "-11 derajat"
+      ],
+      "answer": "-6 derajat",
+      "aliases": [
+        "-6 derajat"
+      ],
+      "explanation": "Mulai dari 3 lalu bergerak -9 pada garis bilangan, hasilnya -6 derajat."
+    },
+    {
+      "id": "MATH-0213",
+      "no": 213,
+      "concept": "math:temperature-from--12-change-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "Suhu pagi hari -12 derajat Celsius, lalu naik 20 derajat. Berapa suhu sekarang?",
+      "choices": [
+        "3 derajat",
+        "10 derajat",
+        "8 derajat",
+        "13 derajat"
+      ],
+      "answer": "8 derajat",
+      "aliases": [
+        "8 derajat"
+      ],
+      "explanation": "Mulai dari -12 lalu bergerak 20 pada garis bilangan, hasilnya 8 derajat."
+    },
+    {
+      "id": "MATH-0214",
+      "no": 214,
+      "concept": "math:temperature-from-8-change--15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "Suhu pagi hari 8 derajat Celsius, lalu turun 15 derajat. Berapa suhu sekarang?",
+      "choices": [
+        "-5 derajat",
+        "-7 derajat",
+        "-12 derajat",
+        "-2 derajat"
+      ],
+      "answer": "-7 derajat",
+      "aliases": [
+        "-7 derajat"
+      ],
+      "explanation": "Mulai dari 8 lalu bergerak -15 pada garis bilangan, hasilnya -7 derajat."
+    },
+    {
+      "id": "MATH-0215",
+      "no": 215,
+      "concept": "math:temperature-from--2-change--7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "Suhu pagi hari -2 derajat Celsius, lalu turun 7 derajat. Berapa suhu sekarang?",
+      "choices": [
+        "-7 derajat",
+        "-9 derajat",
+        "-14 derajat",
+        "-4 derajat"
+      ],
+      "answer": "-9 derajat",
+      "aliases": [
+        "-9 derajat"
+      ],
+      "explanation": "Mulai dari -2 lalu bergerak -7 pada garis bilangan, hasilnya -9 derajat."
+    },
+    {
+      "id": "MATH-0216",
+      "no": 216,
+      "concept": "math:clock-duration-9-45-plus-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "Film mulai pukul 09.45 dan berlangsung 50 menit tanpa jeda. Pukul berapa film selesai?",
+      "choices": [
+        "10.20",
+        "10.50",
+        "10.35",
+        "11.05"
+      ],
+      "answer": "10.35",
+      "aliases": [
+        "10.35"
+      ],
+      "explanation": "15 menit mencapai pukul 10.00, lalu 35 menit lagi, jadi selesai pukul 10.35."
+    },
+    {
+      "id": "MATH-0217",
+      "no": 217,
+      "concept": "math:clock-duration-13-20-plus-75",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "Film mulai pukul 13.20 dan berlangsung 75 menit tanpa jeda. Pukul berapa film selesai?",
+      "choices": [
+        "15.05",
+        "14.50",
+        "14.35",
+        "14.20"
+      ],
+      "answer": "14.35",
+      "aliases": [
+        "14.35"
+      ],
+      "explanation": "40 menit mencapai pukul 14.00, lalu 35 menit lagi, jadi selesai pukul 14.35."
+    },
+    {
+      "id": "MATH-0218",
+      "no": 218,
+      "concept": "math:clock-duration-7-50-plus-35",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "Film mulai pukul 07.50 dan berlangsung 35 menit tanpa jeda. Pukul berapa film selesai?",
+      "choices": [
+        "08.10",
+        "08.25",
+        "08.55",
+        "08.40"
+      ],
+      "answer": "08.25",
+      "aliases": [
+        "08.25"
+      ],
+      "explanation": "10 menit mencapai pukul 08.00, lalu 25 menit lagi, jadi selesai pukul 08.25."
+    },
+    {
+      "id": "MATH-0219",
+      "no": 219,
+      "concept": "math:clock-duration-16-40-plus-95",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "Film mulai pukul 16.40 dan berlangsung 95 menit tanpa jeda. Pukul berapa film selesai?",
+      "choices": [
+        "18.45",
+        "18.00",
+        "18.15",
+        "18.30"
+      ],
+      "answer": "18.15",
+      "aliases": [
+        "18.15"
+      ],
+      "explanation": "20 menit mencapai pukul 17.00, lalu 75 menit lagi sama dengan 1 jam 15 menit, jadi selesai pukul 18.15."
+    },
+    {
+      "id": "MATH-0220",
+      "no": 220,
+      "concept": "math:clock-duration-11-15-plus-130",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "Film mulai pukul 11.15 dan berlangsung 130 menit tanpa jeda. Pukul berapa film selesai?",
+      "choices": [
+        "13.55",
+        "13.40",
+        "13.10",
+        "13.25"
+      ],
+      "answer": "13.25",
+      "aliases": [
+        "13.25"
+      ],
+      "explanation": "45 menit mencapai pukul 12.00, lalu 85 menit lagi sama dengan 1 jam 25 menit, jadi selesai pukul 13.25."
+    },
+    {
+      "id": "MATH-0221",
+      "no": 221,
+      "concept": "math:remainder-50-grouped-by-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "50 telur dikemas ke kotak berisi 6 telur. Setelah kotak penuh sebanyak mungkin, berapa telur yang tersisa?",
+      "choices": [
+        "1 telur",
+        "2 telur",
+        "3 telur",
+        "0 telur"
+      ],
+      "answer": "2 telur",
+      "aliases": [
+        "2 telur"
+      ],
+      "explanation": "50 dibagi 6 adalah 8 sisa 2, jadi tersisa 2 telur."
+    },
+    {
+      "id": "MATH-0222",
+      "no": 222,
+      "concept": "math:remainder-74-grouped-by-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "74 telur dikemas ke kotak berisi 8 telur. Setelah kotak penuh sebanyak mungkin, berapa telur yang tersisa?",
+      "choices": [
+        "3 telur",
+        "2 telur",
+        "0 telur",
+        "1 telur"
+      ],
+      "answer": "2 telur",
+      "aliases": [
+        "2 telur"
+      ],
+      "explanation": "74 dibagi 8 adalah 9 sisa 2, jadi tersisa 2 telur."
+    },
+    {
+      "id": "MATH-0223",
+      "no": 223,
+      "concept": "math:remainder-95-grouped-by-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "95 telur dikemas ke kotak berisi 12 telur. Setelah kotak penuh sebanyak mungkin, berapa telur yang tersisa?",
+      "choices": [
+        "10 telur",
+        "11 telur",
+        "12 telur",
+        "9 telur"
+      ],
+      "answer": "11 telur",
+      "aliases": [
+        "11 telur"
+      ],
+      "explanation": "95 dibagi 12 adalah 7 sisa 11, jadi tersisa 11 telur."
+    },
+    {
+      "id": "MATH-0224",
+      "no": 224,
+      "concept": "math:remainder-65-grouped-by-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "65 telur dikemas ke kotak berisi 9 telur. Setelah kotak penuh sebanyak mungkin, berapa telur yang tersisa?",
+      "choices": [
+        "3 telur",
+        "2 telur",
+        "0 telur",
+        "1 telur"
+      ],
+      "answer": "2 telur",
+      "aliases": [
+        "2 telur"
+      ],
+      "explanation": "65 dibagi 9 adalah 7 sisa 2, jadi tersisa 2 telur."
+    },
+    {
+      "id": "MATH-0225",
+      "no": 225,
+      "concept": "math:remainder-118-grouped-by-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "118 telur dikemas ke kotak berisi 15 telur. Setelah kotak penuh sebanyak mungkin, berapa telur yang tersisa?",
+      "choices": [
+        "12 telur",
+        "14 telur",
+        "13 telur",
+        "11 telur"
+      ],
+      "answer": "13 telur",
+      "aliases": [
+        "13 telur"
+      ],
+      "explanation": "118 dibagi 15 adalah 7 sisa 13, jadi tersisa 13 telur."
+    },
+    {
+      "id": "MATH-0226",
+      "no": 226,
+      "concept": "math:ratio-share-50000-in-2-to-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Uang Rp50.000 dibagi untuk Ana dan Budi dengan perbandingan 2 : 3. Berapa bagian Ana?",
+      "choices": [
+        "Rp25.000",
+        "Rp15.000",
+        "Rp20.000",
+        "Rp10.000"
+      ],
+      "answer": "Rp20.000",
+      "aliases": [
+        "rp20.000"
+      ],
+      "explanation": "Total ada 5 bagian, tiap bagian Rp10.000, jadi Ana mendapat 2 bagian = Rp20.000."
+    },
+    {
+      "id": "MATH-0227",
+      "no": 227,
+      "concept": "math:ratio-share-90000-in-4-to-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Uang Rp90.000 dibagi untuk Ana dan Budi dengan perbandingan 4 : 5. Berapa bagian Ana?",
+      "choices": [
+        "Rp35.000",
+        "Rp45.000",
+        "Rp40.000",
+        "Rp30.000"
+      ],
+      "answer": "Rp40.000",
+      "aliases": [
+        "rp40.000"
+      ],
+      "explanation": "Total ada 9 bagian, tiap bagian Rp10.000, jadi Ana mendapat 4 bagian = Rp40.000."
+    },
+    {
+      "id": "MATH-0228",
+      "no": 228,
+      "concept": "math:ratio-share-120000-in-3-to-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Uang Rp120.000 dibagi untuk Ana dan Budi dengan perbandingan 3 : 5. Berapa bagian Ana?",
+      "choices": [
+        "Rp50.000",
+        "Rp35.000",
+        "Rp45.000",
+        "Rp40.000"
+      ],
+      "answer": "Rp45.000",
+      "aliases": [
+        "rp45.000"
+      ],
+      "explanation": "Total ada 8 bagian, tiap bagian Rp15.000, jadi Ana mendapat 3 bagian = Rp45.000."
+    },
+    {
+      "id": "MATH-0229",
+      "no": 229,
+      "concept": "math:ratio-share-70000-in-3-to-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Uang Rp70.000 dibagi untuk Ana dan Budi dengan perbandingan 3 : 4. Berapa bagian Ana?",
+      "choices": [
+        "Rp20.000",
+        "Rp35.000",
+        "Rp30.000",
+        "Rp25.000"
+      ],
+      "answer": "Rp30.000",
+      "aliases": [
+        "rp30.000"
+      ],
+      "explanation": "Total ada 7 bagian, tiap bagian Rp10.000, jadi Ana mendapat 3 bagian = Rp30.000."
+    },
+    {
+      "id": "MATH-0230",
+      "no": 230,
+      "concept": "math:ratio-share-160000-in-5-to-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Uang Rp160.000 dibagi untuk Ana dan Budi dengan perbandingan 5 : 3. Berapa bagian Ana?",
+      "choices": [
+        "Rp100.000",
+        "Rp105.000",
+        "Rp90.000",
+        "Rp95.000"
+      ],
+      "answer": "Rp100.000",
+      "aliases": [
+        "rp100.000"
+      ],
+      "explanation": "Total ada 8 bagian, tiap bagian Rp20.000, jadi Ana mendapat 5 bagian = Rp100.000."
+    },
+    {
+      "id": "MATH-0231",
+      "no": 231,
+      "concept": "math:simple-interest-1000000-5pct-2years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Tabungan Rp1.000.000 mendapat bunga sederhana 5% per tahun. Berapa bunga setelah 2 tahun?",
+      "choices": [
+        "Rp150.000",
+        "Rp50.000",
+        "Rp100.000",
+        "Rp75.000"
+      ],
+      "answer": "Rp100.000",
+      "aliases": [
+        "rp100.000"
+      ],
+      "explanation": "Bunga per tahun Rp50.000, selama 2 tahun menjadi Rp100.000."
+    },
+    {
+      "id": "MATH-0232",
+      "no": 232,
+      "concept": "math:simple-interest-2000000-4pct-3years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Tabungan Rp2.000.000 mendapat bunga sederhana 4% per tahun. Berapa bunga setelah 3 tahun?",
+      "choices": [
+        "Rp290.000",
+        "Rp215.000",
+        "Rp190.000",
+        "Rp240.000"
+      ],
+      "answer": "Rp240.000",
+      "aliases": [
+        "rp240.000"
+      ],
+      "explanation": "Bunga per tahun Rp80.000, selama 3 tahun menjadi Rp240.000."
+    },
+    {
+      "id": "MATH-0233",
+      "no": 233,
+      "concept": "math:simple-interest-500000-6pct-2years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Tabungan Rp500.000 mendapat bunga sederhana 6% per tahun. Berapa bunga setelah 2 tahun?",
+      "choices": [
+        "Rp35.000",
+        "Rp110.000",
+        "Rp10.000",
+        "Rp60.000"
+      ],
+      "answer": "Rp60.000",
+      "aliases": [
+        "rp60.000"
+      ],
+      "explanation": "Bunga per tahun Rp30.000, selama 2 tahun menjadi Rp60.000."
+    },
+    {
+      "id": "MATH-0234",
+      "no": 234,
+      "concept": "math:simple-interest-3000000-3pct-2years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Tabungan Rp3.000.000 mendapat bunga sederhana 3% per tahun. Berapa bunga setelah 2 tahun?",
+      "choices": [
+        "Rp155.000",
+        "Rp230.000",
+        "Rp130.000",
+        "Rp180.000"
+      ],
+      "answer": "Rp180.000",
+      "aliases": [
+        "rp180.000"
+      ],
+      "explanation": "Bunga per tahun Rp90.000, selama 2 tahun menjadi Rp180.000."
+    },
+    {
+      "id": "MATH-0235",
+      "no": 235,
+      "concept": "math:simple-interest-800000-5pct-3years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Tabungan Rp800.000 mendapat bunga sederhana 5% per tahun. Berapa bunga setelah 3 tahun?",
+      "choices": [
+        "Rp95.000",
+        "Rp70.000",
+        "Rp170.000",
+        "Rp120.000"
+      ],
+      "answer": "Rp120.000",
+      "aliases": [
+        "rp120.000"
+      ],
+      "explanation": "Bunga per tahun Rp40.000, selama 3 tahun menjadi Rp120.000."
+    },
+    {
+      "id": "MATH-0236",
+      "no": 236,
+      "concept": "math:mixture-20g-salt-in-180g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "20 gram garam dilarutkan dalam 180 gram air. Berapa persen kadar garam larutan itu?",
+      "choices": [
+        "10%",
+        "13%",
+        "9%",
+        "7%"
+      ],
+      "answer": "10%",
+      "aliases": [
+        "10%"
+      ],
+      "explanation": "Total larutan 200 gram, kadar garamnya 20/200 x 100% = 10%."
+    },
+    {
+      "id": "MATH-0237",
+      "no": 237,
+      "concept": "math:mixture-45g-salt-in-255g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "45 gram garam dilarutkan dalam 255 gram air. Berapa persen kadar garam larutan itu?",
+      "choices": [
+        "12%",
+        "14%",
+        "18%",
+        "15%"
+      ],
+      "answer": "15%",
+      "aliases": [
+        "15%"
+      ],
+      "explanation": "Total larutan 300 gram, kadar garamnya 45/300 x 100% = 15%."
+    },
+    {
+      "id": "MATH-0238",
+      "no": 238,
+      "concept": "math:mixture-50g-salt-in-200g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "50 gram garam dilarutkan dalam 200 gram air. Berapa persen kadar garam larutan itu?",
+      "choices": [
+        "19%",
+        "23%",
+        "17%",
+        "20%"
+      ],
+      "answer": "20%",
+      "aliases": [
+        "20%"
+      ],
+      "explanation": "Total larutan 250 gram, kadar garamnya 50/250 x 100% = 20%."
+    },
+    {
+      "id": "MATH-0239",
+      "no": 239,
+      "concept": "math:mixture-15g-salt-in-285g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "15 gram garam dilarutkan dalam 285 gram air. Berapa persen kadar garam larutan itu?",
+      "choices": [
+        "4%",
+        "2%",
+        "5%",
+        "8%"
+      ],
+      "answer": "5%",
+      "aliases": [
+        "5%"
+      ],
+      "explanation": "Total larutan 300 gram, kadar garamnya 15/300 x 100% = 5%."
+    },
+    {
+      "id": "MATH-0240",
+      "no": 240,
+      "concept": "math:mixture-90g-salt-in-210g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "90 gram garam dilarutkan dalam 210 gram air. Berapa persen kadar garam larutan itu?",
+      "choices": [
+        "27%",
+        "30%",
+        "29%",
+        "33%"
+      ],
+      "answer": "30%",
+      "aliases": [
+        "30%"
+      ],
+      "explanation": "Total larutan 300 gram, kadar garamnya 90/300 x 100% = 30%."
+    },
+    {
+      "id": "MATH-0241",
+      "no": 241,
+      "concept": "math:meeting-trains-500km-60-and-40",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Dua kereta berangkat bersamaan saling mendekat dari kota berjarak 500 km, dengan kecepatan 60 km/jam dan 40 km/jam. Berapa jam sampai mereka bertemu?",
+      "choices": [
+        "5 jam",
+        "4 jam",
+        "5,5 jam",
+        "4,5 jam"
+      ],
+      "answer": "5 jam",
+      "aliases": [
+        "5 jam"
+      ],
+      "explanation": "Jarak menutup 60 + 40 = 100 km tiap jam, jadi waktunya 500 / 100 = 5 jam."
+    },
+    {
+      "id": "MATH-0242",
+      "no": 242,
+      "concept": "math:meeting-trains-240km-50-and-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Dua kereta berangkat bersamaan saling mendekat dari kota berjarak 240 km, dengan kecepatan 50 km/jam dan 30 km/jam. Berapa jam sampai mereka bertemu?",
+      "choices": [
+        "3 jam",
+        "2,5 jam",
+        "3,5 jam",
+        "2 jam"
+      ],
+      "answer": "3 jam",
+      "aliases": [
+        "3 jam"
+      ],
+      "explanation": "Jarak menutup 50 + 30 = 80 km tiap jam, jadi waktunya 240 / 80 = 3 jam."
+    },
+    {
+      "id": "MATH-0243",
+      "no": 243,
+      "concept": "math:meeting-trains-300km-80-and-70",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Dua kereta berangkat bersamaan saling mendekat dari kota berjarak 300 km, dengan kecepatan 80 km/jam dan 70 km/jam. Berapa jam sampai mereka bertemu?",
+      "choices": [
+        "2,5 jam",
+        "1,5 jam",
+        "1 jam",
+        "2 jam"
+      ],
+      "answer": "2 jam",
+      "aliases": [
+        "2 jam"
+      ],
+      "explanation": "Jarak menutup 80 + 70 = 150 km tiap jam, jadi waktunya 300 / 150 = 2 jam."
+    },
+    {
+      "id": "MATH-0244",
+      "no": 244,
+      "concept": "math:meeting-trains-180km-45-and-45",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Dua kereta berangkat bersamaan saling mendekat dari kota berjarak 180 km, dengan kecepatan 45 km/jam dan 45 km/jam. Berapa jam sampai mereka bertemu?",
+      "choices": [
+        "2,5 jam",
+        "1,5 jam",
+        "1 jam",
+        "2 jam"
+      ],
+      "answer": "2 jam",
+      "aliases": [
+        "2 jam"
+      ],
+      "explanation": "Jarak menutup 45 + 45 = 90 km tiap jam, jadi waktunya 180 / 90 = 2 jam."
+    },
+    {
+      "id": "MATH-0245",
+      "no": 245,
+      "concept": "math:meeting-trains-480km-70-and-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Dua kereta berangkat bersamaan saling mendekat dari kota berjarak 480 km, dengan kecepatan 70 km/jam dan 50 km/jam. Berapa jam sampai mereka bertemu?",
+      "choices": [
+        "3 jam",
+        "4 jam",
+        "3,5 jam",
+        "4,5 jam"
+      ],
+      "answer": "4 jam",
+      "aliases": [
+        "4 jam"
+      ],
+      "explanation": "Jarak menutup 70 + 50 = 120 km tiap jam, jadi waktunya 480 / 120 = 4 jam."
+    },
+    {
+      "id": "MATH-0246",
+      "no": 246,
+      "concept": "math:tank-600l-fill-50-drain-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Tangki 600 liter diisi 50 liter per menit sambil bocor 20 liter per menit. Berapa menit sampai tangki penuh dari kosong?",
+      "choices": [
+        "15 menit",
+        "25 menit",
+        "18 menit",
+        "20 menit"
+      ],
+      "answer": "20 menit",
+      "aliases": [
+        "20 menit"
+      ],
+      "explanation": "Air bertambah bersih 50 - 20 = 30 liter per menit, jadi perlu 600 / 30 = 20 menit."
+    },
+    {
+      "id": "MATH-0247",
+      "no": 247,
+      "concept": "math:tank-900l-fill-60-drain-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Tangki 900 liter diisi 60 liter per menit sambil bocor 30 liter per menit. Berapa menit sampai tangki penuh dari kosong?",
+      "choices": [
+        "30 menit",
+        "25 menit",
+        "28 menit",
+        "35 menit"
+      ],
+      "answer": "30 menit",
+      "aliases": [
+        "30 menit"
+      ],
+      "explanation": "Air bertambah bersih 60 - 30 = 30 liter per menit, jadi perlu 900 / 30 = 30 menit."
+    },
+    {
+      "id": "MATH-0248",
+      "no": 248,
+      "concept": "math:tank-480l-fill-40-drain-16",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Tangki 480 liter diisi 40 liter per menit sambil bocor 16 liter per menit. Berapa menit sampai tangki penuh dari kosong?",
+      "choices": [
+        "20 menit",
+        "25 menit",
+        "18 menit",
+        "15 menit"
+      ],
+      "answer": "20 menit",
+      "aliases": [
+        "20 menit"
+      ],
+      "explanation": "Air bertambah bersih 40 - 16 = 24 liter per menit, jadi perlu 480 / 24 = 20 menit."
+    },
+    {
+      "id": "MATH-0249",
+      "no": 249,
+      "concept": "math:tank-1000l-fill-80-drain-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Tangki 1.000 liter diisi 80 liter per menit sambil bocor 30 liter per menit. Berapa menit sampai tangki penuh dari kosong?",
+      "choices": [
+        "18 menit",
+        "15 menit",
+        "25 menit",
+        "20 menit"
+      ],
+      "answer": "20 menit",
+      "aliases": [
+        "20 menit"
+      ],
+      "explanation": "Air bertambah bersih 80 - 30 = 50 liter per menit, jadi perlu 1.000 / 50 = 20 menit."
+    },
+    {
+      "id": "MATH-0250",
+      "no": 250,
+      "concept": "math:tank-720l-fill-45-drain-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Tangki 720 liter diisi 45 liter per menit sambil bocor 15 liter per menit. Berapa menit sampai tangki penuh dari kosong?",
+      "choices": [
+        "22 menit",
+        "19 menit",
+        "29 menit",
+        "24 menit"
+      ],
+      "answer": "24 menit",
+      "aliases": [
+        "24 menit"
+      ],
+      "explanation": "Air bertambah bersih 45 - 15 = 30 liter per menit, jadi perlu 720 / 30 = 24 menit."
+    },
+    {
+      "id": "MATH-0251",
+      "no": 251,
+      "concept": "math:packing-cubes-4-by-3-by-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kotak berukuran 4 x 3 x 2 satuan akan diisi kubus satuan. Berapa kubus yang muat?",
+      "choices": [
+        "36 kubus",
+        "18 kubus",
+        "12 kubus",
+        "24 kubus"
+      ],
+      "answer": "24 kubus",
+      "aliases": [
+        "24 kubus"
+      ],
+      "explanation": "Satu lapisan berisi 4 x 3 = 12 kubus dan ada 2 lapisan, jadi total 24 kubus."
+    },
+    {
+      "id": "MATH-0252",
+      "no": 252,
+      "concept": "math:packing-cubes-5-by-4-by-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kotak berukuran 5 x 4 x 3 satuan akan diisi kubus satuan. Berapa kubus yang muat?",
+      "choices": [
+        "72 kubus",
+        "54 kubus",
+        "48 kubus",
+        "60 kubus"
+      ],
+      "answer": "60 kubus",
+      "aliases": [
+        "60 kubus"
+      ],
+      "explanation": "Satu lapisan berisi 5 x 4 = 20 kubus dan ada 3 lapisan, jadi total 60 kubus."
+    },
+    {
+      "id": "MATH-0253",
+      "no": 253,
+      "concept": "math:packing-cubes-6-by-2-by-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kotak berukuran 6 x 2 x 2 satuan akan diisi kubus satuan. Berapa kubus yang muat?",
+      "choices": [
+        "36 kubus",
+        "18 kubus",
+        "12 kubus",
+        "24 kubus"
+      ],
+      "answer": "24 kubus",
+      "aliases": [
+        "24 kubus"
+      ],
+      "explanation": "Satu lapisan berisi 6 x 2 = 12 kubus dan ada 2 lapisan, jadi total 24 kubus."
+    },
+    {
+      "id": "MATH-0254",
+      "no": 254,
+      "concept": "math:packing-cubes-8-by-5-by-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kotak berukuran 8 x 5 x 2 satuan akan diisi kubus satuan. Berapa kubus yang muat?",
+      "choices": [
+        "92 kubus",
+        "80 kubus",
+        "68 kubus",
+        "74 kubus"
+      ],
+      "answer": "80 kubus",
+      "aliases": [
+        "80 kubus"
+      ],
+      "explanation": "Satu lapisan berisi 8 x 5 = 40 kubus dan ada 2 lapisan, jadi total 80 kubus."
+    },
+    {
+      "id": "MATH-0255",
+      "no": 255,
+      "concept": "math:packing-cubes-10-by-4-by-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Kotak berukuran 10 x 4 x 5 satuan akan diisi kubus satuan. Berapa kubus yang muat?",
+      "choices": [
+        "212 kubus",
+        "194 kubus",
+        "200 kubus",
+        "188 kubus"
+      ],
+      "answer": "200 kubus",
+      "aliases": [
+        "200 kubus"
+      ],
+      "explanation": "Satu lapisan berisi 10 x 4 = 40 kubus dan ada 5 lapisan, jadi total 200 kubus."
+    },
+    {
+      "id": "MATH-0256",
+      "no": 256,
+      "concept": "math:shadow-height-stick-2-shadow-3-tree-shadow-18",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tongkat 2 m bayangannya 3 m. Pada saat yang sama bayangan pohon 18 m. Berapa tinggi pohon itu?",
+      "choices": [
+        "11 m",
+        "15 m",
+        "12 m",
+        "9 m"
+      ],
+      "answer": "12 m",
+      "aliases": [
+        "12 m"
+      ],
+      "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 2 x 18 / 3 = 12 m."
+    },
+    {
+      "id": "MATH-0257",
+      "no": 257,
+      "concept": "math:shadow-height-stick-1-shadow-2-tree-shadow-14",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tongkat 1 m bayangannya 2 m. Pada saat yang sama bayangan pohon 14 m. Berapa tinggi pohon itu?",
+      "choices": [
+        "10 m",
+        "4 m",
+        "7 m",
+        "6 m"
+      ],
+      "answer": "7 m",
+      "aliases": [
+        "7 m"
+      ],
+      "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 1 x 14 / 2 = 7 m."
+    },
+    {
+      "id": "MATH-0258",
+      "no": 258,
+      "concept": "math:shadow-height-stick-3-shadow-4-tree-shadow-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tongkat 3 m bayangannya 4 m. Pada saat yang sama bayangan pohon 24 m. Berapa tinggi pohon itu?",
+      "choices": [
+        "21 m",
+        "15 m",
+        "18 m",
+        "17 m"
+      ],
+      "answer": "18 m",
+      "aliases": [
+        "18 m"
+      ],
+      "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 3 x 24 / 4 = 18 m."
+    },
+    {
+      "id": "MATH-0259",
+      "no": 259,
+      "concept": "math:shadow-height-stick-2-shadow-5-tree-shadow-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tongkat 2 m bayangannya 5 m. Pada saat yang sama bayangan pohon 30 m. Berapa tinggi pohon itu?",
+      "choices": [
+        "9 m",
+        "15 m",
+        "12 m",
+        "11 m"
+      ],
+      "answer": "12 m",
+      "aliases": [
+        "12 m"
+      ],
+      "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 2 x 30 / 5 = 12 m."
+    },
+    {
+      "id": "MATH-0260",
+      "no": 260,
+      "concept": "math:shadow-height-stick-4-shadow-6-tree-shadow-21",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "Tongkat 4 m bayangannya 6 m. Pada saat yang sama bayangan pohon 21 m. Berapa tinggi pohon itu?",
+      "choices": [
+        "13 m",
+        "14 m",
+        "11 m",
+        "17 m"
+      ],
+      "answer": "14 m",
+      "aliases": [
+        "14 m"
+      ],
+      "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 4 x 21 / 6 = 14 m."
+    },
+    {
+      "id": "MATH-0261",
+      "no": 261,
+      "concept": "math:complement-probability-rain-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Peluang hujan besok adalah 30%. Berapa peluang besok tidak hujan?",
+      "choices": [
+        "65%",
+        "70%",
+        "55%",
+        "85%"
+      ],
+      "answer": "70%",
+      "aliases": [
+        "70%"
+      ],
+      "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 30% = 70%."
+    },
+    {
+      "id": "MATH-0262",
+      "no": 262,
+      "concept": "math:complement-probability-rain-45",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Peluang hujan besok adalah 45%. Berapa peluang besok tidak hujan?",
+      "choices": [
+        "55%",
+        "70%",
+        "40%",
+        "50%"
+      ],
+      "answer": "55%",
+      "aliases": [
+        "55%"
+      ],
+      "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 45% = 55%."
+    },
+    {
+      "id": "MATH-0263",
+      "no": 263,
+      "concept": "math:complement-probability-rain-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Peluang hujan besok adalah 20%. Berapa peluang besok tidak hujan?",
+      "choices": [
+        "65%",
+        "80%",
+        "95%",
+        "75%"
+      ],
+      "answer": "80%",
+      "aliases": [
+        "80%"
+      ],
+      "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 20% = 80%."
+    },
+    {
+      "id": "MATH-0264",
+      "no": 264,
+      "concept": "math:complement-probability-rain-65",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Peluang hujan besok adalah 65%. Berapa peluang besok tidak hujan?",
+      "choices": [
+        "30%",
+        "35%",
+        "20%",
+        "50%"
+      ],
+      "answer": "35%",
+      "aliases": [
+        "35%"
+      ],
+      "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 65% = 35%."
+    },
+    {
+      "id": "MATH-0265",
+      "no": 265,
+      "concept": "math:complement-probability-rain-80",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Peluang hujan besok adalah 80%. Berapa peluang besok tidak hujan?",
+      "choices": [
+        "35%",
+        "5%",
+        "20%",
+        "15%"
+      ],
+      "answer": "20%",
+      "aliases": [
+        "20%"
+      ],
+      "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 80% = 20%."
+    },
+    {
+      "id": "MATH-0266",
+      "no": 266,
+      "concept": "math:pigeonhole-socks-2-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "Laci berisi banyak kaus kaki 2 warna berbeda, tercampur. Berapa kaus kaki paling sedikit yang harus diambil dalam gelap untuk memastikan sepasang warna sama?",
+      "choices": [
+        "2 kaus kaki",
+        "3 kaus kaki",
+        "5 kaus kaki",
+        "4 kaus kaki"
+      ],
+      "answer": "3 kaus kaki",
+      "aliases": [
+        "3 kaus kaki"
+      ],
+      "explanation": "Ambil 2 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-3 pasti mengulang satu warna."
+    },
+    {
+      "id": "MATH-0267",
+      "no": 267,
+      "concept": "math:pigeonhole-socks-3-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "Laci berisi banyak kaus kaki 3 warna berbeda, tercampur. Berapa kaus kaki paling sedikit yang harus diambil dalam gelap untuk memastikan sepasang warna sama?",
+      "choices": [
+        "6 kaus kaki",
+        "4 kaus kaki",
+        "5 kaus kaki",
+        "3 kaus kaki"
+      ],
+      "answer": "4 kaus kaki",
+      "aliases": [
+        "4 kaus kaki"
+      ],
+      "explanation": "Ambil 3 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-4 pasti mengulang satu warna."
+    },
+    {
+      "id": "MATH-0268",
+      "no": 268,
+      "concept": "math:pigeonhole-socks-4-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "Laci berisi banyak kaus kaki 4 warna berbeda, tercampur. Berapa kaus kaki paling sedikit yang harus diambil dalam gelap untuk memastikan sepasang warna sama?",
+      "choices": [
+        "4 kaus kaki",
+        "6 kaus kaki",
+        "5 kaus kaki",
+        "7 kaus kaki"
+      ],
+      "answer": "5 kaus kaki",
+      "aliases": [
+        "5 kaus kaki"
+      ],
+      "explanation": "Ambil 4 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-5 pasti mengulang satu warna."
+    },
+    {
+      "id": "MATH-0269",
+      "no": 269,
+      "concept": "math:pigeonhole-socks-5-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "Laci berisi banyak kaus kaki 5 warna berbeda, tercampur. Berapa kaus kaki paling sedikit yang harus diambil dalam gelap untuk memastikan sepasang warna sama?",
+      "choices": [
+        "6 kaus kaki",
+        "5 kaus kaki",
+        "7 kaus kaki",
+        "8 kaus kaki"
+      ],
+      "answer": "6 kaus kaki",
+      "aliases": [
+        "6 kaus kaki"
+      ],
+      "explanation": "Ambil 5 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-6 pasti mengulang satu warna."
+    },
+    {
+      "id": "MATH-0270",
+      "no": 270,
+      "concept": "math:pigeonhole-socks-6-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "Laci berisi banyak kaus kaki 6 warna berbeda, tercampur. Berapa kaus kaki paling sedikit yang harus diambil dalam gelap untuk memastikan sepasang warna sama?",
+      "choices": [
+        "9 kaus kaki",
+        "6 kaus kaki",
+        "8 kaus kaki",
+        "7 kaus kaki"
+      ],
+      "answer": "7 kaus kaki",
+      "aliases": [
+        "7 kaus kaki"
+      ],
+      "explanation": "Ambil 6 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-7 pasti mengulang satu warna."
+    },
+    {
+      "id": "MATH-0271",
+      "no": 271,
+      "concept": "math:binary-101-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "Bilangan biner 101 sama dengan bilangan desimal berapa?",
+      "choices": [
+        "5",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": "5",
+      "aliases": [
+        "5"
+      ],
+      "explanation": "Nilai tempat bit 1-nya dijumlahkan: 4 + 1 = 5."
+    },
+    {
+      "id": "MATH-0272",
+      "no": 272,
+      "concept": "math:binary-1101-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "Bilangan biner 1101 sama dengan bilangan desimal berapa?",
+      "choices": [
+        "16",
+        "10",
+        "13",
+        "12"
+      ],
+      "answer": "13",
+      "aliases": [
+        "13"
+      ],
+      "explanation": "Nilai tempat bit 1-nya dijumlahkan: 8 + 4 + 1 = 13."
+    },
+    {
+      "id": "MATH-0273",
+      "no": 273,
+      "concept": "math:binary-1001-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "Bilangan biner 1001 sama dengan bilangan desimal berapa?",
+      "choices": [
+        "12",
+        "6",
+        "9",
+        "8"
+      ],
+      "answer": "9",
+      "aliases": [
+        "9"
+      ],
+      "explanation": "Nilai tempat bit 1-nya dijumlahkan: 8 + 1 = 9."
+    },
+    {
+      "id": "MATH-0274",
+      "no": 274,
+      "concept": "math:binary-1110-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "Bilangan biner 1110 sama dengan bilangan desimal berapa?",
+      "choices": [
+        "11",
+        "14",
+        "17",
+        "13"
+      ],
+      "answer": "14",
+      "aliases": [
+        "14"
+      ],
+      "explanation": "Nilai tempat bit 1-nya dijumlahkan: 8 + 4 + 2 = 14."
+    },
+    {
+      "id": "MATH-0275",
+      "no": 275,
+      "concept": "math:binary-10101-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "Bilangan biner 10101 sama dengan bilangan desimal berapa?",
+      "choices": [
+        "18",
+        "24",
+        "21",
+        "20"
+      ],
+      "answer": "21",
+      "aliases": [
+        "21"
+      ],
+      "explanation": "Nilai tempat bit 1-nya dijumlahkan: 16 + 4 + 1 = 21."
+    },
+    {
+      "id": "MATH-0276",
+      "no": 276,
+      "concept": "math:polygon-angle-sum-5-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Berapa jumlah semua sudut dalam segi-5?",
+      "choices": [
+        "450 derajat",
+        "720 derajat",
+        "360 derajat",
+        "540 derajat"
+      ],
+      "answer": "540 derajat",
+      "aliases": [
+        "540 derajat"
+      ],
+      "explanation": "Segi-5 bisa dibagi menjadi 3 segitiga, jadi jumlah sudutnya 3 x 180 = 540 derajat."
+    },
+    {
+      "id": "MATH-0277",
+      "no": 277,
+      "concept": "math:polygon-angle-sum-6-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Berapa jumlah semua sudut dalam segi-6?",
+      "choices": [
+        "630 derajat",
+        "540 derajat",
+        "900 derajat",
+        "720 derajat"
+      ],
+      "answer": "720 derajat",
+      "aliases": [
+        "720 derajat"
+      ],
+      "explanation": "Segi-6 bisa dibagi menjadi 4 segitiga, jadi jumlah sudutnya 4 x 180 = 720 derajat."
+    },
+    {
+      "id": "MATH-0278",
+      "no": 278,
+      "concept": "math:polygon-angle-sum-8-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Berapa jumlah semua sudut dalam segi-8?",
+      "choices": [
+        "1.260 derajat",
+        "1.080 derajat",
+        "900 derajat",
+        "990 derajat"
+      ],
+      "answer": "1.080 derajat",
+      "aliases": [
+        "1.080 derajat"
+      ],
+      "explanation": "Segi-8 bisa dibagi menjadi 6 segitiga, jadi jumlah sudutnya 6 x 180 = 1.080 derajat."
+    },
+    {
+      "id": "MATH-0279",
+      "no": 279,
+      "concept": "math:polygon-angle-sum-10-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Berapa jumlah semua sudut dalam segi-10?",
+      "choices": [
+        "1.620 derajat",
+        "1.440 derajat",
+        "1.350 derajat",
+        "1.260 derajat"
+      ],
+      "answer": "1.440 derajat",
+      "aliases": [
+        "1.440 derajat"
+      ],
+      "explanation": "Segi-10 bisa dibagi menjadi 8 segitiga, jadi jumlah sudutnya 8 x 180 = 1.440 derajat."
+    },
+    {
+      "id": "MATH-0280",
+      "no": 280,
+      "concept": "math:polygon-angle-sum-12-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Berapa jumlah semua sudut dalam segi-12?",
+      "choices": [
+        "1.620 derajat",
+        "1.710 derajat",
+        "1.800 derajat",
+        "1.980 derajat"
+      ],
+      "answer": "1.800 derajat",
+      "aliases": [
+        "1.800 derajat"
+      ],
+      "explanation": "Segi-12 bisa dibagi menjadi 10 segitiga, jadi jumlah sudutnya 10 x 180 = 1.800 derajat."
+    },
+    {
+      "id": "MATH-0281",
+      "no": 281,
+      "concept": "math:polygon-diagonals-5-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "Berapa banyak diagonal yang dimiliki segi-5?",
+      "choices": [
+        "10 diagonal",
+        "5 diagonal",
+        "0 diagonal",
+        "3 diagonal"
+      ],
+      "answer": "5 diagonal",
+      "aliases": [
+        "5 diagonal"
+      ],
+      "explanation": "Dari tiap titik sudut ada 2 diagonal, total 5 x 2 / 2 = 5 diagonal."
+    },
+    {
+      "id": "MATH-0282",
+      "no": 282,
+      "concept": "math:polygon-diagonals-6-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "Berapa banyak diagonal yang dimiliki segi-6?",
+      "choices": [
+        "9 diagonal",
+        "4 diagonal",
+        "7 diagonal",
+        "14 diagonal"
+      ],
+      "answer": "9 diagonal",
+      "aliases": [
+        "9 diagonal"
+      ],
+      "explanation": "Dari tiap titik sudut ada 3 diagonal, total 6 x 3 / 2 = 9 diagonal."
+    },
+    {
+      "id": "MATH-0283",
+      "no": 283,
+      "concept": "math:polygon-diagonals-7-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "Berapa banyak diagonal yang dimiliki segi-7?",
+      "choices": [
+        "14 diagonal",
+        "9 diagonal",
+        "12 diagonal",
+        "19 diagonal"
+      ],
+      "answer": "14 diagonal",
+      "aliases": [
+        "14 diagonal"
+      ],
+      "explanation": "Dari tiap titik sudut ada 4 diagonal, total 7 x 4 / 2 = 14 diagonal."
+    },
+    {
+      "id": "MATH-0284",
+      "no": 284,
+      "concept": "math:polygon-diagonals-8-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "Berapa banyak diagonal yang dimiliki segi-8?",
+      "choices": [
+        "25 diagonal",
+        "18 diagonal",
+        "20 diagonal",
+        "15 diagonal"
+      ],
+      "answer": "20 diagonal",
+      "aliases": [
+        "20 diagonal"
+      ],
+      "explanation": "Dari tiap titik sudut ada 5 diagonal, total 8 x 5 / 2 = 20 diagonal."
+    },
+    {
+      "id": "MATH-0285",
+      "no": 285,
+      "concept": "math:polygon-diagonals-10-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "Berapa banyak diagonal yang dimiliki segi-10?",
+      "choices": [
+        "30 diagonal",
+        "33 diagonal",
+        "35 diagonal",
+        "40 diagonal"
+      ],
+      "answer": "35 diagonal",
+      "aliases": [
+        "35 diagonal"
+      ],
+      "explanation": "Dari tiap titik sudut ada 7 diagonal, total 10 x 7 / 2 = 35 diagonal."
+    },
+    {
+      "id": "MATH-0286",
+      "no": 286,
+      "concept": "math:midpoint-2-4-to-8-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "Berapa titik tengah ruas garis dari (2, 4) ke (8, 10)?",
+      "choices": [
+        "(5, 9)",
+        "(5, 7)",
+        "(6, 7)",
+        "(6, 6)"
+      ],
+      "answer": "(5, 7)",
+      "aliases": [
+        "(5, 7)"
+      ],
+      "explanation": "Rata-ratakan koordinatnya: ((2+8)/2, (4+10)/2) = (5, 7)."
+    },
+    {
+      "id": "MATH-0287",
+      "no": 287,
+      "concept": "math:midpoint-0-0-to-6-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "Berapa titik tengah ruas garis dari (0, 0) ke (6, 8)?",
+      "choices": [
+        "(3, 4)",
+        "(6, 8)",
+        "(4, 4)",
+        "(3, 6)"
+      ],
+      "answer": "(3, 4)",
+      "aliases": [
+        "(3, 4)"
+      ],
+      "explanation": "Rata-ratakan koordinatnya: ((0+6)/2, (0+8)/2) = (3, 4)."
+    },
+    {
+      "id": "MATH-0288",
+      "no": 288,
+      "concept": "math:midpoint--2-3-to-4-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "Berapa titik tengah ruas garis dari (-2, 3) ke (4, 9)?",
+      "choices": [
+        "(1, 6)",
+        "(6, 6)",
+        "(1, 8)",
+        "(2, 6)"
+      ],
+      "answer": "(1, 6)",
+      "aliases": [
+        "(1, 6)"
+      ],
+      "explanation": "Rata-ratakan koordinatnya: ((-2+4)/2, (3+9)/2) = (1, 6)."
+    },
+    {
+      "id": "MATH-0289",
+      "no": 289,
+      "concept": "math:midpoint-5-1-to-11-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "Berapa titik tengah ruas garis dari (5, 1) ke (11, 7)?",
+      "choices": [
+        "(8, 4)",
+        "(9, 4)",
+        "(8, 6)",
+        "(6, 6)"
+      ],
+      "answer": "(8, 4)",
+      "aliases": [
+        "(8, 4)"
+      ],
+      "explanation": "Rata-ratakan koordinatnya: ((5+11)/2, (1+7)/2) = (8, 4)."
+    },
+    {
+      "id": "MATH-0290",
+      "no": 290,
+      "concept": "math:midpoint-3-8-to-9-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "Berapa titik tengah ruas garis dari (3, 8) ke (9, 2)?",
+      "choices": [
+        "(6, -6)",
+        "(6, 5)",
+        "(6, 7)",
+        "(7, 5)"
+      ],
+      "answer": "(6, 5)",
+      "aliases": [
+        "(6, 5)"
+      ],
+      "explanation": "Rata-ratakan koordinatnya: ((3+9)/2, (8+2)/2) = (6, 5)."
+    },
+    {
+      "id": "MATH-0291",
+      "no": 291,
+      "concept": "math:taxi-fare-base-10000-per-km-4000-distance-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "Tarif taksi adalah Rp10.000 untuk membuka pintu, ditambah Rp4.000 per km. Berapa ongkos perjalanan 7 km?",
+      "choices": [
+        "Rp43.000",
+        "Rp33.000",
+        "Rp38.000",
+        "Rp28.000"
+      ],
+      "answer": "Rp38.000",
+      "aliases": [
+        "rp38.000"
+      ],
+      "explanation": "Ongkosnya Rp10.000 + 7 x Rp4.000 = Rp38.000."
+    },
+    {
+      "id": "MATH-0292",
+      "no": 292,
+      "concept": "math:taxi-fare-base-8000-per-km-3500-distance-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "Tarif taksi adalah Rp8.000 untuk membuka pintu, ditambah Rp3.500 per km. Berapa ongkos perjalanan 10 km?",
+      "choices": [
+        "Rp43.000",
+        "Rp38.000",
+        "Rp33.000",
+        "Rp48.000"
+      ],
+      "answer": "Rp43.000",
+      "aliases": [
+        "rp43.000"
+      ],
+      "explanation": "Ongkosnya Rp8.000 + 10 x Rp3.500 = Rp43.000."
+    },
+    {
+      "id": "MATH-0293",
+      "no": 293,
+      "concept": "math:taxi-fare-base-12000-per-km-5000-distance-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "Tarif taksi adalah Rp12.000 untuk membuka pintu, ditambah Rp5.000 per km. Berapa ongkos perjalanan 6 km?",
+      "choices": [
+        "Rp37.000",
+        "Rp47.000",
+        "Rp42.000",
+        "Rp32.000"
+      ],
+      "answer": "Rp42.000",
+      "aliases": [
+        "rp42.000"
+      ],
+      "explanation": "Ongkosnya Rp12.000 + 6 x Rp5.000 = Rp42.000."
+    },
+    {
+      "id": "MATH-0294",
+      "no": 294,
+      "concept": "math:taxi-fare-base-9000-per-km-3000-distance-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "Tarif taksi adalah Rp9.000 untuk membuka pintu, ditambah Rp3.000 per km. Berapa ongkos perjalanan 12 km?",
+      "choices": [
+        "Rp45.000",
+        "Rp35.000",
+        "Rp40.000",
+        "Rp50.000"
+      ],
+      "answer": "Rp45.000",
+      "aliases": [
+        "rp45.000"
+      ],
+      "explanation": "Ongkosnya Rp9.000 + 12 x Rp3.000 = Rp45.000."
+    },
+    {
+      "id": "MATH-0295",
+      "no": 295,
+      "concept": "math:taxi-fare-base-15000-per-km-4500-distance-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "Tarif taksi adalah Rp15.000 untuk membuka pintu, ditambah Rp4.500 per km. Berapa ongkos perjalanan 8 km?",
+      "choices": [
+        "Rp41.000",
+        "Rp56.000",
+        "Rp46.000",
+        "Rp51.000"
+      ],
+      "answer": "Rp51.000",
+      "aliases": [
+        "rp51.000"
+      ],
+      "explanation": "Ongkosnya Rp15.000 + 8 x Rp4.500 = Rp51.000."
+    },
+    {
+      "id": "MATH-0296",
+      "no": 296,
+      "concept": "math:successive-discounts-200000-50-then-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Harga Rp200.000 didiskon 50%, lalu hasilnya didiskon lagi 50%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp40.000",
+        "Rp50.000",
+        "Rp60.000",
+        "Rp30.000"
+      ],
+      "answer": "Rp50.000",
+      "aliases": [
+        "rp50.000"
+      ],
+      "explanation": "Setelah diskon pertama harganya Rp100.000, diskon kedua dihitung dari harga itu, hasilnya Rp50.000."
+    },
+    {
+      "id": "MATH-0297",
+      "no": 297,
+      "concept": "math:successive-discounts-100000-20-then-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Harga Rp100.000 didiskon 20%, lalu hasilnya didiskon lagi 10%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp62.000",
+        "Rp72.000",
+        "Rp52.000",
+        "Rp82.000"
+      ],
+      "answer": "Rp72.000",
+      "aliases": [
+        "rp72.000"
+      ],
+      "explanation": "Setelah diskon pertama harganya Rp80.000, diskon kedua dihitung dari harga itu, hasilnya Rp72.000."
+    },
+    {
+      "id": "MATH-0298",
+      "no": 298,
+      "concept": "math:successive-discounts-400000-25-then-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Harga Rp400.000 didiskon 25%, lalu hasilnya didiskon lagi 20%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp250.000",
+        "Rp230.000",
+        "Rp240.000",
+        "Rp220.000"
+      ],
+      "answer": "Rp240.000",
+      "aliases": [
+        "rp240.000"
+      ],
+      "explanation": "Setelah diskon pertama harganya Rp300.000, diskon kedua dihitung dari harga itu, hasilnya Rp240.000."
+    },
+    {
+      "id": "MATH-0299",
+      "no": 299,
+      "concept": "math:successive-discounts-80000-10-then-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Harga Rp80.000 didiskon 10%, lalu hasilnya didiskon lagi 10%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp44.800",
+        "Rp64.800",
+        "Rp74.800",
+        "Rp54.800"
+      ],
+      "answer": "Rp64.800",
+      "aliases": [
+        "rp64.800"
+      ],
+      "explanation": "Setelah diskon pertama harganya Rp72.000, diskon kedua dihitung dari harga itu, hasilnya Rp64.800."
+    },
+    {
+      "id": "MATH-0300",
+      "no": 300,
+      "concept": "math:successive-discounts-250000-40-then-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "Harga Rp250.000 didiskon 40%, lalu hasilnya didiskon lagi 10%. Berapa harga akhirnya?",
+      "choices": [
+        "Rp115.000",
+        "Rp135.000",
+        "Rp125.000",
+        "Rp145.000"
+      ],
+      "answer": "Rp135.000",
+      "aliases": [
+        "rp135.000"
+      ],
+      "explanation": "Setelah diskon pertama harganya Rp150.000, diskon kedua dihitung dari harga itu, hasilnya Rp135.000."
+    }
+  ]
+}

@@ -1,0 +1,4825 @@
+{
+  "locale": "id",
+  "category": "trivia-technology",
+  "version": "1.0.0",
+  "count": 200,
+  "items": [
+    {
+      "id": "TTECH-0001",
+      "no": 1,
+      "concept": "technology:ada-lovelace-analytical-engine-algorithm",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Siapa yang menerbitkan catatan pada 1843 yang menjelaskan algoritme untuk Analytical Engine karya Charles Babbage?",
+      "choices": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Alan Turing",
+        "Charles Babbage"
+      ],
+      "answer": "Ada Lovelace",
+      "aliases": [
+        "ada lovelace"
+      ],
+      "explanation": "Ada Lovelace menerbitkan catatan yang menjelaskan algoritme untuk Analytical Engine."
+    },
+    {
+      "id": "TTECH-0002",
+      "no": 2,
+      "concept": "technology:babbage-analytical-engine-designer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Siapa yang merancang Analytical Engine, rancangan awal komputer mekanis serbaguna?",
+      "choices": [
+        "John von Neumann",
+        "Charles Babbage",
+        "Konrad Zuse",
+        "Howard Aiken"
+      ],
+      "answer": "Charles Babbage",
+      "aliases": [
+        "charles babbage"
+      ],
+      "explanation": "Charles Babbage merancang Analytical Engine pada abad ke-19."
+    },
+    {
+      "id": "TTECH-0003",
+      "no": 3,
+      "concept": "technology:eniac-electronic-computer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "ENIAC paling tepat digambarkan sebagai mesin apa?",
+      "choices": [
+        "Komputer pribadi desktop",
+        "Konsol permainan",
+        "Komputer digital elektronik serbaguna awal",
+        "Kalkulator mekanis"
+      ],
+      "answer": "Komputer digital elektronik serbaguna awal",
+      "aliases": [
+        "an early general-purpose electronic digital computer",
+        "komputer digital elektronik serbaguna awal"
+      ],
+      "explanation": "ENIAC adalah komputer digital elektronik serbaguna awal."
+    },
+    {
+      "id": "TTECH-0004",
+      "no": 4,
+      "concept": "technology:colossus-codebreaking-purpose",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "Untuk apa komputer Colossus dari Inggris terutama digunakan selama Perang Dunia II?",
+      "choices": [
+        "Mengendalikan pesawat",
+        "Mencetak koran",
+        "Meramal cuaca",
+        "Memecahkan pesan terenkripsi"
+      ],
+      "answer": "Memecahkan pesan terenkripsi",
+      "aliases": [
+        "breaking encrypted messages",
+        "memecahkan pesan terenkripsi"
+      ],
+      "explanation": "Colossus membantu pemecah kode Inggris membaca pesan Jerman yang terenkripsi."
+    },
+    {
+      "id": "TTECH-0005",
+      "no": 5,
+      "concept": "technology:steam-turbine-charles-parsons",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mematenkan turbin uap modern pertama pada 1884?",
+      "choices": [
+        "James Watt",
+        "Charles Parsons",
+        "Nikola Tesla",
+        "Thomas Edison"
+      ],
+      "answer": "Charles Parsons",
+      "aliases": [
+        "charles parsons"
+      ],
+      "explanation": "Charles Parsons mematenkan turbin uapnya pada 1884."
+    },
+    {
+      "id": "TTECH-0006",
+      "no": 6,
+      "concept": "technology:kilby-integrated-circuit",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "people"
+      ],
+      "prompt": "Siapa yang mendemonstrasikan sirkuit terpadu pertama yang bekerja pada 1958?",
+      "choices": [
+        "Douglas Engelbart",
+        "Jack Kilby",
+        "Gordon Moore",
+        "Robert Metcalfe"
+      ],
+      "answer": "Jack Kilby",
+      "aliases": [
+        "jack kilby"
+      ],
+      "explanation": "Jack Kilby mendemonstrasikan sirkuit terpadu yang bekerja pada 1958."
+    },
+    {
+      "id": "TTECH-0007",
+      "no": 7,
+      "concept": "technology:intel-4004-first-commercial-microprocessor",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Chip mana yang secara luas dianggap sebagai mikroprosesor komersial pertama?",
+      "choices": [
+        "MOS Technology 6502",
+        "Zilog Z80",
+        "Intel 4004",
+        "Intel Pentium"
+      ],
+      "answer": "Intel 4004",
+      "aliases": [
+        "intel 4004"
+      ],
+      "explanation": "Intel 4004, yang dirilis pada 1971, adalah mikroprosesor komersial pertama."
+    },
+    {
+      "id": "TTECH-0008",
+      "no": 8,
+      "concept": "technology:computer-mouse-engelbart",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "people"
+      ],
+      "prompt": "Siapa yang ikut menemukan mouse komputer bersama Bill English?",
+      "choices": [
+        "Steve Jobs",
+        "Alan Kay",
+        "Tim Berners-Lee",
+        "Douglas Engelbart"
+      ],
+      "answer": "Douglas Engelbart",
+      "aliases": [
+        "douglas engelbart"
+      ],
+      "explanation": "Douglas Engelbart dan Bill English mengembangkan mouse komputer pertama."
+    },
+    {
+      "id": "TTECH-0009",
+      "no": 9,
+      "concept": "technology:grace-hopper-first-compiler",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "people"
+      ],
+      "prompt": "Siapa yang mengembangkan sistem A-0, yang dianggap sebagai compiler pertama?",
+      "choices": [
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Margaret Hamilton",
+        "Frances Allen"
+      ],
+      "answer": "Grace Hopper",
+      "aliases": [
+        "grace hopper"
+      ],
+      "explanation": "Grace Hopper mengembangkan sistem compiler A-0."
+    },
+    {
+      "id": "TTECH-0010",
+      "no": 10,
+      "concept": "technology:fortran-ibm-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "computing-history"
+      ],
+      "prompt": "Di perusahaan mana bahasa pemrograman Fortran dikembangkan?",
+      "choices": [
+        "Sun Microsystems",
+        "IBM",
+        "Bell Labs",
+        "Microsoft"
+      ],
+      "answer": "IBM",
+      "aliases": [
+        "ibm"
+      ],
+      "explanation": "Fortran dikembangkan di IBM pada 1950-an."
+    },
+    {
+      "id": "TTECH-0011",
+      "no": 11,
+      "concept": "technology:cobol-business-purpose",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "COBOL dirancang terutama untuk komputasi jenis apa?",
+      "choices": [
+        "Simulasi ilmiah",
+        "Desain web",
+        "Pemrosesan data bisnis",
+        "Permainan video"
+      ],
+      "answer": "Pemrosesan data bisnis",
+      "aliases": [
+        "business data processing",
+        "pemrosesan data bisnis"
+      ],
+      "explanation": "COBOL dibuat untuk pemrosesan data bisnis dan administrasi."
+    },
+    {
+      "id": "TTECH-0012",
+      "no": 12,
+      "concept": "technology:basic-dartmouth-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "computing-history"
+      ],
+      "prompt": "Di perguruan tinggi mana bahasa pemrograman BASIC dibuat?",
+      "choices": [
+        "Harvard University",
+        "Stanford University",
+        "Oxford University",
+        "Dartmouth College"
+      ],
+      "answer": "Dartmouth College",
+      "aliases": [
+        "dartmouth college"
+      ],
+      "explanation": "BASIC dibuat di Dartmouth College pada 1964."
+    },
+    {
+      "id": "TTECH-0013",
+      "no": 13,
+      "concept": "technology:unix-bell-labs-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "computing-history"
+      ],
+      "prompt": "Di mana sistem operasi Unix pertama kali dikembangkan?",
+      "choices": [
+        "Bell Labs",
+        "IBM",
+        "Apple",
+        "Xerox PARC"
+      ],
+      "answer": "Bell Labs",
+      "aliases": [
+        "bell labs"
+      ],
+      "explanation": "Unix dikembangkan di Bell Labs mulai 1969."
+    },
+    {
+      "id": "TTECH-0014",
+      "no": 14,
+      "concept": "technology:c-language-dennis-ritchie",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang menciptakan bahasa pemrograman C?",
+      "choices": [
+        "James Gosling",
+        "Dennis Ritchie",
+        "Bjarne Stroustrup",
+        "Ken Thompson"
+      ],
+      "answer": "Dennis Ritchie",
+      "aliases": [
+        "dennis ritchie"
+      ],
+      "explanation": "Dennis Ritchie menciptakan C di Bell Labs."
+    },
+    {
+      "id": "TTECH-0015",
+      "no": 15,
+      "concept": "technology:ibm-pc-introduction-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "Pada tahun berapa IBM Personal Computer pertama diperkenalkan?",
+      "choices": [
+        "1984",
+        "1990",
+        "1981",
+        "1975"
+      ],
+      "answer": "1981",
+      "aliases": [
+        "1981"
+      ],
+      "explanation": "IBM PC pertama diperkenalkan pada 1981."
+    },
+    {
+      "id": "TTECH-0016",
+      "no": 16,
+      "concept": "technology:zuse-z3-programmable-computer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Siapa yang membangun Z3, komputer elektromekanis terprogram awal yang selesai pada 1941?",
+      "choices": [
+        "Charles Babbage",
+        "Alan Turing",
+        "Howard Aiken",
+        "Konrad Zuse"
+      ],
+      "answer": "Konrad Zuse",
+      "aliases": [
+        "konrad zuse"
+      ],
+      "explanation": "Konrad Zuse membangun Z3 di Jerman."
+    },
+    {
+      "id": "TTECH-0017",
+      "no": 17,
+      "concept": "technology:vacuum-tubes-first-generation",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Komponen apa yang menjadi inti komputer elektronik generasi pertama?",
+      "choices": [
+        "Tabung vakum",
+        "Transistor",
+        "Sirkuit terpadu",
+        "Mikroprosesor"
+      ],
+      "answer": "Tabung vakum",
+      "aliases": [
+        "tabung vakum",
+        "vacuum tubes"
+      ],
+      "explanation": "Komputer elektronik generasi pertama mengandalkan tabung vakum."
+    },
+    {
+      "id": "TTECH-0018",
+      "no": 18,
+      "concept": "technology:punched-cards-input",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "Untuk apa kartu berlubang umum digunakan dalam komputasi awal?",
+      "choices": [
+        "Menghubungkan ke jaringan",
+        "Menyimpan dan memasukkan data",
+        "Mendinginkan prosesor",
+        "Menampilkan grafis"
+      ],
+      "answer": "Menyimpan dan memasukkan data",
+      "aliases": [
+        "menyimpan dan memasukkan data",
+        "storing and entering data"
+      ],
+      "explanation": "Lubang pada kartu berlubang mengodekan data dan instruksi."
+    },
+    {
+      "id": "TTECH-0019",
+      "no": 19,
+      "concept": "technology:magnetic-core-memory",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Apa yang digunakan memori inti magnetik untuk menyimpan bit?",
+      "choices": [
+        "Kristal cair",
+        "Pita kertas",
+        "Cincin magnetik kecil",
+        "Sinar laser"
+      ],
+      "answer": "Cincin magnetik kecil",
+      "aliases": [
+        "cincin magnetik kecil",
+        "tiny magnetized rings"
+      ],
+      "explanation": "Setiap cincin magnetik kecil menyimpan satu bit."
+    },
+    {
+      "id": "TTECH-0020",
+      "no": 20,
+      "concept": "technology:moores-law-observation",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "Hukum Moore menjelaskan tren jangka panjang dalam hal apa?",
+      "choices": [
+        "Kecepatan unduh internet",
+        "Kapasitas baterai",
+        "Ukuran layar",
+        "Jumlah transistor pada sirkuit terpadu"
+      ],
+      "answer": "Jumlah transistor pada sirkuit terpadu",
+      "aliases": [
+        "jumlah transistor pada sirkuit terpadu",
+        "the number of transistors on integrated circuits"
+      ],
+      "explanation": "Gordon Moore mengamati jumlah transistor pada chip berlipat ganda kira-kira setiap dua tahun."
+    },
+    {
+      "id": "TTECH-0021",
+      "no": 21,
+      "concept": "technology:ibm-first-commercial-hard-disk",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Perusahaan mana yang memperkenalkan hard disk drive komersial pertama, RAMAC 305?",
+      "choices": [
+        "IBM",
+        "Seagate",
+        "Western Digital",
+        "Toshiba"
+      ],
+      "answer": "IBM",
+      "aliases": [
+        "ibm"
+      ],
+      "explanation": "IBM memperkenalkan RAMAC 305 pada 1956."
+    },
+    {
+      "id": "TTECH-0022",
+      "no": 22,
+      "concept": "technology:floppy-disk-ibm-development",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Di perusahaan mana disket pertama kali dikembangkan?",
+      "choices": [
+        "Commodore",
+        "IBM",
+        "Sony",
+        "Apple"
+      ],
+      "answer": "IBM",
+      "aliases": [
+        "ibm"
+      ],
+      "explanation": "Disket dikembangkan di IBM."
+    },
+    {
+      "id": "TTECH-0023",
+      "no": 23,
+      "concept": "technology:compact-disc-philips-sony",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "Dua perusahaan mana yang bersama-sama mengembangkan cakram padat atau CD?",
+      "choices": [
+        "Samsung dan LG",
+        "Panasonic dan Toshiba",
+        "Philips dan Sony",
+        "Apple dan IBM"
+      ],
+      "answer": "Philips dan Sony",
+      "aliases": [
+        "philips dan sony",
+        "philips and sony"
+      ],
+      "explanation": "Philips dan Sony bersama-sama mengembangkan format CD."
+    },
+    {
+      "id": "TTECH-0024",
+      "no": 24,
+      "concept": "technology:barcode-woodland-silver",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mematenkan rancangan kode batang awal pada 1952 bersama Bernard Silver?",
+      "choices": [
+        "Alan Turing",
+        "Jack Kilby",
+        "Vannevar Bush",
+        "Norman Joseph Woodland"
+      ],
+      "answer": "Norman Joseph Woodland",
+      "aliases": [
+        "norman joseph woodland"
+      ],
+      "explanation": "Norman Joseph Woodland dan Bernard Silver mematenkan kode batang awal."
+    },
+    {
+      "id": "TTECH-0025",
+      "no": 25,
+      "concept": "technology:harvard-mark-i-aiken",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Siapa yang memimpin pengembangan komputer Harvard Mark I?",
+      "choices": [
+        "Howard Aiken",
+        "Konrad Zuse",
+        "John von Neumann",
+        "Claude Shannon"
+      ],
+      "answer": "Howard Aiken",
+      "aliases": [
+        "howard aiken"
+      ],
+      "explanation": "Howard Aiken memimpin proyek Harvard Mark I bersama IBM."
+    },
+    {
+      "id": "TTECH-0026",
+      "no": 26,
+      "concept": "technology:arpanet-internet-precursor",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "computing-history"
+      ],
+      "prompt": "Jaringan packet switching Departemen Pertahanan AS mana, yang pertama terhubung pada 1969, dianggap sebagai pendahulu internet?",
+      "choices": [
+        "BITNET",
+        "ARPANET",
+        "Ethernet",
+        "Usenet"
+      ],
+      "answer": "ARPANET",
+      "aliases": [
+        "arpanet"
+      ],
+      "explanation": "ARPANET adalah jaringan packet switching awal yang mendahului internet."
+    },
+    {
+      "id": "TTECH-0027",
+      "no": 27,
+      "concept": "technology:tcp-ip-cerf-kahn",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Siapa yang merancang protokol TCP/IP bersama Robert Kahn?",
+      "choices": [
+        "Marc Andreessen",
+        "Paul Baran",
+        "Vint Cerf",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Vint Cerf",
+      "aliases": [
+        "vint cerf"
+      ],
+      "explanation": "Vint Cerf dan Robert Kahn merancang TCP/IP."
+    },
+    {
+      "id": "TTECH-0028",
+      "no": 28,
+      "concept": "technology:world-wide-web-berners-lee",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Siapa yang menemukan World Wide Web?",
+      "choices": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Larry Page",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Tim Berners-Lee",
+      "aliases": [
+        "tim berners-lee"
+      ],
+      "explanation": "Tim Berners-Lee menemukan World Wide Web di CERN."
+    },
+    {
+      "id": "TTECH-0029",
+      "no": 29,
+      "concept": "technology:http-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Apa kepanjangan HTTP?",
+      "choices": [
+        "HyperText Transfer Protocol",
+        "High Throughput Transfer Process",
+        "Hyperlink Text Transmission Program",
+        "Host Transfer Text Protocol"
+      ],
+      "answer": "HyperText Transfer Protocol",
+      "aliases": [
+        "hypertext transfer protocol"
+      ],
+      "explanation": "HTTP adalah HyperText Transfer Protocol."
+    },
+    {
+      "id": "TTECH-0030",
+      "no": 30,
+      "concept": "technology:url-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Apa kepanjangan URL?",
+      "choices": [
+        "User Resource List",
+        "Uniform Resource Locator",
+        "Universal Reference Link",
+        "Unified Routing Language"
+      ],
+      "answer": "Uniform Resource Locator",
+      "aliases": [
+        "uniform resource locator"
+      ],
+      "explanation": "URL adalah singkatan dari Uniform Resource Locator."
+    },
+    {
+      "id": "TTECH-0031",
+      "no": 31,
+      "concept": "technology:dns-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Apa fungsi utama Domain Name System (DNS)?",
+      "choices": [
+        "Menyimpan berkas situs web",
+        "Memblokir email spam",
+        "Menerjemahkan nama domain menjadi alamat IP",
+        "Mengenkripsi halaman web"
+      ],
+      "answer": "Menerjemahkan nama domain menjadi alamat IP",
+      "aliases": [
+        "menerjemahkan nama domain menjadi alamat ip",
+        "translates domain names into ip addresses"
+      ],
+      "explanation": "DNS memetakan nama domain yang mudah dibaca manusia ke alamat IP."
+    },
+    {
+      "id": "TTECH-0032",
+      "no": 32,
+      "concept": "technology:ip-address-purpose",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Apa yang diidentifikasi alamat IP dalam sebuah jaringan?",
+      "choices": [
+        "Pemilik situs web",
+        "Jenis berkas",
+        "Kata sandi",
+        "Perangkat atau antarmuka jaringan"
+      ],
+      "answer": "Perangkat atau antarmuka jaringan",
+      "aliases": [
+        "a device or network interface",
+        "perangkat atau antarmuka jaringan"
+      ],
+      "explanation": "Alamat IP mengidentifikasi perangkat atau antarmuka untuk berkomunikasi."
+    },
+    {
+      "id": "TTECH-0033",
+      "no": 33,
+      "concept": "technology:ipv4-address-length",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Berapa bit panjang alamat IPv4?",
+      "choices": [
+        "32 bit",
+        "64 bit",
+        "128 bit",
+        "256 bit"
+      ],
+      "answer": "32 bit",
+      "aliases": [
+        "32 bit",
+        "32 bits"
+      ],
+      "explanation": "Alamat IPv4 panjangnya 32 bit."
+    },
+    {
+      "id": "TTECH-0034",
+      "no": 34,
+      "concept": "technology:mac-address-network-interface",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "hardware"
+      ],
+      "prompt": "Alamat apa yang mengidentifikasi antarmuka jaringan pada jaringan lokal?",
+      "choices": [
+        "Alamat MAC",
+        "Alamat pos",
+        "Nama domain",
+        "Nomor port"
+      ],
+      "answer": "Alamat MAC",
+      "aliases": [
+        "alamat mac"
+      ],
+      "explanation": "Alamat MAC mengidentifikasi antarmuka jaringan pada jaringan lokal."
+    },
+    {
+      "id": "TTECH-0035",
+      "no": 35,
+      "concept": "technology:email-at-symbol-tomlinson",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Siapa yang memilih simbol @ untuk memisahkan nama pengguna dari host dalam alamat email?",
+      "choices": [
+        "Vint Cerf",
+        "Marc Andreessen",
+        "Ray Tomlinson",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Ray Tomlinson",
+      "aliases": [
+        "ray tomlinson"
+      ],
+      "explanation": "Ray Tomlinson memilih @ untuk alamat email jaringan pada 1971."
+    },
+    {
+      "id": "TTECH-0036",
+      "no": 36,
+      "concept": "technology:html-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "programming"
+      ],
+      "prompt": "Apa kepanjangan HTML?",
+      "choices": [
+        "HighText Machine Language",
+        "Hyperlink Management Language",
+        "Home Tool Markup Language",
+        "HyperText Markup Language"
+      ],
+      "answer": "HyperText Markup Language",
+      "aliases": [
+        "hypertext markup language"
+      ],
+      "explanation": "HTML adalah HyperText Markup Language."
+    },
+    {
+      "id": "TTECH-0037",
+      "no": 37,
+      "concept": "technology:css-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "programming"
+      ],
+      "prompt": "Apa kepanjangan CSS dalam pengembangan web?",
+      "choices": [
+        "Cascading Style Sheets",
+        "Computer Styled Sections",
+        "Creative Style System",
+        "Coded Style Sheets"
+      ],
+      "answer": "Cascading Style Sheets",
+      "aliases": [
+        "cascading style sheets"
+      ],
+      "explanation": "CSS adalah singkatan dari Cascading Style Sheets."
+    },
+    {
+      "id": "TTECH-0038",
+      "no": 38,
+      "concept": "technology:mosaic-browser-web",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "software"
+      ],
+      "prompt": "Peramban web awal mana yang membantu mempopulerkan World Wide Web dengan menampilkan gambar sebaris dengan teks?",
+      "choices": [
+        "Safari",
+        "Mosaic",
+        "Lynx",
+        "Internet Explorer"
+      ],
+      "answer": "Mosaic",
+      "aliases": [
+        "mosaic"
+      ],
+      "explanation": "Mosaic menampilkan gambar sebaris dan membantu mempopulerkan web."
+    },
+    {
+      "id": "TTECH-0039",
+      "no": 39,
+      "concept": "technology:packet-switching-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "concepts"
+      ],
+      "prompt": "Dalam packet switching, data dikirim sebagai apa?",
+      "choices": [
+        "Halaman tercetak",
+        "Hanya siaran radio",
+        "Paket kecil yang dapat menempuh rute berbeda",
+        "Satu sirkuit khusus yang terus tersambung"
+      ],
+      "answer": "Paket kecil yang dapat menempuh rute berbeda",
+      "aliases": [
+        "paket kecil yang dapat menempuh rute berbeda",
+        "small packets that can travel by different routes"
+      ],
+      "explanation": "Packet switching membagi data menjadi paket yang diarahkan melalui jaringan."
+    },
+    {
+      "id": "TTECH-0040",
+      "no": 40,
+      "concept": "technology:router-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "hardware"
+      ],
+      "prompt": "Apa fungsi utama router jaringan?",
+      "choices": [
+        "Mencetak dokumen",
+        "Menyimpan kata sandi",
+        "Mengubah suara menjadi teks",
+        "Meneruskan paket data antarjaringan"
+      ],
+      "answer": "Meneruskan paket data antarjaringan",
+      "aliases": [
+        "forwards data packets between networks",
+        "meneruskan paket data antarjaringan"
+      ],
+      "explanation": "Router meneruskan paket antara jaringan yang berbeda."
+    },
+    {
+      "id": "TTECH-0041",
+      "no": 41,
+      "concept": "technology:modem-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "hardware"
+      ],
+      "prompt": "Apa yang dilakukan modem?",
+      "choices": [
+        "Memodulasi dan mendemodulasi sinyal untuk transmisi",
+        "Menyimpan berkas secara permanen",
+        "Menampilkan halaman web",
+        "Mendinginkan komputer"
+      ],
+      "answer": "Memodulasi dan mendemodulasi sinyal untuk transmisi",
+      "aliases": [
+        "memodulasi dan mendemodulasi sinyal untuk transmisi",
+        "modulates and demodulates signals for transmission"
+      ],
+      "explanation": "Modem mengubah data digital menjadi sinyal transmisi dan sebaliknya."
+    },
+    {
+      "id": "TTECH-0042",
+      "no": 42,
+      "concept": "technology:ethernet-metcalfe",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Siapa yang ikut menemukan Ethernet di Xerox PARC?",
+      "choices": [
+        "Ray Tomlinson",
+        "Robert Metcalfe",
+        "Vint Cerf",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Robert Metcalfe",
+      "aliases": [
+        "robert metcalfe"
+      ],
+      "explanation": "Robert Metcalfe ikut menemukan Ethernet bersama David Boggs."
+    },
+    {
+      "id": "TTECH-0043",
+      "no": 43,
+      "concept": "technology:wifi-ieee-80211",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Teknologi Wi-Fi didasarkan pada keluarga standar apa?",
+      "choices": [
+        "Bluetooth SIG 5",
+        "USB 3",
+        "IEEE 802.11",
+        "IEEE 802.3"
+      ],
+      "answer": "IEEE 802.11",
+      "aliases": [
+        "ieee 802.11"
+      ],
+      "explanation": "Wi-Fi didasarkan pada standar nirkabel IEEE 802.11."
+    },
+    {
+      "id": "TTECH-0044",
+      "no": 44,
+      "concept": "technology:bluetooth-name-harald",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "inventions"
+      ],
+      "prompt": "Bluetooth dinamai menurut raja bersejarah mana?",
+      "choices": [
+        "Alfred the Great",
+        "Charlemagne",
+        "William the Conqueror",
+        "Harald Bluetooth"
+      ],
+      "answer": "Harald Bluetooth",
+      "aliases": [
+        "harald bluetooth"
+      ],
+      "explanation": "Bluetooth mengambil nama dari Raja Harald Bluetooth dari Denmark."
+    },
+    {
+      "id": "TTECH-0045",
+      "no": 45,
+      "concept": "technology:https-tls-encryption",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "security"
+      ],
+      "prompt": "Apa yang ditambahkan HTTPS pada HTTP?",
+      "choices": [
+        "Enkripsi menggunakan TLS",
+        "Pengetikan lebih cepat",
+        "Gambar lebih besar",
+        "Penyimpanan luring"
+      ],
+      "answer": "Enkripsi menggunakan TLS",
+      "aliases": [
+        "encryption using tls",
+        "enkripsi menggunakan tls"
+      ],
+      "explanation": "HTTPS mengenkripsi lalu lintas HTTP dengan TLS."
+    },
+    {
+      "id": "TTECH-0046",
+      "no": 46,
+      "concept": "technology:ftp-file-transfer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "FTP adalah protokol yang terutama digunakan untuk apa?",
+      "choices": [
+        "Menerjemahkan bahasa",
+        "Memindahkan berkas",
+        "Mengirim email",
+        "Mengalirkan musik"
+      ],
+      "answer": "Memindahkan berkas",
+      "aliases": [
+        "memindahkan berkas",
+        "transferring files"
+      ],
+      "explanation": "FTP adalah singkatan dari File Transfer Protocol."
+    },
+    {
+      "id": "TTECH-0047",
+      "no": 47,
+      "concept": "technology:smtp-sending-email",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "SMTP terutama digunakan untuk apa?",
+      "choices": [
+        "Berbagi layar",
+        "Memberikan alamat IP",
+        "Mengirim email",
+        "Memuat halaman web"
+      ],
+      "answer": "Mengirim email",
+      "aliases": [
+        "mengirim email",
+        "sending email"
+      ],
+      "explanation": "SMTP adalah protokol standar untuk mengirim email."
+    },
+    {
+      "id": "TTECH-0048",
+      "no": 48,
+      "concept": "technology:imap-email-access",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "IMAP terutama digunakan untuk apa?",
+      "choices": [
+        "Mengirim permintaan web",
+        "Memampatkan gambar",
+        "Mengelola pencetak",
+        "Mengakses email yang tersimpan di server"
+      ],
+      "answer": "Mengakses email yang tersimpan di server",
+      "aliases": [
+        "accessing email stored on a server",
+        "mengakses email yang tersimpan di server"
+      ],
+      "explanation": "IMAP memungkinkan klien mengakses dan mengelola email di server."
+    },
+    {
+      "id": "TTECH-0049",
+      "no": 49,
+      "concept": "technology:web-proposal-year-1989",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "computing-history"
+      ],
+      "prompt": "Pada tahun berapa Tim Berners-Lee mengusulkan World Wide Web?",
+      "choices": [
+        "1989",
+        "1979",
+        "1995",
+        "2001"
+      ],
+      "answer": "1989",
+      "aliases": [
+        "1989"
+      ],
+      "explanation": "Berners-Lee mengusulkan web di CERN pada 1989."
+    },
+    {
+      "id": "TTECH-0050",
+      "no": 50,
+      "concept": "technology:variable-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Dalam pemrograman, apa itu variabel?",
+      "choices": [
+        "Alamat web",
+        "Tempat bernama yang menyimpan nilai",
+        "Jenis kabel komputer",
+        "Kesalahan permanen"
+      ],
+      "answer": "Tempat bernama yang menyimpan nilai",
+      "aliases": [
+        "a named place that stores a value",
+        "tempat bernama yang menyimpan nilai"
+      ],
+      "explanation": "Variabel menyimpan nilai dengan sebuah nama."
+    },
+    {
+      "id": "TTECH-0051",
+      "no": 51,
+      "concept": "technology:loop-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Apa yang dilakukan loop dalam program?",
+      "choices": [
+        "Menghubungkan ke Wi-Fi",
+        "Hanya menggambar lingkaran",
+        "Mengulang instruksi",
+        "Menghapus semua berkas"
+      ],
+      "answer": "Mengulang instruksi",
+      "aliases": [
+        "mengulang instruksi",
+        "repeats instructions"
+      ],
+      "explanation": "Loop mengulang blok instruksi."
+    },
+    {
+      "id": "TTECH-0052",
+      "no": 52,
+      "concept": "technology:function-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Dalam pemrograman, fungsi paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Port perangkat keras",
+        "Jenis monitor",
+        "Alamat jaringan",
+        "Blok kode yang dapat digunakan ulang untuk melakukan tugas"
+      ],
+      "answer": "Blok kode yang dapat digunakan ulang untuk melakukan tugas",
+      "aliases": [
+        "a reusable block of code that performs a task",
+        "blok kode yang dapat digunakan ulang untuk melakukan tugas"
+      ],
+      "explanation": "Fungsi membungkus perilaku yang dapat digunakan ulang."
+    },
+    {
+      "id": "TTECH-0053",
+      "no": 53,
+      "concept": "technology:array-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Apa itu array dalam pemrograman?",
+      "choices": [
+        "Kumpulan elemen berurutan yang diakses dengan indeks",
+        "Satu nilai benar atau salah",
+        "Kipas komputer",
+        "Format berkas audio"
+      ],
+      "answer": "Kumpulan elemen berurutan yang diakses dengan indeks",
+      "aliases": [
+        "an ordered collection of elements accessed by index",
+        "kumpulan elemen berurutan yang diakses dengan indeks"
+      ],
+      "explanation": "Array menyimpan elemen berurutan berdasarkan posisi."
+    },
+    {
+      "id": "TTECH-0054",
+      "no": 54,
+      "concept": "technology:boolean-values",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Pasangan nilai mana yang dapat disimpan Boolean?",
+      "choices": [
+        "Nyala dan keras",
+        "Benar dan salah",
+        "Ya dan mungkin",
+        "Hanya satu dan dua"
+      ],
+      "answer": "Benar dan salah",
+      "aliases": [
+        "benar dan salah",
+        "true and false"
+      ],
+      "explanation": "Boolean bernilai benar atau salah."
+    },
+    {
+      "id": "TTECH-0055",
+      "no": 55,
+      "concept": "technology:binary-base-two",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "concepts"
+      ],
+      "prompt": "Bilangan biner ditulis dalam basis berapa?",
+      "choices": [
+        "Basis 10",
+        "Basis 16",
+        "Basis 2",
+        "Basis 8"
+      ],
+      "answer": "Basis 2",
+      "aliases": [
+        "base 2",
+        "basis 2"
+      ],
+      "explanation": "Biner hanya menggunakan digit 0 dan 1."
+    },
+    {
+      "id": "TTECH-0056",
+      "no": 56,
+      "concept": "technology:bit-smallest-unit",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Apa satuan terkecil informasi digital?",
+      "choices": [
+        "Byte",
+        "Kilobyte",
+        "Pixel",
+        "Bit"
+      ],
+      "answer": "Bit",
+      "aliases": [
+        "bit"
+      ],
+      "explanation": "Bit menyimpan satu nilai biner."
+    },
+    {
+      "id": "TTECH-0057",
+      "no": 57,
+      "concept": "technology:byte-eight-bits",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Berapa bit dalam satu byte pada umumnya?",
+      "choices": [
+        "8",
+        "4",
+        "16",
+        "32"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Satu byte biasanya terdiri dari 8 bit."
+    },
+    {
+      "id": "TTECH-0058",
+      "no": 58,
+      "concept": "technology:algorithm-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "concepts"
+      ],
+      "prompt": "Apa itu algoritme?",
+      "choices": [
+        "Bahasa pemrograman",
+        "Prosedur langkah demi langkah untuk menyelesaikan masalah",
+        "Jenis virus komputer",
+        "Komponen perangkat keras"
+      ],
+      "answer": "Prosedur langkah demi langkah untuk menyelesaikan masalah",
+      "aliases": [
+        "a step-by-step procedure for solving a problem",
+        "prosedur langkah demi langkah untuk menyelesaikan masalah"
+      ],
+      "explanation": "Algoritme adalah urutan langkah yang terdefinisi."
+    },
+    {
+      "id": "TTECH-0059",
+      "no": 59,
+      "concept": "technology:compiler-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "software"
+      ],
+      "prompt": "Apa yang dilakukan compiler?",
+      "choices": [
+        "Memperbaiki perangkat keras rusak",
+        "Menyimpan foto",
+        "Menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain",
+        "Menghubungkan komputer ke internet"
+      ],
+      "answer": "Menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain",
+      "aliases": [
+        "menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain",
+        "translates source code into machine code or another lower-level form"
+      ],
+      "explanation": "Compiler menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain."
+    },
+    {
+      "id": "TTECH-0060",
+      "no": 60,
+      "concept": "technology:interpreter-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "software"
+      ],
+      "prompt": "Apa yang dilakukan interpreter?",
+      "choices": [
+        "Menerjemahkan dokumen antarbahasa",
+        "Menaikkan kecerahan layar",
+        "Mencadangkan basis data",
+        "Menjalankan instruksi program tanpa terlebih dahulu membuat berkas kode mesin mandiri"
+      ],
+      "answer": "Menjalankan instruksi program tanpa terlebih dahulu membuat berkas kode mesin mandiri",
+      "aliases": [
+        "executes program instructions without first producing a standalone machine-code file",
+        "menjalankan instruksi program tanpa terlebih dahulu membuat berkas kode mesin mandiri"
+      ],
+      "explanation": "Interpreter menjalankan kode instruksi demi instruksi atau melalui bentuk perantara."
+    },
+    {
+      "id": "TTECH-0061",
+      "no": 61,
+      "concept": "technology:software-bug-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Dalam perangkat lunak, apa itu bug?",
+      "choices": [
+        "Kesalahan atau cacat dalam program",
+        "Serangga komputer",
+        "Jenis kabel",
+        "Perangkat penyimpanan"
+      ],
+      "answer": "Kesalahan atau cacat dalam program",
+      "aliases": [
+        "an error or flaw in a program",
+        "kesalahan atau cacat dalam program"
+      ],
+      "explanation": "Bug adalah cacat yang dapat menyebabkan perilaku salah."
+    },
+    {
+      "id": "TTECH-0062",
+      "no": 62,
+      "concept": "technology:debugging-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Apa itu debugging?",
+      "choices": [
+        "Memformat disk",
+        "Menemukan dan memperbaiki kesalahan dalam kode",
+        "Menghapus program",
+        "Membeli perangkat keras baru"
+      ],
+      "answer": "Menemukan dan memperbaiki kesalahan dalam kode",
+      "aliases": [
+        "finding and fixing errors in code",
+        "menemukan dan memperbaiki kesalahan dalam kode"
+      ],
+      "explanation": "Debugging adalah proses menemukan dan memperbaiki cacat."
+    },
+    {
+      "id": "TTECH-0063",
+      "no": 63,
+      "concept": "technology:recursion-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Apa itu rekursi dalam pemrograman?",
+      "choices": [
+        "Loop tanpa kondisi",
+        "Menyalin berkas berulang kali",
+        "Fungsi yang memanggil dirinya sendiri",
+        "Program yang memulai ulang komputer"
+      ],
+      "answer": "Fungsi yang memanggil dirinya sendiri",
+      "aliases": [
+        "a function calling itself",
+        "fungsi yang memanggil dirinya sendiri"
+      ],
+      "explanation": "Fungsi rekursif menyelesaikan masalah dengan memanggil dirinya pada masukan yang lebih kecil."
+    },
+    {
+      "id": "TTECH-0064",
+      "no": 64,
+      "concept": "technology:class-blueprint-oop",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Dalam pemrograman berorientasi objek, kelas paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Program yang sedang berjalan",
+        "Tabel basis data",
+        "Koneksi jaringan",
+        "Cetak biru untuk membuat objek"
+      ],
+      "answer": "Cetak biru untuk membuat objek",
+      "aliases": [
+        "a blueprint for creating objects",
+        "cetak biru untuk membuat objek"
+      ],
+      "explanation": "Kelas mendefinisikan struktur dan perilaku objeknya."
+    },
+    {
+      "id": "TTECH-0065",
+      "no": 65,
+      "concept": "technology:python-guido-van-rossum",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang menciptakan bahasa pemrograman Python?",
+      "choices": [
+        "Guido van Rossum",
+        "James Gosling",
+        "Brendan Eich",
+        "Yukihiro Matsumoto"
+      ],
+      "answer": "Guido van Rossum",
+      "aliases": [
+        "guido van rossum"
+      ],
+      "explanation": "Guido van Rossum menciptakan Python."
+    },
+    {
+      "id": "TTECH-0066",
+      "no": 66,
+      "concept": "technology:java-james-gosling",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang diakui sebagai pencipta bahasa pemrograman Java?",
+      "choices": [
+        "Rasmus Lerdorf",
+        "James Gosling",
+        "Dennis Ritchie",
+        "Bjarne Stroustrup"
+      ],
+      "answer": "James Gosling",
+      "aliases": [
+        "james gosling"
+      ],
+      "explanation": "James Gosling memimpin penciptaan Java di Sun Microsystems."
+    },
+    {
+      "id": "TTECH-0067",
+      "no": 67,
+      "concept": "technology:javascript-brendan-eich",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang menciptakan JavaScript?",
+      "choices": [
+        "Guido van Rossum",
+        "Linus Torvalds",
+        "Brendan Eich",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Brendan Eich",
+      "aliases": [
+        "brendan eich"
+      ],
+      "explanation": "Brendan Eich menciptakan JavaScript di Netscape pada 1995."
+    },
+    {
+      "id": "TTECH-0068",
+      "no": 68,
+      "concept": "technology:cpp-bjarne-stroustrup",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang menciptakan C++?",
+      "choices": [
+        "Dennis Ritchie",
+        "Ken Thompson",
+        "Anders Hejlsberg",
+        "Bjarne Stroustrup"
+      ],
+      "answer": "Bjarne Stroustrup",
+      "aliases": [
+        "bjarne stroustrup"
+      ],
+      "explanation": "Bjarne Stroustrup menciptakan C++ sebagai pengembangan C."
+    },
+    {
+      "id": "TTECH-0069",
+      "no": 69,
+      "concept": "technology:rust-graydon-hoare",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang awalnya menciptakan bahasa pemrograman Rust?",
+      "choices": [
+        "Graydon Hoare",
+        "Guido van Rossum",
+        "James Gosling",
+        "Brendan Eich"
+      ],
+      "answer": "Graydon Hoare",
+      "aliases": [
+        "graydon hoare"
+      ],
+      "explanation": "Graydon Hoare awalnya menciptakan Rust."
+    },
+    {
+      "id": "TTECH-0070",
+      "no": 70,
+      "concept": "technology:go-google-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Di perusahaan mana bahasa pemrograman Go dikembangkan?",
+      "choices": [
+        "Mozilla",
+        "Google",
+        "Microsoft",
+        "Apple"
+      ],
+      "answer": "Google",
+      "aliases": [
+        "google"
+      ],
+      "explanation": "Go dikembangkan di Google."
+    },
+    {
+      "id": "TTECH-0071",
+      "no": 71,
+      "concept": "technology:php-rasmus-lerdorf",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang menciptakan PHP?",
+      "choices": [
+        "Brendan Eich",
+        "James Gosling",
+        "Rasmus Lerdorf",
+        "Yukihiro Matsumoto"
+      ],
+      "answer": "Rasmus Lerdorf",
+      "aliases": [
+        "rasmus lerdorf"
+      ],
+      "explanation": "Rasmus Lerdorf menciptakan versi pertama PHP."
+    },
+    {
+      "id": "TTECH-0072",
+      "no": 72,
+      "concept": "technology:ruby-matsumoto",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Siapa yang menciptakan bahasa pemrograman Ruby?",
+      "choices": [
+        "Guido van Rossum",
+        "Graydon Hoare",
+        "Dennis Ritchie",
+        "Yukihiro Matsumoto"
+      ],
+      "answer": "Yukihiro Matsumoto",
+      "aliases": [
+        "yukihiro matsumoto"
+      ],
+      "explanation": "Yukihiro Matsumoto menciptakan Ruby di Jepang."
+    },
+    {
+      "id": "TTECH-0073",
+      "no": 73,
+      "concept": "technology:sql-relational-databases",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "data"
+      ],
+      "prompt": "SQL terutama digunakan untuk apa?",
+      "choices": [
+        "Menanyakan dan mengelola basis data relasional",
+        "Mengedit foto",
+        "Membuat tata letak situs web",
+        "Mengendalikan robot"
+      ],
+      "answer": "Menanyakan dan mengelola basis data relasional",
+      "aliases": [
+        "menanyakan dan mengelola basis data relasional",
+        "querying and managing relational databases"
+      ],
+      "explanation": "SQL adalah bahasa standar untuk basis data relasional."
+    },
+    {
+      "id": "TTECH-0074",
+      "no": 74,
+      "concept": "technology:git-linus-torvalds",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "people"
+      ],
+      "prompt": "Siapa yang menciptakan sistem kontrol versi Git?",
+      "choices": [
+        "Guido van Rossum",
+        "Linus Torvalds",
+        "Richard Stallman",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Linus Torvalds",
+      "aliases": [
+        "linus torvalds"
+      ],
+      "explanation": "Linus Torvalds menciptakan Git pada 2005."
+    },
+    {
+      "id": "TTECH-0075",
+      "no": 75,
+      "concept": "technology:cpu-executes-instructions",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Apa tugas utama CPU?",
+      "choices": [
+        "Menampilkan gambar",
+        "Memasok listrik",
+        "Menjalankan instruksi program",
+        "Menyimpan berkas secara permanen"
+      ],
+      "answer": "Menjalankan instruksi program",
+      "aliases": [
+        "executing program instructions",
+        "menjalankan instruksi program"
+      ],
+      "explanation": "CPU menjalankan instruksi dari program."
+    },
+    {
+      "id": "TTECH-0076",
+      "no": 76,
+      "concept": "technology:ram-volatile-memory",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "RAM pada umumnya disebut volatil karena melakukan apa?",
+      "choices": [
+        "Menyimpan data selamanya tanpa daya",
+        "Berubah warna karena panas",
+        "Hanya menyimpan foto",
+        "Kehilangan isinya saat daya dimatikan"
+      ],
+      "answer": "Kehilangan isinya saat daya dimatikan",
+      "aliases": [
+        "kehilangan isinya saat daya dimatikan",
+        "loses its contents when power is removed"
+      ],
+      "explanation": "RAM membutuhkan daya untuk mempertahankan isinya."
+    },
+    {
+      "id": "TTECH-0077",
+      "no": 77,
+      "concept": "technology:rom-nonvolatile-firmware",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "ROM terutama digunakan untuk menyimpan apa?",
+      "choices": [
+        "Firmware yang tetap ada tanpa daya",
+        "Data program sementara",
+        "Unduhan internet",
+        "Hanya kata sandi pengguna"
+      ],
+      "answer": "Firmware yang tetap ada tanpa daya",
+      "aliases": [
+        "firmware that persists without power",
+        "firmware yang tetap ada tanpa daya"
+      ],
+      "explanation": "ROM mempertahankan firmware yang tersimpan saat daya mati."
+    },
+    {
+      "id": "TTECH-0078",
+      "no": 78,
+      "concept": "technology:gpu-parallel-graphics",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Untuk apa GPU terutama dirancang?",
+      "choices": [
+        "Hanya menghasilkan suara",
+        "Memproses grafis dan komputasi paralel",
+        "Menyimpan dokumen",
+        "Menghubungkan pencetak"
+      ],
+      "answer": "Memproses grafis dan komputasi paralel",
+      "aliases": [
+        "memproses grafis dan komputasi paralel",
+        "process graphics and parallel computations"
+      ],
+      "explanation": "GPU menangani banyak perhitungan paralel, terutama untuk grafis."
+    },
+    {
+      "id": "TTECH-0079",
+      "no": 79,
+      "concept": "technology:motherboard-connects-components",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Apa fungsi motherboard?",
+      "choices": [
+        "Mendinginkan prosesor dengan sendirinya",
+        "Mengubah daya AC menjadi DC",
+        "Menghubungkan dan memungkinkan komunikasi antarkomponen komputer",
+        "Menyimpan semua berkas secara permanen"
+      ],
+      "answer": "Menghubungkan dan memungkinkan komunikasi antarkomponen komputer",
+      "aliases": [
+        "connects and allows communication between computer components",
+        "menghubungkan dan memungkinkan komunikasi antarkomponen komputer"
+      ],
+      "explanation": "Motherboard adalah papan sirkuit utama yang menghubungkan komponen."
+    },
+    {
+      "id": "TTECH-0080",
+      "no": 80,
+      "concept": "technology:ssd-flash-no-moving-parts",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "SSD menyimpan data menggunakan apa?",
+      "choices": [
+        "Piringan magnetik berputar",
+        "Cakram laser",
+        "Pita magnetik",
+        "Memori flash tanpa bagian bergerak"
+      ],
+      "answer": "Memori flash tanpa bagian bergerak",
+      "aliases": [
+        "flash memory with no moving parts",
+        "memori flash tanpa bagian bergerak"
+      ],
+      "explanation": "SSD menggunakan memori flash dan tidak memiliki bagian bergerak."
+    },
+    {
+      "id": "TTECH-0081",
+      "no": 81,
+      "concept": "technology:hdd-magnetic-platters",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Hard disk drive tradisional menyimpan data pada apa?",
+      "choices": [
+        "Piringan magnetik berputar",
+        "Chip memori flash",
+        "Cakram optik",
+        "Kartu kertas"
+      ],
+      "answer": "Piringan magnetik berputar",
+      "aliases": [
+        "piringan magnetik berputar",
+        "spinning magnetic platters"
+      ],
+      "explanation": "HDD membaca dan menulis data pada piringan magnetik."
+    },
+    {
+      "id": "TTECH-0082",
+      "no": 82,
+      "concept": "technology:power-supply-ac-dc",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Apa yang dilakukan unit catu daya komputer?",
+      "choices": [
+        "Menaikkan kecepatan prosesor",
+        "Mengubah daya AC menjadi daya DC untuk komponen",
+        "Menyimpan berkas cadangan",
+        "Menghubungkan ke Wi-Fi"
+      ],
+      "answer": "Mengubah daya AC menjadi daya DC untuk komponen",
+      "aliases": [
+        "converts ac power into dc power for components",
+        "mengubah daya ac menjadi daya dc untuk komponen"
+      ],
+      "explanation": "PSU mengubah AC dari listrik utama menjadi tegangan DC yang dibutuhkan komponen."
+    },
+    {
+      "id": "TTECH-0083",
+      "no": 83,
+      "concept": "technology:heatsink-dissipates-heat",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Untuk apa heatsink digunakan?",
+      "choices": [
+        "Memperkuat suara",
+        "Membaca cakram",
+        "Membuang panas dari komponen",
+        "Menyimpan data"
+      ],
+      "answer": "Membuang panas dari komponen",
+      "aliases": [
+        "dissipating heat from components",
+        "membuang panas dari komponen"
+      ],
+      "explanation": "Heatsink menyebarkan dan membuang panas."
+    },
+    {
+      "id": "TTECH-0084",
+      "no": 84,
+      "concept": "technology:transistor-switch-amplify",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "electronics"
+      ],
+      "prompt": "Apa yang dapat dilakukan transistor dalam sirkuit elektronik?",
+      "choices": [
+        "Menyimpan berkas",
+        "Hanya memancarkan cahaya",
+        "Mengubah AC menjadi DC dengan sendirinya",
+        "Mengalihkan atau memperkuat sinyal listrik"
+      ],
+      "answer": "Mengalihkan atau memperkuat sinyal listrik",
+      "aliases": [
+        "mengalihkan atau memperkuat sinyal listrik",
+        "switch or amplify electrical signals"
+      ],
+      "explanation": "Transistor berfungsi sebagai sakelar dan penguat."
+    },
+    {
+      "id": "TTECH-0085",
+      "no": 85,
+      "concept": "technology:capacitor-stores-charge",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "Apa yang disimpan kapasitor?",
+      "choices": [
+        "Muatan listrik",
+        "Pita magnetik",
+        "Cahaya",
+        "Gelombang suara"
+      ],
+      "answer": "Muatan listrik",
+      "aliases": [
+        "electric charge",
+        "muatan listrik"
+      ],
+      "explanation": "Kapasitor menyimpan energi dalam medan listrik."
+    },
+    {
+      "id": "TTECH-0086",
+      "no": 86,
+      "concept": "technology:resistor-limits-current",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "Apa yang dilakukan resistor dalam sirkuit?",
+      "choices": [
+        "Mengukur suhu",
+        "Membatasi arus listrik",
+        "Menyimpan program",
+        "Menghasilkan cahaya"
+      ],
+      "answer": "Membatasi arus listrik",
+      "aliases": [
+        "limits electric current",
+        "membatasi arus listrik"
+      ],
+      "explanation": "Resistor menghambat dan membatasi aliran arus."
+    },
+    {
+      "id": "TTECH-0087",
+      "no": 87,
+      "concept": "technology:diode-one-direction",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "Apa yang terutama dimungkinkan dioda?",
+      "choices": [
+        "Penyimpanan data",
+        "Komunikasi nirkabel",
+        "Arus mengalir ke satu arah",
+        "Arus mengalir sama ke dua arah"
+      ],
+      "answer": "Arus mengalir ke satu arah",
+      "aliases": [
+        "arus mengalir ke satu arah",
+        "current flow in one direction"
+      ],
+      "explanation": "Dioda menghantar terutama ke satu arah."
+    },
+    {
+      "id": "TTECH-0088",
+      "no": 88,
+      "concept": "technology:led-light-emitting-diode",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "Apa kepanjangan LED?",
+      "choices": [
+        "Low-energy display",
+        "Laser electric device",
+        "Light energy driver",
+        "Light-emitting diode"
+      ],
+      "answer": "Light-emitting diode",
+      "aliases": [
+        "light-emitting diode"
+      ],
+      "explanation": "LED adalah singkatan dari light-emitting diode."
+    },
+    {
+      "id": "TTECH-0089",
+      "no": 89,
+      "concept": "technology:keyboard-input-device",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Keyboard termasuk perangkat jenis apa?",
+      "choices": [
+        "Perangkat masukan",
+        "Perangkat keluaran",
+        "Perangkat penyimpanan",
+        "Perangkat daya"
+      ],
+      "answer": "Perangkat masukan",
+      "aliases": [
+        "input device",
+        "perangkat masukan"
+      ],
+      "explanation": "Keyboard mengirim masukan ke komputer."
+    },
+    {
+      "id": "TTECH-0090",
+      "no": 90,
+      "concept": "technology:monitor-output-device",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Monitor termasuk perangkat jenis apa?",
+      "choices": [
+        "Perangkat jaringan",
+        "Perangkat keluaran",
+        "Perangkat masukan",
+        "Perangkat penyimpanan"
+      ],
+      "answer": "Perangkat keluaran",
+      "aliases": [
+        "output device",
+        "perangkat keluaran"
+      ],
+      "explanation": "Monitor menampilkan keluaran dari komputer."
+    },
+    {
+      "id": "TTECH-0091",
+      "no": 91,
+      "concept": "technology:scanner-digital-image",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Apa yang dilakukan pemindai dokumen?",
+      "choices": [
+        "Menyimpan listrik",
+        "Menghubungkan jaringan",
+        "Mengubah dokumen fisik menjadi gambar digital",
+        "Mencetak berkas digital"
+      ],
+      "answer": "Mengubah dokumen fisik menjadi gambar digital",
+      "aliases": [
+        "converts a physical document into a digital image",
+        "mengubah dokumen fisik menjadi gambar digital"
+      ],
+      "explanation": "Pemindai mendigitalkan dokumen dan foto."
+    },
+    {
+      "id": "TTECH-0092",
+      "no": 92,
+      "concept": "technology:microphone-sound-to-signal",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Mikrofon mengubah suara menjadi apa?",
+      "choices": [
+        "Cahaya",
+        "Teks tercetak",
+        "Pita magnetik",
+        "Sinyal listrik"
+      ],
+      "answer": "Sinyal listrik",
+      "aliases": [
+        "an electrical signal",
+        "sinyal listrik"
+      ],
+      "explanation": "Mikrofon mengubah gelombang suara menjadi sinyal listrik."
+    },
+    {
+      "id": "TTECH-0093",
+      "no": 93,
+      "concept": "technology:speaker-signal-to-sound",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Pengeras suara mengubah sinyal listrik menjadi apa?",
+      "choices": [
+        "Suara",
+        "Cahaya",
+        "Hanya panas",
+        "Berkas digital"
+      ],
+      "answer": "Suara",
+      "aliases": [
+        "sound",
+        "suara"
+      ],
+      "explanation": "Pengeras suara mengubah sinyal listrik menjadi suara."
+    },
+    {
+      "id": "TTECH-0094",
+      "no": 94,
+      "concept": "technology:usb-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Apa kepanjangan USB?",
+      "choices": [
+        "User Signal Bus",
+        "Universal Serial Bus",
+        "Unified System Bridge",
+        "Universal Storage Block"
+      ],
+      "answer": "Universal Serial Bus",
+      "aliases": [
+        "universal serial bus"
+      ],
+      "explanation": "USB adalah singkatan dari Universal Serial Bus."
+    },
+    {
+      "id": "TTECH-0095",
+      "no": 95,
+      "concept": "technology:hdmi-audio-video",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Kabel HDMI terutama digunakan untuk membawa apa?",
+      "choices": [
+        "Hanya paket internet",
+        "Halaman tercetak",
+        "Audio dan video digital",
+        "Hanya listrik"
+      ],
+      "answer": "Audio dan video digital",
+      "aliases": [
+        "audio dan video digital",
+        "digital audio and video"
+      ],
+      "explanation": "HDMI membawa sinyal audio dan video digital."
+    },
+    {
+      "id": "TTECH-0096",
+      "no": 96,
+      "concept": "technology:nfc-short-range",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "Teknologi NFC dirancang untuk komunikasi pada jarak apa?",
+      "choices": [
+        "Antarbenua",
+        "Antarsatelit",
+        "Melalui kabel bawah laut",
+        "Jarak sangat pendek, misalnya sentuhan"
+      ],
+      "answer": "Jarak sangat pendek, misalnya sentuhan",
+      "aliases": [
+        "jarak sangat pendek, misalnya sentuhan",
+        "very short range, such as a tap"
+      ],
+      "explanation": "Komunikasi jarak dekat bekerja dalam jarak beberapa sentimeter."
+    },
+    {
+      "id": "TTECH-0097",
+      "no": 97,
+      "concept": "technology:bios-uefi-firmware-role",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "software"
+      ],
+      "prompt": "Apa yang dilakukan firmware BIOS atau UEFI saat komputer menyala?",
+      "choices": [
+        "Menginisialisasi perangkat keras dan membantu memulai sistem operasi",
+        "Mengedit dokumen",
+        "Menghubungkan ke media sosial",
+        "Memampatkan berkas"
+      ],
+      "answer": "Menginisialisasi perangkat keras dan membantu memulai sistem operasi",
+      "aliases": [
+        "initializes hardware and helps start the operating system",
+        "menginisialisasi perangkat keras dan membantu memulai sistem operasi"
+      ],
+      "explanation": "Firmware menginisialisasi perangkat keras sebelum sistem operasi dimuat."
+    },
+    {
+      "id": "TTECH-0098",
+      "no": 98,
+      "concept": "technology:turing-machine-abstract-model",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "computing-history",
+        "concepts"
+      ],
+      "prompt": "Mesin Turing paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Jenis pencetak",
+        "Model abstrak komputasi",
+        "Mesin tik mekanis",
+        "Peramban web awal"
+      ],
+      "answer": "Model abstrak komputasi",
+      "aliases": [
+        "an abstract model of computation",
+        "model abstrak komputasi"
+      ],
+      "explanation": "Alan Turing mengusulkan mesin Turing sebagai model komputasi."
+    },
+    {
+      "id": "TTECH-0099",
+      "no": 99,
+      "concept": "technology:printer-hard-copy-output",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Apa yang dihasilkan pencetak?",
+      "choices": [
+        "Gelombang suara",
+        "Paket jaringan",
+        "Salinan fisik di kertas atau bahan serupa",
+        "Foto digital"
+      ],
+      "answer": "Salinan fisik di kertas atau bahan serupa",
+      "aliases": [
+        "a hard copy on paper or similar material",
+        "salinan fisik di kertas atau bahan serupa"
+      ],
+      "explanation": "Pencetak menghasilkan salinan fisik dari konten digital."
+    },
+    {
+      "id": "TTECH-0100",
+      "no": 100,
+      "concept": "technology:webcam-captures-video",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Apa yang ditangkap webcam?",
+      "choices": [
+        "Hanya suara",
+        "Halaman tercetak",
+        "Pembacaan suhu",
+        "Gambar video"
+      ],
+      "answer": "Gambar video",
+      "aliases": [
+        "gambar video",
+        "video images"
+      ],
+      "explanation": "Webcam menangkap video untuk komputer."
+    },
+    {
+      "id": "TTECH-0101",
+      "no": 101,
+      "concept": "technology:operating-system-manages-resources",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Apa peran utama sistem operasi?",
+      "choices": [
+        "Mengelola sumber daya perangkat keras dan menjalankan aplikasi",
+        "Mengedit foto",
+        "Merancang situs web",
+        "Memproduksi chip"
+      ],
+      "answer": "Mengelola sumber daya perangkat keras dan menjalankan aplikasi",
+      "aliases": [
+        "managing hardware resources and running applications",
+        "mengelola sumber daya perangkat keras dan menjalankan aplikasi"
+      ],
+      "explanation": "Sistem operasi mengelola sumber daya dan menyediakan layanan bagi aplikasi."
+    },
+    {
+      "id": "TTECH-0102",
+      "no": 102,
+      "concept": "technology:kernel-core-of-os",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Apa itu kernel sistem operasi?",
+      "choices": [
+        "Perangkat penyimpanan eksternal",
+        "Komponen intinya yang mengelola sumber daya sistem",
+        "Wallpaper desktopnya",
+        "Jenis peramban web"
+      ],
+      "answer": "Komponen intinya yang mengelola sumber daya sistem",
+      "aliases": [
+        "its core component that manages system resources",
+        "komponen intinya yang mengelola sumber daya sistem"
+      ],
+      "explanation": "Kernel adalah inti sistem operasi."
+    },
+    {
+      "id": "TTECH-0103",
+      "no": 103,
+      "concept": "technology:linux-kernel-torvalds-1991",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software",
+        "people"
+      ],
+      "prompt": "Siapa yang merilis kernel Linux pertama pada 1991?",
+      "choices": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Linus Torvalds",
+        "Richard Stallman"
+      ],
+      "answer": "Linus Torvalds",
+      "aliases": [
+        "linus torvalds"
+      ],
+      "explanation": "Linus Torvalds merilis kernel Linux pada 1991."
+    },
+    {
+      "id": "TTECH-0104",
+      "no": 104,
+      "concept": "technology:android-linux-kernel-based",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Sistem operasi Android didasarkan pada kernel apa?",
+      "choices": [
+        "Kernel Windows NT",
+        "Kernel Darwin",
+        "Kernel MS-DOS",
+        "Kernel Linux"
+      ],
+      "answer": "Kernel Linux",
+      "aliases": [
+        "kernel linux",
+        "linux kernel"
+      ],
+      "explanation": "Android menggunakan kernel Linux yang dimodifikasi."
+    },
+    {
+      "id": "TTECH-0105",
+      "no": 105,
+      "concept": "technology:open-source-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Perangkat lunak sumber terbuka adalah perangkat lunak yang apanya tersedia di bawah lisensi?",
+      "choices": [
+        "Kode sumber",
+        "Perangkat keras",
+        "Kata sandi pengguna",
+        "Iklan"
+      ],
+      "answer": "Kode sumber",
+      "aliases": [
+        "kode sumber",
+        "source code"
+      ],
+      "explanation": "Lisensi sumber terbuka memungkinkan akses ke kode sumber."
+    },
+    {
+      "id": "TTECH-0106",
+      "no": 106,
+      "concept": "technology:proprietary-software-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Perangkat lunak berpemilik umumnya didistribusikan dengan syarat apa?",
+      "choices": [
+        "Hanya berjalan luring",
+        "Kode sumbernya tidak bebas tersedia untuk diubah",
+        "Siapa pun boleh mengubah dan mendistribusikannya secara bebas",
+        "Tidak memiliki pemilik"
+      ],
+      "answer": "Kode sumbernya tidak bebas tersedia untuk diubah",
+      "aliases": [
+        "its source code is not freely available for modification",
+        "kode sumbernya tidak bebas tersedia untuk diubah"
+      ],
+      "explanation": "Perangkat lunak berpemilik membatasi akses dan perubahan kode sumbernya."
+    },
+    {
+      "id": "TTECH-0107",
+      "no": 107,
+      "concept": "technology:application-software-user-tasks",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Perangkat lunak aplikasi dirancang untuk apa?",
+      "choices": [
+        "Memproduksi prosesor",
+        "Menghubungkan kabel bawah laut",
+        "Melakukan tugas bagi pengguna",
+        "Mengendalikan perangkat keras komputer secara langsung"
+      ],
+      "answer": "Melakukan tugas bagi pengguna",
+      "aliases": [
+        "melakukan tugas bagi pengguna",
+        "perform tasks for users"
+      ],
+      "explanation": "Aplikasi membantu pengguna melakukan tugas tertentu."
+    },
+    {
+      "id": "TTECH-0108",
+      "no": 108,
+      "concept": "technology:firmware-embedded-software",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "prompt": "Apa itu firmware?",
+      "choices": [
+        "Jenis casing komputer",
+        "Buku panduan tercetak",
+        "Kabel jaringan",
+        "Perangkat lunak yang tertanam dalam perangkat keras untuk mengendalikannya"
+      ],
+      "answer": "Perangkat lunak yang tertanam dalam perangkat keras untuk mengendalikannya",
+      "aliases": [
+        "perangkat lunak yang tertanam dalam perangkat keras untuk mengendalikannya",
+        "software embedded in hardware to control it"
+      ],
+      "explanation": "Firmware adalah perangkat lunak tingkat rendah yang tersimpan dalam perangkat."
+    },
+    {
+      "id": "TTECH-0109",
+      "no": 109,
+      "concept": "technology:database-organized-data",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "data",
+        "software"
+      ],
+      "prompt": "Apa itu basis data?",
+      "choices": [
+        "Kumpulan data yang terorganisasi",
+        "Monitor komputer",
+        "Bahasa pemrograman",
+        "Jenis virus"
+      ],
+      "answer": "Kumpulan data yang terorganisasi",
+      "aliases": [
+        "an organized collection of data",
+        "kumpulan data yang terorganisasi"
+      ],
+      "explanation": "Basis data menyimpan data secara terorganisasi."
+    },
+    {
+      "id": "TTECH-0110",
+      "no": 110,
+      "concept": "technology:relational-database-tables",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "data"
+      ],
+      "prompt": "Basis data relasional mengorganisasi data terutama ke dalam apa?",
+      "choices": [
+        "Halaman web",
+        "Tabel dengan baris dan kolom",
+        "Folder foto",
+        "Trek audio"
+      ],
+      "answer": "Tabel dengan baris dan kolom",
+      "aliases": [
+        "tabel dengan baris dan kolom",
+        "tables with rows and columns"
+      ],
+      "explanation": "Data relasional disimpan dalam tabel."
+    },
+    {
+      "id": "TTECH-0111",
+      "no": 111,
+      "concept": "technology:primary-key-unique-row",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "data"
+      ],
+      "prompt": "Apa fungsi kunci utama dalam tabel basis data?",
+      "choices": [
+        "Menghapus berkas duplikat",
+        "Mengurutkan kolom berdasarkan warna",
+        "Mengidentifikasi setiap baris secara unik",
+        "Mengenkripsi seluruh basis data"
+      ],
+      "answer": "Mengidentifikasi setiap baris secara unik",
+      "aliases": [
+        "mengidentifikasi setiap baris secara unik",
+        "uniquely identifies each row"
+      ],
+      "explanation": "Kunci utama memberi setiap baris identitas unik."
+    },
+    {
+      "id": "TTECH-0112",
+      "no": 112,
+      "concept": "technology:spreadsheet-cells-grid",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Dalam lembar bentang, data dimasukkan ke dalam apa?",
+      "choices": [
+        "Slide",
+        "Halaman web",
+        "Trek audio",
+        "Sel yang tersusun dalam baris dan kolom"
+      ],
+      "answer": "Sel yang tersusun dalam baris dan kolom",
+      "aliases": [
+        "cells arranged in rows and columns",
+        "sel yang tersusun dalam baris dan kolom"
+      ],
+      "explanation": "Lembar bentang mengorganisasi nilai dalam kisi sel."
+    },
+    {
+      "id": "TTECH-0113",
+      "no": 113,
+      "concept": "technology:pdf-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Apa kepanjangan PDF?",
+      "choices": [
+        "Portable Document Format",
+        "Printed Document File",
+        "Public Data Format",
+        "Portable Design File"
+      ],
+      "answer": "Portable Document Format",
+      "aliases": [
+        "portable document format"
+      ],
+      "explanation": "PDF adalah singkatan dari Portable Document Format."
+    },
+    {
+      "id": "TTECH-0114",
+      "no": 114,
+      "concept": "technology:jpeg-lossy-compression",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "media"
+      ],
+      "prompt": "Kompresi gambar JPEG disebut lossy karena melakukan apa?",
+      "choices": [
+        "Menambah ukuran berkas",
+        "Membuang sebagian data gambar untuk mengurangi ukuran berkas",
+        "Menyimpan setiap bit aslinya",
+        "Hanya bekerja untuk teks"
+      ],
+      "answer": "Membuang sebagian data gambar untuk mengurangi ukuran berkas",
+      "aliases": [
+        "discards some image data to reduce file size",
+        "membuang sebagian data gambar untuk mengurangi ukuran berkas"
+      ],
+      "explanation": "JPEG membuang sebagian detail yang sulit disadari."
+    },
+    {
+      "id": "TTECH-0115",
+      "no": 115,
+      "concept": "technology:png-lossless-transparency",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "media"
+      ],
+      "prompt": "Format gambar mana yang mendukung kompresi lossless dan transparansi?",
+      "choices": [
+        "MP3",
+        "WAV",
+        "PNG",
+        "JPEG"
+      ],
+      "answer": "PNG",
+      "aliases": [
+        "png"
+      ],
+      "explanation": "PNG menggunakan kompresi lossless dan mendukung transparansi."
+    },
+    {
+      "id": "TTECH-0116",
+      "no": 116,
+      "concept": "technology:mp3-lossy-audio",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software",
+        "media"
+      ],
+      "prompt": "MP3 adalah format yang terutama digunakan untuk apa?",
+      "choices": [
+        "Data lembar bentang",
+        "Model 3D",
+        "Program yang dapat dijalankan",
+        "Audio digital terkompresi"
+      ],
+      "answer": "Audio digital terkompresi",
+      "aliases": [
+        "audio digital terkompresi",
+        "compressed digital audio"
+      ],
+      "explanation": "MP3 memampatkan audio digital dengan sebagian data hilang."
+    },
+    {
+      "id": "TTECH-0117",
+      "no": 117,
+      "concept": "technology:zip-archive-compression",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Untuk apa berkas ZIP umum digunakan?",
+      "choices": [
+        "Memampatkan dan mengarsipkan berkas",
+        "Memutar video",
+        "Hanya menyimpan kata sandi",
+        "Menjalankan sistem operasi"
+      ],
+      "answer": "Memampatkan dan mengarsipkan berkas",
+      "aliases": [
+        "compressing and archiving files",
+        "memampatkan dan mengarsipkan berkas"
+      ],
+      "explanation": "Arsip ZIP memampatkan satu atau lebih berkas."
+    },
+    {
+      "id": "TTECH-0118",
+      "no": 118,
+      "concept": "technology:encryption-plaintext-ciphertext",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Enkripsi mengubah plaintext yang dapat dibaca menjadi apa?",
+      "choices": [
+        "Cadangan",
+        "Ciphertext",
+        "Lembar bentang",
+        "Gambar"
+      ],
+      "answer": "Ciphertext",
+      "aliases": [
+        "ciphertext"
+      ],
+      "explanation": "Enkripsi mengubah plaintext menjadi ciphertext."
+    },
+    {
+      "id": "TTECH-0119",
+      "no": 119,
+      "concept": "technology:dhcp-automatic-ip-assignment",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Apa fungsi DHCP dalam jaringan?",
+      "choices": [
+        "Mengenkripsi surel",
+        "Memberikan alamat IP secara otomatis",
+        "Memampatkan gambar",
+        "Menyimpan kata sandi"
+      ],
+      "answer": "Memberikan alamat IP secara otomatis",
+      "aliases": [
+        "memberikan alamat ip secara otomatis"
+      ],
+      "explanation": "DHCP memberikan konfigurasi alamat IP secara otomatis kepada perangkat."
+    },
+    {
+      "id": "TTECH-0120",
+      "no": 120,
+      "concept": "technology:two-factor-authentication",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Autentikasi dua faktor membutuhkan apa?",
+      "choices": [
+        "Dua kata sandi yang identik",
+        "Dua komputer",
+        "Hanya dua alamat email",
+        "Dua bentuk verifikasi yang berbeda"
+      ],
+      "answer": "Dua bentuk verifikasi yang berbeda",
+      "aliases": [
+        "dua bentuk verifikasi yang berbeda",
+        "two different forms of verification"
+      ],
+      "explanation": "Metode ini menggabungkan dua faktor verifikasi berbeda."
+    },
+    {
+      "id": "TTECH-0121",
+      "no": 121,
+      "concept": "technology:firewall-traffic-rules",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Apa yang dilakukan firewall?",
+      "choices": [
+        "Menyaring lalu lintas jaringan menurut aturan keamanan",
+        "Mendinginkan prosesor",
+        "Menyimpan salinan cadangan",
+        "Menerjemahkan halaman web"
+      ],
+      "answer": "Menyaring lalu lintas jaringan menurut aturan keamanan",
+      "aliases": [
+        "filters network traffic according to security rules",
+        "menyaring lalu lintas jaringan menurut aturan keamanan"
+      ],
+      "explanation": "Firewall mengizinkan atau memblokir lalu lintas berdasarkan aturan."
+    },
+    {
+      "id": "TTECH-0122",
+      "no": 122,
+      "concept": "technology:malware-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Apa itu malware?",
+      "choices": [
+        "Metode pencadangan",
+        "Perangkat lunak yang dirancang untuk merusak atau mengeksploitasi sistem",
+        "Jenis perangkat keras",
+        "Bahasa pemrograman"
+      ],
+      "answer": "Perangkat lunak yang dirancang untuk merusak atau mengeksploitasi sistem",
+      "aliases": [
+        "perangkat lunak yang dirancang untuk merusak atau mengeksploitasi sistem",
+        "software designed to harm or exploit a system"
+      ],
+      "explanation": "Malware adalah perangkat lunak berbahaya."
+    },
+    {
+      "id": "TTECH-0123",
+      "no": 123,
+      "concept": "technology:antivirus-malware-protection",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security",
+        "software"
+      ],
+      "prompt": "Perangkat lunak antivirus terutama dirancang untuk apa?",
+      "choices": [
+        "Mengedit video",
+        "Merancang logo",
+        "Mendeteksi dan menghapus atau memblokir malware",
+        "Mempercepat pengetikan"
+      ],
+      "answer": "Mendeteksi dan menghapus atau memblokir malware",
+      "aliases": [
+        "detect and remove or block malware",
+        "mendeteksi dan menghapus atau memblokir malware"
+      ],
+      "explanation": "Alat antivirus melindungi dari perangkat lunak berbahaya."
+    },
+    {
+      "id": "TTECH-0124",
+      "no": 124,
+      "concept": "technology:cloud-computing-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts",
+        "internet"
+      ],
+      "prompt": "Komputasi awan berarti memperoleh layanan komputasi bagaimana?",
+      "choices": [
+        "Hanya dari disk lokal",
+        "Dengan mencetak dokumen",
+        "Melalui siaran radio",
+        "Sesuai permintaan melalui jaringan seperti internet"
+      ],
+      "answer": "Sesuai permintaan melalui jaringan seperti internet",
+      "aliases": [
+        "on demand over a network such as the internet",
+        "sesuai permintaan melalui jaringan seperti internet"
+      ],
+      "explanation": "Layanan awan diberikan sesuai permintaan melalui jaringan."
+    },
+    {
+      "id": "TTECH-0125",
+      "no": 125,
+      "concept": "technology:virtualization-virtual-machines",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "concepts"
+      ],
+      "prompt": "Virtualisasi memungkinkan satu komputer fisik melakukan apa?",
+      "choices": [
+        "Menjalankan beberapa mesin virtual",
+        "Mencetak berwarna",
+        "Terhubung tanpa listrik",
+        "Menyimpan data tanpa batas"
+      ],
+      "answer": "Menjalankan beberapa mesin virtual",
+      "aliases": [
+        "menjalankan beberapa mesin virtual",
+        "run multiple virtual machines"
+      ],
+      "explanation": "Virtualisasi membuat komputer virtual pada perangkat keras fisik."
+    },
+    {
+      "id": "TTECH-0126",
+      "no": 126,
+      "concept": "technology:microsoft-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Microsoft didirikan?",
+      "choices": [
+        "1995",
+        "1975",
+        "1985",
+        "1965"
+      ],
+      "answer": "1975",
+      "aliases": [
+        "1975"
+      ],
+      "explanation": "Microsoft didirikan pada 1975."
+    },
+    {
+      "id": "TTECH-0127",
+      "no": 127,
+      "concept": "technology:microsoft-founders-gates-allen",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Microsoft bersama Paul Allen?",
+      "choices": [
+        "Larry Page",
+        "Jeff Bezos",
+        "Bill Gates",
+        "Steve Jobs"
+      ],
+      "answer": "Bill Gates",
+      "aliases": [
+        "bill gates"
+      ],
+      "explanation": "Bill Gates dan Paul Allen mendirikan Microsoft."
+    },
+    {
+      "id": "TTECH-0128",
+      "no": 128,
+      "concept": "technology:apple-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Apple didirikan?",
+      "choices": [
+        "1984",
+        "1968",
+        "1998",
+        "1976"
+      ],
+      "answer": "1976",
+      "aliases": [
+        "1976"
+      ],
+      "explanation": "Apple didirikan pada 1976."
+    },
+    {
+      "id": "TTECH-0129",
+      "no": 129,
+      "concept": "technology:apple-founders-jobs-wozniak-wayne",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Trio mana yang mendirikan Apple?",
+      "choices": [
+        "Steve Jobs, Steve Wozniak, dan Ronald Wayne",
+        "Bill Gates, Paul Allen, dan Steve Ballmer",
+        "Larry Page, Sergey Brin, dan Eric Schmidt",
+        "Jeff Bezos, Andy Jassy, dan MacKenzie Scott"
+      ],
+      "answer": "Steve Jobs, Steve Wozniak, dan Ronald Wayne",
+      "aliases": [
+        "steve jobs, steve wozniak, dan ronald wayne",
+        "steve jobs, steve wozniak, and ronald wayne"
+      ],
+      "explanation": "Jobs, Wozniak, dan Wayne mendirikan Apple pada 1976."
+    },
+    {
+      "id": "TTECH-0130",
+      "no": 130,
+      "concept": "technology:google-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Google didirikan?",
+      "choices": [
+        "1988",
+        "1998",
+        "1990",
+        "2004"
+      ],
+      "answer": "1998",
+      "aliases": [
+        "1998"
+      ],
+      "explanation": "Google didirikan pada 1998."
+    },
+    {
+      "id": "TTECH-0131",
+      "no": 131,
+      "concept": "technology:google-founders-page-brin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Google bersama Sergey Brin?",
+      "choices": [
+        "Elon Musk",
+        "Jack Dorsey",
+        "Larry Page",
+        "Mark Zuckerberg"
+      ],
+      "answer": "Larry Page",
+      "aliases": [
+        "larry page"
+      ],
+      "explanation": "Larry Page dan Sergey Brin mendirikan Google."
+    },
+    {
+      "id": "TTECH-0132",
+      "no": 132,
+      "concept": "technology:amazon-founder-bezos",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Amazon?",
+      "choices": [
+        "Bill Gates",
+        "Larry Ellison",
+        "Reed Hastings",
+        "Jeff Bezos"
+      ],
+      "answer": "Jeff Bezos",
+      "aliases": [
+        "jeff bezos"
+      ],
+      "explanation": "Jeff Bezos mendirikan Amazon."
+    },
+    {
+      "id": "TTECH-0133",
+      "no": 133,
+      "concept": "technology:amazon-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Amazon didirikan?",
+      "choices": [
+        "1994",
+        "1984",
+        "2004",
+        "1999"
+      ],
+      "answer": "1994",
+      "aliases": [
+        "1994"
+      ],
+      "explanation": "Amazon didirikan pada 1994."
+    },
+    {
+      "id": "TTECH-0134",
+      "no": 134,
+      "concept": "technology:facebook-launch-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Facebook diluncurkan?",
+      "choices": [
+        "2000",
+        "2004",
+        "1998",
+        "2010"
+      ],
+      "answer": "2004",
+      "aliases": [
+        "2004"
+      ],
+      "explanation": "Facebook diluncurkan pada 2004."
+    },
+    {
+      "id": "TTECH-0135",
+      "no": 135,
+      "concept": "technology:netflix-founders-hastings-randolph",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Netflix bersama Marc Randolph?",
+      "choices": [
+        "Ted Sarandos",
+        "Brian Chesky",
+        "Reed Hastings",
+        "Jeff Bezos"
+      ],
+      "answer": "Reed Hastings",
+      "aliases": [
+        "reed hastings"
+      ],
+      "explanation": "Reed Hastings dan Marc Randolph mendirikan Netflix pada 1997."
+    },
+    {
+      "id": "TTECH-0136",
+      "no": 136,
+      "concept": "technology:intel-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Intel didirikan?",
+      "choices": [
+        "1978",
+        "1958",
+        "1988",
+        "1968"
+      ],
+      "answer": "1968",
+      "aliases": [
+        "1968"
+      ],
+      "explanation": "Intel didirikan pada 1968."
+    },
+    {
+      "id": "TTECH-0137",
+      "no": 137,
+      "concept": "technology:intel-founders-noyce-moore",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Intel bersama Gordon Moore?",
+      "choices": [
+        "Robert Noyce",
+        "Jack Kilby",
+        "Frederick Terman",
+        "William Shockley"
+      ],
+      "answer": "Robert Noyce",
+      "aliases": [
+        "robert noyce"
+      ],
+      "explanation": "Robert Noyce dan Gordon Moore mendirikan Intel."
+    },
+    {
+      "id": "TTECH-0138",
+      "no": 138,
+      "concept": "technology:ibm-original-name-ctr",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "IBM didirikan pada 1911 dengan nama apa?",
+      "choices": [
+        "Computing Technology Research",
+        "Computing-Tabulating-Recording Company",
+        "International Business Machines",
+        "Integrated Business Methods"
+      ],
+      "answer": "Computing-Tabulating-Recording Company",
+      "aliases": [
+        "computing-tabulating-recording company"
+      ],
+      "explanation": "IBM bermula sebagai Computing-Tabulating-Recording Company."
+    },
+    {
+      "id": "TTECH-0139",
+      "no": 139,
+      "concept": "technology:samsung-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Samsung didirikan?",
+      "choices": [
+        "1958",
+        "1988",
+        "1938",
+        "1969"
+      ],
+      "answer": "1938",
+      "aliases": [
+        "1938"
+      ],
+      "explanation": "Samsung didirikan pada 1938."
+    },
+    {
+      "id": "TTECH-0140",
+      "no": 140,
+      "concept": "technology:sony-founders-ibuka-morita",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Sony bersama Akio Morita?",
+      "choices": [
+        "Konosuke Matsushita",
+        "Soichiro Honda",
+        "Tadashi Yanai",
+        "Masaru Ibuka"
+      ],
+      "answer": "Masaru Ibuka",
+      "aliases": [
+        "masaru ibuka"
+      ],
+      "explanation": "Masaru Ibuka dan Akio Morita mendirikan perusahaan yang menjadi Sony."
+    },
+    {
+      "id": "TTECH-0141",
+      "no": 141,
+      "concept": "technology:nintendo-original-playing-cards",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Apa yang awalnya diproduksi Nintendo ketika didirikan pada 1889?",
+      "choices": [
+        "Kartu permainan buatan tangan",
+        "Konsol permainan video",
+        "Televisi",
+        "Mobil"
+      ],
+      "answer": "Kartu permainan buatan tangan",
+      "aliases": [
+        "handmade playing cards",
+        "kartu permainan buatan tangan"
+      ],
+      "explanation": "Nintendo bermula dengan membuat kartu permainan hanafuda."
+    },
+    {
+      "id": "TTECH-0142",
+      "no": 142,
+      "concept": "technology:nokia-original-paper-industry",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Nokia bermula pada 1865 dalam industri apa?",
+      "choices": [
+        "Penerbangan",
+        "Pulp dan kertas",
+        "Telepon seluler",
+        "Mobil"
+      ],
+      "answer": "Pulp dan kertas",
+      "aliases": [
+        "pulp and paper",
+        "pulp dan kertas"
+      ],
+      "explanation": "Nokia bermula sebagai pabrik pulp."
+    },
+    {
+      "id": "TTECH-0143",
+      "no": 143,
+      "concept": "technology:hp-founders-hewlett-packard",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Hewlett-Packard bersama David Packard?",
+      "choices": [
+        "Gordon Moore",
+        "Michael Dell",
+        "William Hewlett",
+        "Steve Wozniak"
+      ],
+      "answer": "William Hewlett",
+      "aliases": [
+        "william hewlett"
+      ],
+      "explanation": "William Hewlett dan David Packard mendirikan HP pada 1939."
+    },
+    {
+      "id": "TTECH-0144",
+      "no": 144,
+      "concept": "technology:dell-founder-michael-dell",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan perusahaan pendahulu Dell Technologies, PC's Limited?",
+      "choices": [
+        "Bill Gates",
+        "Larry Ellison",
+        "John Chambers",
+        "Michael Dell"
+      ],
+      "answer": "Michael Dell",
+      "aliases": [
+        "michael dell"
+      ],
+      "explanation": "Michael Dell mendirikan PC's Limited pada 1984."
+    },
+    {
+      "id": "TTECH-0145",
+      "no": 145,
+      "concept": "technology:adobe-founders-warnock-geschke",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Adobe bersama Charles Geschke?",
+      "choices": [
+        "John Warnock",
+        "Steve Jobs",
+        "Marc Andreessen",
+        "James Gosling"
+      ],
+      "answer": "John Warnock",
+      "aliases": [
+        "john warnock"
+      ],
+      "explanation": "John Warnock dan Charles Geschke mendirikan Adobe pada 1982."
+    },
+    {
+      "id": "TTECH-0146",
+      "no": 146,
+      "concept": "technology:ebay-founder-omidyar",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan eBay, yang awalnya bernama AuctionWeb?",
+      "choices": [
+        "Brian Chesky",
+        "Pierre Omidyar",
+        "Jeff Bezos",
+        "Jack Ma"
+      ],
+      "answer": "Pierre Omidyar",
+      "aliases": [
+        "pierre omidyar"
+      ],
+      "explanation": "Pierre Omidyar mendirikan AuctionWeb pada 1995."
+    },
+    {
+      "id": "TTECH-0147",
+      "no": 147,
+      "concept": "technology:alibaba-founder-jack-ma",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang memimpin kelompok yang mendirikan Alibaba pada 1999?",
+      "choices": [
+        "Pony Ma",
+        "Lei Jun",
+        "Jack Ma",
+        "Robin Li"
+      ],
+      "answer": "Jack Ma",
+      "aliases": [
+        "jack ma"
+      ],
+      "explanation": "Jack Ma memimpin kelompok pendiri Alibaba."
+    },
+    {
+      "id": "TTECH-0148",
+      "no": 148,
+      "concept": "technology:tencent-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa Tencent didirikan?",
+      "choices": [
+        "1988",
+        "2008",
+        "1993",
+        "1998"
+      ],
+      "answer": "1998",
+      "aliases": [
+        "1998"
+      ],
+      "explanation": "Tencent didirikan pada 1998."
+    },
+    {
+      "id": "TTECH-0149",
+      "no": 149,
+      "concept": "technology:spacex-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Pada tahun berapa SpaceX didirikan?",
+      "choices": [
+        "2002",
+        "1998",
+        "2010",
+        "1995"
+      ],
+      "answer": "2002",
+      "aliases": [
+        "2002"
+      ],
+      "explanation": "SpaceX didirikan pada 2002."
+    },
+    {
+      "id": "TTECH-0150",
+      "no": 150,
+      "concept": "technology:tesla-founders-eberhard-tarpenning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Siapa yang mendirikan Tesla bersama Marc Tarpenning pada 2003?",
+      "choices": [
+        "Ian Wright",
+        "Martin Eberhard",
+        "Elon Musk",
+        "JB Straubel"
+      ],
+      "answer": "Martin Eberhard",
+      "aliases": [
+        "martin eberhard"
+      ],
+      "explanation": "Martin Eberhard dan Marc Tarpenning mendirikan Tesla pada 2003."
+    },
+    {
+      "id": "TTECH-0151",
+      "no": 151,
+      "concept": "technology:nylon-wallace-carothers",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa kimiawan yang memimpin pengembangan nilon di DuPont?",
+      "choices": [
+        "Wallace Carothers",
+        "Leo Baekeland",
+        "Charles Goodyear",
+        "Roy Plunkett"
+      ],
+      "answer": "Wallace Carothers",
+      "aliases": [
+        "wallace carothers"
+      ],
+      "explanation": "Wallace Carothers memimpin tim DuPont yang mengembangkan nilon."
+    },
+    {
+      "id": "TTECH-0152",
+      "no": 152,
+      "concept": "technology:phonograph-edison",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang menemukan fonograf?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Nikola Tesla",
+        "John Logie Baird",
+        "Thomas Edison"
+      ],
+      "answer": "Thomas Edison",
+      "aliases": [
+        "thomas edison"
+      ],
+      "explanation": "Thomas Edison menemukan fonograf pada 1877."
+    },
+    {
+      "id": "TTECH-0153",
+      "no": 153,
+      "concept": "technology:cinematograph-lumiere-brothers",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Saudara mana yang mengembangkan kamera dan proyektor film Cinématographe?",
+      "choices": [
+        "Saudara Lumière",
+        "Saudara Wright",
+        "Saudara Warner",
+        "Saudara Grimm"
+      ],
+      "answer": "Saudara Lumière",
+      "aliases": [
+        "saudara lumière",
+        "the lumière brothers"
+      ],
+      "explanation": "Auguste dan Louis Lumière mengembangkan Cinématographe."
+    },
+    {
+      "id": "TTECH-0154",
+      "no": 154,
+      "concept": "technology:marconi-wireless-telegraphy",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Guglielmo Marconi paling dikenal karena mengembangkan apa?",
+      "choices": [
+        "Mesin uap",
+        "Telegrafi nirkabel jarak jauh",
+        "Telepon",
+        "Fonograf"
+      ],
+      "answer": "Telegrafi nirkabel jarak jauh",
+      "aliases": [
+        "long-distance wireless telegraphy",
+        "telegrafi nirkabel jarak jauh"
+      ],
+      "explanation": "Marconi mempelopori transmisi radio jarak jauh."
+    },
+    {
+      "id": "TTECH-0155",
+      "no": 155,
+      "concept": "technology:farnsworth-electronic-television",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mengembangkan sistem televisi elektronik penuh pertama?",
+      "choices": [
+        "Thomas Edison",
+        "Karl Braun",
+        "Philo Farnsworth",
+        "John Logie Baird"
+      ],
+      "answer": "Philo Farnsworth",
+      "aliases": [
+        "philo farnsworth"
+      ],
+      "explanation": "Philo Farnsworth mengembangkan sistem televisi serba elektronik."
+    },
+    {
+      "id": "TTECH-0156",
+      "no": 156,
+      "concept": "technology:teflon-roy-plunkett",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang menemukan Teflon secara tidak sengaja pada 1938?",
+      "choices": [
+        "Roy Plunkett",
+        "Wallace Carothers",
+        "Leo Baekeland",
+        "Charles Parsons"
+      ],
+      "answer": "Roy Plunkett",
+      "aliases": [
+        "roy plunkett"
+      ],
+      "explanation": "Roy Plunkett menemukan polimer yang kemudian dikenal sebagai Teflon pada 1938."
+    },
+    {
+      "id": "TTECH-0157",
+      "no": 157,
+      "concept": "technology:vulcanized-rubber-goodyear",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mengembangkan vulkanisasi karet dengan belerang dan panas pada 1839?",
+      "choices": [
+        "Thomas Hancock",
+        "Charles Goodyear",
+        "John Dunlop",
+        "André Michelin"
+      ],
+      "answer": "Charles Goodyear",
+      "aliases": [
+        "charles goodyear"
+      ],
+      "explanation": "Charles Goodyear mengembangkan proses vulkanisasi karet pada 1839."
+    },
+    {
+      "id": "TTECH-0158",
+      "no": 158,
+      "concept": "technology:diesel-engine-rudolf-diesel",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Mesin diesel dinamai menurut siapa?",
+      "choices": [
+        "Nikolaus Otto",
+        "Rudolf Diesel",
+        "Karl Benz",
+        "James Watt"
+      ],
+      "answer": "Rudolf Diesel",
+      "aliases": [
+        "rudolf diesel"
+      ],
+      "explanation": "Rudolf Diesel menemukan mesin diesel."
+    },
+    {
+      "id": "TTECH-0159",
+      "no": 159,
+      "concept": "technology:watt-improved-steam-engine",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "James Watt paling dikenal karena melakukan apa pada mesin uap?",
+      "choices": [
+        "Menggunakannya di pesawat",
+        "Menggantinya dengan listrik",
+        "Meningkatkan efisiensinya secara besar",
+        "Menemukan mesin uap pertama dari nol"
+      ],
+      "answer": "Meningkatkan efisiensinya secara besar",
+      "aliases": [
+        "greatly improving its efficiency",
+        "meningkatkan efisiensinya secara besar"
+      ],
+      "explanation": "Penyempurnaan Watt membuat mesin uap jauh lebih efisien."
+    },
+    {
+      "id": "TTECH-0160",
+      "no": 160,
+      "concept": "technology:niepce-earliest-surviving-photograph",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang membuat foto tertua yang masih ada?",
+      "choices": [
+        "Louis Daguerre",
+        "George Eastman",
+        "William Henry Fox Talbot",
+        "Nicéphore Niépce"
+      ],
+      "answer": "Nicéphore Niépce",
+      "aliases": [
+        "nicéphore niépce"
+      ],
+      "explanation": "Nicéphore Niépce membuat foto tertua yang masih ada pada 1820-an."
+    },
+    {
+      "id": "TTECH-0161",
+      "no": 161,
+      "concept": "technology:pacemaker-wilson-greatbatch",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang membuat alat pacu jantung implan pertama yang praktis?",
+      "choices": [
+        "Wilson Greatbatch",
+        "Willem Einthoven",
+        "Christiaan Barnard",
+        "Jonas Salk"
+      ],
+      "answer": "Wilson Greatbatch",
+      "aliases": [
+        "wilson greatbatch"
+      ],
+      "explanation": "Wilson Greatbatch membuat alat pacu jantung implan yang praktis pada akhir 1950-an."
+    },
+    {
+      "id": "TTECH-0162",
+      "no": 162,
+      "concept": "technology:fleming-penicillin-discovery",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang menemukan sifat antibakteri penisilin?",
+      "choices": [
+        "Edward Jenner",
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Joseph Lister"
+      ],
+      "answer": "Alexander Fleming",
+      "aliases": [
+        "alexander fleming"
+      ],
+      "explanation": "Alexander Fleming mengamati efek penisilin pada 1928."
+    },
+    {
+      "id": "TTECH-0163",
+      "no": 163,
+      "concept": "technology:jenner-smallpox-vaccine",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mengembangkan vaksin cacar pertama yang berhasil?",
+      "choices": [
+        "Jonas Salk",
+        "Alexander Fleming",
+        "Edward Jenner",
+        "Louis Pasteur"
+      ],
+      "answer": "Edward Jenner",
+      "aliases": [
+        "edward jenner"
+      ],
+      "explanation": "Edward Jenner mengembangkan vaksinasi cacar pada 1796."
+    },
+    {
+      "id": "TTECH-0164",
+      "no": 164,
+      "concept": "technology:percy-spencer-microwave-oven",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Pekerjaan siapa pada peralatan radar yang mengarah pada oven gelombang mikro?",
+      "choices": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "John Logie Baird",
+        "Percy Spencer"
+      ],
+      "answer": "Percy Spencer",
+      "aliases": [
+        "percy spencer"
+      ],
+      "explanation": "Percy Spencer menyadari pemanasan gelombang mikro saat bekerja pada radar."
+    },
+    {
+      "id": "TTECH-0165",
+      "no": 165,
+      "concept": "technology:laser-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "Apa kepanjangan kata laser?",
+      "choices": [
+        "Light Amplification by Stimulated Emission of Radiation",
+        "Light And Sound Energy Ray",
+        "Laser Assisted Signal Emission Receiver",
+        "Light Amplification by Solar Energy Reflection"
+      ],
+      "answer": "Light Amplification by Stimulated Emission of Radiation",
+      "aliases": [
+        "light amplification by stimulated emission of radiation"
+      ],
+      "explanation": "Laser adalah akronim untuk light amplification by stimulated emission of radiation."
+    },
+    {
+      "id": "TTECH-0166",
+      "no": 166,
+      "concept": "technology:qr-code-denso-wave",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "companies"
+      ],
+      "prompt": "Perusahaan mana yang mengembangkan kode QR?",
+      "choices": [
+        "IBM",
+        "Denso Wave",
+        "Sony",
+        "Samsung"
+      ],
+      "answer": "Denso Wave",
+      "aliases": [
+        "denso wave"
+      ],
+      "explanation": "Denso Wave mengembangkan kode QR pada 1994."
+    },
+    {
+      "id": "TTECH-0167",
+      "no": 167,
+      "concept": "technology:charles-kao-fiber-optics",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mengusulkan penggunaan serat optik rendah rugi untuk komunikasi, yang membantu memungkinkan jaringan serat optik?",
+      "choices": [
+        "Vint Cerf",
+        "Robert Metcalfe",
+        "Charles Kao",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Charles Kao",
+      "aliases": [
+        "charles kao"
+      ],
+      "explanation": "Charles Kao mengusulkan serat optik rendah rugi untuk komunikasi."
+    },
+    {
+      "id": "TTECH-0168",
+      "no": 168,
+      "concept": "technology:holonyak-visible-led",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mengembangkan LED spektrum tampak praktis pertama pada 1962?",
+      "choices": [
+        "Jack Kilby",
+        "Shuji Nakamura",
+        "Gordon Moore",
+        "Nick Holonyak Jr."
+      ],
+      "answer": "Nick Holonyak Jr.",
+      "aliases": [
+        "nick holonyak jr."
+      ],
+      "explanation": "Nick Holonyak Jr. mengembangkan LED tampak praktis pertama."
+    },
+    {
+      "id": "TTECH-0169",
+      "no": 169,
+      "concept": "technology:gps-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "Apa kepanjangan GPS?",
+      "choices": [
+        "Global Positioning System",
+        "General Positioning Satellite",
+        "Global Phone Signal",
+        "Geographic Placement Service"
+      ],
+      "answer": "Global Positioning System",
+      "aliases": [
+        "global positioning system"
+      ],
+      "explanation": "GPS adalah singkatan dari Global Positioning System."
+    },
+    {
+      "id": "TTECH-0170",
+      "no": 170,
+      "concept": "technology:volta-voltaic-pile",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang menemukan tumpukan volta, baterai listrik awal?",
+      "choices": [
+        "Georg Ohm",
+        "Alessandro Volta",
+        "Michael Faraday",
+        "Thomas Edison"
+      ],
+      "answer": "Alessandro Volta",
+      "aliases": [
+        "alessandro volta"
+      ],
+      "explanation": "Alessandro Volta menemukan tumpukan volta sekitar 1800."
+    },
+    {
+      "id": "TTECH-0171",
+      "no": 171,
+      "concept": "technology:faraday-electromagnetic-induction",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang menemukan induksi elektromagnetik?",
+      "choices": [
+        "James Clerk Maxwell",
+        "André-Marie Ampère",
+        "Michael Faraday",
+        "Alessandro Volta"
+      ],
+      "answer": "Michael Faraday",
+      "aliases": [
+        "michael faraday"
+      ],
+      "explanation": "Michael Faraday menemukan induksi elektromagnetik pada 1831."
+    },
+    {
+      "id": "TTECH-0172",
+      "no": 172,
+      "concept": "technology:morse-electric-telegraph",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Samuel Morse dikaitkan dengan pengembangan sistem komunikasi apa?",
+      "choices": [
+        "Telepon",
+        "Siaran radio",
+        "World Wide Web",
+        "Telegraf listrik"
+      ],
+      "answer": "Telegraf listrik",
+      "aliases": [
+        "telegraf listrik",
+        "the electric telegraph"
+      ],
+      "explanation": "Morse membantu mengembangkan telegraf listrik dan kode Morse."
+    },
+    {
+      "id": "TTECH-0173",
+      "no": 173,
+      "concept": "technology:braille-louis-braille",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Siapa yang mengembangkan sistem baca Braille untuk tunanetra?",
+      "choices": [
+        "Louis Braille",
+        "Helen Keller",
+        "Alexander Graham Bell",
+        "Charles Barbier"
+      ],
+      "answer": "Louis Braille",
+      "aliases": [
+        "louis braille"
+      ],
+      "explanation": "Louis Braille mengembangkan sistem itu saat remaja."
+    },
+    {
+      "id": "TTECH-0174",
+      "no": 174,
+      "concept": "technology:qwerty-name-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "Tata letak keyboard QWERTY dinamai menurut apa?",
+      "choices": [
+        "Urutan alfabet",
+        "Enam huruf pertama pada baris huruf atasnya",
+        "Inisial penemunya",
+        "Perusahaan mesin tik"
+      ],
+      "answer": "Enam huruf pertama pada baris huruf atasnya",
+      "aliases": [
+        "enam huruf pertama pada baris huruf atasnya",
+        "the first six letters on its top letter row"
+      ],
+      "explanation": "Q, W, E, R, T, dan Y mengawali baris huruf atas."
+    },
+    {
+      "id": "TTECH-0175",
+      "no": 175,
+      "concept": "technology:otis-safety-elevator-brake",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Elisha Otis terkenal karena menemukan apa?",
+      "choices": [
+        "Bola lampu",
+        "Mobil",
+        "Rem pengaman untuk lift",
+        "Telepon"
+      ],
+      "answer": "Rem pengaman untuk lift",
+      "aliases": [
+        "a safety brake for elevators",
+        "rem pengaman untuk lift"
+      ],
+      "explanation": "Rem pengaman Otis membuat lift jauh lebih aman."
+    },
+    {
+      "id": "TTECH-0176",
+      "no": 176,
+      "concept": "technology:machine-learning-patterns",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts",
+        "ai"
+      ],
+      "prompt": "Pembelajaran mesin adalah metode ketika komputer melakukan apa?",
+      "choices": [
+        "Hanya mengikuti buku panduan tercetak",
+        "Menyimpan data di kertas",
+        "Menghubungkan kabel secara otomatis",
+        "Mempelajari pola dari data"
+      ],
+      "answer": "Mempelajari pola dari data",
+      "aliases": [
+        "learn patterns from data",
+        "mempelajari pola dari data"
+      ],
+      "explanation": "Sistem pembelajaran mesin membaik menggunakan data."
+    },
+    {
+      "id": "TTECH-0177",
+      "no": 177,
+      "concept": "technology:neural-network-neurons",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts",
+        "ai"
+      ],
+      "prompt": "Jaringan saraf tiruan secara longgar terinspirasi oleh apa?",
+      "choices": [
+        "Jaringan neuron di otak",
+        "Jaring laba-laba",
+        "Jaringan jalan",
+        "Jaringan listrik"
+      ],
+      "answer": "Jaringan neuron di otak",
+      "aliases": [
+        "jaringan neuron di otak",
+        "networks of neurons in the brain"
+      ],
+      "explanation": "Jaringan saraf menggunakan unit terhubung yang terinspirasi neuron."
+    },
+    {
+      "id": "TTECH-0178",
+      "no": 178,
+      "concept": "technology:iot-connected-devices",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Internet of Things merujuk pada apa?",
+      "choices": [
+        "Buku tercetak daring",
+        "Perangkat fisik yang terhubung ke jaringan dan bertukar data",
+        "Satu situs web",
+        "Komputer luring"
+      ],
+      "answer": "Perangkat fisik yang terhubung ke jaringan dan bertukar data",
+      "aliases": [
+        "perangkat fisik yang terhubung ke jaringan dan bertukar data",
+        "physical devices connected to networks and exchanging data"
+      ],
+      "explanation": "IoT menghubungkan perangkat fisik sehari-hari ke jaringan."
+    },
+    {
+      "id": "TTECH-0179",
+      "no": 179,
+      "concept": "technology:software-container-dependencies",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "software",
+        "concepts"
+      ],
+      "prompt": "Kontainer perangkat lunak mengemas aplikasi bersama apa?",
+      "choices": [
+        "Kata sandi pengguna",
+        "Kotak fisik",
+        "Dependensinya",
+        "Monitor komputer"
+      ],
+      "answer": "Dependensinya",
+      "aliases": [
+        "dependensinya",
+        "its dependencies"
+      ],
+      "explanation": "Kontainer menggabungkan kode dengan pustaka dan pengaturan yang dibutuhkannya."
+    },
+    {
+      "id": "TTECH-0180",
+      "no": 180,
+      "concept": "technology:api-software-interface",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software",
+        "concepts"
+      ],
+      "prompt": "Apa itu API?",
+      "choices": [
+        "Jenis layar komputer",
+        "Kabel perangkat keras",
+        "Format kompresi berkas",
+        "Antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi"
+      ],
+      "answer": "Antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi",
+      "aliases": [
+        "an interface that lets software components communicate",
+        "antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi"
+      ],
+      "explanation": "Antarmuka pemrograman aplikasi mendefinisikan cara perangkat lunak berinteraksi."
+    },
+    {
+      "id": "TTECH-0181",
+      "no": 181,
+      "concept": "technology:blockchain-distributed-ledger",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Blockchain paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Buku besar terdistribusi berisi catatan yang saling terhubung",
+        "Satu lembar bentang pusat",
+        "Jenis virus komputer",
+        "Rantai fisik server"
+      ],
+      "answer": "Buku besar terdistribusi berisi catatan yang saling terhubung",
+      "aliases": [
+        "a distributed ledger of linked records",
+        "buku besar terdistribusi berisi catatan yang saling terhubung"
+      ],
+      "explanation": "Blockchain menghubungkan catatan dalam blok di buku besar terdistribusi."
+    },
+    {
+      "id": "TTECH-0182",
+      "no": 182,
+      "concept": "technology:virtual-reality-immersive",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Realitas virtual menciptakan pengalaman jenis apa?",
+      "choices": [
+        "Panggilan telepon",
+        "Lingkungan simulasi yang imersif",
+        "Dokumen tercetak",
+        "Siaran radio"
+      ],
+      "answer": "Lingkungan simulasi yang imersif",
+      "aliases": [
+        "an immersive simulated environment",
+        "lingkungan simulasi yang imersif"
+      ],
+      "explanation": "VR menempatkan pengguna di dalam lingkungan simulasi."
+    },
+    {
+      "id": "TTECH-0183",
+      "no": 183,
+      "concept": "technology:augmented-reality-overlay",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Realitas tertambah melakukan apa?",
+      "choices": [
+        "Mencetak gambar digital",
+        "Menyimpan data secara luring",
+        "Menumpangkan konten digital pada dunia nyata",
+        "Mengganti dunia nyata sepenuhnya"
+      ],
+      "answer": "Menumpangkan konten digital pada dunia nyata",
+      "aliases": [
+        "menumpangkan konten digital pada dunia nyata",
+        "overlays digital content on the real world"
+      ],
+      "explanation": "AR menambahkan elemen digital ke tampilan dunia nyata."
+    },
+    {
+      "id": "TTECH-0184",
+      "no": 184,
+      "concept": "technology:3d-printing-additive",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts",
+        "inventions"
+      ],
+      "prompt": "Pencetakan 3D juga disebut manufaktur aditif karena melakukan apa?",
+      "choices": [
+        "Hanya memotong objek dari balok padat",
+        "Mencetak teks di kertas",
+        "Melelehkan logam ke cetakan",
+        "Membangun objek lapis demi lapis"
+      ],
+      "answer": "Membangun objek lapis demi lapis",
+      "aliases": [
+        "builds objects layer by layer",
+        "membangun objek lapis demi lapis"
+      ],
+      "explanation": "Pencetak 3D menambahkan bahan lapis demi lapis."
+    },
+    {
+      "id": "TTECH-0185",
+      "no": 185,
+      "concept": "technology:drone-uav-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Pesawat drone juga disebut UAV, yang merupakan singkatan dari apa?",
+      "choices": [
+        "Unmanned aerial vehicle",
+        "Universal air vehicle",
+        "Unmanned automatic vessel",
+        "Urban aerial viewer"
+      ],
+      "answer": "Unmanned aerial vehicle",
+      "aliases": [
+        "unmanned aerial vehicle"
+      ],
+      "explanation": "UAV adalah singkatan dari unmanned aerial vehicle."
+    },
+    {
+      "id": "TTECH-0186",
+      "no": 186,
+      "concept": "technology:sensor-detects-property",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "Apa yang dilakukan sensor?",
+      "choices": [
+        "Menampilkan gambar",
+        "Mendeteksi atau mengukur sifat fisik",
+        "Menghasilkan gerakan",
+        "Menyimpan program"
+      ],
+      "answer": "Mendeteksi atau mengukur sifat fisik",
+      "aliases": [
+        "detects or measures a physical property",
+        "mendeteksi atau mengukur sifat fisik"
+      ],
+      "explanation": "Sensor mengubah sifat fisik menjadi sinyal."
+    },
+    {
+      "id": "TTECH-0187",
+      "no": 187,
+      "concept": "technology:actuator-produces-action",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "Apa yang dilakukan aktuator?",
+      "choices": [
+        "Menyimpan data",
+        "Hanya memperkuat suara",
+        "Mengubah sinyal menjadi gerakan atau tindakan",
+        "Mengukur suhu"
+      ],
+      "answer": "Mengubah sinyal menjadi gerakan atau tindakan",
+      "aliases": [
+        "converts a signal into motion or action",
+        "mengubah sinyal menjadi gerakan atau tindakan"
+      ],
+      "explanation": "Aktuator menghasilkan tindakan fisik dari sinyal kendali."
+    },
+    {
+      "id": "TTECH-0188",
+      "no": 188,
+      "concept": "technology:embedded-system-dedicated-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts",
+        "hardware"
+      ],
+      "prompt": "Sistem tertanam adalah sistem komputer yang dirancang untuk apa?",
+      "choices": [
+        "Menjalankan program desktop apa pun",
+        "Mengganti internet",
+        "Mencetak poster besar",
+        "Melakukan fungsi khusus di dalam perangkat yang lebih besar"
+      ],
+      "answer": "Melakukan fungsi khusus di dalam perangkat yang lebih besar",
+      "aliases": [
+        "melakukan fungsi khusus di dalam perangkat yang lebih besar",
+        "perform a dedicated function within a larger device"
+      ],
+      "explanation": "Sistem tertanam mengendalikan fungsi tertentu dalam perangkat."
+    },
+    {
+      "id": "TTECH-0189",
+      "no": 189,
+      "concept": "technology:microcontroller-integrated-chip",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Mikrokontroler biasanya mengintegrasikan prosesor dengan apa dalam satu chip?",
+      "choices": [
+        "Memori dan antarmuka masukan/keluaran",
+        "Monitor dan keyboard",
+        "Hard disk dan pencetak",
+        "Baterai dan pengeras suara"
+      ],
+      "answer": "Memori dan antarmuka masukan/keluaran",
+      "aliases": [
+        "memori dan antarmuka masukan/keluaran",
+        "memory and input/output interfaces"
+      ],
+      "explanation": "Mikrokontroler menggabungkan CPU, memori, dan I/O."
+    },
+    {
+      "id": "TTECH-0190",
+      "no": 190,
+      "concept": "technology:semiconductor-conductivity",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "electronics"
+      ],
+      "prompt": "Semikonduktor memiliki konduktivitas listrik yang bagaimana?",
+      "choices": [
+        "Hanya ada dalam cairan",
+        "Antara konduktor dan isolator",
+        "Lebih tinggi dari semua logam",
+        "Nol dalam semua kondisi"
+      ],
+      "answer": "Antara konduktor dan isolator",
+      "aliases": [
+        "antara konduktor dan isolator",
+        "between that of a conductor and an insulator"
+      ],
+      "explanation": "Semikonduktor menghantar dalam kondisi terkendali."
+    },
+    {
+      "id": "TTECH-0191",
+      "no": 191,
+      "concept": "technology:silicon-chip-material",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Unsur apa yang paling umum digunakan untuk membuat chip komputer?",
+      "choices": [
+        "Tembaga",
+        "Aluminium",
+        "Silikon",
+        "Besi"
+      ],
+      "answer": "Silikon",
+      "aliases": [
+        "silicon",
+        "silikon"
+      ],
+      "explanation": "Silikon adalah bahan utama sirkuit terpadu."
+    },
+    {
+      "id": "TTECH-0192",
+      "no": 192,
+      "concept": "technology:qubit-quantum-unit",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Apa itu qubit?",
+      "choices": [
+        "Jenis kabel komputer",
+        "Satuan kecerahan layar",
+        "Catatan basis data",
+        "Satuan dasar informasi kuantum"
+      ],
+      "answer": "Satuan dasar informasi kuantum",
+      "aliases": [
+        "satuan dasar informasi kuantum",
+        "the basic unit of quantum information"
+      ],
+      "explanation": "Qubit adalah padanan kuantum dari bit."
+    },
+    {
+      "id": "TTECH-0193",
+      "no": 193,
+      "concept": "technology:phishing-fraudulent-messages",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Apa itu phishing?",
+      "choices": [
+        "Pesan penipuan yang mencoba mencuri informasi",
+        "Metode mencadangkan berkas",
+        "Jenis perangkat keras komputer",
+        "Cara mempercepat jaringan"
+      ],
+      "answer": "Pesan penipuan yang mencoba mencuri informasi",
+      "aliases": [
+        "fraudulent messages that try to steal information",
+        "pesan penipuan yang mencoba mencuri informasi"
+      ],
+      "explanation": "Phishing menipu orang agar mengungkapkan informasi sensitif."
+    },
+    {
+      "id": "TTECH-0194",
+      "no": 194,
+      "concept": "technology:ransomware-encrypts-demands",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Ransomware biasanya melakukan apa pada berkas korban?",
+      "choices": [
+        "Mencetaknya secara otomatis",
+        "Mengenkripsinya dan menuntut pembayaran",
+        "Hanya menghapus sistem operasi",
+        "Memampatkannya secara gratis"
+      ],
+      "answer": "Mengenkripsinya dan menuntut pembayaran",
+      "aliases": [
+        "encrypts them and demands payment",
+        "mengenkripsinya dan menuntut pembayaran"
+      ],
+      "explanation": "Ransomware menyandera berkas dengan mengenkripsinya."
+    },
+    {
+      "id": "TTECH-0195",
+      "no": 195,
+      "concept": "technology:spyware-secret-monitoring",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Apa yang dilakukan spyware?",
+      "choices": [
+        "Memperbaiki berkas rusak",
+        "Memblokir semua iklan",
+        "Memantau aktivitas pengguna secara diam-diam",
+        "Mempercepat komputer"
+      ],
+      "answer": "Memantau aktivitas pengguna secara diam-diam",
+      "aliases": [
+        "memantau aktivitas pengguna secara diam-diam",
+        "secretly monitors user activity"
+      ],
+      "explanation": "Spyware mengumpulkan informasi tanpa persetujuan yang layak."
+    },
+    {
+      "id": "TTECH-0196",
+      "no": 196,
+      "concept": "technology:spam-unsolicited-messages",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "security"
+      ],
+      "prompt": "Apa itu spam dalam email?",
+      "choices": [
+        "Pesan terenkripsi",
+        "Hanya pesan dari kontak",
+        "Cadangan otomatis",
+        "Pesan massal yang tidak diminta"
+      ],
+      "answer": "Pesan massal yang tidak diminta",
+      "aliases": [
+        "pesan massal yang tidak diminta",
+        "unsolicited bulk messages"
+      ],
+      "explanation": "Spam adalah pesan massal yang tidak diinginkan."
+    },
+    {
+      "id": "TTECH-0197",
+      "no": 197,
+      "concept": "technology:browser-cookie-stored-data",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Apa itu cookie peramban?",
+      "choices": [
+        "Data kecil yang disimpan situs web di peramban",
+        "Jenis virus komputer",
+        "Komponen perangkat keras",
+        "Pengelola kata sandi"
+      ],
+      "answer": "Data kecil yang disimpan situs web di peramban",
+      "aliases": [
+        "data kecil yang disimpan situs web di peramban",
+        "small data stored by a website in the browser"
+      ],
+      "explanation": "Cookie menyimpan potongan kecil data situs web."
+    },
+    {
+      "id": "TTECH-0198",
+      "no": 198,
+      "concept": "technology:cache-fast-temporary-storage",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts",
+        "hardware"
+      ],
+      "prompt": "Untuk apa cache digunakan dalam komputasi?",
+      "choices": [
+        "Mendinginkan perangkat keras",
+        "Menyimpan data sementara untuk akses lebih cepat",
+        "Hanya cadangan permanen",
+        "Mencetak dokumen"
+      ],
+      "answer": "Menyimpan data sementara untuk akses lebih cepat",
+      "aliases": [
+        "menyimpan data sementara untuk akses lebih cepat",
+        "storing data temporarily for faster access"
+      ],
+      "explanation": "Cache menyimpan data yang sering digunakan agar mudah diakses."
+    },
+    {
+      "id": "TTECH-0199",
+      "no": 199,
+      "concept": "technology:bandwidth-data-capacity",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "concepts"
+      ],
+      "prompt": "Dalam jaringan, bandwidth merujuk pada apa?",
+      "choices": [
+        "Penundaan sebelum data tiba",
+        "Ukuran layar",
+        "Laju maksimum pemindahan data",
+        "Lebar fisik kabel"
+      ],
+      "answer": "Laju maksimum pemindahan data",
+      "aliases": [
+        "laju maksimum pemindahan data",
+        "the maximum rate of data transfer"
+      ],
+      "explanation": "Bandwidth mengukur kapasitas pemindahan data per satuan waktu."
+    },
+    {
+      "id": "TTECH-0200",
+      "no": 200,
+      "concept": "technology:latency-network-delay",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "concepts"
+      ],
+      "prompt": "Dalam jaringan, latensi adalah apa?",
+      "choices": [
+        "Laju pemindahan maksimum",
+        "Jumlah penyimpanan",
+        "Jumlah perangkat terhubung",
+        "Penundaan sebelum data mulai tiba"
+      ],
+      "answer": "Penundaan sebelum data mulai tiba",
+      "aliases": [
+        "penundaan sebelum data mulai tiba",
+        "the delay before data begins to arrive"
+      ],
+      "explanation": "Latensi adalah penundaan waktu dalam komunikasi."
+    }
+  ]
+}

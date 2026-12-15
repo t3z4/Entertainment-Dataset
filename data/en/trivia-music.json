@@ -1,0 +1,4869 @@
+{
+  "locale": "en",
+  "category": "trivia-music",
+  "version": "1.0.0",
+  "count": 200,
+  "items": [
+    {
+      "id": "TMUS-0001",
+      "no": 1,
+      "concept": "music:song-hey-jude-by-the-beatles",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop-rock"
+      ],
+      "prompt": "The song \"Hey Jude\" is known as a song by which artist?",
+      "choices": [
+        "The Rolling Stones",
+        "The Beatles",
+        "Queen",
+        "ABBA"
+      ],
+      "answer": "The Beatles",
+      "aliases": [
+        "the beatles"
+      ],
+      "explanation": "The song \"Hey Jude\" is known as a song by The Beatles."
+    },
+    {
+      "id": "TMUS-0002",
+      "no": 2,
+      "concept": "music:album-abbey-road-by-the-beatles",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Abbey Road\" is an album by which artist?",
+      "choices": [
+        "The Rolling Stones",
+        "The Who",
+        "Pink Floyd",
+        "The Beatles"
+      ],
+      "answer": "The Beatles",
+      "aliases": [
+        "the beatles"
+      ],
+      "explanation": "The album \"Abbey Road\" is an album by The Beatles."
+    },
+    {
+      "id": "TMUS-0003",
+      "no": 3,
+      "concept": "music:drummer-of-the-beatles-ringo-starr",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the drummer of The Beatles?",
+      "choices": [
+        "John Lennon",
+        "Paul McCartney",
+        "Ringo Starr",
+        "George Harrison"
+      ],
+      "answer": "Ringo Starr",
+      "aliases": [
+        "ringo starr"
+      ],
+      "explanation": "Ringo Starr is the drummer of The Beatles."
+    },
+    {
+      "id": "TMUS-0004",
+      "no": 4,
+      "concept": "music:work-symphony-no-9-in-d-minor-op-125-by-ludwig-van-beethoven",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "symphony"
+      ],
+      "prompt": "Who composed the work \"Symphony No. 9 in D minor, Op. 125\"?",
+      "choices": [
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Ludwig van Beethoven",
+        "Franz Schubert"
+      ],
+      "answer": "Ludwig van Beethoven",
+      "aliases": [
+        "ludwig van beethoven"
+      ],
+      "explanation": "\"Symphony No. 9 in D minor, Op. 125\" is a work by Ludwig van Beethoven."
+    },
+    {
+      "id": "TMUS-0005",
+      "no": 5,
+      "concept": "music:standard-guitar-string-count",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "instrument",
+        "guitar"
+      ],
+      "prompt": "How many strings does a standard guitar have?",
+      "choices": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": "6",
+      "aliases": [
+        "6"
+      ],
+      "explanation": "A standard guitar has six strings."
+    },
+    {
+      "id": "TMUS-0006",
+      "no": 6,
+      "concept": "music:song-laskar-pelangi-by-nidji",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Laskar Pelangi\" is known as a song by which artist?",
+      "choices": [
+        "Noah",
+        "Sheila on 7",
+        "Nidji",
+        "Ungu"
+      ],
+      "answer": "Nidji",
+      "aliases": [
+        "nidji"
+      ],
+      "explanation": "The song \"Laskar Pelangi\" is known as a song by Nidji."
+    },
+    {
+      "id": "TMUS-0007",
+      "no": 7,
+      "concept": "music:song-bohemian-rhapsody-by-queen",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"Bohemian Rhapsody\" is known as a song by which artist?",
+      "choices": [
+        "Queen",
+        "Led Zeppelin",
+        "Pink Floyd",
+        "Deep Purple"
+      ],
+      "answer": "Queen",
+      "aliases": [
+        "queen"
+      ],
+      "explanation": "The song \"Bohemian Rhapsody\" is known as a song by Queen."
+    },
+    {
+      "id": "TMUS-0008",
+      "no": 8,
+      "concept": "music:album-the-dark-side-of-the-moon-by-pink-floyd",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"The Dark Side of the Moon\" is an album by which artist?",
+      "choices": [
+        "Pink Floyd",
+        "Led Zeppelin",
+        "Genesis",
+        "Yes"
+      ],
+      "answer": "Pink Floyd",
+      "aliases": [
+        "pink floyd"
+      ],
+      "explanation": "The album \"The Dark Side of the Moon\" is an album by Pink Floyd."
+    },
+    {
+      "id": "TMUS-0009",
+      "no": 9,
+      "concept": "music:lead-vocalist-of-queen-freddie-mercury",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Queen?",
+      "choices": [
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "answer": "Freddie Mercury",
+      "aliases": [
+        "freddie mercury"
+      ],
+      "explanation": "Freddie Mercury is the lead vocalist of Queen."
+    },
+    {
+      "id": "TMUS-0010",
+      "no": 10,
+      "concept": "music:work-the-four-seasons-by-antonio-vivaldi",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "classical",
+        "baroque"
+      ],
+      "prompt": "Who composed the work \"The Four Seasons\"?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "George Frideric Handel",
+        "Arcangelo Corelli"
+      ],
+      "answer": "Antonio Vivaldi",
+      "aliases": [
+        "antonio vivaldi"
+      ],
+      "explanation": "\"The Four Seasons\" is a work by Antonio Vivaldi."
+    },
+    {
+      "id": "TMUS-0011",
+      "no": 11,
+      "concept": "music:violin-string-count",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "instrument",
+        "violin"
+      ],
+      "prompt": "How many strings does a violin have?",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": "4",
+      "aliases": [
+        "4"
+      ],
+      "explanation": "A violin has four strings."
+    },
+    {
+      "id": "TMUS-0012",
+      "no": 12,
+      "concept": "music:song-ada-apa-denganmu-by-peterpan",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Ada Apa Denganmu\" is known as a song by which artist?",
+      "choices": [
+        "Sheila on 7",
+        "Peterpan",
+        "Ungu",
+        "Dewa 19"
+      ],
+      "answer": "Peterpan",
+      "aliases": [
+        "peterpan"
+      ],
+      "explanation": "The song \"Ada Apa Denganmu\" is known as a song by Peterpan."
+    },
+    {
+      "id": "TMUS-0013",
+      "no": 13,
+      "concept": "music:song-halo-by-beyonce",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Halo\" is known as a song by which artist?",
+      "choices": [
+        "Rihanna",
+        "Adele",
+        "Beyoncé",
+        "Alicia Keys"
+      ],
+      "answer": "Beyoncé",
+      "aliases": [
+        "beyoncé"
+      ],
+      "explanation": "The song \"Halo\" is known as a song by Beyoncé."
+    },
+    {
+      "id": "TMUS-0014",
+      "no": 14,
+      "concept": "music:album-thriller-by-michael-jackson",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "pop"
+      ],
+      "prompt": "The album \"Thriller\" is an album by which artist?",
+      "choices": [
+        "Prince",
+        "Madonna",
+        "Whitney Houston",
+        "Michael Jackson"
+      ],
+      "answer": "Michael Jackson",
+      "aliases": [
+        "michael jackson"
+      ],
+      "explanation": "The album \"Thriller\" is an album by Michael Jackson."
+    },
+    {
+      "id": "TMUS-0015",
+      "no": 15,
+      "concept": "music:lead-vocalist-of-the-rolling-stones-mick-jagger",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of The Rolling Stones?",
+      "choices": [
+        "Keith Richards",
+        "Ronnie Wood",
+        "Charlie Watts",
+        "Mick Jagger"
+      ],
+      "answer": "Mick Jagger",
+      "aliases": [
+        "mick jagger"
+      ],
+      "explanation": "Mick Jagger is the lead vocalist of The Rolling Stones."
+    },
+    {
+      "id": "TMUS-0016",
+      "no": 16,
+      "concept": "music:work-brandenburg-concertos-by-johann-sebastian-bach",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "baroque"
+      ],
+      "prompt": "Who composed the work \"Brandenburg Concertos\"?",
+      "choices": [
+        "Antonio Vivaldi",
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Georg Philipp Telemann"
+      ],
+      "answer": "Johann Sebastian Bach",
+      "aliases": [
+        "johann sebastian bach"
+      ],
+      "explanation": "\"Brandenburg Concertos\" is a work by Johann Sebastian Bach."
+    },
+    {
+      "id": "TMUS-0017",
+      "no": 17,
+      "concept": "music:standard-bass-guitar-string-count",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "instrument",
+        "bass"
+      ],
+      "prompt": "How many strings does a standard bass guitar have?",
+      "choices": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": "4",
+      "aliases": [
+        "4"
+      ],
+      "explanation": "A standard bass guitar has four strings."
+    },
+    {
+      "id": "TMUS-0018",
+      "no": 18,
+      "concept": "music:song-bento-by-iwan-fals",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "folk",
+        "indonesian"
+      ],
+      "prompt": "The song \"Bento\" is known as a song by which artist?",
+      "choices": [
+        "Ebiet G. Ade",
+        "Franky Sahilatua",
+        "Iwan Fals",
+        "Gombloh"
+      ],
+      "answer": "Iwan Fals",
+      "aliases": [
+        "iwan fals"
+      ],
+      "explanation": "The song \"Bento\" is known as a song by Iwan Fals."
+    },
+    {
+      "id": "TMUS-0019",
+      "no": 19,
+      "concept": "music:song-billie-jean-by-michael-jackson",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Billie Jean\" is known as a song by which artist?",
+      "choices": [
+        "Prince",
+        "Michael Jackson",
+        "Madonna",
+        "Whitney Houston"
+      ],
+      "answer": "Michael Jackson",
+      "aliases": [
+        "michael jackson"
+      ],
+      "explanation": "The song \"Billie Jean\" is known as a song by Michael Jackson."
+    },
+    {
+      "id": "TMUS-0020",
+      "no": 20,
+      "concept": "music:album-rumours-by-fleetwood-mac",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Rumours\" is an album by which artist?",
+      "choices": [
+        "Eagles",
+        "ABBA",
+        "Fleetwood Mac",
+        "Bee Gees"
+      ],
+      "answer": "Fleetwood Mac",
+      "aliases": [
+        "fleetwood mac"
+      ],
+      "explanation": "The album \"Rumours\" is an album by Fleetwood Mac."
+    },
+    {
+      "id": "TMUS-0021",
+      "no": 21,
+      "concept": "music:lead-vocalist-of-led-zeppelin-robert-plant",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Led Zeppelin?",
+      "choices": [
+        "Jimmy Page",
+        "John Paul Jones",
+        "Robert Plant",
+        "John Bonham"
+      ],
+      "answer": "Robert Plant",
+      "aliases": [
+        "robert plant"
+      ],
+      "explanation": "Robert Plant is the lead vocalist of Led Zeppelin."
+    },
+    {
+      "id": "TMUS-0022",
+      "no": 22,
+      "concept": "music:work-messiah-by-george-frideric-handel",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "oratorio"
+      ],
+      "prompt": "Who composed the work \"Messiah\"?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Antonio Vivaldi",
+        "Henry Purcell"
+      ],
+      "answer": "George Frideric Handel",
+      "aliases": [
+        "george frideric handel"
+      ],
+      "explanation": "\"Messiah\" is a work by George Frideric Handel."
+    },
+    {
+      "id": "TMUS-0023",
+      "no": 23,
+      "concept": "music:chromatic-scale-note-count",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "scale"
+      ],
+      "prompt": "How many notes are in a one-octave chromatic scale?",
+      "choices": [
+        "12",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": "12",
+      "aliases": [
+        "12"
+      ],
+      "explanation": "A one-octave chromatic scale has twelve notes."
+    },
+    {
+      "id": "TMUS-0024",
+      "no": 24,
+      "concept": "music:song-ayat-ayat-cinta-by-rossa",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Ayat-Ayat Cinta\" is known as a song by which artist?",
+      "choices": [
+        "Rossa",
+        "Krisdayanti",
+        "Bunga Citra Lestari",
+        "Raisa"
+      ],
+      "answer": "Rossa",
+      "aliases": [
+        "rossa"
+      ],
+      "explanation": "The song \"Ayat-Ayat Cinta\" is known as a song by Rossa."
+    },
+    {
+      "id": "TMUS-0025",
+      "no": 25,
+      "concept": "music:song-like-a-rolling-stone-by-bob-dylan",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "folk-rock"
+      ],
+      "prompt": "The song \"Like a Rolling Stone\" is known as a song by which artist?",
+      "choices": [
+        "Neil Young",
+        "Bob Dylan",
+        "Bruce Springsteen",
+        "Tom Petty"
+      ],
+      "answer": "Bob Dylan",
+      "aliases": [
+        "bob dylan"
+      ],
+      "explanation": "The song \"Like a Rolling Stone\" is known as a song by Bob Dylan."
+    },
+    {
+      "id": "TMUS-0026",
+      "no": 26,
+      "concept": "music:album-led-zeppelin-iv-by-led-zeppelin",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Led Zeppelin IV\" is an album by which artist?",
+      "choices": [
+        "Black Sabbath",
+        "Deep Purple",
+        "Led Zeppelin",
+        "AC/DC"
+      ],
+      "answer": "Led Zeppelin",
+      "aliases": [
+        "led zeppelin"
+      ],
+      "explanation": "The album \"Led Zeppelin IV\" is an album by Led Zeppelin."
+    },
+    {
+      "id": "TMUS-0027",
+      "no": 27,
+      "concept": "music:guitarist-of-pink-floyd-david-gilmour",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the guitarist of Pink Floyd?",
+      "choices": [
+        "Roger Waters",
+        "Nick Mason",
+        "Richard Wright",
+        "David Gilmour"
+      ],
+      "answer": "David Gilmour",
+      "aliases": [
+        "david gilmour"
+      ],
+      "explanation": "David Gilmour is the guitarist of Pink Floyd."
+    },
+    {
+      "id": "TMUS-0028",
+      "no": 28,
+      "concept": "music:work-the-magic-flute-by-wolfgang-amadeus-mozart",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "opera"
+      ],
+      "prompt": "Who composed the work \"The Magic Flute\"?",
+      "choices": [
+        "Ludwig van Beethoven",
+        "Joseph Haydn",
+        "Gioachino Rossini",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "answer": "Wolfgang Amadeus Mozart",
+      "aliases": [
+        "wolfgang amadeus mozart"
+      ],
+      "explanation": "\"The Magic Flute\" is a work by Wolfgang Amadeus Mozart."
+    },
+    {
+      "id": "TMUS-0029",
+      "no": 29,
+      "concept": "music:c-major-key-signature",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "key"
+      ],
+      "prompt": "What key signature does C major have?",
+      "choices": [
+        "One sharp",
+        "One flat",
+        "Two sharps",
+        "No sharps or flats"
+      ],
+      "answer": "No sharps or flats",
+      "aliases": [
+        "tanpa kres atau mol",
+        "no sharps or flats"
+      ],
+      "explanation": "C major has no sharps or flats."
+    },
+    {
+      "id": "TMUS-0030",
+      "no": 30,
+      "concept": "music:song-hati-hati-di-jalan-by-tulus",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Hati-Hati di Jalan\" is known as a song by which artist?",
+      "choices": [
+        "Afgan",
+        "Rizky Febian",
+        "Jaz",
+        "Tulus"
+      ],
+      "answer": "Tulus",
+      "aliases": [
+        "tulus"
+      ],
+      "explanation": "The song \"Hati-Hati di Jalan\" is known as a song by Tulus."
+    },
+    {
+      "id": "TMUS-0031",
+      "no": 31,
+      "concept": "music:song-purple-rain-by-prince",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop-rock"
+      ],
+      "prompt": "The song \"Purple Rain\" is known as a song by which artist?",
+      "choices": [
+        "Michael Jackson",
+        "David Bowie",
+        "George Michael",
+        "Prince"
+      ],
+      "answer": "Prince",
+      "aliases": [
+        "prince"
+      ],
+      "explanation": "The song \"Purple Rain\" is known as a song by Prince."
+    },
+    {
+      "id": "TMUS-0032",
+      "no": 32,
+      "concept": "music:album-back-in-black-by-ac-dc",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Back in Black\" is an album by which artist?",
+      "choices": [
+        "Metallica",
+        "AC/DC",
+        "Guns N' Roses",
+        "Def Leppard"
+      ],
+      "answer": "AC/DC",
+      "aliases": [
+        "ac/dc"
+      ],
+      "explanation": "The album \"Back in Black\" is an album by AC/DC."
+    },
+    {
+      "id": "TMUS-0033",
+      "no": 33,
+      "concept": "music:lead-vocalist-of-u2-bono",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of U2?",
+      "choices": [
+        "The Edge",
+        "Adam Clayton",
+        "Bono",
+        "Larry Mullen Jr."
+      ],
+      "answer": "Bono",
+      "aliases": [
+        "bono"
+      ],
+      "explanation": "Bono is the lead vocalist of U2."
+    },
+    {
+      "id": "TMUS-0034",
+      "no": 34,
+      "concept": "music:work-the-nutcracker-by-pyotr-ilyich-tchaikovsky",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "classical",
+        "ballet"
+      ],
+      "prompt": "Who composed the work \"The Nutcracker\"?",
+      "choices": [
+        "Igor Stravinsky",
+        "Pyotr Ilyich Tchaikovsky",
+        "Sergei Prokofiev",
+        "Nikolai Rimsky-Korsakov"
+      ],
+      "answer": "Pyotr Ilyich Tchaikovsky",
+      "aliases": [
+        "pyotr ilyich tchaikovsky"
+      ],
+      "explanation": "\"The Nutcracker\" is a work by Pyotr Ilyich Tchaikovsky."
+    },
+    {
+      "id": "TMUS-0035",
+      "no": 35,
+      "concept": "music:metronome-tempo-device",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "tempo"
+      ],
+      "prompt": "What device produces a regular beat to help musicians keep tempo?",
+      "choices": [
+        "Tuning fork",
+        "Metronome",
+        "Capo",
+        "Electronic tuner"
+      ],
+      "answer": "Metronome",
+      "aliases": [
+        "metronom",
+        "metronome"
+      ],
+      "explanation": "A metronome produces a regular beat at a chosen tempo."
+    },
+    {
+      "id": "TMUS-0036",
+      "no": 36,
+      "concept": "music:song-komang-by-raim-laode",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Komang\" is known as a song by which artist?",
+      "choices": [
+        "Sal Priadi",
+        "Raim Laode",
+        "Nadin Amizah",
+        "Bernadya"
+      ],
+      "answer": "Raim Laode",
+      "aliases": [
+        "raim laode"
+      ],
+      "explanation": "The song \"Komang\" is known as a song by Raim Laode."
+    },
+    {
+      "id": "TMUS-0037",
+      "no": 37,
+      "concept": "music:song-hotel-california-by-eagles",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"Hotel California\" is known as a song by which artist?",
+      "choices": [
+        "Fleetwood Mac",
+        "Eagles",
+        "The Doobie Brothers",
+        "America"
+      ],
+      "answer": "Eagles",
+      "aliases": [
+        "eagles"
+      ],
+      "explanation": "The song \"Hotel California\" is known as a song by Eagles."
+    },
+    {
+      "id": "TMUS-0038",
+      "no": 38,
+      "concept": "music:album-nevermind-by-nirvana",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Nevermind\" is an album by which artist?",
+      "choices": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Nirvana",
+        "Alice in Chains"
+      ],
+      "answer": "Nirvana",
+      "aliases": [
+        "nirvana"
+      ],
+      "explanation": "The album \"Nevermind\" is an album by Nirvana."
+    },
+    {
+      "id": "TMUS-0039",
+      "no": 39,
+      "concept": "music:lead-vocalist-of-the-police-sting",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of The Police?",
+      "choices": [
+        "Stewart Copeland",
+        "Andy Summers",
+        "Peter Gabriel",
+        "Sting"
+      ],
+      "answer": "Sting",
+      "aliases": [
+        "sting"
+      ],
+      "explanation": "Sting is the lead vocalist of The Police."
+    },
+    {
+      "id": "TMUS-0040",
+      "no": 40,
+      "concept": "music:work-carmen-by-georges-bizet",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "opera"
+      ],
+      "prompt": "Who composed the work \"Carmen\"?",
+      "choices": [
+        "Giuseppe Verdi",
+        "Giacomo Puccini",
+        "Georges Bizet",
+        "Charles Gounod"
+      ],
+      "answer": "Georges Bizet",
+      "aliases": [
+        "georges bizet"
+      ],
+      "explanation": "\"Carmen\" is a work by Georges Bizet."
+    },
+    {
+      "id": "TMUS-0041",
+      "no": 41,
+      "concept": "music:enharmonic-equivalent-same-pitch",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "notation"
+      ],
+      "prompt": "Two notes that sound the same but are written differently, such as F# and Gb, are called what?",
+      "choices": [
+        "Enharmonic equivalents",
+        "Syncopation",
+        "Staccato",
+        "Legato"
+      ],
+      "answer": "Enharmonic equivalents",
+      "aliases": [
+        "enharmonik",
+        "enharmonic equivalents"
+      ],
+      "explanation": "F# and Gb are enharmonic equivalents because they sound the same."
+    },
+    {
+      "id": "TMUS-0042",
+      "no": 42,
+      "concept": "music:song-sial-by-mahalini",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Sial\" is known as a song by which artist?",
+      "choices": [
+        "Tiara Andini",
+        "Lyodra Ginting",
+        "Keisya Levronka",
+        "Mahalini"
+      ],
+      "answer": "Mahalini",
+      "aliases": [
+        "mahalini"
+      ],
+      "explanation": "The song \"Sial\" is known as a song by Mahalini."
+    },
+    {
+      "id": "TMUS-0043",
+      "no": 43,
+      "concept": "music:song-sweet-child-o-mine-by-guns-n-roses",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"Sweet Child O' Mine\" is known as a song by which artist?",
+      "choices": [
+        "Metallica",
+        "Aerosmith",
+        "Guns N' Roses",
+        "Bon Jovi"
+      ],
+      "answer": "Guns N' Roses",
+      "aliases": [
+        "guns n' roses"
+      ],
+      "explanation": "The song \"Sweet Child O' Mine\" is known as a song by Guns N' Roses."
+    },
+    {
+      "id": "TMUS-0044",
+      "no": 44,
+      "concept": "music:album-ok-computer-by-radiohead",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "alternative"
+      ],
+      "prompt": "The album \"OK Computer\" is an album by which artist?",
+      "choices": [
+        "Oasis",
+        "Radiohead",
+        "Blur",
+        "The Verve"
+      ],
+      "answer": "Radiohead",
+      "aliases": [
+        "radiohead"
+      ],
+      "explanation": "The album \"OK Computer\" is an album by Radiohead."
+    },
+    {
+      "id": "TMUS-0045",
+      "no": 45,
+      "concept": "music:lead-vocalist-of-nirvana-kurt-cobain",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Nirvana?",
+      "choices": [
+        "Kurt Cobain",
+        "Dave Grohl",
+        "Krist Novoselic",
+        "Pat Smear"
+      ],
+      "answer": "Kurt Cobain",
+      "aliases": [
+        "kurt cobain"
+      ],
+      "explanation": "Kurt Cobain is the lead vocalist of Nirvana."
+    },
+    {
+      "id": "TMUS-0046",
+      "no": 46,
+      "concept": "music:work-bolero-by-maurice-ravel",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "orchestral"
+      ],
+      "prompt": "Who composed the work \"Boléro\"?",
+      "choices": [
+        "Maurice Ravel",
+        "Claude Debussy",
+        "Igor Stravinsky",
+        "Erik Satie"
+      ],
+      "answer": "Maurice Ravel",
+      "aliases": [
+        "maurice ravel"
+      ],
+      "explanation": "\"Boléro\" is a work by Maurice Ravel."
+    },
+    {
+      "id": "TMUS-0047",
+      "no": 47,
+      "concept": "music:relative-minor-of-c-major",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "key"
+      ],
+      "prompt": "What is the relative minor of C major?",
+      "choices": [
+        "A minor",
+        "E minor",
+        "D minor",
+        "G minor"
+      ],
+      "answer": "A minor",
+      "aliases": [
+        "a minor"
+      ],
+      "explanation": "The relative minor of C major is A minor."
+    },
+    {
+      "id": "TMUS-0048",
+      "no": 48,
+      "concept": "music:song-satu-bulan-by-bernadya",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Satu Bulan\" is known as a song by which artist?",
+      "choices": [
+        "Nadin Amizah",
+        "Feby Putri",
+        "Bernadya",
+        "Idgitaf"
+      ],
+      "answer": "Bernadya",
+      "aliases": [
+        "bernadya"
+      ],
+      "explanation": "The song \"Satu Bulan\" is known as a song by Bernadya."
+    },
+    {
+      "id": "TMUS-0049",
+      "no": 49,
+      "concept": "music:song-smells-like-teen-spirit-by-nirvana",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"Smells Like Teen Spirit\" is known as a song by which artist?",
+      "choices": [
+        "Nirvana",
+        "Pearl Jam",
+        "Soundgarden",
+        "Alice in Chains"
+      ],
+      "answer": "Nirvana",
+      "aliases": [
+        "nirvana"
+      ],
+      "explanation": "The song \"Smells Like Teen Spirit\" is known as a song by Nirvana."
+    },
+    {
+      "id": "TMUS-0050",
+      "no": 50,
+      "concept": "music:album-born-to-run-by-bruce-springsteen",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Born to Run\" is an album by which artist?",
+      "choices": [
+        "Bob Dylan",
+        "Neil Young",
+        "Bruce Springsteen",
+        "Tom Petty and the Heartbreakers"
+      ],
+      "answer": "Bruce Springsteen",
+      "aliases": [
+        "bruce springsteen"
+      ],
+      "explanation": "The album \"Born to Run\" is an album by Bruce Springsteen."
+    },
+    {
+      "id": "TMUS-0051",
+      "no": 51,
+      "concept": "music:lead-vocalist-of-radiohead-thom-yorke",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "alternative"
+      ],
+      "prompt": "Who is the lead vocalist of Radiohead?",
+      "choices": [
+        "Jonny Greenwood",
+        "Colin Greenwood",
+        "Thom Yorke",
+        "Ed O'Brien"
+      ],
+      "answer": "Thom Yorke",
+      "aliases": [
+        "thom yorke"
+      ],
+      "explanation": "Thom Yorke is the lead vocalist of Radiohead."
+    },
+    {
+      "id": "TMUS-0052",
+      "no": 52,
+      "concept": "music:work-clair-de-lune-by-claude-debussy",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "piano"
+      ],
+      "prompt": "Who composed the work \"Clair de lune\"?",
+      "choices": [
+        "Maurice Ravel",
+        "Claude Debussy",
+        "Gabriel Fauré",
+        "Erik Satie"
+      ],
+      "answer": "Claude Debussy",
+      "aliases": [
+        "claude debussy"
+      ],
+      "explanation": "\"Clair de lune\" is a work by Claude Debussy."
+    },
+    {
+      "id": "TMUS-0053",
+      "no": 53,
+      "concept": "music:dominant-chord-roman-numeral",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "theory",
+        "harmony"
+      ],
+      "prompt": "Which Roman numeral denotes the dominant chord in a major key?",
+      "choices": [
+        "I",
+        "V",
+        "IV",
+        "vi"
+      ],
+      "answer": "V",
+      "aliases": [
+        "v"
+      ],
+      "explanation": "The dominant chord is denoted V."
+    },
+    {
+      "id": "TMUS-0054",
+      "no": 54,
+      "concept": "music:song-gala-bunga-matahari-by-sal-priadi",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Gala Bunga Matahari\" is known as a song by which artist?",
+      "choices": [
+        "Hindia",
+        "Sal Priadi",
+        "Kunto Aji",
+        "Pamungkas"
+      ],
+      "answer": "Sal Priadi",
+      "aliases": [
+        "sal priadi"
+      ],
+      "explanation": "The song \"Gala Bunga Matahari\" is known as a song by Sal Priadi."
+    },
+    {
+      "id": "TMUS-0055",
+      "no": 55,
+      "concept": "music:song-wonderwall-by-oasis",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"Wonderwall\" is known as a song by which artist?",
+      "choices": [
+        "Blur",
+        "Radiohead",
+        "The Verve",
+        "Oasis"
+      ],
+      "answer": "Oasis",
+      "aliases": [
+        "oasis"
+      ],
+      "explanation": "The song \"Wonderwall\" is known as a song by Oasis."
+    },
+    {
+      "id": "TMUS-0056",
+      "no": 56,
+      "concept": "music:album-purple-rain-by-prince-and-the-revolution",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "pop-rock"
+      ],
+      "prompt": "The album \"Purple Rain\" is an album by which artist?",
+      "choices": [
+        "Prince and the Revolution",
+        "Michael Jackson",
+        "Madonna",
+        "George Michael"
+      ],
+      "answer": "Prince and the Revolution",
+      "aliases": [
+        "prince and the revolution"
+      ],
+      "explanation": "The album \"Purple Rain\" is an album by Prince and the Revolution."
+    },
+    {
+      "id": "TMUS-0057",
+      "no": 57,
+      "concept": "music:lead-vocalist-of-coldplay-chris-martin",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "pop-rock"
+      ],
+      "prompt": "Who is the lead vocalist of Coldplay?",
+      "choices": [
+        "Jonny Buckland",
+        "Chris Martin",
+        "Guy Berryman",
+        "Will Champion"
+      ],
+      "answer": "Chris Martin",
+      "aliases": [
+        "chris martin"
+      ],
+      "explanation": "Chris Martin is the lead vocalist of Coldplay."
+    },
+    {
+      "id": "TMUS-0058",
+      "no": 58,
+      "concept": "music:work-gymnopedies-by-erik-satie",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "classical",
+        "piano"
+      ],
+      "prompt": "Who composed the work \"Gymnopédies\"?",
+      "choices": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Erik Satie",
+        "Francis Poulenc"
+      ],
+      "answer": "Erik Satie",
+      "aliases": [
+        "erik satie"
+      ],
+      "explanation": "\"Gymnopédies\" is a work by Erik Satie."
+    },
+    {
+      "id": "TMUS-0059",
+      "no": 59,
+      "concept": "music:neapolitan-chord-flat-ii",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "theory",
+        "harmony"
+      ],
+      "prompt": "A major chord built on the flattened second scale degree is called which chord?",
+      "choices": [
+        "Neapolitan chord",
+        "Dominant chord",
+        "Tonic chord",
+        "Submediant chord"
+      ],
+      "answer": "Neapolitan chord",
+      "aliases": [
+        "akor napoli",
+        "neapolitan chord"
+      ],
+      "explanation": "The major chord on flat II is called the Neapolitan chord."
+    },
+    {
+      "id": "TMUS-0060",
+      "no": 60,
+      "concept": "music:song-akad-by-payung-teduh",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "indie",
+        "indonesian"
+      ],
+      "prompt": "The song \"Akad\" is known as a song by which artist?",
+      "choices": [
+        "Fourtwnty",
+        "Payung Teduh",
+        "Hindia",
+        "Danilla Riyadi"
+      ],
+      "answer": "Payung Teduh",
+      "aliases": [
+        "payung teduh"
+      ],
+      "explanation": "The song \"Akad\" is known as a song by Payung Teduh."
+    },
+    {
+      "id": "TMUS-0061",
+      "no": 61,
+      "concept": "music:song-creep-by-radiohead",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "alternative"
+      ],
+      "prompt": "The song \"Creep\" is known as a song by which artist?",
+      "choices": [
+        "Radiohead",
+        "Oasis",
+        "Blur",
+        "Suede"
+      ],
+      "answer": "Radiohead",
+      "aliases": [
+        "radiohead"
+      ],
+      "explanation": "The song \"Creep\" is known as a song by Radiohead."
+    },
+    {
+      "id": "TMUS-0062",
+      "no": 62,
+      "concept": "music:album-like-a-prayer-by-madonna",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "pop"
+      ],
+      "prompt": "The album \"Like a Prayer\" is an album by which artist?",
+      "choices": [
+        "Madonna",
+        "Cyndi Lauper",
+        "Janet Jackson",
+        "Whitney Houston"
+      ],
+      "answer": "Madonna",
+      "aliases": [
+        "madonna"
+      ],
+      "explanation": "The album \"Like a Prayer\" is an album by Madonna."
+    },
+    {
+      "id": "TMUS-0063",
+      "no": 63,
+      "concept": "music:lead-vocalist-of-muse-matt-bellamy",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Muse?",
+      "choices": [
+        "Dominic Howard",
+        "Matt Bellamy",
+        "Chris Wolstenholme",
+        "Brandon Flowers"
+      ],
+      "answer": "Matt Bellamy",
+      "aliases": [
+        "matt bellamy"
+      ],
+      "explanation": "Matt Bellamy is the lead vocalist of Muse."
+    },
+    {
+      "id": "TMUS-0064",
+      "no": 64,
+      "concept": "music:work-the-rite-of-spring-by-igor-stravinsky",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "ballet"
+      ],
+      "prompt": "Who composed the work \"The Rite of Spring\"?",
+      "choices": [
+        "Sergei Prokofiev",
+        "Igor Stravinsky",
+        "Dmitri Shostakovich",
+        "Béla Bartók"
+      ],
+      "answer": "Igor Stravinsky",
+      "aliases": [
+        "igor stravinsky"
+      ],
+      "explanation": "\"The Rite of Spring\" is a work by Igor Stravinsky."
+    },
+    {
+      "id": "TMUS-0065",
+      "no": 65,
+      "concept": "music:interval-c-to-g-perfect-fifth",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "interval"
+      ],
+      "prompt": "What is the interval from C up to the G above it called?",
+      "choices": [
+        "Perfect fifth",
+        "Perfect fourth",
+        "Octave",
+        "Major third"
+      ],
+      "answer": "Perfect fifth",
+      "aliases": [
+        "kuint sempurna",
+        "perfect fifth"
+      ],
+      "explanation": "The interval from C to G is a perfect fifth."
+    },
+    {
+      "id": "TMUS-0066",
+      "no": 66,
+      "concept": "music:song-zona-nyaman-by-fourtwnty",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "indie",
+        "indonesian"
+      ],
+      "prompt": "The song \"Zona Nyaman\" is known as a song by which artist?",
+      "choices": [
+        "Payung Teduh",
+        "Hindia",
+        "Kunto Aji",
+        "Fourtwnty"
+      ],
+      "answer": "Fourtwnty",
+      "aliases": [
+        "fourtwnty"
+      ],
+      "explanation": "The song \"Zona Nyaman\" is known as a song by Fourtwnty."
+    },
+    {
+      "id": "TMUS-0067",
+      "no": 67,
+      "concept": "music:song-losing-my-religion-by-r-e-m",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "alternative"
+      ],
+      "prompt": "The song \"Losing My Religion\" is known as a song by which artist?",
+      "choices": [
+        "U2",
+        "The Cure",
+        "Depeche Mode",
+        "R.E.M."
+      ],
+      "answer": "R.E.M.",
+      "aliases": [
+        "r.e.m."
+      ],
+      "explanation": "The song \"Losing My Religion\" is known as a song by R.E.M."
+    },
+    {
+      "id": "TMUS-0068",
+      "no": 68,
+      "concept": "music:album-homogenic-by-bjork",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "album",
+        "electronic"
+      ],
+      "prompt": "The album \"Homogenic\" is an album by which artist?",
+      "choices": [
+        "PJ Harvey",
+        "Portishead",
+        "Björk",
+        "Massive Attack"
+      ],
+      "answer": "Björk",
+      "aliases": [
+        "björk"
+      ],
+      "explanation": "The album \"Homogenic\" is an album by Björk."
+    },
+    {
+      "id": "TMUS-0069",
+      "no": 69,
+      "concept": "music:lead-vocalist-of-arctic-monkeys-alex-turner",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Arctic Monkeys?",
+      "choices": [
+        "Jamie Cook",
+        "Alex Turner",
+        "Nick O'Malley",
+        "Matt Helders"
+      ],
+      "answer": "Alex Turner",
+      "aliases": [
+        "alex turner"
+      ],
+      "explanation": "Alex Turner is the lead vocalist of Arctic Monkeys."
+    },
+    {
+      "id": "TMUS-0070",
+      "no": 70,
+      "concept": "music:work-scheherazade-by-nikolai-rimsky-korsakov",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "classical",
+        "orchestral"
+      ],
+      "prompt": "Who composed the work \"Scheherazade\"?",
+      "choices": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Modest Mussorgsky",
+        "Alexander Borodin",
+        "Nikolai Rimsky-Korsakov"
+      ],
+      "answer": "Nikolai Rimsky-Korsakov",
+      "aliases": [
+        "nikolai rimsky-korsakov"
+      ],
+      "explanation": "\"Scheherazade\" is a work by Nikolai Rimsky-Korsakov."
+    },
+    {
+      "id": "TMUS-0071",
+      "no": 71,
+      "concept": "music:octave-diatonic-note-count",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "interval"
+      ],
+      "prompt": "How many diatonic scale notes does an octave span?",
+      "choices": [
+        "Eight",
+        "Five",
+        "Three",
+        "Six"
+      ],
+      "answer": "Eight",
+      "aliases": [
+        "delapan",
+        "eight"
+      ],
+      "explanation": "An octave spans eight diatonic notes."
+    },
+    {
+      "id": "TMUS-0072",
+      "no": 72,
+      "concept": "music:song-dan-by-sheila-on-7",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Dan\" is known as a song by which artist?",
+      "choices": [
+        "Dewa 19",
+        "Padi",
+        "Sheila on 7",
+        "Gigi"
+      ],
+      "answer": "Sheila on 7",
+      "aliases": [
+        "sheila on 7"
+      ],
+      "explanation": "The song \"Dan\" is known as a song by Sheila on 7."
+    },
+    {
+      "id": "TMUS-0073",
+      "no": 73,
+      "concept": "music:song-every-breath-you-take-by-the-police",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop-rock"
+      ],
+      "prompt": "The song \"Every Breath You Take\" is known as a song by which artist?",
+      "choices": [
+        "The Police",
+        "U2",
+        "The Cars",
+        "Dire Straits"
+      ],
+      "answer": "The Police",
+      "aliases": [
+        "the police"
+      ],
+      "explanation": "The song \"Every Breath You Take\" is known as a song by The Police."
+    },
+    {
+      "id": "TMUS-0074",
+      "no": 74,
+      "concept": "music:album-blue-by-joni-mitchell",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "folk"
+      ],
+      "prompt": "The album \"Blue\" is an album by which artist?",
+      "choices": [
+        "Carole King",
+        "James Taylor",
+        "Neil Young",
+        "Joni Mitchell"
+      ],
+      "answer": "Joni Mitchell",
+      "aliases": [
+        "joni mitchell"
+      ],
+      "explanation": "The album \"Blue\" is an album by Joni Mitchell."
+    },
+    {
+      "id": "TMUS-0075",
+      "no": 75,
+      "concept": "music:lead-vocalist-of-oasis-liam-gallagher",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Oasis?",
+      "choices": [
+        "Liam Gallagher",
+        "Noel Gallagher",
+        "Paul Arthurs",
+        "Tony McCarroll"
+      ],
+      "answer": "Liam Gallagher",
+      "aliases": [
+        "liam gallagher"
+      ],
+      "explanation": "Liam Gallagher is the lead vocalist of Oasis."
+    },
+    {
+      "id": "TMUS-0076",
+      "no": 76,
+      "concept": "music:work-pictures-at-an-exhibition-by-modest-mussorgsky",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "classical",
+        "piano"
+      ],
+      "prompt": "Who composed the work \"Pictures at an Exhibition\"?",
+      "choices": [
+        "Nikolai Rimsky-Korsakov",
+        "Modest Mussorgsky",
+        "Alexander Borodin",
+        "Mily Balakirev"
+      ],
+      "answer": "Modest Mussorgsky",
+      "aliases": [
+        "modest mussorgsky"
+      ],
+      "explanation": "\"Pictures at an Exhibition\" is a work by Modest Mussorgsky."
+    },
+    {
+      "id": "TMUS-0077",
+      "no": 77,
+      "concept": "music:treble-clef-also-g-clef",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "notation"
+      ],
+      "prompt": "The treble clef is also called which clef?",
+      "choices": [
+        "F clef",
+        "C clef",
+        "G clef",
+        "D clef"
+      ],
+      "answer": "G clef",
+      "aliases": [
+        "kunci g",
+        "g clef"
+      ],
+      "explanation": "The treble clef is the G clef."
+    },
+    {
+      "id": "TMUS-0078",
+      "no": 78,
+      "concept": "music:song-januari-by-glenn-fredly",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Januari\" is known as a song by which artist?",
+      "choices": [
+        "Afgan",
+        "Tompi",
+        "Andien",
+        "Glenn Fredly"
+      ],
+      "answer": "Glenn Fredly",
+      "aliases": [
+        "glenn fredly"
+      ],
+      "explanation": "The song \"Januari\" is known as a song by Glenn Fredly."
+    },
+    {
+      "id": "TMUS-0079",
+      "no": 79,
+      "concept": "music:song-with-or-without-you-by-u2",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"With or Without You\" is known as a song by which artist?",
+      "choices": [
+        "U2",
+        "The Police",
+        "Coldplay",
+        "R.E.M."
+      ],
+      "answer": "U2",
+      "aliases": [
+        "u2"
+      ],
+      "explanation": "The song \"With or Without You\" is known as a song by U2."
+    },
+    {
+      "id": "TMUS-0080",
+      "no": 80,
+      "concept": "music:album-what-s-going-on-by-marvin-gaye",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "soul"
+      ],
+      "prompt": "The album \"What's Going On\" is an album by which artist?",
+      "choices": [
+        "Marvin Gaye",
+        "Stevie Wonder",
+        "Curtis Mayfield",
+        "Al Green"
+      ],
+      "answer": "Marvin Gaye",
+      "aliases": [
+        "marvin gaye"
+      ],
+      "explanation": "The album \"What's Going On\" is an album by Marvin Gaye."
+    },
+    {
+      "id": "TMUS-0081",
+      "no": 81,
+      "concept": "music:lead-vocalist-of-blur-damon-albarn",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Blur?",
+      "choices": [
+        "Graham Coxon",
+        "Alex James",
+        "Damon Albarn",
+        "Dave Rowntree"
+      ],
+      "answer": "Damon Albarn",
+      "aliases": [
+        "damon albarn"
+      ],
+      "explanation": "Damon Albarn is the lead vocalist of Blur."
+    },
+    {
+      "id": "TMUS-0082",
+      "no": 82,
+      "concept": "music:work-peer-gynt-by-edvard-grieg",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classical",
+        "orchestral"
+      ],
+      "prompt": "Who composed the work \"Peer Gynt\"?",
+      "choices": [
+        "Jean Sibelius",
+        "Carl Nielsen",
+        "Antonín Dvořák",
+        "Edvard Grieg"
+      ],
+      "answer": "Edvard Grieg",
+      "aliases": [
+        "edvard grieg"
+      ],
+      "explanation": "\"Peer Gynt\" is a work by Edvard Grieg."
+    },
+    {
+      "id": "TMUS-0083",
+      "no": 83,
+      "concept": "music:alto-clef-middle-c-line",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "notation"
+      ],
+      "prompt": "In the alto clef, middle C sits on which line from the bottom?",
+      "choices": [
+        "Second line",
+        "Third line",
+        "Fourth line",
+        "Fifth line"
+      ],
+      "answer": "Third line",
+      "aliases": [
+        "garis ketiga",
+        "third line"
+      ],
+      "explanation": "The alto clef places middle C on the third line."
+    },
+    {
+      "id": "TMUS-0084",
+      "no": 84,
+      "concept": "music:song-lilin-lilin-kecil-by-chrisye",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Lilin-Lilin Kecil\" is known as a song by which artist?",
+      "choices": [
+        "Ebiet G. Ade",
+        "Iwan Fals",
+        "Chrisye",
+        "Franky Sahilatua"
+      ],
+      "answer": "Chrisye",
+      "aliases": [
+        "chrisye"
+      ],
+      "explanation": "The song \"Lilin-Lilin Kecil\" is known as a song by Chrisye."
+    },
+    {
+      "id": "TMUS-0085",
+      "no": 85,
+      "concept": "music:song-dancing-queen-by-abba",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Dancing Queen\" is known as a song by which artist?",
+      "choices": [
+        "Bee Gees",
+        "ABBA",
+        "Boney M.",
+        "Donna Summer"
+      ],
+      "answer": "ABBA",
+      "aliases": [
+        "abba"
+      ],
+      "explanation": "The song \"Dancing Queen\" is known as a song by ABBA."
+    },
+    {
+      "id": "TMUS-0086",
+      "no": 86,
+      "concept": "music:album-innervisions-by-stevie-wonder",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "album",
+        "soul"
+      ],
+      "prompt": "The album \"Innervisions\" is an album by which artist?",
+      "choices": [
+        "Stevie Wonder",
+        "Marvin Gaye",
+        "Donny Hathaway",
+        "Bill Withers"
+      ],
+      "answer": "Stevie Wonder",
+      "aliases": [
+        "stevie wonder"
+      ],
+      "explanation": "The album \"Innervisions\" is an album by Stevie Wonder."
+    },
+    {
+      "id": "TMUS-0087",
+      "no": 87,
+      "concept": "music:lead-vocalist-of-the-cure-robert-smith",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "alternative"
+      ],
+      "prompt": "Who is the lead vocalist of The Cure?",
+      "choices": [
+        "Simon Gallup",
+        "Robert Smith",
+        "Porl Thompson",
+        "Boris Williams"
+      ],
+      "answer": "Robert Smith",
+      "aliases": [
+        "robert smith"
+      ],
+      "explanation": "Robert Smith is the lead vocalist of The Cure."
+    },
+    {
+      "id": "TMUS-0088",
+      "no": 88,
+      "concept": "music:work-finlandia-by-jean-sibelius",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classical",
+        "orchestral"
+      ],
+      "prompt": "Who composed the work \"Finlandia\"?",
+      "choices": [
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Bedřich Smetana",
+        "Jean Sibelius"
+      ],
+      "answer": "Jean Sibelius",
+      "aliases": [
+        "jean sibelius"
+      ],
+      "explanation": "\"Finlandia\" is a work by Jean Sibelius."
+    },
+    {
+      "id": "TMUS-0089",
+      "no": 89,
+      "concept": "music:three-four-time-signature-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "rhythm"
+      ],
+      "prompt": "What does the time signature 3/4 mean each measure contains?",
+      "choices": [
+        "Four quarter-note beats",
+        "Three half notes",
+        "Three whole notes",
+        "Three quarter-note beats"
+      ],
+      "answer": "Three quarter-note beats",
+      "aliases": [
+        "tiga ketukan not seperempat",
+        "three quarter-note beats"
+      ],
+      "explanation": "A 3/4 measure contains three quarter-note beats."
+    },
+    {
+      "id": "TMUS-0090",
+      "no": 90,
+      "concept": "music:song-kebyar-kebyar-by-gombloh",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "song",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "The song \"Kebyar-Kebyar\" is known as a song by which artist?",
+      "choices": [
+        "Gombloh",
+        "Iwan Fals",
+        "Ebiet G. Ade",
+        "Leo Kristi"
+      ],
+      "answer": "Gombloh",
+      "aliases": [
+        "gombloh"
+      ],
+      "explanation": "The song \"Kebyar-Kebyar\" is known as a song by Gombloh."
+    },
+    {
+      "id": "TMUS-0091",
+      "no": 91,
+      "concept": "music:song-stayin-alive-by-bee-gees",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "disco"
+      ],
+      "prompt": "The song \"Stayin' Alive\" is known as a song by which artist?",
+      "choices": [
+        "ABBA",
+        "Chic",
+        "Earth, Wind & Fire",
+        "Bee Gees"
+      ],
+      "answer": "Bee Gees",
+      "aliases": [
+        "bee gees"
+      ],
+      "explanation": "The song \"Stayin' Alive\" is known as a song by Bee Gees."
+    },
+    {
+      "id": "TMUS-0092",
+      "no": 92,
+      "concept": "music:album-exile-on-main-st-by-the-rolling-stones",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Exile on Main St.\" is an album by which artist?",
+      "choices": [
+        "The Rolling Stones",
+        "The Beatles",
+        "The Who",
+        "Led Zeppelin"
+      ],
+      "answer": "The Rolling Stones",
+      "aliases": [
+        "the rolling stones"
+      ],
+      "explanation": "The album \"Exile on Main St.\" is an album by The Rolling Stones."
+    },
+    {
+      "id": "TMUS-0093",
+      "no": 93,
+      "concept": "music:lead-vocalist-of-the-smiths-morrissey",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "alternative"
+      ],
+      "prompt": "Who is the lead vocalist of The Smiths?",
+      "choices": [
+        "Morrissey",
+        "Johnny Marr",
+        "Andy Rourke",
+        "Mike Joyce"
+      ],
+      "answer": "Morrissey",
+      "aliases": [
+        "morrissey"
+      ],
+      "explanation": "Morrissey is the lead vocalist of The Smiths."
+    },
+    {
+      "id": "TMUS-0094",
+      "no": 94,
+      "concept": "music:work-the-planets-by-gustav-holst",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classical",
+        "orchestral"
+      ],
+      "prompt": "Who composed the work \"The Planets\"?",
+      "choices": [
+        "Gustav Holst",
+        "Edward Elgar",
+        "Ralph Vaughan Williams",
+        "Benjamin Britten"
+      ],
+      "answer": "Gustav Holst",
+      "aliases": [
+        "gustav holst"
+      ],
+      "explanation": "\"The Planets\" is a work by Gustav Holst."
+    },
+    {
+      "id": "TMUS-0095",
+      "no": 95,
+      "concept": "music:common-time-signature",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "rhythm"
+      ],
+      "prompt": "Which time signature is called common time?",
+      "choices": [
+        "3/4",
+        "6/8",
+        "2/2",
+        "4/4"
+      ],
+      "answer": "4/4",
+      "aliases": [
+        "4/4"
+      ],
+      "explanation": "Common time is the 4/4 time signature."
+    },
+    {
+      "id": "TMUS-0096",
+      "no": 96,
+      "concept": "music:work-indonesia-raya-by-w-r-supratman",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "national-song",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Indonesia Raya\"?",
+      "choices": [
+        "Ismail Marzuki",
+        "Cornel Simanjuntak",
+        "Husein Mutahar",
+        "W.R. Supratman"
+      ],
+      "answer": "W.R. Supratman",
+      "aliases": [
+        "w.r. supratman"
+      ],
+      "explanation": "\"Indonesia Raya\" is a work by W.R. Supratman."
+    },
+    {
+      "id": "TMUS-0097",
+      "no": 97,
+      "concept": "music:song-superstition-by-stevie-wonder",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "funk"
+      ],
+      "prompt": "The song \"Superstition\" is known as a song by which artist?",
+      "choices": [
+        "Marvin Gaye",
+        "Stevie Wonder",
+        "Al Green",
+        "Bill Withers"
+      ],
+      "answer": "Stevie Wonder",
+      "aliases": [
+        "stevie wonder"
+      ],
+      "explanation": "The song \"Superstition\" is known as a song by Stevie Wonder."
+    },
+    {
+      "id": "TMUS-0098",
+      "no": 98,
+      "concept": "music:album-london-calling-by-the-clash",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "punk"
+      ],
+      "prompt": "The album \"London Calling\" is an album by which artist?",
+      "choices": [
+        "Sex Pistols",
+        "The Ramones",
+        "The Clash",
+        "Buzzcocks"
+      ],
+      "answer": "The Clash",
+      "aliases": [
+        "the clash"
+      ],
+      "explanation": "The album \"London Calling\" is an album by The Clash."
+    },
+    {
+      "id": "TMUS-0099",
+      "no": 99,
+      "concept": "music:lead-vocalist-of-blondie-debbie-harry",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "pop-rock"
+      ],
+      "prompt": "Who is the lead vocalist of Blondie?",
+      "choices": [
+        "Chris Stein",
+        "Debbie Harry",
+        "Clem Burke",
+        "Jimmy Destri"
+      ],
+      "answer": "Debbie Harry",
+      "aliases": [
+        "debbie harry"
+      ],
+      "explanation": "Debbie Harry is the lead vocalist of Blondie."
+    },
+    {
+      "id": "TMUS-0100",
+      "no": 100,
+      "concept": "music:work-rhapsody-in-blue-by-george-gershwin",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "jazz"
+      ],
+      "prompt": "Who composed the work \"Rhapsody in Blue\"?",
+      "choices": [
+        "Aaron Copland",
+        "Leonard Bernstein",
+        "Duke Ellington",
+        "George Gershwin"
+      ],
+      "answer": "George Gershwin",
+      "aliases": [
+        "george gershwin"
+      ],
+      "explanation": "\"Rhapsody in Blue\" is a work by George Gershwin."
+    },
+    {
+      "id": "TMUS-0101",
+      "no": 101,
+      "concept": "music:allegro-tempo-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "tempo"
+      ],
+      "prompt": "What does the tempo marking allegro mean?",
+      "choices": [
+        "Fast and bright",
+        "Very slow",
+        "Walking pace",
+        "Moderate"
+      ],
+      "answer": "Fast and bright",
+      "aliases": [
+        "cepat dan cerah",
+        "fast and bright"
+      ],
+      "explanation": "Allegro means fast and bright."
+    },
+    {
+      "id": "TMUS-0102",
+      "no": 102,
+      "concept": "music:work-halo-halo-bandung-by-ismail-marzuki",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "national-song",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Halo-Halo Bandung\"?",
+      "choices": [
+        "W.R. Supratman",
+        "Ismail Marzuki",
+        "Cornel Simanjuntak",
+        "Gesang Martohartono"
+      ],
+      "answer": "Ismail Marzuki",
+      "aliases": [
+        "ismail marzuki"
+      ],
+      "explanation": "\"Halo-Halo Bandung\" is a work by Ismail Marzuki."
+    },
+    {
+      "id": "TMUS-0103",
+      "no": 103,
+      "concept": "music:song-what-s-going-on-by-marvin-gaye",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "soul"
+      ],
+      "prompt": "The song \"What's Going On\" is known as a song by which artist?",
+      "choices": [
+        "Marvin Gaye",
+        "Stevie Wonder",
+        "Otis Redding",
+        "Sam Cooke"
+      ],
+      "answer": "Marvin Gaye",
+      "aliases": [
+        "marvin gaye"
+      ],
+      "explanation": "The song \"What's Going On\" is known as a song by Marvin Gaye."
+    },
+    {
+      "id": "TMUS-0104",
+      "no": 104,
+      "concept": "music:album-unknown-pleasures-by-joy-division",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "album",
+        "post-punk"
+      ],
+      "prompt": "The album \"Unknown Pleasures\" is an album by which artist?",
+      "choices": [
+        "Joy Division",
+        "The Cure",
+        "New Order",
+        "Bauhaus"
+      ],
+      "answer": "Joy Division",
+      "aliases": [
+        "joy division"
+      ],
+      "explanation": "The album \"Unknown Pleasures\" is an album by Joy Division."
+    },
+    {
+      "id": "TMUS-0105",
+      "no": 105,
+      "concept": "music:drummer-of-fleetwood-mac-mick-fleetwood",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the drummer of Fleetwood Mac?",
+      "choices": [
+        "John McVie",
+        "Lindsey Buckingham",
+        "Mick Fleetwood",
+        "Stevie Nicks"
+      ],
+      "answer": "Mick Fleetwood",
+      "aliases": [
+        "mick fleetwood"
+      ],
+      "explanation": "Mick Fleetwood is the drummer of Fleetwood Mac."
+    },
+    {
+      "id": "TMUS-0106",
+      "no": 106,
+      "concept": "music:work-appalachian-spring-by-aaron-copland",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classical",
+        "ballet"
+      ],
+      "prompt": "Who composed the work \"Appalachian Spring\"?",
+      "choices": [
+        "George Gershwin",
+        "Aaron Copland",
+        "Samuel Barber",
+        "Leonard Bernstein"
+      ],
+      "answer": "Aaron Copland",
+      "aliases": [
+        "aaron copland"
+      ],
+      "explanation": "\"Appalachian Spring\" is a work by Aaron Copland."
+    },
+    {
+      "id": "TMUS-0107",
+      "no": 107,
+      "concept": "music:andante-tempo-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "tempo"
+      ],
+      "prompt": "What does the tempo marking andante mean?",
+      "choices": [
+        "Very fast",
+        "Walking pace",
+        "Slow and broad",
+        "Lively"
+      ],
+      "answer": "Walking pace",
+      "aliases": [
+        "kecepatan berjalan",
+        "walking pace"
+      ],
+      "explanation": "Andante means walking pace."
+    },
+    {
+      "id": "TMUS-0108",
+      "no": 108,
+      "concept": "music:work-maju-tak-gentar-by-cornel-simanjuntak",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "national-song",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Maju Tak Gentar\"?",
+      "choices": [
+        "Ismail Marzuki",
+        "Cornel Simanjuntak",
+        "W.R. Supratman",
+        "Liberty Manik"
+      ],
+      "answer": "Cornel Simanjuntak",
+      "aliases": [
+        "cornel simanjuntak"
+      ],
+      "explanation": "\"Maju Tak Gentar\" is a work by Cornel Simanjuntak."
+    },
+    {
+      "id": "TMUS-0109",
+      "no": 109,
+      "concept": "music:song-born-to-run-by-bruce-springsteen",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"Born to Run\" is known as a song by which artist?",
+      "choices": [
+        "Bob Dylan",
+        "Tom Petty",
+        "John Mellencamp",
+        "Bruce Springsteen"
+      ],
+      "answer": "Bruce Springsteen",
+      "aliases": [
+        "bruce springsteen"
+      ],
+      "explanation": "The song \"Born to Run\" is known as a song by Bruce Springsteen."
+    },
+    {
+      "id": "TMUS-0110",
+      "no": 110,
+      "concept": "music:album-the-queen-is-dead-by-the-smiths",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "album",
+        "alternative"
+      ],
+      "prompt": "The album \"The Queen Is Dead\" is an album by which artist?",
+      "choices": [
+        "The Cure",
+        "R.E.M.",
+        "Echo & the Bunnymen",
+        "The Smiths"
+      ],
+      "answer": "The Smiths",
+      "aliases": [
+        "the smiths"
+      ],
+      "explanation": "The album \"The Queen Is Dead\" is an album by The Smiths."
+    },
+    {
+      "id": "TMUS-0111",
+      "no": 111,
+      "concept": "music:lead-vocalist-of-aerosmith-steven-tyler",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Aerosmith?",
+      "choices": [
+        "Joe Perry",
+        "Tom Hamilton",
+        "Joey Kramer",
+        "Steven Tyler"
+      ],
+      "answer": "Steven Tyler",
+      "aliases": [
+        "steven tyler"
+      ],
+      "explanation": "Steven Tyler is the lead vocalist of Aerosmith."
+    },
+    {
+      "id": "TMUS-0112",
+      "no": 112,
+      "concept": "music:work-aida-by-giuseppe-verdi",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "opera"
+      ],
+      "prompt": "Who composed the work \"Aida\"?",
+      "choices": [
+        "Giacomo Puccini",
+        "Gioachino Rossini",
+        "Gaetano Donizetti",
+        "Giuseppe Verdi"
+      ],
+      "answer": "Giuseppe Verdi",
+      "aliases": [
+        "giuseppe verdi"
+      ],
+      "explanation": "\"Aida\" is a work by Giuseppe Verdi."
+    },
+    {
+      "id": "TMUS-0113",
+      "no": 113,
+      "concept": "music:forte-dynamics-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "dynamics"
+      ],
+      "prompt": "What does the dynamic marking forte mean?",
+      "choices": [
+        "Loud",
+        "Soft",
+        "Very soft",
+        "Gradually louder"
+      ],
+      "answer": "Loud",
+      "aliases": [
+        "keras",
+        "loud"
+      ],
+      "explanation": "Forte means loud."
+    },
+    {
+      "id": "TMUS-0114",
+      "no": 114,
+      "concept": "music:work-satu-nusa-satu-bangsa-by-liberty-manik",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "national-song",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Satu Nusa Satu Bangsa\"?",
+      "choices": [
+        "Kusbini",
+        "Sudharnoto",
+        "Liberty Manik",
+        "Husein Mutahar"
+      ],
+      "answer": "Liberty Manik",
+      "aliases": [
+        "liberty manik"
+      ],
+      "explanation": "\"Satu Nusa Satu Bangsa\" is a work by Liberty Manik."
+    },
+    {
+      "id": "TMUS-0115",
+      "no": 115,
+      "concept": "music:song-piano-man-by-billy-joel",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Piano Man\" is known as a song by which artist?",
+      "choices": [
+        "Elton John",
+        "Carole King",
+        "James Taylor",
+        "Billy Joel"
+      ],
+      "answer": "Billy Joel",
+      "aliases": [
+        "billy joel"
+      ],
+      "explanation": "The song \"Piano Man\" is known as a song by Billy Joel."
+    },
+    {
+      "id": "TMUS-0116",
+      "no": 116,
+      "concept": "music:album-is-this-it-by-the-strokes",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Is This It\" is an album by which artist?",
+      "choices": [
+        "The Strokes",
+        "The White Stripes",
+        "Interpol",
+        "The Libertines"
+      ],
+      "answer": "The Strokes",
+      "aliases": [
+        "the strokes"
+      ],
+      "explanation": "The album \"Is This It\" is an album by The Strokes."
+    },
+    {
+      "id": "TMUS-0117",
+      "no": 117,
+      "concept": "music:lead-guitarist-of-guns-n-roses-slash",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead guitarist of Guns N' Roses?",
+      "choices": [
+        "Axl Rose",
+        "Duff McKagan",
+        "Slash",
+        "Izzy Stradlin"
+      ],
+      "answer": "Slash",
+      "aliases": [
+        "slash"
+      ],
+      "explanation": "Slash is the lead guitarist of Guns N' Roses."
+    },
+    {
+      "id": "TMUS-0118",
+      "no": 118,
+      "concept": "music:work-madama-butterfly-by-giacomo-puccini",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "opera"
+      ],
+      "prompt": "Who composed the work \"Madama Butterfly\"?",
+      "choices": [
+        "Giuseppe Verdi",
+        "Ruggero Leoncavallo",
+        "Giacomo Puccini",
+        "Pietro Mascagni"
+      ],
+      "answer": "Giacomo Puccini",
+      "aliases": [
+        "giacomo puccini"
+      ],
+      "explanation": "\"Madama Butterfly\" is a work by Giacomo Puccini."
+    },
+    {
+      "id": "TMUS-0119",
+      "no": 119,
+      "concept": "music:piano-dynamics-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "dynamics"
+      ],
+      "prompt": "In musical dynamics, what does piano mean?",
+      "choices": [
+        "Loud",
+        "Fast",
+        "Soft",
+        "Slow"
+      ],
+      "answer": "Soft",
+      "aliases": [
+        "lembut",
+        "soft"
+      ],
+      "explanation": "In dynamics, piano means soft."
+    },
+    {
+      "id": "TMUS-0120",
+      "no": 120,
+      "concept": "music:work-bagimu-negeri-by-kusbini",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "national-song",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Bagimu Negeri\"?",
+      "choices": [
+        "Kusbini",
+        "Liberty Manik",
+        "Sudharnoto",
+        "T. Prawit"
+      ],
+      "answer": "Kusbini",
+      "aliases": [
+        "kusbini"
+      ],
+      "explanation": "\"Bagimu Negeri\" is a work by Kusbini."
+    },
+    {
+      "id": "TMUS-0121",
+      "no": 121,
+      "concept": "music:song-rocket-man-by-elton-john",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Rocket Man\" is known as a song by which artist?",
+      "choices": [
+        "Elton John",
+        "Billy Joel",
+        "David Bowie",
+        "Cat Stevens"
+      ],
+      "answer": "Elton John",
+      "aliases": [
+        "elton john"
+      ],
+      "explanation": "The song \"Rocket Man\" is known as a song by Elton John."
+    },
+    {
+      "id": "TMUS-0122",
+      "no": 122,
+      "concept": "music:album-elephant-by-the-white-stripes",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "rock"
+      ],
+      "prompt": "The album \"Elephant\" is an album by which artist?",
+      "choices": [
+        "The Strokes",
+        "The Black Keys",
+        "The White Stripes",
+        "Yeah Yeah Yeahs"
+      ],
+      "answer": "The White Stripes",
+      "aliases": [
+        "the white stripes"
+      ],
+      "explanation": "The album \"Elephant\" is an album by The White Stripes."
+    },
+    {
+      "id": "TMUS-0123",
+      "no": 123,
+      "concept": "music:drummer-of-metallica-lars-ulrich",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "metal"
+      ],
+      "prompt": "Who is the drummer of Metallica?",
+      "choices": [
+        "James Hetfield",
+        "Lars Ulrich",
+        "Kirk Hammett",
+        "Robert Trujillo"
+      ],
+      "answer": "Lars Ulrich",
+      "aliases": [
+        "lars ulrich"
+      ],
+      "explanation": "Lars Ulrich is the drummer of Metallica."
+    },
+    {
+      "id": "TMUS-0124",
+      "no": 124,
+      "concept": "music:work-the-barber-of-seville-by-gioachino-rossini",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "classical",
+        "opera"
+      ],
+      "prompt": "Who composed the work \"The Barber of Seville\"?",
+      "choices": [
+        "Gaetano Donizetti",
+        "Vincenzo Bellini",
+        "Gioachino Rossini",
+        "Giuseppe Verdi"
+      ],
+      "answer": "Gioachino Rossini",
+      "aliases": [
+        "gioachino rossini"
+      ],
+      "explanation": "\"The Barber of Seville\" is a work by Gioachino Rossini."
+    },
+    {
+      "id": "TMUS-0125",
+      "no": 125,
+      "concept": "music:crescendo-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theory",
+        "dynamics"
+      ],
+      "prompt": "What does the term crescendo mean?",
+      "choices": [
+        "Gradually softer",
+        "Staying loud",
+        "Gradually louder",
+        "Stopping suddenly"
+      ],
+      "answer": "Gradually louder",
+      "aliases": [
+        "berangsur-angsur lebih keras",
+        "gradually louder"
+      ],
+      "explanation": "Crescendo means gradually louder."
+    },
+    {
+      "id": "TMUS-0126",
+      "no": 126,
+      "concept": "music:work-garuda-pancasila-by-sudharnoto",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "national-song",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Garuda Pancasila\"?",
+      "choices": [
+        "Sudharnoto",
+        "Kusbini",
+        "Liberty Manik",
+        "Ismail Marzuki"
+      ],
+      "answer": "Sudharnoto",
+      "aliases": [
+        "sudharnoto"
+      ],
+      "explanation": "\"Garuda Pancasila\" is a work by Sudharnoto."
+    },
+    {
+      "id": "TMUS-0127",
+      "no": 127,
+      "concept": "music:song-heroes-by-david-bowie",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "rock"
+      ],
+      "prompt": "The song \"Heroes\" is known as a song by which artist?",
+      "choices": [
+        "Lou Reed",
+        "David Bowie",
+        "Roxy Music",
+        "T. Rex"
+      ],
+      "answer": "David Bowie",
+      "aliases": [
+        "david bowie"
+      ],
+      "explanation": "The song \"Heroes\" is known as a song by David Bowie."
+    },
+    {
+      "id": "TMUS-0128",
+      "no": 128,
+      "concept": "music:album-funeral-by-arcade-fire",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "album",
+        "indie"
+      ],
+      "prompt": "The album \"Funeral\" is an album by which artist?",
+      "choices": [
+        "The National",
+        "Bon Iver",
+        "Arcade Fire",
+        "Fleet Foxes"
+      ],
+      "answer": "Arcade Fire",
+      "aliases": [
+        "arcade fire"
+      ],
+      "explanation": "The album \"Funeral\" is an album by Arcade Fire."
+    },
+    {
+      "id": "TMUS-0129",
+      "no": 129,
+      "concept": "music:original-lead-vocalist-of-black-sabbath-ozzy-osbourne",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "metal"
+      ],
+      "prompt": "Who is the original lead vocalist of Black Sabbath?",
+      "choices": [
+        "Ozzy Osbourne",
+        "Tony Iommi",
+        "Geezer Butler",
+        "Bill Ward"
+      ],
+      "answer": "Ozzy Osbourne",
+      "aliases": [
+        "ozzy osbourne"
+      ],
+      "explanation": "Ozzy Osbourne is the original lead vocalist of Black Sabbath."
+    },
+    {
+      "id": "TMUS-0130",
+      "no": 130,
+      "concept": "music:work-tristan-und-isolde-by-richard-wagner",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classical",
+        "opera"
+      ],
+      "prompt": "Who composed the work \"Tristan und Isolde\"?",
+      "choices": [
+        "Richard Strauss",
+        "Gustav Mahler",
+        "Richard Wagner",
+        "Anton Bruckner"
+      ],
+      "answer": "Richard Wagner",
+      "aliases": [
+        "richard wagner"
+      ],
+      "explanation": "\"Tristan und Isolde\" is a work by Richard Wagner."
+    },
+    {
+      "id": "TMUS-0131",
+      "no": 131,
+      "concept": "music:staccato-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "articulation"
+      ],
+      "prompt": "What does staccato mean for how notes are played?",
+      "choices": [
+        "Short and detached",
+        "Smoothly connected",
+        "Strings plucked",
+        "Pitch slid"
+      ],
+      "answer": "Short and detached",
+      "aliases": [
+        "pendek dan terputus",
+        "short and detached"
+      ],
+      "explanation": "Staccato means notes are played short and detached."
+    },
+    {
+      "id": "TMUS-0132",
+      "no": 132,
+      "concept": "music:work-bengawan-solo-by-gesang-martohartono",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "keroncong",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Bengawan Solo\"?",
+      "choices": [
+        "Ismail Marzuki",
+        "W.R. Supratman",
+        "Cornel Simanjuntak",
+        "Gesang Martohartono"
+      ],
+      "answer": "Gesang Martohartono",
+      "aliases": [
+        "gesang martohartono"
+      ],
+      "explanation": "\"Bengawan Solo\" is a work by Gesang Martohartono."
+    },
+    {
+      "id": "TMUS-0133",
+      "no": 133,
+      "concept": "music:song-folsom-prison-blues-by-johnny-cash",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "country"
+      ],
+      "prompt": "The song \"Folsom Prison Blues\" is known as a song by which artist?",
+      "choices": [
+        "Hank Williams",
+        "Merle Haggard",
+        "Johnny Cash",
+        "Waylon Jennings"
+      ],
+      "answer": "Johnny Cash",
+      "aliases": [
+        "johnny cash"
+      ],
+      "explanation": "The song \"Folsom Prison Blues\" is known as a song by Johnny Cash."
+    },
+    {
+      "id": "TMUS-0134",
+      "no": 134,
+      "concept": "music:album-to-pimp-a-butterfly-by-kendrick-lamar",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "hip-hop"
+      ],
+      "prompt": "The album \"To Pimp a Butterfly\" is an album by which artist?",
+      "choices": [
+        "Drake",
+        "Kendrick Lamar",
+        "J. Cole",
+        "Chance the Rapper"
+      ],
+      "answer": "Kendrick Lamar",
+      "aliases": [
+        "kendrick lamar"
+      ],
+      "explanation": "The album \"To Pimp a Butterfly\" is an album by Kendrick Lamar."
+    },
+    {
+      "id": "TMUS-0135",
+      "no": 135,
+      "concept": "music:lead-guitarist-of-ac-dc-angus-young",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead guitarist of AC/DC?",
+      "choices": [
+        "Brian Johnson",
+        "Malcolm Young",
+        "Phil Rudd",
+        "Angus Young"
+      ],
+      "answer": "Angus Young",
+      "aliases": [
+        "angus young"
+      ],
+      "explanation": "Angus Young is the lead guitarist of AC/DC."
+    },
+    {
+      "id": "TMUS-0136",
+      "no": 136,
+      "concept": "music:work-new-world-symphony-by-antonin-dvorak",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classical",
+        "symphony"
+      ],
+      "prompt": "Who composed the work \"New World Symphony\"?",
+      "choices": [
+        "Antonín Dvořák",
+        "Bedřich Smetana",
+        "Leoš Janáček",
+        "Gustav Mahler"
+      ],
+      "answer": "Antonín Dvořák",
+      "aliases": [
+        "antonín dvořák"
+      ],
+      "explanation": "\"New World Symphony\" is a work by Antonín Dvořák."
+    },
+    {
+      "id": "TMUS-0137",
+      "no": 137,
+      "concept": "music:legato-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "articulation"
+      ],
+      "prompt": "What does legato mean for how notes are played?",
+      "choices": [
+        "Short and detached",
+        "Smoothly connected",
+        "Strings plucked",
+        "Getting faster"
+      ],
+      "answer": "Smoothly connected",
+      "aliases": [
+        "menyambung halus",
+        "smoothly connected"
+      ],
+      "explanation": "Legato means notes are played smoothly connected."
+    },
+    {
+      "id": "TMUS-0138",
+      "no": 138,
+      "concept": "music:work-pelangi-pelangi-by-a-t-mahmud",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "children-song",
+        "indonesian"
+      ],
+      "prompt": "Who composed the work \"Pelangi-Pelangi\"?",
+      "choices": [
+        "Ibu Sud",
+        "Pak Kasur",
+        "A.T. Mahmud",
+        "Daljono"
+      ],
+      "answer": "A.T. Mahmud",
+      "aliases": [
+        "a.t. mahmud"
+      ],
+      "explanation": "\"Pelangi-Pelangi\" is a work by A.T. Mahmud."
+    },
+    {
+      "id": "TMUS-0139",
+      "no": 139,
+      "concept": "music:song-jolene-by-dolly-parton",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "country"
+      ],
+      "prompt": "The song \"Jolene\" is known as a song by which artist?",
+      "choices": [
+        "Loretta Lynn",
+        "Dolly Parton",
+        "Tammy Wynette",
+        "Patsy Cline"
+      ],
+      "answer": "Dolly Parton",
+      "aliases": [
+        "dolly parton"
+      ],
+      "explanation": "The song \"Jolene\" is known as a song by Dolly Parton."
+    },
+    {
+      "id": "TMUS-0140",
+      "no": 140,
+      "concept": "music:album-my-beautiful-dark-twisted-fantasy-by-kanye-west",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "hip-hop"
+      ],
+      "prompt": "The album \"My Beautiful Dark Twisted Fantasy\" is an album by which artist?",
+      "choices": [
+        "Jay-Z",
+        "Kanye West",
+        "Eminem",
+        "Lil Wayne"
+      ],
+      "answer": "Kanye West",
+      "aliases": [
+        "kanye west"
+      ],
+      "explanation": "The album \"My Beautiful Dark Twisted Fantasy\" is an album by Kanye West."
+    },
+    {
+      "id": "TMUS-0141",
+      "no": 141,
+      "concept": "music:leader-of-bts-rm",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "k-pop"
+      ],
+      "prompt": "Who is the leader of BTS?",
+      "choices": [
+        "RM",
+        "Jin",
+        "Suga",
+        "Jungkook"
+      ],
+      "answer": "RM",
+      "aliases": [
+        "rm"
+      ],
+      "explanation": "RM is the leader of BTS."
+    },
+    {
+      "id": "TMUS-0142",
+      "no": 142,
+      "concept": "music:work-hungarian-dances-by-johannes-brahms",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classical",
+        "orchestral"
+      ],
+      "prompt": "Who composed the work \"Hungarian Dances\"?",
+      "choices": [
+        "Johannes Brahms",
+        "Franz Liszt",
+        "Robert Schumann",
+        "Felix Mendelssohn"
+      ],
+      "answer": "Johannes Brahms",
+      "aliases": [
+        "johannes brahms"
+      ],
+      "explanation": "\"Hungarian Dances\" is a work by Johannes Brahms."
+    },
+    {
+      "id": "TMUS-0143",
+      "no": 143,
+      "concept": "music:pizzicato-meaning",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theory",
+        "articulation"
+      ],
+      "prompt": "What does pizzicato mean for how strings are played?",
+      "choices": [
+        "Bowed",
+        "Struck with mallets",
+        "Blown",
+        "Plucked with the fingers"
+      ],
+      "answer": "Plucked with the fingers",
+      "aliases": [
+        "dipetik dengan jari",
+        "plucked with the fingers"
+      ],
+      "explanation": "Pizzicato means the strings are plucked with the fingers."
+    },
+    {
+      "id": "TMUS-0144",
+      "no": 144,
+      "concept": "music:lead-vocalist-of-noah-ariel",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "band",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "Who is the lead vocalist of Noah?",
+      "choices": [
+        "Lukman",
+        "David",
+        "Ariel",
+        "Reza"
+      ],
+      "answer": "Ariel",
+      "aliases": [
+        "ariel"
+      ],
+      "explanation": "Ariel is the lead vocalist of Noah."
+    },
+    {
+      "id": "TMUS-0145",
+      "no": 145,
+      "concept": "music:song-stand-by-me-by-ben-e-king",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "soul"
+      ],
+      "prompt": "The song \"Stand by Me\" is known as a song by which artist?",
+      "choices": [
+        "Sam Cooke",
+        "Otis Redding",
+        "Marvin Gaye",
+        "Ben E. King"
+      ],
+      "answer": "Ben E. King",
+      "aliases": [
+        "ben e. king"
+      ],
+      "explanation": "The song \"Stand by Me\" is known as a song by Ben E. King."
+    },
+    {
+      "id": "TMUS-0146",
+      "no": 146,
+      "concept": "music:album-the-miseducation-of-lauryn-hill-by-lauryn-hill",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "r-and-b"
+      ],
+      "prompt": "The album \"The Miseducation of Lauryn Hill\" is an album by which artist?",
+      "choices": [
+        "Erykah Badu",
+        "Mary J. Blige",
+        "Lauryn Hill",
+        "Missy Elliott"
+      ],
+      "answer": "Lauryn Hill",
+      "aliases": [
+        "lauryn hill"
+      ],
+      "explanation": "The album \"The Miseducation of Lauryn Hill\" is an album by Lauryn Hill."
+    },
+    {
+      "id": "TMUS-0147",
+      "no": 147,
+      "concept": "music:lead-vocalist-of-paramore-hayley-williams",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "rock"
+      ],
+      "prompt": "Who is the lead vocalist of Paramore?",
+      "choices": [
+        "Hayley Williams",
+        "Taylor York",
+        "Zac Farro",
+        "Josh Farro"
+      ],
+      "answer": "Hayley Williams",
+      "aliases": [
+        "hayley williams"
+      ],
+      "explanation": "Hayley Williams is the lead vocalist of Paramore."
+    },
+    {
+      "id": "TMUS-0148",
+      "no": 148,
+      "concept": "music:work-canon-in-d-by-johann-pachelbel",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "classical",
+        "baroque"
+      ],
+      "prompt": "Who composed the work \"Canon in D\"?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "Johann Pachelbel",
+        "George Frideric Handel"
+      ],
+      "answer": "Johann Pachelbel",
+      "aliases": [
+        "johann pachelbel"
+      ],
+      "explanation": "\"Canon in D\" is a work by Johann Pachelbel."
+    },
+    {
+      "id": "TMUS-0149",
+      "no": 149,
+      "concept": "music:saxophone-instrument-family",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "instrument",
+        "woodwind"
+      ],
+      "prompt": "Which instrument family does the saxophone belong to?",
+      "choices": [
+        "Brass",
+        "String",
+        "Percussion",
+        "Woodwind"
+      ],
+      "answer": "Woodwind",
+      "aliases": [
+        "tiup kayu",
+        "woodwind"
+      ],
+      "explanation": "The saxophone belongs to the woodwind family."
+    },
+    {
+      "id": "TMUS-0150",
+      "no": 150,
+      "concept": "music:lead-vocalist-of-sheila-on-7-duta",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "pop",
+        "indonesian"
+      ],
+      "prompt": "Who is the lead vocalist of Sheila on 7?",
+      "choices": [
+        "Eross Candra",
+        "Duta",
+        "Adam Muhammad Subarkah",
+        "Anton Widiastanto"
+      ],
+      "answer": "Duta",
+      "aliases": [
+        "duta"
+      ],
+      "explanation": "Duta is the lead vocalist of Sheila on 7."
+    },
+    {
+      "id": "TMUS-0151",
+      "no": 151,
+      "concept": "music:song-what-a-wonderful-world-by-louis-armstrong",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "jazz"
+      ],
+      "prompt": "The song \"What a Wonderful World\" is known as a song by which artist?",
+      "choices": [
+        "Nat King Cole",
+        "Louis Armstrong",
+        "Frank Sinatra",
+        "Ella Fitzgerald"
+      ],
+      "answer": "Louis Armstrong",
+      "aliases": [
+        "louis armstrong"
+      ],
+      "explanation": "The song \"What a Wonderful World\" is known as a song by Louis Armstrong."
+    },
+    {
+      "id": "TMUS-0152",
+      "no": 152,
+      "concept": "music:album-illmatic-by-nas",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "album",
+        "hip-hop"
+      ],
+      "prompt": "The album \"Illmatic\" is an album by which artist?",
+      "choices": [
+        "The Notorious B.I.G.",
+        "Nas",
+        "Jay-Z",
+        "Tupac Shakur"
+      ],
+      "answer": "Nas",
+      "aliases": [
+        "nas"
+      ],
+      "explanation": "The album \"Illmatic\" is an album by Nas."
+    },
+    {
+      "id": "TMUS-0153",
+      "no": 153,
+      "concept": "music:oboe-double-reed",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "instrument",
+        "woodwind"
+      ],
+      "prompt": "What does an oboe use to produce sound?",
+      "choices": [
+        "Single reed",
+        "Valves",
+        "Slide",
+        "Double reed"
+      ],
+      "answer": "Double reed",
+      "aliases": [
+        "lidah ganda",
+        "double reed"
+      ],
+      "explanation": "The oboe uses a double reed."
+    },
+    {
+      "id": "TMUS-0154",
+      "no": 154,
+      "concept": "music:lead-vocalist-of-slank-kaka",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "band",
+        "rock",
+        "indonesian"
+      ],
+      "prompt": "Who is the lead vocalist of Slank?",
+      "choices": [
+        "Kaka",
+        "Bimbim",
+        "Ivanka",
+        "Abdee Negara"
+      ],
+      "answer": "Kaka",
+      "aliases": [
+        "kaka"
+      ],
+      "explanation": "Kaka is the lead vocalist of Slank."
+    },
+    {
+      "id": "TMUS-0155",
+      "no": 155,
+      "concept": "music:song-johnny-b-goode-by-chuck-berry",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "rock-and-roll"
+      ],
+      "prompt": "The song \"Johnny B. Goode\" is known as a song by which artist?",
+      "choices": [
+        "Little Richard",
+        "Jerry Lee Lewis",
+        "Chuck Berry",
+        "Buddy Holly"
+      ],
+      "answer": "Chuck Berry",
+      "aliases": [
+        "chuck berry"
+      ],
+      "explanation": "The song \"Johnny B. Goode\" is known as a song by Chuck Berry."
+    },
+    {
+      "id": "TMUS-0156",
+      "no": 156,
+      "concept": "music:album-enter-the-wu-tang-36-chambers-by-wu-tang-clan",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "album",
+        "hip-hop"
+      ],
+      "prompt": "The album \"Enter the Wu-Tang (36 Chambers)\" is an album by which artist?",
+      "choices": [
+        "Public Enemy",
+        "Wu-Tang Clan",
+        "N.W.A",
+        "A Tribe Called Quest"
+      ],
+      "answer": "Wu-Tang Clan",
+      "aliases": [
+        "wu-tang clan"
+      ],
+      "explanation": "The album \"Enter the Wu-Tang (36 Chambers)\" is an album by Wu-Tang Clan."
+    },
+    {
+      "id": "TMUS-0157",
+      "no": 157,
+      "concept": "music:trombone-slide",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "instrument",
+        "brass"
+      ],
+      "prompt": "What does a trombone mainly use to change pitch?",
+      "choices": [
+        "Valves",
+        "Keys",
+        "Pedals",
+        "Slide"
+      ],
+      "answer": "Slide",
+      "aliases": [
+        "geseran",
+        "slide"
+      ],
+      "explanation": "A trombone mainly changes pitch with its slide."
+    },
+    {
+      "id": "TMUS-0158",
+      "no": 158,
+      "concept": "music:lead-vocalist-of-feast-baskara-putra",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "band",
+        "indie",
+        "indonesian"
+      ],
+      "prompt": "Who is the lead vocalist of .Feast?",
+      "choices": [
+        "Sal Priadi",
+        "Kunto Aji",
+        "Baskara Putra",
+        "Pamungkas"
+      ],
+      "answer": "Baskara Putra",
+      "aliases": [
+        "baskara putra"
+      ],
+      "explanation": "Baskara Putra is the lead vocalist of .Feast."
+    },
+    {
+      "id": "TMUS-0159",
+      "no": 159,
+      "concept": "music:song-tutti-frutti-by-little-richard",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "rock-and-roll"
+      ],
+      "prompt": "The song \"Tutti Frutti\" is known as a song by which artist?",
+      "choices": [
+        "Chuck Berry",
+        "Fats Domino",
+        "Bo Diddley",
+        "Little Richard"
+      ],
+      "answer": "Little Richard",
+      "aliases": [
+        "little richard"
+      ],
+      "explanation": "The song \"Tutti Frutti\" is known as a song by Little Richard."
+    },
+    {
+      "id": "TMUS-0160",
+      "no": 160,
+      "concept": "music:album-lemonade-by-beyonce",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "pop"
+      ],
+      "prompt": "The album \"Lemonade\" is an album by which artist?",
+      "choices": [
+        "Rihanna",
+        "Alicia Keys",
+        "Janelle Monáe",
+        "Beyoncé"
+      ],
+      "answer": "Beyoncé",
+      "aliases": [
+        "beyoncé"
+      ],
+      "explanation": "The album \"Lemonade\" is an album by Beyoncé."
+    },
+    {
+      "id": "TMUS-0161",
+      "no": 161,
+      "concept": "music:timpani-instrument-family",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "instrument",
+        "percussion"
+      ],
+      "prompt": "Which instrument family do timpani belong to?",
+      "choices": [
+        "String",
+        "Percussion",
+        "Woodwind",
+        "Brass"
+      ],
+      "answer": "Percussion",
+      "aliases": [
+        "perkusi",
+        "percussion"
+      ],
+      "explanation": "Timpani belong to the percussion family."
+    },
+    {
+      "id": "TMUS-0162",
+      "no": 162,
+      "concept": "music:rhoma-irama-king-of-dangdut",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dangdut",
+        "artist",
+        "indonesian"
+      ],
+      "prompt": "Which singer is nicknamed the King of Dangdut?",
+      "choices": [
+        "Rhoma Irama",
+        "Elvy Sukaesih",
+        "Mansyur S.",
+        "Inul Daratista"
+      ],
+      "answer": "Rhoma Irama",
+      "aliases": [
+        "rhoma irama"
+      ],
+      "explanation": "Rhoma Irama is nicknamed the King of Dangdut."
+    },
+    {
+      "id": "TMUS-0163",
+      "no": 163,
+      "concept": "music:song-great-balls-of-fire-by-jerry-lee-lewis",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "rock-and-roll"
+      ],
+      "prompt": "The song \"Great Balls of Fire\" is known as a song by which artist?",
+      "choices": [
+        "Elvis Presley",
+        "Jerry Lee Lewis",
+        "Carl Perkins",
+        "Gene Vincent"
+      ],
+      "answer": "Jerry Lee Lewis",
+      "aliases": [
+        "jerry lee lewis"
+      ],
+      "explanation": "The song \"Great Balls of Fire\" is known as a song by Jerry Lee Lewis."
+    },
+    {
+      "id": "TMUS-0164",
+      "no": 164,
+      "concept": "music:album-1989-by-taylor-swift",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "album",
+        "pop"
+      ],
+      "prompt": "The album \"1989\" is an album by which artist?",
+      "choices": [
+        "Ariana Grande",
+        "Selena Gomez",
+        "Katy Perry",
+        "Taylor Swift"
+      ],
+      "answer": "Taylor Swift",
+      "aliases": [
+        "taylor swift"
+      ],
+      "explanation": "The album \"1989\" is an album by Taylor Swift."
+    },
+    {
+      "id": "TMUS-0165",
+      "no": 165,
+      "concept": "music:soprano-highest-female-voice",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "voice",
+        "classical"
+      ],
+      "prompt": "What is the highest female voice type called?",
+      "choices": [
+        "Alto",
+        "Mezzo-soprano",
+        "Soprano",
+        "Tenor"
+      ],
+      "answer": "Soprano",
+      "aliases": [
+        "sopran",
+        "soprano"
+      ],
+      "explanation": "The highest female voice type is soprano."
+    },
+    {
+      "id": "TMUS-0166",
+      "no": 166,
+      "concept": "music:elvy-sukaesih-queen-of-dangdut",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dangdut",
+        "artist",
+        "indonesian"
+      ],
+      "prompt": "Which singer is nicknamed the Queen of Dangdut?",
+      "choices": [
+        "Elvy Sukaesih",
+        "Rhoma Irama",
+        "Inul Daratista",
+        "Ayu Ting Ting"
+      ],
+      "answer": "Elvy Sukaesih",
+      "aliases": [
+        "elvy sukaesih"
+      ],
+      "explanation": "Elvy Sukaesih is nicknamed the Queen of Dangdut."
+    },
+    {
+      "id": "TMUS-0167",
+      "no": 167,
+      "concept": "music:song-shake-it-off-by-taylor-swift",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Shake It Off\" is known as a song by which artist?",
+      "choices": [
+        "Ariana Grande",
+        "Taylor Swift",
+        "Selena Gomez",
+        "Dua Lipa"
+      ],
+      "answer": "Taylor Swift",
+      "aliases": [
+        "taylor swift"
+      ],
+      "explanation": "The song \"Shake It Off\" is known as a song by Taylor Swift."
+    },
+    {
+      "id": "TMUS-0168",
+      "no": 168,
+      "concept": "music:album-when-we-all-fall-asleep-where-do-we-go-by-billie-eilish",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "album",
+        "pop"
+      ],
+      "prompt": "The album \"When We All Fall Asleep, Where Do We Go?\" is an album by which artist?",
+      "choices": [
+        "Lorde",
+        "Billie Eilish",
+        "Olivia Rodrigo",
+        "Halsey"
+      ],
+      "answer": "Billie Eilish",
+      "aliases": [
+        "billie eilish"
+      ],
+      "explanation": "The album \"When We All Fall Asleep, Where Do We Go?\" is an album by Billie Eilish."
+    },
+    {
+      "id": "TMUS-0169",
+      "no": 169,
+      "concept": "music:tenor-high-male-voice",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "voice",
+        "classical"
+      ],
+      "prompt": "What is the high male voice type in a choir called?",
+      "choices": [
+        "Tenor",
+        "Bass",
+        "Baritone",
+        "Alto"
+      ],
+      "answer": "Tenor",
+      "aliases": [
+        "tenor"
+      ],
+      "explanation": "The high male voice type is tenor."
+    },
+    {
+      "id": "TMUS-0170",
+      "no": 170,
+      "concept": "music:didi-kempot-godfather-of-broken-heart",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "campursari",
+        "artist",
+        "indonesian"
+      ],
+      "prompt": "Which campursari singer is nicknamed the Godfather of Broken Heart?",
+      "choices": [
+        "Manthous",
+        "Waljinah",
+        "Gesang Martohartono",
+        "Didi Kempot"
+      ],
+      "answer": "Didi Kempot",
+      "aliases": [
+        "didi kempot"
+      ],
+      "explanation": "Didi Kempot is nicknamed the Godfather of Broken Heart."
+    },
+    {
+      "id": "TMUS-0171",
+      "no": 171,
+      "concept": "music:song-rolling-in-the-deep-by-adele",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop-soul"
+      ],
+      "prompt": "The song \"Rolling in the Deep\" is known as a song by which artist?",
+      "choices": [
+        "Sam Smith",
+        "Florence Welch",
+        "Adele",
+        "Duffy"
+      ],
+      "answer": "Adele",
+      "aliases": [
+        "adele"
+      ],
+      "explanation": "The song \"Rolling in the Deep\" is known as a song by Adele."
+    },
+    {
+      "id": "TMUS-0172",
+      "no": 172,
+      "concept": "music:jazz-origin-city-new-orleans",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "genre",
+        "jazz"
+      ],
+      "prompt": "In which city did jazz first develop?",
+      "choices": [
+        "Chicago",
+        "New Orleans",
+        "New York",
+        "Kansas City"
+      ],
+      "answer": "New Orleans",
+      "aliases": [
+        "new orleans"
+      ],
+      "explanation": "Jazz first developed in New Orleans."
+    },
+    {
+      "id": "TMUS-0173",
+      "no": 173,
+      "concept": "music:angklung-played-by-shaking",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "traditional",
+        "instrument",
+        "indonesian"
+      ],
+      "prompt": "How is the bamboo instrument angklung played?",
+      "choices": [
+        "Bowed",
+        "Struck with mallets",
+        "Blown",
+        "Shaken"
+      ],
+      "answer": "Shaken",
+      "aliases": [
+        "digoyangkan",
+        "shaken"
+      ],
+      "explanation": "The angklung from West Java is played by shaking it."
+    },
+    {
+      "id": "TMUS-0174",
+      "no": 174,
+      "concept": "music:song-shape-of-you-by-ed-sheeran",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Shape of You\" is known as a song by which artist?",
+      "choices": [
+        "Shawn Mendes",
+        "Charlie Puth",
+        "Justin Bieber",
+        "Ed Sheeran"
+      ],
+      "answer": "Ed Sheeran",
+      "aliases": [
+        "ed sheeran"
+      ],
+      "explanation": "The song \"Shape of You\" is known as a song by Ed Sheeran."
+    },
+    {
+      "id": "TMUS-0175",
+      "no": 175,
+      "concept": "music:hip-hop-origin-bronx",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "genre",
+        "hip-hop"
+      ],
+      "prompt": "In which area did hip hop emerge in the 1970s?",
+      "choices": [
+        "Bronx, New York",
+        "Brooklyn, New York",
+        "Harlem, New York",
+        "Queens, New York"
+      ],
+      "answer": "Bronx, New York",
+      "aliases": [
+        "bronx, new york"
+      ],
+      "explanation": "Hip hop emerged in the Bronx, New York."
+    },
+    {
+      "id": "TMUS-0176",
+      "no": 176,
+      "concept": "music:sasando-origin-rote-island",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "traditional",
+        "instrument",
+        "indonesian"
+      ],
+      "prompt": "Which island does the sasando come from?",
+      "choices": [
+        "Bali",
+        "Rote",
+        "Madura",
+        "Nias"
+      ],
+      "answer": "Rote",
+      "aliases": [
+        "rote"
+      ],
+      "explanation": "The sasando comes from Rote Island in East Nusa Tenggara."
+    },
+    {
+      "id": "TMUS-0177",
+      "no": 177,
+      "concept": "music:song-bad-guy-by-billie-eilish",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Bad Guy\" is known as a song by which artist?",
+      "choices": [
+        "Olivia Rodrigo",
+        "Lorde",
+        "Halsey",
+        "Billie Eilish"
+      ],
+      "answer": "Billie Eilish",
+      "aliases": [
+        "billie eilish"
+      ],
+      "explanation": "The song \"Bad Guy\" is known as a song by Billie Eilish."
+    },
+    {
+      "id": "TMUS-0178",
+      "no": 178,
+      "concept": "music:reggae-origin-country",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genre",
+        "reggae"
+      ],
+      "prompt": "Which country does reggae come from?",
+      "choices": [
+        "Cuba",
+        "Haiti",
+        "Trinidad and Tobago",
+        "Jamaica"
+      ],
+      "answer": "Jamaica",
+      "aliases": [
+        "jamaika",
+        "jamaica"
+      ],
+      "explanation": "Reggae comes from Jamaica."
+    },
+    {
+      "id": "TMUS-0179",
+      "no": 179,
+      "concept": "music:kolintang-origin-north-sulawesi",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "traditional",
+        "instrument",
+        "indonesian"
+      ],
+      "prompt": "Which region does the kolintang come from?",
+      "choices": [
+        "North Sulawesi",
+        "South Sulawesi",
+        "East Kalimantan",
+        "West Sumatra"
+      ],
+      "answer": "North Sulawesi",
+      "aliases": [
+        "sulawesi utara",
+        "north sulawesi"
+      ],
+      "explanation": "The kolintang comes from North Sulawesi."
+    },
+    {
+      "id": "TMUS-0180",
+      "no": 180,
+      "concept": "music:song-blinding-lights-by-the-weeknd",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Blinding Lights\" is known as a song by which artist?",
+      "choices": [
+        "Drake",
+        "Post Malone",
+        "Bruno Mars",
+        "The Weeknd"
+      ],
+      "answer": "The Weeknd",
+      "aliases": [
+        "the weeknd"
+      ],
+      "explanation": "The song \"Blinding Lights\" is known as a song by The Weeknd."
+    },
+    {
+      "id": "TMUS-0181",
+      "no": 181,
+      "concept": "music:samba-origin-country",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genre",
+        "samba"
+      ],
+      "prompt": "Which country does samba come from?",
+      "choices": [
+        "Argentina",
+        "Brazil",
+        "Mexico",
+        "Colombia"
+      ],
+      "answer": "Brazil",
+      "aliases": [
+        "brasil",
+        "brazil"
+      ],
+      "explanation": "Samba comes from Brazil."
+    },
+    {
+      "id": "TMUS-0182",
+      "no": 182,
+      "concept": "music:talempong-minangkabau-instrument",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "traditional",
+        "instrument",
+        "indonesian"
+      ],
+      "prompt": "Talempong is a traditional percussion instrument of which people?",
+      "choices": [
+        "Batak",
+        "Minangkabau",
+        "Dayak",
+        "Sasak"
+      ],
+      "answer": "Minangkabau",
+      "aliases": [
+        "minangkabau"
+      ],
+      "explanation": "Talempong is a traditional Minangkabau instrument."
+    },
+    {
+      "id": "TMUS-0183",
+      "no": 183,
+      "concept": "music:song-happy-by-pharrell-williams",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Happy\" is known as a song by which artist?",
+      "choices": [
+        "Pharrell Williams",
+        "Robin Thicke",
+        "Justin Timberlake",
+        "Bruno Mars"
+      ],
+      "answer": "Pharrell Williams",
+      "aliases": [
+        "pharrell williams"
+      ],
+      "explanation": "The song \"Happy\" is known as a song by Pharrell Williams."
+    },
+    {
+      "id": "TMUS-0184",
+      "no": 184,
+      "concept": "music:blues-twelve-bar-form",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "genre",
+        "blues"
+      ],
+      "prompt": "The most common blues form consists of how many bars in one cycle?",
+      "choices": [
+        "8 bars",
+        "12 bars",
+        "16 bars",
+        "32 bars"
+      ],
+      "answer": "12 bars",
+      "aliases": [
+        "12 birama",
+        "12 bars"
+      ],
+      "explanation": "The most common blues form is the twelve-bar blues."
+    },
+    {
+      "id": "TMUS-0185",
+      "no": 185,
+      "concept": "music:saluang-bamboo-flute",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "traditional",
+        "instrument",
+        "indonesian"
+      ],
+      "prompt": "The saluang is a traditional Minangkabau wind instrument made of what?",
+      "choices": [
+        "Teak wood",
+        "Buffalo horn",
+        "Bamboo",
+        "Metal"
+      ],
+      "answer": "Bamboo",
+      "aliases": [
+        "bambu",
+        "bamboo"
+      ],
+      "explanation": "The saluang is made of bamboo."
+    },
+    {
+      "id": "TMUS-0186",
+      "no": 186,
+      "concept": "music:song-all-of-me-by-john-legend",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "pop-soul"
+      ],
+      "prompt": "The song \"All of Me\" is known as a song by which artist?",
+      "choices": [
+        "Alicia Keys",
+        "John Legend",
+        "Sam Smith",
+        "Ed Sheeran"
+      ],
+      "answer": "John Legend",
+      "aliases": [
+        "john legend"
+      ],
+      "explanation": "The song \"All of Me\" is known as a song by John Legend."
+    },
+    {
+      "id": "TMUS-0187",
+      "no": 187,
+      "concept": "music:flamenco-origin-region",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "genre",
+        "flamenco"
+      ],
+      "prompt": "Which Spanish region does flamenco come from?",
+      "choices": [
+        "Catalonia",
+        "Galicia",
+        "Basque Country",
+        "Andalusia"
+      ],
+      "answer": "Andalusia",
+      "aliases": [
+        "andalusia"
+      ],
+      "explanation": "Flamenco comes from Andalusia."
+    },
+    {
+      "id": "TMUS-0188",
+      "no": 188,
+      "concept": "music:concert-pitch-a-440-hertz",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "theory"
+      ],
+      "prompt": "Standard concert pitch sets the A above middle C at what frequency?",
+      "choices": [
+        "220 hertz",
+        "256 hertz",
+        "330 hertz",
+        "440 hertz"
+      ],
+      "answer": "440 hertz",
+      "aliases": [
+        "440 hertz"
+      ],
+      "explanation": "The A above middle C is tuned to 440 hertz in standard concert pitch."
+    },
+    {
+      "id": "TMUS-0189",
+      "no": 189,
+      "concept": "music:song-old-town-road-by-lil-nas-x",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "hip-hop"
+      ],
+      "prompt": "The song \"Old Town Road\" is known as a song by which artist?",
+      "choices": [
+        "Post Malone",
+        "Travis Scott",
+        "Drake",
+        "Lil Nas X"
+      ],
+      "answer": "Lil Nas X",
+      "aliases": [
+        "lil nas x"
+      ],
+      "explanation": "The song \"Old Town Road\" is known as a song by Lil Nas X."
+    },
+    {
+      "id": "TMUS-0190",
+      "no": 190,
+      "concept": "music:house-music-origin-city",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "genre",
+        "electronic"
+      ],
+      "prompt": "In which city did house music develop?",
+      "choices": [
+        "Detroit",
+        "New York",
+        "Chicago",
+        "London"
+      ],
+      "answer": "Chicago",
+      "aliases": [
+        "chicago"
+      ],
+      "explanation": "House music developed in Chicago."
+    },
+    {
+      "id": "TMUS-0191",
+      "no": 191,
+      "concept": "music:bonang-row-of-small-gongs",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "traditional",
+        "gamelan",
+        "indonesian"
+      ],
+      "prompt": "In a gamelan, what does the bonang consist of?",
+      "choices": [
+        "A row of small gongs",
+        "Wooden bars",
+        "Plucked strings",
+        "Bamboo tubes"
+      ],
+      "answer": "A row of small gongs",
+      "aliases": [
+        "deretan gong kecil",
+        "a row of small gongs"
+      ],
+      "explanation": "The bonang consists of a row of small gongs."
+    },
+    {
+      "id": "TMUS-0192",
+      "no": 192,
+      "concept": "music:song-gangnam-style-by-psy",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "song",
+        "k-pop"
+      ],
+      "prompt": "The song \"Gangnam Style\" is known as a song by which artist?",
+      "choices": [
+        "G-Dragon",
+        "Rain",
+        "Psy",
+        "Super Junior"
+      ],
+      "answer": "Psy",
+      "aliases": [
+        "psy"
+      ],
+      "explanation": "The song \"Gangnam Style\" is known as a song by Psy."
+    },
+    {
+      "id": "TMUS-0193",
+      "no": 193,
+      "concept": "music:techno-origin-city",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "genre",
+        "electronic"
+      ],
+      "prompt": "In which city did techno music develop?",
+      "choices": [
+        "Chicago",
+        "Detroit",
+        "Berlin",
+        "London"
+      ],
+      "answer": "Detroit",
+      "aliases": [
+        "detroit"
+      ],
+      "explanation": "Techno music developed in Detroit."
+    },
+    {
+      "id": "TMUS-0194",
+      "no": 194,
+      "concept": "music:keroncong-portuguese-influence",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "genre",
+        "keroncong",
+        "indonesian"
+      ],
+      "prompt": "Indonesian keroncong music developed with musical influence from which country?",
+      "choices": [
+        "The Netherlands",
+        "Spain",
+        "England",
+        "Portugal"
+      ],
+      "answer": "Portugal",
+      "aliases": [
+        "portugal",
+        "portugis"
+      ],
+      "explanation": "Keroncong developed with Portuguese musical influence."
+    },
+    {
+      "id": "TMUS-0195",
+      "no": 195,
+      "concept": "music:song-macarena-by-los-del-rio",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "pop"
+      ],
+      "prompt": "The song \"Macarena\" is known as a song by which artist?",
+      "choices": [
+        "Los del Río",
+        "Ricky Martin",
+        "Enrique Iglesias",
+        "Shakira"
+      ],
+      "answer": "Los del Río",
+      "aliases": [
+        "los del río"
+      ],
+      "explanation": "The song \"Macarena\" is known as a song by Los del Río."
+    },
+    {
+      "id": "TMUS-0196",
+      "no": 196,
+      "concept": "music:theremin-played-without-touch",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "instrument",
+        "electronic"
+      ],
+      "prompt": "Which electronic instrument is played without touching it?",
+      "choices": [
+        "Synthesizer",
+        "Sampler",
+        "Theremin",
+        "Drum machine"
+      ],
+      "answer": "Theremin",
+      "aliases": [
+        "theremin"
+      ],
+      "explanation": "The theremin is played without touching it."
+    },
+    {
+      "id": "TMUS-0197",
+      "no": 197,
+      "concept": "music:campursari-gamelan-modern-fusion",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "genre",
+        "campursari",
+        "indonesian"
+      ],
+      "prompt": "Campursari is a fusion of which kinds of music?",
+      "choices": [
+        "Javanese gamelan and modern instruments",
+        "Dangdut and hip hop",
+        "Keroncong and jazz",
+        "Balinese gamelan and country music"
+      ],
+      "answer": "Javanese gamelan and modern instruments",
+      "aliases": [
+        "gamelan jawa dan alat musik modern",
+        "javanese gamelan and modern instruments"
+      ],
+      "explanation": "Campursari fuses Javanese gamelan with modern instruments."
+    },
+    {
+      "id": "TMUS-0198",
+      "no": 198,
+      "concept": "music:song-la-bamba-by-ritchie-valens",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "song",
+        "rock-and-roll"
+      ],
+      "prompt": "The song \"La Bamba\" is known as a song by which artist?",
+      "choices": [
+        "Buddy Holly",
+        "Ritchie Valens",
+        "The Big Bopper",
+        "Dion"
+      ],
+      "answer": "Ritchie Valens",
+      "aliases": [
+        "ritchie valens"
+      ],
+      "explanation": "The song \"La Bamba\" is known as a song by Ritchie Valens."
+    },
+    {
+      "id": "TMUS-0199",
+      "no": 199,
+      "concept": "music:vinyl-lp-rotation-speed",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "recording",
+        "vinyl"
+      ],
+      "prompt": "At what speed does a standard LP vinyl record rotate?",
+      "choices": [
+        "33⅓ rpm",
+        "45 rpm",
+        "78 rpm",
+        "16 rpm"
+      ],
+      "answer": "33⅓ rpm",
+      "aliases": [
+        "33⅓ rpm"
+      ],
+      "explanation": "A standard LP rotates at 33⅓ rpm."
+    },
+    {
+      "id": "TMUS-0200",
+      "no": 200,
+      "concept": "music:ampar-ampar-pisang-origin",
+      "category": "trivia-music",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "regional-song",
+        "indonesian"
+      ],
+      "prompt": "Where does the regional song Ampar-Ampar Pisang come from?",
+      "choices": [
+        "West Kalimantan",
+        "East Kalimantan",
+        "South Kalimantan",
+        "Central Kalimantan"
+      ],
+      "answer": "South Kalimantan",
+      "aliases": [
+        "kalimantan selatan",
+        "south kalimantan"
+      ],
+      "explanation": "Ampar-Ampar Pisang comes from South Kalimantan."
+    }
+  ]
+}

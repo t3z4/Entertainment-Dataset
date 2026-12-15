@@ -1,0 +1,7086 @@
+{
+  "locale": "id",
+  "category": "trivia-indonesia",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TIND-0001",
+      "no": 1,
+      "concept": "indonesia:animal-indonesia-s-national-animal-komodo-dragon",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animals",
+        "national-symbol"
+      ],
+      "prompt": "Hewan apa yang menjadi hewan nasional Indonesia?",
+      "choices": [
+        "Harimau Sumatra",
+        "Komodo",
+        "Badak Jawa",
+        "Orangutan"
+      ],
+      "answer": "Komodo",
+      "aliases": [
+        "komodo"
+      ],
+      "explanation": "Komodo adalah hewan nasional Indonesia."
+    },
+    {
+      "id": "TIND-0002",
+      "no": 2,
+      "concept": "indonesia:island-shared-indonesia-malaysia-brunei-kalimantan-borneo",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "island"
+      ],
+      "prompt": "Pulau apa yang dibagi Indonesia, Malaysia, dan Brunei?",
+      "choices": [
+        "Sumatra",
+        "Kalimantan",
+        "Sulawesi",
+        "Jawa"
+      ],
+      "answer": "Kalimantan",
+      "aliases": [
+        "kalimantan"
+      ],
+      "explanation": "Kalimantan adalah bagian Indonesia dari pulau Borneo yang juga ditempati Malaysia dan Brunei."
+    },
+    {
+      "id": "TIND-0003",
+      "no": 3,
+      "concept": "indonesia:highest-peak-indonesia-puncak-jaya",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "mountain"
+      ],
+      "prompt": "Apa puncak tertinggi di Indonesia?",
+      "choices": [
+        "Gunung Semeru",
+        "Gunung Rinjani",
+        "Puncak Jaya",
+        "Gunung Kerinci"
+      ],
+      "answer": "Puncak Jaya",
+      "aliases": [
+        "puncak jaya"
+      ],
+      "explanation": "Puncak Jaya di Papua menjulang sekitar 4.884 meter di atas permukaan laut."
+    },
+    {
+      "id": "TIND-0004",
+      "no": 4,
+      "concept": "indonesia:longest-river-indonesia-kapuas-river",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "river"
+      ],
+      "prompt": "Sungai apa yang terpanjang di Indonesia?",
+      "choices": [
+        "Sungai Mahakam",
+        "Sungai Musi",
+        "Sungai Barito",
+        "Sungai Kapuas"
+      ],
+      "answer": "Sungai Kapuas",
+      "aliases": [
+        "sungai kapuas"
+      ],
+      "explanation": "Kapuas mengalir sekitar 1.143 km melintasi Kalimantan Barat."
+    },
+    {
+      "id": "TIND-0005",
+      "no": 5,
+      "concept": "indonesia:lake-toba-located-province-north-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "lake"
+      ],
+      "prompt": "Danau Toba terletak di provinsi apa?",
+      "choices": [
+        "Sumatra Utara",
+        "Aceh",
+        "Sumatra Barat",
+        "Riau"
+      ],
+      "answer": "Sumatra Utara",
+      "aliases": [
+        "sumatra utara"
+      ],
+      "explanation": "Danau vulkanik Toba berada di dataran tinggi Sumatra Utara."
+    },
+    {
+      "id": "TIND-0006",
+      "no": 6,
+      "concept": "indonesia:capital-bali-province-denpasar",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "capital"
+      ],
+      "prompt": "Apa ibu kota Provinsi Bali?",
+      "choices": [
+        "Singaraja",
+        "Denpasar",
+        "Ubud",
+        "Tabanan"
+      ],
+      "answer": "Denpasar",
+      "aliases": [
+        "denpasar"
+      ],
+      "explanation": "Denpasar adalah ibu kota dan kota terbesar di Bali."
+    },
+    {
+      "id": "TIND-0007",
+      "no": 7,
+      "concept": "indonesia:strait-separates-java-sumatra-sunda-strait",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "strait"
+      ],
+      "prompt": "Selat apa yang memisahkan Jawa dan Sumatra?",
+      "choices": [
+        "Selat Bali",
+        "Selat Madura",
+        "Selat Sunda",
+        "Selat Makassar"
+      ],
+      "answer": "Selat Sunda",
+      "aliases": [
+        "selat sunda"
+      ],
+      "explanation": "Selat Sunda menghubungkan Laut Jawa dengan Samudra Hindia."
+    },
+    {
+      "id": "TIND-0008",
+      "no": 8,
+      "concept": "indonesia:west-kalimantan-city-crossed-equator-pontianak",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "geography",
+        "equator"
+      ],
+      "prompt": "Kota di Kalimantan Barat apa yang dilalui garis khatulistiwa?",
+      "choices": [
+        "Singkawang",
+        "Sambas",
+        "Ketapang",
+        "Pontianak"
+      ],
+      "answer": "Pontianak",
+      "aliases": [
+        "pontianak"
+      ],
+      "explanation": "Tugu Khatulistiwa menandai garis ekuator di dekat Pontianak."
+    },
+    {
+      "id": "TIND-0009",
+      "no": 9,
+      "concept": "indonesia:capital-south-sulawesi-makassar",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "capital"
+      ],
+      "prompt": "Apa ibu kota Sulawesi Selatan?",
+      "choices": [
+        "Makassar",
+        "Manado",
+        "Palu",
+        "Kendari"
+      ],
+      "answer": "Makassar",
+      "aliases": [
+        "makassar"
+      ],
+      "explanation": "Makassar adalah ibu kota Sulawesi Selatan dan pelabuhan utama Indonesia timur."
+    },
+    {
+      "id": "TIND-0010",
+      "no": 10,
+      "concept": "indonesia:mount-rinjani-located-island-lombok",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "mountain"
+      ],
+      "prompt": "Gunung Rinjani terletak di pulau apa?",
+      "choices": [
+        "Bali",
+        "Lombok",
+        "Sumbawa",
+        "Flores"
+      ],
+      "answer": "Lombok",
+      "aliases": [
+        "lombok"
+      ],
+      "explanation": "Rinjani adalah gunung berapi tertinggi kedua di Indonesia, di Lombok."
+    },
+    {
+      "id": "TIND-0011",
+      "no": 11,
+      "concept": "indonesia:capital-west-java-bandung",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "capital"
+      ],
+      "prompt": "Apa ibu kota Jawa Barat?",
+      "choices": [
+        "Bogor",
+        "Bekasi",
+        "Bandung",
+        "Cirebon"
+      ],
+      "answer": "Bandung",
+      "aliases": [
+        "bandung"
+      ],
+      "explanation": "Bandung adalah ibu kota Jawa Barat, dikelilingi pegunungan."
+    },
+    {
+      "id": "TIND-0012",
+      "no": 12,
+      "concept": "indonesia:strait-separates-java-bali-bali-strait",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "strait"
+      ],
+      "prompt": "Selat apa yang memisahkan Jawa dan Bali?",
+      "choices": [
+        "Selat Sunda",
+        "Selat Lombok",
+        "Selat Karimata",
+        "Selat Bali"
+      ],
+      "answer": "Selat Bali",
+      "aliases": [
+        "selat bali"
+      ],
+      "explanation": "Feri menyeberangi Selat Bali antara Ketapang dan Gilimanuk."
+    },
+    {
+      "id": "TIND-0013",
+      "no": 13,
+      "concept": "indonesia:highest-mountain-java-mount-semeru",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "geography",
+        "mountain"
+      ],
+      "prompt": "Gunung apa yang tertinggi di Pulau Jawa?",
+      "choices": [
+        "Gunung Semeru",
+        "Gunung Slamet",
+        "Gunung Merapi",
+        "Gunung Lawu"
+      ],
+      "answer": "Gunung Semeru",
+      "aliases": [
+        "gunung semeru"
+      ],
+      "explanation": "Semeru di Jawa Timur mencapai 3.676 meter dan merupakan gunung berapi aktif."
+    },
+    {
+      "id": "TIND-0014",
+      "no": 14,
+      "concept": "indonesia:capital-aceh-banda-aceh",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "capital"
+      ],
+      "prompt": "Apa ibu kota Aceh?",
+      "choices": [
+        "Lhokseumawe",
+        "Banda Aceh",
+        "Langsa",
+        "Sabang"
+      ],
+      "answer": "Banda Aceh",
+      "aliases": [
+        "banda aceh"
+      ],
+      "explanation": "Banda Aceh berada di ujung utara Sumatra."
+    },
+    {
+      "id": "TIND-0015",
+      "no": 15,
+      "concept": "indonesia:bunaken-marine-park-province-north-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "geography",
+        "marine"
+      ],
+      "prompt": "Taman laut Bunaken terletak di provinsi apa?",
+      "choices": [
+        "Gorontalo",
+        "Sulawesi Tengah",
+        "Sulawesi Utara",
+        "Maluku Utara"
+      ],
+      "answer": "Sulawesi Utara",
+      "aliases": [
+        "sulawesi utara"
+      ],
+      "explanation": "Bunaken di lepas Manado terkenal dengan dinding karang dan keanekaragaman hayati laut."
+    },
+    {
+      "id": "TIND-0016",
+      "no": 16,
+      "concept": "indonesia:strait-separates-java-madura-madura-strait",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "geography",
+        "strait"
+      ],
+      "prompt": "Selat apa yang memisahkan Jawa dan Madura?",
+      "choices": [
+        "Selat Bali",
+        "Selat Sunda",
+        "Selat Rupat",
+        "Selat Madura"
+      ],
+      "answer": "Selat Madura",
+      "aliases": [
+        "selat madura"
+      ],
+      "explanation": "Jembatan Suramadu melintasi Selat Madura menghubungkan Surabaya dan Bangkalan."
+    },
+    {
+      "id": "TIND-0017",
+      "no": 17,
+      "concept": "indonesia:batik-made-using-technique-wax-resist-dyeing",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "textile"
+      ],
+      "prompt": "Batik dibuat dengan teknik apa?",
+      "choices": [
+        "Perintang lilin",
+        "Tenun ikat",
+        "Sulaman benang emas",
+        "Cap kayu saja"
+      ],
+      "answer": "Perintang lilin",
+      "aliases": [
+        "perintang lilin"
+      ],
+      "explanation": "Batik memakai malam atau lilin untuk menahan pewarna pada kain."
+    },
+    {
+      "id": "TIND-0018",
+      "no": 18,
+      "concept": "indonesia:wayang-kulit-performed-leather-puppets-and-shadows",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "puppetry"
+      ],
+      "prompt": "Wayang kulit dimainkan dengan apa?",
+      "choices": [
+        "Boneka kayu tiga dimensi",
+        "Boneka kulit dan bayangan",
+        "Topeng penari",
+        "Boneka tangan kain"
+      ],
+      "answer": "Boneka kulit dan bayangan",
+      "aliases": [
+        "boneka kulit dan bayangan"
+      ],
+      "explanation": "Dalang menggerakkan boneka kulit di balik layar yang diterangi lampu."
+    },
+    {
+      "id": "TIND-0019",
+      "no": 19,
+      "concept": "indonesia:gamelan-mainly-consists-instruments-gongs-and-metallophones",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Gamelan terutama terdiri atas instrumen apa?",
+      "choices": [
+        "Gitar dan biola",
+        "Seruling bambu saja",
+        "Gong dan metalofon",
+        "Drum kulit saja"
+      ],
+      "answer": "Gong dan metalofon",
+      "aliases": [
+        "gong dan metalofon"
+      ],
+      "explanation": "Ansambel gamelan Jawa dan Bali didominasi gong serta bilah logam."
+    },
+    {
+      "id": "TIND-0020",
+      "no": 20,
+      "concept": "indonesia:angklung-west-java-made-bamboo",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Angklung dari Jawa Barat terbuat dari apa?",
+      "choices": [
+        "Kayu jati",
+        "Tempurung kelapa",
+        "Perunggu",
+        "Bambu"
+      ],
+      "answer": "Bambu",
+      "aliases": [
+        "bambu"
+      ],
+      "explanation": "Tabung bambu angklung berbunyi saat digoyangkan."
+    },
+    {
+      "id": "TIND-0021",
+      "no": 21,
+      "concept": "indonesia:kecak-dance-comes-region-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Kecak berasal dari daerah apa?",
+      "choices": [
+        "Bali",
+        "Jawa Tengah",
+        "Aceh",
+        "Sumatra Barat"
+      ],
+      "answer": "Bali",
+      "aliases": [
+        "bali"
+      ],
+      "explanation": "Kecak diiringi paduan suara pria yang meneriakkan cak secara berirama."
+    },
+    {
+      "id": "TIND-0022",
+      "no": 22,
+      "concept": "indonesia:rambu-solo-funeral-ceremony-tradition-people-toraja",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "culture",
+        "ritual"
+      ],
+      "prompt": "Upacara pemakaman Rambu Solo adalah tradisi suku apa?",
+      "choices": [
+        "Batak",
+        "Toraja",
+        "Dayak",
+        "Minangkabau"
+      ],
+      "answer": "Toraja",
+      "aliases": [
+        "toraja"
+      ],
+      "explanation": "Rambu Solo adalah upacara pemakaman besar masyarakat Toraja di Sulawesi Selatan."
+    },
+    {
+      "id": "TIND-0023",
+      "no": 23,
+      "concept": "indonesia:rumah-gadang-traditional-house-people-minangkabau",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "architecture"
+      ],
+      "prompt": "Rumah Gadang adalah rumah adat masyarakat apa?",
+      "choices": [
+        "Aceh",
+        "Betawi",
+        "Minangkabau",
+        "Bugis"
+      ],
+      "answer": "Minangkabau",
+      "aliases": [
+        "minangkabau"
+      ],
+      "explanation": "Atap gonjong Rumah Gadang menyerupai tanduk kerbau."
+    },
+    {
+      "id": "TIND-0024",
+      "no": 24,
+      "concept": "indonesia:tongkonan-house-boat-like-roof-comes-tana-toraja",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "culture",
+        "architecture"
+      ],
+      "prompt": "Rumah adat Tongkonan dengan atap menyerupai perahu berasal dari mana?",
+      "choices": [
+        "Bali",
+        "Lombok",
+        "Nias",
+        "Tana Toraja"
+      ],
+      "answer": "Tana Toraja",
+      "aliases": [
+        "tana toraja"
+      ],
+      "explanation": "Tongkonan adalah rumah leluhur Toraja dengan atap melengkung besar."
+    },
+    {
+      "id": "TIND-0025",
+      "no": 25,
+      "concept": "indonesia:saman-dance-comes-gayo-people-region-aceh",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Saman berasal dari masyarakat Gayo di daerah apa?",
+      "choices": [
+        "Aceh",
+        "Riau",
+        "Jambi",
+        "Bengkulu"
+      ],
+      "answer": "Aceh",
+      "aliases": [
+        "aceh"
+      ],
+      "explanation": "Tari Saman menampilkan gerakan tangan dan badan yang cepat dan serempak."
+    },
+    {
+      "id": "TIND-0026",
+      "no": 26,
+      "concept": "indonesia:ondel-ondel-giant-puppets-people-betawi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "festival"
+      ],
+      "prompt": "Ondel-ondel adalah boneka raksasa khas masyarakat apa?",
+      "choices": [
+        "Sunda",
+        "Betawi",
+        "Madura",
+        "Banjar"
+      ],
+      "answer": "Betawi",
+      "aliases": [
+        "betawi"
+      ],
+      "explanation": "Ondel-ondel Betawi diarak dalam perayaan di Jakarta."
+    },
+    {
+      "id": "TIND-0027",
+      "no": 27,
+      "concept": "indonesia:reog-lion-mask-peacock-feathers-comes-ponorogo",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Reog dengan topeng singa dan bulu merak berasal dari kota apa?",
+      "choices": [
+        "Blitar",
+        "Kediri",
+        "Ponorogo",
+        "Madiun"
+      ],
+      "answer": "Ponorogo",
+      "aliases": [
+        "ponorogo"
+      ],
+      "explanation": "Reog Ponorogo dari Jawa Timur menampilkan topeng dadak merak yang besar."
+    },
+    {
+      "id": "TIND-0028",
+      "no": 28,
+      "concept": "indonesia:sasando-stringed-instrument-comes-island-rote",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Alat musik petik sasando berasal dari pulau apa?",
+      "choices": [
+        "Alor",
+        "Sumba",
+        "Timor",
+        "Rote"
+      ],
+      "answer": "Rote",
+      "aliases": [
+        "rote"
+      ],
+      "explanation": "Sasando dari Pulau Rote, Nusa Tenggara Timur, berdawai di atas tabung bambu."
+    },
+    {
+      "id": "TIND-0029",
+      "no": 29,
+      "concept": "indonesia:tifa-maluku-papua-kind-instrument-a-drum",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Tifa adalah alat musik apa dari Maluku dan Papua?",
+      "choices": [
+        "Genderang atau drum",
+        "Seruling",
+        "Kecapi",
+        "Gong kecil"
+      ],
+      "answer": "Genderang atau drum",
+      "aliases": [
+        "genderang atau drum"
+      ],
+      "explanation": "Tifa dipukul dengan tangan untuk mengiringi tari dan nyanyian."
+    },
+    {
+      "id": "TIND-0030",
+      "no": 30,
+      "concept": "indonesia:keris-known-blade-shape-wavy",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "weapon"
+      ],
+      "prompt": "Keris dikenal dengan bilahnya yang bagaimana?",
+      "choices": [
+        "Lurus panjang",
+        "Berkelok-kelok",
+        "Bergerigi",
+        "Berujung kait"
+      ],
+      "answer": "Berkelok-kelok",
+      "aliases": [
+        "berkelok-kelok"
+      ],
+      "explanation": "Bilah keris yang berkelok adalah ciri khas senjata tradisional Nusantara."
+    },
+    {
+      "id": "TIND-0031",
+      "no": 31,
+      "concept": "indonesia:songket-woven-thread-gold-or-silver",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "textile"
+      ],
+      "prompt": "Songket ditenun dengan benang apa?",
+      "choices": [
+        "Wol",
+        "Rami saja",
+        "Emas atau perak",
+        "Karet"
+      ],
+      "answer": "Emas atau perak",
+      "aliases": [
+        "emas atau perak"
+      ],
+      "explanation": "Songket berkilau karena benang logam yang ditenun ke dalam kain."
+    },
+    {
+      "id": "TIND-0032",
+      "no": 32,
+      "concept": "indonesia:tari-piring-danced-plates-hand-comes-minangkabau",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Piring, tari dengan piring di tangan, berasal dari masyarakat apa?",
+      "choices": [
+        "Palembang",
+        "Lampung",
+        "Jambi",
+        "Minangkabau"
+      ],
+      "answer": "Minangkabau",
+      "aliases": [
+        "minangkabau"
+      ],
+      "explanation": "Penari Minangkabau menggerakkan piring mengikuti irama musik."
+    },
+    {
+      "id": "TIND-0033",
+      "no": 33,
+      "concept": "indonesia:date-indonesian-independence-proclaimed-17-august-1945",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "independence"
+      ],
+      "prompt": "Kemerdekaan Indonesia diproklamasikan pada tanggal apa?",
+      "choices": [
+        "17 Agustus 1945",
+        "1 Juni 1945",
+        "28 Oktober 1928",
+        "10 November 1945"
+      ],
+      "answer": "17 Agustus 1945",
+      "aliases": [
+        "17 agustus 1945"
+      ],
+      "explanation": "Proklamasi dibacakan di Jakarta pada 17 Agustus 1945."
+    },
+    {
+      "id": "TIND-0034",
+      "no": 34,
+      "concept": "indonesia:capital-majapahit-kingdom-trowulan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Apa ibu kota Kerajaan Majapahit?",
+      "choices": [
+        "Kediri",
+        "Trowulan",
+        "Singasari",
+        "Demak"
+      ],
+      "answer": "Trowulan",
+      "aliases": [
+        "trowulan"
+      ],
+      "explanation": "Sisa-sisa Trowulan di Jawa Timur adalah pusat Majapahit."
+    },
+    {
+      "id": "TIND-0035",
+      "no": 35,
+      "concept": "indonesia:srivijaya-kingdom-centred-near-modern-city-palembang",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Kerajaan Sriwijaya berpusat di sekitar kota apa sekarang?",
+      "choices": [
+        "Jambi",
+        "Bengkulu",
+        "Palembang",
+        "Padang"
+      ],
+      "answer": "Palembang",
+      "aliases": [
+        "palembang"
+      ],
+      "explanation": "Sriwijaya adalah kerajaan maritim besar yang berpusat di Sumatra bagian selatan."
+    },
+    {
+      "id": "TIND-0036",
+      "no": 36,
+      "concept": "indonesia:borobudur-built-under-dynasty-shailendra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "history",
+        "temple"
+      ],
+      "prompt": "Borobudur dibangun pada masa dinasti apa?",
+      "choices": [
+        "Sanjaya",
+        "Isyana",
+        "Kediri",
+        "Syailendra"
+      ],
+      "answer": "Syailendra",
+      "aliases": [
+        "syailendra"
+      ],
+      "explanation": "Borobudur dibangun sekitar abad ke-8 sampai ke-9 pada masa Syailendra."
+    },
+    {
+      "id": "TIND-0037",
+      "no": 37,
+      "concept": "indonesia:voc-trading-company-country-the-netherlands",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "colonial"
+      ],
+      "prompt": "VOC adalah singkatan perusahaan dagang dari negara apa?",
+      "choices": [
+        "Belanda",
+        "Portugis",
+        "Inggris",
+        "Spanyol"
+      ],
+      "answer": "Belanda",
+      "aliases": [
+        "belanda"
+      ],
+      "explanation": "VOC adalah Perusahaan Hindia Timur Belanda yang berkuasa berabad-abad."
+    },
+    {
+      "id": "TIND-0038",
+      "no": 38,
+      "concept": "indonesia:prince-diponegoro-led-resistance-known-the-java-war",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "war"
+      ],
+      "prompt": "Pangeran Diponegoro memimpin perlawanan yang dikenal sebagai apa?",
+      "choices": [
+        "Perang Padri",
+        "Perang Jawa",
+        "Perang Aceh",
+        "Perang Banjar"
+      ],
+      "answer": "Perang Jawa",
+      "aliases": [
+        "perang jawa"
+      ],
+      "explanation": "Perang Jawa berlangsung 1825 sampai 1830 melawan pemerintah kolonial Belanda."
+    },
+    {
+      "id": "TIND-0039",
+      "no": 39,
+      "concept": "indonesia:r-kartini-known-championing-women-s-education",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "figure"
+      ],
+      "prompt": "R.A. Kartini dikenal memperjuangkan apa?",
+      "choices": [
+        "Kemerdekaan bersenjata",
+        "Perdagangan rempah",
+        "Pendidikan perempuan",
+        "Pembangunan candi"
+      ],
+      "answer": "Pendidikan perempuan",
+      "aliases": [
+        "pendidikan perempuan"
+      ],
+      "explanation": "Surat-surat Kartini menyuarakan pendidikan dan emansipasi perempuan."
+    },
+    {
+      "id": "TIND-0040",
+      "no": 40,
+      "concept": "indonesia:year-youth-pledge-declared-1928",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "youth"
+      ],
+      "prompt": "Sumpah Pemuda diikrarkan pada tahun berapa?",
+      "choices": [
+        "1908",
+        "1945",
+        "1955",
+        "1928"
+      ],
+      "answer": "1928",
+      "aliases": [
+        "1928"
+      ],
+      "explanation": "Sumpah Pemuda 28 Oktober 1928 menegaskan satu tanah air, bangsa, dan bahasa."
+    },
+    {
+      "id": "TIND-0041",
+      "no": 41,
+      "concept": "indonesia:majapahit-prime-minister-swore-palapa-oath-gajah-mada",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Siapa mahapatih Majapahit yang mengucapkan Sumpah Palapa?",
+      "choices": [
+        "Gajah Mada",
+        "Hayam Wuruk",
+        "Ken Arok",
+        "Raden Wijaya"
+      ],
+      "answer": "Gajah Mada",
+      "aliases": [
+        "gajah mada"
+      ],
+      "explanation": "Gajah Mada bersumpah tidak menikmati palapa sebelum Nusantara bersatu di bawah Majapahit."
+    },
+    {
+      "id": "TIND-0042",
+      "no": 42,
+      "concept": "indonesia:kutai-indonesia-s-oldest-hindu-kingdom-east-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Kerajaan Hindu tertua di Indonesia, Kutai, terletak di mana?",
+      "choices": [
+        "Jawa Barat",
+        "Kalimantan Timur",
+        "Bali",
+        "Sumatra Selatan"
+      ],
+      "answer": "Kalimantan Timur",
+      "aliases": [
+        "kalimantan timur"
+      ],
+      "explanation": "Prasasti yupa Kutai dari abad ke-4 ditemukan di Kalimantan Timur."
+    },
+    {
+      "id": "TIND-0043",
+      "no": 43,
+      "concept": "indonesia:early-islamic-sultanate-samudera-pasai-region-aceh",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Kesultanan Islam awal Samudera Pasai terletak di daerah apa?",
+      "choices": [
+        "Demak",
+        "Ternate",
+        "Aceh",
+        "Banten"
+      ],
+      "answer": "Aceh",
+      "aliases": [
+        "aceh"
+      ],
+      "explanation": "Samudera Pasai di pesisir utara Sumatra adalah kesultanan Islam awal Nusantara."
+    },
+    {
+      "id": "TIND-0044",
+      "no": 44,
+      "concept": "indonesia:first-islamic-kingdom-java-demak",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Kerajaan Islam pertama di Jawa adalah apa?",
+      "choices": [
+        "Mataram Islam",
+        "Banten",
+        "Cirebon",
+        "Demak"
+      ],
+      "answer": "Demak",
+      "aliases": [
+        "demak"
+      ],
+      "explanation": "Demak menjadi pusat penyebaran Islam di Jawa pada abad ke-15 dan ke-16."
+    },
+    {
+      "id": "TIND-0045",
+      "no": 45,
+      "concept": "indonesia:banda-islands-famous-producing-spice-nutmeg",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "spice"
+      ],
+      "prompt": "Kepulauan Banda terkenal sebagai penghasil rempah apa?",
+      "choices": [
+        "Pala",
+        "Cengkeh",
+        "Lada",
+        "Kayu manis"
+      ],
+      "answer": "Pala",
+      "aliases": [
+        "pala"
+      ],
+      "explanation": "Pala Banda dulu sangat berharga hingga diperebutkan bangsa Eropa."
+    },
+    {
+      "id": "TIND-0046",
+      "no": 46,
+      "concept": "indonesia:first-asian-african-conference-held-city-bandung",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "conference"
+      ],
+      "prompt": "Konferensi Asia-Afrika pertama diadakan di kota apa pada 1955?",
+      "choices": [
+        "Jakarta",
+        "Bandung",
+        "Yogyakarta",
+        "Surabaya"
+      ],
+      "answer": "Bandung",
+      "aliases": [
+        "bandung"
+      ],
+      "explanation": "Konferensi Bandung 1955 menghimpun negara-negara Asia dan Afrika yang baru merdeka."
+    },
+    {
+      "id": "TIND-0047",
+      "no": 47,
+      "concept": "indonesia:rendang-meat-slow-cooked-coconut-milk-minangkabau",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "main"
+      ],
+      "prompt": "Rendang, daging dimasak lama dalam santan dan rempah, berasal dari masyarakat apa?",
+      "choices": [
+        "Aceh",
+        "Bugis",
+        "Minangkabau",
+        "Banjar"
+      ],
+      "answer": "Minangkabau",
+      "aliases": [
+        "minangkabau"
+      ],
+      "explanation": "Rendang Minangkabau dimasak perlahan hingga bumbu mengering dan meresap."
+    },
+    {
+      "id": "TIND-0048",
+      "no": 48,
+      "concept": "indonesia:nasi-goreng-dish-rice-fried-with-seasonings",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "main"
+      ],
+      "prompt": "Nasi goreng adalah hidangan berupa apa?",
+      "choices": [
+        "Nasi kukus santan",
+        "Bubur nasi",
+        "Nasi bakar daun pisang",
+        "Nasi yang digoreng dengan bumbu"
+      ],
+      "answer": "Nasi yang digoreng dengan bumbu",
+      "aliases": [
+        "nasi yang digoreng dengan bumbu"
+      ],
+      "explanation": "Nasi goreng biasanya dibumbui kecap manis, bawang, dan cabai."
+    },
+    {
+      "id": "TIND-0049",
+      "no": 49,
+      "concept": "indonesia:sate-food-kind-grilled-skewered-meat",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "main"
+      ],
+      "prompt": "Sate adalah makanan berupa apa?",
+      "choices": [
+        "Daging tusuk yang dibakar",
+        "Daging rebus santan",
+        "Ikan asap",
+        "Ayam goreng tepung"
+      ],
+      "answer": "Daging tusuk yang dibakar",
+      "aliases": [
+        "daging tusuk yang dibakar"
+      ],
+      "explanation": "Sate dibakar di atas arang dan sering disajikan dengan saus kacang."
+    },
+    {
+      "id": "TIND-0050",
+      "no": 50,
+      "concept": "indonesia:gado-gado-dressed-sauce-peanut-sauce",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "main"
+      ],
+      "prompt": "Gado-gado disiram saus apa?",
+      "choices": [
+        "Saus tomat",
+        "Saus kacang",
+        "Kuah santan kuning",
+        "Sambal matah"
+      ],
+      "answer": "Saus kacang",
+      "aliases": [
+        "saus kacang"
+      ],
+      "explanation": "Sayuran rebus, tahu, dan telur gado-gado disiram saus kacang."
+    },
+    {
+      "id": "TIND-0051",
+      "no": 51,
+      "concept": "indonesia:pempek-fish-cakes-cuko-sauce-comes-palembang",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "regional"
+      ],
+      "prompt": "Pempek, kue ikan dengan kuah cuko, berasal dari kota apa?",
+      "choices": [
+        "Padang",
+        "Banjarmasin",
+        "Palembang",
+        "Pontianak"
+      ],
+      "answer": "Palembang",
+      "aliases": [
+        "palembang"
+      ],
+      "explanation": "Pempek Palembang dibuat dari ikan dan sagu, disajikan dengan cuko asam pedas."
+    },
+    {
+      "id": "TIND-0052",
+      "no": 52,
+      "concept": "indonesia:rawon-s-black-broth-comes-ingredient-keluak-nuts",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "food",
+        "regional"
+      ],
+      "prompt": "Kuah hitam rawon berasal dari bahan apa?",
+      "choices": [
+        "Kunyit",
+        "Asam jawa",
+        "Kecap manis saja",
+        "Keluak"
+      ],
+      "answer": "Keluak",
+      "aliases": [
+        "keluak"
+      ],
+      "explanation": "Keluak memberi warna gelap dan rasa khas pada rawon Jawa Timur."
+    },
+    {
+      "id": "TIND-0053",
+      "no": 53,
+      "concept": "indonesia:papeda-thick-porridge-papua-maluku-made-sago",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "food",
+        "regional"
+      ],
+      "prompt": "Papeda, bubur kental dari Papua dan Maluku, terbuat dari apa?",
+      "choices": [
+        "Sagu",
+        "Beras",
+        "Jagung",
+        "Singkong"
+      ],
+      "answer": "Sagu",
+      "aliases": [
+        "sagu"
+      ],
+      "explanation": "Papeda sagu biasanya dimakan dengan ikan kuah kuning."
+    },
+    {
+      "id": "TIND-0054",
+      "no": 54,
+      "concept": "indonesia:babi-guling-signature-dish-region-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "regional"
+      ],
+      "prompt": "Babi guling adalah hidangan khas daerah apa?",
+      "choices": [
+        "Manado",
+        "Bali",
+        "Toraja",
+        "Batak"
+      ],
+      "answer": "Bali",
+      "aliases": [
+        "bali"
+      ],
+      "explanation": "Babi guling Bali dipanggang utuh dengan bumbu basa genep."
+    },
+    {
+      "id": "TIND-0055",
+      "no": 55,
+      "concept": "indonesia:ayam-betutu-seasoned-cooked-wrapped-then-roasted-or-steamed-for-a-long-time",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "food",
+        "regional"
+      ],
+      "prompt": "Ayam betutu dibumbui dan dimasak dengan cara apa?",
+      "choices": [
+        "Digoreng tepung renyah",
+        "Direbus tanpa bumbu",
+        "Dibungkus lalu dipanggang atau dikukus lama",
+        "Diasap semalaman saja"
+      ],
+      "answer": "Dibungkus lalu dipanggang atau dikukus lama",
+      "aliases": [
+        "dibungkus lalu dipanggang atau dikukus lama"
+      ],
+      "explanation": "Ayam betutu Bali dibumbui rempah lengkap dan dimasak perlahan hingga empuk."
+    },
+    {
+      "id": "TIND-0056",
+      "no": 56,
+      "concept": "indonesia:coto-makassar-dish-kind-spiced-beef-soup",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "food",
+        "regional"
+      ],
+      "prompt": "Coto Makassar adalah hidangan berupa apa?",
+      "choices": [
+        "Soto ayam bening",
+        "Ikan bakar rica",
+        "Bubur manado",
+        "Sup daging sapi berempah"
+      ],
+      "answer": "Sup daging sapi berempah",
+      "aliases": [
+        "sup daging sapi berempah"
+      ],
+      "explanation": "Coto Makassar dimakan dengan ketupat dan sambal tauco."
+    },
+    {
+      "id": "TIND-0057",
+      "no": 57,
+      "concept": "indonesia:yogyakarta-gudeg-made-mainly-young-jackfruit",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "regional"
+      ],
+      "prompt": "Gudeg Yogyakarta terbuat terutama dari apa?",
+      "choices": [
+        "Nangka muda",
+        "Pepaya muda",
+        "Labu siam",
+        "Singkong"
+      ],
+      "answer": "Nangka muda",
+      "aliases": [
+        "nangka muda"
+      ],
+      "explanation": "Nangka muda gudeg dimasak lama dengan santan dan gula aren."
+    },
+    {
+      "id": "TIND-0058",
+      "no": 58,
+      "concept": "indonesia:tempe-made-soybeans-processed-fermented",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "ingredient"
+      ],
+      "prompt": "Tempe dibuat dari kedelai yang diolah dengan cara apa?",
+      "choices": [
+        "Diasinkan",
+        "Difermentasi",
+        "Dikeringkan di matahari",
+        "Direndam cuka"
+      ],
+      "answer": "Difermentasi",
+      "aliases": [
+        "difermentasi"
+      ],
+      "explanation": "Jamur Rhizopus mengikat kedelai menjadi tempe yang padat."
+    },
+    {
+      "id": "TIND-0059",
+      "no": 59,
+      "concept": "indonesia:inside-klepon-liquid-palm-sugar",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "snack"
+      ],
+      "prompt": "Klepon berisi apa di dalamnya?",
+      "choices": [
+        "Selai cokelat",
+        "Kacang tanah",
+        "Gula aren cair",
+        "Keju"
+      ],
+      "answer": "Gula aren cair",
+      "aliases": [
+        "gula aren cair"
+      ],
+      "explanation": "Bola ketan klepon bertabur kelapa parut berisi gula aren yang lumer."
+    },
+    {
+      "id": "TIND-0060",
+      "no": 60,
+      "concept": "indonesia:es-cendol-s-green-jelly-made-rice-flour-and-pandan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "drink"
+      ],
+      "prompt": "Es cendol berisi jeli hijau yang dibuat dari apa?",
+      "choices": [
+        "Rumput laut",
+        "Agar-agar cokelat",
+        "Sagu mutiara saja",
+        "Tepung beras dan pandan"
+      ],
+      "answer": "Tepung beras dan pandan",
+      "aliases": [
+        "tepung beras dan pandan"
+      ],
+      "explanation": "Cendol disajikan dengan santan, gula aren, dan es serut."
+    },
+    {
+      "id": "TIND-0061",
+      "no": 61,
+      "concept": "indonesia:indonesia-s-official-language-indonesian",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "official"
+      ],
+      "prompt": "Apa bahasa resmi Indonesia?",
+      "choices": [
+        "Bahasa Indonesia",
+        "Bahasa Jawa",
+        "Bahasa Melayu Malaysia",
+        "Bahasa Sunda"
+      ],
+      "answer": "Bahasa Indonesia",
+      "aliases": [
+        "bahasa indonesia"
+      ],
+      "explanation": "Bahasa Indonesia dipakai dalam pendidikan, pemerintahan, dan media nasional."
+    },
+    {
+      "id": "TIND-0062",
+      "no": 62,
+      "concept": "indonesia:terima-kasih-mean-english-thank-you",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "phrase"
+      ],
+      "prompt": "Apa arti terima kasih dalam bahasa Inggris?",
+      "choices": [
+        "Good morning",
+        "Thank you",
+        "Excuse me",
+        "Goodbye"
+      ],
+      "answer": "Thank you",
+      "aliases": [
+        "thank you"
+      ],
+      "explanation": "Terima kasih adalah ungkapan syukur yang paling umum."
+    },
+    {
+      "id": "TIND-0063",
+      "no": 63,
+      "concept": "indonesia:selamat-pagi-means-good-morning",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "phrase"
+      ],
+      "prompt": "Selamat pagi berarti apa?",
+      "choices": [
+        "Good night",
+        "Good afternoon",
+        "Good morning",
+        "Welcome"
+      ],
+      "answer": "Good morning",
+      "aliases": [
+        "good morning"
+      ],
+      "explanation": "Selamat pagi diucapkan pada pagi hari hingga sekitar tengah hari."
+    },
+    {
+      "id": "TIND-0064",
+      "no": 64,
+      "concept": "indonesia:apa-kabar-used-ask-about-how-someone-is",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "phrase"
+      ],
+      "prompt": "Apa kabar digunakan untuk menanyakan apa?",
+      "choices": [
+        "Harga barang",
+        "Arah jalan",
+        "Jam berapa",
+        "Kabar atau keadaan seseorang"
+      ],
+      "answer": "Kabar atau keadaan seseorang",
+      "aliases": [
+        "kabar atau keadaan seseorang"
+      ],
+      "explanation": "Apa kabar adalah sapaan untuk menanyakan keadaan lawan bicara."
+    },
+    {
+      "id": "TIND-0065",
+      "no": 65,
+      "concept": "indonesia:matur-nuwun-means-thank-language-javanese",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "language",
+        "regional"
+      ],
+      "prompt": "Matur nuwun berarti terima kasih dalam bahasa apa?",
+      "choices": [
+        "Jawa",
+        "Sunda",
+        "Bali",
+        "Minangkabau"
+      ],
+      "answer": "Jawa",
+      "aliases": [
+        "jawa"
+      ],
+      "explanation": "Matur nuwun adalah ungkapan terima kasih dalam bahasa Jawa."
+    },
+    {
+      "id": "TIND-0066",
+      "no": 66,
+      "concept": "indonesia:hatur-nuhun-means-thank-language-sundanese",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "language",
+        "regional"
+      ],
+      "prompt": "Hatur nuhun berarti terima kasih dalam bahasa apa?",
+      "choices": [
+        "Jawa",
+        "Sunda",
+        "Madura",
+        "Aceh"
+      ],
+      "answer": "Sunda",
+      "aliases": [
+        "sunda"
+      ],
+      "explanation": "Hatur nuhun dipakai penutur bahasa Sunda di Jawa Barat."
+    },
+    {
+      "id": "TIND-0067",
+      "no": 67,
+      "concept": "indonesia:indonesian-word-island-pulau",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "vocabulary"
+      ],
+      "prompt": "Kata bahasa Indonesia untuk island adalah apa?",
+      "choices": [
+        "Gunung",
+        "Sungai",
+        "Pulau",
+        "Pantai"
+      ],
+      "answer": "Pulau",
+      "aliases": [
+        "pulau"
+      ],
+      "explanation": "Indonesia adalah negara kepulauan dengan ribuan pulau."
+    },
+    {
+      "id": "TIND-0068",
+      "no": 68,
+      "concept": "indonesia:word-gunung-means-english-mountain",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "vocabulary"
+      ],
+      "prompt": "Kata gunung berarti apa dalam bahasa Inggris?",
+      "choices": [
+        "River",
+        "Lake",
+        "Forest",
+        "Mountain"
+      ],
+      "answer": "Mountain",
+      "aliases": [
+        "mountain"
+      ],
+      "explanation": "Banyak gunung berapi aktif tersebar di kepulauan Indonesia."
+    },
+    {
+      "id": "TIND-0069",
+      "no": 69,
+      "concept": "indonesia:indonesian-developed-mainly-language-malay",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "history"
+      ],
+      "prompt": "Bahasa Indonesia berakar terutama dari bahasa apa?",
+      "choices": [
+        "Melayu",
+        "Jawa Kuno",
+        "Sanskerta",
+        "Belanda"
+      ],
+      "answer": "Melayu",
+      "aliases": [
+        "melayu"
+      ],
+      "explanation": "Bahasa Indonesia dikembangkan dari bahasa Melayu yang jadi lingua franca Nusantara."
+    },
+    {
+      "id": "TIND-0070",
+      "no": 70,
+      "concept": "indonesia:hanacaraka-traditional-script-people-javanese",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "language",
+        "script"
+      ],
+      "prompt": "Hanacaraka adalah aksara tradisional masyarakat apa?",
+      "choices": [
+        "Bugis",
+        "Jawa",
+        "Batak",
+        "Bali"
+      ],
+      "answer": "Jawa",
+      "aliases": [
+        "jawa"
+      ],
+      "explanation": "Aksara Jawa hanacaraka terdiri atas dua puluh aksara dasar."
+    },
+    {
+      "id": "TIND-0071",
+      "no": 71,
+      "concept": "indonesia:national-monument-monas-city-jakarta",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "landmark",
+        "monument"
+      ],
+      "prompt": "Monumen Nasional atau Monas terletak di kota apa?",
+      "choices": [
+        "Bandung",
+        "Semarang",
+        "Jakarta",
+        "Surabaya"
+      ],
+      "answer": "Jakarta",
+      "aliases": [
+        "jakarta"
+      ],
+      "explanation": "Monas di Jakarta memperingati perjuangan kemerdekaan Indonesia."
+    },
+    {
+      "id": "TIND-0072",
+      "no": 72,
+      "concept": "indonesia:tanah-lot-temple-bali-stands-a-rock-in-the-sea",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "landmark",
+        "temple"
+      ],
+      "prompt": "Pura Tanah Lot di Bali berdiri di atas apa?",
+      "choices": [
+        "Tebing gunung",
+        "Pulau danau",
+        "Sawah terasering",
+        "Batu karang di laut"
+      ],
+      "answer": "Batu karang di laut",
+      "aliases": [
+        "batu karang di laut"
+      ],
+      "explanation": "Pura laut Tanah Lot terpisah dari daratan saat air pasang."
+    },
+    {
+      "id": "TIND-0073",
+      "no": 73,
+      "concept": "indonesia:uluwatu-temple-famous-located-on-a-cliff-edge-above-the-sea",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmark",
+        "temple"
+      ],
+      "prompt": "Pura Uluwatu terkenal karena letaknya di mana?",
+      "choices": [
+        "Di tepi tebing di atas laut",
+        "Di tengah danau",
+        "Di puncak gunung",
+        "Di dalam gua"
+      ],
+      "answer": "Di tepi tebing di atas laut",
+      "aliases": [
+        "di tepi tebing di atas laut"
+      ],
+      "explanation": "Pura Uluwatu menghadap Samudra Hindia dari tebing kapur Bali selatan."
+    },
+    {
+      "id": "TIND-0074",
+      "no": 74,
+      "concept": "indonesia:jam-gadang-large-clock-tower-city-bukittinggi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmark",
+        "tower"
+      ],
+      "prompt": "Jam Gadang, menara jam besar, terletak di kota apa?",
+      "choices": [
+        "Padang",
+        "Bukittinggi",
+        "Pekanbaru",
+        "Jambi"
+      ],
+      "answer": "Bukittinggi",
+      "aliases": [
+        "bukittinggi"
+      ],
+      "explanation": "Jam Gadang adalah ikon Bukittinggi di Sumatra Barat."
+    },
+    {
+      "id": "TIND-0075",
+      "no": 75,
+      "concept": "indonesia:lawang-sewu-semarang-famous-having-many-doors",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "landmark",
+        "building"
+      ],
+      "prompt": "Lawang Sewu di Semarang terkenal karena memiliki banyak apa?",
+      "choices": [
+        "Menara",
+        "Kubah",
+        "Pintu",
+        "Jembatan"
+      ],
+      "answer": "Pintu",
+      "aliases": [
+        "pintu"
+      ],
+      "explanation": "Namanya berarti seribu pintu, merujuk pada banyaknya pintu gedung bekas kantor kereta api itu."
+    },
+    {
+      "id": "TIND-0076",
+      "no": 76,
+      "concept": "indonesia:fort-rotterdam-located-city-makassar",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "landmark",
+        "fort"
+      ],
+      "prompt": "Benteng Rotterdam terletak di kota apa?",
+      "choices": [
+        "Manado",
+        "Ambon",
+        "Kupang",
+        "Makassar"
+      ],
+      "answer": "Makassar",
+      "aliases": [
+        "makassar"
+      ],
+      "explanation": "Benteng peninggalan Belanda ini berada di pesisir Makassar."
+    },
+    {
+      "id": "TIND-0077",
+      "no": 77,
+      "concept": "indonesia:maimun-palace-medan-belongs-sultanate-deli",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "landmark",
+        "palace"
+      ],
+      "prompt": "Istana Maimun di Medan adalah istana kesultanan apa?",
+      "choices": [
+        "Deli",
+        "Aceh",
+        "Siak",
+        "Pontianak"
+      ],
+      "answer": "Deli",
+      "aliases": [
+        "deli"
+      ],
+      "explanation": "Istana Maimun dibangun untuk Kesultanan Deli pada akhir abad ke-19."
+    },
+    {
+      "id": "TIND-0078",
+      "no": 78,
+      "concept": "indonesia:gedung-sate-bandung-named-roof-ornament-a-satay-skewer",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmark",
+        "building"
+      ],
+      "prompt": "Gedung Sate di Bandung dinamai dari hiasan atap yang menyerupai apa?",
+      "choices": [
+        "Payung",
+        "Tusuk sate",
+        "Bunga melati",
+        "Bintang"
+      ],
+      "answer": "Tusuk sate",
+      "aliases": [
+        "tusuk sate"
+      ],
+      "explanation": "Enam bola pada menara Gedung Sate menyerupai tusuk sate."
+    },
+    {
+      "id": "TIND-0079",
+      "no": 79,
+      "concept": "indonesia:prambanan-s-main-temple-dedicated-deity-shiva",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmark",
+        "temple"
+      ],
+      "prompt": "Candi utama Prambanan dipersembahkan untuk dewa apa?",
+      "choices": [
+        "Wisnu",
+        "Brahma",
+        "Siwa",
+        "Indra"
+      ],
+      "answer": "Siwa",
+      "aliases": [
+        "siwa"
+      ],
+      "explanation": "Prambanan adalah kompleks candi Hindu terbesar di Indonesia, dengan candi Siwa tertinggi."
+    },
+    {
+      "id": "TIND-0080",
+      "no": 80,
+      "concept": "indonesia:jakarta-s-kota-tua-historic-district-batavia",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "landmark",
+        "district"
+      ],
+      "prompt": "Kota Tua Jakarta adalah kawasan bersejarah bekas kota apa?",
+      "choices": [
+        "Sunda Kelapa saja",
+        "Buitenzorg",
+        "Semarang lama",
+        "Batavia"
+      ],
+      "answer": "Batavia",
+      "aliases": [
+        "batavia"
+      ],
+      "explanation": "Kota Tua menyimpan bangunan kolonial dari masa Batavia."
+    },
+    {
+      "id": "TIND-0081",
+      "no": 81,
+      "concept": "indonesia:wakatobi-province-southeast-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "marine"
+      ],
+      "prompt": "Taman Nasional Wakatobi terletak di provinsi apa?",
+      "choices": [
+        "Sulawesi Tenggara",
+        "Sulawesi Selatan",
+        "Sulawesi Utara",
+        "Gorontalo"
+      ],
+      "answer": "Sulawesi Tenggara",
+      "aliases": [
+        "sulawesi tenggara"
+      ],
+      "explanation": "Wakatobi berada di Sulawesi Tenggara."
+    },
+    {
+      "id": "TIND-0082",
+      "no": 82,
+      "concept": "indonesia:mount-kerinci-highest-volcano",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "mountain"
+      ],
+      "prompt": "Gunung berapi tertinggi di Indonesia adalah apa?",
+      "choices": [
+        "Gunung Semeru",
+        "Gunung Kerinci",
+        "Gunung Rinjani",
+        "Gunung Agung"
+      ],
+      "answer": "Gunung Kerinci",
+      "aliases": [
+        "gunung kerinci"
+      ],
+      "explanation": "Kerinci di Sumatra adalah gunung berapi tertinggi di Indonesia."
+    },
+    {
+      "id": "TIND-0083",
+      "no": 83,
+      "concept": "indonesia:makassar-strait-kalimantan-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "strait"
+      ],
+      "prompt": "Selat apa yang memisahkan Kalimantan dan Sulawesi?",
+      "choices": [
+        "Selat Sunda",
+        "Selat Bali",
+        "Selat Makassar",
+        "Selat Malaka"
+      ],
+      "answer": "Selat Makassar",
+      "aliases": [
+        "selat makassar"
+      ],
+      "explanation": "Selat Makassar berada di antara Kalimantan dan Sulawesi."
+    },
+    {
+      "id": "TIND-0084",
+      "no": 84,
+      "concept": "indonesia:raja-ampat-province-southwest-papua",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "papua"
+      ],
+      "prompt": "Kepulauan Raja Ampat terletak di provinsi apa?",
+      "choices": [
+        "Papua Pegunungan",
+        "Papua Selatan",
+        "Maluku Utara",
+        "Papua Barat Daya"
+      ],
+      "answer": "Papua Barat Daya",
+      "aliases": [
+        "papua barat daya"
+      ],
+      "explanation": "Raja Ampat berada di Papua Barat Daya."
+    },
+    {
+      "id": "TIND-0085",
+      "no": 85,
+      "concept": "indonesia:honai-house-dani-people",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "house"
+      ],
+      "prompt": "Rumah tradisional Honai adalah rumah adat suku apa?",
+      "choices": [
+        "Suku Dani",
+        "Suku Dayak",
+        "Suku Asmat",
+        "Suku Baduy"
+      ],
+      "answer": "Suku Dani",
+      "aliases": [
+        "suku dani"
+      ],
+      "explanation": "Honai adalah rumah adat suku Dani di Pegunungan Papua."
+    },
+    {
+      "id": "TIND-0086",
+      "no": 86,
+      "concept": "indonesia:jaipong-dance-west-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Jaipong berasal dari daerah mana?",
+      "choices": [
+        "Jawa Timur",
+        "Jawa Barat",
+        "Banten",
+        "Lampung"
+      ],
+      "answer": "Jawa Barat",
+      "aliases": [
+        "jawa barat"
+      ],
+      "explanation": "Jaipong berkembang di Jawa Barat dari kesenian Sunda."
+    },
+    {
+      "id": "TIND-0087",
+      "no": 87,
+      "concept": "indonesia:kolintang-north-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Alat musik kolintang berasal dari provinsi mana?",
+      "choices": [
+        "Sulawesi Tengah",
+        "Kalimantan Timur",
+        "Sulawesi Utara",
+        "Nusa Tenggara Timur"
+      ],
+      "answer": "Sulawesi Utara",
+      "aliases": [
+        "sulawesi utara"
+      ],
+      "explanation": "Kolintang adalah alat musik Minahasa dari Sulawesi Utara."
+    },
+    {
+      "id": "TIND-0088",
+      "no": 88,
+      "concept": "indonesia:ulos-cloth-batak",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "cloth"
+      ],
+      "prompt": "Kain ulos adalah kain tradisional suku apa?",
+      "choices": [
+        "Suku Bugis",
+        "Suku Sasak",
+        "Suku Banjar",
+        "Suku Batak"
+      ],
+      "answer": "Suku Batak",
+      "aliases": [
+        "suku batak"
+      ],
+      "explanation": "Ulos adalah kain tradisional masyarakat Batak."
+    },
+    {
+      "id": "TIND-0089",
+      "no": 89,
+      "concept": "indonesia:lompat-batu-nias",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "tradition"
+      ],
+      "prompt": "Tradisi lompat batu berasal dari daerah mana?",
+      "choices": [
+        "Nias",
+        "Mentawai",
+        "Samosir",
+        "Enggano"
+      ],
+      "answer": "Nias",
+      "aliases": [
+        "nias"
+      ],
+      "explanation": "Lompat batu adalah tradisi masyarakat Nias."
+    },
+    {
+      "id": "TIND-0090",
+      "no": 90,
+      "concept": "indonesia:nyepi-day-of-silence-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "bali"
+      ],
+      "prompt": "Hari Raya Nyepi dikenal sebagai hari apa di Bali?",
+      "choices": [
+        "Hari panen raya",
+        "Hari keheningan",
+        "Hari balapan perahu",
+        "Hari pasar malam"
+      ],
+      "answer": "Hari keheningan",
+      "aliases": [
+        "hari keheningan"
+      ],
+      "explanation": "Nyepi diperingati dengan keheningan dan menghentikan aktivitas."
+    },
+    {
+      "id": "TIND-0091",
+      "no": 91,
+      "concept": "indonesia:pangeran-antasari-banjar-war",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Pangeran Antasari memimpin perlawanan yang dikenal sebagai apa?",
+      "choices": [
+        "Perang Padri",
+        "Perang Puputan",
+        "Perang Banjar",
+        "Perang Aceh"
+      ],
+      "answer": "Perang Banjar",
+      "aliases": [
+        "perang banjar"
+      ],
+      "explanation": "Pangeran Antasari adalah tokoh utama Perang Banjar."
+    },
+    {
+      "id": "TIND-0092",
+      "no": 92,
+      "concept": "indonesia:cut-nyak-dien-aceh",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Cut Nyak Dien adalah pahlawan perlawanan dari daerah mana?",
+      "choices": [
+        "Riau",
+        "Jambi",
+        "Bengkulu",
+        "Aceh"
+      ],
+      "answer": "Aceh",
+      "aliases": [
+        "aceh"
+      ],
+      "explanation": "Cut Nyak Dien memimpin perlawanan di Aceh."
+    },
+    {
+      "id": "TIND-0093",
+      "no": 93,
+      "concept": "indonesia:palapa-a1-satellite-1976",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "technology"
+      ],
+      "prompt": "Satelit pertama Indonesia, Palapa A1, diluncurkan pada tahun berapa?",
+      "choices": [
+        "1976",
+        "1969",
+        "1983",
+        "1990"
+      ],
+      "answer": "1976",
+      "aliases": [
+        "1976"
+      ],
+      "explanation": "Palapa A1 diluncurkan pada tahun 1976."
+    },
+    {
+      "id": "TIND-0094",
+      "no": 94,
+      "concept": "indonesia:garuda-emblem-designer-sultan-hamid-ii",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "symbol"
+      ],
+      "prompt": "Siapa perancang lambang negara Garuda Pancasila?",
+      "choices": [
+        "Wage Rudolf Supratman",
+        "Sultan Hamid II",
+        "Ki Hajar Dewantara",
+        "Mohammad Yamin"
+      ],
+      "answer": "Sultan Hamid II",
+      "aliases": [
+        "sultan hamid ii"
+      ],
+      "explanation": "Garuda Pancasila dirancang oleh Sultan Hamid II."
+    },
+    {
+      "id": "TIND-0095",
+      "no": 95,
+      "concept": "indonesia:national-anthem-composer-supratman",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "music"
+      ],
+      "prompt": "Siapa pencipta lagu kebangsaan Indonesia Raya?",
+      "choices": [
+        "Ismail Marzuki",
+        "Cornel Simanjuntak",
+        "Wage Rudolf Supratman",
+        "Liberty Manik"
+      ],
+      "answer": "Wage Rudolf Supratman",
+      "aliases": [
+        "wage rudolf supratman"
+      ],
+      "explanation": "Indonesia Raya diciptakan oleh Wage Rudolf Supratman."
+    },
+    {
+      "id": "TIND-0096",
+      "no": 96,
+      "concept": "indonesia:proclamation-text-typed-sayuti-melik",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Siapa yang mengetik naskah Proklamasi Kemerdekaan Indonesia?",
+      "choices": [
+        "Sukarni",
+        "B. M. Diah",
+        "Ahmad Subardjo",
+        "Sayuti Melik"
+      ],
+      "answer": "Sayuti Melik",
+      "aliases": [
+        "sayuti melik"
+      ],
+      "explanation": "Naskah proklamasi diketik oleh Sayuti Melik."
+    },
+    {
+      "id": "TIND-0097",
+      "no": 97,
+      "concept": "indonesia:soto-banjar-south-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Soto Banjar adalah makanan khas daerah mana?",
+      "choices": [
+        "Kalimantan Selatan",
+        "Kalimantan Barat",
+        "Kalimantan Tengah",
+        "Kalimantan Utara"
+      ],
+      "answer": "Kalimantan Selatan",
+      "aliases": [
+        "kalimantan selatan"
+      ],
+      "explanation": "Soto Banjar berasal dari masyarakat Banjar di Kalimantan Selatan."
+    },
+    {
+      "id": "TIND-0098",
+      "no": 98,
+      "concept": "indonesia:es-pisang-ijo-makassar",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Es pisang ijo adalah makanan penutup khas kota mana?",
+      "choices": [
+        "Manado",
+        "Makassar",
+        "Palu",
+        "Kendari"
+      ],
+      "answer": "Makassar",
+      "aliases": [
+        "makassar"
+      ],
+      "explanation": "Es pisang ijo adalah hidangan khas Makassar."
+    },
+    {
+      "id": "TIND-0099",
+      "no": 99,
+      "concept": "indonesia:horas-greeting-batak",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Sapaan horas berasal dari bahasa suku apa?",
+      "choices": [
+        "Suku Minangkabau",
+        "Suku Melayu",
+        "Suku Batak",
+        "Suku Nias"
+      ],
+      "answer": "Suku Batak",
+      "aliases": [
+        "suku batak"
+      ],
+      "explanation": "Horas adalah sapaan dalam bahasa Batak."
+    },
+    {
+      "id": "TIND-0100",
+      "no": 100,
+      "concept": "indonesia:ampera-bridge-musi-river",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "landmark",
+        "river"
+      ],
+      "prompt": "Jembatan Ampera di Palembang melintasi sungai apa?",
+      "choices": [
+        "Sungai Kapuas",
+        "Sungai Mahakam",
+        "Sungai Barito",
+        "Sungai Musi"
+      ],
+      "answer": "Sungai Musi",
+      "aliases": [
+        "sungai musi"
+      ],
+      "explanation": "Jembatan Ampera melintasi Sungai Musi."
+    },
+    {
+      "id": "TIND-0101",
+      "no": 101,
+      "concept": "indonesia:sumatra-largest-fully-indonesian-island",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau terbesar yang seluruhnya berada di Indonesia adalah apa?",
+      "choices": [
+        "Sumatra",
+        "Kalimantan",
+        "Papua",
+        "Sulawesi"
+      ],
+      "answer": "Sumatra",
+      "aliases": [
+        "sumatra"
+      ],
+      "explanation": "Kalimantan dan Pulau Papua dibagi dengan negara lain, jadi Sumatra adalah pulau terbesar yang seluruhnya di Indonesia."
+    },
+    {
+      "id": "TIND-0102",
+      "no": 102,
+      "concept": "indonesia:java-most-populous-island-world",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau di Indonesia mana yang berpenduduk terbanyak di dunia?",
+      "choices": [
+        "Sumatra",
+        "Jawa",
+        "Sulawesi",
+        "Kalimantan"
+      ],
+      "answer": "Jawa",
+      "aliases": [
+        "jawa"
+      ],
+      "explanation": "Jawa memiliki penduduk lebih banyak daripada pulau lain mana pun di dunia."
+    },
+    {
+      "id": "TIND-0103",
+      "no": 103,
+      "concept": "indonesia:sulawesi-k-shaped-island",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau besar di antara Kalimantan dan Maluku mana yang berbentuk mirip huruf K dengan empat semenanjung?",
+      "choices": [
+        "Halmahera",
+        "Seram",
+        "Sulawesi",
+        "Flores"
+      ],
+      "answer": "Sulawesi",
+      "aliases": [
+        "sulawesi"
+      ],
+      "explanation": "Sulawesi memiliki empat semenanjung panjang yang menjulur dari bagian tengahnya."
+    },
+    {
+      "id": "TIND-0104",
+      "no": 104,
+      "concept": "indonesia:timor-shared-indonesia-timor-leste",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Timor dibagi antara Indonesia dan negara apa?",
+      "choices": [
+        "Malaysia",
+        "Papua Nugini",
+        "Brunei",
+        "Timor-Leste"
+      ],
+      "answer": "Timor-Leste",
+      "aliases": [
+        "timor-leste"
+      ],
+      "explanation": "Timor bagian barat milik Indonesia, sedangkan sebagian besar bagian timur adalah Timor-Leste."
+    },
+    {
+      "id": "TIND-0105",
+      "no": 105,
+      "concept": "indonesia:madura-east-java-province",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Madura termasuk provinsi apa?",
+      "choices": [
+        "Jawa Timur",
+        "Jawa Tengah",
+        "Bali",
+        "Nusa Tenggara Barat"
+      ],
+      "answer": "Jawa Timur",
+      "aliases": [
+        "jawa timur"
+      ],
+      "explanation": "Madura terletak di lepas pantai timur laut Jawa, di Provinsi Jawa Timur."
+    },
+    {
+      "id": "TIND-0106",
+      "no": 106,
+      "concept": "indonesia:mentawai-west-sumatra-province",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Kepulauan Mentawai di sebelah barat Sumatra termasuk provinsi apa?",
+      "choices": [
+        "Sumatra Utara",
+        "Sumatra Barat",
+        "Aceh",
+        "Bengkulu"
+      ],
+      "answer": "Sumatra Barat",
+      "aliases": [
+        "sumatra barat"
+      ],
+      "explanation": "Kepulauan Mentawai merupakan bagian dari Provinsi Sumatra Barat."
+    },
+    {
+      "id": "TIND-0107",
+      "no": 107,
+      "concept": "indonesia:nias-north-sumatra-province",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Nias di sebelah barat Sumatra termasuk provinsi apa?",
+      "choices": [
+        "Sumatra Barat",
+        "Aceh",
+        "Sumatra Utara",
+        "Riau"
+      ],
+      "answer": "Sumatra Utara",
+      "aliases": [
+        "sumatra utara"
+      ],
+      "explanation": "Nias merupakan bagian dari Provinsi Sumatra Utara."
+    },
+    {
+      "id": "TIND-0108",
+      "no": 108,
+      "concept": "indonesia:samosir-island-lake-toba",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Samosir adalah pulau besar yang terletak di tengah danau apa?",
+      "choices": [
+        "Danau Sentani",
+        "Danau Poso",
+        "Danau Maninjau",
+        "Danau Toba"
+      ],
+      "answer": "Danau Toba",
+      "aliases": [
+        "danau toba"
+      ],
+      "explanation": "Pulau Samosir berada di tengah Danau Toba."
+    },
+    {
+      "id": "TIND-0109",
+      "no": 109,
+      "concept": "indonesia:batam-riau-islands-province",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Batam, yang dekat dengan Singapura, termasuk provinsi apa?",
+      "choices": [
+        "Kepulauan Riau",
+        "Riau",
+        "Jambi",
+        "Bangka Belitung"
+      ],
+      "answer": "Kepulauan Riau",
+      "aliases": [
+        "kepulauan riau"
+      ],
+      "explanation": "Batam merupakan bagian dari Provinsi Kepulauan Riau."
+    },
+    {
+      "id": "TIND-0110",
+      "no": 110,
+      "concept": "indonesia:natuna-islands-north-sea",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Kepulauan Natuna terletak di laut apa di sebelah utara Kalimantan?",
+      "choices": [
+        "Laut Jawa",
+        "Laut Natuna Utara",
+        "Laut Banda",
+        "Laut Arafura"
+      ],
+      "answer": "Laut Natuna Utara",
+      "aliases": [
+        "laut natuna utara"
+      ],
+      "explanation": "Kepulauan Natuna terletak di Laut Natuna Utara, kawasan Laut Cina Selatan."
+    },
+    {
+      "id": "TIND-0111",
+      "no": 111,
+      "concept": "indonesia:lombok-east-of-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau apa yang terletak tepat di sebelah timur Bali?",
+      "choices": [
+        "Sumbawa",
+        "Jawa",
+        "Lombok",
+        "Sumba"
+      ],
+      "answer": "Lombok",
+      "aliases": [
+        "lombok"
+      ],
+      "explanation": "Lombok adalah pulau berikutnya di sebelah timur Bali dalam rangkaian Sunda Kecil."
+    },
+    {
+      "id": "TIND-0112",
+      "no": 112,
+      "concept": "indonesia:sumbawa-east-of-lombok",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau apa yang terletak tepat di sebelah timur Lombok?",
+      "choices": [
+        "Flores",
+        "Bali",
+        "Komodo",
+        "Sumbawa"
+      ],
+      "answer": "Sumbawa",
+      "aliases": [
+        "sumbawa"
+      ],
+      "explanation": "Sumbawa terletak di sebelah timur Lombok, dipisahkan Selat Alas."
+    },
+    {
+      "id": "TIND-0113",
+      "no": 113,
+      "concept": "indonesia:flores-east-of-sumbawa",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau besar berikutnya di sebelah timur Sumbawa dalam rangkaian utama Sunda Kecil adalah apa?",
+      "choices": [
+        "Flores",
+        "Sumba",
+        "Timor",
+        "Lombok"
+      ],
+      "answer": "Flores",
+      "aliases": [
+        "flores"
+      ],
+      "explanation": "Flores adalah pulau besar di sebelah timur Sumbawa."
+    },
+    {
+      "id": "TIND-0114",
+      "no": 114,
+      "concept": "indonesia:sumba-southwest-of-flores",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Sumba terutama terletak di arah mana dari Flores?",
+      "choices": [
+        "Utara",
+        "Barat daya",
+        "Timur laut",
+        "Timur"
+      ],
+      "answer": "Barat daya",
+      "aliases": [
+        "barat daya"
+      ],
+      "explanation": "Sumba terletak di barat daya Flores, dipisahkan Laut Sawu."
+    },
+    {
+      "id": "TIND-0115",
+      "no": 115,
+      "concept": "indonesia:halmahera-largest-maluku-island",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau terbesar di Kepulauan Maluku adalah apa?",
+      "choices": [
+        "Seram",
+        "Buru",
+        "Halmahera",
+        "Ambon"
+      ],
+      "answer": "Halmahera",
+      "aliases": [
+        "halmahera"
+      ],
+      "explanation": "Halmahera adalah pulau terbesar di Maluku."
+    },
+    {
+      "id": "TIND-0116",
+      "no": 116,
+      "concept": "indonesia:seram-maluku-province",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Seram termasuk provinsi apa?",
+      "choices": [
+        "Maluku Utara",
+        "Papua Barat",
+        "Nusa Tenggara Timur",
+        "Maluku"
+      ],
+      "answer": "Maluku",
+      "aliases": [
+        "maluku"
+      ],
+      "explanation": "Seram merupakan bagian dari Provinsi Maluku."
+    },
+    {
+      "id": "TIND-0117",
+      "no": 117,
+      "concept": "indonesia:ternate-west-of-halmahera",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Ternate terletak di lepas pantai mana dari Halmahera?",
+      "choices": [
+        "Pantai barat",
+        "Pantai timur",
+        "Pantai utara",
+        "Pantai selatan"
+      ],
+      "answer": "Pantai barat",
+      "aliases": [
+        "pantai barat"
+      ],
+      "explanation": "Ternate adalah pulau vulkanik kecil di lepas pantai barat Halmahera."
+    },
+    {
+      "id": "TIND-0118",
+      "no": 118,
+      "concept": "indonesia:biak-cenderawasih-bay",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau Biak terletak di teluk apa di pantai utara Papua?",
+      "choices": [
+        "Teluk Youtefa",
+        "Teluk Cenderawasih",
+        "Teluk Bintuni",
+        "Teluk Triton"
+      ],
+      "answer": "Teluk Cenderawasih",
+      "aliases": [
+        "teluk cenderawasih"
+      ],
+      "explanation": "Biak terletak di Teluk Cenderawasih."
+    },
+    {
+      "id": "TIND-0119",
+      "no": 119,
+      "concept": "indonesia:waigeo-largest-raja-ampat-island",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Pulau utama terbesar di Raja Ampat adalah apa?",
+      "choices": [
+        "Misool",
+        "Salawati",
+        "Waigeo",
+        "Batanta"
+      ],
+      "answer": "Waigeo",
+      "aliases": [
+        "waigeo"
+      ],
+      "explanation": "Waigeo adalah yang terbesar dari empat pulau utama Raja Ampat."
+    },
+    {
+      "id": "TIND-0120",
+      "no": 120,
+      "concept": "indonesia:banten-western-tip-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Provinsi apa yang menempati ujung barat Pulau Jawa?",
+      "choices": [
+        "Jawa Barat",
+        "Lampung",
+        "Jakarta",
+        "Banten"
+      ],
+      "answer": "Banten",
+      "aliases": [
+        "banten"
+      ],
+      "explanation": "Banten berada di ujung barat Pulau Jawa."
+    },
+    {
+      "id": "TIND-0121",
+      "no": 121,
+      "concept": "indonesia:lampung-southern-tip-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Provinsi apa yang menempati ujung selatan Pulau Sumatra?",
+      "choices": [
+        "Lampung",
+        "Sumatra Selatan",
+        "Bengkulu",
+        "Banten"
+      ],
+      "answer": "Lampung",
+      "aliases": [
+        "lampung"
+      ],
+      "explanation": "Lampung berada di ujung selatan Sumatra, menghadap Selat Sunda."
+    },
+    {
+      "id": "TIND-0122",
+      "no": 122,
+      "concept": "indonesia:bengkulu-southwest-coast-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Provinsi Bengkulu terletak di sepanjang pantai mana di Sumatra?",
+      "choices": [
+        "Pantai timur laut",
+        "Pantai barat daya",
+        "Pantai utara",
+        "Pantai tenggara"
+      ],
+      "answer": "Pantai barat daya",
+      "aliases": [
+        "pantai barat daya"
+      ],
+      "explanation": "Bengkulu membentang di pantai barat daya Sumatra menghadap Samudra Hindia."
+    },
+    {
+      "id": "TIND-0123",
+      "no": 123,
+      "concept": "indonesia:suramadu-bridge-java-madura",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Jembatan Suramadu menghubungkan Surabaya di Jawa dengan pulau apa?",
+      "choices": [
+        "Bali",
+        "Bawean",
+        "Madura",
+        "Kangean"
+      ],
+      "answer": "Madura",
+      "aliases": [
+        "madura"
+      ],
+      "explanation": "Jembatan Suramadu melintasi Selat Madura menuju Bangkalan di Madura."
+    },
+    {
+      "id": "TIND-0124",
+      "no": 124,
+      "concept": "indonesia:gorontalo-northern-sulawesi-arm",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Provinsi Gorontalo terletak di bagian mana dari Sulawesi?",
+      "choices": [
+        "Lengan barat daya",
+        "Lengan tenggara",
+        "Lengan timur",
+        "Lengan utara"
+      ],
+      "answer": "Lengan utara",
+      "aliases": [
+        "lengan utara"
+      ],
+      "explanation": "Gorontalo berada di lengan utara Sulawesi."
+    },
+    {
+      "id": "TIND-0125",
+      "no": 125,
+      "concept": "indonesia:north-maluku-includes-halmahera",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Provinsi apa yang mencakup Halmahera dan Ternate?",
+      "choices": [
+        "Maluku Utara",
+        "Maluku",
+        "Sulawesi Utara",
+        "Papua Barat"
+      ],
+      "answer": "Maluku Utara",
+      "aliases": [
+        "maluku utara"
+      ],
+      "explanation": "Halmahera dan Ternate berada di Provinsi Maluku Utara."
+    },
+    {
+      "id": "TIND-0126",
+      "no": 126,
+      "concept": "indonesia:east-nusa-tenggara-lesser-sunda",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Nusa Tenggara Timur mencakup bagian timur rangkaian pulau apa?",
+      "choices": [
+        "Kepulauan Sunda Besar",
+        "Kepulauan Sunda Kecil",
+        "Kepulauan Maluku",
+        "Kepulauan Banda"
+      ],
+      "answer": "Kepulauan Sunda Kecil",
+      "aliases": [
+        "kepulauan sunda kecil"
+      ],
+      "explanation": "Nusa Tenggara Timur mencakup Flores, Sumba, dan Timor bagian barat di Kepulauan Sunda Kecil."
+    },
+    {
+      "id": "TIND-0127",
+      "no": 127,
+      "concept": "indonesia:south-kalimantan-southern-borneo",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Kalimantan Selatan menempati bagian mana dari Kalimantan Indonesia?",
+      "choices": [
+        "Bagian utara",
+        "Bagian barat",
+        "Bagian selatan",
+        "Bagian timur"
+      ],
+      "answer": "Bagian selatan",
+      "aliases": [
+        "bagian selatan"
+      ],
+      "explanation": "Kalimantan Selatan berada di bagian selatan Kalimantan Indonesia."
+    },
+    {
+      "id": "TIND-0128",
+      "no": 128,
+      "concept": "indonesia:baliem-valley-highland-papua",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Lembah Baliem, tempat tinggal suku Dani, berada di provinsi apa?",
+      "choices": [
+        "Papua Tengah",
+        "Papua Selatan",
+        "Papua Barat",
+        "Papua Pegunungan"
+      ],
+      "answer": "Papua Pegunungan",
+      "aliases": [
+        "papua pegunungan"
+      ],
+      "explanation": "Lembah Baliem di sekitar Wamena berada di Papua Pegunungan."
+    },
+    {
+      "id": "TIND-0129",
+      "no": 129,
+      "concept": "indonesia:birds-head-peninsula-western-new-guinea",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Semenanjung besar di ujung barat Pulau Papua disebut apa?",
+      "choices": [
+        "Semenanjung Kepala Burung",
+        "Semenanjung Ekor Burung",
+        "Semenanjung Minahasa",
+        "Semenanjung Blambangan"
+      ],
+      "answer": "Semenanjung Kepala Burung",
+      "aliases": [
+        "semenanjung kepala burung"
+      ],
+      "explanation": "Ujung barat Pulau Papua membentuk Semenanjung Kepala Burung."
+    },
+    {
+      "id": "TIND-0130",
+      "no": 130,
+      "concept": "indonesia:merapi-central-java-yogyakarta-border",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Merapi berdiri di perbatasan Jawa Tengah dengan daerah apa?",
+      "choices": [
+        "Jawa Timur",
+        "Yogyakarta",
+        "Jawa Barat",
+        "Bali"
+      ],
+      "answer": "Yogyakarta",
+      "aliases": [
+        "yogyakarta"
+      ],
+      "explanation": "Merapi menjulang di utara Yogyakarta di perbatasan Jawa Tengah."
+    },
+    {
+      "id": "TIND-0131",
+      "no": 131,
+      "concept": "indonesia:bromo-tengger-caldera",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Bromo berada di dalam kaldera besar apa di Jawa Timur?",
+      "choices": [
+        "Kaldera Ijen",
+        "Kaldera Dieng",
+        "Kaldera Tengger",
+        "Kaldera Batur"
+      ],
+      "answer": "Kaldera Tengger",
+      "aliases": [
+        "kaldera tengger"
+      ],
+      "explanation": "Bromo adalah kerucut di dalam Kaldera Tengger."
+    },
+    {
+      "id": "TIND-0132",
+      "no": 132,
+      "concept": "indonesia:agung-highest-mountain-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung tertinggi di Bali adalah apa?",
+      "choices": [
+        "Gunung Batur",
+        "Gunung Abang",
+        "Gunung Batukaru",
+        "Gunung Agung"
+      ],
+      "answer": "Gunung Agung",
+      "aliases": [
+        "gunung agung"
+      ],
+      "explanation": "Gunung Agung adalah gunung tertinggi dan paling suci di Bali."
+    },
+    {
+      "id": "TIND-0133",
+      "no": 133,
+      "concept": "indonesia:ijen-blue-fire-east-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Ijen, yang terkenal dengan api biru, berada di provinsi apa?",
+      "choices": [
+        "Jawa Timur",
+        "Jawa Tengah",
+        "Bali",
+        "Jawa Barat"
+      ],
+      "answer": "Jawa Timur",
+      "aliases": [
+        "jawa timur"
+      ],
+      "explanation": "Ijen berada di Jawa Timur dekat Banyuwangi."
+    },
+    {
+      "id": "TIND-0134",
+      "no": 134,
+      "concept": "indonesia:tambora-sumbawa-1815-eruption",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Tambora, yang meletus dahsyat pada 1815, berada di pulau apa?",
+      "choices": [
+        "Flores",
+        "Sumbawa",
+        "Lombok",
+        "Bali"
+      ],
+      "answer": "Sumbawa",
+      "aliases": [
+        "sumbawa"
+      ],
+      "explanation": "Tambora berada di Pulau Sumbawa."
+    },
+    {
+      "id": "TIND-0135",
+      "no": 135,
+      "concept": "indonesia:kelimutu-three-colored-lakes-flores",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Kelimutu dengan tiga danau kawah berwarna berada di pulau apa?",
+      "choices": [
+        "Sumba",
+        "Timor",
+        "Flores",
+        "Alor"
+      ],
+      "answer": "Flores",
+      "aliases": [
+        "flores"
+      ],
+      "explanation": "Kelimutu berada di Flores, Nusa Tenggara Timur."
+    },
+    {
+      "id": "TIND-0136",
+      "no": 136,
+      "concept": "indonesia:rinjani-segara-anak-crater-lake",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Segara Anak adalah danau kawah gunung apa?",
+      "choices": [
+        "Gunung Agung",
+        "Gunung Tambora",
+        "Gunung Batur",
+        "Gunung Rinjani"
+      ],
+      "answer": "Gunung Rinjani",
+      "aliases": [
+        "gunung rinjani"
+      ],
+      "explanation": "Segara Anak mengisi sebagian kaldera Rinjani di Lombok."
+    },
+    {
+      "id": "TIND-0137",
+      "no": 137,
+      "concept": "indonesia:batur-caldera-lake-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Danau Batur terletak di kaldera gunung apa di Bali?",
+      "choices": [
+        "Gunung Batur",
+        "Gunung Agung",
+        "Gunung Abang",
+        "Gunung Merbuk"
+      ],
+      "answer": "Gunung Batur",
+      "aliases": [
+        "gunung batur"
+      ],
+      "explanation": "Danau Batur berada di samping Gunung Batur di dalam kalderanya."
+    },
+    {
+      "id": "TIND-0138",
+      "no": 138,
+      "concept": "indonesia:ciremai-highest-mountain-west-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung tertinggi di Jawa Barat adalah apa?",
+      "choices": [
+        "Gunung Salak",
+        "Gunung Ciremai",
+        "Gunung Gede",
+        "Gunung Papandayan"
+      ],
+      "answer": "Gunung Ciremai",
+      "aliases": [
+        "gunung ciremai"
+      ],
+      "explanation": "Gunung Ciremai dekat Kuningan adalah puncak tertinggi Jawa Barat."
+    },
+    {
+      "id": "TIND-0139",
+      "no": 139,
+      "concept": "indonesia:slamet-highest-mountain-central-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung tertinggi di Jawa Tengah adalah apa?",
+      "choices": [
+        "Gunung Merapi",
+        "Gunung Sumbing",
+        "Gunung Slamet",
+        "Gunung Merbabu"
+      ],
+      "answer": "Gunung Slamet",
+      "aliases": [
+        "gunung slamet"
+      ],
+      "explanation": "Gunung Slamet adalah puncak tertinggi di Jawa Tengah."
+    },
+    {
+      "id": "TIND-0140",
+      "no": 140,
+      "concept": "indonesia:lawu-central-east-java-border",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Lawu berdiri di perbatasan Jawa Tengah dengan provinsi apa?",
+      "choices": [
+        "Jawa Barat",
+        "Yogyakarta",
+        "Bali",
+        "Jawa Timur"
+      ],
+      "answer": "Jawa Timur",
+      "aliases": [
+        "jawa timur"
+      ],
+      "explanation": "Lawu berada di perbatasan Jawa Tengah dan Jawa Timur dekat Karanganyar dan Magetan."
+    },
+    {
+      "id": "TIND-0141",
+      "no": 141,
+      "concept": "indonesia:arjuno-east-java-volcano",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Arjuno, dekat Malang dan Batu, berada di provinsi apa?",
+      "choices": [
+        "Jawa Timur",
+        "Jawa Tengah",
+        "Jawa Barat",
+        "Bali"
+      ],
+      "answer": "Jawa Timur",
+      "aliases": [
+        "jawa timur"
+      ],
+      "explanation": "Arjuno adalah gunung berapi besar di Jawa Timur."
+    },
+    {
+      "id": "TIND-0142",
+      "no": 142,
+      "concept": "indonesia:salak-near-bogor-west-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Salak menjulang dekat kota apa di Jawa Barat?",
+      "choices": [
+        "Bandung",
+        "Bogor",
+        "Cirebon",
+        "Garut"
+      ],
+      "answer": "Bogor",
+      "aliases": [
+        "bogor"
+      ],
+      "explanation": "Salak berdiri di barat daya Bogor."
+    },
+    {
+      "id": "TIND-0143",
+      "no": 143,
+      "concept": "indonesia:gede-pangrango-west-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Gede Pangrango melindungi gunung kembar di provinsi apa?",
+      "choices": [
+        "Jawa Tengah",
+        "Banten",
+        "Jawa Barat",
+        "Jawa Timur"
+      ],
+      "answer": "Jawa Barat",
+      "aliases": [
+        "jawa barat"
+      ],
+      "explanation": "Gunung Gede dan Gunung Pangrango berada di Jawa Barat."
+    },
+    {
+      "id": "TIND-0144",
+      "no": 144,
+      "concept": "indonesia:sinabung-karo-north-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Sinabung adalah gunung berapi aktif di Kabupaten Karo, provinsi apa?",
+      "choices": [
+        "Aceh",
+        "Sumatra Barat",
+        "Riau",
+        "Sumatra Utara"
+      ],
+      "answer": "Sumatra Utara",
+      "aliases": [
+        "sumatra utara"
+      ],
+      "explanation": "Sinabung berada di dataran tinggi Karo, Sumatra Utara."
+    },
+    {
+      "id": "TIND-0145",
+      "no": 145,
+      "concept": "indonesia:leuser-mountain-aceh",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Leuser, di Pegunungan Barisan, terletak di provinsi apa?",
+      "choices": [
+        "Aceh",
+        "Sumatra Utara",
+        "Sumatra Barat",
+        "Bengkulu"
+      ],
+      "answer": "Aceh",
+      "aliases": [
+        "aceh"
+      ],
+      "explanation": "Gunung Leuser berada di Aceh, di dalam Taman Nasional Gunung Leuser."
+    },
+    {
+      "id": "TIND-0146",
+      "no": 146,
+      "concept": "indonesia:dempo-highest-mountain-south-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung tertinggi di Sumatra Selatan adalah apa?",
+      "choices": [
+        "Gunung Kerinci",
+        "Gunung Dempo",
+        "Gunung Marapi",
+        "Gunung Seminung"
+      ],
+      "answer": "Gunung Dempo",
+      "aliases": [
+        "gunung dempo"
+      ],
+      "explanation": "Gunung Dempo dekat Pagar Alam adalah puncak tertinggi Sumatra Selatan."
+    },
+    {
+      "id": "TIND-0147",
+      "no": 147,
+      "concept": "indonesia:marapi-west-sumatra-volcano",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Marapi, dekat Bukittinggi, berada di provinsi apa?",
+      "choices": [
+        "Sumatra Utara",
+        "Jambi",
+        "Sumatra Barat",
+        "Bengkulu"
+      ],
+      "answer": "Sumatra Barat",
+      "aliases": [
+        "sumatra barat"
+      ],
+      "explanation": "Marapi adalah gunung berapi aktif di Sumatra Barat."
+    },
+    {
+      "id": "TIND-0148",
+      "no": 148,
+      "concept": "indonesia:latimojong-highest-mountain-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Pegunungan Latimojong, yang memuat puncak tertinggi Sulawesi, berada di provinsi apa?",
+      "choices": [
+        "Sulawesi Tengah",
+        "Sulawesi Barat",
+        "Sulawesi Tenggara",
+        "Sulawesi Selatan"
+      ],
+      "answer": "Sulawesi Selatan",
+      "aliases": [
+        "sulawesi selatan"
+      ],
+      "explanation": "Rante Mario di Pegunungan Latimojong, Sulawesi Selatan, adalah titik tertinggi Sulawesi."
+    },
+    {
+      "id": "TIND-0149",
+      "no": 149,
+      "concept": "indonesia:binaiya-highest-mountain-maluku",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung Binaiya, gunung tertinggi di Maluku, berada di pulau apa?",
+      "choices": [
+        "Seram",
+        "Halmahera",
+        "Buru",
+        "Ambon"
+      ],
+      "answer": "Seram",
+      "aliases": [
+        "seram"
+      ],
+      "explanation": "Binaiya menjulang di Pulau Seram."
+    },
+    {
+      "id": "TIND-0150",
+      "no": 150,
+      "concept": "indonesia:bukit-raya-highest-indonesian-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung tertinggi di Kalimantan Indonesia adalah apa?",
+      "choices": [
+        "Gunung Kinabalu",
+        "Bukit Raya",
+        "Gunung Murud",
+        "Bukit Baka"
+      ],
+      "answer": "Bukit Raya",
+      "aliases": [
+        "bukit raya"
+      ],
+      "explanation": "Bukit Raya di perbatasan Kalimantan Tengah dan Barat adalah puncak tertinggi di Kalimantan Indonesia."
+    },
+    {
+      "id": "TIND-0151",
+      "no": 151,
+      "concept": "indonesia:klabat-highest-north-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Gunung tertinggi di Sulawesi Utara adalah apa?",
+      "choices": [
+        "Gunung Lokon",
+        "Gunung Soputan",
+        "Gunung Klabat",
+        "Gunung Mahawu"
+      ],
+      "answer": "Gunung Klabat",
+      "aliases": [
+        "gunung klabat"
+      ],
+      "explanation": "Gunung Klabat dekat Bitung adalah puncak tertinggi Sulawesi Utara."
+    },
+    {
+      "id": "TIND-0152",
+      "no": 152,
+      "concept": "indonesia:sentani-lake-papua",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Danau Sentani adalah danau besar di provinsi apa?",
+      "choices": [
+        "Papua Barat",
+        "Papua Tengah",
+        "Papua Selatan",
+        "Papua"
+      ],
+      "answer": "Papua",
+      "aliases": [
+        "papua"
+      ],
+      "explanation": "Danau Sentani terletak di sebelah barat Jayapura, Provinsi Papua."
+    },
+    {
+      "id": "TIND-0153",
+      "no": 153,
+      "concept": "indonesia:poso-lake-central-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Danau Poso terletak di provinsi apa?",
+      "choices": [
+        "Sulawesi Tengah",
+        "Sulawesi Selatan",
+        "Sulawesi Utara",
+        "Gorontalo"
+      ],
+      "answer": "Sulawesi Tengah",
+      "aliases": [
+        "sulawesi tengah"
+      ],
+      "explanation": "Danau Poso berada di Sulawesi Tengah."
+    },
+    {
+      "id": "TIND-0154",
+      "no": 154,
+      "concept": "indonesia:tempe-lake-south-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Danau Tempe adalah danau dangkal di provinsi apa?",
+      "choices": [
+        "Sulawesi Tengah",
+        "Sulawesi Selatan",
+        "Sulawesi Barat",
+        "Sulawesi Tenggara"
+      ],
+      "answer": "Sulawesi Selatan",
+      "aliases": [
+        "sulawesi selatan"
+      ],
+      "explanation": "Danau Tempe berada di Sulawesi Selatan dekat Sengkang."
+    },
+    {
+      "id": "TIND-0155",
+      "no": 155,
+      "concept": "indonesia:maninjau-lake-west-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Danau Maninjau, sebuah danau kawah, berada di provinsi apa?",
+      "choices": [
+        "Sumatra Utara",
+        "Aceh",
+        "Sumatra Barat",
+        "Jambi"
+      ],
+      "answer": "Sumatra Barat",
+      "aliases": [
+        "sumatra barat"
+      ],
+      "explanation": "Maninjau adalah danau kaldera di Sumatra Barat."
+    },
+    {
+      "id": "TIND-0156",
+      "no": 156,
+      "concept": "indonesia:ranau-lake-south-sumatra-lampung-border",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Danau Ranau terletak di perbatasan Sumatra Selatan dengan provinsi apa?",
+      "choices": [
+        "Bengkulu",
+        "Jambi",
+        "Banten",
+        "Lampung"
+      ],
+      "answer": "Lampung",
+      "aliases": [
+        "lampung"
+      ],
+      "explanation": "Danau Ranau berada di perbatasan Sumatra Selatan dan Lampung."
+    },
+    {
+      "id": "TIND-0157",
+      "no": 157,
+      "concept": "indonesia:laut-tawar-lake-aceh",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Danau Laut Tawar dekat Takengon berada di provinsi apa?",
+      "choices": [
+        "Aceh",
+        "Sumatra Utara",
+        "Sumatra Barat",
+        "Riau"
+      ],
+      "answer": "Aceh",
+      "aliases": [
+        "aceh"
+      ],
+      "explanation": "Laut Tawar adalah danau dataran tinggi di Aceh."
+    },
+    {
+      "id": "TIND-0158",
+      "no": 158,
+      "concept": "indonesia:mahakam-river-east-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai Mahakam mengalir melalui Samarinda di provinsi apa?",
+      "choices": [
+        "Kalimantan Selatan",
+        "Kalimantan Timur",
+        "Kalimantan Tengah",
+        "Kalimantan Barat"
+      ],
+      "answer": "Kalimantan Timur",
+      "aliases": [
+        "kalimantan timur"
+      ],
+      "explanation": "Mahakam adalah sungai besar Kalimantan Timur."
+    },
+    {
+      "id": "TIND-0159",
+      "no": 159,
+      "concept": "indonesia:barito-river-banjarmasin",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai apa yang mengalir melewati Banjarmasin di Kalimantan Selatan?",
+      "choices": [
+        "Sungai Mahakam",
+        "Sungai Kapuas",
+        "Sungai Barito",
+        "Sungai Kahayan"
+      ],
+      "answer": "Sungai Barito",
+      "aliases": [
+        "sungai barito"
+      ],
+      "explanation": "Banjarmasin berada di sistem Sungai Barito."
+    },
+    {
+      "id": "TIND-0160",
+      "no": 160,
+      "concept": "indonesia:batang-hari-longest-river-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai terpanjang di Pulau Sumatra adalah apa?",
+      "choices": [
+        "Sungai Musi",
+        "Sungai Kampar",
+        "Sungai Indragiri",
+        "Batang Hari"
+      ],
+      "answer": "Batang Hari",
+      "aliases": [
+        "batang hari"
+      ],
+      "explanation": "Batang Hari mengalir melalui Jambi ke laut dan merupakan sungai terpanjang di Sumatra."
+    },
+    {
+      "id": "TIND-0161",
+      "no": 161,
+      "concept": "indonesia:bengawan-solo-longest-river-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai terpanjang di Jawa adalah apa?",
+      "choices": [
+        "Bengawan Solo",
+        "Sungai Brantas",
+        "Sungai Citarum",
+        "Sungai Progo"
+      ],
+      "answer": "Bengawan Solo",
+      "aliases": [
+        "bengawan solo"
+      ],
+      "explanation": "Bengawan Solo mengalir dari Jawa Tengah ke Laut Jawa dekat Gresik."
+    },
+    {
+      "id": "TIND-0162",
+      "no": 162,
+      "concept": "indonesia:brantas-river-east-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai Brantas mengalir melalui Kediri dan Mojokerto di provinsi apa?",
+      "choices": [
+        "Jawa Tengah",
+        "Jawa Timur",
+        "Jawa Barat",
+        "Bali"
+      ],
+      "answer": "Jawa Timur",
+      "aliases": [
+        "jawa timur"
+      ],
+      "explanation": "Brantas adalah sungai utama Jawa Timur."
+    },
+    {
+      "id": "TIND-0163",
+      "no": 163,
+      "concept": "indonesia:citarum-river-west-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai Citarum, yang dibendung Bendungan Jatiluhur, berada di provinsi apa?",
+      "choices": [
+        "Jawa Tengah",
+        "Banten",
+        "Jawa Barat",
+        "Jakarta"
+      ],
+      "answer": "Jawa Barat",
+      "aliases": [
+        "jawa barat"
+      ],
+      "explanation": "Citarum mengalir melalui Jawa Barat ke Laut Jawa."
+    },
+    {
+      "id": "TIND-0164",
+      "no": 164,
+      "concept": "indonesia:asahan-river-lake-toba-outflow",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai apa yang merupakan aliran keluar utama Danau Toba?",
+      "choices": [
+        "Sungai Barumun",
+        "Batang Hari",
+        "Sungai Kampar",
+        "Sungai Asahan"
+      ],
+      "answer": "Sungai Asahan",
+      "aliases": [
+        "sungai asahan"
+      ],
+      "explanation": "Sungai Asahan mengalirkan air Danau Toba menuju Selat Malaka."
+    },
+    {
+      "id": "TIND-0165",
+      "no": 165,
+      "concept": "indonesia:mamberamo-river-papua",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Mamberamo adalah sungai besar yang mengalir ke pantai utara pulau apa?",
+      "choices": [
+        "Papua",
+        "Sulawesi",
+        "Kalimantan",
+        "Halmahera"
+      ],
+      "answer": "Papua",
+      "aliases": [
+        "papua"
+      ],
+      "explanation": "Mamberamo mengalir dari Papua bagian utara ke pantai Pasifik."
+    },
+    {
+      "id": "TIND-0166",
+      "no": 166,
+      "concept": "indonesia:thirty-eight-provinces",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Indonesia saat ini terbagi menjadi berapa provinsi?",
+      "choices": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "answer": "38",
+      "aliases": [
+        "38"
+      ],
+      "explanation": "Indonesia memiliki 38 provinsi sejak Papua Barat Daya menjadi provinsi ke-38 pada 2022."
+    },
+    {
+      "id": "TIND-0167",
+      "no": 167,
+      "concept": "indonesia:lombok-strait-bali-lombok",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Selat apa yang memisahkan Bali dan Lombok?",
+      "choices": [
+        "Selat Alas",
+        "Selat Bali",
+        "Selat Lombok",
+        "Selat Sape"
+      ],
+      "answer": "Selat Lombok",
+      "aliases": [
+        "selat lombok"
+      ],
+      "explanation": "Selat Lombok memisahkan Bali dari Lombok dan menandai sebagian Garis Wallace."
+    },
+    {
+      "id": "TIND-0168",
+      "no": 168,
+      "concept": "indonesia:karimata-strait-kalimantan-belitung",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Selat apa yang memisahkan Kalimantan dari Pulau Belitung?",
+      "choices": [
+        "Selat Gaspar",
+        "Selat Bangka",
+        "Selat Makassar",
+        "Selat Karimata"
+      ],
+      "answer": "Selat Karimata",
+      "aliases": [
+        "selat karimata"
+      ],
+      "explanation": "Selat Karimata menghubungkan Laut Cina Selatan dengan Laut Jawa antara Kalimantan dan Belitung."
+    },
+    {
+      "id": "TIND-0169",
+      "no": 169,
+      "concept": "indonesia:bangka-strait-sumatra-bangka",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Selat apa yang memisahkan Sumatra dari Pulau Bangka?",
+      "choices": [
+        "Selat Bangka",
+        "Selat Gaspar",
+        "Selat Karimata",
+        "Selat Rupat"
+      ],
+      "answer": "Selat Bangka",
+      "aliases": [
+        "selat bangka"
+      ],
+      "explanation": "Selat Bangka terletak antara Sumatra dan Bangka."
+    },
+    {
+      "id": "TIND-0170",
+      "no": 170,
+      "concept": "indonesia:banda-sea-maluku-islands",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Laut Banda terutama dikelilingi kelompok pulau apa?",
+      "choices": [
+        "Kepulauan Sunda Kecil",
+        "Kepulauan Maluku",
+        "Kepulauan Riau",
+        "Kepulauan Mentawai"
+      ],
+      "answer": "Kepulauan Maluku",
+      "aliases": [
+        "kepulauan maluku"
+      ],
+      "explanation": "Laut Banda terletak di antara Kepulauan Maluku."
+    },
+    {
+      "id": "TIND-0171",
+      "no": 171,
+      "concept": "indonesia:arafura-sea-south-of-papua",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Laut apa yang terletak di selatan Papua, antara Indonesia dan Australia?",
+      "choices": [
+        "Laut Banda",
+        "Laut Sulawesi",
+        "Laut Arafura",
+        "Laut Jawa"
+      ],
+      "answer": "Laut Arafura",
+      "aliases": [
+        "laut arafura"
+      ],
+      "explanation": "Laut Arafura berada di selatan Papua dan utara Australia."
+    },
+    {
+      "id": "TIND-0172",
+      "no": 172,
+      "concept": "indonesia:celebes-sea-north-of-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Laut apa yang terletak di utara Sulawesi?",
+      "choices": [
+        "Laut Banda",
+        "Laut Flores",
+        "Laut Maluku",
+        "Laut Sulawesi"
+      ],
+      "answer": "Laut Sulawesi",
+      "aliases": [
+        "laut sulawesi"
+      ],
+      "explanation": "Laut Sulawesi berada di utara Pulau Sulawesi."
+    },
+    {
+      "id": "TIND-0173",
+      "no": 173,
+      "concept": "indonesia:ujung-kulon-javan-rhino",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Ujung Kulon adalah benteng terakhir hewan apa?",
+      "choices": [
+        "Badak Jawa",
+        "Harimau Sumatra",
+        "Orangutan Kalimantan",
+        "Komodo"
+      ],
+      "answer": "Badak Jawa",
+      "aliases": [
+        "badak jawa"
+      ],
+      "explanation": "Ujung Kulon di Banten melindungi badak Jawa yang sangat terancam punah."
+    },
+    {
+      "id": "TIND-0174",
+      "no": 174,
+      "concept": "indonesia:gunung-leuser-sumatran-orangutan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Gunung Leuser adalah habitat penting kera apa?",
+      "choices": [
+        "Orangutan Kalimantan",
+        "Orangutan Sumatra",
+        "Owa Jawa",
+        "Tarsius"
+      ],
+      "answer": "Orangutan Sumatra",
+      "aliases": [
+        "orangutan sumatra"
+      ],
+      "explanation": "Leuser di Aceh dan Sumatra Utara melindungi orangutan Sumatra."
+    },
+    {
+      "id": "TIND-0175",
+      "no": 175,
+      "concept": "indonesia:way-kambas-lampung-elephants",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Way Kambas, yang dikenal dengan gajahnya, berada di provinsi apa?",
+      "choices": [
+        "Sumatra Selatan",
+        "Bengkulu",
+        "Lampung",
+        "Jambi"
+      ],
+      "answer": "Lampung",
+      "aliases": [
+        "lampung"
+      ],
+      "explanation": "Way Kambas berada di Lampung bagian timur."
+    },
+    {
+      "id": "TIND-0176",
+      "no": 176,
+      "concept": "indonesia:tanjung-puting-central-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Tanjung Puting, yang terkenal dengan orangutannya, berada di provinsi apa?",
+      "choices": [
+        "Kalimantan Barat",
+        "Kalimantan Timur",
+        "Kalimantan Selatan",
+        "Kalimantan Tengah"
+      ],
+      "answer": "Kalimantan Tengah",
+      "aliases": [
+        "kalimantan tengah"
+      ],
+      "explanation": "Tanjung Puting berada di pantai selatan Kalimantan Tengah."
+    },
+    {
+      "id": "TIND-0177",
+      "no": 177,
+      "concept": "indonesia:baluran-east-java-savanna",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Baluran, yang dikenal dengan savananya, berada di provinsi apa?",
+      "choices": [
+        "Jawa Timur",
+        "Jawa Tengah",
+        "Bali",
+        "Jawa Barat"
+      ],
+      "answer": "Jawa Timur",
+      "aliases": [
+        "jawa timur"
+      ],
+      "explanation": "Savana Bekol di Baluran berada di Jawa Timur bagian timur."
+    },
+    {
+      "id": "TIND-0178",
+      "no": 178,
+      "concept": "indonesia:bali-barat-bali-starling",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Bali Barat adalah rumah alami burung terancam apa?",
+      "choices": [
+        "Maleo",
+        "Jalak Bali",
+        "Cenderawasih",
+        "Elang Jawa"
+      ],
+      "answer": "Jalak Bali",
+      "aliases": [
+        "jalak bali"
+      ],
+      "explanation": "Jalak Bali yang putih endemik Pulau Bali, dengan populasi liar alaminya terutama di Taman Nasional Bali Barat."
+    },
+    {
+      "id": "TIND-0179",
+      "no": 179,
+      "concept": "indonesia:lorentz-largest-national-park-indonesia",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman nasional terbesar di Indonesia, di Papua, adalah apa?",
+      "choices": [
+        "Taman Nasional Gunung Leuser",
+        "Taman Nasional Kayan Mentarang",
+        "Taman Nasional Lorentz",
+        "Taman Nasional Wasur"
+      ],
+      "answer": "Taman Nasional Lorentz",
+      "aliases": [
+        "taman nasional lorentz"
+      ],
+      "explanation": "Lorentz di Papua adalah taman nasional terbesar di Indonesia."
+    },
+    {
+      "id": "TIND-0180",
+      "no": 180,
+      "concept": "indonesia:teluk-cenderawasih-whale-sharks",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taman Nasional Teluk Cenderawasih terkenal dengan penampakan ikan raksasa apa?",
+      "choices": [
+        "Pari manta",
+        "Ikan mola-mola",
+        "Tuna sirip biru",
+        "Hiu paus"
+      ],
+      "answer": "Hiu paus",
+      "aliases": [
+        "hiu paus"
+      ],
+      "explanation": "Hiu paus berkumpul di sekitar bagan nelayan di Teluk Cenderawasih."
+    },
+    {
+      "id": "TIND-0181",
+      "no": 181,
+      "concept": "indonesia:taka-bonerate-atoll-south-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Taka Bonerate, salah satu atol terbesar di dunia, berada di provinsi apa?",
+      "choices": [
+        "Sulawesi Selatan",
+        "Sulawesi Tenggara",
+        "Sulawesi Tengah",
+        "Nusa Tenggara Timur"
+      ],
+      "answer": "Sulawesi Selatan",
+      "aliases": [
+        "sulawesi selatan"
+      ],
+      "explanation": "Taka Bonerate terletak di selatan Sulawesi Selatan di Laut Flores."
+    },
+    {
+      "id": "TIND-0182",
+      "no": 182,
+      "concept": "indonesia:karimunjawa-central-java-archipelago",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Kepulauan Karimunjawa, sebuah taman nasional, termasuk provinsi apa?",
+      "choices": [
+        "Jawa Timur",
+        "Jawa Tengah",
+        "Jawa Barat",
+        "Banten"
+      ],
+      "answer": "Jawa Tengah",
+      "aliases": [
+        "jawa tengah"
+      ],
+      "explanation": "Karimunjawa terletak di Laut Jawa di utara Jepara, Jawa Tengah."
+    },
+    {
+      "id": "TIND-0183",
+      "no": 183,
+      "concept": "indonesia:proboscis-monkey-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Bekantan adalah hewan endemik pulau apa?",
+      "choices": [
+        "Sumatra",
+        "Sulawesi",
+        "Kalimantan",
+        "Jawa"
+      ],
+      "answer": "Kalimantan",
+      "aliases": [
+        "kalimantan"
+      ],
+      "explanation": "Bekantan hidup di hutan pesisir dan tepi sungai Kalimantan."
+    },
+    {
+      "id": "TIND-0184",
+      "no": 184,
+      "concept": "indonesia:anoa-endemic-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Anoa, kerbau liar kecil, terutama endemik pulau besar apa?",
+      "choices": [
+        "Kalimantan",
+        "Sumatra",
+        "Jawa",
+        "Sulawesi"
+      ],
+      "answer": "Sulawesi",
+      "aliases": [
+        "sulawesi"
+      ],
+      "explanation": "Anoa hidup di hutan Sulawesi dan Pulau Buton di dekatnya."
+    },
+    {
+      "id": "TIND-0185",
+      "no": 185,
+      "concept": "indonesia:bird-of-paradise-papua",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Burung cenderawasih paling terkenal berasal dari daerah mana di Indonesia?",
+      "choices": [
+        "Papua",
+        "Bali",
+        "Jawa",
+        "Kalimantan"
+      ],
+      "answer": "Papua",
+      "aliases": [
+        "papua"
+      ],
+      "explanation": "Banyak cenderawasih hidup di hutan hujan Papua."
+    },
+    {
+      "id": "TIND-0186",
+      "no": 186,
+      "concept": "indonesia:tree-kangaroo-papua",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Kanguru pohon di Indonesia hidup di hutan hujan daerah mana?",
+      "choices": [
+        "Sulawesi",
+        "Papua",
+        "Maluku",
+        "Kalimantan"
+      ],
+      "answer": "Papua",
+      "aliases": [
+        "papua"
+      ],
+      "explanation": "Kanguru pohon menghuni hutan hujan pegunungan Papua."
+    },
+    {
+      "id": "TIND-0187",
+      "no": 187,
+      "concept": "indonesia:rafflesia-arnoldii-bengkulu-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Rafflesia arnoldii, bunga terbesar di dunia, tumbuh di hutan hujan pulau apa?",
+      "choices": [
+        "Jawa",
+        "Kalimantan",
+        "Sumatra",
+        "Sulawesi"
+      ],
+      "answer": "Sumatra",
+      "aliases": [
+        "sumatra"
+      ],
+      "explanation": "Rafflesia arnoldii ditemukan di Sumatra, terkenal di Bengkulu."
+    },
+    {
+      "id": "TIND-0188",
+      "no": 188,
+      "concept": "indonesia:wallace-line-bali-lombok",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Garis Wallace, yang memisahkan fauna Asia dan Australasia, melewati antara pasangan pulau apa?",
+      "choices": [
+        "Jawa dan Bali",
+        "Lombok dan Sumbawa",
+        "Sumatra dan Jawa",
+        "Bali dan Lombok"
+      ],
+      "answer": "Bali dan Lombok",
+      "aliases": [
+        "bali dan lombok"
+      ],
+      "explanation": "Garis Wallace melewati Selat Lombok antara Bali dan Lombok."
+    },
+    {
+      "id": "TIND-0189",
+      "no": 189,
+      "concept": "indonesia:equator-crosses-sumatra-kalimantan-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Kelompok pulau besar Indonesia mana yang dilalui garis khatulistiwa?",
+      "choices": [
+        "Sumatra, Kalimantan, dan Sulawesi",
+        "Jawa, Bali, dan Lombok",
+        "Flores, Sumba, dan Timor",
+        "Madura, Bangka, dan Belitung"
+      ],
+      "answer": "Sumatra, Kalimantan, dan Sulawesi",
+      "aliases": [
+        "sumatra, kalimantan, dan sulawesi"
+      ],
+      "explanation": "Khatulistiwa melewati Sumatra, Kalimantan, dan Sulawesi, sedangkan Jawa dan Sunda Kecil berada di selatannya."
+    },
+    {
+      "id": "TIND-0190",
+      "no": 190,
+      "concept": "indonesia:bonjol-equator-west-sumatra",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Kota Bonjol, yang dilalui garis khatulistiwa, berada di provinsi apa?",
+      "choices": [
+        "Sumatra Utara",
+        "Sumatra Barat",
+        "Riau",
+        "Aceh"
+      ],
+      "answer": "Sumatra Barat",
+      "aliases": [
+        "sumatra barat"
+      ],
+      "explanation": "Bonjol di Pasaman, Sumatra Barat, berada tepat di garis khatulistiwa."
+    },
+    {
+      "id": "TIND-0191",
+      "no": 191,
+      "concept": "indonesia:kuta-beach-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Pantai Kuta, yang terkenal untuk berselancar, berada di pulau apa?",
+      "choices": [
+        "Lombok",
+        "Jawa",
+        "Bali",
+        "Flores"
+      ],
+      "answer": "Bali",
+      "aliases": [
+        "bali"
+      ],
+      "explanation": "Kuta adalah pantai selancar terkenal di Bali dekat Denpasar."
+    },
+    {
+      "id": "TIND-0192",
+      "no": 192,
+      "concept": "indonesia:parangtritis-beach-yogyakarta-south-coast",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Pantai Parangtritis terletak di pantai selatan daerah mana?",
+      "choices": [
+        "Jawa Tengah",
+        "Jawa Timur",
+        "Banten",
+        "Yogyakarta"
+      ],
+      "answer": "Yogyakarta",
+      "aliases": [
+        "yogyakarta"
+      ],
+      "explanation": "Parangtritis menghadap Samudra Hindia di selatan Yogyakarta."
+    },
+    {
+      "id": "TIND-0193",
+      "no": 193,
+      "concept": "indonesia:pangandaran-beach-west-java",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Pantai Pangandaran adalah tempat wisata terkenal di pantai selatan provinsi apa?",
+      "choices": [
+        "Jawa Barat",
+        "Jawa Tengah",
+        "Banten",
+        "Jawa Timur"
+      ],
+      "answer": "Jawa Barat",
+      "aliases": [
+        "jawa barat"
+      ],
+      "explanation": "Pangandaran berada di pantai Samudra Hindia Jawa Barat."
+    },
+    {
+      "id": "TIND-0194",
+      "no": 194,
+      "concept": "indonesia:tanjung-bira-beach-south-sulawesi",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Tanjung Bira, yang dikenal dengan pasir putih dan kapal phinisi, berada di provinsi apa?",
+      "choices": [
+        "Sulawesi Tenggara",
+        "Sulawesi Selatan",
+        "Sulawesi Tengah",
+        "Sulawesi Barat"
+      ],
+      "answer": "Sulawesi Selatan",
+      "aliases": [
+        "sulawesi selatan"
+      ],
+      "explanation": "Tanjung Bira berada di ujung selatan Sulawesi Selatan."
+    },
+    {
+      "id": "TIND-0195",
+      "no": 195,
+      "concept": "indonesia:derawan-islands-east-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Kepulauan Derawan, yang dikenal dengan penyu lautnya, termasuk provinsi apa?",
+      "choices": [
+        "Kalimantan Utara",
+        "Kalimantan Selatan",
+        "Kalimantan Timur",
+        "Sulawesi Tengah"
+      ],
+      "answer": "Kalimantan Timur",
+      "aliases": [
+        "kalimantan timur"
+      ],
+      "explanation": "Derawan terletak di lepas pantai Kalimantan Timur di Laut Sulawesi."
+    },
+    {
+      "id": "TIND-0196",
+      "no": 196,
+      "concept": "indonesia:soekarno-hatta-airport-tangerang-banten",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Bandara Internasional Soekarno-Hatta, yang melayani Jakarta, terletak di provinsi apa?",
+      "choices": [
+        "Jakarta",
+        "Jawa Barat",
+        "Lampung",
+        "Banten"
+      ],
+      "answer": "Banten",
+      "aliases": [
+        "banten"
+      ],
+      "explanation": "Bandara Soekarno-Hatta berada di Tangerang, Banten."
+    },
+    {
+      "id": "TIND-0197",
+      "no": 197,
+      "concept": "indonesia:ngurah-rai-airport-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Bandara Internasional Ngurah Rai melayani pulau apa?",
+      "choices": [
+        "Bali",
+        "Lombok",
+        "Jawa",
+        "Flores"
+      ],
+      "answer": "Bali",
+      "aliases": [
+        "bali"
+      ],
+      "explanation": "Bandara Ngurah Rai berada di Tuban dekat Kuta, Bali."
+    },
+    {
+      "id": "TIND-0198",
+      "no": 198,
+      "concept": "indonesia:garuda-wisnu-kencana-statue-bali",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Patung Garuda Wisnu Kencana, yang menggambarkan Wisnu menunggang Garuda, berdiri di pulau apa?",
+      "choices": [
+        "Jawa",
+        "Bali",
+        "Lombok",
+        "Sumatra"
+      ],
+      "answer": "Bali",
+      "aliases": [
+        "bali"
+      ],
+      "explanation": "Patung GWK berdiri di perbukitan kapur Bali bagian selatan."
+    },
+    {
+      "id": "TIND-0199",
+      "no": 199,
+      "concept": "indonesia:youtefa-bridge-jayapura",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "landmarks"
+      ],
+      "prompt": "Jembatan Youtefa melintasi Teluk Youtefa di kota apa?",
+      "choices": [
+        "Sorong",
+        "Manokwari",
+        "Jayapura",
+        "Merauke"
+      ],
+      "answer": "Jayapura",
+      "aliases": [
+        "jayapura"
+      ],
+      "explanation": "Jembatan Youtefa menghubungkan bagian-bagian Jayapura melintasi teluk."
+    },
+    {
+      "id": "TIND-0200",
+      "no": 200,
+      "concept": "indonesia:fort-rotterdam-makassar",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "landmarks",
+        "history"
+      ],
+      "prompt": "Benteng Rotterdam, benteng peninggalan kolonial Belanda, berada di kota Indonesia mana?",
+      "choices": [
+        "Makassar",
+        "Manado",
+        "Banjarmasin",
+        "Pontianak"
+      ],
+      "answer": "Makassar",
+      "aliases": [
+        "makassar"
+      ],
+      "explanation": "Benteng Rotterdam berdiri di pesisir Makassar, Sulawesi Selatan."
+    },
+    {
+      "id": "TIND-0201",
+      "no": 201,
+      "concept": "indonesia:pendet-dance-bali-welcoming",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Pendet adalah tarian penyambutan dari daerah mana?",
+      "choices": [
+        "Bali",
+        "Jawa",
+        "Aceh",
+        "Sulawesi Selatan"
+      ],
+      "answer": "Bali",
+      "aliases": [
+        "bali"
+      ],
+      "explanation": "Tari Pendet berasal dari Bali dan kini sering dibawakan untuk menyambut tamu."
+    },
+    {
+      "id": "TIND-0202",
+      "no": 202,
+      "concept": "indonesia:serimpi-javanese-court-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Serimpi adalah tarian klasik keraton dari suku apa?",
+      "choices": [
+        "Suku Sunda",
+        "Suku Jawa",
+        "Suku Bali",
+        "Suku Melayu"
+      ],
+      "answer": "Suku Jawa",
+      "aliases": [
+        "suku jawa"
+      ],
+      "explanation": "Serimpi adalah tari klasik keraton Jawa dengan gerakan yang halus dan anggun."
+    },
+    {
+      "id": "TIND-0203",
+      "no": 203,
+      "concept": "indonesia:merak-dance-peacock-movements",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Gerakan Tari Merak meniru tingkah hewan apa?",
+      "choices": [
+        "Rusa",
+        "Harimau",
+        "Burung merak",
+        "Elang"
+      ],
+      "answer": "Burung merak",
+      "aliases": [
+        "burung merak"
+      ],
+      "explanation": "Tari Merak dari Jawa Barat meniru gerakan burung merak yang memamerkan bulunya."
+    },
+    {
+      "id": "TIND-0204",
+      "no": 204,
+      "concept": "indonesia:tor-tor-batak-toba-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Tor-Tor adalah tarian tradisional suku apa?",
+      "choices": [
+        "Suku Minangkabau",
+        "Suku Aceh",
+        "Suku Melayu",
+        "Suku Batak Toba"
+      ],
+      "answer": "Suku Batak Toba",
+      "aliases": [
+        "suku batak toba"
+      ],
+      "explanation": "Tor-Tor adalah tari upacara suku Batak Toba di Sumatra Utara."
+    },
+    {
+      "id": "TIND-0205",
+      "no": 205,
+      "concept": "indonesia:pakarena-makassar-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Pakarena adalah tarian tradisional suku apa?",
+      "choices": [
+        "Suku Makassar",
+        "Suku Bugis",
+        "Suku Minahasa",
+        "Suku Dayak"
+      ],
+      "answer": "Suku Makassar",
+      "aliases": [
+        "suku makassar"
+      ],
+      "explanation": "Pakarena berasal dari masyarakat Makassar di Gowa, Sulawesi Selatan."
+    },
+    {
+      "id": "TIND-0206",
+      "no": 206,
+      "concept": "indonesia:maengket-minahasa-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Maengket adalah tarian syukur panen suku apa?",
+      "choices": [
+        "Suku Gorontalo",
+        "Suku Minahasa",
+        "Suku Mongondow",
+        "Suku Sangir"
+      ],
+      "answer": "Suku Minahasa",
+      "aliases": [
+        "suku minahasa"
+      ],
+      "explanation": "Maengket adalah tari syukur panen suku Minahasa di Sulawesi Utara."
+    },
+    {
+      "id": "TIND-0207",
+      "no": 207,
+      "concept": "indonesia:cakalele-maluku-war-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Cakalele adalah tarian perang dari kepulauan mana?",
+      "choices": [
+        "Pulau Bali",
+        "Pulau Papua",
+        "Kepulauan Maluku",
+        "Pulau Kalimantan"
+      ],
+      "answer": "Kepulauan Maluku",
+      "aliases": [
+        "kepulauan maluku"
+      ],
+      "explanation": "Cakalele adalah tari perang dari Maluku, dibawakan dengan parang dan perisai."
+    },
+    {
+      "id": "TIND-0208",
+      "no": 208,
+      "concept": "indonesia:yospan-papua-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Yospan berasal dari daerah mana?",
+      "choices": [
+        "Maluku",
+        "Nusa Tenggara Timur",
+        "Sulawesi",
+        "Papua"
+      ],
+      "answer": "Papua",
+      "aliases": [
+        "papua"
+      ],
+      "explanation": "Yospan adalah tari pergaulan dari Papua, gabungan Yosim dan Pancar."
+    },
+    {
+      "id": "TIND-0209",
+      "no": 209,
+      "concept": "indonesia:zapin-malay-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Zapin adalah tarian tradisional suku apa?",
+      "choices": [
+        "Suku Melayu",
+        "Suku Betawi",
+        "Suku Madura",
+        "Suku Sasak"
+      ],
+      "answer": "Suku Melayu",
+      "aliases": [
+        "suku melayu"
+      ],
+      "explanation": "Zapin berkembang di masyarakat Melayu pesisir Sumatra dan Kalimantan."
+    },
+    {
+      "id": "TIND-0210",
+      "no": 210,
+      "concept": "indonesia:hudoq-dayak-harvest-mask-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari topeng panen Hudoq adalah tradisi suku apa?",
+      "choices": [
+        "Suku Toraja",
+        "Suku Dayak",
+        "Suku Asmat",
+        "Suku Baduy"
+      ],
+      "answer": "Suku Dayak",
+      "aliases": [
+        "suku dayak"
+      ],
+      "explanation": "Hudoq adalah tari topeng suku Dayak untuk memohon panen yang baik."
+    },
+    {
+      "id": "TIND-0211",
+      "no": 211,
+      "concept": "indonesia:gandrung-banyuwangi-dance",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tari Gandrung berasal dari daerah mana di Jawa Timur?",
+      "choices": [
+        "Malang",
+        "Kediri",
+        "Banyuwangi",
+        "Jember"
+      ],
+      "answer": "Banyuwangi",
+      "aliases": [
+        "banyuwangi"
+      ],
+      "explanation": "Gandrung adalah tari khas Banyuwangi di ujung timur Pulau Jawa."
+    },
+    {
+      "id": "TIND-0212",
+      "no": 212,
+      "concept": "indonesia:talempong-minangkabau-kettle-gongs",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Alat musik talempong terdiri atas apa?",
+      "choices": [
+        "Suling bambu",
+        "Kecapi petik",
+        "Rebana",
+        "Gong-gong kecil berbentuk ketel"
+      ],
+      "answer": "Gong-gong kecil berbentuk ketel",
+      "aliases": [
+        "gong-gong kecil berbentuk ketel"
+      ],
+      "explanation": "Talempong adalah perangkat gong kecil Minangkabau yang dipukul dengan stik."
+    },
+    {
+      "id": "TIND-0213",
+      "no": 213,
+      "concept": "indonesia:sape-dayak-lute",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Sape adalah alat musik petik tradisional suku apa?",
+      "choices": [
+        "Suku Dayak",
+        "Suku Batak",
+        "Suku Toraja",
+        "Suku Asmat"
+      ],
+      "answer": "Suku Dayak",
+      "aliases": [
+        "suku dayak"
+      ],
+      "explanation": "Sape adalah kecapi petik suku Dayak di pedalaman Kalimantan."
+    },
+    {
+      "id": "TIND-0214",
+      "no": 214,
+      "concept": "indonesia:kecapi-sundanese-plucked-string",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Kecapi Sunda termasuk alat musik jenis apa?",
+      "choices": [
+        "Alat musik tiup bambu",
+        "Alat musik petik berdawai",
+        "Gong yang dipukul",
+        "Alat musik gesek"
+      ],
+      "answer": "Alat musik petik berdawai",
+      "aliases": [
+        "alat musik petik berdawai"
+      ],
+      "explanation": "Kecapi Sunda dimainkan dengan cara dipetik untuk mengiringi tembang."
+    },
+    {
+      "id": "TIND-0215",
+      "no": 215,
+      "concept": "indonesia:gambus-malay-arab-influence",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Gambus Melayu dipengaruhi musik dari budaya apa?",
+      "choices": [
+        "Tionghoa",
+        "Portugis",
+        "Arab",
+        "India"
+      ],
+      "answer": "Arab",
+      "aliases": [
+        "arab"
+      ],
+      "explanation": "Gambus adalah kecapi Melayu yang berkerabat dengan oud dari dunia Arab."
+    },
+    {
+      "id": "TIND-0216",
+      "no": 216,
+      "concept": "indonesia:karinding-sundanese-jaw-harp",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Karinding dari tanah Sunda termasuk alat musik jenis apa?",
+      "choices": [
+        "Suling hidung",
+        "Terompet bambu",
+        "Kentongan",
+        "Harpa mulut"
+      ],
+      "answer": "Harpa mulut",
+      "aliases": [
+        "harpa mulut"
+      ],
+      "explanation": "Karinding adalah harpa mulut Sunda dari bambu atau pelepah aren."
+    },
+    {
+      "id": "TIND-0217",
+      "no": 217,
+      "concept": "indonesia:panting-banjar-lute",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Panting adalah alat musik petik suku apa?",
+      "choices": [
+        "Suku Banjar",
+        "Suku Bugis",
+        "Suku Sasak",
+        "Suku Aceh"
+      ],
+      "answer": "Suku Banjar",
+      "aliases": [
+        "suku banjar"
+      ],
+      "explanation": "Panting adalah kecapi petik suku Banjar di Kalimantan Selatan."
+    },
+    {
+      "id": "TIND-0218",
+      "no": 218,
+      "concept": "indonesia:gendang-beleq-sasak-drum",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Prosesi gendang beleq dengan drum besar adalah tradisi suku apa?",
+      "choices": [
+        "Suku Bali",
+        "Suku Sasak",
+        "Suku Sumbawa",
+        "Suku Bima"
+      ],
+      "answer": "Suku Sasak",
+      "aliases": [
+        "suku sasak"
+      ],
+      "explanation": "Gendang beleq adalah prosesi drum besar suku Sasak di Lombok."
+    },
+    {
+      "id": "TIND-0219",
+      "no": 219,
+      "concept": "indonesia:tanjidor-betawi-brass-ensemble",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Orkes tanjidor Betawi terutama memakai alat musik keluarga apa?",
+      "choices": [
+        "Alat musik gesek",
+        "Gamelan logam",
+        "Alat musik tiup logam",
+        "Alat musik bambu"
+      ],
+      "answer": "Alat musik tiup logam",
+      "aliases": [
+        "alat musik tiup logam"
+      ],
+      "explanation": "Tanjidor Betawi menonjolkan trompet, trombon, dan alat tiup logam lain."
+    },
+    {
+      "id": "TIND-0220",
+      "no": 220,
+      "concept": "indonesia:keroncong-portuguese-influence",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Musik keroncong dipengaruhi musik dari bangsa apa?",
+      "choices": [
+        "Belanda",
+        "Arab",
+        "Tionghoa",
+        "Portugis"
+      ],
+      "answer": "Portugis",
+      "aliases": [
+        "portugis"
+      ],
+      "explanation": "Keroncong berakar dari musik Portugis yang dibawa pelaut ke Nusantara."
+    },
+    {
+      "id": "TIND-0221",
+      "no": 221,
+      "concept": "indonesia:kebaya-womens-blouse",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Kebaya adalah pakaian berupa apa?",
+      "choices": [
+        "Blus perempuan",
+        "Jaket laki-laki",
+        "Penutup kepala",
+        "Kain sarung"
+      ],
+      "answer": "Blus perempuan",
+      "aliases": [
+        "blus perempuan"
+      ],
+      "explanation": "Kebaya adalah blus perempuan yang dipadukan dengan kain panjang atau sarung."
+    },
+    {
+      "id": "TIND-0222",
+      "no": 222,
+      "concept": "indonesia:blangkon-javanese-headgear",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Blangkon adalah penutup kepala laki-laki suku apa?",
+      "choices": [
+        "Suku Sunda",
+        "Suku Jawa",
+        "Suku Madura",
+        "Suku Bali"
+      ],
+      "answer": "Suku Jawa",
+      "aliases": [
+        "suku jawa"
+      ],
+      "explanation": "Blangkon adalah penutup kepala laki-laki Jawa dari kain batik."
+    },
+    {
+      "id": "TIND-0223",
+      "no": 223,
+      "concept": "indonesia:baduy-people-banten",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "ethnic-group"
+      ],
+      "prompt": "Suku Baduy tinggal terutama di provinsi mana?",
+      "choices": [
+        "Jawa Barat",
+        "Lampung",
+        "Banten",
+        "Jawa Tengah"
+      ],
+      "answer": "Banten",
+      "aliases": [
+        "banten"
+      ],
+      "explanation": "Suku Baduy tinggal di Kanekes, Kabupaten Lebak, Banten."
+    },
+    {
+      "id": "TIND-0224",
+      "no": 224,
+      "concept": "indonesia:baju-bodo-bugis-makassar-blouse",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Baju bodo adalah blus longgar perempuan suku apa?",
+      "choices": [
+        "Suku Minahasa",
+        "Suku Toraja",
+        "Suku Mandar",
+        "Suku Bugis-Makassar"
+      ],
+      "answer": "Suku Bugis-Makassar",
+      "aliases": [
+        "suku bugis-makassar"
+      ],
+      "explanation": "Baju bodo adalah pakaian perempuan Bugis-Makassar di Sulawesi Selatan."
+    },
+    {
+      "id": "TIND-0225",
+      "no": 225,
+      "concept": "indonesia:suntiang-minangkabau-bride-headdress",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Suntiang bertingkat keemasan dipakai pengantin perempuan suku apa?",
+      "choices": [
+        "Suku Minangkabau",
+        "Suku Melayu",
+        "Suku Batak",
+        "Suku Aceh"
+      ],
+      "answer": "Suku Minangkabau",
+      "aliases": [
+        "suku minangkabau"
+      ],
+      "explanation": "Suntiang adalah hiasan kepala bertingkat pengantin Minangkabau."
+    },
+    {
+      "id": "TIND-0226",
+      "no": 226,
+      "concept": "indonesia:siger-lampung-bride-headdress",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Siger keemasan mirip mahkota adalah hiasan pengantin dari daerah mana?",
+      "choices": [
+        "Bengkulu",
+        "Lampung",
+        "Jambi",
+        "Riau"
+      ],
+      "answer": "Lampung",
+      "aliases": [
+        "lampung"
+      ],
+      "explanation": "Siger adalah mahkota keemasan pengantin perempuan Lampung."
+    },
+    {
+      "id": "TIND-0227",
+      "no": 227,
+      "concept": "indonesia:noken-papua-woven-bag",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "craft"
+      ],
+      "prompt": "Tas anyaman noken berasal dari daerah mana?",
+      "choices": [
+        "Kalimantan",
+        "Sulawesi",
+        "Papua",
+        "Maluku"
+      ],
+      "answer": "Papua",
+      "aliases": [
+        "papua"
+      ],
+      "explanation": "Noken adalah tas anyaman serat kulit kayu dari Papua."
+    },
+    {
+      "id": "TIND-0228",
+      "no": 228,
+      "concept": "indonesia:tenun-ikat-threads-dyed-before-weaving",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "textile"
+      ],
+      "prompt": "Pada tenun ikat, motif dibuat dengan cara apa?",
+      "choices": [
+        "Kain diwarnai sesudah ditenun",
+        "Kain ditutup lilin sebelum dicelup",
+        "Benang emas disulam di atas kain",
+        "Benang diwarnai sebelum ditenun"
+      ],
+      "answer": "Benang diwarnai sebelum ditenun",
+      "aliases": [
+        "benang diwarnai sebelum ditenun"
+      ],
+      "explanation": "Pada ikat, benang diikat dan diwarnai lebih dulu, lalu ditenun menjadi motif."
+    },
+    {
+      "id": "TIND-0229",
+      "no": 229,
+      "concept": "indonesia:joglo-four-saka-guru-pillars",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "house"
+      ],
+      "prompt": "Rumah joglo ditopang berapa tiang utama saka guru?",
+      "choices": [
+        "Empat",
+        "Dua",
+        "Enam",
+        "Delapan"
+      ],
+      "answer": "Empat",
+      "aliases": [
+        "empat"
+      ],
+      "explanation": "Atap joglo ditopang empat tiang utama yang disebut saka guru."
+    },
+    {
+      "id": "TIND-0230",
+      "no": 230,
+      "concept": "indonesia:betang-longhouse-kalimantan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "house"
+      ],
+      "prompt": "Rumah panjang betang banyak ditemukan di pulau mana?",
+      "choices": [
+        "Sumatra",
+        "Kalimantan",
+        "Sulawesi",
+        "Papua"
+      ],
+      "answer": "Kalimantan",
+      "aliases": [
+        "kalimantan"
+      ],
+      "explanation": "Betang adalah rumah panjang suku Dayak di Kalimantan."
+    },
+    {
+      "id": "TIND-0231",
+      "no": 231,
+      "concept": "indonesia:krong-bade-aceh-stilt-house",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "house"
+      ],
+      "prompt": "Rumah panggung krong bade berasal dari daerah mana?",
+      "choices": [
+        "Riau",
+        "Jambi",
+        "Aceh",
+        "Lampung"
+      ],
+      "answer": "Aceh",
+      "aliases": [
+        "aceh"
+      ],
+      "explanation": "Krong bade adalah rumah panggung tradisional Aceh."
+    },
+    {
+      "id": "TIND-0232",
+      "no": 232,
+      "concept": "indonesia:rumah-limas-south-sumatra-tiered-floor",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "house"
+      ],
+      "prompt": "Rumah limas berlantai bertingkat berasal dari daerah mana?",
+      "choices": [
+        "Sumatra Barat",
+        "Sumatra Utara",
+        "Bengkulu",
+        "Sumatra Selatan"
+      ],
+      "answer": "Sumatra Selatan",
+      "aliases": [
+        "sumatra selatan"
+      ],
+      "explanation": "Rumah limas adalah rumah adat Palembang, Sumatra Selatan, berlantai bertingkat."
+    },
+    {
+      "id": "TIND-0233",
+      "no": 233,
+      "concept": "indonesia:ngaben-bali-cremation-ceremony",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "ceremony"
+      ],
+      "prompt": "Upacara ngaben di Bali adalah upacara apa?",
+      "choices": [
+        "Pembakaran jenazah",
+        "Pernikahan",
+        "Syukur panen",
+        "Potong gigi"
+      ],
+      "answer": "Pembakaran jenazah",
+      "aliases": [
+        "pembakaran jenazah"
+      ],
+      "explanation": "Ngaben adalah upacara pembakaran jenazah umat Hindu Bali."
+    },
+    {
+      "id": "TIND-0234",
+      "no": 234,
+      "concept": "indonesia:kasada-tengger-bromo-offerings",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "ceremony"
+      ],
+      "prompt": "Pada upacara Kasada, suku Tengger melempar sesaji ke mana?",
+      "choices": [
+        "Puncak Gunung Semeru",
+        "Kawah Gunung Bromo",
+        "Danau Toba",
+        "Laut Parangtritis"
+      ],
+      "answer": "Kawah Gunung Bromo",
+      "aliases": [
+        "kawah gunung bromo"
+      ],
+      "explanation": "Suku Tengger melempar hasil bumi ke kawah Bromo pada upacara Kasada."
+    },
+    {
+      "id": "TIND-0235",
+      "no": 235,
+      "concept": "indonesia:pasola-sumba-horseback-ritual",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "ceremony"
+      ],
+      "prompt": "Pasola, ritual lempar lembing berkuda, berasal dari pulau mana?",
+      "choices": [
+        "Flores",
+        "Timor",
+        "Sumba",
+        "Alor"
+      ],
+      "answer": "Sumba",
+      "aliases": [
+        "sumba"
+      ],
+      "explanation": "Pasola adalah ritual berkuda masyarakat Sumba di Nusa Tenggara Timur."
+    },
+    {
+      "id": "TIND-0236",
+      "no": 236,
+      "concept": "indonesia:caci-manggarai-whip-duel",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "ceremony"
+      ],
+      "prompt": "Tari caci dengan cambuk dan perisai berasal dari daerah mana?",
+      "choices": [
+        "Sumba",
+        "Timor",
+        "Alor",
+        "Manggarai, Flores"
+      ],
+      "answer": "Manggarai, Flores",
+      "aliases": [
+        "manggarai, flores"
+      ],
+      "explanation": "Caci adalah adu cambuk dan perisai masyarakat Manggarai di Flores."
+    },
+    {
+      "id": "TIND-0237",
+      "no": 237,
+      "concept": "indonesia:bakar-batu-papua-heated-stones",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "ceremony",
+        "food"
+      ],
+      "prompt": "Pada pesta bakar batu di Papua, makanan dimasak dengan apa?",
+      "choices": [
+        "Batu yang dipanaskan",
+        "Tabung bambu",
+        "Oven tanah liat",
+        "Kukusan daun pisang"
+      ],
+      "answer": "Batu yang dipanaskan",
+      "aliases": [
+        "batu yang dipanaskan"
+      ],
+      "explanation": "Bakar batu memasak daging dan umbi dengan batu panas yang ditimbun daun."
+    },
+    {
+      "id": "TIND-0238",
+      "no": 238,
+      "concept": "indonesia:sasi-maluku-harvest-ban",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "custom"
+      ],
+      "prompt": "Adat sasi di Maluku pada dasarnya mengatur apa?",
+      "choices": [
+        "Kewajiban memanen setiap hari",
+        "Larangan sementara memanen sumber daya tertentu",
+        "Larangan melaut selamanya",
+        "Pembukaan hutan untuk ladang"
+      ],
+      "answer": "Larangan sementara memanen sumber daya tertentu",
+      "aliases": [
+        "larangan sementara memanen sumber daya tertentu"
+      ],
+      "explanation": "Sasi melarang sementara pengambilan hasil laut atau kebun agar pulih."
+    },
+    {
+      "id": "TIND-0239",
+      "no": 239,
+      "concept": "indonesia:palang-pintu-betawi-wedding-silat-pantun",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "ceremony"
+      ],
+      "prompt": "Dalam palang pintu Betawi, rombongan mempelai pria harus melakukan apa untuk melewati pintu?",
+      "choices": [
+        "Lomba perahu panjang",
+        "Tari topeng",
+        "Adu silat dan berbalas pantun",
+        "Panjat pinang"
+      ],
+      "answer": "Adu silat dan berbalas pantun",
+      "aliases": [
+        "adu silat dan berbalas pantun"
+      ],
+      "explanation": "Palang pintu dibuka setelah adu silat dan berbalas pantun khas Betawi."
+    },
+    {
+      "id": "TIND-0240",
+      "no": 240,
+      "concept": "indonesia:mapacci-bugis-makassar-henna",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "ceremony"
+      ],
+      "prompt": "Pada malam mapacci Bugis-Makassar, apa yang dioleskan ke tangan calon pengantin?",
+      "choices": [
+        "Bunga melati",
+        "Kapur sirih",
+        "Air mawar",
+        "Daun pacar atau henna"
+      ],
+      "answer": "Daun pacar atau henna",
+      "aliases": [
+        "daun pacar atau henna"
+      ],
+      "explanation": "Mapacci mengoleskan daun pacar ke tangan calon pengantin sebagai doa kebaikan."
+    },
+    {
+      "id": "TIND-0241",
+      "no": 241,
+      "concept": "indonesia:mitoni-javanese-seventh-month-pregnancy",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "ceremony"
+      ],
+      "prompt": "Upacara mitoni Jawa diadakan saat apa?",
+      "choices": [
+        "Kehamilan tujuh bulan",
+        "Bayi berumur tujuh hari",
+        "Anak berumur tujuh tahun",
+        "Tujuh hari sesudah pernikahan"
+      ],
+      "answer": "Kehamilan tujuh bulan",
+      "aliases": [
+        "kehamilan tujuh bulan"
+      ],
+      "explanation": "Mitoni adalah selamatan kehamilan tujuh bulan dalam tradisi Jawa."
+    },
+    {
+      "id": "TIND-0242",
+      "no": 242,
+      "concept": "indonesia:congklak-seeds-board-game",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "game"
+      ],
+      "prompt": "Dalam permainan congklak, apa yang dipindahkan mengelilingi lubang papan?",
+      "choices": [
+        "Kartu remi",
+        "Biji atau kerang kecil",
+        "Dadu",
+        "Bidak catur"
+      ],
+      "answer": "Biji atau kerang kecil",
+      "aliases": [
+        "biji atau kerang kecil"
+      ],
+      "explanation": "Pemain congklak memindahkan biji satu per satu mengelilingi lubang papan."
+    },
+    {
+      "id": "TIND-0243",
+      "no": 243,
+      "concept": "indonesia:egrang-bamboo-stilts",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "game"
+      ],
+      "prompt": "Permainan egrang dimainkan dengan berjalan memakai apa?",
+      "choices": [
+        "Sepatu kayu panjang",
+        "Tali karet",
+        "Tongkat bambu tinggi (enggrang)",
+        "Karung goni"
+      ],
+      "answer": "Tongkat bambu tinggi (enggrang)",
+      "aliases": [
+        "tongkat bambu tinggi (enggrang)"
+      ],
+      "explanation": "Egrang melatih keseimbangan dengan berjalan di atas tongkat bambu."
+    },
+    {
+      "id": "TIND-0244",
+      "no": 244,
+      "concept": "indonesia:panjat-pinang-greased-pole",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "game"
+      ],
+      "prompt": "Pada panjat pinang, peserta memanjat apa untuk mengambil hadiah?",
+      "choices": [
+        "Pohon kelapa",
+        "Tiang bendera",
+        "Dinding batu",
+        "Batang pinang yang dilumuri pelicin"
+      ],
+      "answer": "Batang pinang yang dilumuri pelicin",
+      "aliases": [
+        "batang pinang yang dilumuri pelicin"
+      ],
+      "explanation": "Panjat pinang adalah lomba memanjat batang licin berhadiah, khas perayaan kemerdekaan."
+    },
+    {
+      "id": "TIND-0245",
+      "no": 245,
+      "concept": "indonesia:pacu-jalur-riau-longboat-race",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "culture",
+        "game"
+      ],
+      "prompt": "Pacu jalur, lomba perahu panjang, berasal dari provinsi mana?",
+      "choices": [
+        "Riau",
+        "Jambi",
+        "Sumatra Selatan",
+        "Kepulauan Riau"
+      ],
+      "answer": "Riau",
+      "aliases": [
+        "riau"
+      ],
+      "explanation": "Pacu jalur adalah lomba perahu panjang di Kuantan Singingi, Riau."
+    },
+    {
+      "id": "TIND-0246",
+      "no": 246,
+      "concept": "indonesia:purnawarman-king-tarumanegara",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Purnawarman adalah raja terkenal dari kerajaan apa?",
+      "choices": [
+        "Kutai",
+        "Tarumanegara",
+        "Sriwijaya",
+        "Majapahit"
+      ],
+      "answer": "Tarumanegara",
+      "aliases": [
+        "tarumanegara"
+      ],
+      "explanation": "Purnawarman memerintah Tarumanegara di Jawa Barat pada abad ke-5."
+    },
+    {
+      "id": "TIND-0247",
+      "no": 247,
+      "concept": "indonesia:queen-shima-kalingga-kingdom",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Ratu Shima memerintah kerajaan apa di Jawa Tengah?",
+      "choices": [
+        "Kediri",
+        "Sunda",
+        "Kalingga",
+        "Demak"
+      ],
+      "answer": "Kalingga",
+      "aliases": [
+        "kalingga"
+      ],
+      "explanation": "Ratu Shima terkenal sebagai penguasa Kalingga yang adil dan tegas."
+    },
+    {
+      "id": "TIND-0248",
+      "no": 248,
+      "concept": "indonesia:ken-arok-founder-singhasari",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Ken Arok adalah pendiri kerajaan apa?",
+      "choices": [
+        "Majapahit",
+        "Kediri",
+        "Mataram Kuno",
+        "Singhasari"
+      ],
+      "answer": "Singhasari",
+      "aliases": [
+        "singhasari"
+      ],
+      "explanation": "Ken Arok mendirikan Singhasari pada tahun 1222."
+    },
+    {
+      "id": "TIND-0249",
+      "no": 249,
+      "concept": "indonesia:raden-wijaya-founder-majapahit",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Siapa pendiri Kerajaan Majapahit?",
+      "choices": [
+        "Raden Wijaya",
+        "Ken Arok",
+        "Hayam Wuruk",
+        "Airlangga"
+      ],
+      "answer": "Raden Wijaya",
+      "aliases": [
+        "raden wijaya"
+      ],
+      "explanation": "Raden Wijaya mendirikan Majapahit pada tahun 1293."
+    },
+    {
+      "id": "TIND-0250",
+      "no": 250,
+      "concept": "indonesia:mpu-tantular-sutasoma-bhinneka-tunggal-ika",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "literature"
+      ],
+      "prompt": "Ungkapan Bhinneka Tunggal Ika berasal dari kakawin apa karya Mpu Tantular?",
+      "choices": [
+        "Nagarakretagama",
+        "Sutasoma",
+        "Pararaton",
+        "Arjunawiwaha"
+      ],
+      "answer": "Sutasoma",
+      "aliases": [
+        "sutasoma"
+      ],
+      "explanation": "Bhinneka Tunggal Ika terdapat dalam Kakawin Sutasoma karya Mpu Tantular."
+    },
+    {
+      "id": "TIND-0251",
+      "no": 251,
+      "concept": "indonesia:sri-baduga-maharaja-sunda-kingdom",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Sri Baduga Maharaja, yang sering dikaitkan dengan Prabu Siliwangi, memerintah kerajaan apa?",
+      "choices": [
+        "Majapahit",
+        "Banten",
+        "Kerajaan Sunda",
+        "Cirebon"
+      ],
+      "answer": "Kerajaan Sunda",
+      "aliases": [
+        "kerajaan sunda"
+      ],
+      "explanation": "Sri Baduga Maharaja memerintah Kerajaan Sunda dari Pakuan Pajajaran."
+    },
+    {
+      "id": "TIND-0252",
+      "no": 252,
+      "concept": "indonesia:sultan-agung-mataram-sultanate",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Sultan Agung adalah penguasa kesultanan apa?",
+      "choices": [
+        "Kesultanan Demak",
+        "Kesultanan Banten",
+        "Kesultanan Aceh",
+        "Kesultanan Mataram"
+      ],
+      "answer": "Kesultanan Mataram",
+      "aliases": [
+        "kesultanan mataram"
+      ],
+      "explanation": "Sultan Agung memerintah Mataram dan menyerang Batavia pada 1628-1629."
+    },
+    {
+      "id": "TIND-0253",
+      "no": 253,
+      "concept": "indonesia:iskandar-muda-aceh-sultan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Iskandar Muda adalah sultan besar dari kesultanan apa?",
+      "choices": [
+        "Kesultanan Aceh",
+        "Kesultanan Johor",
+        "Kesultanan Banjar",
+        "Kesultanan Gowa"
+      ],
+      "answer": "Kesultanan Aceh",
+      "aliases": [
+        "kesultanan aceh"
+      ],
+      "explanation": "Di bawah Iskandar Muda, Aceh mencapai puncak kejayaannya pada abad ke-17."
+    },
+    {
+      "id": "TIND-0254",
+      "no": 254,
+      "concept": "indonesia:sultan-hasanuddin-gowa-sultanate",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Sultan Hasanuddin, dijuluki Ayam Jantan dari Timur, memerintah kesultanan apa?",
+      "choices": [
+        "Kesultanan Bone",
+        "Kesultanan Gowa",
+        "Kesultanan Ternate",
+        "Kesultanan Banjar"
+      ],
+      "answer": "Kesultanan Gowa",
+      "aliases": [
+        "kesultanan gowa"
+      ],
+      "explanation": "Sultan Hasanuddin memimpin Gowa melawan VOC pada abad ke-17."
+    },
+    {
+      "id": "TIND-0255",
+      "no": 255,
+      "concept": "indonesia:sultan-baabullah-ternate-portuguese",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Sultan Baabullah memimpin kesultanan apa saat Portugis diusir dari Ternate?",
+      "choices": [
+        "Kesultanan Tidore",
+        "Kesultanan Bacan",
+        "Kesultanan Ternate",
+        "Kesultanan Jailolo"
+      ],
+      "answer": "Kesultanan Ternate",
+      "aliases": [
+        "kesultanan ternate"
+      ],
+      "explanation": "Baabullah dari Ternate memaksa Portugis meninggalkan Ternate pada 1575."
+    },
+    {
+      "id": "TIND-0256",
+      "no": 256,
+      "concept": "indonesia:sunan-gunung-jati-cirebon-sultanate",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "kingdom"
+      ],
+      "prompt": "Sunan Gunung Jati memimpin kesultanan apa pada abad ke-16?",
+      "choices": [
+        "Kesultanan Banten",
+        "Kesultanan Demak",
+        "Kesultanan Pajang",
+        "Kesultanan Cirebon"
+      ],
+      "answer": "Kesultanan Cirebon",
+      "aliases": [
+        "kesultanan cirebon"
+      ],
+      "explanation": "Sunan Gunung Jati menyebarkan Islam dan memimpin Cirebon pada abad ke-16."
+    },
+    {
+      "id": "TIND-0257",
+      "no": 257,
+      "concept": "indonesia:imam-bonjol-padri-war-leader",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "hero"
+      ],
+      "prompt": "Tuanku Imam Bonjol adalah pemimpin perlawanan dalam perang apa?",
+      "choices": [
+        "Perang Padri",
+        "Perang Jawa",
+        "Perang Aceh",
+        "Perang Banjar"
+      ],
+      "answer": "Perang Padri",
+      "aliases": [
+        "perang padri"
+      ],
+      "explanation": "Imam Bonjol memimpin kaum Padri melawan Belanda di Sumatra Barat."
+    },
+    {
+      "id": "TIND-0258",
+      "no": 258,
+      "concept": "indonesia:pattimura-saparua-uprising-1817",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "hero"
+      ],
+      "prompt": "Pattimura memimpin perlawanan tahun 1817 di pulau apa?",
+      "choices": [
+        "Banda",
+        "Saparua",
+        "Ternate",
+        "Seram"
+      ],
+      "answer": "Saparua",
+      "aliases": [
+        "saparua"
+      ],
+      "explanation": "Pattimura merebut Benteng Duurstede di Saparua, Maluku, pada 1817."
+    },
+    {
+      "id": "TIND-0259",
+      "no": 259,
+      "concept": "indonesia:sisingamangaraja-xii-batak-leader",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "hero"
+      ],
+      "prompt": "Sisingamangaraja XII adalah pemimpin perlawanan suku apa?",
+      "choices": [
+        "Suku Minangkabau",
+        "Suku Aceh",
+        "Suku Batak",
+        "Suku Melayu"
+      ],
+      "answer": "Suku Batak",
+      "aliases": [
+        "suku batak"
+      ],
+      "explanation": "Sisingamangaraja XII memimpin perlawanan Batak melawan Belanda hingga 1907."
+    },
+    {
+      "id": "TIND-0260",
+      "no": 260,
+      "concept": "indonesia:ratu-kalinyamat-jepara-fleet-malacca",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "hero"
+      ],
+      "prompt": "Ratu Kalinyamat dari Jepara mengirim armada melawan Portugis di mana?",
+      "choices": [
+        "Batavia",
+        "Makassar",
+        "Banten",
+        "Malaka"
+      ],
+      "answer": "Malaka",
+      "aliases": [
+        "malaka"
+      ],
+      "explanation": "Armada Jepara di bawah Ratu Kalinyamat menyerang Portugis di Malaka pada 1551."
+    },
+    {
+      "id": "TIND-0261",
+      "no": 261,
+      "concept": "indonesia:keumalahayati-aceh-female-admiral",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "hero"
+      ],
+      "prompt": "Laksamana Keumalahayati adalah panglima laut perempuan dari kesultanan apa?",
+      "choices": [
+        "Kesultanan Aceh",
+        "Kesultanan Gowa",
+        "Kesultanan Ternate",
+        "Kesultanan Banten"
+      ],
+      "answer": "Kesultanan Aceh",
+      "aliases": [
+        "kesultanan aceh"
+      ],
+      "explanation": "Keumalahayati memimpin armada Inong Balee Aceh pada akhir abad ke-16."
+    },
+    {
+      "id": "TIND-0262",
+      "no": 262,
+      "concept": "indonesia:ki-hajar-dewantara-taman-siswa-founder",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "education"
+      ],
+      "prompt": "Ki Hajar Dewantara mendirikan lembaga pendidikan apa?",
+      "choices": [
+        "Muhammadiyah",
+        "Taman Siswa",
+        "Nahdlatul Ulama",
+        "Budi Utomo"
+      ],
+      "answer": "Taman Siswa",
+      "aliases": [
+        "taman siswa"
+      ],
+      "explanation": "Ki Hajar Dewantara mendirikan Taman Siswa di Yogyakarta pada 1922."
+    },
+    {
+      "id": "TIND-0263",
+      "no": 263,
+      "concept": "indonesia:ahmad-dahlan-muhammadiyah-founder",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "organisation"
+      ],
+      "prompt": "KH Ahmad Dahlan mendirikan organisasi apa pada 1912?",
+      "choices": [
+        "Nahdlatul Ulama",
+        "Taman Siswa",
+        "Muhammadiyah",
+        "Sarekat Islam"
+      ],
+      "answer": "Muhammadiyah",
+      "aliases": [
+        "muhammadiyah"
+      ],
+      "explanation": "Ahmad Dahlan mendirikan Muhammadiyah di Yogyakarta pada 1912."
+    },
+    {
+      "id": "TIND-0264",
+      "no": 264,
+      "concept": "indonesia:hasyim-asyari-nahdlatul-ulama-founder",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "organisation"
+      ],
+      "prompt": "KH Hasyim Asy'ari adalah pendiri organisasi apa?",
+      "choices": [
+        "Muhammadiyah",
+        "Taman Siswa",
+        "Sarekat Islam",
+        "Nahdlatul Ulama"
+      ],
+      "answer": "Nahdlatul Ulama",
+      "aliases": [
+        "nahdlatul ulama"
+      ],
+      "explanation": "Hasyim Asy'ari mendirikan Nahdlatul Ulama pada 1926."
+    },
+    {
+      "id": "TIND-0265",
+      "no": 265,
+      "concept": "indonesia:fatmawati-sewed-first-flag",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "independence"
+      ],
+      "prompt": "Fatmawati dikenal karena melakukan apa menjelang proklamasi kemerdekaan?",
+      "choices": [
+        "Menjahit bendera pusaka pertama",
+        "Memimpin kabinet pertama",
+        "Mendirikan Taman Siswa",
+        "Memimpin perang gerilya"
+      ],
+      "answer": "Menjahit bendera pusaka pertama",
+      "aliases": [
+        "menjahit bendera pusaka pertama"
+      ],
+      "explanation": "Fatmawati menjahit bendera Merah Putih yang dikibarkan pada 17 Agustus 1945."
+    },
+    {
+      "id": "TIND-0266",
+      "no": 266,
+      "concept": "indonesia:bung-tomo-surabaya-speeches-1945",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "independence"
+      ],
+      "prompt": "Pidato Bung Tomo membakar semangat perlawanan di kota mana pada November 1945?",
+      "choices": [
+        "Semarang",
+        "Surabaya",
+        "Bandung",
+        "Yogyakarta"
+      ],
+      "answer": "Surabaya",
+      "aliases": [
+        "surabaya"
+      ],
+      "explanation": "Pidato radio Bung Tomo mengobarkan pertempuran Surabaya pada November 1945."
+    },
+    {
+      "id": "TIND-0267",
+      "no": 267,
+      "concept": "indonesia:sudirman-guerrilla-commander-1948",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "independence"
+      ],
+      "prompt": "Siapa panglima yang memimpin perang gerilya setelah Belanda menduduki Yogyakarta pada 1948?",
+      "choices": [
+        "Sutan Sjahrir",
+        "Mohammad Hatta",
+        "Jenderal Sudirman",
+        "Agus Salim"
+      ],
+      "answer": "Jenderal Sudirman",
+      "aliases": [
+        "jenderal sudirman"
+      ],
+      "explanation": "Jenderal Sudirman memimpin perang gerilya meski sedang sakit berat."
+    },
+    {
+      "id": "TIND-0268",
+      "no": 268,
+      "concept": "indonesia:sjahrir-first-prime-minister",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "independence"
+      ],
+      "prompt": "Siapa perdana menteri pertama Republik Indonesia?",
+      "choices": [
+        "Mohammad Hatta",
+        "Amir Sjarifuddin",
+        "Ali Sastroamidjojo",
+        "Sutan Sjahrir"
+      ],
+      "answer": "Sutan Sjahrir",
+      "aliases": [
+        "sutan sjahrir"
+      ],
+      "explanation": "Sutan Sjahrir menjadi perdana menteri pertama pada November 1945."
+    },
+    {
+      "id": "TIND-0269",
+      "no": 269,
+      "concept": "indonesia:hatta-first-vice-president",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "independence"
+      ],
+      "prompt": "Siapa wakil presiden pertama Republik Indonesia?",
+      "choices": [
+        "Mohammad Hatta",
+        "Sutan Sjahrir",
+        "Adam Malik",
+        "Hamengkubuwono IX"
+      ],
+      "answer": "Mohammad Hatta",
+      "aliases": [
+        "mohammad hatta"
+      ],
+      "explanation": "Mohammad Hatta adalah wakil presiden pertama, mendampingi Soekarno."
+    },
+    {
+      "id": "TIND-0270",
+      "no": 270,
+      "concept": "indonesia:sovereignty-transfer-1949",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "independence"
+      ],
+      "prompt": "Pada tahun berapa Belanda resmi menyerahkan kedaulatan kepada Indonesia sesudah Konferensi Meja Bundar?",
+      "choices": [
+        "1945",
+        "1949",
+        "1947",
+        "1950"
+      ],
+      "answer": "1949",
+      "aliases": [
+        "1949"
+      ],
+      "explanation": "Penyerahan kedaulatan terjadi pada 27 Desember 1949 di Amsterdam."
+    },
+    {
+      "id": "TIND-0271",
+      "no": 271,
+      "concept": "indonesia:mie-aceh-region",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Mie Aceh yang tebal dan berbumbu kari berasal dari daerah mana?",
+      "choices": [
+        "Medan",
+        "Padang",
+        "Aceh",
+        "Palembang"
+      ],
+      "answer": "Aceh",
+      "aliases": [
+        "aceh"
+      ],
+      "explanation": "Mie Aceh adalah mi tebal berkuah kari rempah dari Aceh."
+    },
+    {
+      "id": "TIND-0272",
+      "no": 272,
+      "concept": "indonesia:ayam-tangkap-curry-leaves",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Ayam tangkap khas Aceh disajikan dengan taburan daun goreng apa yang paling khas?",
+      "choices": [
+        "Daun salam",
+        "Daun jeruk",
+        "Daun kemangi",
+        "Daun kari"
+      ],
+      "answer": "Daun kari",
+      "aliases": [
+        "daun kari"
+      ],
+      "explanation": "Ayam tangkap ditaburi daun kari dan pandan yang digoreng renyah."
+    },
+    {
+      "id": "TIND-0273",
+      "no": 273,
+      "concept": "indonesia:dendeng-balado-beef",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Dendeng balado dibuat dari irisan tipis daging apa?",
+      "choices": [
+        "Daging sapi",
+        "Daging ayam",
+        "Daging kambing",
+        "Daging bebek"
+      ],
+      "answer": "Daging sapi",
+      "aliases": [
+        "daging sapi"
+      ],
+      "explanation": "Dendeng balado adalah dendeng sapi tipis bersambal cabai merah dari Sumatra Barat."
+    },
+    {
+      "id": "TIND-0274",
+      "no": 274,
+      "concept": "indonesia:tempoyak-fermented-durian",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Tempoyak dibuat dari buah apa yang difermentasi?",
+      "choices": [
+        "Nangka",
+        "Durian",
+        "Mangga",
+        "Pisang"
+      ],
+      "answer": "Durian",
+      "aliases": [
+        "durian"
+      ],
+      "explanation": "Tempoyak adalah daging durian fermentasi, populer di Jambi dan Sumatra Selatan."
+    },
+    {
+      "id": "TIND-0275",
+      "no": 275,
+      "concept": "indonesia:kerak-telor-glutinous-rice",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kerak telor Betawi dibuat dari telur dan beras jenis apa?",
+      "choices": [
+        "Beras merah",
+        "Beras cokelat",
+        "Beras ketan",
+        "Beras basmati"
+      ],
+      "answer": "Beras ketan",
+      "aliases": [
+        "beras ketan"
+      ],
+      "explanation": "Kerak telor adalah telur dan ketan yang dimasak di wajan kecil lalu ditaburi serundeng."
+    },
+    {
+      "id": "TIND-0276",
+      "no": 276,
+      "concept": "indonesia:batagor-fried-meatballs-tofu",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Batagor adalah singkatan dari apa?",
+      "choices": [
+        "Bakso telur goreng",
+        "Baso tapioka goreng",
+        "Bakwan tahu gurih",
+        "Bakso tahu goreng"
+      ],
+      "answer": "Bakso tahu goreng",
+      "aliases": [
+        "bakso tahu goreng"
+      ],
+      "explanation": "Batagor dari Bandung adalah bakso tahu goreng bersaus kacang."
+    },
+    {
+      "id": "TIND-0277",
+      "no": 277,
+      "concept": "indonesia:lumpia-semarang-bamboo-shoots",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Isian khas lumpia Semarang adalah apa?",
+      "choices": [
+        "Rebung",
+        "Tauge",
+        "Wortel",
+        "Jamur"
+      ],
+      "answer": "Rebung",
+      "aliases": [
+        "rebung"
+      ],
+      "explanation": "Lumpia Semarang terkenal berisi rebung, telur, dan udang atau ayam."
+    },
+    {
+      "id": "TIND-0278",
+      "no": 278,
+      "concept": "indonesia:binte-biluhuta-gorontalo-corn-soup",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Binte biluhuta dari Gorontalo adalah sup berbahan utama apa?",
+      "choices": [
+        "Sagu",
+        "Jagung",
+        "Kentang",
+        "Kacang hijau"
+      ],
+      "answer": "Jagung",
+      "aliases": [
+        "jagung"
+      ],
+      "explanation": "Binte biluhuta adalah sup jagung Gorontalo dengan ikan dan kelapa parut."
+    },
+    {
+      "id": "TIND-0279",
+      "no": 279,
+      "concept": "indonesia:rujak-cingur-cow-snout",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Cingur pada rujak cingur Surabaya adalah bagian apa dari sapi?",
+      "choices": [
+        "Ekor sapi",
+        "Lidah sapi",
+        "Moncong atau hidung sapi",
+        "Kikil sapi"
+      ],
+      "answer": "Moncong atau hidung sapi",
+      "aliases": [
+        "moncong atau hidung sapi"
+      ],
+      "explanation": "Rujak cingur memakai irisan moncong sapi dengan bumbu petis kacang."
+    },
+    {
+      "id": "TIND-0280",
+      "no": 280,
+      "concept": "indonesia:soto-lamongan-koya-shrimp-crackers-garlic",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Taburan koya pada soto Lamongan dibuat dari apa?",
+      "choices": [
+        "Kelapa sangrai",
+        "Saus kacang",
+        "Keju parut",
+        "Kerupuk udang dan bawang putih goreng yang dihaluskan"
+      ],
+      "answer": "Kerupuk udang dan bawang putih goreng yang dihaluskan",
+      "aliases": [
+        "kerupuk udang dan bawang putih goreng yang dihaluskan"
+      ],
+      "explanation": "Koya soto Lamongan adalah campuran kerupuk udang dan bawang putih goreng halus."
+    },
+    {
+      "id": "TIND-0281",
+      "no": 281,
+      "concept": "indonesia:sambal-matah-shallots-lemongrass",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Sambal matah Bali terutama terdiri atas irisan mentah apa?",
+      "choices": [
+        "Bawang merah dan serai",
+        "Tomat dan kemangi",
+        "Kacang dan asam jawa",
+        "Kelapa dan kunyit"
+      ],
+      "answer": "Bawang merah dan serai",
+      "aliases": [
+        "bawang merah dan serai"
+      ],
+      "explanation": "Sambal matah adalah sambal mentah bawang merah, serai, cabai, dan minyak kelapa."
+    },
+    {
+      "id": "TIND-0282",
+      "no": 282,
+      "concept": "indonesia:ayam-taliwang-lombok",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Ayam bakar pedas taliwang berasal dari pulau mana?",
+      "choices": [
+        "Bali",
+        "Lombok",
+        "Sumbawa",
+        "Flores"
+      ],
+      "answer": "Lombok",
+      "aliases": [
+        "lombok"
+      ],
+      "explanation": "Ayam taliwang adalah ayam bakar sambal pedas khas Lombok."
+    },
+    {
+      "id": "TIND-0283",
+      "no": 283,
+      "concept": "indonesia:plecing-kangkung-water-spinach",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Sayur utama pada plecing khas Lombok adalah apa?",
+      "choices": [
+        "Bayam",
+        "Daun singkong",
+        "Kangkung",
+        "Kacang panjang"
+      ],
+      "answer": "Kangkung",
+      "aliases": [
+        "kangkung"
+      ],
+      "explanation": "Plecing kangkung disajikan dengan sambal tomat pedas dan kacang tanah."
+    },
+    {
+      "id": "TIND-0284",
+      "no": 284,
+      "concept": "indonesia:se-i-sapi-kupang-smoked-beef",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Se'i sapi khas Kupang dimasak dengan cara apa?",
+      "choices": [
+        "Direbus dalam santan",
+        "Dibakar dengan saus kacang",
+        "Dikukus dalam daun pisang",
+        "Diasap di atas bara kayu"
+      ],
+      "answer": "Diasap di atas bara kayu",
+      "aliases": [
+        "diasap di atas bara kayu"
+      ],
+      "explanation": "Se'i adalah daging sapi asap khas Kupang, Nusa Tenggara Timur."
+    },
+    {
+      "id": "TIND-0285",
+      "no": 285,
+      "concept": "indonesia:tinutuan-manado-pumpkin-vegetable-porridge",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Bubur Manado atau tinutuan terutama dibuat dari apa?",
+      "choices": [
+        "Beras, labu kuning, dan sayuran",
+        "Sagu dan ikan",
+        "Ketan dan santan",
+        "Jagung dan keju"
+      ],
+      "answer": "Beras, labu kuning, dan sayuran",
+      "aliases": [
+        "beras, labu kuning, dan sayuran"
+      ],
+      "explanation": "Tinutuan adalah bubur beras dengan labu kuning, jagung, dan sayuran khas Manado."
+    },
+    {
+      "id": "TIND-0286",
+      "no": 286,
+      "concept": "indonesia:pallubasa-toasted-grated-coconut",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kuah pallubasa Makassar dikentalkan dengan apa?",
+      "choices": [
+        "Saus kacang",
+        "Kelapa parut sangrai",
+        "Kuning telur",
+        "Tepung beras"
+      ],
+      "answer": "Kelapa parut sangrai",
+      "aliases": [
+        "kelapa parut sangrai"
+      ],
+      "explanation": "Pallubasa adalah sup daging dan jeroan Makassar berkuah kelapa sangrai."
+    },
+    {
+      "id": "TIND-0287",
+      "no": 287,
+      "concept": "indonesia:gohu-ikan-ternate-raw-tuna-lime",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Gohu ikan khas Ternate disajikan bagaimana?",
+      "choices": [
+        "Ikan bakar bersaus kacang",
+        "Ikan goreng berkecap manis",
+        "Ikan mentah yang dilumuri perasan jeruk nipis",
+        "Ikan kukus dalam daun pisang"
+      ],
+      "answer": "Ikan mentah yang dilumuri perasan jeruk nipis",
+      "aliases": [
+        "ikan mentah yang dilumuri perasan jeruk nipis"
+      ],
+      "explanation": "Gohu ikan adalah tuna mentah berbumbu jeruk nipis, cabai, dan kemangi dari Ternate."
+    },
+    {
+      "id": "TIND-0288",
+      "no": 288,
+      "concept": "indonesia:bika-ambon-origin-medan",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Meski namanya bika ambon, kue bersarang ini berasal dari kota mana?",
+      "choices": [
+        "Ambon",
+        "Makassar",
+        "Palembang",
+        "Medan"
+      ],
+      "answer": "Medan",
+      "aliases": [
+        "medan"
+      ],
+      "explanation": "Bika ambon adalah kue khas Medan, Sumatra Utara."
+    },
+    {
+      "id": "TIND-0289",
+      "no": 289,
+      "concept": "indonesia:sampurasun-sundanese-greeting-response-rampes",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "greeting"
+      ],
+      "prompt": "Salam Sunda sampurasun biasanya dijawab dengan apa?",
+      "choices": [
+        "Rampes",
+        "Mangga",
+        "Punten",
+        "Wilujeng"
+      ],
+      "answer": "Rampes",
+      "aliases": [
+        "rampes"
+      ],
+      "explanation": "Sampurasun dijawab rampes dalam tradisi salam Sunda."
+    },
+    {
+      "id": "TIND-0290",
+      "no": 290,
+      "concept": "indonesia:apo-kaba-minangkabau-how-are-you",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "greeting"
+      ],
+      "prompt": "Apo kaba dalam bahasa Minangkabau artinya apa?",
+      "choices": [
+        "Terima kasih",
+        "Apa kabar",
+        "Selamat malam",
+        "Selamat datang"
+      ],
+      "answer": "Apa kabar",
+      "aliases": [
+        "apa kabar"
+      ],
+      "explanation": "Apo kaba adalah sapaan Minangkabau yang berarti apa kabar."
+    },
+    {
+      "id": "TIND-0291",
+      "no": 291,
+      "concept": "indonesia:matur-tampiasih-sasak-thank-you",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "greeting"
+      ],
+      "prompt": "Matur tampiasih berarti terima kasih dalam bahasa apa?",
+      "choices": [
+        "Bahasa Bali",
+        "Bahasa Sumbawa",
+        "Bahasa Sasak",
+        "Bahasa Bima"
+      ],
+      "answer": "Bahasa Sasak",
+      "aliases": [
+        "bahasa sasak"
+      ],
+      "explanation": "Matur tampiasih adalah ucapan terima kasih bahasa Sasak di Lombok."
+    },
+    {
+      "id": "TIND-0292",
+      "no": 292,
+      "concept": "indonesia:mator-sakalangkong-madurese-thank-you",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "greeting"
+      ],
+      "prompt": "Mator sakalangkong berarti terima kasih dalam bahasa apa?",
+      "choices": [
+        "Bahasa Jawa",
+        "Bahasa Osing",
+        "Bahasa Sunda",
+        "Bahasa Madura"
+      ],
+      "answer": "Bahasa Madura",
+      "aliases": [
+        "bahasa madura"
+      ],
+      "explanation": "Mator sakalangkong adalah ucapan terima kasih dalam bahasa Madura."
+    },
+    {
+      "id": "TIND-0293",
+      "no": 293,
+      "concept": "indonesia:mejuah-juah-karo-greeting",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "greeting"
+      ],
+      "prompt": "Salam mejuah-juah berasal dari suku apa?",
+      "choices": [
+        "Suku Karo",
+        "Suku Toba",
+        "Suku Mandailing",
+        "Suku Pakpak"
+      ],
+      "answer": "Suku Karo",
+      "aliases": [
+        "suku karo"
+      ],
+      "explanation": "Mejuah-juah adalah salam suku Karo di Sumatra Utara."
+    },
+    {
+      "id": "TIND-0294",
+      "no": 294,
+      "concept": "indonesia:tabe-bugis-makassar-excuse-me",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "custom"
+      ],
+      "prompt": "Kata tabe dalam budaya Bugis-Makassar diucapkan untuk apa?",
+      "choices": [
+        "Terima kasih",
+        "Permisi",
+        "Selamat pagi",
+        "Sampai jumpa"
+      ],
+      "answer": "Permisi",
+      "aliases": [
+        "permisi"
+      ],
+      "explanation": "Tabe diucapkan saat meminta izin lewat di depan orang yang dihormati."
+    },
+    {
+      "id": "TIND-0295",
+      "no": 295,
+      "concept": "indonesia:lontara-script-bugis-makassar",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "script"
+      ],
+      "prompt": "Aksara Lontara adalah aksara tradisional suku apa?",
+      "choices": [
+        "Suku Jawa dan Sunda",
+        "Suku Batak dan Aceh",
+        "Suku Bugis dan Makassar",
+        "Suku Bali dan Sasak"
+      ],
+      "answer": "Suku Bugis dan Makassar",
+      "aliases": [
+        "suku bugis dan makassar"
+      ],
+      "explanation": "Aksara Lontara dipakai menulis bahasa Bugis dan Makassar di Sulawesi Selatan."
+    },
+    {
+      "id": "TIND-0296",
+      "no": 296,
+      "concept": "indonesia:kaganga-rejang-script",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "language",
+        "script"
+      ],
+      "prompt": "Aksara Kaganga adalah aksara tradisional suku apa di Bengkulu?",
+      "choices": [
+        "Suku Jawa",
+        "Suku Bali",
+        "Suku Rejang",
+        "Suku Sunda"
+      ],
+      "answer": "Suku Rejang",
+      "aliases": [
+        "suku rejang"
+      ],
+      "explanation": "Kaganga adalah aksara tradisional suku Rejang di Bengkulu, Sumatra."
+    },
+    {
+      "id": "TIND-0297",
+      "no": 297,
+      "concept": "indonesia:kita-inclusive-we-indonesian",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "grammar"
+      ],
+      "prompt": "Kata kita dalam bahasa Indonesia mencakup siapa?",
+      "choices": [
+        "Pembicara dan lawan bicara",
+        "Pembicara saja",
+        "Lawan bicara saja",
+        "Orang ketiga saja"
+      ],
+      "answer": "Pembicara dan lawan bicara",
+      "aliases": [
+        "pembicara dan lawan bicara"
+      ],
+      "explanation": "Kita adalah kami yang inklusif, mencakup lawan bicara."
+    },
+    {
+      "id": "TIND-0298",
+      "no": 298,
+      "concept": "indonesia:dia-gender-neutral-pronoun-indonesian",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "grammar"
+      ],
+      "prompt": "Kata ganti dia dalam bahasa Indonesia dapat merujuk kepada siapa?",
+      "choices": [
+        "Laki-laki saja",
+        "Laki-laki atau perempuan",
+        "Perempuan saja",
+        "Benda saja"
+      ],
+      "answer": "Laki-laki atau perempuan",
+      "aliases": [
+        "laki-laki atau perempuan"
+      ],
+      "explanation": "Dia tidak membedakan jenis kelamin, berbeda dari he dan she dalam bahasa Inggris."
+    },
+    {
+      "id": "TIND-0299",
+      "no": 299,
+      "concept": "indonesia:nasi-cooked-rice-word",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "vocabulary"
+      ],
+      "prompt": "Beras yang sudah dimasak disebut apa dalam bahasa Indonesia?",
+      "choices": [
+        "Beras",
+        "Padi",
+        "Nasi",
+        "Gabah"
+      ],
+      "answer": "Nasi",
+      "aliases": [
+        "nasi"
+      ],
+      "explanation": "Nasi adalah beras matang, sedangkan beras adalah biji yang belum dimasak."
+    },
+    {
+      "id": "TIND-0300",
+      "no": 300,
+      "concept": "indonesia:kakak-older-sibling-word",
+      "category": "trivia-indonesia",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "vocabulary"
+      ],
+      "prompt": "Kakak dalam bahasa Indonesia berarti apa?",
+      "choices": [
+        "Adik perempuan",
+        "Sepupu laki-laki",
+        "Paman",
+        "Saudara yang lebih tua, laki-laki atau perempuan"
+      ],
+      "answer": "Saudara yang lebih tua, laki-laki atau perempuan",
+      "aliases": [
+        "saudara yang lebih tua, laki-laki atau perempuan"
+      ],
+      "explanation": "Kakak dipakai untuk saudara lebih tua tanpa membedakan jenis kelamin."
+    }
+  ]
+}

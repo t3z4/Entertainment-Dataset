@@ -1,0 +1,4684 @@
+{
+  "locale": "en",
+  "category": "trivia-nature",
+  "version": "1.0.0",
+  "count": 200,
+  "items": [
+    {
+      "id": "TNAT-0001",
+      "no": 1,
+      "concept": "nature:chlorophyll-pigment",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "What is the green pigment in leaves that captures light for photosynthesis?",
+      "choices": [
+        "Chlorophyll",
+        "Carotene",
+        "Melanin",
+        "Hemoglobin"
+      ],
+      "answer": "Chlorophyll",
+      "aliases": [
+        "chlorophyll"
+      ],
+      "explanation": "Chlorophyll is the main green pigment that absorbs light for photosynthesis."
+    },
+    {
+      "id": "TNAT-0002",
+      "no": 2,
+      "concept": "nature:stomata-pores",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "What are the tiny leaf pores where gas exchange takes place called?",
+      "choices": [
+        "Lenticels",
+        "Stomata",
+        "Cuticle",
+        "Trichomes"
+      ],
+      "answer": "Stomata",
+      "aliases": [
+        "stomata"
+      ],
+      "explanation": "Stomata open and close to regulate gas exchange and water loss."
+    },
+    {
+      "id": "TNAT-0003",
+      "no": 3,
+      "concept": "nature:xylem-water-transport",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Which plant tissue transports water from the roots to the leaves?",
+      "choices": [
+        "Phloem",
+        "Cambium",
+        "Xylem",
+        "Epidermis"
+      ],
+      "answer": "Xylem",
+      "aliases": [
+        "xylem"
+      ],
+      "explanation": "Xylem carries water and dissolved minerals upward from the roots."
+    },
+    {
+      "id": "TNAT-0004",
+      "no": 4,
+      "concept": "nature:phloem-sugar-transport",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Which plant tissue distributes sugars made in photosynthesis around the plant?",
+      "choices": [
+        "Xylem",
+        "Cortex",
+        "Pericycle",
+        "Phloem"
+      ],
+      "answer": "Phloem",
+      "aliases": [
+        "phloem"
+      ],
+      "explanation": "Phloem transports sugars from the leaves to parts of the plant that need them."
+    },
+    {
+      "id": "TNAT-0005",
+      "no": 5,
+      "concept": "nature:transpiration",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "water-cycle"
+      ],
+      "prompt": "What is the release of water vapor from plant leaves into the air called?",
+      "choices": [
+        "Transpiration",
+        "Condensation",
+        "Infiltration",
+        "Precipitation"
+      ],
+      "answer": "Transpiration",
+      "aliases": [
+        "transpiration"
+      ],
+      "explanation": "Transpiration helps pull water up from the roots through the plant."
+    },
+    {
+      "id": "TNAT-0006",
+      "no": 6,
+      "concept": "nature:seed-germination-needs",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Besides a suitable temperature, what does a dry seed most need to start germinating?",
+      "choices": [
+        "Bright light",
+        "Water",
+        "Fertilizer",
+        "Strong wind"
+      ],
+      "answer": "Water",
+      "aliases": [
+        "water"
+      ],
+      "explanation": "Water activates enzymes in the seed so the embryo can start growing."
+    },
+    {
+      "id": "TNAT-0007",
+      "no": 7,
+      "concept": "nature:cotyledon",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "What is the first leaf formed inside a seed, which stores or absorbs food, called?",
+      "choices": [
+        "Radicle",
+        "Plumule",
+        "Cotyledon",
+        "Coleoptile"
+      ],
+      "answer": "Cotyledon",
+      "aliases": [
+        "cotyledon"
+      ],
+      "explanation": "The cotyledon is the seed leaf that helps feed the young seedling."
+    },
+    {
+      "id": "TNAT-0008",
+      "no": 8,
+      "concept": "nature:monocot-parallel-veins",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Monocots such as grasses and maize typically have leaf veins that are what?",
+      "choices": [
+        "Palmate",
+        "Pinnate",
+        "Net-like",
+        "Parallel"
+      ],
+      "answer": "Parallel",
+      "aliases": [
+        "parallel"
+      ],
+      "explanation": "Monocot leaves characteristically have veins running parallel from base to tip."
+    },
+    {
+      "id": "TNAT-0009",
+      "no": 9,
+      "concept": "nature:gymnosperm-naked-seeds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Why are conifers such as pines called gymnosperms?",
+      "choices": [
+        "Their seeds are not enclosed in fruit",
+        "Their leaves always fall off",
+        "Their flowers are very large",
+        "Their roots live in water"
+      ],
+      "answer": "Their seeds are not enclosed in fruit",
+      "aliases": [
+        "their seeds are not enclosed in fruit"
+      ],
+      "explanation": "Gymnosperm means naked seed because the seeds are not inside a fruit."
+    },
+    {
+      "id": "TNAT-0010",
+      "no": 10,
+      "concept": "nature:mimosa-touch-leaves",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "adaptation"
+      ],
+      "prompt": "Which plant folds its leaflets when touched?",
+      "choices": [
+        "Bamboo",
+        "Sensitive plant",
+        "Sunflower",
+        "Cactus"
+      ],
+      "answer": "Sensitive plant",
+      "aliases": [
+        "sensitive plant",
+        "mimosa pudica"
+      ],
+      "explanation": "The sensitive plant folds its leaflets when touched, then opens them again after a while."
+    },
+    {
+      "id": "TNAT-0011",
+      "no": 11,
+      "concept": "nature:moss-rhizoids",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Mosses attach to surfaces with fine root-like structures called what?",
+      "choices": [
+        "Taproots",
+        "Pneumatophores",
+        "Rhizoids",
+        "Tendrils"
+      ],
+      "answer": "Rhizoids",
+      "aliases": [
+        "rhizoids"
+      ],
+      "explanation": "Rhizoids anchor mosses but are not true roots."
+    },
+    {
+      "id": "TNAT-0012",
+      "no": 12,
+      "concept": "nature:cactus-spines",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "adaptation"
+      ],
+      "prompt": "Cactus spines are modified leaves that mainly do what?",
+      "choices": [
+        "Catch insects",
+        "Store seeds",
+        "Do most of the photosynthesis",
+        "Reduce water loss and protect the plant"
+      ],
+      "answer": "Reduce water loss and protect the plant",
+      "aliases": [
+        "reduce water loss and protect the plant"
+      ],
+      "explanation": "Spines reduce evaporating surface and deter plant-eating animals."
+    },
+    {
+      "id": "TNAT-0013",
+      "no": 13,
+      "concept": "nature:mangrove-pneumatophores",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "coast"
+      ],
+      "prompt": "What are the vertical, peg-like mangrove roots that stick up out of mud to take in oxygen called?",
+      "choices": [
+        "Pneumatophores",
+        "Hanging roots",
+        "Aerial prop roots",
+        "Fibrous roots"
+      ],
+      "answer": "Pneumatophores",
+      "aliases": [
+        "pneumatophores"
+      ],
+      "explanation": "Pneumatophores help mangroves breathe in oxygen-poor mud."
+    },
+    {
+      "id": "TNAT-0014",
+      "no": 14,
+      "concept": "nature:pitcher-plant-nitrogen",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "adaptation"
+      ],
+      "prompt": "Why does a pitcher plant trap insects?",
+      "choices": [
+        "To get light",
+        "To get nitrogen in nutrient-poor soil",
+        "To spread its seeds",
+        "To store rainwater"
+      ],
+      "answer": "To get nitrogen in nutrient-poor soil",
+      "aliases": [
+        "to get nitrogen in nutrient-poor soil"
+      ],
+      "explanation": "Pitcher plants live in nitrogen-poor soil, so insects provide extra nutrients."
+    },
+    {
+      "id": "TNAT-0015",
+      "no": 15,
+      "concept": "nature:epiphyte-orchid",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "An orchid that grows on a tree without taking food from it is called what?",
+      "choices": [
+        "A parasite",
+        "A saprophyte",
+        "An epiphyte",
+        "A carnivore"
+      ],
+      "answer": "An epiphyte",
+      "aliases": [
+        "an epiphyte"
+      ],
+      "explanation": "An epiphyte only uses the tree as a perch to reach light."
+    },
+    {
+      "id": "TNAT-0016",
+      "no": 16,
+      "concept": "nature:bamboo-grass",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Bamboo belongs to which plant family?",
+      "choices": [
+        "Palms",
+        "Pines",
+        "Legumes",
+        "Grasses"
+      ],
+      "answer": "Grasses",
+      "aliases": [
+        "grasses"
+      ],
+      "explanation": "Despite its hard tall stems, bamboo is a member of the grass family."
+    },
+    {
+      "id": "TNAT-0017",
+      "no": 17,
+      "concept": "nature:sunflower-heliotropism",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The movement of young sunflowers following the sun is called what?",
+      "choices": [
+        "Heliotropism",
+        "Gravitropism",
+        "Thigmotropism",
+        "Hydrotropism"
+      ],
+      "answer": "Heliotropism",
+      "aliases": [
+        "heliotropism"
+      ],
+      "explanation": "Young sunflowers face east in the morning and track the sun across the sky."
+    },
+    {
+      "id": "TNAT-0018",
+      "no": 18,
+      "concept": "nature:deciduous-trees",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Trees that shed their leaves in a certain season are called what?",
+      "choices": [
+        "Evergreen trees",
+        "Deciduous trees",
+        "Epiphytic trees",
+        "Carnivorous trees"
+      ],
+      "answer": "Deciduous trees",
+      "aliases": [
+        "deciduous trees"
+      ],
+      "explanation": "Deciduous trees drop leaves to save water and energy in a harsh season."
+    },
+    {
+      "id": "TNAT-0019",
+      "no": 19,
+      "concept": "nature:evergreen-trees",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Trees that keep green leaves all year round are called what?",
+      "choices": [
+        "Deciduous trees",
+        "Annual trees",
+        "Evergreen trees",
+        "Shrubs"
+      ],
+      "answer": "Evergreen trees",
+      "aliases": [
+        "evergreen trees"
+      ],
+      "explanation": "Evergreens replace their leaves gradually rather than all at once."
+    },
+    {
+      "id": "TNAT-0020",
+      "no": 20,
+      "concept": "nature:annual-plant",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "A plant that completes its whole life cycle in one growing season is called what?",
+      "choices": [
+        "A perennial",
+        "A biennial",
+        "A woody plant",
+        "An annual"
+      ],
+      "answer": "An annual",
+      "aliases": [
+        "an annual"
+      ],
+      "explanation": "An annual grows, flowers, sets seed, and dies within one season."
+    },
+    {
+      "id": "TNAT-0021",
+      "no": 21,
+      "concept": "nature:perennial-plant",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "A plant that lives for more than two years and flowers repeatedly is called what?",
+      "choices": [
+        "A perennial",
+        "An annual",
+        "A biennial",
+        "An epiphyte"
+      ],
+      "answer": "A perennial",
+      "aliases": [
+        "a perennial"
+      ],
+      "explanation": "A perennial lives for many years."
+    },
+    {
+      "id": "TNAT-0022",
+      "no": 22,
+      "concept": "nature:bulb-storage",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The underground food-storage part of an onion or tulip is called what?",
+      "choices": [
+        "A rhizome",
+        "A bulb",
+        "A stolon",
+        "A tendril"
+      ],
+      "answer": "A bulb",
+      "aliases": [
+        "a bulb"
+      ],
+      "explanation": "A bulb is made of thick leaves that store food reserves."
+    },
+    {
+      "id": "TNAT-0023",
+      "no": 23,
+      "concept": "nature:rhizome-ginger",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Ginger spreads by a horizontal underground stem called what?",
+      "choices": [
+        "A stem tuber",
+        "A bulb",
+        "A rhizome",
+        "A taproot"
+      ],
+      "answer": "A rhizome",
+      "aliases": [
+        "a rhizome"
+      ],
+      "explanation": "A rhizome is a horizontal underground stem that can grow new shoots."
+    },
+    {
+      "id": "TNAT-0024",
+      "no": 24,
+      "concept": "nature:potato-tuber",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The potato we eat is actually which part of the plant?",
+      "choices": [
+        "A root",
+        "A fruit",
+        "A seed",
+        "A stem tuber"
+      ],
+      "answer": "A stem tuber",
+      "aliases": [
+        "a stem tuber"
+      ],
+      "explanation": "A potato is a swollen underground stem that stores starch."
+    },
+    {
+      "id": "TNAT-0025",
+      "no": 25,
+      "concept": "nature:tendril-climbing",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The part of a pea plant that coils around a support to climb is called what?",
+      "choices": [
+        "A tendril",
+        "A thorn",
+        "A rhizoid",
+        "A bud"
+      ],
+      "answer": "A tendril",
+      "aliases": [
+        "a tendril"
+      ],
+      "explanation": "Tendrils coil around poles or other plants so the plant can climb toward light."
+    },
+    {
+      "id": "TNAT-0026",
+      "no": 26,
+      "concept": "nature:pollination-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The transfer of pollen to the stigma of a flower is called what?",
+      "choices": [
+        "Fertilization",
+        "Pollination",
+        "Germination",
+        "Photosynthesis"
+      ],
+      "answer": "Pollination",
+      "aliases": [
+        "pollination"
+      ],
+      "explanation": "Pollination comes before fertilization, which forms the seed."
+    },
+    {
+      "id": "TNAT-0027",
+      "no": 27,
+      "concept": "nature:cross-pollination-diversity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Cross-pollination between different plants is beneficial mainly because it does what?",
+      "choices": [
+        "Makes seedless fruit",
+        "Stops root growth",
+        "Increases genetic diversity",
+        "Reduces water needs"
+      ],
+      "answer": "Increases genetic diversity",
+      "aliases": [
+        "increases genetic diversity"
+      ],
+      "explanation": "Genetic diversity helps offspring resist disease and environmental change."
+    },
+    {
+      "id": "TNAT-0028",
+      "no": 28,
+      "concept": "nature:nectar-pollinators",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "animals"
+      ],
+      "prompt": "The sweet liquid in flowers that attracts bees and butterflies is called what?",
+      "choices": [
+        "Sap",
+        "Resin",
+        "Latex",
+        "Nectar"
+      ],
+      "answer": "Nectar",
+      "aliases": [
+        "nectar"
+      ],
+      "explanation": "Nectar is a food reward for pollinating animals."
+    },
+    {
+      "id": "TNAT-0029",
+      "no": 29,
+      "concept": "nature:fruit-from-ovary",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Botanically, a fruit develops from which flower part after fertilization?",
+      "choices": [
+        "The ovary",
+        "The sepal",
+        "The petal",
+        "The stamen"
+      ],
+      "answer": "The ovary",
+      "aliases": [
+        "the ovary"
+      ],
+      "explanation": "The ovary enlarges into the fruit that protects the seeds."
+    },
+    {
+      "id": "TNAT-0030",
+      "no": 30,
+      "concept": "nature:dandelion-wind-dispersal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Dandelion seeds with fine hairs are spread mainly by what?",
+      "choices": [
+        "River water",
+        "Wind",
+        "Ants",
+        "Exploding fruit"
+      ],
+      "answer": "Wind",
+      "aliases": [
+        "wind"
+      ],
+      "explanation": "The fine hairs let dandelion seeds float away on the wind."
+    },
+    {
+      "id": "TNAT-0031",
+      "no": 31,
+      "concept": "nature:burr-animal-dispersal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Hooked seeds that stick to animal fur are dispersed how?",
+      "choices": [
+        "By wind",
+        "By floating at sea",
+        "By hitching a ride on animals",
+        "By exploding fruit"
+      ],
+      "answer": "By hitching a ride on animals",
+      "aliases": [
+        "by hitching a ride on animals"
+      ],
+      "explanation": "Tiny hooks make the seeds stick, then drop off somewhere else."
+    },
+    {
+      "id": "TNAT-0032",
+      "no": 32,
+      "concept": "nature:seed-dormancy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The state where a living seed does not grow until conditions are right is called what?",
+      "choices": [
+        "Transpiration",
+        "Abscission",
+        "Etiolation",
+        "Dormancy"
+      ],
+      "answer": "Dormancy",
+      "aliases": [
+        "dormancy"
+      ],
+      "explanation": "Dormancy stops seeds germinating in an unfavorable season."
+    },
+    {
+      "id": "TNAT-0033",
+      "no": 33,
+      "concept": "nature:phototropism",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Plant growth toward light is called what?",
+      "choices": [
+        "Phototropism",
+        "Gravitropism",
+        "Chemotropism",
+        "Thigmotropism"
+      ],
+      "answer": "Phototropism",
+      "aliases": [
+        "phototropism"
+      ],
+      "explanation": "Phototropism makes stems bend toward light."
+    },
+    {
+      "id": "TNAT-0034",
+      "no": 34,
+      "concept": "nature:gravitropism",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Roots grow down and stems grow up in response to what?",
+      "choices": [
+        "Light",
+        "Gravity",
+        "Touch",
+        "Temperature"
+      ],
+      "answer": "Gravity",
+      "aliases": [
+        "gravity"
+      ],
+      "explanation": "The response to gravity is called gravitropism."
+    },
+    {
+      "id": "TNAT-0035",
+      "no": 35,
+      "concept": "nature:auxin-hormone",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Which plant hormone plays a major role in cell elongation and phototropism?",
+      "choices": [
+        "Ethylene",
+        "Abscisic acid",
+        "Auxin",
+        "Gibberellin"
+      ],
+      "answer": "Auxin",
+      "aliases": [
+        "auxin"
+      ],
+      "explanation": "Auxin collects on the shaded side of a stem so that side elongates faster."
+    },
+    {
+      "id": "TNAT-0036",
+      "no": 36,
+      "concept": "nature:ethylene-ripening",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Which gaseous plant hormone speeds up ripening of fruit such as bananas?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Ethylene"
+      ],
+      "answer": "Ethylene",
+      "aliases": [
+        "ethylene"
+      ],
+      "explanation": "Ripe bananas release ethylene, which makes nearby fruit ripen too."
+    },
+    {
+      "id": "TNAT-0037",
+      "no": 37,
+      "concept": "nature:abscission-leaf-fall",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The process by which leaves, flowers, or fruit detach from a plant is called what?",
+      "choices": [
+        "Abscission",
+        "Dormancy",
+        "Transpiration",
+        "Pollination"
+      ],
+      "answer": "Abscission",
+      "aliases": [
+        "abscission"
+      ],
+      "explanation": "Abscission happens when a separation layer forms at the base of the leaf stalk."
+    },
+    {
+      "id": "TNAT-0038",
+      "no": 38,
+      "concept": "nature:leaf-blade-lamina",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The broad flat part of a leaf that captures light is called what?",
+      "choices": [
+        "The petiole",
+        "The leaf blade",
+        "The leaf sheath",
+        "The root tip"
+      ],
+      "answer": "The leaf blade",
+      "aliases": [
+        "the leaf blade"
+      ],
+      "explanation": "The leaf blade, or lamina, is the main light-catching surface."
+    },
+    {
+      "id": "TNAT-0039",
+      "no": 39,
+      "concept": "nature:petiole-stalk",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The stalk joining the leaf blade to the stem is called what?",
+      "choices": [
+        "The leaf blade",
+        "The stem node",
+        "The petiole",
+        "The axillary bud"
+      ],
+      "answer": "The petiole",
+      "aliases": [
+        "the petiole"
+      ],
+      "explanation": "The petiole holds the leaf out to catch light."
+    },
+    {
+      "id": "TNAT-0040",
+      "no": 40,
+      "concept": "nature:bark-protection",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The outer layer of a tree trunk that protects the tissues inside is called what?",
+      "choices": [
+        "Cambium",
+        "Pith",
+        "Heartwood",
+        "Bark"
+      ],
+      "answer": "Bark",
+      "aliases": [
+        "bark"
+      ],
+      "explanation": "Bark protects the tree from drying out, pests, and damage."
+    },
+    {
+      "id": "TNAT-0041",
+      "no": 41,
+      "concept": "nature:cambium-growth",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The thin layer of cells in a stem that produces new wood and new bark is called what?",
+      "choices": [
+        "Cambium",
+        "Old xylem",
+        "Leaf epidermis",
+        "Root cortex"
+      ],
+      "answer": "Cambium",
+      "aliases": [
+        "cambium"
+      ],
+      "explanation": "Cambium divides to form xylem inward and phloem outward."
+    },
+    {
+      "id": "TNAT-0042",
+      "no": 42,
+      "concept": "nature:tree-rings-age",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Growth rings in a cut tree trunk can be used to estimate what?",
+      "choices": [
+        "The exact height of the tree",
+        "The age of the tree",
+        "The number of leaves",
+        "The depth of the roots"
+      ],
+      "answer": "The age of the tree",
+      "aliases": [
+        "the age of the tree"
+      ],
+      "explanation": "One ring usually forms in each growing season."
+    },
+    {
+      "id": "TNAT-0043",
+      "no": 43,
+      "concept": "nature:heartwood",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The old dead wood in the center of a trunk that gives strength is called what?",
+      "choices": [
+        "Sapwood",
+        "Cambium",
+        "Heartwood",
+        "Phloem"
+      ],
+      "answer": "Heartwood",
+      "aliases": [
+        "heartwood"
+      ],
+      "explanation": "Heartwood supports the tree, while sapwood carries water."
+    },
+    {
+      "id": "TNAT-0044",
+      "no": 44,
+      "concept": "nature:sapwood",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "The young outer wood of a trunk that still carries water is called what?",
+      "choices": [
+        "Heartwood",
+        "Bark",
+        "Pith",
+        "Sapwood"
+      ],
+      "answer": "Sapwood",
+      "aliases": [
+        "sapwood"
+      ],
+      "explanation": "Sapwood is the active water-conducting xylem."
+    },
+    {
+      "id": "TNAT-0045",
+      "no": 45,
+      "concept": "nature:lichen-symbiosis",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "A lichen is a living partnership between a fungus and what?",
+      "choices": [
+        "Algae or photosynthetic bacteria",
+        "Tree roots",
+        "Small insects",
+        "Moss"
+      ],
+      "answer": "Algae or photosynthetic bacteria",
+      "aliases": [
+        "algae or photosynthetic bacteria"
+      ],
+      "explanation": "The photosynthetic partner makes food while the fungus provides shelter and water."
+    },
+    {
+      "id": "TNAT-0046",
+      "no": 46,
+      "concept": "nature:phytoplankton-base",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean"
+      ],
+      "prompt": "The microscopic photosynthetic organisms at the base of many ocean food chains are called what?",
+      "choices": [
+        "Zooplankton",
+        "Phytoplankton",
+        "Coral",
+        "Large seaweed"
+      ],
+      "answer": "Phytoplankton",
+      "aliases": [
+        "phytoplankton"
+      ],
+      "explanation": "Phytoplankton are eaten by zooplankton and other small sea animals."
+    },
+    {
+      "id": "TNAT-0047",
+      "no": 47,
+      "concept": "nature:producer-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Living things that make their own food, such as green plants, are called what?",
+      "choices": [
+        "Primary consumers",
+        "Decomposers",
+        "Producers",
+        "Detritivores"
+      ],
+      "answer": "Producers",
+      "aliases": [
+        "producers"
+      ],
+      "explanation": "Producers generally turn light energy into food for other living things."
+    },
+    {
+      "id": "TNAT-0048",
+      "no": 48,
+      "concept": "nature:primary-consumer",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Plant-eating animals in a food chain are called which level of consumer?",
+      "choices": [
+        "Secondary consumers",
+        "Producers",
+        "Decomposers",
+        "Primary consumers"
+      ],
+      "answer": "Primary consumers",
+      "aliases": [
+        "primary consumers"
+      ],
+      "explanation": "Primary consumers, or herbivores, eat producers directly."
+    },
+    {
+      "id": "TNAT-0049",
+      "no": 49,
+      "concept": "nature:secondary-consumer",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "An animal that eats herbivores is called what in a food chain?",
+      "choices": [
+        "A secondary consumer",
+        "A producer",
+        "A primary consumer",
+        "A detritivore"
+      ],
+      "answer": "A secondary consumer",
+      "aliases": [
+        "a secondary consumer"
+      ],
+      "explanation": "Secondary consumers get energy by eating primary consumers."
+    },
+    {
+      "id": "TNAT-0050",
+      "no": 50,
+      "concept": "nature:decomposer-fungi-bacteria",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Fungi and bacteria that break down dead remains into simple substances are called what?",
+      "choices": [
+        "Producers",
+        "Decomposers",
+        "Apex predators",
+        "Parasites"
+      ],
+      "answer": "Decomposers",
+      "aliases": [
+        "decomposers"
+      ],
+      "explanation": "Decomposers return nutrients to the soil for plants to use again."
+    },
+    {
+      "id": "TNAT-0051",
+      "no": 51,
+      "concept": "nature:detritivore-earthworm",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "An earthworm that eats dead leaves and organic remains is called what?",
+      "choices": [
+        "A producer",
+        "A carnivore",
+        "A detritivore",
+        "A parasite"
+      ],
+      "answer": "A detritivore",
+      "aliases": [
+        "a detritivore"
+      ],
+      "explanation": "Detritivores eat detritus, the remains of decaying organic matter."
+    },
+    {
+      "id": "TNAT-0052",
+      "no": 52,
+      "concept": "nature:food-chain-energy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The sequence of living things showing energy flow from food to feeder is called what?",
+      "choices": [
+        "The carbon cycle",
+        "The water cycle",
+        "Succession",
+        "A food chain"
+      ],
+      "answer": "A food chain",
+      "aliases": [
+        "a food chain"
+      ],
+      "explanation": "For example, grass is eaten by a grasshopper, which is eaten by a frog."
+    },
+    {
+      "id": "TNAT-0053",
+      "no": 53,
+      "concept": "nature:food-web",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Many interconnected food chains in one ecosystem form what?",
+      "choices": [
+        "A food web",
+        "A biomass pyramid",
+        "The nitrogen cycle",
+        "A habitat"
+      ],
+      "answer": "A food web",
+      "aliases": [
+        "a food web"
+      ],
+      "explanation": "A food web shows one animal can be eaten by many predators."
+    },
+    {
+      "id": "TNAT-0054",
+      "no": 54,
+      "concept": "nature:trophic-level",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The position of a living thing in a food chain by its energy source is called what?",
+      "choices": [
+        "Ecological niche",
+        "Trophic level",
+        "Carrying capacity",
+        "Biome"
+      ],
+      "answer": "Trophic level",
+      "aliases": [
+        "trophic level"
+      ],
+      "explanation": "Producers sit at the first trophic level."
+    },
+    {
+      "id": "TNAT-0055",
+      "no": 55,
+      "concept": "nature:apex-predator",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "An adult predator with almost no natural predators is called what?",
+      "choices": [
+        "A primary consumer",
+        "A detritivore",
+        "An apex predator",
+        "A herbivore"
+      ],
+      "answer": "An apex predator",
+      "aliases": [
+        "an apex predator"
+      ],
+      "explanation": "Tigers and large sharks are examples of apex predators."
+    },
+    {
+      "id": "TNAT-0056",
+      "no": 56,
+      "concept": "nature:keystone-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "A species whose effect on an ecosystem is far larger than its numbers is called what?",
+      "choices": [
+        "An endemic species",
+        "An invasive species",
+        "A pioneer species",
+        "A keystone species"
+      ],
+      "answer": "A keystone species",
+      "aliases": [
+        "a keystone species"
+      ],
+      "explanation": "Losing a keystone species can change the whole ecosystem."
+    },
+    {
+      "id": "TNAT-0057",
+      "no": 57,
+      "concept": "nature:invasive-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "An introduced species that spreads fast and harms native species is called what?",
+      "choices": [
+        "An invasive species",
+        "An endemic species",
+        "A keystone species",
+        "A native species"
+      ],
+      "answer": "An invasive species",
+      "aliases": [
+        "an invasive species"
+      ],
+      "explanation": "Invasive species often have no natural predators in their new home."
+    },
+    {
+      "id": "TNAT-0058",
+      "no": 58,
+      "concept": "nature:endemic-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "A species found naturally in only one particular region is called what?",
+      "choices": [
+        "Invasive",
+        "Endemic",
+        "Migratory",
+        "Cosmopolitan"
+      ],
+      "answer": "Endemic",
+      "aliases": [
+        "endemic"
+      ],
+      "explanation": "Komodo dragons are endemic to a few islands in eastern Indonesia."
+    },
+    {
+      "id": "TNAT-0059",
+      "no": 59,
+      "concept": "nature:habitat-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The natural place where a living thing lives and meets its needs is called what?",
+      "choices": [
+        "Niche",
+        "Population",
+        "Habitat",
+        "Community"
+      ],
+      "answer": "Habitat",
+      "aliases": [
+        "habitat"
+      ],
+      "explanation": "A habitat provides food, water, and shelter."
+    },
+    {
+      "id": "TNAT-0060",
+      "no": 60,
+      "concept": "nature:ecological-niche",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The role of a species in an ecosystem, including its food and way of life, is called what?",
+      "choices": [
+        "Habitat",
+        "Biome",
+        "Carrying capacity",
+        "Ecological niche"
+      ],
+      "answer": "Ecological niche",
+      "aliases": [
+        "ecological niche"
+      ],
+      "explanation": "Two species rarely occupy exactly the same niche for long."
+    },
+    {
+      "id": "TNAT-0061",
+      "no": 61,
+      "concept": "nature:biodiversity-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "The variety of living things in an area is called what?",
+      "choices": [
+        "Biodiversity",
+        "Biomass",
+        "Biome",
+        "Biosphere"
+      ],
+      "answer": "Biodiversity",
+      "aliases": [
+        "biodiversity"
+      ],
+      "explanation": "Biodiversity covers the variety of species, genes, and ecosystems."
+    },
+    {
+      "id": "TNAT-0062",
+      "no": 62,
+      "concept": "nature:carrying-capacity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The largest population an environment can support over the long term is called what?",
+      "choices": [
+        "Trophic level",
+        "Carrying capacity",
+        "Ecological niche",
+        "Succession"
+      ],
+      "answer": "Carrying capacity",
+      "aliases": [
+        "carrying capacity"
+      ],
+      "explanation": "If a population exceeds carrying capacity, food and space become scarce."
+    },
+    {
+      "id": "TNAT-0063",
+      "no": 63,
+      "concept": "nature:population-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "A group of individuals of the same species in the same area and time is called what?",
+      "choices": [
+        "A community",
+        "An ecosystem",
+        "A population",
+        "A biome"
+      ],
+      "answer": "A population",
+      "aliases": [
+        "a population"
+      ],
+      "explanation": "For example, all the deer in one forest at a given time."
+    },
+    {
+      "id": "TNAT-0064",
+      "no": 64,
+      "concept": "nature:community-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "All the different interacting populations of species in one area form what?",
+      "choices": [
+        "A population",
+        "A habitat",
+        "A niche",
+        "A community"
+      ],
+      "answer": "A community",
+      "aliases": [
+        "a community"
+      ],
+      "explanation": "A community includes all the living things in that area."
+    },
+    {
+      "id": "TNAT-0065",
+      "no": 65,
+      "concept": "nature:ecosystem-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Living things together with their non-living environment, interacting as a unit, form what?",
+      "choices": [
+        "An ecosystem",
+        "A biome",
+        "A population",
+        "A habitat"
+      ],
+      "answer": "An ecosystem",
+      "aliases": [
+        "an ecosystem"
+      ],
+      "explanation": "An ecosystem includes biotic and abiotic factors such as water and light."
+    },
+    {
+      "id": "TNAT-0066",
+      "no": 66,
+      "concept": "nature:biome-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "A large region with a characteristic climate and vegetation, such as tundra or savanna, is called what?",
+      "choices": [
+        "A habitat",
+        "A biome",
+        "A niche",
+        "A small community"
+      ],
+      "answer": "A biome",
+      "aliases": [
+        "a biome"
+      ],
+      "explanation": "Biomes are defined mainly by the climate of a large region."
+    },
+    {
+      "id": "TNAT-0067",
+      "no": 67,
+      "concept": "nature:tundra-permafrost",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The cold treeless biome with permanently frozen subsoil is called what?",
+      "choices": [
+        "Taiga",
+        "Savanna",
+        "Tundra",
+        "Steppe"
+      ],
+      "answer": "Tundra",
+      "aliases": [
+        "tundra"
+      ],
+      "explanation": "The permanently frozen ground in tundra is called permafrost."
+    },
+    {
+      "id": "TNAT-0068",
+      "no": 68,
+      "concept": "nature:taiga-boreal-forest",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The vast coniferous forest of cold northern regions is called what?",
+      "choices": [
+        "Tundra",
+        "Rainforest",
+        "Mangrove",
+        "Taiga"
+      ],
+      "answer": "Taiga",
+      "aliases": [
+        "taiga"
+      ],
+      "explanation": "The taiga, or boreal forest, is dominated by pines, spruces, and similar trees."
+    },
+    {
+      "id": "TNAT-0069",
+      "no": 69,
+      "concept": "nature:savanna-grassland",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "A wide grassland with scattered trees and clear wet and dry seasons is called what?",
+      "choices": [
+        "Savanna",
+        "Tundra",
+        "Peat swamp",
+        "Mangrove forest"
+      ],
+      "answer": "Savanna",
+      "aliases": [
+        "savanna"
+      ],
+      "explanation": "Savannas are famous in Africa with zebras, giraffes, and lions."
+    },
+    {
+      "id": "TNAT-0070",
+      "no": 70,
+      "concept": "nature:wetland-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Land whose soil is saturated or covered by shallow water, such as a swamp, is called what?",
+      "choices": [
+        "A desert",
+        "A wetland",
+        "A steppe",
+        "Dry tundra"
+      ],
+      "answer": "A wetland",
+      "aliases": [
+        "a wetland"
+      ],
+      "explanation": "Wetlands filter water and shelter many birds and young fish."
+    },
+    {
+      "id": "TNAT-0071",
+      "no": 71,
+      "concept": "nature:estuary-brackish",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "coast"
+      ],
+      "prompt": "The mouth where fresh river water mixes with seawater is called what?",
+      "choices": [
+        "A freshwater lake",
+        "A mountain lagoon",
+        "An estuary",
+        "A reservoir"
+      ],
+      "answer": "An estuary",
+      "aliases": [
+        "an estuary"
+      ],
+      "explanation": "Estuary water is brackish, a mix of fresh and salty."
+    },
+    {
+      "id": "TNAT-0072",
+      "no": 72,
+      "concept": "nature:coral-reef-conditions",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean"
+      ],
+      "prompt": "Tropical coral reefs grow best in seawater that is what?",
+      "choices": [
+        "Cold and deep dark",
+        "Fresh and muddy",
+        "Frozen all year",
+        "Warm, shallow, and clear"
+      ],
+      "answer": "Warm, shallow, and clear",
+      "aliases": [
+        "warm, shallow, and clear"
+      ],
+      "explanation": "Corals need light for the symbiotic algae in their tissues."
+    },
+    {
+      "id": "TNAT-0073",
+      "no": 73,
+      "concept": "nature:kelp-forest",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean"
+      ],
+      "prompt": "The underwater forest formed by giant brown algae in cold waters is called what?",
+      "choices": [
+        "A kelp forest",
+        "A coral reef",
+        "A tropical seagrass meadow",
+        "A mangrove forest"
+      ],
+      "answer": "A kelp forest",
+      "aliases": [
+        "a kelp forest"
+      ],
+      "explanation": "Kelp provides shelter and food for many sea animals."
+    },
+    {
+      "id": "TNAT-0074",
+      "no": 74,
+      "concept": "nature:mangrove-nursery",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "coast"
+      ],
+      "prompt": "Why are mangrove forests important for young fish and shrimp?",
+      "choices": [
+        "They turn seawater fresh",
+        "They provide safe shelter and feeding grounds",
+        "They block all large waves forever",
+        "They provide ice for shelter"
+      ],
+      "answer": "They provide safe shelter and feeding grounds",
+      "aliases": [
+        "they provide safe shelter and feeding grounds"
+      ],
+      "explanation": "Dense mangrove roots protect young animals from predators."
+    },
+    {
+      "id": "TNAT-0075",
+      "no": 75,
+      "concept": "nature:rainforest-canopy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The upper layer of a rainforest formed by tall tree crowns is called what?",
+      "choices": [
+        "The forest floor",
+        "The understory",
+        "The canopy",
+        "Leaf litter"
+      ],
+      "answer": "The canopy",
+      "aliases": [
+        "the canopy"
+      ],
+      "explanation": "The canopy receives much of the sunlight in a rainforest."
+    },
+    {
+      "id": "TNAT-0076",
+      "no": 76,
+      "concept": "nature:rainforest-understory",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The shaded plant layer below the rainforest canopy is called what?",
+      "choices": [
+        "The canopy",
+        "The emergent layer",
+        "The riverbed",
+        "The understory"
+      ],
+      "answer": "The understory",
+      "aliases": [
+        "the understory"
+      ],
+      "explanation": "Understory plants are adapted to low light."
+    },
+    {
+      "id": "TNAT-0077",
+      "no": 77,
+      "concept": "nature:mutualism-bee-flower",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The relationship between bees and flowers, where both benefit, is called what?",
+      "choices": [
+        "Mutualism",
+        "Parasitism",
+        "Competition",
+        "Predation"
+      ],
+      "answer": "Mutualism",
+      "aliases": [
+        "mutualism"
+      ],
+      "explanation": "Bees get nectar and flowers get pollinated."
+    },
+    {
+      "id": "TNAT-0078",
+      "no": 78,
+      "concept": "nature:commensalism-barnacle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Barnacles ride on a whale without significantly harming it. This relationship is called what?",
+      "choices": [
+        "Mutualism",
+        "Commensalism",
+        "Parasitism",
+        "Predation"
+      ],
+      "answer": "Commensalism",
+      "aliases": [
+        "commensalism"
+      ],
+      "explanation": "In commensalism one side benefits and the other is neither helped nor significantly harmed."
+    },
+    {
+      "id": "TNAT-0079",
+      "no": 79,
+      "concept": "nature:parasitism-tick",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "A tick that sucks an animal's blood and harms its host is an example of what?",
+      "choices": [
+        "Mutualism",
+        "Commensalism",
+        "Parasitism",
+        "Competition"
+      ],
+      "answer": "Parasitism",
+      "aliases": [
+        "parasitism"
+      ],
+      "explanation": "A parasite lives off its host and harms it."
+    },
+    {
+      "id": "TNAT-0080",
+      "no": 80,
+      "concept": "nature:competition-resources",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Two species struggling for limited food and space are in what?",
+      "choices": [
+        "Mutualism",
+        "Succession",
+        "Migration",
+        "Competition"
+      ],
+      "answer": "Competition",
+      "aliases": [
+        "competition"
+      ],
+      "explanation": "Competition can push one species out or drive adaptation."
+    },
+    {
+      "id": "TNAT-0081",
+      "no": 81,
+      "concept": "nature:camouflage-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "adaptation"
+      ],
+      "prompt": "Body color or pattern that blends an animal into its surroundings is called what?",
+      "choices": [
+        "Camouflage",
+        "Mimicry",
+        "Hibernation",
+        "Echolocation"
+      ],
+      "answer": "Camouflage",
+      "aliases": [
+        "camouflage"
+      ],
+      "explanation": "Camouflage helps animals avoid predators or approach prey."
+    },
+    {
+      "id": "TNAT-0082",
+      "no": 82,
+      "concept": "nature:mimicry-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "adaptation"
+      ],
+      "prompt": "A harmless animal that copies the appearance of a dangerous one is using what?",
+      "choices": [
+        "Camouflage",
+        "Mimicry",
+        "Estivation",
+        "Metamorphosis"
+      ],
+      "answer": "Mimicry",
+      "aliases": [
+        "mimicry"
+      ],
+      "explanation": "Predators avoid the mimic because they think it is dangerous."
+    },
+    {
+      "id": "TNAT-0083",
+      "no": 83,
+      "concept": "nature:hibernation-winter",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "adaptation"
+      ],
+      "prompt": "The long winter sleep of bears to save energy is called what?",
+      "choices": [
+        "Migration",
+        "Estivation",
+        "Hibernation",
+        "Metamorphosis"
+      ],
+      "answer": "Hibernation",
+      "aliases": [
+        "hibernation"
+      ],
+      "explanation": "During hibernation body temperature and heart rate drop."
+    },
+    {
+      "id": "TNAT-0084",
+      "no": 84,
+      "concept": "nature:migration-seasonal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The seasonal movement of animals from one region to another is called what?",
+      "choices": [
+        "Hibernation",
+        "Succession",
+        "Adaptation",
+        "Migration"
+      ],
+      "answer": "Migration",
+      "aliases": [
+        "migration"
+      ],
+      "explanation": "Birds migrate to find better food and breeding grounds."
+    },
+    {
+      "id": "TNAT-0085",
+      "no": 85,
+      "concept": "nature:diurnal-animals",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Animals active mainly during the day are called what?",
+      "choices": [
+        "Diurnal",
+        "Nocturnal",
+        "Crepuscular",
+        "Fossorial"
+      ],
+      "answer": "Diurnal",
+      "aliases": [
+        "diurnal"
+      ],
+      "explanation": "Most songbirds are diurnal animals."
+    },
+    {
+      "id": "TNAT-0086",
+      "no": 86,
+      "concept": "nature:adaptation-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "evolution"
+      ],
+      "prompt": "A trait that helps a living thing survive and reproduce in its environment is called what?",
+      "choices": [
+        "A mutation",
+        "An adaptation",
+        "Succession",
+        "Competition"
+      ],
+      "answer": "An adaptation",
+      "aliases": [
+        "an adaptation"
+      ],
+      "explanation": "Adaptations can be body features, behaviors, or body processes."
+    },
+    {
+      "id": "TNAT-0087",
+      "no": 87,
+      "concept": "nature:natural-selection",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "evolution"
+      ],
+      "prompt": "The process by which helpful traits become more common because their owners reproduce more is called what?",
+      "choices": [
+        "Artificial selection",
+        "Ecological succession",
+        "Natural selection",
+        "Commensalism"
+      ],
+      "answer": "Natural selection",
+      "aliases": [
+        "natural selection"
+      ],
+      "explanation": "Natural selection is a key mechanism of evolution described by Darwin."
+    },
+    {
+      "id": "TNAT-0088",
+      "no": 88,
+      "concept": "nature:extinction-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "When a species no longer has any living individuals anywhere, it is what?",
+      "choices": [
+        "Rare",
+        "Endemic",
+        "Migratory",
+        "Extinct"
+      ],
+      "answer": "Extinct",
+      "aliases": [
+        "extinct"
+      ],
+      "explanation": "The dodo is an example of an extinct bird."
+    },
+    {
+      "id": "TNAT-0089",
+      "no": 89,
+      "concept": "nature:endangered-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "A species at high risk of extinction in the wild is called what?",
+      "choices": [
+        "Endangered",
+        "Safe and abundant",
+        "Invasive",
+        "A pioneer"
+      ],
+      "answer": "Endangered",
+      "aliases": [
+        "endangered"
+      ],
+      "explanation": "The Sumatran tiger is an endangered animal."
+    },
+    {
+      "id": "TNAT-0090",
+      "no": 90,
+      "concept": "nature:fossil-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "earth"
+      ],
+      "prompt": "Preserved remains or traces of past life in rock are called what?",
+      "choices": [
+        "Pure minerals",
+        "Fossils",
+        "Crystals",
+        "Fresh sediment"
+      ],
+      "answer": "Fossils",
+      "aliases": [
+        "fossils"
+      ],
+      "explanation": "Fossils help scientists study life in the past."
+    },
+    {
+      "id": "TNAT-0091",
+      "no": 91,
+      "concept": "nature:ecological-succession",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "The gradual change of a community after disturbance, such as bare land becoming forest, is called what?",
+      "choices": [
+        "Migration",
+        "Competition",
+        "Ecological succession",
+        "Dormancy"
+      ],
+      "answer": "Ecological succession",
+      "aliases": [
+        "ecological succession"
+      ],
+      "explanation": "Pioneer plants arrive first, then other species gradually replace them."
+    },
+    {
+      "id": "TNAT-0092",
+      "no": 92,
+      "concept": "nature:habitat-fragmentation",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "The splitting of a large habitat into small pieces separated by roads or fields is called what?",
+      "choices": [
+        "Succession",
+        "Migration",
+        "Commensalism",
+        "Habitat fragmentation"
+      ],
+      "answer": "Habitat fragmentation",
+      "aliases": [
+        "habitat fragmentation"
+      ],
+      "explanation": "Fragmentation makes it hard for animals to move and find mates."
+    },
+    {
+      "id": "TNAT-0093",
+      "no": 93,
+      "concept": "nature:wildlife-corridor",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "A strip of vegetation connecting two separate habitats so animals can move between them is called what?",
+      "choices": [
+        "A wildlife corridor",
+        "An urban buffer zone",
+        "An electric fence",
+        "A highway"
+      ],
+      "answer": "A wildlife corridor",
+      "aliases": [
+        "a wildlife corridor"
+      ],
+      "explanation": "Corridors help populations stay genetically connected."
+    },
+    {
+      "id": "TNAT-0094",
+      "no": 94,
+      "concept": "nature:coral-bleaching",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean",
+        "climate"
+      ],
+      "prompt": "Coral turning white after losing its symbiotic algae in overly warm water is called what?",
+      "choices": [
+        "Eutrophication",
+        "Coral bleaching",
+        "Upwelling",
+        "Coral succession"
+      ],
+      "answer": "Coral bleaching",
+      "aliases": [
+        "coral bleaching"
+      ],
+      "explanation": "Without their symbiotic algae, corals lose their main food source."
+    },
+    {
+      "id": "TNAT-0095",
+      "no": 95,
+      "concept": "nature:eutrophication",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "environment",
+        "water"
+      ],
+      "prompt": "Excess nutrients entering a lake so algae bloom and water oxygen drops is called what?",
+      "choices": [
+        "Nitrogen fixation",
+        "Infiltration",
+        "Eutrophication",
+        "Deposition"
+      ],
+      "answer": "Eutrophication",
+      "aliases": [
+        "eutrophication"
+      ],
+      "explanation": "Fertilizer and sewage washed into water are common causes of eutrophication."
+    },
+    {
+      "id": "TNAT-0096",
+      "no": 96,
+      "concept": "nature:peatland-carbon",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "climate"
+      ],
+      "prompt": "Peatlands are important for the climate mainly because they do what?",
+      "choices": [
+        "Reflect all sunlight",
+        "Produce oxygen from rock",
+        "Stop earthquakes",
+        "Store huge amounts of carbon in their wet soil"
+      ],
+      "answer": "Store huge amounts of carbon in their wet soil",
+      "aliases": [
+        "store huge amounts of carbon in their wet soil"
+      ],
+      "explanation": "Drained peat releases carbon stored for thousands of years."
+    },
+    {
+      "id": "TNAT-0097",
+      "no": 97,
+      "concept": "nature:soil-seed-bank",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "plants"
+      ],
+      "prompt": "The store of dormant seeds in soil that can grow years later is called what?",
+      "choices": [
+        "A soil seed bank",
+        "A frozen gene bank",
+        "A rhizome",
+        "Leaf litter"
+      ],
+      "answer": "A soil seed bank",
+      "aliases": [
+        "a soil seed bank"
+      ],
+      "explanation": "Seed banks help plants return after fire or disturbance."
+    },
+    {
+      "id": "TNAT-0098",
+      "no": 98,
+      "concept": "nature:old-growth-forest",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "An old forest little disturbed by people, with large trees of many ages, is called what?",
+      "choices": [
+        "An industrial plantation forest",
+        "Old-growth forest",
+        "A botanical garden",
+        "A young mangrove forest"
+      ],
+      "answer": "Old-growth forest",
+      "aliases": [
+        "old-growth forest"
+      ],
+      "explanation": "Old-growth forests store much carbon and biodiversity."
+    },
+    {
+      "id": "TNAT-0099",
+      "no": 99,
+      "concept": "nature:species-reintroduction",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Releasing captive-bred individuals of a species back into their native habitat to restore a population is called what?",
+      "choices": [
+        "Invasive introduction",
+        "Domestication",
+        "Reintroduction",
+        "Hybridization"
+      ],
+      "answer": "Reintroduction",
+      "aliases": [
+        "reintroduction"
+      ],
+      "explanation": "Reintroduction works when the cause of the local extinction has been removed."
+    },
+    {
+      "id": "TNAT-0100",
+      "no": 100,
+      "concept": "nature:indicator-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "A sensitive species whose presence shows environmental health, such as lichens for clean air, is called what?",
+      "choices": [
+        "An invasive species",
+        "A keystone species",
+        "A pioneer species",
+        "An indicator species"
+      ],
+      "answer": "An indicator species",
+      "aliases": [
+        "an indicator species"
+      ],
+      "explanation": "The loss of indicator species warns of pollution."
+    },
+    {
+      "id": "TNAT-0101",
+      "no": 101,
+      "concept": "nature:weather-vs-climate-short",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Short-term atmospheric conditions, such as rain this afternoon, are called what?",
+      "choices": [
+        "Weather",
+        "Climate",
+        "Season",
+        "Microclimate"
+      ],
+      "answer": "Weather",
+      "aliases": [
+        "weather"
+      ],
+      "explanation": "Weather changes from hour to hour and day to day."
+    },
+    {
+      "id": "TNAT-0102",
+      "no": 102,
+      "concept": "nature:climate-long-term",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "climate"
+      ],
+      "prompt": "The average weather pattern of a region over decades is called what?",
+      "choices": [
+        "Daily weather",
+        "Climate",
+        "A storm",
+        "A cold front"
+      ],
+      "answer": "Climate",
+      "aliases": [
+        "climate"
+      ],
+      "explanation": "Climate describes long-term patterns, not one day's weather."
+    },
+    {
+      "id": "TNAT-0103",
+      "no": 103,
+      "concept": "nature:humidity-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The amount of water vapor in the air is called what?",
+      "choices": [
+        "Air pressure",
+        "Rainfall",
+        "Humidity",
+        "Dew point"
+      ],
+      "answer": "Humidity",
+      "aliases": [
+        "humidity"
+      ],
+      "explanation": "Humid air feels muggy because it holds much water vapor."
+    },
+    {
+      "id": "TNAT-0104",
+      "no": 104,
+      "concept": "nature:dew-point",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The temperature at which air becomes saturated and vapor starts to condense is called what?",
+      "choices": [
+        "Boiling point",
+        "Freezing point",
+        "Maximum temperature",
+        "Dew point"
+      ],
+      "answer": "Dew point",
+      "aliases": [
+        "dew point"
+      ],
+      "explanation": "When temperature falls to the dew point, dew or fog can form."
+    },
+    {
+      "id": "TNAT-0105",
+      "no": 105,
+      "concept": "nature:relative-humidity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The percentage of water vapor in air compared with the maximum it can hold at that temperature is called what?",
+      "choices": [
+        "Relative humidity",
+        "Absolute humidity",
+        "Saturation vapor pressure",
+        "Rainfall"
+      ],
+      "answer": "Relative humidity",
+      "aliases": [
+        "relative humidity"
+      ],
+      "explanation": "Relative humidity of 100 percent means the air is saturated with vapor."
+    },
+    {
+      "id": "TNAT-0106",
+      "no": 106,
+      "concept": "nature:barometer-pressure",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The instrument used to measure air pressure is called what?",
+      "choices": [
+        "Anemometer",
+        "Barometer",
+        "Hygrometer",
+        "Rain gauge"
+      ],
+      "answer": "Barometer",
+      "aliases": [
+        "barometer"
+      ],
+      "explanation": "Falling air pressure often signals approaching bad weather."
+    },
+    {
+      "id": "TNAT-0107",
+      "no": 107,
+      "concept": "nature:anemometer-wind-speed",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The instrument used to measure wind speed is called what?",
+      "choices": [
+        "Barometer",
+        "Hygrometer",
+        "Anemometer",
+        "Soil thermometer"
+      ],
+      "answer": "Anemometer",
+      "aliases": [
+        "anemometer"
+      ],
+      "explanation": "A cup anemometer spins faster as the wind strengthens."
+    },
+    {
+      "id": "TNAT-0108",
+      "no": 108,
+      "concept": "nature:rain-gauge",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The instrument used to measure the amount of rainfall is called what?",
+      "choices": [
+        "Barometer",
+        "Anemometer",
+        "Hygrometer",
+        "Rain gauge"
+      ],
+      "answer": "Rain gauge",
+      "aliases": [
+        "rain gauge"
+      ],
+      "explanation": "A rain gauge measures the depth of rainwater collected."
+    },
+    {
+      "id": "TNAT-0109",
+      "no": 109,
+      "concept": "nature:hygrometer-humidity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The instrument used to measure air humidity is called what?",
+      "choices": [
+        "Hygrometer",
+        "Barometer",
+        "Anemometer",
+        "Rain gauge"
+      ],
+      "answer": "Hygrometer",
+      "aliases": [
+        "hygrometer"
+      ],
+      "explanation": "A hygrometer helps forecasters judge the chance of dew and fog."
+    },
+    {
+      "id": "TNAT-0110",
+      "no": 110,
+      "concept": "nature:wind-vane-direction",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The arrow-shaped rooftop device showing which direction the wind comes from is called what?",
+      "choices": [
+        "An anemometer",
+        "A wind vane",
+        "A barometer",
+        "A rain gauge"
+      ],
+      "answer": "A wind vane",
+      "aliases": [
+        "a wind vane"
+      ],
+      "explanation": "A wind vane turns to face the direction the wind comes from."
+    },
+    {
+      "id": "TNAT-0111",
+      "no": 111,
+      "concept": "nature:cumulus-clouds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "White puffy cotton-like clouds often seen in fair weather are called what?",
+      "choices": [
+        "Cirrus",
+        "Stratus",
+        "Cumulus",
+        "Nimbostratus"
+      ],
+      "answer": "Cumulus",
+      "aliases": [
+        "cumulus"
+      ],
+      "explanation": "Small cumulus clouds usually mean fairly good weather."
+    },
+    {
+      "id": "TNAT-0112",
+      "no": 112,
+      "concept": "nature:cumulonimbus-thunderstorm",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The very tall cloud that produces heavy rain, lightning, and sometimes hail is called what?",
+      "choices": [
+        "Cirrus",
+        "Thin stratus",
+        "Small cumulus",
+        "Cumulonimbus"
+      ],
+      "answer": "Cumulonimbus",
+      "aliases": [
+        "cumulonimbus"
+      ],
+      "explanation": "Cumulonimbus is the thunderstorm cloud."
+    },
+    {
+      "id": "TNAT-0113",
+      "no": 113,
+      "concept": "nature:stratus-clouds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Layered clouds like a grey blanket covering the sky are called what?",
+      "choices": [
+        "Stratus",
+        "Cumulus",
+        "Cirrus",
+        "Cumulonimbus"
+      ],
+      "answer": "Stratus",
+      "aliases": [
+        "stratus"
+      ],
+      "explanation": "Stratus often brings drizzle or steady light rain."
+    },
+    {
+      "id": "TNAT-0114",
+      "no": 114,
+      "concept": "nature:cirrus-ice-crystals",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Thin wispy feather-like clouds very high up, made of ice crystals, are called what?",
+      "choices": [
+        "Stratus",
+        "Cirrus",
+        "Cumulus",
+        "Fog"
+      ],
+      "answer": "Cirrus",
+      "aliases": [
+        "cirrus"
+      ],
+      "explanation": "Cirrus forms at great height where the air is very cold."
+    },
+    {
+      "id": "TNAT-0115",
+      "no": 115,
+      "concept": "nature:fog-ground-cloud",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "A cloud forming near the ground that limits visibility is called what?",
+      "choices": [
+        "Cirrus",
+        "Hail",
+        "Fog",
+        "Dew"
+      ],
+      "answer": "Fog",
+      "aliases": [
+        "fog"
+      ],
+      "explanation": "Fog is essentially a stratus cloud touching the ground."
+    },
+    {
+      "id": "TNAT-0116",
+      "no": 116,
+      "concept": "nature:dew-formation",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Water drops appearing on grass in the morning from condensing vapor are called what?",
+      "choices": [
+        "Hail",
+        "Snow",
+        "Smog",
+        "Dew"
+      ],
+      "answer": "Dew",
+      "aliases": [
+        "dew"
+      ],
+      "explanation": "Dew forms when surfaces cool to the dew point."
+    },
+    {
+      "id": "TNAT-0117",
+      "no": 117,
+      "concept": "nature:frost-formation",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "White ice crystals on surfaces when temperature is below freezing are called what?",
+      "choices": [
+        "Frost",
+        "Dew",
+        "Drizzle",
+        "Fog"
+      ],
+      "answer": "Frost",
+      "aliases": [
+        "frost"
+      ],
+      "explanation": "Frost forms when water vapor turns directly to ice on cold surfaces."
+    },
+    {
+      "id": "TNAT-0118",
+      "no": 118,
+      "concept": "nature:hail-thunderstorm",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Layered balls or lumps of ice falling from a thunderstorm cloud are called what?",
+      "choices": [
+        "Snow",
+        "Hail",
+        "Frost",
+        "Drizzle"
+      ],
+      "answer": "Hail",
+      "aliases": [
+        "hail"
+      ],
+      "explanation": "Strong updrafts in storms freeze water drops in layers to make hail."
+    },
+    {
+      "id": "TNAT-0119",
+      "no": 119,
+      "concept": "nature:snowflake-six-sides",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Snow crystals generally have how many sides?",
+      "choices": [
+        "Four sides",
+        "Five sides",
+        "Six sides",
+        "Eight sides"
+      ],
+      "answer": "Six sides",
+      "aliases": [
+        "six sides"
+      ],
+      "explanation": "Water molecules freeze in a six-sided hexagonal pattern."
+    },
+    {
+      "id": "TNAT-0120",
+      "no": 120,
+      "concept": "nature:rainbow-refraction",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "A rainbow forms when sunlight is split and reflected by what?",
+      "choices": [
+        "Salt crystals",
+        "Volcanic dust",
+        "Cirrus clouds",
+        "Raindrops"
+      ],
+      "answer": "Raindrops",
+      "aliases": [
+        "raindrops"
+      ],
+      "explanation": "Raindrops refract and reflect light into a spectrum of colors."
+    },
+    {
+      "id": "TNAT-0121",
+      "no": 121,
+      "concept": "nature:thunder-sound",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The rumbling sound heard after lightning is caused by what?",
+      "choices": [
+        "Air heating and expanding very rapidly",
+        "Clouds colliding",
+        "Falling rain",
+        "Spinning wind"
+      ],
+      "answer": "Air heating and expanding very rapidly",
+      "aliases": [
+        "air heating and expanding very rapidly"
+      ],
+      "explanation": "Lightning heats the surrounding air so it expands and creates a sound wave."
+    },
+    {
+      "id": "TNAT-0122",
+      "no": 122,
+      "concept": "nature:lightning-discharge",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Lightning is a natural event involving what?",
+      "choices": [
+        "Reflected moonlight",
+        "A huge electrical discharge in the atmosphere",
+        "Exploding clouds",
+        "Friction of rain"
+      ],
+      "answer": "A huge electrical discharge in the atmosphere",
+      "aliases": [
+        "a huge electrical discharge in the atmosphere"
+      ],
+      "explanation": "Lightning occurs when electric charge moves between cloud and ground or between clouds."
+    },
+    {
+      "id": "TNAT-0123",
+      "no": 123,
+      "concept": "nature:tropical-cyclone-warm-ocean",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "Large tropical storms such as hurricanes and typhoons form over what?",
+      "choices": [
+        "Hot deserts",
+        "Snowy mountains",
+        "Warm ocean water",
+        "Small freshwater lakes"
+      ],
+      "answer": "Warm ocean water",
+      "aliases": [
+        "warm ocean water"
+      ],
+      "explanation": "Warm seawater supplies energy and water vapor to tropical cyclones."
+    },
+    {
+      "id": "TNAT-0124",
+      "no": 124,
+      "concept": "nature:tornado-column",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "A violently rotating column of air reaching from a thunderstorm to the ground is called what?",
+      "choices": [
+        "A hurricane",
+        "A cold front",
+        "A monsoon wind",
+        "A tornado"
+      ],
+      "answer": "A tornado",
+      "aliases": [
+        "a tornado"
+      ],
+      "explanation": "Tornadoes differ from hurricanes in being far smaller but with very violent winds."
+    },
+    {
+      "id": "TNAT-0125",
+      "no": 125,
+      "concept": "nature:hurricane-eye",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The relatively calm, clear center of a hurricane is called what?",
+      "choices": [
+        "The eye",
+        "The eyewall",
+        "The warm front",
+        "A rain band"
+      ],
+      "answer": "The eye",
+      "aliases": [
+        "the eye"
+      ],
+      "explanation": "Around the eye is the eyewall with the strongest winds."
+    },
+    {
+      "id": "TNAT-0126",
+      "no": 126,
+      "concept": "nature:cold-front",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The boundary where a cold air mass pushes in and replaces warm air is called what?",
+      "choices": [
+        "A warm front",
+        "A cold front",
+        "A stationary front",
+        "The eye of a storm"
+      ],
+      "answer": "A cold front",
+      "aliases": [
+        "a cold front"
+      ],
+      "explanation": "Cold fronts often bring brief heavy rain followed by cooler air."
+    },
+    {
+      "id": "TNAT-0127",
+      "no": 127,
+      "concept": "nature:warm-front",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The boundary where warm air rises slowly over cold air bringing long light rain is called what?",
+      "choices": [
+        "A cold front",
+        "A tornado",
+        "A warm front",
+        "A land breeze"
+      ],
+      "answer": "A warm front",
+      "aliases": [
+        "a warm front"
+      ],
+      "explanation": "Warm fronts move slowly, so their rain can last a long time."
+    },
+    {
+      "id": "TNAT-0128",
+      "no": 128,
+      "concept": "nature:high-pressure-fair",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "A high-pressure area is generally associated with what weather?",
+      "choices": [
+        "Constant stormy rain",
+        "Tornadoes",
+        "Always thick fog",
+        "Fair and calm"
+      ],
+      "answer": "Fair and calm",
+      "aliases": [
+        "fair and calm"
+      ],
+      "explanation": "Sinking air in a high-pressure area discourages cloud formation."
+    },
+    {
+      "id": "TNAT-0129",
+      "no": 129,
+      "concept": "nature:low-pressure-rain",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "A low-pressure area is generally associated with what weather?",
+      "choices": [
+        "Cloudy with a chance of rain",
+        "Always clear and dry",
+        "Snow in the tropics",
+        "Wind stopping completely"
+      ],
+      "answer": "Cloudy with a chance of rain",
+      "aliases": [
+        "cloudy with a chance of rain"
+      ],
+      "explanation": "Air rises in a low-pressure area, cools, and forms clouds."
+    },
+    {
+      "id": "TNAT-0130",
+      "no": 130,
+      "concept": "nature:sea-breeze-day",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "coast"
+      ],
+      "prompt": "The daytime wind from sea to land because land heats faster is called what?",
+      "choices": [
+        "Land breeze",
+        "Sea breeze",
+        "Monsoon wind",
+        "Trade wind"
+      ],
+      "answer": "Sea breeze",
+      "aliases": [
+        "sea breeze"
+      ],
+      "explanation": "Hot air over land rises, so cooler sea air moves in."
+    },
+    {
+      "id": "TNAT-0131",
+      "no": 131,
+      "concept": "nature:virga-evaporating-rain",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Rain streaks that evaporate before reaching the ground are called what?",
+      "choices": [
+        "Hail",
+        "Fog",
+        "Virga",
+        "Dew"
+      ],
+      "answer": "Virga",
+      "aliases": [
+        "virga"
+      ],
+      "explanation": "Virga looks like streaks of rain below a cloud, but the water evaporates in dry air before it reaches the ground."
+    },
+    {
+      "id": "TNAT-0132",
+      "no": 132,
+      "concept": "nature:monsoon-seasonal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "Winds that reverse direction seasonally and bring the rainy season in Asia are called what?",
+      "choices": [
+        "Trade winds",
+        "Sea breezes",
+        "Jet streams",
+        "Monsoons"
+      ],
+      "answer": "Monsoons",
+      "aliases": [
+        "monsoons"
+      ],
+      "explanation": "The wet monsoon carries moist air from sea to land."
+    },
+    {
+      "id": "TNAT-0133",
+      "no": 133,
+      "concept": "nature:el-nino-warming",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "climate",
+        "ocean"
+      ],
+      "prompt": "Unusual warming of surface water in the central and eastern Pacific Ocean is called what?",
+      "choices": [
+        "El Nino",
+        "La Nina",
+        "Monsoon",
+        "The Humboldt Current"
+      ],
+      "answer": "El Nino",
+      "aliases": [
+        "el nino"
+      ],
+      "explanation": "El Nino can change rainfall patterns in many parts of the world."
+    },
+    {
+      "id": "TNAT-0134",
+      "no": 134,
+      "concept": "nature:la-nina-cooling",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "climate",
+        "ocean"
+      ],
+      "prompt": "Unusual cooling of surface water in the central and eastern Pacific Ocean is called what?",
+      "choices": [
+        "El Nino",
+        "La Nina",
+        "Dry monsoon",
+        "Heat wave"
+      ],
+      "answer": "La Nina",
+      "aliases": [
+        "la nina"
+      ],
+      "explanation": "La Nina is the cool phase opposite El Nino."
+    },
+    {
+      "id": "TNAT-0135",
+      "no": 135,
+      "concept": "nature:greenhouse-effect",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "The process where atmospheric gases trap some heat radiated by Earth, keeping the planet warm, is called what?",
+      "choices": [
+        "The albedo effect",
+        "Temperature inversion",
+        "The greenhouse effect",
+        "A cold front"
+      ],
+      "answer": "The greenhouse effect",
+      "aliases": [
+        "the greenhouse effect"
+      ],
+      "explanation": "Without the natural greenhouse effect, Earth would be far colder."
+    },
+    {
+      "id": "TNAT-0136",
+      "no": 136,
+      "concept": "nature:ozone-layer-uv",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "The ozone layer in the stratosphere protects life mainly from what?",
+      "choices": [
+        "Acid rain",
+        "Radio waves",
+        "Visible light",
+        "The Sun's ultraviolet rays"
+      ],
+      "answer": "The Sun's ultraviolet rays",
+      "aliases": [
+        "the sun's ultraviolet rays"
+      ],
+      "explanation": "Ozone absorbs most harmful ultraviolet radiation."
+    },
+    {
+      "id": "TNAT-0137",
+      "no": 137,
+      "concept": "nature:acid-rain-causes",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Acid rain is mainly caused by which exhaust gases reacting in the atmosphere?",
+      "choices": [
+        "Sulfur and nitrogen oxides",
+        "Oxygen and argon",
+        "Pure water vapor",
+        "Helium"
+      ],
+      "answer": "Sulfur and nitrogen oxides",
+      "aliases": [
+        "sulfur and nitrogen oxides"
+      ],
+      "explanation": "Gases from burning fossil fuels form acids in the air."
+    },
+    {
+      "id": "TNAT-0138",
+      "no": 138,
+      "concept": "nature:aurora-solar-wind",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "space"
+      ],
+      "prompt": "The colorful polar night lights, auroras, are caused by particles from what striking atmospheric gases?",
+      "choices": [
+        "The Moon",
+        "The solar wind",
+        "Lightning",
+        "Desert dust"
+      ],
+      "answer": "The solar wind",
+      "aliases": [
+        "the solar wind"
+      ],
+      "explanation": "Charged particles from the Sun make upper-atmosphere gases glow."
+    },
+    {
+      "id": "TNAT-0139",
+      "no": 139,
+      "concept": "nature:coriolis-effect",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "The deflection of winds and ocean currents due to Earth's rotation is called what?",
+      "choices": [
+        "The greenhouse effect",
+        "The albedo effect",
+        "The Coriolis effect",
+        "Inversion"
+      ],
+      "answer": "The Coriolis effect",
+      "aliases": [
+        "the coriolis effect"
+      ],
+      "explanation": "The Coriolis effect makes cyclones spin opposite ways in the northern and southern hemispheres."
+    },
+    {
+      "id": "TNAT-0140",
+      "no": 140,
+      "concept": "nature:trade-winds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "The steady tropical winds blowing toward the equator are called what?",
+      "choices": [
+        "Monsoon winds",
+        "Land breezes",
+        "Jet streams",
+        "Trade winds"
+      ],
+      "answer": "Trade winds",
+      "aliases": [
+        "trade winds"
+      ],
+      "explanation": "Trade winds once helped sailing ships cross oceans."
+    },
+    {
+      "id": "TNAT-0141",
+      "no": 141,
+      "concept": "nature:jet-stream",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The very fast high-altitude air currents that steer storms and affect aircraft are called what?",
+      "choices": [
+        "Jet streams",
+        "Trade winds",
+        "Sea breezes",
+        "Warm fronts"
+      ],
+      "answer": "Jet streams",
+      "aliases": [
+        "jet streams"
+      ],
+      "explanation": "Aircraft can save time by flying with a jet stream."
+    },
+    {
+      "id": "TNAT-0142",
+      "no": 142,
+      "concept": "nature:albedo-reflectivity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "climate"
+      ],
+      "prompt": "The measure of how much sunlight a surface reflects, high for snow, is called what?",
+      "choices": [
+        "Humidity",
+        "Albedo",
+        "Air pressure",
+        "Dew point"
+      ],
+      "answer": "Albedo",
+      "aliases": [
+        "albedo"
+      ],
+      "explanation": "Fresh snow reflects most sunlight, so its albedo is high."
+    },
+    {
+      "id": "TNAT-0143",
+      "no": 143,
+      "concept": "nature:urban-heat-island",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "A city warmer than its surroundings because of asphalt and buildings experiences what?",
+      "choices": [
+        "Fog inversion",
+        "The Coriolis effect",
+        "An urban heat island",
+        "A city monsoon"
+      ],
+      "answer": "An urban heat island",
+      "aliases": [
+        "an urban heat island"
+      ],
+      "explanation": "Dark city surfaces absorb heat and few trees provide shade."
+    },
+    {
+      "id": "TNAT-0144",
+      "no": 144,
+      "concept": "nature:drought-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "A long period of far below-normal rainfall that dries soil and reservoirs is called what?",
+      "choices": [
+        "Flood",
+        "Tidal wave",
+        "Hail",
+        "Drought"
+      ],
+      "answer": "Drought",
+      "aliases": [
+        "drought"
+      ],
+      "explanation": "Drought can last months to years."
+    },
+    {
+      "id": "TNAT-0145",
+      "no": 145,
+      "concept": "nature:flood-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "Water overflowing and covering normally dry land is called what?",
+      "choices": [
+        "A flood",
+        "Drought",
+        "Ordinary tides",
+        "Dew"
+      ],
+      "answer": "A flood",
+      "aliases": [
+        "a flood"
+      ],
+      "explanation": "Floods can be caused by heavy rain, overflowing rivers, or storm surge."
+    },
+    {
+      "id": "TNAT-0146",
+      "no": 146,
+      "concept": "nature:watershed-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "The land area where all rainwater drains to the same river or lake is called what?",
+      "choices": [
+        "An estuary",
+        "A watershed",
+        "An aquifer",
+        "A delta"
+      ],
+      "answer": "A watershed",
+      "aliases": [
+        "a watershed"
+      ],
+      "explanation": "Watershed boundaries are usually ridges of high ground."
+    },
+    {
+      "id": "TNAT-0147",
+      "no": 147,
+      "concept": "nature:groundwater-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "Water stored underground in spaces in rock and soil is called what?",
+      "choices": [
+        "Surface water",
+        "Water vapor",
+        "Groundwater",
+        "Dew water"
+      ],
+      "answer": "Groundwater",
+      "aliases": [
+        "groundwater"
+      ],
+      "explanation": "Wells draw water from groundwater stores."
+    },
+    {
+      "id": "TNAT-0148",
+      "no": 148,
+      "concept": "nature:aquifer-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "An underground porous rock or sediment layer that stores and carries groundwater is called what?",
+      "choices": [
+        "An aqueduct",
+        "An estuary",
+        "A surface reservoir",
+        "An aquifer"
+      ],
+      "answer": "An aquifer",
+      "aliases": [
+        "an aquifer"
+      ],
+      "explanation": "Porous sand and limestone can make good aquifers."
+    },
+    {
+      "id": "TNAT-0149",
+      "no": 149,
+      "concept": "nature:water-table",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "The top surface of the saturated zone underground is called what?",
+      "choices": [
+        "The water table",
+        "The riverbed",
+        "Sea level",
+        "The ozone layer"
+      ],
+      "answer": "The water table",
+      "aliases": [
+        "the water table"
+      ],
+      "explanation": "The water table rises after rain and falls in the dry season."
+    },
+    {
+      "id": "TNAT-0150",
+      "no": 150,
+      "concept": "nature:erosion-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The wearing away and carrying off of soil or rock by water, wind, or ice is called what?",
+      "choices": [
+        "Weathering",
+        "Erosion",
+        "Deposition",
+        "Freezing"
+      ],
+      "answer": "Erosion",
+      "aliases": [
+        "erosion"
+      ],
+      "explanation": "Fast rivers can erode their banks."
+    },
+    {
+      "id": "TNAT-0151",
+      "no": 151,
+      "concept": "nature:weathering-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The breaking of rock into small pieces in place by water, temperature, or roots is called what?",
+      "choices": [
+        "Erosion",
+        "Deposition",
+        "Weathering",
+        "Ocean sedimentation"
+      ],
+      "answer": "Weathering",
+      "aliases": [
+        "weathering"
+      ],
+      "explanation": "Weathering differs from erosion because the material has not moved far."
+    },
+    {
+      "id": "TNAT-0152",
+      "no": 152,
+      "concept": "nature:deposition-sediment",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The process of sediment carried by water or wind settling and piling up is called what?",
+      "choices": [
+        "Weathering",
+        "Erosion",
+        "Sublimation",
+        "Deposition"
+      ],
+      "answer": "Deposition",
+      "aliases": [
+        "deposition"
+      ],
+      "explanation": "Deposition at a river mouth can form a delta."
+    },
+    {
+      "id": "TNAT-0153",
+      "no": 153,
+      "concept": "nature:sediment-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Grains of sand, mud, and gravel carried by water or wind are called what?",
+      "choices": [
+        "Sediment",
+        "Magma",
+        "Humus",
+        "Salt crystals"
+      ],
+      "answer": "Sediment",
+      "aliases": [
+        "sediment"
+      ],
+      "explanation": "Sediment that piles up and compacts can become sedimentary rock."
+    },
+    {
+      "id": "TNAT-0154",
+      "no": 154,
+      "concept": "nature:glacier-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "ice"
+      ],
+      "prompt": "A large mass of ice moving very slowly down a valley or spreading over land is called what?",
+      "choices": [
+        "An iceberg",
+        "A glacier",
+        "Seasonal snow cover",
+        "A frozen lake"
+      ],
+      "answer": "A glacier",
+      "aliases": [
+        "a glacier"
+      ],
+      "explanation": "Glaciers form from snow compacted over many years."
+    },
+    {
+      "id": "TNAT-0155",
+      "no": 155,
+      "concept": "nature:moraine-glacier-debris",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ice"
+      ],
+      "prompt": "Piles of rock debris left behind by a glacier are called what?",
+      "choices": [
+        "Deltas",
+        "Sand dunes",
+        "Moraines",
+        "Stalactites"
+      ],
+      "answer": "Moraines",
+      "aliases": [
+        "moraines"
+      ],
+      "explanation": "Moraines mark where a glacier once was."
+    },
+    {
+      "id": "TNAT-0156",
+      "no": 156,
+      "concept": "nature:iceberg-calving",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "ice",
+        "ocean"
+      ],
+      "prompt": "A large chunk of ice that breaks off a glacier or ice shelf and floats at sea is called what?",
+      "choices": [
+        "A land glacier",
+        "Permanent snow",
+        "Sea ice",
+        "An iceberg"
+      ],
+      "answer": "An iceberg",
+      "aliases": [
+        "an iceberg"
+      ],
+      "explanation": "Most of an iceberg lies below the water surface."
+    },
+    {
+      "id": "TNAT-0157",
+      "no": 157,
+      "concept": "nature:avalanche-snow",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "mountains"
+      ],
+      "prompt": "A large mass of snow sliding rapidly down a mountain slope is called what?",
+      "choices": [
+        "An avalanche",
+        "A mud landslide",
+        "An earthquake",
+        "A flash flood"
+      ],
+      "answer": "An avalanche",
+      "aliases": [
+        "an avalanche"
+      ],
+      "explanation": "Avalanches are dangerous for climbers and skiers on steep slopes."
+    },
+    {
+      "id": "TNAT-0158",
+      "no": 158,
+      "concept": "nature:landslide-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The movement of soil and rock down a slope due to gravity is called what?",
+      "choices": [
+        "Wind erosion",
+        "A landslide",
+        "Deposition",
+        "Tides"
+      ],
+      "answer": "A landslide",
+      "aliases": [
+        "a landslide"
+      ],
+      "explanation": "Heavy rain and earthquakes can trigger landslides."
+    },
+    {
+      "id": "TNAT-0159",
+      "no": 159,
+      "concept": "nature:earthquake-fault-slip",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Sudden ground shaking caused by rock slipping underground is called what?",
+      "choices": [
+        "A volcanic eruption",
+        "An avalanche",
+        "An earthquake",
+        "A tidal wave"
+      ],
+      "answer": "An earthquake",
+      "aliases": [
+        "an earthquake"
+      ],
+      "explanation": "Most earthquakes happen along active faults."
+    },
+    {
+      "id": "TNAT-0160",
+      "no": 160,
+      "concept": "nature:epicenter-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The point on Earth's surface directly above an earthquake's underground focus is called what?",
+      "choices": [
+        "The hypocenter",
+        "A fault",
+        "A crater",
+        "The epicenter"
+      ],
+      "answer": "The epicenter",
+      "aliases": [
+        "the epicenter"
+      ],
+      "explanation": "The underground center itself is called the hypocenter or focus."
+    },
+    {
+      "id": "TNAT-0161",
+      "no": 161,
+      "concept": "nature:fault-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A crack in rock where the two sides slip past each other is called what?",
+      "choices": [
+        "A fault",
+        "A rock fold",
+        "A crater",
+        "A moraine"
+      ],
+      "answer": "A fault",
+      "aliases": [
+        "a fault"
+      ],
+      "explanation": "Sudden slipping on a fault causes earthquakes."
+    },
+    {
+      "id": "TNAT-0162",
+      "no": 162,
+      "concept": "nature:magma-underground",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "volcano"
+      ],
+      "prompt": "Hot molten rock still beneath Earth's surface is called what?",
+      "choices": [
+        "Lava",
+        "Magma",
+        "Volcanic ash",
+        "Pumice"
+      ],
+      "answer": "Magma",
+      "aliases": [
+        "magma"
+      ],
+      "explanation": "Magma that reaches the surface is called lava."
+    },
+    {
+      "id": "TNAT-0163",
+      "no": 163,
+      "concept": "nature:lava-surface",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "volcano"
+      ],
+      "prompt": "Hot molten rock flowing on the surface during an eruption is called what?",
+      "choices": [
+        "Magma",
+        "Sediment",
+        "Lava",
+        "Humus"
+      ],
+      "answer": "Lava",
+      "aliases": [
+        "lava"
+      ],
+      "explanation": "Cooling lava hardens into igneous rock."
+    },
+    {
+      "id": "TNAT-0164",
+      "no": 164,
+      "concept": "nature:tectonic-plates",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The huge pieces of Earth's outer layer that move very slowly are called what?",
+      "choices": [
+        "Freely floating continents",
+        "The ozone layer",
+        "Earth's core",
+        "Tectonic plates"
+      ],
+      "answer": "Tectonic plates",
+      "aliases": [
+        "tectonic plates"
+      ],
+      "explanation": "Plate movement forms mountains, earthquakes, and volcanoes."
+    },
+    {
+      "id": "TNAT-0165",
+      "no": 165,
+      "concept": "nature:subduction-zone",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The process of one tectonic plate sinking beneath another is called what?",
+      "choices": [
+        "Subduction",
+        "Seafloor spreading",
+        "Weathering",
+        "Deposition"
+      ],
+      "answer": "Subduction",
+      "aliases": [
+        "subduction"
+      ],
+      "explanation": "Subduction often forms deep ocean trenches and volcanoes."
+    },
+    {
+      "id": "TNAT-0166",
+      "no": 166,
+      "concept": "nature:mid-ocean-ridge",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ocean"
+      ],
+      "prompt": "The undersea mountain chain where new ocean crust forms as plates move apart is called what?",
+      "choices": [
+        "An ocean trench",
+        "A mid-ocean ridge",
+        "A delta",
+        "An estuary"
+      ],
+      "answer": "A mid-ocean ridge",
+      "aliases": [
+        "a mid-ocean ridge"
+      ],
+      "explanation": "Magma rises at mid-ocean ridges and freezes into new crust."
+    },
+    {
+      "id": "TNAT-0167",
+      "no": 167,
+      "concept": "nature:anticline-arch-fold",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A fold in rock layers that arches upward is called what?",
+      "choices": [
+        "Fault",
+        "Moraine",
+        "River delta",
+        "Anticline"
+      ],
+      "answer": "Anticline",
+      "aliases": [
+        "anticline"
+      ],
+      "explanation": "In an anticline, the oldest rock layers are in the center of the fold."
+    },
+    {
+      "id": "TNAT-0168",
+      "no": 168,
+      "concept": "nature:rock-cycle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The process by which igneous, sedimentary, and metamorphic rocks change into each other over vast time is called what?",
+      "choices": [
+        "The water cycle",
+        "The carbon cycle",
+        "The nitrogen cycle",
+        "The rock cycle"
+      ],
+      "answer": "The rock cycle",
+      "aliases": [
+        "the rock cycle"
+      ],
+      "explanation": "Heat, pressure, weathering, and melting drive the rock cycle."
+    },
+    {
+      "id": "TNAT-0169",
+      "no": 169,
+      "concept": "nature:pyrite-fools-gold",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Which brassy yellow mineral is often mistaken for gold?",
+      "choices": [
+        "Quartz",
+        "Pyrite",
+        "Feldspar",
+        "Calcite"
+      ],
+      "answer": "Pyrite",
+      "aliases": [
+        "pyrite"
+      ],
+      "explanation": "Pyrite is nicknamed fool's gold because its brassy color resembles gold, but it is harder and brittle."
+    },
+    {
+      "id": "TNAT-0170",
+      "no": 170,
+      "concept": "nature:sedimentary-rock",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Rock formed from layers of sediment compacted and cemented together is called what?",
+      "choices": [
+        "Igneous rock",
+        "Sedimentary rock",
+        "Metamorphic rock",
+        "Artificial rock"
+      ],
+      "answer": "Sedimentary rock",
+      "aliases": [
+        "sedimentary rock"
+      ],
+      "explanation": "Sandstone and limestone are sedimentary rocks that often contain fossils."
+    },
+    {
+      "id": "TNAT-0171",
+      "no": 171,
+      "concept": "nature:metamorphic-rock",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Rock changed by great heat and pressure underground is called what?",
+      "choices": [
+        "Igneous rock",
+        "Sedimentary rock",
+        "Metamorphic rock",
+        "Molten rock"
+      ],
+      "answer": "Metamorphic rock",
+      "aliases": [
+        "metamorphic rock"
+      ],
+      "explanation": "Marble forms from limestone subjected to heat and pressure."
+    },
+    {
+      "id": "TNAT-0172",
+      "no": 172,
+      "concept": "nature:mineral-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A naturally occurring inorganic solid with a definite chemical composition and crystal structure, such as quartz, is called what?",
+      "choices": [
+        "A mixed rock",
+        "A fossil",
+        "Humus",
+        "A mineral"
+      ],
+      "answer": "A mineral",
+      "aliases": [
+        "a mineral"
+      ],
+      "explanation": "Rocks are generally made of one or more minerals."
+    },
+    {
+      "id": "TNAT-0173",
+      "no": 173,
+      "concept": "nature:stalactite-ceiling",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "caves"
+      ],
+      "prompt": "The limestone formation hanging from a cave ceiling is called what?",
+      "choices": [
+        "A stalactite",
+        "A stalagmite",
+        "A moraine",
+        "A delta"
+      ],
+      "answer": "A stalactite",
+      "aliases": [
+        "a stalactite"
+      ],
+      "explanation": "Stalactites grow from mineral-rich water dripping from cave ceilings."
+    },
+    {
+      "id": "TNAT-0174",
+      "no": 174,
+      "concept": "nature:stalagmite-floor",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "caves"
+      ],
+      "prompt": "The limestone formation growing up from a cave floor is called what?",
+      "choices": [
+        "A stalactite",
+        "A stalagmite",
+        "A sand dune",
+        "A crater"
+      ],
+      "answer": "A stalagmite",
+      "aliases": [
+        "a stalagmite"
+      ],
+      "explanation": "Stalagmites form from water dripping onto the cave floor."
+    },
+    {
+      "id": "TNAT-0175",
+      "no": 175,
+      "concept": "nature:sand-dune-wind",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A hill of sand formed and moved by wind is called what?",
+      "choices": [
+        "A delta",
+        "A moraine",
+        "A sand dune",
+        "An estuary"
+      ],
+      "answer": "A sand dune",
+      "aliases": [
+        "a sand dune"
+      ],
+      "explanation": "Desert dunes can slowly migrate with the wind."
+    },
+    {
+      "id": "TNAT-0176",
+      "no": 176,
+      "concept": "nature:river-delta",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "New land at a river mouth formed from deposited sediment is called what?",
+      "choices": [
+        "An estuary",
+        "A reservoir",
+        "A trench",
+        "A delta"
+      ],
+      "answer": "A delta",
+      "aliases": [
+        "a delta"
+      ],
+      "explanation": "The Nile and Mekong deltas are famous fertile lands."
+    },
+    {
+      "id": "TNAT-0177",
+      "no": 177,
+      "concept": "nature:meander-river-bend",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "A wide S-shaped bend in a river on low land is called what?",
+      "choices": [
+        "A meander",
+        "A delta",
+        "Rapids",
+        "A waterfall"
+      ],
+      "answer": "A meander",
+      "aliases": [
+        "a meander"
+      ],
+      "explanation": "The current erodes the outer bank of the bend and deposits sediment on the inner bank."
+    },
+    {
+      "id": "TNAT-0178",
+      "no": 178,
+      "concept": "nature:oxbow-lake",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "A crescent-shaped lake formed when a river bend is cut off from the main flow is called what?",
+      "choices": [
+        "A crater lake",
+        "An oxbow lake",
+        "A reservoir",
+        "A lagoon"
+      ],
+      "answer": "An oxbow lake",
+      "aliases": [
+        "an oxbow lake"
+      ],
+      "explanation": "An oxbow lake is a former meander abandoned by the river."
+    },
+    {
+      "id": "TNAT-0179",
+      "no": 179,
+      "concept": "nature:oasis-desert-water",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "A fertile place in a desert where water is available is called what?",
+      "choices": [
+        "Sand dune",
+        "Canyon",
+        "Oasis",
+        "Plateau"
+      ],
+      "answer": "Oasis",
+      "aliases": [
+        "oasis"
+      ],
+      "explanation": "An oasis forms where groundwater reaches the desert surface, allowing plants to grow."
+    },
+    {
+      "id": "TNAT-0180",
+      "no": 180,
+      "concept": "nature:spring-tide-alignment",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ocean"
+      ],
+      "prompt": "Tides with the largest range occur when the Sun, Moon, and Earth are aligned. These are called what?",
+      "choices": [
+        "Neap tides",
+        "Ordinary daily tides",
+        "Storm surge",
+        "Spring tides"
+      ],
+      "answer": "Spring tides",
+      "aliases": [
+        "spring tides"
+      ],
+      "explanation": "When aligned, the Sun's and Moon's gravity reinforce each other."
+    },
+    {
+      "id": "TNAT-0181",
+      "no": 181,
+      "concept": "nature:neap-tide-right-angle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ocean"
+      ],
+      "prompt": "Tides with the smallest range, when the Sun and Moon are at right angles to Earth, are called what?",
+      "choices": [
+        "Neap tides",
+        "Spring tides",
+        "A tsunami",
+        "Storm surge"
+      ],
+      "answer": "Neap tides",
+      "aliases": [
+        "neap tides"
+      ],
+      "explanation": "At neap tides the Sun's and Moon's gravity partly cancel each other."
+    },
+    {
+      "id": "TNAT-0182",
+      "no": 182,
+      "concept": "nature:ocean-current-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "A continuous flow of seawater in a particular direction, such as the Kuroshio Current, is called what?",
+      "choices": [
+        "Ordinary waves",
+        "An ocean current",
+        "Tides",
+        "Sea fog"
+      ],
+      "answer": "An ocean current",
+      "aliases": [
+        "an ocean current"
+      ],
+      "explanation": "Ocean currents move heat and nutrients between regions."
+    },
+    {
+      "id": "TNAT-0183",
+      "no": 183,
+      "concept": "nature:upwelling-nutrients",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "The rising of cold nutrient-rich deep water to the surface is called what?",
+      "choices": [
+        "Downwelling",
+        "Spring tide",
+        "Upwelling",
+        "Coastal erosion"
+      ],
+      "answer": "Upwelling",
+      "aliases": [
+        "upwelling"
+      ],
+      "explanation": "Upwelling fertilizes waters and supports many fish."
+    },
+    {
+      "id": "TNAT-0184",
+      "no": 184,
+      "concept": "nature:precipitation-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "water"
+      ],
+      "prompt": "Water falling from the atmosphere to Earth as rain, snow, or hail is called what?",
+      "choices": [
+        "Condensation",
+        "Infiltration",
+        "Transpiration",
+        "Precipitation"
+      ],
+      "answer": "Precipitation",
+      "aliases": [
+        "precipitation"
+      ],
+      "explanation": "Precipitation is the part of the water cycle returning water to the surface."
+    },
+    {
+      "id": "TNAT-0185",
+      "no": 185,
+      "concept": "nature:infiltration-soil",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "water",
+        "environment"
+      ],
+      "prompt": "Rainwater soaking into the soil is called what?",
+      "choices": [
+        "Infiltration",
+        "Surface runoff",
+        "Evaporation",
+        "Precipitation"
+      ],
+      "answer": "Infiltration",
+      "aliases": [
+        "infiltration"
+      ],
+      "explanation": "Infiltration refills groundwater stores."
+    },
+    {
+      "id": "TNAT-0186",
+      "no": 186,
+      "concept": "nature:surface-runoff",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "water",
+        "environment"
+      ],
+      "prompt": "Rainwater flowing over the ground toward rivers or lakes is called what?",
+      "choices": [
+        "Infiltration",
+        "Surface runoff",
+        "Percolation",
+        "Condensation"
+      ],
+      "answer": "Surface runoff",
+      "aliases": [
+        "surface runoff"
+      ],
+      "explanation": "Saturated soil or concrete surfaces increase surface runoff."
+    },
+    {
+      "id": "TNAT-0187",
+      "no": 187,
+      "concept": "nature:nitrogen-fixation-legumes",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "environment",
+        "plants"
+      ],
+      "prompt": "Bacteria in legume root nodules convert air nitrogen into a form plants can use. This process is called what?",
+      "choices": [
+        "Denitrification",
+        "Photosynthesis",
+        "Nitrogen fixation",
+        "Decay"
+      ],
+      "answer": "Nitrogen fixation",
+      "aliases": [
+        "nitrogen fixation"
+      ],
+      "explanation": "That is why legume crops can enrich the soil."
+    },
+    {
+      "id": "TNAT-0188",
+      "no": 188,
+      "concept": "nature:carbon-cycle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "climate"
+      ],
+      "prompt": "The movement of carbon between the atmosphere, living things, soil, and oceans is called what?",
+      "choices": [
+        "The water cycle",
+        "The rock cycle",
+        "The nitrogen cycle",
+        "The carbon cycle"
+      ],
+      "answer": "The carbon cycle",
+      "aliases": [
+        "the carbon cycle"
+      ],
+      "explanation": "Photosynthesis and respiration are key parts of the carbon cycle."
+    },
+    {
+      "id": "TNAT-0189",
+      "no": 189,
+      "concept": "nature:humus-soil",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "soil"
+      ],
+      "prompt": "The dark organic matter from decayed plant and animal remains in soil is called what?",
+      "choices": [
+        "Humus",
+        "Sand",
+        "Pure clay",
+        "Gravel"
+      ],
+      "answer": "Humus",
+      "aliases": [
+        "humus"
+      ],
+      "explanation": "Humus makes soil fertile and able to hold water."
+    },
+    {
+      "id": "TNAT-0190",
+      "no": 190,
+      "concept": "nature:topsoil-layer",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "soil"
+      ],
+      "prompt": "The uppermost, most fertile soil layer rich in humus is called what?",
+      "choices": [
+        "Parent rock",
+        "Topsoil",
+        "The lower clay layer",
+        "Earth's crust"
+      ],
+      "answer": "Topsoil",
+      "aliases": [
+        "topsoil"
+      ],
+      "explanation": "Most plant roots take nutrients from the topsoil."
+    },
+    {
+      "id": "TNAT-0191",
+      "no": 191,
+      "concept": "nature:clay-smallest-particles",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "soil"
+      ],
+      "prompt": "The smallest soil particles, which make soil sticky and hold water, are called what?",
+      "choices": [
+        "Sand",
+        "Gravel",
+        "Clay",
+        "Silt"
+      ],
+      "answer": "Clay",
+      "aliases": [
+        "clay"
+      ],
+      "explanation": "Clay particles are far smaller than sand particles."
+    },
+    {
+      "id": "TNAT-0192",
+      "no": 192,
+      "concept": "nature:sandy-soil-drainage",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "soil"
+      ],
+      "prompt": "Sandy soil drains water quickly mainly because of what?",
+      "choices": [
+        "Its very small pores",
+        "Its abundant humus",
+        "It is always frozen",
+        "Its large pores"
+      ],
+      "answer": "Its large pores",
+      "aliases": [
+        "its large pores"
+      ],
+      "explanation": "Large pores let water pass easily but nutrients wash away."
+    },
+    {
+      "id": "TNAT-0193",
+      "no": 193,
+      "concept": "nature:loam-soil",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "soil"
+      ],
+      "prompt": "Balanced soil of sand, silt, and clay ideal for growing plants is called what?",
+      "choices": [
+        "Loam",
+        "Pure peat soil",
+        "Sandy soil",
+        "Heavy clay soil"
+      ],
+      "answer": "Loam",
+      "aliases": [
+        "loam"
+      ],
+      "explanation": "Loam holds enough water without becoming waterlogged."
+    },
+    {
+      "id": "TNAT-0194",
+      "no": 194,
+      "concept": "nature:deforestation-effect",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Large-scale clearing of forest without replanting is called what?",
+      "choices": [
+        "Reforestation",
+        "Deforestation",
+        "Succession",
+        "Conservation"
+      ],
+      "answer": "Deforestation",
+      "aliases": [
+        "deforestation"
+      ],
+      "explanation": "Deforestation destroys habitat and speeds erosion and climate change."
+    },
+    {
+      "id": "TNAT-0195",
+      "no": 195,
+      "concept": "nature:reforestation-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Replanting trees on land that was formerly forest is called what?",
+      "choices": [
+        "Deforestation",
+        "Urbanization",
+        "Reforestation",
+        "Irrigation"
+      ],
+      "answer": "Reforestation",
+      "aliases": [
+        "reforestation"
+      ],
+      "explanation": "Reforestation helps restore habitat and hold soil."
+    },
+    {
+      "id": "TNAT-0196",
+      "no": 196,
+      "concept": "nature:recycling-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Processing used items such as plastic bottles into new materials or products is called what?",
+      "choices": [
+        "Open burning",
+        "Landfilling",
+        "Composting",
+        "Recycling"
+      ],
+      "answer": "Recycling",
+      "aliases": [
+        "recycling"
+      ],
+      "explanation": "Recycling saves raw materials and energy."
+    },
+    {
+      "id": "TNAT-0197",
+      "no": 197,
+      "concept": "nature:composting-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "soil"
+      ],
+      "prompt": "Breaking down food scraps and leaves into natural fertilizer is called what?",
+      "choices": [
+        "Composting",
+        "Plastic recycling",
+        "Burning",
+        "Deposition"
+      ],
+      "answer": "Composting",
+      "aliases": [
+        "composting"
+      ],
+      "explanation": "Compost adds humus and nutrients to soil."
+    },
+    {
+      "id": "TNAT-0198",
+      "no": 198,
+      "concept": "nature:renewable-energy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "energy"
+      ],
+      "prompt": "Energy sources replenished naturally, such as sun and wind, are called what?",
+      "choices": [
+        "Fossil energy",
+        "Renewable energy",
+        "Coal energy",
+        "Natural gas energy"
+      ],
+      "answer": "Renewable energy",
+      "aliases": [
+        "renewable energy"
+      ],
+      "explanation": "Renewable energy generally does not run out on human timescales."
+    },
+    {
+      "id": "TNAT-0199",
+      "no": 199,
+      "concept": "nature:bog-acidic-peat-wetland",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "wetland"
+      ],
+      "prompt": "A bog is a wetland known for what kind of soil?",
+      "choices": [
+        "Dry sandy soil",
+        "Salty soil",
+        "Acidic peat soil",
+        "Frozen soil"
+      ],
+      "answer": "Acidic peat soil",
+      "aliases": [
+        "acidic peat soil"
+      ],
+      "explanation": "Bogs accumulate acidic peat from partly decayed plants."
+    },
+    {
+      "id": "TNAT-0200",
+      "no": 200,
+      "concept": "nature:geothermal-energy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "energy",
+        "earth"
+      ],
+      "prompt": "Energy that uses heat from inside Earth, for example in volcanic regions, is called what?",
+      "choices": [
+        "Tidal energy",
+        "Wind energy",
+        "Biomass energy",
+        "Geothermal energy"
+      ],
+      "answer": "Geothermal energy",
+      "aliases": [
+        "geothermal energy"
+      ],
+      "explanation": "Underground hot water or steam can spin electricity-generating turbines."
+    }
+  ]
+}

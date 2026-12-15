@@ -1,0 +1,3608 @@
+{
+  "locale": "en",
+  "category": "trivia-books",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "TBOOK-0001",
+      "no": 1,
+      "concept": "books:harry-potter-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Who wrote the Harry Potter series?",
+      "choices": [
+        "J.R.R. Tolkien",
+        "C.S. Lewis",
+        "Roald Dahl",
+        "J.K. Rowling"
+      ],
+      "answer": "J.K. Rowling",
+      "aliases": [
+        "j.k. rowling"
+      ],
+      "explanation": "J.K. Rowling wrote the Harry Potter series."
+    },
+    {
+      "id": "TBOOK-0002",
+      "no": 2,
+      "concept": "books:the-hobbit-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Who wrote the novel The Hobbit?",
+      "choices": [
+        "George R.R. Martin",
+        "J.R.R. Tolkien",
+        "Terry Pratchett",
+        "J.K. Rowling"
+      ],
+      "answer": "J.R.R. Tolkien",
+      "aliases": [
+        "j.r.r. tolkien"
+      ],
+      "explanation": "The Hobbit was written by J.R.R. Tolkien."
+    },
+    {
+      "id": "TBOOK-0003",
+      "no": 3,
+      "concept": "books:pride-and-prejudice-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Pride and Prejudice?",
+      "choices": [
+        "Mary Shelley",
+        "Jane Austen",
+        "Charlotte Bronte",
+        "Emily Bronte"
+      ],
+      "answer": "Jane Austen",
+      "aliases": [
+        "jane austen"
+      ],
+      "explanation": "Pride and Prejudice is by Jane Austen."
+    },
+    {
+      "id": "TBOOK-0004",
+      "no": 4,
+      "concept": "books:nineteen-eighty-four-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "dystopia"
+      ],
+      "prompt": "Who wrote the novel 1984?",
+      "choices": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "George Orwell",
+        "Franz Kafka"
+      ],
+      "answer": "George Orwell",
+      "aliases": [
+        "george orwell"
+      ],
+      "explanation": "The novel 1984 was written by George Orwell."
+    },
+    {
+      "id": "TBOOK-0005",
+      "no": 5,
+      "concept": "books:sherlock-holmes-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Who created the character Sherlock Holmes?",
+      "choices": [
+        "Edgar Allan Poe",
+        "G.K. Chesterton",
+        "Agatha Christie",
+        "Arthur Conan Doyle"
+      ],
+      "answer": "Arthur Conan Doyle",
+      "aliases": [
+        "arthur conan doyle"
+      ],
+      "explanation": "Sherlock Holmes was created by Arthur Conan Doyle."
+    },
+    {
+      "id": "TBOOK-0006",
+      "no": 6,
+      "concept": "books:alice-wonderland-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote Alice's Adventures in Wonderland?",
+      "choices": [
+        "L. Frank Baum",
+        "Lewis Carroll",
+        "J.M. Barrie",
+        "A.A. Milne"
+      ],
+      "answer": "Lewis Carroll",
+      "aliases": [
+        "lewis carroll"
+      ],
+      "explanation": "The book was written by Lewis Carroll."
+    },
+    {
+      "id": "TBOOK-0007",
+      "no": 7,
+      "concept": "books:moby-dick-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Moby-Dick?",
+      "choices": [
+        "Nathaniel Hawthorne",
+        "Mark Twain",
+        "Herman Melville",
+        "Ernest Hemingway"
+      ],
+      "answer": "Herman Melville",
+      "aliases": [
+        "herman melville"
+      ],
+      "explanation": "Moby-Dick is by Herman Melville."
+    },
+    {
+      "id": "TBOOK-0008",
+      "no": 8,
+      "concept": "books:great-gatsby-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote The Great Gatsby?",
+      "choices": [
+        "William Faulkner",
+        "John Steinbeck",
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald"
+      ],
+      "answer": "F. Scott Fitzgerald",
+      "aliases": [
+        "f. scott fitzgerald"
+      ],
+      "explanation": "The Great Gatsby was written by F. Scott Fitzgerald."
+    },
+    {
+      "id": "TBOOK-0009",
+      "no": 9,
+      "concept": "books:to-kill-a-mockingbird-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote To Kill a Mockingbird?",
+      "choices": [
+        "Harper Lee",
+        "Carson McCullers",
+        "Truman Capote",
+        "Flannery O'Connor"
+      ],
+      "answer": "Harper Lee",
+      "aliases": [
+        "harper lee"
+      ],
+      "explanation": "The novel is by Harper Lee."
+    },
+    {
+      "id": "TBOOK-0010",
+      "no": 10,
+      "concept": "books:jane-eyre-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Jane Eyre?",
+      "choices": [
+        "Emily Bronte",
+        "Anne Bronte",
+        "Charlotte Bronte",
+        "Jane Austen"
+      ],
+      "answer": "Charlotte Bronte",
+      "aliases": [
+        "charlotte bronte"
+      ],
+      "explanation": "Jane Eyre was written by Charlotte Bronte."
+    },
+    {
+      "id": "TBOOK-0011",
+      "no": 11,
+      "concept": "books:wuthering-heights-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Wuthering Heights?",
+      "choices": [
+        "Anne Bronte",
+        "Emily Bronte",
+        "Elizabeth Gaskell",
+        "Charlotte Bronte"
+      ],
+      "answer": "Emily Bronte",
+      "aliases": [
+        "emily bronte"
+      ],
+      "explanation": "Wuthering Heights is by Emily Bronte."
+    },
+    {
+      "id": "TBOOK-0012",
+      "no": 12,
+      "concept": "books:frankenstein-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Frankenstein?",
+      "choices": [
+        "H.G. Wells",
+        "Mary Shelley",
+        "Bram Stoker",
+        "Robert Louis Stevenson"
+      ],
+      "answer": "Mary Shelley",
+      "aliases": [
+        "mary shelley"
+      ],
+      "explanation": "Frankenstein was written by Mary Shelley."
+    },
+    {
+      "id": "TBOOK-0013",
+      "no": 13,
+      "concept": "books:dracula-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "horror"
+      ],
+      "prompt": "Who wrote Dracula?",
+      "choices": [
+        "Bram Stoker",
+        "Mary Shelley",
+        "Edgar Allan Poe",
+        "Oscar Wilde"
+      ],
+      "answer": "Bram Stoker",
+      "aliases": [
+        "bram stoker"
+      ],
+      "explanation": "Dracula is by Bram Stoker."
+    },
+    {
+      "id": "TBOOK-0014",
+      "no": 14,
+      "concept": "books:les-miserables-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Les Miserables?",
+      "choices": [
+        "Honore de Balzac",
+        "Victor Hugo",
+        "Gustave Flaubert",
+        "Alexandre Dumas"
+      ],
+      "answer": "Victor Hugo",
+      "aliases": [
+        "victor hugo"
+      ],
+      "explanation": "Les Miserables was written by Victor Hugo."
+    },
+    {
+      "id": "TBOOK-0015",
+      "no": 15,
+      "concept": "books:crime-and-punishment-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Crime and Punishment?",
+      "choices": [
+        "Ivan Turgenev",
+        "Leo Tolstoy",
+        "Anton Chekhov",
+        "Fyodor Dostoevsky"
+      ],
+      "answer": "Fyodor Dostoevsky",
+      "aliases": [
+        "fyodor dostoevsky"
+      ],
+      "explanation": "The novel is by Fyodor Dostoevsky."
+    },
+    {
+      "id": "TBOOK-0016",
+      "no": 16,
+      "concept": "books:war-and-peace-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote War and Peace?",
+      "choices": [
+        "Leo Tolstoy",
+        "Fyodor Dostoevsky",
+        "Nikolai Gogol",
+        "Maxim Gorky"
+      ],
+      "answer": "Leo Tolstoy",
+      "aliases": [
+        "leo tolstoy"
+      ],
+      "explanation": "War and Peace was written by Leo Tolstoy."
+    },
+    {
+      "id": "TBOOK-0017",
+      "no": 17,
+      "concept": "books:don-quixote-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Don Quixote?",
+      "choices": [
+        "Gabriel Garcia Marquez",
+        "Jorge Luis Borges",
+        "Lope de Vega",
+        "Miguel de Cervantes"
+      ],
+      "answer": "Miguel de Cervantes",
+      "aliases": [
+        "miguel de cervantes"
+      ],
+      "explanation": "Don Quixote is by Miguel de Cervantes."
+    },
+    {
+      "id": "TBOOK-0018",
+      "no": 18,
+      "concept": "books:one-hundred-years-solitude-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "magical-realism"
+      ],
+      "prompt": "Who wrote One Hundred Years of Solitude?",
+      "choices": [
+        "Mario Vargas Llosa",
+        "Jorge Luis Borges",
+        "Gabriel Garcia Marquez",
+        "Isabel Allende"
+      ],
+      "answer": "Gabriel Garcia Marquez",
+      "aliases": [
+        "gabriel garcia marquez"
+      ],
+      "explanation": "The novel was written by Gabriel Garcia Marquez."
+    },
+    {
+      "id": "TBOOK-0019",
+      "no": 19,
+      "concept": "books:little-prince-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote The Little Prince?",
+      "choices": [
+        "Jules Verne",
+        "Victor Hugo",
+        "Albert Camus",
+        "Antoine de Saint-Exupery"
+      ],
+      "answer": "Antoine de Saint-Exupery",
+      "aliases": [
+        "antoine de saint-exupery"
+      ],
+      "explanation": "The Little Prince is by Antoine de Saint-Exupery."
+    },
+    {
+      "id": "TBOOK-0020",
+      "no": 20,
+      "concept": "books:charlottes-web-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote Charlotte's Web?",
+      "choices": [
+        "Dr. Seuss",
+        "Maurice Sendak",
+        "E.B. White",
+        "Roald Dahl"
+      ],
+      "answer": "E.B. White",
+      "aliases": [
+        "e.b. white"
+      ],
+      "explanation": "Charlotte's Web was written by E.B. White."
+    },
+    {
+      "id": "TBOOK-0021",
+      "no": 21,
+      "concept": "books:matilda-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote Matilda?",
+      "choices": [
+        "Jacqueline Wilson",
+        "Enid Blyton",
+        "David Walliams",
+        "Roald Dahl"
+      ],
+      "answer": "Roald Dahl",
+      "aliases": [
+        "roald dahl"
+      ],
+      "explanation": "Matilda is by Roald Dahl."
+    },
+    {
+      "id": "TBOOK-0022",
+      "no": 22,
+      "concept": "books:narnia-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Who wrote The Chronicles of Narnia series?",
+      "choices": [
+        "C.S. Lewis",
+        "J.R.R. Tolkien",
+        "Philip Pullman",
+        "Ursula K. Le Guin"
+      ],
+      "answer": "C.S. Lewis",
+      "aliases": [
+        "c.s. lewis"
+      ],
+      "explanation": "The Narnia series was written by C.S. Lewis."
+    },
+    {
+      "id": "TBOOK-0023",
+      "no": 23,
+      "concept": "books:hunger-games-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "young-adult"
+      ],
+      "prompt": "Who wrote The Hunger Games series?",
+      "choices": [
+        "Suzanne Collins",
+        "Stephenie Meyer",
+        "Cassandra Clare",
+        "Veronica Roth"
+      ],
+      "answer": "Suzanne Collins",
+      "aliases": [
+        "suzanne collins"
+      ],
+      "explanation": "The Hunger Games is by Suzanne Collins."
+    },
+    {
+      "id": "TBOOK-0024",
+      "no": 24,
+      "concept": "books:percy-jackson-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "young-adult"
+      ],
+      "prompt": "Who wrote the Percy Jackson series?",
+      "choices": [
+        "Brandon Sanderson",
+        "Eoin Colfer",
+        "Christopher Paolini",
+        "Rick Riordan"
+      ],
+      "answer": "Rick Riordan",
+      "aliases": [
+        "rick riordan"
+      ],
+      "explanation": "Percy Jackson was written by Rick Riordan."
+    },
+    {
+      "id": "TBOOK-0025",
+      "no": 25,
+      "concept": "books:game-of-thrones-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Who wrote A Game of Thrones?",
+      "choices": [
+        "George R.R. Martin",
+        "Robert Jordan",
+        "Brandon Sanderson",
+        "Patrick Rothfuss"
+      ],
+      "answer": "George R.R. Martin",
+      "aliases": [
+        "george r.r. martin"
+      ],
+      "explanation": "A Game of Thrones is by George R.R. Martin."
+    },
+    {
+      "id": "TBOOK-0026",
+      "no": 26,
+      "concept": "books:harry-potter-owl",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "What is the name of Harry Potter's owl?",
+      "choices": [
+        "Hedwig",
+        "Pigwidgeon",
+        "Crookshanks",
+        "Errol"
+      ],
+      "answer": "Hedwig",
+      "aliases": [
+        "hedwig"
+      ],
+      "explanation": "Harry's owl is named Hedwig."
+    },
+    {
+      "id": "TBOOK-0027",
+      "no": 27,
+      "concept": "books:hobbit-protagonist",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "Who is the main character of The Hobbit?",
+      "choices": [
+        "Gandalf",
+        "Frodo Baggins",
+        "Samwise Gamgee",
+        "Bilbo Baggins"
+      ],
+      "answer": "Bilbo Baggins",
+      "aliases": [
+        "bilbo baggins"
+      ],
+      "explanation": "The main character is Bilbo Baggins."
+    },
+    {
+      "id": "TBOOK-0028",
+      "no": 28,
+      "concept": "books:lord-of-the-rings-ring-bearer",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "Who carries the Ring to Mordor in The Lord of the Rings?",
+      "choices": [
+        "Bilbo Baggins",
+        "Frodo Baggins",
+        "Aragorn",
+        "Legolas"
+      ],
+      "answer": "Frodo Baggins",
+      "aliases": [
+        "frodo baggins"
+      ],
+      "explanation": "Frodo Baggins carries the Ring to Mordor."
+    },
+    {
+      "id": "TBOOK-0029",
+      "no": 29,
+      "concept": "books:sherlock-holmes-partner",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "mystery"
+      ],
+      "prompt": "Who is Sherlock Holmes's partner and narrator of many stories?",
+      "choices": [
+        "Mycroft Holmes",
+        "Professor Moriarty",
+        "Inspector Lestrade",
+        "Dr. John Watson"
+      ],
+      "answer": "Dr. John Watson",
+      "aliases": [
+        "dr. john watson"
+      ],
+      "explanation": "His partner is Dr. John Watson."
+    },
+    {
+      "id": "TBOOK-0030",
+      "no": 30,
+      "concept": "books:poirot-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Who created detective Hercule Poirot?",
+      "choices": [
+        "Agatha Christie",
+        "Raymond Chandler",
+        "Arthur Conan Doyle",
+        "Dorothy L. Sayers"
+      ],
+      "answer": "Agatha Christie",
+      "aliases": [
+        "agatha christie"
+      ],
+      "explanation": "Poirot was created by Agatha Christie."
+    },
+    {
+      "id": "TBOOK-0031",
+      "no": 31,
+      "concept": "books:miss-marple-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Who created Miss Marple?",
+      "choices": [
+        "Agatha Christie",
+        "P.D. James",
+        "Ruth Rendell",
+        "Patricia Highsmith"
+      ],
+      "answer": "Agatha Christie",
+      "aliases": [
+        "agatha christie"
+      ],
+      "explanation": "Miss Marple is an Agatha Christie character."
+    },
+    {
+      "id": "TBOOK-0032",
+      "no": 32,
+      "concept": "books:elizabeth-bennet-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Elizabeth Bennet is the heroine of which novel?",
+      "choices": [
+        "Emma",
+        "Persuasion",
+        "Sense and Sensibility",
+        "Pride and Prejudice"
+      ],
+      "answer": "Pride and Prejudice",
+      "aliases": [
+        "pride and prejudice"
+      ],
+      "explanation": "Elizabeth Bennet is in Pride and Prejudice."
+    },
+    {
+      "id": "TBOOK-0033",
+      "no": 33,
+      "concept": "books:atticus-finch-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Atticus Finch is a character in which novel?",
+      "choices": [
+        "East of Eden",
+        "The Great Gatsby",
+        "To Kill a Mockingbird",
+        "Of Mice and Men"
+      ],
+      "answer": "To Kill a Mockingbird",
+      "aliases": [
+        "to kill a mockingbird"
+      ],
+      "explanation": "Atticus Finch is in To Kill a Mockingbird."
+    },
+    {
+      "id": "TBOOK-0034",
+      "no": 34,
+      "concept": "books:jay-gatsby-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Jay Gatsby is the title character of which novel?",
+      "choices": [
+        "Tender Is the Night",
+        "This Side of Paradise",
+        "The Great Gatsby",
+        "The Sun Also Rises"
+      ],
+      "answer": "The Great Gatsby",
+      "aliases": [
+        "the great gatsby"
+      ],
+      "explanation": "He is in The Great Gatsby."
+    },
+    {
+      "id": "TBOOK-0035",
+      "no": 35,
+      "concept": "books:captain-ahab-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Captain Ahab hunts a whale in which novel?",
+      "choices": [
+        "Heart of Darkness",
+        "Moby-Dick",
+        "The Old Man and the Sea",
+        "Treasure Island"
+      ],
+      "answer": "Moby-Dick",
+      "aliases": [
+        "moby-dick"
+      ],
+      "explanation": "Captain Ahab is in Moby-Dick."
+    },
+    {
+      "id": "TBOOK-0036",
+      "no": 36,
+      "concept": "books:jean-valjean-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Jean Valjean is the main character of which novel?",
+      "choices": [
+        "Germinal",
+        "The Count of Monte Cristo",
+        "Les Miserables",
+        "Madame Bovary"
+      ],
+      "answer": "Les Miserables",
+      "aliases": [
+        "les miserables"
+      ],
+      "explanation": "Jean Valjean is in Les Miserables."
+    },
+    {
+      "id": "TBOOK-0037",
+      "no": 37,
+      "concept": "books:raskolnikov-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Raskolnikov is the main character of which novel?",
+      "choices": [
+        "The Brothers Karamazov",
+        "The Idiot",
+        "Crime and Punishment",
+        "Demons"
+      ],
+      "answer": "Crime and Punishment",
+      "aliases": [
+        "crime and punishment"
+      ],
+      "explanation": "Raskolnikov is in Crime and Punishment."
+    },
+    {
+      "id": "TBOOK-0038",
+      "no": 38,
+      "concept": "books:sancho-panza-companion",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Sancho Panza is the squire of which literary character?",
+      "choices": [
+        "Cyrano de Bergerac",
+        "Baron Munchausen",
+        "Don Quixote",
+        "Don Juan"
+      ],
+      "answer": "Don Quixote",
+      "aliases": [
+        "don quixote"
+      ],
+      "explanation": "Sancho accompanies Don Quixote."
+    },
+    {
+      "id": "TBOOK-0039",
+      "no": 39,
+      "concept": "books:winnie-the-pooh-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who created Winnie-the-Pooh?",
+      "choices": [
+        "A.A. Milne",
+        "E.B. White",
+        "Beatrix Potter",
+        "Kenneth Grahame"
+      ],
+      "answer": "A.A. Milne",
+      "aliases": [
+        "a.a. milne"
+      ],
+      "explanation": "Winnie-the-Pooh was created by A.A. Milne."
+    },
+    {
+      "id": "TBOOK-0040",
+      "no": 40,
+      "concept": "books:peter-pan-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who created Peter Pan?",
+      "choices": [
+        "Lewis Carroll",
+        "Robert Louis Stevenson",
+        "J.M. Barrie",
+        "J.R.R. Tolkien"
+      ],
+      "answer": "J.M. Barrie",
+      "aliases": [
+        "j.m. barrie"
+      ],
+      "explanation": "Peter Pan was created by J.M. Barrie."
+    },
+    {
+      "id": "TBOOK-0041",
+      "no": 41,
+      "concept": "books:pippi-longstocking-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote Pippi Longstocking?",
+      "choices": [
+        "Roald Dahl",
+        "Astrid Lindgren",
+        "Enid Blyton",
+        "Tove Jansson"
+      ],
+      "answer": "Astrid Lindgren",
+      "aliases": [
+        "astrid lindgren"
+      ],
+      "explanation": "Pippi Longstocking is by Astrid Lindgren."
+    },
+    {
+      "id": "TBOOK-0042",
+      "no": 42,
+      "concept": "books:moomin-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who created the Moomins?",
+      "choices": [
+        "Selma Lagerlof",
+        "Tove Jansson",
+        "Astrid Lindgren",
+        "Hans Christian Andersen"
+      ],
+      "answer": "Tove Jansson",
+      "aliases": [
+        "tove jansson"
+      ],
+      "explanation": "The Moomins were created by Tove Jansson."
+    },
+    {
+      "id": "TBOOK-0043",
+      "no": 43,
+      "concept": "books:charlie-chocolate-factory-owner",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "children"
+      ],
+      "prompt": "Who owns the chocolate factory at the start of Charlie and the Chocolate Factory?",
+      "choices": [
+        "Charlie Bucket",
+        "Augustus Gloop",
+        "Veruca Salt",
+        "Willy Wonka"
+      ],
+      "answer": "Willy Wonka",
+      "aliases": [
+        "willy wonka"
+      ],
+      "explanation": "The owner is Willy Wonka."
+    },
+    {
+      "id": "TBOOK-0044",
+      "no": 44,
+      "concept": "books:aslan-series",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "Aslan is the lion in which book series?",
+      "choices": [
+        "The Chronicles of Narnia",
+        "The Dark Is Rising",
+        "Earthsea",
+        "His Dark Materials"
+      ],
+      "answer": "The Chronicles of Narnia",
+      "aliases": [
+        "the chronicles of narnia"
+      ],
+      "explanation": "Aslan is in Narnia."
+    },
+    {
+      "id": "TBOOK-0045",
+      "no": 45,
+      "concept": "books:katniss-everdeen-series",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "young-adult"
+      ],
+      "prompt": "Katniss Everdeen is the main character of which series?",
+      "choices": [
+        "The Hunger Games",
+        "Twilight",
+        "Divergent",
+        "The Maze Runner"
+      ],
+      "answer": "The Hunger Games",
+      "aliases": [
+        "the hunger games"
+      ],
+      "explanation": "Katniss is in The Hunger Games."
+    },
+    {
+      "id": "TBOOK-0046",
+      "no": 46,
+      "concept": "books:percy-jackson-father",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "mythology"
+      ],
+      "prompt": "In the Percy Jackson series, Percy is the son of which god?",
+      "choices": [
+        "Poseidon",
+        "Zeus",
+        "Hades",
+        "Apollo"
+      ],
+      "answer": "Poseidon",
+      "aliases": [
+        "poseidon"
+      ],
+      "explanation": "Percy is Poseidon's son."
+    },
+    {
+      "id": "TBOOK-0047",
+      "no": 47,
+      "concept": "books:harry-potter-school",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "setting",
+        "fantasy"
+      ],
+      "prompt": "At which school does Harry Potter learn magic?",
+      "choices": [
+        "Durmstrang",
+        "Hogwarts",
+        "Ilvermorny",
+        "Beauxbatons"
+      ],
+      "answer": "Hogwarts",
+      "aliases": [
+        "hogwarts"
+      ],
+      "explanation": "Harry studies at Hogwarts."
+    },
+    {
+      "id": "TBOOK-0048",
+      "no": 48,
+      "concept": "books:middle-earth-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "setting",
+        "fantasy"
+      ],
+      "prompt": "Who created the world of Middle-earth?",
+      "choices": [
+        "Ursula K. Le Guin",
+        "J.R.R. Tolkien",
+        "C.S. Lewis",
+        "George R.R. Martin"
+      ],
+      "answer": "J.R.R. Tolkien",
+      "aliases": [
+        "j.r.r. tolkien"
+      ],
+      "explanation": "Middle-earth was created by Tolkien."
+    },
+    {
+      "id": "TBOOK-0049",
+      "no": 49,
+      "concept": "books:big-brother-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plot",
+        "dystopia"
+      ],
+      "prompt": "Big Brother watches society in which novel?",
+      "choices": [
+        "Brave New World",
+        "Fahrenheit 451",
+        "1984",
+        "Animal Farm"
+      ],
+      "answer": "1984",
+      "aliases": [
+        "1984"
+      ],
+      "explanation": "Big Brother is in 1984."
+    },
+    {
+      "id": "TBOOK-0050",
+      "no": 50,
+      "concept": "books:animal-farm-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Animal Farm?",
+      "choices": [
+        "George Orwell",
+        "William Golding",
+        "John Steinbeck",
+        "Aldous Huxley"
+      ],
+      "answer": "George Orwell",
+      "aliases": [
+        "george orwell"
+      ],
+      "explanation": "Animal Farm is by George Orwell."
+    },
+    {
+      "id": "TBOOK-0051",
+      "no": 51,
+      "concept": "books:laskar-pelangi-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote the novel Laskar Pelangi?",
+      "choices": [
+        "Ahmad Fuadi",
+        "Tere Liye",
+        "Andrea Hirata",
+        "Pramoedya Ananta Toer"
+      ],
+      "answer": "Andrea Hirata",
+      "aliases": [
+        "andrea hirata"
+      ],
+      "explanation": "Laskar Pelangi is by Andrea Hirata."
+    },
+    {
+      "id": "TBOOK-0052",
+      "no": 52,
+      "concept": "books:bumi-manusia-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Bumi Manusia?",
+      "choices": [
+        "Pramoedya Ananta Toer",
+        "Mochtar Lubis",
+        "Armijn Pane",
+        "Sutan Takdir Alisjahbana"
+      ],
+      "answer": "Pramoedya Ananta Toer",
+      "aliases": [
+        "pramoedya ananta toer"
+      ],
+      "explanation": "Bumi Manusia is by Pramoedya Ananta Toer."
+    },
+    {
+      "id": "TBOOK-0053",
+      "no": 53,
+      "concept": "books:negeri-5-menara-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Negeri 5 Menara?",
+      "choices": [
+        "Ahmad Fuadi",
+        "Habiburrahman El Shirazy",
+        "Tere Liye",
+        "Andrea Hirata"
+      ],
+      "answer": "Ahmad Fuadi",
+      "aliases": [
+        "ahmad fuadi"
+      ],
+      "explanation": "Negeri 5 Menara is by Ahmad Fuadi."
+    },
+    {
+      "id": "TBOOK-0054",
+      "no": 54,
+      "concept": "books:ayat-ayat-cinta-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Ayat-Ayat Cinta?",
+      "choices": [
+        "Habiburrahman El Shirazy",
+        "Tere Liye",
+        "Asma Nadia",
+        "Helvy Tiana Rosa"
+      ],
+      "answer": "Habiburrahman El Shirazy",
+      "aliases": [
+        "habiburrahman el shirazy"
+      ],
+      "explanation": "Ayat-Ayat Cinta is by Habiburrahman El Shirazy."
+    },
+    {
+      "id": "TBOOK-0055",
+      "no": 55,
+      "concept": "books:sitti-nurbaya-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Sitti Nurbaya?",
+      "choices": [
+        "Abdul Muis",
+        "Merari Siregar",
+        "Hamka",
+        "Marah Rusli"
+      ],
+      "answer": "Marah Rusli",
+      "aliases": [
+        "marah rusli"
+      ],
+      "explanation": "Sitti Nurbaya is by Marah Rusli."
+    },
+    {
+      "id": "TBOOK-0056",
+      "no": 56,
+      "concept": "books:salah-asuhan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Salah Asuhan?",
+      "choices": [
+        "Abdul Muis",
+        "Armijn Pane",
+        "Sanusi Pane",
+        "Marah Rusli"
+      ],
+      "answer": "Abdul Muis",
+      "aliases": [
+        "abdul muis"
+      ],
+      "explanation": "Salah Asuhan is by Abdul Muis."
+    },
+    {
+      "id": "TBOOK-0057",
+      "no": 57,
+      "concept": "books:tenggelamnya-kapal-van-der-wijck-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Tenggelamnya Kapal Van der Wijck?",
+      "choices": [
+        "Mochtar Lubis",
+        "Hamka",
+        "Marah Rusli",
+        "Abdul Muis"
+      ],
+      "answer": "Hamka",
+      "aliases": [
+        "hamka"
+      ],
+      "explanation": "The novel is by Hamka."
+    },
+    {
+      "id": "TBOOK-0058",
+      "no": 58,
+      "concept": "books:cantik-itu-luka-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Cantik Itu Luka?",
+      "choices": [
+        "Ayu Utami",
+        "Eka Kurniawan",
+        "Dee Lestari",
+        "Leila S. Chudori"
+      ],
+      "answer": "Eka Kurniawan",
+      "aliases": [
+        "eka kurniawan"
+      ],
+      "explanation": "Cantik Itu Luka is by Eka Kurniawan."
+    },
+    {
+      "id": "TBOOK-0059",
+      "no": 59,
+      "concept": "books:saman-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote the novel Saman?",
+      "choices": [
+        "Oka Rusmini",
+        "Ayu Utami",
+        "Intan Paramaditha",
+        "Djenar Maesa Ayu"
+      ],
+      "answer": "Ayu Utami",
+      "aliases": [
+        "ayu utami"
+      ],
+      "explanation": "Saman is by Ayu Utami."
+    },
+    {
+      "id": "TBOOK-0060",
+      "no": 60,
+      "concept": "books:supernova-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote the Supernova series?",
+      "choices": [
+        "Tere Liye",
+        "Ayu Utami",
+        "Asma Nadia",
+        "Dee Lestari"
+      ],
+      "answer": "Dee Lestari",
+      "aliases": [
+        "dee lestari"
+      ],
+      "explanation": "Supernova is by Dee Lestari."
+    },
+    {
+      "id": "TBOOK-0061",
+      "no": 61,
+      "concept": "books:pulang-leila-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote the novel Pulang about Indonesian political exiles?",
+      "choices": [
+        "Eka Kurniawan",
+        "Ahmad Tohari",
+        "Leila S. Chudori",
+        "Putu Wijaya"
+      ],
+      "answer": "Leila S. Chudori",
+      "aliases": [
+        "leila s. chudori"
+      ],
+      "explanation": "Pulang is by Leila S. Chudori."
+    },
+    {
+      "id": "TBOOK-0062",
+      "no": 62,
+      "concept": "books:ronggeng-dukuh-paruk-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Ronggeng Dukuh Paruk?",
+      "choices": [
+        "Ahmad Tohari",
+        "Y.B. Mangunwijaya",
+        "Mochtar Lubis",
+        "Pramoedya Ananta Toer"
+      ],
+      "answer": "Ahmad Tohari",
+      "aliases": [
+        "ahmad tohari"
+      ],
+      "explanation": "Ronggeng Dukuh Paruk is by Ahmad Tohari."
+    },
+    {
+      "id": "TBOOK-0063",
+      "no": 63,
+      "concept": "books:burung-burung-manyar-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Burung-Burung Manyar?",
+      "choices": [
+        "Iwan Simatupang",
+        "Ahmad Tohari",
+        "Y.B. Mangunwijaya",
+        "Putu Wijaya"
+      ],
+      "answer": "Y.B. Mangunwijaya",
+      "aliases": [
+        "y.b. mangunwijaya"
+      ],
+      "explanation": "The novel is by Y.B. Mangunwijaya."
+    },
+    {
+      "id": "TBOOK-0064",
+      "no": 64,
+      "concept": "books:ziarah-iwan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote the novel Ziarah?",
+      "choices": [
+        "Putu Wijaya",
+        "Danarto",
+        "Iwan Simatupang",
+        "Budi Darma"
+      ],
+      "answer": "Iwan Simatupang",
+      "aliases": [
+        "iwan simatupang"
+      ],
+      "explanation": "Ziarah is by Iwan Simatupang."
+    },
+    {
+      "id": "TBOOK-0065",
+      "no": 65,
+      "concept": "books:chairil-anwar-poet",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "poetry",
+        "indonesian"
+      ],
+      "prompt": "Which Indonesian poet wrote the poem Aku?",
+      "choices": [
+        "Sapardi Djoko Damono",
+        "Chairil Anwar",
+        "Taufiq Ismail",
+        "W.S. Rendra"
+      ],
+      "answer": "Chairil Anwar",
+      "aliases": [
+        "chairil anwar"
+      ],
+      "explanation": "The poem Aku is by Chairil Anwar."
+    },
+    {
+      "id": "TBOOK-0066",
+      "no": 66,
+      "concept": "books:hujan-bulan-juni-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "poetry",
+        "indonesian"
+      ],
+      "prompt": "Who wrote the poem Hujan Bulan Juni?",
+      "choices": [
+        "Sutardji Calzoum Bachri",
+        "Sapardi Djoko Damono",
+        "Chairil Anwar",
+        "Goenawan Mohamad"
+      ],
+      "answer": "Sapardi Djoko Damono",
+      "aliases": [
+        "sapardi djoko damono"
+      ],
+      "explanation": "Hujan Bulan Juni is by Sapardi Djoko Damono."
+    },
+    {
+      "id": "TBOOK-0067",
+      "no": 67,
+      "concept": "books:minke-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "indonesian"
+      ],
+      "prompt": "Minke is the main character of the first novel in the Buru Quartet, titled what?",
+      "choices": [
+        "Anak Semua Bangsa",
+        "Jejak Langkah",
+        "Bumi Manusia",
+        "Rumah Kaca"
+      ],
+      "answer": "Bumi Manusia",
+      "aliases": [
+        "bumi manusia"
+      ],
+      "explanation": "Minke first leads Bumi Manusia, the opening novel of the tetralogy."
+    },
+    {
+      "id": "TBOOK-0068",
+      "no": 68,
+      "concept": "books:ikal-laskar-pelangi",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "indonesian"
+      ],
+      "prompt": "Ikal narrates the first novel of the Laskar Pelangi tetralogy, titled what?",
+      "choices": [
+        "Edensor",
+        "Maryamah Karpov",
+        "Laskar Pelangi",
+        "Sang Pemimpi"
+      ],
+      "answer": "Laskar Pelangi",
+      "aliases": [
+        "laskar pelangi"
+      ],
+      "explanation": "Ikal narrates Laskar Pelangi."
+    },
+    {
+      "id": "TBOOK-0069",
+      "no": 69,
+      "concept": "books:alif-negeri-5-menara",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "indonesian"
+      ],
+      "prompt": "Alif Fikri is the main character of the first novel in the Negeri 5 Menara trilogy, titled what?",
+      "choices": [
+        "Laskar Pelangi",
+        "Ranah 3 Warna",
+        "Rantau 1 Muara",
+        "Negeri 5 Menara"
+      ],
+      "answer": "Negeri 5 Menara",
+      "aliases": [
+        "negeri 5 menara"
+      ],
+      "explanation": "Alif is in Negeri 5 Menara."
+    },
+    {
+      "id": "TBOOK-0070",
+      "no": 70,
+      "concept": "books:tere-liye-bumi-series",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Bumi in the Bumi series?",
+      "choices": [
+        "Andrea Hirata",
+        "Dee Lestari",
+        "Tere Liye",
+        "Ahmad Fuadi"
+      ],
+      "answer": "Tere Liye",
+      "aliases": [
+        "tere liye"
+      ],
+      "explanation": "Bumi is by Tere Liye."
+    },
+    {
+      "id": "TBOOK-0071",
+      "no": 71,
+      "concept": "books:dilan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Dilan: Dia adalah Dilanku Tahun 1990?",
+      "choices": [
+        "Raditya Dika",
+        "Boy Candra",
+        "Tere Liye",
+        "Pidi Baiq"
+      ],
+      "answer": "Pidi Baiq",
+      "aliases": [
+        "pidi baiq"
+      ],
+      "explanation": "Dilan is by Pidi Baiq."
+    },
+    {
+      "id": "TBOOK-0072",
+      "no": 72,
+      "concept": "books:kambing-jantan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Kambing Jantan?",
+      "choices": [
+        "Fiersa Besari",
+        "Pidi Baiq",
+        "Raditya Dika",
+        "Ernest Prakasa"
+      ],
+      "answer": "Raditya Dika",
+      "aliases": [
+        "raditya dika"
+      ],
+      "explanation": "Kambing Jantan is by Raditya Dika."
+    },
+    {
+      "id": "TBOOK-0073",
+      "no": 73,
+      "concept": "books:laut-bercerita-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Laut Bercerita?",
+      "choices": [
+        "Ayu Utami",
+        "Leila S. Chudori",
+        "Eka Kurniawan",
+        "Dee Lestari"
+      ],
+      "answer": "Leila S. Chudori",
+      "aliases": [
+        "leila s. chudori"
+      ],
+      "explanation": "Laut Bercerita is by Leila S. Chudori."
+    },
+    {
+      "id": "TBOOK-0074",
+      "no": 74,
+      "concept": "books:gadis-kretek-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote Gadis Kretek?",
+      "choices": [
+        "Ayu Utami",
+        "Ratih Kumala",
+        "Oka Rusmini",
+        "Leila S. Chudori"
+      ],
+      "answer": "Ratih Kumala",
+      "aliases": [
+        "ratih kumala"
+      ],
+      "explanation": "Gadis Kretek is by Ratih Kumala."
+    },
+    {
+      "id": "TBOOK-0075",
+      "no": 75,
+      "concept": "books:aroma-karsa-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Who wrote the novel Aroma Karsa?",
+      "choices": [
+        "Ayu Utami",
+        "Ratih Kumala",
+        "Dee Lestari",
+        "Intan Paramaditha"
+      ],
+      "answer": "Dee Lestari",
+      "aliases": [
+        "dee lestari"
+      ],
+      "explanation": "Aroma Karsa is by Dee Lestari."
+    },
+    {
+      "id": "TBOOK-0076",
+      "no": 76,
+      "concept": "books:brave-new-world-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "dystopia"
+      ],
+      "prompt": "Who wrote Brave New World?",
+      "choices": [
+        "George Orwell",
+        "H.G. Wells",
+        "Arthur Koestler",
+        "Aldous Huxley"
+      ],
+      "answer": "Aldous Huxley",
+      "aliases": [
+        "aldous huxley"
+      ],
+      "explanation": "Brave New World is by Aldous Huxley."
+    },
+    {
+      "id": "TBOOK-0077",
+      "no": 77,
+      "concept": "books:fahrenheit-451-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "dystopia"
+      ],
+      "prompt": "Who wrote Fahrenheit 451?",
+      "choices": [
+        "Arthur C. Clarke",
+        "Philip K. Dick",
+        "Isaac Asimov",
+        "Ray Bradbury"
+      ],
+      "answer": "Ray Bradbury",
+      "aliases": [
+        "ray bradbury"
+      ],
+      "explanation": "Fahrenheit 451 is by Ray Bradbury."
+    },
+    {
+      "id": "TBOOK-0078",
+      "no": 78,
+      "concept": "books:dune-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Who wrote Dune?",
+      "choices": [
+        "Arthur C. Clarke",
+        "Isaac Asimov",
+        "Robert A. Heinlein",
+        "Frank Herbert"
+      ],
+      "answer": "Frank Herbert",
+      "aliases": [
+        "frank herbert"
+      ],
+      "explanation": "Dune is by Frank Herbert."
+    },
+    {
+      "id": "TBOOK-0079",
+      "no": 79,
+      "concept": "books:foundation-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Who wrote the Foundation series?",
+      "choices": [
+        "Isaac Asimov",
+        "Frank Herbert",
+        "Arthur C. Clarke",
+        "Robert A. Heinlein"
+      ],
+      "answer": "Isaac Asimov",
+      "aliases": [
+        "isaac asimov"
+      ],
+      "explanation": "Foundation is by Isaac Asimov."
+    },
+    {
+      "id": "TBOOK-0080",
+      "no": 80,
+      "concept": "books:neuromancer-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Who wrote Neuromancer?",
+      "choices": [
+        "Philip K. Dick",
+        "Bruce Sterling",
+        "William Gibson",
+        "Neal Stephenson"
+      ],
+      "answer": "William Gibson",
+      "aliases": [
+        "william gibson"
+      ],
+      "explanation": "Neuromancer is by William Gibson."
+    },
+    {
+      "id": "TBOOK-0081",
+      "no": 81,
+      "concept": "books:hitchhikers-guide-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Who wrote The Hitchhiker's Guide to the Galaxy?",
+      "choices": [
+        "Kurt Vonnegut",
+        "Terry Pratchett",
+        "Douglas Adams",
+        "Neil Gaiman"
+      ],
+      "answer": "Douglas Adams",
+      "aliases": [
+        "douglas adams"
+      ],
+      "explanation": "The book is by Douglas Adams."
+    },
+    {
+      "id": "TBOOK-0082",
+      "no": 82,
+      "concept": "books:american-gods-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Who wrote American Gods?",
+      "choices": [
+        "Neil Gaiman",
+        "Terry Pratchett",
+        "Stephen King",
+        "Clive Barker"
+      ],
+      "answer": "Neil Gaiman",
+      "aliases": [
+        "neil gaiman"
+      ],
+      "explanation": "American Gods is by Neil Gaiman."
+    },
+    {
+      "id": "TBOOK-0083",
+      "no": 83,
+      "concept": "books:discworld-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Who created the Discworld series?",
+      "choices": [
+        "Terry Pratchett",
+        "Douglas Adams",
+        "Robert Jordan",
+        "Neil Gaiman"
+      ],
+      "answer": "Terry Pratchett",
+      "aliases": [
+        "terry pratchett"
+      ],
+      "explanation": "Discworld was created by Terry Pratchett."
+    },
+    {
+      "id": "TBOOK-0084",
+      "no": 84,
+      "concept": "books:it-stephen-king",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "horror"
+      ],
+      "prompt": "Who wrote the novel It featuring Pennywise the clown?",
+      "choices": [
+        "Stephen King",
+        "Clive Barker",
+        "Dean Koontz",
+        "Peter Straub"
+      ],
+      "answer": "Stephen King",
+      "aliases": [
+        "stephen king"
+      ],
+      "explanation": "It is by Stephen King."
+    },
+    {
+      "id": "TBOOK-0085",
+      "no": 85,
+      "concept": "books:the-shining-hotel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "setting",
+        "horror"
+      ],
+      "prompt": "Which fictional hotel is the setting of The Shining?",
+      "choices": [
+        "Bates Motel",
+        "Hotel Cortez",
+        "Stanley Hotel",
+        "Overlook Hotel"
+      ],
+      "answer": "Overlook Hotel",
+      "aliases": [
+        "overlook hotel"
+      ],
+      "explanation": "The setting is the Overlook Hotel."
+    },
+    {
+      "id": "TBOOK-0086",
+      "no": 86,
+      "concept": "books:da-vinci-code-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Who wrote The Da Vinci Code?",
+      "choices": [
+        "John Grisham",
+        "Ken Follett",
+        "Michael Crichton",
+        "Dan Brown"
+      ],
+      "answer": "Dan Brown",
+      "aliases": [
+        "dan brown"
+      ],
+      "explanation": "The Da Vinci Code is by Dan Brown."
+    },
+    {
+      "id": "TBOOK-0087",
+      "no": 87,
+      "concept": "books:gone-girl-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Who wrote Gone Girl?",
+      "choices": [
+        "Ruth Ware",
+        "Gillian Flynn",
+        "Paula Hawkins",
+        "Tana French"
+      ],
+      "answer": "Gillian Flynn",
+      "aliases": [
+        "gillian flynn"
+      ],
+      "explanation": "Gone Girl is by Gillian Flynn."
+    },
+    {
+      "id": "TBOOK-0088",
+      "no": 88,
+      "concept": "books:girl-with-dragon-tattoo-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Who wrote The Girl with the Dragon Tattoo?",
+      "choices": [
+        "Jo Nesbo",
+        "Stieg Larsson",
+        "Henning Mankell",
+        "Camilla Lackberg"
+      ],
+      "answer": "Stieg Larsson",
+      "aliases": [
+        "stieg larsson"
+      ],
+      "explanation": "The novel is by Stieg Larsson."
+    },
+    {
+      "id": "TBOOK-0089",
+      "no": 89,
+      "concept": "books:murder-orient-express-detective",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "mystery"
+      ],
+      "prompt": "Which detective solves the case in Murder on the Orient Express?",
+      "choices": [
+        "Hercule Poirot",
+        "Sherlock Holmes",
+        "Philip Marlowe",
+        "Miss Marple"
+      ],
+      "answer": "Hercule Poirot",
+      "aliases": [
+        "hercule poirot"
+      ],
+      "explanation": "The detective is Hercule Poirot."
+    },
+    {
+      "id": "TBOOK-0090",
+      "no": 90,
+      "concept": "books:and-then-there-were-none-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Who wrote And Then There Were None?",
+      "choices": [
+        "Ellery Queen",
+        "Agatha Christie",
+        "Dorothy L. Sayers",
+        "Ngaio Marsh"
+      ],
+      "answer": "Agatha Christie",
+      "aliases": [
+        "agatha christie"
+      ],
+      "explanation": "The novel is by Agatha Christie."
+    },
+    {
+      "id": "TBOOK-0091",
+      "no": 91,
+      "concept": "books:treasure-island-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Who wrote Treasure Island?",
+      "choices": [
+        "Daniel Defoe",
+        "Jules Verne",
+        "Robert Louis Stevenson",
+        "H. Rider Haggard"
+      ],
+      "answer": "Robert Louis Stevenson",
+      "aliases": [
+        "robert louis stevenson"
+      ],
+      "explanation": "Treasure Island is by Robert Louis Stevenson."
+    },
+    {
+      "id": "TBOOK-0092",
+      "no": 92,
+      "concept": "books:robinson-crusoe-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Robinson Crusoe?",
+      "choices": [
+        "Henry Fielding",
+        "Samuel Richardson",
+        "Daniel Defoe",
+        "Jonathan Swift"
+      ],
+      "answer": "Daniel Defoe",
+      "aliases": [
+        "daniel defoe"
+      ],
+      "explanation": "Robinson Crusoe is by Daniel Defoe."
+    },
+    {
+      "id": "TBOOK-0093",
+      "no": 93,
+      "concept": "books:gullivers-travels-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Gulliver's Travels?",
+      "choices": [
+        "Jonathan Swift",
+        "Laurence Sterne",
+        "Daniel Defoe",
+        "Voltaire"
+      ],
+      "answer": "Jonathan Swift",
+      "aliases": [
+        "jonathan swift"
+      ],
+      "explanation": "Gulliver's Travels is by Jonathan Swift."
+    },
+    {
+      "id": "TBOOK-0094",
+      "no": 94,
+      "concept": "books:around-the-world-80-days-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Who wrote Around the World in Eighty Days?",
+      "choices": [
+        "Alexandre Dumas",
+        "Jules Verne",
+        "H.G. Wells",
+        "Mark Twain"
+      ],
+      "answer": "Jules Verne",
+      "aliases": [
+        "jules verne"
+      ],
+      "explanation": "The novel is by Jules Verne."
+    },
+    {
+      "id": "TBOOK-0095",
+      "no": 95,
+      "concept": "books:twenty-thousand-leagues-captain",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "adventure"
+      ],
+      "prompt": "Who captains the submarine Nautilus in Twenty Thousand Leagues Under the Seas?",
+      "choices": [
+        "Captain Flint",
+        "Captain Hook",
+        "Captain Nemo",
+        "Captain Ahab"
+      ],
+      "answer": "Captain Nemo",
+      "aliases": [
+        "captain nemo"
+      ],
+      "explanation": "The captain is Captain Nemo."
+    },
+    {
+      "id": "TBOOK-0096",
+      "no": 96,
+      "concept": "books:three-musketeers-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Who wrote The Three Musketeers?",
+      "choices": [
+        "Edmond Rostand",
+        "Victor Hugo",
+        "Jules Verne",
+        "Alexandre Dumas"
+      ],
+      "answer": "Alexandre Dumas",
+      "aliases": [
+        "alexandre dumas"
+      ],
+      "explanation": "The Three Musketeers is by Alexandre Dumas."
+    },
+    {
+      "id": "TBOOK-0097",
+      "no": 97,
+      "concept": "books:count-of-monte-cristo-hero",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Who is the main character of The Count of Monte Cristo?",
+      "choices": [
+        "Edmond Dantes",
+        "Jean Valjean",
+        "D'Artagnan",
+        "Athos"
+      ],
+      "answer": "Edmond Dantes",
+      "aliases": [
+        "edmond dantes"
+      ],
+      "explanation": "The main character is Edmond Dantes."
+    },
+    {
+      "id": "TBOOK-0098",
+      "no": 98,
+      "concept": "books:oliver-twist-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Oliver Twist?",
+      "choices": [
+        "George Eliot",
+        "Charles Dickens",
+        "Thomas Hardy",
+        "William Makepeace Thackeray"
+      ],
+      "answer": "Charles Dickens",
+      "aliases": [
+        "charles dickens"
+      ],
+      "explanation": "Oliver Twist is by Charles Dickens."
+    },
+    {
+      "id": "TBOOK-0099",
+      "no": 99,
+      "concept": "books:a-christmas-carol-ghost-count",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plot",
+        "classic"
+      ],
+      "prompt": "How many ghosts visit Ebenezer Scrooge in A Christmas Carol?",
+      "choices": [
+        "Five",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": "Four",
+      "aliases": [
+        "four"
+      ],
+      "explanation": "Four ghosts visit him, including Marley."
+    },
+    {
+      "id": "TBOOK-0100",
+      "no": 100,
+      "concept": "books:great-expectations-hero",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Who is the narrator and main character of Great Expectations?",
+      "choices": [
+        "Oliver Twist",
+        "David Copperfield",
+        "Pip",
+        "Nicholas Nickleby"
+      ],
+      "answer": "Pip",
+      "aliases": [
+        "pip"
+      ],
+      "explanation": "The main character is Pip."
+    },
+    {
+      "id": "TBOOK-0101",
+      "no": 101,
+      "concept": "books:hamlet-playwright",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "drama"
+      ],
+      "prompt": "Who wrote the play Hamlet?",
+      "choices": [
+        "Ben Jonson",
+        "William Shakespeare",
+        "John Webster",
+        "Christopher Marlowe"
+      ],
+      "answer": "William Shakespeare",
+      "aliases": [
+        "william shakespeare"
+      ],
+      "explanation": "Hamlet is by William Shakespeare."
+    },
+    {
+      "id": "TBOOK-0102",
+      "no": 102,
+      "concept": "books:romeo-juliet-families",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plot",
+        "drama"
+      ],
+      "prompt": "The feuding families in Romeo and Juliet are the Montagues and which other family?",
+      "choices": [
+        "Paris",
+        "Verona",
+        "Escalus",
+        "Capulet"
+      ],
+      "answer": "Capulet",
+      "aliases": [
+        "capulet"
+      ],
+      "explanation": "The other family is the Capulets."
+    },
+    {
+      "id": "TBOOK-0103",
+      "no": 103,
+      "concept": "books:macbeth-witches",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plot",
+        "drama"
+      ],
+      "prompt": "How many witches does Macbeth meet near the start of Macbeth?",
+      "choices": [
+        "Three",
+        "Two",
+        "Four",
+        "One"
+      ],
+      "answer": "Three",
+      "aliases": [
+        "three"
+      ],
+      "explanation": "Macbeth meets three witches."
+    },
+    {
+      "id": "TBOOK-0104",
+      "no": 104,
+      "concept": "books:odyssey-hero",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Who is the main hero of The Odyssey?",
+      "choices": [
+        "Hector",
+        "Aeneas",
+        "Odysseus",
+        "Achilles"
+      ],
+      "answer": "Odysseus",
+      "aliases": [
+        "odysseus"
+      ],
+      "explanation": "The hero is Odysseus."
+    },
+    {
+      "id": "TBOOK-0105",
+      "no": 105,
+      "concept": "books:iliad-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who is traditionally credited with writing the Iliad?",
+      "choices": [
+        "Sophocles",
+        "Homer",
+        "Virgil",
+        "Hesiod"
+      ],
+      "answer": "Homer",
+      "aliases": [
+        "homer"
+      ],
+      "explanation": "The Iliad is credited to Homer."
+    },
+    {
+      "id": "TBOOK-0106",
+      "no": 106,
+      "concept": "books:aeneid-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote the Aeneid?",
+      "choices": [
+        "Homer",
+        "Virgil",
+        "Ovid",
+        "Horace"
+      ],
+      "answer": "Virgil",
+      "aliases": [
+        "virgil"
+      ],
+      "explanation": "The Aeneid is by Virgil."
+    },
+    {
+      "id": "TBOOK-0107",
+      "no": 107,
+      "concept": "books:divine-comedy-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "poetry"
+      ],
+      "prompt": "Who wrote the Divine Comedy?",
+      "choices": [
+        "Giovanni Boccaccio",
+        "Dante Alighieri",
+        "Geoffrey Chaucer",
+        "Petrarch"
+      ],
+      "answer": "Dante Alighieri",
+      "aliases": [
+        "dante alighieri"
+      ],
+      "explanation": "The Divine Comedy is by Dante Alighieri."
+    },
+    {
+      "id": "TBOOK-0108",
+      "no": 108,
+      "concept": "books:canterbury-tales-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote The Canterbury Tales?",
+      "choices": [
+        "Thomas Malory",
+        "Geoffrey Chaucer",
+        "William Langland",
+        "John Gower"
+      ],
+      "answer": "Geoffrey Chaucer",
+      "aliases": [
+        "geoffrey chaucer"
+      ],
+      "explanation": "The Canterbury Tales is by Geoffrey Chaucer."
+    },
+    {
+      "id": "TBOOK-0109",
+      "no": 109,
+      "concept": "books:paradise-lost-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "poetry"
+      ],
+      "prompt": "Who wrote Paradise Lost?",
+      "choices": [
+        "John Dryden",
+        "John Milton",
+        "Alexander Pope",
+        "Edmund Spenser"
+      ],
+      "answer": "John Milton",
+      "aliases": [
+        "john milton"
+      ],
+      "explanation": "Paradise Lost is by John Milton."
+    },
+    {
+      "id": "TBOOK-0110",
+      "no": 110,
+      "concept": "books:sense-and-sensibility-sisters",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Who are the two eldest Dashwood sisters in Sense and Sensibility?",
+      "choices": [
+        "Elinor and Marianne",
+        "Emma and Harriet",
+        "Anne and Mary",
+        "Elizabeth and Jane"
+      ],
+      "answer": "Elinor and Marianne",
+      "aliases": [
+        "elinor and marianne"
+      ],
+      "explanation": "The two eldest are Elinor and Marianne."
+    },
+    {
+      "id": "TBOOK-0111",
+      "no": 111,
+      "concept": "books:emma-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote the novel Emma?",
+      "choices": [
+        "Jane Austen",
+        "Elizabeth Gaskell",
+        "Charlotte Bronte",
+        "George Eliot"
+      ],
+      "answer": "Jane Austen",
+      "aliases": [
+        "jane austen"
+      ],
+      "explanation": "Emma is by Jane Austen."
+    },
+    {
+      "id": "TBOOK-0112",
+      "no": 112,
+      "concept": "books:middlemarch-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Middlemarch?",
+      "choices": [
+        "Charles Dickens",
+        "George Eliot",
+        "Thomas Hardy",
+        "Anthony Trollope"
+      ],
+      "answer": "George Eliot",
+      "aliases": [
+        "george eliot"
+      ],
+      "explanation": "Middlemarch is by George Eliot."
+    },
+    {
+      "id": "TBOOK-0113",
+      "no": 113,
+      "concept": "books:tess-of-the-durbervilles-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Tess of the d'Urbervilles?",
+      "choices": [
+        "Thomas Hardy",
+        "D.H. Lawrence",
+        "Joseph Conrad",
+        "George Eliot"
+      ],
+      "answer": "Thomas Hardy",
+      "aliases": [
+        "thomas hardy"
+      ],
+      "explanation": "The novel is by Thomas Hardy."
+    },
+    {
+      "id": "TBOOK-0114",
+      "no": 114,
+      "concept": "books:heart-of-darkness-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Heart of Darkness?",
+      "choices": [
+        "Joseph Conrad",
+        "Robert Louis Stevenson",
+        "Rudyard Kipling",
+        "H.G. Wells"
+      ],
+      "answer": "Joseph Conrad",
+      "aliases": [
+        "joseph conrad"
+      ],
+      "explanation": "Heart of Darkness is by Joseph Conrad."
+    },
+    {
+      "id": "TBOOK-0115",
+      "no": 115,
+      "concept": "books:jungle-book-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote The Jungle Book?",
+      "choices": [
+        "Edgar Rice Burroughs",
+        "H. Rider Haggard",
+        "Jack London",
+        "Rudyard Kipling"
+      ],
+      "answer": "Rudyard Kipling",
+      "aliases": [
+        "rudyard kipling"
+      ],
+      "explanation": "The Jungle Book is by Rudyard Kipling."
+    },
+    {
+      "id": "TBOOK-0116",
+      "no": 116,
+      "concept": "books:tarzan-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Who created Tarzan?",
+      "choices": [
+        "Arthur Conan Doyle",
+        "Edgar Rice Burroughs",
+        "H. Rider Haggard",
+        "Rudyard Kipling"
+      ],
+      "answer": "Edgar Rice Burroughs",
+      "aliases": [
+        "edgar rice burroughs"
+      ],
+      "explanation": "Tarzan was created by Edgar Rice Burroughs."
+    },
+    {
+      "id": "TBOOK-0117",
+      "no": 117,
+      "concept": "books:call-of-the-wild-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Who wrote The Call of the Wild?",
+      "choices": [
+        "Stephen Crane",
+        "Jack London",
+        "Mark Twain",
+        "Theodore Dreiser"
+      ],
+      "answer": "Jack London",
+      "aliases": [
+        "jack london"
+      ],
+      "explanation": "The novel is by Jack London."
+    },
+    {
+      "id": "TBOOK-0118",
+      "no": 118,
+      "concept": "books:adventures-of-tom-sawyer-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote The Adventures of Tom Sawyer?",
+      "choices": [
+        "Louisa May Alcott",
+        "Harriet Beecher Stowe",
+        "Mark Twain",
+        "Bret Harte"
+      ],
+      "answer": "Mark Twain",
+      "aliases": [
+        "mark twain"
+      ],
+      "explanation": "The novel is by Mark Twain."
+    },
+    {
+      "id": "TBOOK-0119",
+      "no": 119,
+      "concept": "books:huckleberry-finn-raft-companion",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Which runaway slave travels on the raft with Huckleberry Finn?",
+      "choices": [
+        "Pap Finn",
+        "The Duke",
+        "Tom Sawyer",
+        "Jim"
+      ],
+      "answer": "Jim",
+      "aliases": [
+        "jim"
+      ],
+      "explanation": "His companion is Jim."
+    },
+    {
+      "id": "TBOOK-0120",
+      "no": 120,
+      "concept": "books:little-women-sisters-count",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plot",
+        "classic"
+      ],
+      "prompt": "How many March sisters are there in Little Women?",
+      "choices": [
+        "Two",
+        "Three",
+        "Five",
+        "Four"
+      ],
+      "answer": "Four",
+      "aliases": [
+        "four"
+      ],
+      "explanation": "There are four March sisters."
+    },
+    {
+      "id": "TBOOK-0121",
+      "no": 121,
+      "concept": "books:little-women-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Who wrote Little Women?",
+      "choices": [
+        "Louisa May Alcott",
+        "Charlotte Bronte",
+        "Harriet Beecher Stowe",
+        "Frances Hodgson Burnett"
+      ],
+      "answer": "Louisa May Alcott",
+      "aliases": [
+        "louisa may alcott"
+      ],
+      "explanation": "Little Women is by Louisa May Alcott."
+    },
+    {
+      "id": "TBOOK-0122",
+      "no": 122,
+      "concept": "books:secret-garden-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote The Secret Garden?",
+      "choices": [
+        "Eleanor H. Porter",
+        "Johanna Spyri",
+        "L.M. Montgomery",
+        "Frances Hodgson Burnett"
+      ],
+      "answer": "Frances Hodgson Burnett",
+      "aliases": [
+        "frances hodgson burnett"
+      ],
+      "explanation": "The Secret Garden is by Frances Hodgson Burnett."
+    },
+    {
+      "id": "TBOOK-0123",
+      "no": 123,
+      "concept": "books:anne-of-green-gables-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote Anne of Green Gables?",
+      "choices": [
+        "Kate Douglas Wiggin",
+        "Frances Hodgson Burnett",
+        "L.M. Montgomery",
+        "Louisa May Alcott"
+      ],
+      "answer": "L.M. Montgomery",
+      "aliases": [
+        "l.m. montgomery"
+      ],
+      "explanation": "The novel is by L.M. Montgomery."
+    },
+    {
+      "id": "TBOOK-0124",
+      "no": 124,
+      "concept": "books:heidi-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote Heidi?",
+      "choices": [
+        "Astrid Lindgren",
+        "Johanna Spyri",
+        "Eleanor H. Porter",
+        "L.M. Montgomery"
+      ],
+      "answer": "Johanna Spyri",
+      "aliases": [
+        "johanna spyri"
+      ],
+      "explanation": "Heidi is by Johanna Spyri."
+    },
+    {
+      "id": "TBOOK-0125",
+      "no": 125,
+      "concept": "books:black-beauty-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Who wrote Black Beauty?",
+      "choices": [
+        "Anna Sewell",
+        "Mary O'Hara",
+        "Enid Bagnold",
+        "Margaret Mitchell"
+      ],
+      "answer": "Anna Sewell",
+      "aliases": [
+        "anna sewell"
+      ],
+      "explanation": "Black Beauty is by Anna Sewell."
+    },
+    {
+      "id": "TBOOK-0126",
+      "no": 126,
+      "concept": "books:the-alchemist-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote The Alchemist?",
+      "choices": [
+        "Isabel Allende",
+        "Jorge Luis Borges",
+        "Gabriel Garcia Marquez",
+        "Paulo Coelho"
+      ],
+      "answer": "Paulo Coelho",
+      "aliases": [
+        "paulo coelho"
+      ],
+      "explanation": "The Alchemist is by Paulo Coelho."
+    },
+    {
+      "id": "TBOOK-0127",
+      "no": 127,
+      "concept": "books:kite-runner-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote The Kite Runner?",
+      "choices": [
+        "Jhumpa Lahiri",
+        "Khaled Hosseini",
+        "Chimamanda Ngozi Adichie",
+        "Haruki Murakami"
+      ],
+      "answer": "Khaled Hosseini",
+      "aliases": [
+        "khaled hosseini"
+      ],
+      "explanation": "The Kite Runner is by Khaled Hosseini."
+    },
+    {
+      "id": "TBOOK-0128",
+      "no": 128,
+      "concept": "books:norwegian-wood-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote Norwegian Wood?",
+      "choices": [
+        "Kazuo Ishiguro",
+        "Haruki Murakami",
+        "Banana Yoshimoto",
+        "Yukio Mishima"
+      ],
+      "answer": "Haruki Murakami",
+      "aliases": [
+        "haruki murakami"
+      ],
+      "explanation": "Norwegian Wood is by Haruki Murakami."
+    },
+    {
+      "id": "TBOOK-0129",
+      "no": 129,
+      "concept": "books:never-let-me-go-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote Never Let Me Go?",
+      "choices": [
+        "Julian Barnes",
+        "Haruki Murakami",
+        "Ian McEwan",
+        "Kazuo Ishiguro"
+      ],
+      "answer": "Kazuo Ishiguro",
+      "aliases": [
+        "kazuo ishiguro"
+      ],
+      "explanation": "Never Let Me Go is by Kazuo Ishiguro."
+    },
+    {
+      "id": "TBOOK-0130",
+      "no": 130,
+      "concept": "books:life-of-pi-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote Life of Pi?",
+      "choices": [
+        "Salman Rushdie",
+        "Arundhati Roy",
+        "Yann Martel",
+        "Michael Ondaatje"
+      ],
+      "answer": "Yann Martel",
+      "aliases": [
+        "yann martel"
+      ],
+      "explanation": "Life of Pi is by Yann Martel."
+    },
+    {
+      "id": "TBOOK-0131",
+      "no": 131,
+      "concept": "books:life-of-pi-tiger",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fiction"
+      ],
+      "prompt": "What is the tiger's name in Life of Pi?",
+      "choices": [
+        "Richard Parker",
+        "Tigger",
+        "Aslan",
+        "Shere Khan"
+      ],
+      "answer": "Richard Parker",
+      "aliases": [
+        "richard parker"
+      ],
+      "explanation": "The tiger is Richard Parker."
+    },
+    {
+      "id": "TBOOK-0132",
+      "no": 132,
+      "concept": "books:god-of-small-things-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote The God of Small Things?",
+      "choices": [
+        "Salman Rushdie",
+        "Jhumpa Lahiri",
+        "Kiran Desai",
+        "Arundhati Roy"
+      ],
+      "answer": "Arundhati Roy",
+      "aliases": [
+        "arundhati roy"
+      ],
+      "explanation": "The novel is by Arundhati Roy."
+    },
+    {
+      "id": "TBOOK-0133",
+      "no": 133,
+      "concept": "books:midnights-children-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote Midnight's Children?",
+      "choices": [
+        "V.S. Naipaul",
+        "Amitav Ghosh",
+        "Salman Rushdie",
+        "Rohinton Mistry"
+      ],
+      "answer": "Salman Rushdie",
+      "aliases": [
+        "salman rushdie"
+      ],
+      "explanation": "Midnight's Children is by Salman Rushdie."
+    },
+    {
+      "id": "TBOOK-0134",
+      "no": 134,
+      "concept": "books:things-fall-apart-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote Things Fall Apart?",
+      "choices": [
+        "Chinua Achebe",
+        "Ngugi wa Thiong'o",
+        "Chimamanda Ngozi Adichie",
+        "Wole Soyinka"
+      ],
+      "answer": "Chinua Achebe",
+      "aliases": [
+        "chinua achebe"
+      ],
+      "explanation": "Things Fall Apart is by Chinua Achebe."
+    },
+    {
+      "id": "TBOOK-0135",
+      "no": 135,
+      "concept": "books:half-of-a-yellow-sun-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote Half of a Yellow Sun?",
+      "choices": [
+        "Sefi Atta",
+        "Chimamanda Ngozi Adichie",
+        "Chinua Achebe",
+        "Buchi Emecheta"
+      ],
+      "answer": "Chimamanda Ngozi Adichie",
+      "aliases": [
+        "chimamanda ngozi adichie"
+      ],
+      "explanation": "The novel is by Chimamanda Ngozi Adichie."
+    },
+    {
+      "id": "TBOOK-0136",
+      "no": 136,
+      "concept": "books:the-name-of-the-rose-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Who wrote The Name of the Rose?",
+      "choices": [
+        "Italo Calvino",
+        "Jorge Luis Borges",
+        "Arturo Perez-Reverte",
+        "Umberto Eco"
+      ],
+      "answer": "Umberto Eco",
+      "aliases": [
+        "umberto eco"
+      ],
+      "explanation": "The Name of the Rose is by Umberto Eco."
+    },
+    {
+      "id": "TBOOK-0137",
+      "no": 137,
+      "concept": "books:shadow-of-the-wind-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote The Shadow of the Wind?",
+      "choices": [
+        "Javier Marias",
+        "Ildefonso Falcones",
+        "Arturo Perez-Reverte",
+        "Carlos Ruiz Zafon"
+      ],
+      "answer": "Carlos Ruiz Zafon",
+      "aliases": [
+        "carlos ruiz zafon"
+      ],
+      "explanation": "The novel is by Carlos Ruiz Zafon."
+    },
+    {
+      "id": "TBOOK-0138",
+      "no": 138,
+      "concept": "books:girl-on-the-train-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Who wrote The Girl on the Train?",
+      "choices": [
+        "Shari Lapena",
+        "Gillian Flynn",
+        "Ruth Ware",
+        "Paula Hawkins"
+      ],
+      "answer": "Paula Hawkins",
+      "aliases": [
+        "paula hawkins"
+      ],
+      "explanation": "The novel is by Paula Hawkins."
+    },
+    {
+      "id": "TBOOK-0139",
+      "no": 139,
+      "concept": "books:the-silent-patient-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Who wrote The Silent Patient?",
+      "choices": [
+        "A.J. Finn",
+        "Lucy Foley",
+        "Ruth Ware",
+        "Alex Michaelides"
+      ],
+      "answer": "Alex Michaelides",
+      "aliases": [
+        "alex michaelides"
+      ],
+      "explanation": "The Silent Patient is by Alex Michaelides."
+    },
+    {
+      "id": "TBOOK-0140",
+      "no": 140,
+      "concept": "books:where-the-crawdads-sing-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Who wrote Where the Crawdads Sing?",
+      "choices": [
+        "Delia Owens",
+        "Celeste Ng",
+        "Taylor Jenkins Reid",
+        "Kristin Hannah"
+      ],
+      "answer": "Delia Owens",
+      "aliases": [
+        "delia owens"
+      ],
+      "explanation": "The novel is by Delia Owens."
+    },
+    {
+      "id": "TBOOK-0141",
+      "no": 141,
+      "concept": "books:educated-memoir-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "memoir"
+      ],
+      "prompt": "Who wrote the memoir Educated?",
+      "choices": [
+        "Tara Westover",
+        "Cheryl Strayed",
+        "Michelle Obama",
+        "Jeannette Walls"
+      ],
+      "answer": "Tara Westover",
+      "aliases": [
+        "tara westover"
+      ],
+      "explanation": "Educated is by Tara Westover."
+    },
+    {
+      "id": "TBOOK-0142",
+      "no": 142,
+      "concept": "books:becoming-memoir-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "memoir"
+      ],
+      "prompt": "Who wrote the memoir Becoming?",
+      "choices": [
+        "Barack Obama",
+        "Kamala Harris",
+        "Michelle Obama",
+        "Hillary Clinton"
+      ],
+      "answer": "Michelle Obama",
+      "aliases": [
+        "michelle obama"
+      ],
+      "explanation": "Becoming is by Michelle Obama."
+    },
+    {
+      "id": "TBOOK-0143",
+      "no": 143,
+      "concept": "books:sapiens-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Who wrote Sapiens: A Brief History of Humankind?",
+      "choices": [
+        "Steven Pinker",
+        "Daniel Kahneman",
+        "Jared Diamond",
+        "Yuval Noah Harari"
+      ],
+      "answer": "Yuval Noah Harari",
+      "aliases": [
+        "yuval noah harari"
+      ],
+      "explanation": "Sapiens is by Yuval Noah Harari."
+    },
+    {
+      "id": "TBOOK-0144",
+      "no": 144,
+      "concept": "books:thinking-fast-and-slow-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Who wrote Thinking, Fast and Slow?",
+      "choices": [
+        "Richard Thaler",
+        "Malcolm Gladwell",
+        "Daniel Kahneman",
+        "Steven Pinker"
+      ],
+      "answer": "Daniel Kahneman",
+      "aliases": [
+        "daniel kahneman"
+      ],
+      "explanation": "The book is by Daniel Kahneman."
+    },
+    {
+      "id": "TBOOK-0145",
+      "no": 145,
+      "concept": "books:atomic-habits-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Who wrote Atomic Habits?",
+      "choices": [
+        "Charles Duhigg",
+        "Cal Newport",
+        "Mark Manson",
+        "James Clear"
+      ],
+      "answer": "James Clear",
+      "aliases": [
+        "james clear"
+      ],
+      "explanation": "Atomic Habits is by James Clear."
+    },
+    {
+      "id": "TBOOK-0146",
+      "no": 146,
+      "concept": "books:the-subtle-art-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Who wrote The Subtle Art of Not Giving a F*ck?",
+      "choices": [
+        "Ryan Holiday",
+        "Mark Manson",
+        "Cal Newport",
+        "James Clear"
+      ],
+      "answer": "Mark Manson",
+      "aliases": [
+        "mark manson"
+      ],
+      "explanation": "The book is by Mark Manson."
+    },
+    {
+      "id": "TBOOK-0147",
+      "no": 147,
+      "concept": "books:harry-potter-first-book",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "series",
+        "fantasy"
+      ],
+      "prompt": "What is the title of the first Harry Potter book?",
+      "choices": [
+        "Harry Potter and the Half-Blood Prince",
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Goblet of Fire"
+      ],
+      "answer": "Harry Potter and the Philosopher's Stone",
+      "aliases": [
+        "harry potter and the philosopher's stone"
+      ],
+      "explanation": "The first book is Harry Potter and the Philosopher's Stone."
+    },
+    {
+      "id": "TBOOK-0148",
+      "no": 148,
+      "concept": "books:lord-of-the-rings-first-volume",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "series",
+        "fantasy"
+      ],
+      "prompt": "What is the title of the first volume of The Lord of the Rings?",
+      "choices": [
+        "The Two Towers",
+        "The Return of the King",
+        "The Fellowship of the Ring",
+        "The Silmarillion"
+      ],
+      "answer": "The Fellowship of the Ring",
+      "aliases": [
+        "the fellowship of the ring"
+      ],
+      "explanation": "The first volume is The Fellowship of the Ring."
+    },
+    {
+      "id": "TBOOK-0149",
+      "no": 149,
+      "concept": "books:narnia-first-published",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "series",
+        "fantasy"
+      ],
+      "prompt": "Which Narnia book was published first?",
+      "choices": [
+        "Prince Caspian",
+        "The Silver Chair",
+        "The Lion, the Witch and the Wardrobe",
+        "The Magician's Nephew"
+      ],
+      "answer": "The Lion, the Witch and the Wardrobe",
+      "aliases": [
+        "the lion, the witch and the wardrobe"
+      ],
+      "explanation": "The Lion, the Witch and the Wardrobe was published first."
+    },
+    {
+      "id": "TBOOK-0150",
+      "no": 150,
+      "concept": "books:twilight-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "young-adult"
+      ],
+      "prompt": "Who wrote the Twilight series?",
+      "choices": [
+        "Stephenie Meyer",
+        "Veronica Roth",
+        "Suzanne Collins",
+        "Cassandra Clare"
+      ],
+      "answer": "Stephenie Meyer",
+      "aliases": [
+        "stephenie meyer"
+      ],
+      "explanation": "Twilight is by Stephenie Meyer."
+    }
+  ]
+}

@@ -1,0 +1,3463 @@
+{
+  "locale": "en",
+  "category": "trivia-transport",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "TTRANS-0001",
+      "no": 1,
+      "concept": "transport:benz-patent-motorwagen",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Who built the Patent-Motorwagen in 1886, regarded as the first automobile?",
+      "choices": [
+        "Karl Benz",
+        "Henry Ford",
+        "Gottlieb Daimler",
+        "Rudolf Diesel"
+      ],
+      "answer": "Karl Benz",
+      "aliases": [
+        "karl benz"
+      ],
+      "explanation": "Karl Benz patented the Patent-Motorwagen in 1886."
+    },
+    {
+      "id": "TTRANS-0002",
+      "no": 2,
+      "concept": "transport:ford-model-t",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which car did Ford mass-produce from 1908, making cars affordable for many people?",
+      "choices": [
+        "Ford Model A",
+        "Ford Model T",
+        "Ford Thunderbird",
+        "Ford Mustang"
+      ],
+      "answer": "Ford Model T",
+      "aliases": [
+        "ford model t"
+      ],
+      "explanation": "The Model T was produced from 1908 to 1927."
+    },
+    {
+      "id": "TTRANS-0003",
+      "no": 3,
+      "concept": "transport:indonesia-traffic-side",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "On which side of the road does traffic drive in Indonesia?",
+      "choices": [
+        "It alternates by city",
+        "Right",
+        "Left",
+        "In the middle"
+      ],
+      "answer": "Left",
+      "aliases": [
+        "left"
+      ],
+      "explanation": "Indonesia uses left-hand traffic."
+    },
+    {
+      "id": "TTRANS-0004",
+      "no": 4,
+      "concept": "transport:japan-traffic-side",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which of these countries also uses left-hand traffic?",
+      "choices": [
+        "United States",
+        "Germany",
+        "France",
+        "Japan"
+      ],
+      "answer": "Japan",
+      "aliases": [
+        "japan"
+      ],
+      "explanation": "Japan uses left-hand traffic."
+    },
+    {
+      "id": "TTRANS-0005",
+      "no": 5,
+      "concept": "transport:three-point-seat-belt",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which Volvo engineer developed the three-point seat belt that Volvo introduced in 1959?",
+      "choices": [
+        "Nils Bohlin",
+        "Ferdinand Porsche",
+        "André Citroën",
+        "Karl Benz"
+      ],
+      "answer": "Nils Bohlin",
+      "aliases": [
+        "nils bohlin"
+      ],
+      "explanation": "Nils Bohlin developed the three-point belt in 1958, and Volvo introduced it in 1959."
+    },
+    {
+      "id": "TTRANS-0006",
+      "no": 6,
+      "concept": "transport:abs-function",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the main function of an ABS braking system?",
+      "choices": [
+        "Speeding up acceleration",
+        "Preventing wheels from locking under hard braking",
+        "Increasing engine power",
+        "Saving fuel"
+      ],
+      "answer": "Preventing wheels from locking under hard braking",
+      "aliases": [
+        "preventing wheels from locking under hard braking"
+      ],
+      "explanation": "ABS prevents wheel lock so the driver can still steer."
+    },
+    {
+      "id": "TTRANS-0007",
+      "no": 7,
+      "concept": "transport:airbag-purpose",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the purpose of an airbag in a car?",
+      "choices": [
+        "Cooling the cabin",
+        "Adding luggage space",
+        "Protecting occupants in a crash",
+        "Reducing engine noise"
+      ],
+      "answer": "Protecting occupants in a crash",
+      "aliases": [
+        "protecting occupants in a crash"
+      ],
+      "explanation": "An airbag inflates rapidly to cushion occupants in a crash."
+    },
+    {
+      "id": "TTRANS-0008",
+      "no": 8,
+      "concept": "transport:toyota-prius-hybrid",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The world's first mass-produced hybrid car, launched in 1997, was the?",
+      "choices": [
+        "Nissan Leaf",
+        "Tesla Model S",
+        "Honda Insight",
+        "Toyota Prius"
+      ],
+      "answer": "Toyota Prius",
+      "aliases": [
+        "toyota prius"
+      ],
+      "explanation": "The Toyota Prius launched in Japan in 1997."
+    },
+    {
+      "id": "TTRANS-0009",
+      "no": 9,
+      "concept": "transport:hovercraft-air-cushion",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport",
+        "boats"
+      ],
+      "prompt": "What does a hovercraft ride on as it travels?",
+      "choices": [
+        "A cushion of air",
+        "A single rail",
+        "Steel caterpillar tracks",
+        "A magnetic field"
+      ],
+      "answer": "A cushion of air",
+      "aliases": [
+        "a cushion of air"
+      ],
+      "explanation": "Fans blow air under the skirt, lifting the craft on a cushion of air."
+    },
+    {
+      "id": "TTRANS-0010",
+      "no": 10,
+      "concept": "transport:octane-rating",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does the octane rating of petrol indicate?",
+      "choices": [
+        "Lead content",
+        "Resistance to knocking",
+        "Fuel colour",
+        "Maximum burning speed"
+      ],
+      "answer": "Resistance to knocking",
+      "aliases": [
+        "resistance to knocking"
+      ],
+      "explanation": "A higher octane rating means more resistance to knocking."
+    },
+    {
+      "id": "TTRANS-0011",
+      "no": 11,
+      "concept": "transport:odometer",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which instrument shows the total distance a vehicle has travelled?",
+      "choices": [
+        "Tachometer",
+        "Thermometer",
+        "Odometer",
+        "Speedometer"
+      ],
+      "answer": "Odometer",
+      "aliases": [
+        "odometer"
+      ],
+      "explanation": "The odometer records cumulative distance travelled."
+    },
+    {
+      "id": "TTRANS-0012",
+      "no": 12,
+      "concept": "transport:tachometer",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a car's tachometer measure?",
+      "choices": [
+        "Coolant temperature",
+        "Vehicle speed",
+        "Tyre pressure",
+        "Engine revolutions per minute"
+      ],
+      "answer": "Engine revolutions per minute",
+      "aliases": [
+        "engine revolutions per minute"
+      ],
+      "explanation": "A tachometer shows engine RPM."
+    },
+    {
+      "id": "TTRANS-0013",
+      "no": 13,
+      "concept": "transport:cruise-control",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which feature keeps a car's speed constant without pressing the accelerator?",
+      "choices": [
+        "Cruise control",
+        "Power steering",
+        "Traction control",
+        "Hill start assist"
+      ],
+      "answer": "Cruise control",
+      "aliases": [
+        "cruise control"
+      ],
+      "explanation": "Cruise control maintains a set speed."
+    },
+    {
+      "id": "TTRANS-0014",
+      "no": 14,
+      "concept": "transport:clutch-function",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "In a manual car, what does the clutch do?",
+      "choices": [
+        "Cools the engine",
+        "Disconnects and reconnects engine power to the transmission",
+        "Charges the battery",
+        "Changes wheel direction"
+      ],
+      "answer": "Disconnects and reconnects engine power to the transmission",
+      "aliases": [
+        "disconnects and reconnects engine power to the transmission"
+      ],
+      "explanation": "The clutch interrupts power flow while changing gears."
+    },
+    {
+      "id": "TTRANS-0015",
+      "no": 15,
+      "concept": "transport:regenerative-braking",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does regenerative braking in an electric vehicle do?",
+      "choices": [
+        "Refills the fuel",
+        "Dumps heat into the air",
+        "Converts motion energy into electricity for the battery",
+        "Locks the rear wheels"
+      ],
+      "answer": "Converts motion energy into electricity for the battery",
+      "aliases": [
+        "converts motion energy into electricity for the battery"
+      ],
+      "explanation": "The motor acts as a generator during regenerative braking."
+    },
+    {
+      "id": "TTRANS-0016",
+      "no": 16,
+      "concept": "transport:turbocharger",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What drives a turbocharger?",
+      "choices": [
+        "The 12-volt battery",
+        "The rear wheels",
+        "The water pump",
+        "Engine exhaust gas"
+      ],
+      "answer": "Engine exhaust gas",
+      "aliases": [
+        "engine exhaust gas"
+      ],
+      "explanation": "Exhaust gas spins the turbocharger turbine."
+    },
+    {
+      "id": "TTRANS-0017",
+      "no": 17,
+      "concept": "transport:catalytic-converter",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a catalytic converter in the exhaust do?",
+      "choices": [
+        "Reduces harmful exhaust gases",
+        "Filters incoming air",
+        "Cools the oil",
+        "Makes the exhaust louder"
+      ],
+      "answer": "Reduces harmful exhaust gases",
+      "aliases": [
+        "reduces harmful exhaust gases"
+      ],
+      "explanation": "A catalytic converter converts harmful gases into less harmful ones."
+    },
+    {
+      "id": "TTRANS-0018",
+      "no": 18,
+      "concept": "transport:four-stroke-order",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the order of strokes in a four-stroke engine?",
+      "choices": [
+        "Intake, power, compression, exhaust",
+        "Intake, compression, power, exhaust",
+        "Compression, intake, exhaust, power",
+        "Power, intake, compression, exhaust"
+      ],
+      "answer": "Intake, compression, power, exhaust",
+      "aliases": [
+        "intake, compression, power, exhaust"
+      ],
+      "explanation": "The four-stroke cycle is intake, compression, power, exhaust."
+    },
+    {
+      "id": "TTRANS-0019",
+      "no": 19,
+      "concept": "transport:spark-plug",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which component sparks to ignite the fuel mixture in a petrol engine?",
+      "choices": [
+        "Battery",
+        "Alternator",
+        "Spark plug",
+        "Radiator"
+      ],
+      "answer": "Spark plug",
+      "aliases": [
+        "spark plug"
+      ],
+      "explanation": "The spark plug produces the ignition spark."
+    },
+    {
+      "id": "TTRANS-0020",
+      "no": 20,
+      "concept": "transport:suv-meaning",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does the abbreviation SUV stand for?",
+      "choices": [
+        "Small Utility Van",
+        "Sport Urban Van",
+        "Super Urban Vehicle",
+        "Sport Utility Vehicle"
+      ],
+      "answer": "Sport Utility Vehicle",
+      "aliases": [
+        "sport utility vehicle"
+      ],
+      "explanation": "SUV stands for Sport Utility Vehicle."
+    },
+    {
+      "id": "TTRANS-0021",
+      "no": 21,
+      "concept": "transport:hatchback",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What defines a hatchback car?",
+      "choices": [
+        "A large rear door hinged at the top including the rear window",
+        "Only two doors",
+        "A folding roof",
+        "An open cargo bed at the back"
+      ],
+      "answer": "A large rear door hinged at the top including the rear window",
+      "aliases": [
+        "a large rear door hinged at the top including the rear window"
+      ],
+      "explanation": "A hatchback has a top-hinged rear door."
+    },
+    {
+      "id": "TTRANS-0022",
+      "no": 22,
+      "concept": "transport:convertible",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "A convertible car is one that?",
+      "choices": [
+        "Has no doors",
+        "Has a roof that can be opened or folded down",
+        "Has three wheels",
+        "Is only for racing"
+      ],
+      "answer": "Has a roof that can be opened or folded down",
+      "aliases": [
+        "has a roof that can be opened or folded down"
+      ],
+      "explanation": "A convertible has an openable roof."
+    },
+    {
+      "id": "TTRANS-0023",
+      "no": 23,
+      "concept": "transport:articulated-bus",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What defines an articulated bus?",
+      "choices": [
+        "Rails underneath it",
+        "Electric wires above it",
+        "A flexible joint in the middle of the body",
+        "Two passenger decks"
+      ],
+      "answer": "A flexible joint in the middle of the body",
+      "aliases": [
+        "a flexible joint in the middle of the body"
+      ],
+      "explanation": "An articulated bus has a flexible joint so it can turn."
+    },
+    {
+      "id": "TTRANS-0024",
+      "no": 24,
+      "concept": "transport:trolleybus",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Where does a trolleybus get its electric power?",
+      "choices": [
+        "Disposable batteries",
+        "Rails in the street",
+        "Solar panels on the roof",
+        "Overhead wires above the street"
+      ],
+      "answer": "Overhead wires above the street",
+      "aliases": [
+        "overhead wires above the street"
+      ],
+      "explanation": "A trolleybus uses poles to draw power from overhead wires."
+    },
+    {
+      "id": "TTRANS-0025",
+      "no": 25,
+      "concept": "transport:monorail",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a monorail run on?",
+      "choices": [
+        "A single rail or beam",
+        "Two steel rails",
+        "Special asphalt",
+        "Hanging cables"
+      ],
+      "answer": "A single rail or beam",
+      "aliases": [
+        "a single rail or beam"
+      ],
+      "explanation": "A monorail uses a single guide rail or beam."
+    },
+    {
+      "id": "TTRANS-0026",
+      "no": 26,
+      "concept": "transport:maglev",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What makes a maglev train float above its track?",
+      "choices": [
+        "Large rubber wheels",
+        "Magnetic forces",
+        "Towing cables",
+        "Air cushions"
+      ],
+      "answer": "Magnetic forces",
+      "aliases": [
+        "magnetic forces"
+      ],
+      "explanation": "Maglev is short for magnetic levitation."
+    },
+    {
+      "id": "TTRANS-0027",
+      "no": 27,
+      "concept": "transport:cable-car",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What moves a cable car gondola?",
+      "choices": [
+        "Wind sails",
+        "A diesel engine in the cabin",
+        "A steel cable pulled by a motor at the station",
+        "Toothed wheels"
+      ],
+      "answer": "A steel cable pulled by a motor at the station",
+      "aliases": [
+        "a steel cable pulled by a motor at the station"
+      ],
+      "explanation": "A moving cable pulls the gondola cabins."
+    },
+    {
+      "id": "TTRANS-0028",
+      "no": 28,
+      "concept": "transport:route-66",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Historic Route 66 in the United States connects which cities?",
+      "choices": [
+        "New York and Miami",
+        "Seattle and San Diego",
+        "Denver and Dallas",
+        "Chicago and Santa Monica"
+      ],
+      "answer": "Chicago and Santa Monica",
+      "aliases": [
+        "chicago and santa monica"
+      ],
+      "explanation": "Route 66 runs from Chicago to Santa Monica."
+    },
+    {
+      "id": "TTRANS-0029",
+      "no": 29,
+      "concept": "transport:pan-american-highway",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The Pan-American Highway runs roughly from where to where?",
+      "choices": [
+        "Alaska to Argentina",
+        "Texas to Brazil",
+        "California to Chile only",
+        "Canada to Mexico only"
+      ],
+      "answer": "Alaska to Argentina",
+      "aliases": [
+        "alaska to argentina"
+      ],
+      "explanation": "The Pan-American network links Alaska to Argentina, broken at the Darién Gap."
+    },
+    {
+      "id": "TTRANS-0030",
+      "no": 30,
+      "concept": "transport:autobahn",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The Autobahn is the famous motorway network of which country?",
+      "choices": [
+        "Netherlands",
+        "Germany",
+        "Italy",
+        "Spain"
+      ],
+      "answer": "Germany",
+      "aliases": [
+        "germany"
+      ],
+      "explanation": "The Autobahn is Germany's federal motorway network."
+    },
+    {
+      "id": "TTRANS-0031",
+      "no": 31,
+      "concept": "transport:stockton-darlington-1825",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The first public railway to use steam locomotives opened in 1825 between which towns?",
+      "choices": [
+        "London and Birmingham",
+        "Liverpool and Manchester",
+        "Stockton and Darlington",
+        "New York and Albany"
+      ],
+      "answer": "Stockton and Darlington",
+      "aliases": [
+        "stockton and darlington"
+      ],
+      "explanation": "The Stockton and Darlington line in England opened in 1825."
+    },
+    {
+      "id": "TTRANS-0032",
+      "no": 32,
+      "concept": "transport:london-underground-1863",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which city opened the world's first underground railway in 1863?",
+      "choices": [
+        "New York",
+        "Berlin",
+        "Paris",
+        "London"
+      ],
+      "answer": "London",
+      "aliases": [
+        "london"
+      ],
+      "explanation": "London's Metropolitan Railway opened in 1863."
+    },
+    {
+      "id": "TTRANS-0033",
+      "no": 33,
+      "concept": "transport:shinkansen-country",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The Shinkansen high-speed train comes from which country?",
+      "choices": [
+        "Japan",
+        "France",
+        "South Korea",
+        "China"
+      ],
+      "answer": "Japan",
+      "aliases": [
+        "japan"
+      ],
+      "explanation": "The Shinkansen is Japan's high-speed train since 1964."
+    },
+    {
+      "id": "TTRANS-0034",
+      "no": 34,
+      "concept": "transport:tgv-country",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The TGV high-speed train belongs to which country?",
+      "choices": [
+        "Germany",
+        "France",
+        "Italy",
+        "Spain"
+      ],
+      "answer": "France",
+      "aliases": [
+        "france"
+      ],
+      "explanation": "The TGV is France's high-speed train."
+    },
+    {
+      "id": "TTRANS-0035",
+      "no": 35,
+      "concept": "transport:eurostar-channel-tunnel",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which tunnel does the Eurostar train use to cross between Britain and France?",
+      "choices": [
+        "The Seikan Tunnel",
+        "The Simplon Tunnel",
+        "The Channel Tunnel",
+        "The Gotthard Tunnel"
+      ],
+      "answer": "The Channel Tunnel",
+      "aliases": [
+        "the channel tunnel"
+      ],
+      "explanation": "Eurostar uses the Channel Tunnel under the English Channel."
+    },
+    {
+      "id": "TTRANS-0036",
+      "no": 36,
+      "concept": "transport:trans-siberian",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The Trans-Siberian railway connects Moscow with which city at its eastern end?",
+      "choices": [
+        "Khabarovsk",
+        "Novosibirsk",
+        "Irkutsk",
+        "Vladivostok"
+      ],
+      "answer": "Vladivostok",
+      "aliases": [
+        "vladivostok"
+      ],
+      "explanation": "The Trans-Siberian line ends at Vladivostok on the Pacific."
+    },
+    {
+      "id": "TTRANS-0037",
+      "no": 37,
+      "concept": "transport:orient-express",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The classic route of the luxury Orient Express connected Paris with which city?",
+      "choices": [
+        "Istanbul",
+        "Vienna",
+        "Budapest",
+        "Athens"
+      ],
+      "answer": "Istanbul",
+      "aliases": [
+        "istanbul"
+      ],
+      "explanation": "The classic Orient Express route ended in Istanbul, with direct all-rail service from Paris from 1889."
+    },
+    {
+      "id": "TTRANS-0038",
+      "no": 38,
+      "concept": "transport:standard-gauge",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the standard railway gauge most common worldwide?",
+      "choices": [
+        "1,524 mm",
+        "1,435 mm",
+        "1,000 mm",
+        "1,067 mm"
+      ],
+      "answer": "1,435 mm",
+      "aliases": [
+        "1,435 mm"
+      ],
+      "explanation": "Standard gauge is 1,435 millimetres."
+    },
+    {
+      "id": "TTRANS-0039",
+      "no": 39,
+      "concept": "transport:pantograph",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does the pantograph on an electric train do?",
+      "choices": [
+        "Cools the motors",
+        "Pulls the rear carriages",
+        "Collects electricity from the overhead wire",
+        "Controls the air brakes"
+      ],
+      "answer": "Collects electricity from the overhead wire",
+      "aliases": [
+        "collects electricity from the overhead wire"
+      ],
+      "explanation": "The pantograph presses against the overhead wire to collect current."
+    },
+    {
+      "id": "TTRANS-0040",
+      "no": 40,
+      "concept": "transport:third-rail",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Besides overhead wires, an electric train can draw power from what?",
+      "choices": [
+        "Wooden sleepers",
+        "Trackside signals",
+        "The station platform",
+        "An electrified third rail"
+      ],
+      "answer": "An electrified third rail",
+      "aliases": [
+        "an electrified third rail"
+      ],
+      "explanation": "A third rail supplies electricity beside the running rails."
+    },
+    {
+      "id": "TTRANS-0041",
+      "no": 41,
+      "concept": "transport:ballast",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the crushed stone under railway tracks called and what does it do?",
+      "choices": [
+        "Ballast, it supports the track and drains water",
+        "Weight stones for the locomotive",
+        "Sand to stop landslides",
+        "Decorative gravel for platforms"
+      ],
+      "answer": "Ballast, it supports the track and drains water",
+      "aliases": [
+        "ballast, it supports the track and drains water"
+      ],
+      "explanation": "Ballast supports the sleepers and helps drainage."
+    },
+    {
+      "id": "TTRANS-0042",
+      "no": 42,
+      "concept": "transport:sleepers-ties",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What are the cross beams supporting the two rails called?",
+      "choices": [
+        "Bogies",
+        "Sleepers (ties)",
+        "Ballast",
+        "Points"
+      ],
+      "answer": "Sleepers (ties)",
+      "aliases": [
+        "sleepers (ties)"
+      ],
+      "explanation": "Sleepers keep the rails at a fixed distance apart."
+    },
+    {
+      "id": "TTRANS-0043",
+      "no": 43,
+      "concept": "transport:bogie",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the wheeled frame under a rail carriage that pivots on curves called?",
+      "choices": [
+        "Coupling",
+        "Pantograph",
+        "Bogie",
+        "Driver's cab"
+      ],
+      "answer": "Bogie",
+      "aliases": [
+        "bogie"
+      ],
+      "explanation": "A bogie is the wheeled frame under a carriage."
+    },
+    {
+      "id": "TTRANS-0044",
+      "no": 44,
+      "concept": "transport:points-switch",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What track device moves a train from one line to another?",
+      "choices": [
+        "Ballast",
+        "A level crossing",
+        "A signal",
+        "Points (a switch)"
+      ],
+      "answer": "Points (a switch)",
+      "aliases": [
+        "points (a switch)"
+      ],
+      "explanation": "Points guide the wheels onto the chosen line."
+    },
+    {
+      "id": "TTRANS-0045",
+      "no": 45,
+      "concept": "transport:level-crossing",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Where a road crosses a railway at the same level is called what?",
+      "choices": [
+        "A level crossing",
+        "A small station",
+        "A rail tunnel",
+        "A flyover"
+      ],
+      "answer": "A level crossing",
+      "aliases": [
+        "a level crossing"
+      ],
+      "explanation": "A level crossing meets road and rail at the same height."
+    },
+    {
+      "id": "TTRANS-0046",
+      "no": 46,
+      "concept": "transport:funicular",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How does a funicular usually climb a steep slope?",
+      "choices": [
+        "A toothed wheel on a centre rail",
+        "Two cable-linked cars counterbalance each other",
+        "Magnets under the cabin",
+        "A small jet engine"
+      ],
+      "answer": "Two cable-linked cars counterbalance each other",
+      "aliases": [
+        "two cable-linked cars counterbalance each other"
+      ],
+      "explanation": "Usually the two funicular cars counterbalance each other by cable."
+    },
+    {
+      "id": "TTRANS-0047",
+      "no": 47,
+      "concept": "transport:rack-railway",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a rack railway use for very steep climbs?",
+      "choices": [
+        "A towing cable from above",
+        "Magnetic wheels",
+        "A cogwheel gripping a toothed rack rail",
+        "Large rubber tyres"
+      ],
+      "answer": "A cogwheel gripping a toothed rack rail",
+      "aliases": [
+        "a cogwheel gripping a toothed rack rail"
+      ],
+      "explanation": "A cogwheel grips the toothed rack in the centre of the track."
+    },
+    {
+      "id": "TTRANS-0048",
+      "no": 48,
+      "concept": "transport:sleeper-train",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a sleeper train provide for passengers?",
+      "choices": [
+        "Massage chairs",
+        "Only a luxury restaurant",
+        "A children's playroom",
+        "Beds for overnight travel"
+      ],
+      "answer": "Beds for overnight travel",
+      "aliases": [
+        "beds for overnight travel"
+      ],
+      "explanation": "A sleeper train has cabins or berths for the night."
+    },
+    {
+      "id": "TTRANS-0049",
+      "no": 49,
+      "concept": "transport:caboose",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What was the car at the rear of old North American freight trains called?",
+      "choices": [
+        "Caboose",
+        "Boxcar",
+        "Gondola",
+        "Tank car"
+      ],
+      "answer": "Caboose",
+      "aliases": [
+        "caboose"
+      ],
+      "explanation": "The caboose housed the train crew at the rear."
+    },
+    {
+      "id": "TTRANS-0050",
+      "no": 50,
+      "concept": "transport:gotthard-base-tunnel",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The world's longest rail tunnel when it opened in 2016 was?",
+      "choices": [
+        "The Seikan Tunnel",
+        "The Gotthard Base Tunnel in Switzerland",
+        "The Lötschberg Tunnel",
+        "The Channel Tunnel"
+      ],
+      "answer": "The Gotthard Base Tunnel in Switzerland",
+      "aliases": [
+        "the gotthard base tunnel in switzerland"
+      ],
+      "explanation": "The Gotthard Base Tunnel is about 57 km long."
+    },
+    {
+      "id": "TTRANS-0051",
+      "no": 51,
+      "concept": "transport:seikan-tunnel",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Japan's Seikan Tunnel connects which islands?",
+      "choices": [
+        "Kyushu and Shikoku",
+        "Honshu and Kyushu",
+        "Honshu and Hokkaido",
+        "Hokkaido and Sakhalin"
+      ],
+      "answer": "Honshu and Hokkaido",
+      "aliases": [
+        "honshu and hokkaido"
+      ],
+      "explanation": "The Seikan connects Honshu with Hokkaido."
+    },
+    {
+      "id": "TTRANS-0052",
+      "no": 52,
+      "concept": "transport:tgv-speed-record-2007",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "In 2007, a French TGV set a wheeled rail speed record of what?",
+      "choices": [
+        "431 km/h",
+        "350 km/h",
+        "603 km/h",
+        "574.8 km/h"
+      ],
+      "answer": "574.8 km/h",
+      "aliases": [
+        "574.8 km/h"
+      ],
+      "explanation": "The TGV reached 574.8 km/h in a 2007 test run."
+    },
+    {
+      "id": "TTRANS-0053",
+      "no": 53,
+      "concept": "transport:indian-pacific-train",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Australia's Indian Pacific train runs between which cities?",
+      "choices": [
+        "Sydney and Perth",
+        "Adelaide and Darwin",
+        "Brisbane and Cairns",
+        "Sydney and Melbourne"
+      ],
+      "answer": "Sydney and Perth",
+      "aliases": [
+        "sydney and perth"
+      ],
+      "explanation": "The Indian Pacific crosses Australia from Sydney to Perth."
+    },
+    {
+      "id": "TTRANS-0054",
+      "no": 54,
+      "concept": "transport:the-ghan",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Australia's The Ghan train connects Adelaide with which city?",
+      "choices": [
+        "Hobart",
+        "Darwin",
+        "Perth",
+        "Alice Springs only"
+      ],
+      "answer": "Darwin",
+      "aliases": [
+        "darwin"
+      ],
+      "explanation": "The Ghan runs from Adelaide to Darwin via Alice Springs."
+    },
+    {
+      "id": "TTRANS-0055",
+      "no": 55,
+      "concept": "transport:glacier-express",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The famous Glacier Express crosses the mountains of which country?",
+      "choices": [
+        "Austria",
+        "Norway",
+        "Switzerland",
+        "Canada"
+      ],
+      "answer": "Switzerland",
+      "aliases": [
+        "switzerland"
+      ],
+      "explanation": "The Glacier Express crosses the Swiss Alps."
+    },
+    {
+      "id": "TTRANS-0056",
+      "no": 56,
+      "concept": "transport:darjeeling-toy-train",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The narrow Darjeeling Himalayan toy train is in which country?",
+      "choices": [
+        "Bhutan",
+        "Sri Lanka",
+        "Nepal",
+        "India"
+      ],
+      "answer": "India",
+      "aliases": [
+        "india"
+      ],
+      "explanation": "The Darjeeling Himalayan line is in India and is a UNESCO World Heritage site."
+    },
+    {
+      "id": "TTRANS-0057",
+      "no": 57,
+      "concept": "transport:multiple-unit",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "An electric commuter train whose traction motors are spread through the train, rather than in a separate locomotive, is what type?",
+      "choices": [
+        "A multiple unit",
+        "A horse tram",
+        "A steam locomotive",
+        "A cable car"
+      ],
+      "answer": "A multiple unit",
+      "aliases": [
+        "a multiple unit"
+      ],
+      "explanation": "A multiple unit needs no separate locomotive; some of its carriages are powered and others may be unpowered trailers."
+    },
+    {
+      "id": "TTRANS-0058",
+      "no": 58,
+      "concept": "transport:diesel-electric-locomotive",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What drives the wheels of a diesel-electric locomotive?",
+      "choices": [
+        "The diesel crankshaft directly",
+        "Electric motors powered by a diesel generator",
+        "Steam from a boiler",
+        "Batteries only"
+      ],
+      "answer": "Electric motors powered by a diesel generator",
+      "aliases": [
+        "electric motors powered by a diesel generator"
+      ],
+      "explanation": "The diesel engine turns a generator for electric traction motors."
+    },
+    {
+      "id": "TTRANS-0059",
+      "no": 59,
+      "concept": "transport:tram-vs-metro",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "A tram differs from a metro because a tram usually runs where?",
+      "choices": [
+        "Over the sea",
+        "On dedicated intercity rails",
+        "On city streets alongside traffic",
+        "Always underground"
+      ],
+      "answer": "On city streets alongside traffic",
+      "aliases": [
+        "on city streets alongside traffic"
+      ],
+      "explanation": "Trams generally run on city street surfaces."
+    },
+    {
+      "id": "TTRANS-0060",
+      "no": 60,
+      "concept": "transport:terminus",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is a station at the very end of a railway line called?",
+      "choices": [
+        "A crossing",
+        "A transit station",
+        "A depot",
+        "A terminus"
+      ],
+      "answer": "A terminus",
+      "aliases": [
+        "a terminus"
+      ],
+      "explanation": "A terminus is the end of a line."
+    },
+    {
+      "id": "TTRANS-0061",
+      "no": 61,
+      "concept": "transport:dead-mans-switch",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What safety device stops a train if the driver becomes unresponsive?",
+      "choices": [
+        "Dead man's switch",
+        "Pantograph",
+        "Automatic points",
+        "Parking brake"
+      ],
+      "answer": "Dead man's switch",
+      "aliases": [
+        "dead man's switch"
+      ],
+      "explanation": "A dead man's switch must be held or pressed by the driver."
+    },
+    {
+      "id": "TTRANS-0062",
+      "no": 62,
+      "concept": "transport:semaphore-signal",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Old railway signals with a moving arm are called what?",
+      "choices": [
+        "Radio signals",
+        "Semaphore signals",
+        "Hand flag signals",
+        "Colour-light signals"
+      ],
+      "answer": "Semaphore signals",
+      "aliases": [
+        "semaphore signals"
+      ],
+      "explanation": "Semaphore signals use a mechanical arm."
+    },
+    {
+      "id": "TTRANS-0063",
+      "no": 63,
+      "concept": "transport:coupling",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What connects rail carriages to each other?",
+      "choices": [
+        "A sleeper",
+        "A bogie",
+        "A coupling",
+        "A pantograph"
+      ],
+      "answer": "A coupling",
+      "aliases": [
+        "a coupling"
+      ],
+      "explanation": "A coupling mechanically links carriages."
+    },
+    {
+      "id": "TTRANS-0064",
+      "no": 64,
+      "concept": "transport:steam-locomotive-fuel",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What powers a steam locomotive?",
+      "choices": [
+        "Petrol in a tank",
+        "Overhead wire electricity",
+        "Wind power",
+        "Pressurised steam from a heated boiler"
+      ],
+      "answer": "Pressurised steam from a heated boiler",
+      "aliases": [
+        "pressurised steam from a heated boiler"
+      ],
+      "explanation": "Water is heated into steam to drive the pistons."
+    },
+    {
+      "id": "TTRANS-0065",
+      "no": 65,
+      "concept": "transport:high-speed-rail-definition",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Under the common UIC definition, new high-speed lines are usually designed for at least what speed?",
+      "choices": [
+        "250 km/h",
+        "200 km/h",
+        "300 km/h",
+        "160 km/h"
+      ],
+      "answer": "250 km/h",
+      "aliases": [
+        "250 km/h"
+      ],
+      "explanation": "The UIC cites 250 km/h for new high-speed lines."
+    },
+    {
+      "id": "TTRANS-0066",
+      "no": 66,
+      "concept": "transport:wright-brothers-1903",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Who made the first controlled powered flight in 1903?",
+      "choices": [
+        "Glenn Curtiss",
+        "The Wright brothers",
+        "Charles Lindbergh",
+        "Alberto Santos-Dumont"
+      ],
+      "answer": "The Wright brothers",
+      "aliases": [
+        "the wright brothers"
+      ],
+      "explanation": "Orville and Wilbur Wright flew at Kitty Hawk in 1903."
+    },
+    {
+      "id": "TTRANS-0067",
+      "no": 67,
+      "concept": "transport:lindbergh-1927",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Who was the first pilot to fly solo nonstop across the Atlantic in 1927?",
+      "choices": [
+        "Amelia Earhart",
+        "Howard Hughes",
+        "Charles Lindbergh",
+        "Antoine de Saint-Exupéry"
+      ],
+      "answer": "Charles Lindbergh",
+      "aliases": [
+        "charles lindbergh"
+      ],
+      "explanation": "Lindbergh flew from New York to Paris in 1927."
+    },
+    {
+      "id": "TTRANS-0068",
+      "no": 68,
+      "concept": "transport:amelia-earhart-1932",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Who was the first woman to fly solo across the Atlantic in 1932?",
+      "choices": [
+        "Harriet Quimby",
+        "Jacqueline Cochran",
+        "Bessie Coleman",
+        "Amelia Earhart"
+      ],
+      "answer": "Amelia Earhart",
+      "aliases": [
+        "amelia earhart"
+      ],
+      "explanation": "Amelia Earhart crossed the Atlantic solo in 1932."
+    },
+    {
+      "id": "TTRANS-0069",
+      "no": 69,
+      "concept": "transport:concorde-retired-2003",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "In which year was the supersonic Concorde airliner retired?",
+      "choices": [
+        "2003",
+        "1988",
+        "1999",
+        "2010"
+      ],
+      "answer": "2003",
+      "aliases": [
+        "2003"
+      ],
+      "explanation": "Concorde ceased operations in 2003."
+    },
+    {
+      "id": "TTRANS-0070",
+      "no": 70,
+      "concept": "transport:boeing-747-jumbo",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The Boeing 747 is famous by what nickname?",
+      "choices": [
+        "Dreamliner",
+        "Jumbo Jet",
+        "Superjumbo",
+        "Clipper"
+      ],
+      "answer": "Jumbo Jet",
+      "aliases": [
+        "jumbo jet"
+      ],
+      "explanation": "The Boeing 747 is nicknamed the Jumbo Jet."
+    },
+    {
+      "id": "TTRANS-0071",
+      "no": 71,
+      "concept": "transport:airbus-a380-double-deck",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What makes the Airbus A380 special?",
+      "choices": [
+        "It flies without pilots",
+        "Its engines are in the tail",
+        "Two full-length passenger decks",
+        "It has no wings"
+      ],
+      "answer": "Two full-length passenger decks",
+      "aliases": [
+        "two full-length passenger decks"
+      ],
+      "explanation": "The A380 is a full double-deck passenger aircraft."
+    },
+    {
+      "id": "TTRANS-0072",
+      "no": 72,
+      "concept": "transport:antonov-an225",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The heaviest cargo aircraft ever built, destroyed in Ukraine in 2022, was the?",
+      "choices": [
+        "Airbus Beluga",
+        "Boeing 747-8F",
+        "Lockheed C-5 Galaxy",
+        "Antonov An-225 Mriya"
+      ],
+      "answer": "Antonov An-225 Mriya",
+      "aliases": [
+        "antonov an-225 mriya"
+      ],
+      "explanation": "The An-225 Mriya was destroyed early in Russia's 2022 invasion of Ukraine."
+    },
+    {
+      "id": "TTRANS-0073",
+      "no": 73,
+      "concept": "transport:cessna-172-most-produced",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which aircraft is the most produced in history, over 44,000 built by the 2020s?",
+      "choices": [
+        "Cessna 172",
+        "Boeing 737",
+        "Piper Cub",
+        "Douglas DC-3"
+      ],
+      "answer": "Cessna 172",
+      "aliases": [
+        "cessna 172"
+      ],
+      "explanation": "The Cessna 172 has been built since 1956 and passed 44,000 units."
+    },
+    {
+      "id": "TTRANS-0074",
+      "no": 74,
+      "concept": "transport:black-box-orange",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What colour is an aircraft black box really, so it can be found easily?",
+      "choices": [
+        "White",
+        "Bright orange",
+        "Maroon",
+        "Jet black"
+      ],
+      "answer": "Bright orange",
+      "aliases": [
+        "bright orange"
+      ],
+      "explanation": "Flight recorders are painted bright orange."
+    },
+    {
+      "id": "TTRANS-0075",
+      "no": 75,
+      "concept": "transport:fuselage",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the main body of an aircraft holding passengers and cargo called?",
+      "choices": [
+        "The cockpit",
+        "The wing",
+        "The fuselage",
+        "The tail"
+      ],
+      "answer": "The fuselage",
+      "aliases": [
+        "the fuselage"
+      ],
+      "explanation": "The fuselage is the aircraft's main body."
+    },
+    {
+      "id": "TTRANS-0076",
+      "no": 76,
+      "concept": "transport:ailerons-roll",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which wing control surfaces make an aircraft bank left or right (roll)?",
+      "choices": [
+        "Rudder",
+        "Elevator",
+        "Flaps",
+        "Ailerons"
+      ],
+      "answer": "Ailerons",
+      "aliases": [
+        "ailerons"
+      ],
+      "explanation": "Ailerons control the rolling motion."
+    },
+    {
+      "id": "TTRANS-0077",
+      "no": 77,
+      "concept": "transport:elevator-pitch",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which tail control surface moves the aircraft nose up or down (pitch)?",
+      "choices": [
+        "Elevator",
+        "Rudder",
+        "Spoiler",
+        "Aileron"
+      ],
+      "answer": "Elevator",
+      "aliases": [
+        "elevator"
+      ],
+      "explanation": "The elevator controls pitch."
+    },
+    {
+      "id": "TTRANS-0078",
+      "no": 78,
+      "concept": "transport:rudder-yaw",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which control surface swings the aircraft nose left or right (yaw)?",
+      "choices": [
+        "Flaps",
+        "Rudder",
+        "Elevator",
+        "Aileron"
+      ],
+      "answer": "Rudder",
+      "aliases": [
+        "rudder"
+      ],
+      "explanation": "The rudder on the vertical fin controls yaw."
+    },
+    {
+      "id": "TTRANS-0079",
+      "no": 79,
+      "concept": "transport:flaps-lift",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Why are wing flaps lowered for takeoff and landing?",
+      "choices": [
+        "To reduce noise",
+        "To cool the engines",
+        "To increase lift at low speed",
+        "To save fuel at altitude"
+      ],
+      "answer": "To increase lift at low speed",
+      "aliases": [
+        "to increase lift at low speed"
+      ],
+      "explanation": "Flaps increase wing camber, and in some designs wing area too, raising lift at low speed."
+    },
+    {
+      "id": "TTRANS-0080",
+      "no": 80,
+      "concept": "transport:altimeter",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which cockpit instrument shows the aircraft's altitude?",
+      "choices": [
+        "Compass only",
+        "Fuel gauge",
+        "Airspeed indicator",
+        "Altimeter"
+      ],
+      "answer": "Altimeter",
+      "aliases": [
+        "altimeter"
+      ],
+      "explanation": "A barometric altimeter measures altitude from air pressure."
+    },
+    {
+      "id": "TTRANS-0081",
+      "no": 81,
+      "concept": "transport:transponder",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does an aircraft transponder do?",
+      "choices": [
+        "Sends the aircraft identity and data to air traffic radar",
+        "Controls runway lights",
+        "Heats the cabin",
+        "Connects passenger Wi-Fi"
+      ],
+      "answer": "Sends the aircraft identity and data to air traffic radar",
+      "aliases": [
+        "sends the aircraft identity and data to air traffic radar"
+      ],
+      "explanation": "A transponder replies to radar with an identity code."
+    },
+    {
+      "id": "TTRANS-0082",
+      "no": 82,
+      "concept": "transport:ils-landing",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How does the ILS system help pilots land?",
+      "choices": [
+        "It pulls the aircraft with a cable",
+        "It gives radio guidance aligned with the runway and glide slope",
+        "It calculates fuel",
+        "It texts the tower"
+      ],
+      "answer": "It gives radio guidance aligned with the runway and glide slope",
+      "aliases": [
+        "it gives radio guidance aligned with the runway and glide slope"
+      ],
+      "explanation": "ILS provides lateral and vertical guidance."
+    },
+    {
+      "id": "TTRANS-0083",
+      "no": 83,
+      "concept": "transport:runway-threshold",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The start of the runway marked with white stripes for landing is called what?",
+      "choices": [
+        "The apron",
+        "The holding point",
+        "The threshold",
+        "The taxiway"
+      ],
+      "answer": "The threshold",
+      "aliases": [
+        "the threshold"
+      ],
+      "explanation": "The threshold marks the start of the usable landing surface."
+    },
+    {
+      "id": "TTRANS-0084",
+      "no": 84,
+      "concept": "transport:taxiway",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the airport path where aircraft move on the ground to the runway called?",
+      "choices": [
+        "Jet bridge",
+        "Runway",
+        "Apron",
+        "Taxiway"
+      ],
+      "answer": "Taxiway",
+      "aliases": [
+        "taxiway"
+      ],
+      "explanation": "Taxiways connect the apron to the runway."
+    },
+    {
+      "id": "TTRANS-0085",
+      "no": 85,
+      "concept": "transport:apron",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The airport area where aircraft park, board passengers, and refuel is called what?",
+      "choices": [
+        "The apron",
+        "The taxiway",
+        "The threshold",
+        "The hangar"
+      ],
+      "answer": "The apron",
+      "aliases": [
+        "the apron"
+      ],
+      "explanation": "The apron is the aircraft parking and servicing area."
+    },
+    {
+      "id": "TTRANS-0086",
+      "no": 86,
+      "concept": "transport:jet-bridge",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The enclosed bridge connecting the terminal to the aircraft door is called what?",
+      "choices": [
+        "A conveyor belt",
+        "A jet bridge",
+        "A city skybridge",
+        "A taxiway"
+      ],
+      "answer": "A jet bridge",
+      "aliases": [
+        "a jet bridge"
+      ],
+      "explanation": "A jet bridge links the terminal directly to the aircraft."
+    },
+    {
+      "id": "TTRANS-0087",
+      "no": 87,
+      "concept": "transport:iata-code",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How many letters are in the IATA airport code printed on tickets?",
+      "choices": [
+        "Five letters",
+        "Two letters",
+        "Three letters",
+        "Four letters"
+      ],
+      "answer": "Three letters",
+      "aliases": [
+        "three letters"
+      ],
+      "explanation": "IATA codes such as CGK have three letters."
+    },
+    {
+      "id": "TTRANS-0088",
+      "no": 88,
+      "concept": "transport:mach-1",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is Mach 1 equal to?",
+      "choices": [
+        "The speed of light",
+        "Exactly 1,000 km/h",
+        "Takeoff speed",
+        "The speed of sound"
+      ],
+      "answer": "The speed of sound",
+      "aliases": [
+        "the speed of sound"
+      ],
+      "explanation": "Mach is a ratio to the local speed of sound."
+    },
+    {
+      "id": "TTRANS-0089",
+      "no": 89,
+      "concept": "transport:sonic-boom",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "A sonic boom happens when an aircraft does what?",
+      "choices": [
+        "Flies faster than the speed of sound",
+        "Starts its engines",
+        "Flies over the sea",
+        "Lands hard"
+      ],
+      "answer": "Flies faster than the speed of sound",
+      "aliases": [
+        "flies faster than the speed of sound"
+      ],
+      "explanation": "Shock waves generated continuously while an aircraft flies supersonically cause the boom on the ground."
+    },
+    {
+      "id": "TTRANS-0090",
+      "no": 90,
+      "concept": "transport:contrail",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The long white trail behind a jet aircraft in the sky is called what?",
+      "choices": [
+        "A leaking fuel trail",
+        "A contrail (condensation trail)",
+        "Exhaust smoke",
+        "A storm cloud"
+      ],
+      "answer": "A contrail (condensation trail)",
+      "aliases": [
+        "a contrail (condensation trail)"
+      ],
+      "explanation": "Contrails form from freezing water vapour."
+    },
+    {
+      "id": "TTRANS-0091",
+      "no": 91,
+      "concept": "transport:cabin-pressurization",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Why is a jet airliner cabin pressurised?",
+      "choices": [
+        "To make the aircraft lighter",
+        "To save engine fuel",
+        "So passengers can breathe comfortably at altitude",
+        "Only to stop windows fogging"
+      ],
+      "answer": "So passengers can breathe comfortably at altitude",
+      "aliases": [
+        "so passengers can breathe comfortably at altitude"
+      ],
+      "explanation": "Cabin pressure mimics a much lower altitude."
+    },
+    {
+      "id": "TTRANS-0092",
+      "no": 92,
+      "concept": "transport:oxygen-masks",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Cabin oxygen masks drop automatically when what happens?",
+      "choices": [
+        "Cabin lights are switched off",
+        "The aircraft passes through cloud",
+        "The aircraft begins a normal descent",
+        "Cabin pressure suddenly falls"
+      ],
+      "answer": "Cabin pressure suddenly falls",
+      "aliases": [
+        "cabin pressure suddenly falls"
+      ],
+      "explanation": "A pressure drop triggers the oxygen masks."
+    },
+    {
+      "id": "TTRANS-0093",
+      "no": 93,
+      "concept": "transport:fly-by-wire",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How does a fly-by-wire system control an aircraft?",
+      "choices": [
+        "Electronic signals from computers to actuators",
+        "Seawater pressure",
+        "Direct steel cables from stick to wing",
+        "Ropes and pulleys"
+      ],
+      "answer": "Electronic signals from computers to actuators",
+      "aliases": [
+        "electronic signals from computers to actuators"
+      ],
+      "explanation": "Fly-by-wire sends commands electronically, rather than through a direct mechanical link."
+    },
+    {
+      "id": "TTRANS-0094",
+      "no": 94,
+      "concept": "transport:winglets",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What are the small upright fins at wingtips (winglets) for?",
+      "choices": [
+        "Adding seats",
+        "Reducing drag from wingtip vortices",
+        "Stabilising while parked",
+        "Holding spare fuel"
+      ],
+      "answer": "Reducing drag from wingtip vortices",
+      "aliases": [
+        "reducing drag from wingtip vortices"
+      ],
+      "explanation": "Winglets reduce wingtip vortex drag."
+    },
+    {
+      "id": "TTRANS-0095",
+      "no": 95,
+      "concept": "transport:helicopter-rotor",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What lets a helicopter hover in place?",
+      "choices": [
+        "A gas balloon above it",
+        "A rocket engine in the tail",
+        "Its spinning main rotor producing lift",
+        "Long fixed wings"
+      ],
+      "answer": "Its spinning main rotor producing lift",
+      "aliases": [
+        "its spinning main rotor producing lift"
+      ],
+      "explanation": "The main rotor produces lift and thrust."
+    },
+    {
+      "id": "TTRANS-0096",
+      "no": 96,
+      "concept": "transport:glider",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "A pure glider flies without what?",
+      "choices": [
+        "Wheels",
+        "Wings",
+        "A pilot",
+        "An engine"
+      ],
+      "answer": "An engine",
+      "aliases": [
+        "an engine"
+      ],
+      "explanation": "A pure glider soars using rising air currents, with no engine."
+    },
+    {
+      "id": "TTRANS-0097",
+      "no": 97,
+      "concept": "transport:hot-air-balloon",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Why does a hot air balloon rise?",
+      "choices": [
+        "The heated air inside is lighter than the outside air",
+        "Helium gas inside it",
+        "A fan under the basket",
+        "Small side wings"
+      ],
+      "answer": "The heated air inside is lighter than the outside air",
+      "aliases": [
+        "the heated air inside is lighter than the outside air"
+      ],
+      "explanation": "Heated air becomes less dense, so the balloon rises."
+    },
+    {
+      "id": "TTRANS-0098",
+      "no": 98,
+      "concept": "transport:seaplane",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "An amphibious aircraft can take off from where?",
+      "choices": [
+        "Snow only",
+        "Water and land",
+        "Building roofs",
+        "Water only"
+      ],
+      "answer": "Water and land",
+      "aliases": [
+        "water and land"
+      ],
+      "explanation": "Amphibious aircraft use a hull or floats for water and wheels for land."
+    },
+    {
+      "id": "TTRANS-0099",
+      "no": 99,
+      "concept": "transport:turboprop",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What propels a turboprop aircraft?",
+      "choices": [
+        "Steam pistons",
+        "Small rockets",
+        "A propeller turned by a gas turbine engine",
+        "Battery electric motors"
+      ],
+      "answer": "A propeller turned by a gas turbine engine",
+      "aliases": [
+        "a propeller turned by a gas turbine engine"
+      ],
+      "explanation": "A turbine engine turns the propeller on a turboprop."
+    },
+    {
+      "id": "TTRANS-0100",
+      "no": 100,
+      "concept": "transport:jet-engine-thrust",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How does a jet engine produce thrust?",
+      "choices": [
+        "By spinning wheels in the air",
+        "Only by pulling air with a propeller",
+        "By burning fuel in the wing",
+        "By expelling air and gas backwards very fast"
+      ],
+      "answer": "By expelling air and gas backwards very fast",
+      "aliases": [
+        "by expelling air and gas backwards very fast"
+      ],
+      "explanation": "Air and exhaust gas accelerated backwards push the aircraft forwards."
+    },
+    {
+      "id": "TTRANS-0101",
+      "no": 101,
+      "concept": "transport:titanic-1912",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The Titanic sank in 1912 after hitting what?",
+      "choices": [
+        "An iceberg",
+        "Another ship",
+        "A sea mine",
+        "A reef"
+      ],
+      "answer": "An iceberg",
+      "aliases": [
+        "an iceberg"
+      ],
+      "explanation": "The Titanic struck an iceberg in the North Atlantic in 1912."
+    },
+    {
+      "id": "TTRANS-0102",
+      "no": 102,
+      "concept": "transport:catamaran-two-hulls",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport",
+        "boats"
+      ],
+      "prompt": "How many hulls does a catamaran have?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": "Two",
+      "aliases": [
+        "two"
+      ],
+      "explanation": "A catamaran has two parallel hulls joined by a deck."
+    },
+    {
+      "id": "TTRANS-0103",
+      "no": 103,
+      "concept": "transport:hydrofoil-underwater-wings",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport",
+        "boats"
+      ],
+      "prompt": "What lifts a hydrofoil boat's hull out of the water at speed?",
+      "choices": [
+        "Underwater wings",
+        "A cushion of air",
+        "A tall sail",
+        "A spinning rotor"
+      ],
+      "answer": "Underwater wings",
+      "aliases": [
+        "underwater wings"
+      ],
+      "explanation": "Foil-shaped wings under the hull generate lift as the boat speeds up."
+    },
+    {
+      "id": "TTRANS-0104",
+      "no": 104,
+      "concept": "transport:ever-given-2021",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which container ship blocked the Suez Canal for six days in 2021?",
+      "choices": [
+        "Queen Mary 2",
+        "Seawise Giant",
+        "Emma Maersk",
+        "Ever Given"
+      ],
+      "answer": "Ever Given",
+      "aliases": [
+        "ever given"
+      ],
+      "explanation": "The Ever Given grounded across the Suez in March 2021."
+    },
+    {
+      "id": "TTRANS-0105",
+      "no": 105,
+      "concept": "transport:bow-stern",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is the front of a ship called?",
+      "choices": [
+        "The bow",
+        "The deck",
+        "The stern",
+        "The keel"
+      ],
+      "answer": "The bow",
+      "aliases": [
+        "the bow"
+      ],
+      "explanation": "The bow is the front of a ship."
+    },
+    {
+      "id": "TTRANS-0106",
+      "no": 106,
+      "concept": "transport:port-starboard",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Facing the bow, the left side of a ship is called what?",
+      "choices": [
+        "Starboard",
+        "Port",
+        "The stern",
+        "The lower hull"
+      ],
+      "answer": "Port",
+      "aliases": [
+        "port"
+      ],
+      "explanation": "The left side facing the bow is port."
+    },
+    {
+      "id": "TTRANS-0107",
+      "no": 107,
+      "concept": "transport:keel",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The main lengthwise beam at the bottom of a ship's hull is called what?",
+      "choices": [
+        "The rudder",
+        "The anchor",
+        "The keel",
+        "The mast"
+      ],
+      "answer": "The keel",
+      "aliases": [
+        "the keel"
+      ],
+      "explanation": "The keel is the backbone of the hull."
+    },
+    {
+      "id": "TTRANS-0108",
+      "no": 108,
+      "concept": "transport:rudder-ship",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which part of a ship steers it in the water?",
+      "choices": [
+        "The sail",
+        "The propeller",
+        "The anchor",
+        "The rudder"
+      ],
+      "answer": "The rudder",
+      "aliases": [
+        "the rudder"
+      ],
+      "explanation": "The rudder deflects water flow to change direction."
+    },
+    {
+      "id": "TTRANS-0109",
+      "no": 109,
+      "concept": "transport:anchor-purpose",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is a ship's anchor for?",
+      "choices": [
+        "Holding the ship in place when stopped",
+        "Moving the ship forwards",
+        "Measuring depth",
+        "Catching fish"
+      ],
+      "answer": "Holding the ship in place when stopped",
+      "aliases": [
+        "holding the ship in place when stopped"
+      ],
+      "explanation": "An anchor grips the seabed."
+    },
+    {
+      "id": "TTRANS-0110",
+      "no": 110,
+      "concept": "transport:knot-speed",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "One knot of ship speed equals what?",
+      "choices": [
+        "One land mile per hour",
+        "One nautical mile per hour",
+        "Ten metres per second",
+        "One kilometre per hour"
+      ],
+      "answer": "One nautical mile per hour",
+      "aliases": [
+        "one nautical mile per hour"
+      ],
+      "explanation": "A knot is one nautical mile per hour."
+    },
+    {
+      "id": "TTRANS-0111",
+      "no": 111,
+      "concept": "transport:nautical-mile",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How long is one nautical mile?",
+      "choices": [
+        "2,000 metres",
+        "1,609 metres",
+        "1,852 metres",
+        "1,000 metres"
+      ],
+      "answer": "1,852 metres",
+      "aliases": [
+        "1,852 metres"
+      ],
+      "explanation": "A nautical mile is defined as exactly 1,852 metres."
+    },
+    {
+      "id": "TTRANS-0112",
+      "no": 112,
+      "concept": "transport:container-teu",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does the unit TEU mean for container ships?",
+      "choices": [
+        "Total Engine Units",
+        "Empty ship tonnage",
+        "Number of crew",
+        "Twenty-foot Equivalent Unit, equal to a 20-foot container"
+      ],
+      "answer": "Twenty-foot Equivalent Unit, equal to a 20-foot container",
+      "aliases": [
+        "twenty-foot equivalent unit, equal to a 20-foot container"
+      ],
+      "explanation": "TEU measures capacity in 20-foot container equivalents."
+    },
+    {
+      "id": "TTRANS-0113",
+      "no": 113,
+      "concept": "transport:bulk-carrier",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What cargo does a bulk carrier carry?",
+      "choices": [
+        "Unpackaged bulk cargo such as coal and grain",
+        "Cars in containers only",
+        "Oil in tanks",
+        "Tourist passengers"
+      ],
+      "answer": "Unpackaged bulk cargo such as coal and grain",
+      "aliases": [
+        "unpackaged bulk cargo such as coal and grain"
+      ],
+      "explanation": "Bulk carriers carry dry bulk cargo."
+    },
+    {
+      "id": "TTRANS-0114",
+      "no": 114,
+      "concept": "transport:tanker-ship",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is a tanker ship specially designed to carry?",
+      "choices": [
+        "Fresh fish",
+        "Large amounts of liquid such as oil",
+        "Stacked containers",
+        "Inter-island passengers"
+      ],
+      "answer": "Large amounts of liquid such as oil",
+      "aliases": [
+        "large amounts of liquid such as oil"
+      ],
+      "explanation": "Tankers carry bulk liquids in their tanks."
+    },
+    {
+      "id": "TTRANS-0115",
+      "no": 115,
+      "concept": "transport:ferry",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a ferry generally do?",
+      "choices": [
+        "Sails around the world",
+        "Catches deep-sea fish",
+        "Carries passengers and vehicles on short crossings",
+        "Carries crude oil"
+      ],
+      "answer": "Carries passengers and vehicles on short crossings",
+      "aliases": [
+        "carries passengers and vehicles on short crossings"
+      ],
+      "explanation": "Ferries generally make regular crossings of straits or rivers."
+    },
+    {
+      "id": "TTRANS-0116",
+      "no": 116,
+      "concept": "transport:submarine-ballast",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How does a submarine dive?",
+      "choices": [
+        "By switching off its engines",
+        "By opening hull windows",
+        "By lowering its sails",
+        "By flooding ballast tanks with seawater"
+      ],
+      "answer": "By flooding ballast tanks with seawater",
+      "aliases": [
+        "by flooding ballast tanks with seawater"
+      ],
+      "explanation": "Water entering ballast tanks makes the submarine sink in a controlled way."
+    },
+    {
+      "id": "TTRANS-0117",
+      "no": 117,
+      "concept": "transport:periscope",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The optical device a submarine uses to see the surface while submerged is called what?",
+      "choices": [
+        "A periscope",
+        "Radar",
+        "A star telescope",
+        "Sonar"
+      ],
+      "answer": "A periscope",
+      "aliases": [
+        "a periscope"
+      ],
+      "explanation": "A periscope rises to the surface from the submarine."
+    },
+    {
+      "id": "TTRANS-0118",
+      "no": 118,
+      "concept": "transport:sonar",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does sonar use to detect objects underwater?",
+      "choices": [
+        "Radio waves",
+        "Sound waves",
+        "Laser light",
+        "Earth's magnetism"
+      ],
+      "answer": "Sound waves",
+      "aliases": [
+        "sound waves"
+      ],
+      "explanation": "Sonar bounces sound waves through water."
+    },
+    {
+      "id": "TTRANS-0119",
+      "no": 119,
+      "concept": "transport:lighthouse",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is a lighthouse for?",
+      "choices": [
+        "Housing passengers",
+        "Only measuring tides",
+        "Guiding and warning ships with its light",
+        "Refuelling ships"
+      ],
+      "answer": "Guiding and warning ships with its light",
+      "aliases": [
+        "guiding and warning ships with its light"
+      ],
+      "explanation": "A lighthouse beam marks hazards and safe routes."
+    },
+    {
+      "id": "TTRANS-0120",
+      "no": 120,
+      "concept": "transport:tugboat",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a tugboat do in a harbour?",
+      "choices": [
+        "Cleans the seabed",
+        "Carries tourist passengers",
+        "Catches fish",
+        "Pulls and pushes large ships when docking"
+      ],
+      "answer": "Pulls and pushes large ships when docking",
+      "aliases": [
+        "pulls and pushes large ships when docking"
+      ],
+      "explanation": "Tugboats help large ships manoeuvre."
+    },
+    {
+      "id": "TTRANS-0121",
+      "no": 121,
+      "concept": "transport:icebreaker",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is an icebreaker ship designed to do?",
+      "choices": [
+        "Open a path through frozen seas",
+        "Carry ice for sale",
+        "Dive under the ice",
+        "Make ice in harbours"
+      ],
+      "answer": "Open a path through frozen seas",
+      "aliases": [
+        "open a path through frozen seas"
+      ],
+      "explanation": "Its strong hull breaks through sea ice."
+    },
+    {
+      "id": "TTRANS-0122",
+      "no": 122,
+      "concept": "transport:dry-dock",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is a dry dock used for?",
+      "choices": [
+        "Parking cruise ships",
+        "Repairing parts of a ship below the waterline",
+        "Filling drinking water",
+        "Storing containers"
+      ],
+      "answer": "Repairing parts of a ship below the waterline",
+      "aliases": [
+        "repairing parts of a ship below the waterline"
+      ],
+      "explanation": "Water is pumped out so the hull sits dry."
+    },
+    {
+      "id": "TTRANS-0123",
+      "no": 123,
+      "concept": "transport:canal-lock",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a canal lock do?",
+      "choices": [
+        "Counts cargo",
+        "Stops foreign ships",
+        "Raises or lowers boats between different water levels",
+        "Filters dirty water"
+      ],
+      "answer": "Raises or lowers boats between different water levels",
+      "aliases": [
+        "raises or lowers boats between different water levels"
+      ],
+      "explanation": "A lock fills or empties to change the boat's level."
+    },
+    {
+      "id": "TTRANS-0124",
+      "no": 124,
+      "concept": "transport:draft-ship",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "A ship's draft is the distance from where to where?",
+      "choices": [
+        "The deck to the top of the mast",
+        "The bow to the stern",
+        "The sea surface to the seabed",
+        "The waterline to the lowest point of the hull"
+      ],
+      "answer": "The waterline to the lowest point of the hull",
+      "aliases": [
+        "the waterline to the lowest point of the hull"
+      ],
+      "explanation": "Draft shows how deep the ship sits in the water."
+    },
+    {
+      "id": "TTRANS-0125",
+      "no": 125,
+      "concept": "transport:hms-beagle",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Which ship carried Charles Darwin on the voyage that inspired the theory of evolution?",
+      "choices": [
+        "HMS Beagle",
+        "Mayflower",
+        "Santa Maria",
+        "HMS Endeavour"
+      ],
+      "answer": "HMS Beagle",
+      "aliases": [
+        "hms beagle"
+      ],
+      "explanation": "Darwin sailed on HMS Beagle in 1831-1836."
+    },
+    {
+      "id": "TTRANS-0126",
+      "no": 126,
+      "concept": "transport:mayflower-1620",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "In which year did the Mayflower carry the Pilgrim settlers to America?",
+      "choices": [
+        "1588",
+        "1620",
+        "1492",
+        "1776"
+      ],
+      "answer": "1620",
+      "aliases": [
+        "1620"
+      ],
+      "explanation": "The Mayflower reached Plymouth in 1620."
+    },
+    {
+      "id": "TTRANS-0127",
+      "no": 127,
+      "concept": "transport:vasa-1628",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The Swedish warship Vasa is famous for what?",
+      "choices": [
+        "Being first to sail around the world",
+        "Being the first steamship",
+        "Sinking on its maiden voyage in 1628",
+        "Being built of concrete"
+      ],
+      "answer": "Sinking on its maiden voyage in 1628",
+      "aliases": [
+        "sinking on its maiden voyage in 1628"
+      ],
+      "explanation": "The Vasa capsized and sank soon after sailing in 1628."
+    },
+    {
+      "id": "TTRANS-0128",
+      "no": 128,
+      "concept": "transport:kon-tiki-1947",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Thor Heyerdahl crossed the Pacific in 1947 on which raft?",
+      "choices": [
+        "Tigris",
+        "Fram",
+        "Ra II",
+        "Kon-Tiki"
+      ],
+      "answer": "Kon-Tiki",
+      "aliases": [
+        "kon-tiki"
+      ],
+      "explanation": "The balsa raft Kon-Tiki sailed from Peru to Polynesia."
+    },
+    {
+      "id": "TTRANS-0129",
+      "no": 129,
+      "concept": "transport:queen-mary-2-liner",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Queen Mary 2 is which now-rare type of ship?",
+      "choices": [
+        "An ocean liner on scheduled Atlantic crossings",
+        "A tourist submarine",
+        "A river cruise ship",
+        "A container ship"
+      ],
+      "answer": "An ocean liner on scheduled Atlantic crossings",
+      "aliases": [
+        "an ocean liner on scheduled atlantic crossings"
+      ],
+      "explanation": "Queen Mary 2 is an ocean liner, not merely a cruise ship."
+    },
+    {
+      "id": "TTRANS-0130",
+      "no": 130,
+      "concept": "transport:sextant",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What did sailors of old use a sextant for?",
+      "choices": [
+        "Measuring sea depth",
+        "Measuring angles of celestial bodies to find position",
+        "Calculating wind speed",
+        "Cutting sail ropes"
+      ],
+      "answer": "Measuring angles of celestial bodies to find position",
+      "aliases": [
+        "measuring angles of celestial bodies to find position"
+      ],
+      "explanation": "A sextant measures the angle of the sun or stars above the horizon."
+    },
+    {
+      "id": "TTRANS-0131",
+      "no": 131,
+      "concept": "transport:penny-farthing",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What defines an old penny-farthing bicycle?",
+      "choices": [
+        "No pedals",
+        "A folding frame",
+        "A very large front wheel and small rear wheel",
+        "Two equal wheels"
+      ],
+      "answer": "A very large front wheel and small rear wheel",
+      "aliases": [
+        "a very large front wheel and small rear wheel"
+      ],
+      "explanation": "The huge front wheel made the penny-farthing hard to ride."
+    },
+    {
+      "id": "TTRANS-0132",
+      "no": 132,
+      "concept": "transport:safety-bicycle",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What did the 1880s safety bicycle change about bicycle design?",
+      "choices": [
+        "Three wheels in a row",
+        "A giant front wheel",
+        "A small steam engine",
+        "Equal wheels and a chain to the rear wheel"
+      ],
+      "answer": "Equal wheels and a chain to the rear wheel",
+      "aliases": [
+        "equal wheels and a chain to the rear wheel"
+      ],
+      "explanation": "The safety bicycle design became the basis of the modern bicycle."
+    },
+    {
+      "id": "TTRANS-0133",
+      "no": 133,
+      "concept": "transport:derailleur",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What does a bicycle derailleur do?",
+      "choices": [
+        "Moves the chain between gears to change speed",
+        "Brakes the rear wheel",
+        "Pumps up the tyres",
+        "Folds the frame"
+      ],
+      "answer": "Moves the chain between gears to change speed",
+      "aliases": [
+        "moves the chain between gears to change speed"
+      ],
+      "explanation": "The derailleur shifts the chain to the chosen gear."
+    },
+    {
+      "id": "TTRANS-0134",
+      "no": 134,
+      "concept": "transport:tandem-bicycle",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "A standard tandem bicycle is designed for how many riders?",
+      "choices": [
+        "Four people",
+        "Two people",
+        "No rider",
+        "One person"
+      ],
+      "answer": "Two people",
+      "aliases": [
+        "two people"
+      ],
+      "explanation": "A tandem has two saddles and two sets of pedals."
+    },
+    {
+      "id": "TTRANS-0135",
+      "no": 135,
+      "concept": "transport:unicycle",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is a one-wheeled cycle called?",
+      "choices": [
+        "A recumbent",
+        "A tricycle",
+        "A unicycle",
+        "A tandem"
+      ],
+      "answer": "A unicycle",
+      "aliases": [
+        "a unicycle"
+      ],
+      "explanation": "A unicycle has only one wheel."
+    },
+    {
+      "id": "TTRANS-0136",
+      "no": 136,
+      "concept": "transport:recumbent-bicycle",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How does a recumbent bicycle rider sit?",
+      "choices": [
+        "Standing on the pedals",
+        "Hunched over drop handlebars",
+        "Sitting sideways",
+        "Leaning back with pedals in front"
+      ],
+      "answer": "Leaning back with pedals in front",
+      "aliases": [
+        "leaning back with pedals in front"
+      ],
+      "explanation": "The recumbent position is like sitting in a recliner."
+    },
+    {
+      "id": "TTRANS-0137",
+      "no": 137,
+      "concept": "transport:fixed-gear",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is special about a fixed-gear bicycle (fixie)?",
+      "choices": [
+        "The pedals always turn with the rear wheel, with no freewheel",
+        "It has an electric motor",
+        "Its handlebars fold",
+        "It has no chain"
+      ],
+      "answer": "The pedals always turn with the rear wheel, with no freewheel",
+      "aliases": [
+        "the pedals always turn with the rear wheel, with no freewheel"
+      ],
+      "explanation": "On a fixie the pedals are directly linked to the rear wheel."
+    },
+    {
+      "id": "TTRANS-0138",
+      "no": 138,
+      "concept": "transport:cargo-bike",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What is a cargo bike mainly designed for?",
+      "choices": [
+        "Descending steep mountains",
+        "Carrying goods or children in a large box or rack",
+        "Racing on a velodrome",
+        "Jumping at a skatepark"
+      ],
+      "answer": "Carrying goods or children in a large box or rack",
+      "aliases": [
+        "carrying goods or children in a large box or rack"
+      ],
+      "explanation": "Cargo bikes have a large load area."
+    },
+    {
+      "id": "TTRANS-0139",
+      "no": 139,
+      "concept": "transport:tour-de-france-yellow",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The overall leader of the Tour de France wears a jersey of what colour?",
+      "choices": [
+        "Pink",
+        "Green",
+        "Yellow",
+        "Plain white"
+      ],
+      "answer": "Yellow",
+      "aliases": [
+        "yellow"
+      ],
+      "explanation": "The yellow jersey marks the Tour de France leader."
+    },
+    {
+      "id": "TTRANS-0140",
+      "no": 140,
+      "concept": "transport:trimaran-three-hulls",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport",
+        "boats"
+      ],
+      "prompt": "How many hulls does a trimaran have?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "answer": "Three",
+      "aliases": [
+        "three"
+      ],
+      "explanation": "A trimaran has a main hull with two smaller outrigger hulls."
+    },
+    {
+      "id": "TTRANS-0141",
+      "no": 141,
+      "concept": "transport:velodrome",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The banked track for bicycle racing is called what?",
+      "choices": [
+        "A velodrome",
+        "An arena",
+        "A circuit",
+        "A stadium"
+      ],
+      "answer": "A velodrome",
+      "aliases": [
+        "a velodrome"
+      ],
+      "explanation": "A velodrome has banked corners."
+    },
+    {
+      "id": "TTRANS-0142",
+      "no": 142,
+      "concept": "transport:blimp-no-rigid-frame",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport",
+        "aircraft"
+      ],
+      "prompt": "How does a blimp differ from a rigid airship such as a zeppelin?",
+      "choices": [
+        "It has no internal rigid frame",
+        "It cannot carry passengers",
+        "It has no engines",
+        "It floats without any gas"
+      ],
+      "answer": "It has no internal rigid frame",
+      "aliases": [
+        "it has no internal rigid frame"
+      ],
+      "explanation": "A blimp keeps its shape from gas pressure alone, unlike a rigid airship with an internal frame."
+    },
+    {
+      "id": "TTRANS-0143",
+      "no": 143,
+      "concept": "transport:bicycle-chain",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "On a standard bicycle, the chain transfers pedal power to which wheel?",
+      "choices": [
+        "Both wheels",
+        "Neither wheel",
+        "The rear wheel",
+        "The front wheel"
+      ],
+      "answer": "The rear wheel",
+      "aliases": [
+        "the rear wheel"
+      ],
+      "explanation": "The chain drives the rear wheel sprocket."
+    },
+    {
+      "id": "TTRANS-0144",
+      "no": 144,
+      "concept": "transport:e-bike-assist",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "How does a pedal-assist electric bicycle (pedelec) help the rider?",
+      "choices": [
+        "Automatic steering",
+        "A small petrol engine",
+        "A wind sail",
+        "An electric motor assists the pedalling"
+      ],
+      "answer": "An electric motor assists the pedalling",
+      "aliases": [
+        "an electric motor assists the pedalling"
+      ],
+      "explanation": "A pedelec motor assists while the rider pedals."
+    },
+    {
+      "id": "TTRANS-0145",
+      "no": 145,
+      "concept": "transport:otis-elevator-brake",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Elisha Otis is famous in vertical transport history for what?",
+      "choices": [
+        "A lift safety brake preventing falls if the cable breaks",
+        "Inventing the first escalator",
+        "Building the first cable car",
+        "Inventing the airport travelator"
+      ],
+      "answer": "A lift safety brake preventing falls if the cable breaks",
+      "aliases": [
+        "a lift safety brake preventing falls if the cable breaks"
+      ],
+      "explanation": "Otis demonstrated his lift safety brake in 1854."
+    },
+    {
+      "id": "TTRANS-0146",
+      "no": 146,
+      "concept": "transport:chairlift",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Where are chairlifts generally used?",
+      "choices": [
+        "Harbours between ships",
+        "Ski areas to go up snowy slopes",
+        "Inside multi-storey malls",
+        "Airports between terminals"
+      ],
+      "answer": "Ski areas to go up snowy slopes",
+      "aliases": [
+        "ski areas to go up snowy slopes"
+      ],
+      "explanation": "Chairlifts carry skiers up the slope."
+    },
+    {
+      "id": "TTRANS-0147",
+      "no": 147,
+      "concept": "transport:moving-walkway",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "The flat moving belt for passengers in airports is called what?",
+      "choices": [
+        "A baggage conveyor",
+        "An escalator",
+        "A travelator (moving walkway)",
+        "A freight lift"
+      ],
+      "answer": "A travelator (moving walkway)",
+      "aliases": [
+        "a travelator (moving walkway)"
+      ],
+      "explanation": "Travelators help passengers cover long terminal distances."
+    },
+    {
+      "id": "TTRANS-0148",
+      "no": 148,
+      "concept": "transport:pony-express",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What did the Pony Express in the United States carry by relay horses in 1860-1861?",
+      "choices": [
+        "Gold bars",
+        "Passengers",
+        "Food supplies",
+        "Mail"
+      ],
+      "answer": "Mail",
+      "aliases": [
+        "mail"
+      ],
+      "explanation": "The Pony Express carried mail across the American west."
+    },
+    {
+      "id": "TTRANS-0149",
+      "no": 149,
+      "concept": "transport:stagecoach",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What pulled an old stagecoach?",
+      "choices": [
+        "Horses pulling a passenger coach",
+        "Wind sails",
+        "A large bicycle",
+        "A small steam engine"
+      ],
+      "answer": "Horses pulling a passenger coach",
+      "aliases": [
+        "horses pulling a passenger coach"
+      ],
+      "explanation": "A stagecoach was a horse-drawn passenger coach between towns."
+    },
+    {
+      "id": "TTRANS-0150",
+      "no": 150,
+      "concept": "transport:silk-road",
+      "category": "trivia-transport",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "What was the Silk Road?",
+      "choices": [
+        "A cruise ship route",
+        "An ancient trade route network between East Asia and Europe",
+        "A modern motorway in China",
+        "An underground railway line"
+      ],
+      "answer": "An ancient trade route network between East Asia and Europe",
+      "aliases": [
+        "an ancient trade route network between east asia and europe"
+      ],
+      "explanation": "The Silk Road linked East Asia with Europe for centuries."
+    }
+  ]
+}

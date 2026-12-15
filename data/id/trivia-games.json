@@ -1,0 +1,7282 @@
+{
+  "locale": "id",
+  "category": "trivia-games",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TGAME-0001",
+      "no": 1,
+      "concept": "games:nintendo-s-red-capped-plumber-mascot-mario",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo",
+        "character"
+      ],
+      "prompt": "Siapa maskot Nintendo bertopi merah yang berprofesi sebagai tukang ledeng?",
+      "choices": [
+        "Mario",
+        "Link",
+        "Sonic",
+        "Kirby"
+      ],
+      "answer": "Mario",
+      "aliases": [
+        "mario"
+      ],
+      "explanation": "Mario adalah maskot Nintendo yang terkenal dengan topi merahnya."
+    },
+    {
+      "id": "TGAME-0002",
+      "no": 2,
+      "concept": "games:studio-created-minecraft-mojang-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "minecraft",
+        "sandbox",
+        "studio"
+      ],
+      "prompt": "Studio apa yang menciptakan Minecraft?",
+      "choices": [
+        "Valve",
+        "Mojang Studios",
+        "Epic Games",
+        "Nintendo"
+      ],
+      "answer": "Mojang Studios",
+      "aliases": [
+        "mojang studios",
+        "mojang"
+      ],
+      "explanation": "Minecraft dibuat oleh Mojang Studios."
+    },
+    {
+      "id": "TGAME-0003",
+      "no": 3,
+      "concept": "games:pac-man-pac-man-eat-inside-small-dots",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pac-man",
+        "arcade",
+        "classic"
+      ],
+      "prompt": "Di Pac-Man, apa yang dimakan Pac-Man di dalam labirin?",
+      "choices": [
+        "Koin emas",
+        "Permata",
+        "Titik-titik kecil",
+        "Bintang"
+      ],
+      "answer": "Titik-titik kecil",
+      "aliases": [
+        "titik-titik kecil",
+        "titik kecil",
+        "titik"
+      ],
+      "explanation": "Pac-Man memakan titik-titik kecil sambil menghindari hantu."
+    },
+    {
+      "id": "TGAME-0004",
+      "no": 4,
+      "concept": "games:main-goal-tetris-arrange-falling-blocks-into-full-lines",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tetris",
+        "puzzle",
+        "classic"
+      ],
+      "prompt": "Apa tujuan utama dalam Tetris?",
+      "choices": [
+        "Menembak musuh",
+        "Balapan mobil",
+        "Membangun kota",
+        "Menyusun balok jatuh menjadi garis penuh"
+      ],
+      "answer": "Menyusun balok jatuh menjadi garis penuh",
+      "aliases": [
+        "menyusun balok jatuh menjadi garis penuh",
+        "menyusun balok"
+      ],
+      "explanation": "Garis yang penuh akan hilang dan memberi poin."
+    },
+    {
+      "id": "TGAME-0005",
+      "no": 5,
+      "concept": "games:yellow-electric-type-pokemon-mascot-pokemon-pikachu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "character"
+      ],
+      "prompt": "Pokemon listrik kuning apa yang menjadi maskot seri Pokemon?",
+      "choices": [
+        "Pikachu",
+        "Eevee",
+        "Charmander",
+        "Bulbasaur"
+      ],
+      "answer": "Pikachu",
+      "aliases": [
+        "pikachu"
+      ],
+      "explanation": "Pikachu adalah maskot Pokemon yang paling dikenal."
+    },
+    {
+      "id": "TGAME-0006",
+      "no": 6,
+      "concept": "games:sega-s-super-fast-blue-hedgehog-sonic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega",
+        "character"
+      ],
+      "prompt": "Siapa landak biru super cepat dari Sega?",
+      "choices": [
+        "Tails",
+        "Sonic",
+        "Knuckles",
+        "Shadow"
+      ],
+      "answer": "Sonic",
+      "aliases": [
+        "sonic",
+        "sonic the hedgehog"
+      ],
+      "explanation": "Sonic dikenal karena kecepatan larinya."
+    },
+    {
+      "id": "TGAME-0007",
+      "no": 7,
+      "concept": "games:main-hero-play-most-legend-zelda-link",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "zelda",
+        "nintendo",
+        "character"
+      ],
+      "prompt": "Siapa pahlawan utama yang kamu mainkan di kebanyakan game The Legend of Zelda?",
+      "choices": [
+        "Zelda",
+        "Ganondorf",
+        "Link",
+        "Impa"
+      ],
+      "answer": "Link",
+      "aliases": [
+        "link"
+      ],
+      "explanation": "Link adalah pahlawan utama, sedangkan Zelda adalah sang putri."
+    },
+    {
+      "id": "TGAME-0008",
+      "no": 8,
+      "concept": "games:main-feature-roblox-players-can-create-and-play-user-made-games",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "roblox",
+        "platform"
+      ],
+      "prompt": "Apa ciri utama Roblox?",
+      "choices": [
+        "Hanya game balapan",
+        "Hanya untuk satu pemain",
+        "Tanpa dunia virtual",
+        "Pemain bisa membuat dan memainkan game buatan pengguna"
+      ],
+      "answer": "Pemain bisa membuat dan memainkan game buatan pengguna",
+      "aliases": [
+        "pemain bisa membuat dan memainkan game buatan pengguna",
+        "game buatan pengguna"
+      ],
+      "explanation": "Roblox adalah platform berisi game buatan komunitasnya."
+    },
+    {
+      "id": "TGAME-0009",
+      "no": 9,
+      "concept": "games:company-developed-fortnite-battle-royale-epic-games",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale",
+        "epic-games"
+      ],
+      "prompt": "Fortnite Battle Royale dikembangkan oleh perusahaan apa?",
+      "choices": [
+        "Epic Games",
+        "Valve",
+        "Riot Games",
+        "Ubisoft"
+      ],
+      "answer": "Epic Games",
+      "aliases": [
+        "epic games",
+        "epic"
+      ],
+      "explanation": "Fortnite dibuat oleh Epic Games."
+    },
+    {
+      "id": "TGAME-0010",
+      "no": 10,
+      "concept": "games:studio-makes-grand-theft-auto-series-rockstar-games",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gta",
+        "rockstar",
+        "open-world"
+      ],
+      "prompt": "Seri Grand Theft Auto dibuat oleh studio apa?",
+      "choices": [
+        "Bethesda",
+        "Rockstar Games",
+        "CD Projekt Red",
+        "Square Enix"
+      ],
+      "answer": "Rockstar Games",
+      "aliases": [
+        "rockstar games",
+        "rockstar"
+      ],
+      "explanation": "GTA adalah seri open world dari Rockstar Games."
+    },
+    {
+      "id": "TGAME-0011",
+      "no": 11,
+      "concept": "games:world-genshin-impact-take-place-teyvat",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genshin-impact",
+        "rpg",
+        "mihoyo"
+      ],
+      "prompt": "Di dunia apa petualangan Genshin Impact berlangsung?",
+      "choices": [
+        "Hyrule",
+        "Tamriel",
+        "Teyvat",
+        "Azeroth"
+      ],
+      "answer": "Teyvat",
+      "aliases": [
+        "teyvat"
+      ],
+      "explanation": "Teyvat adalah dunia Genshin Impact dengan tujuh bangsa berelemen."
+    },
+    {
+      "id": "TGAME-0012",
+      "no": 12,
+      "concept": "games:genre-mobile-legends-bang-bang-moba-5-versus-5",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile-legends",
+        "moba",
+        "mobile"
+      ],
+      "prompt": "Mobile Legends: Bang Bang adalah game bergenre apa?",
+      "choices": [
+        "Balapan",
+        "Puzzle kata",
+        "Simulasi pertanian",
+        "MOBA 5 lawan 5"
+      ],
+      "answer": "MOBA 5 lawan 5",
+      "aliases": [
+        "moba 5 lawan 5",
+        "moba"
+      ],
+      "explanation": "Dua tim berisi lima pemain bertarung menghancurkan markas lawan."
+    },
+    {
+      "id": "TGAME-0013",
+      "no": 13,
+      "concept": "games:valorant-bomb-attacking-team-must-plant-spike",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "valorant",
+        "riot-games",
+        "shooter"
+      ],
+      "prompt": "Di Valorant, apa nama bom yang harus dipasang tim penyerang?",
+      "choices": [
+        "Spike",
+        "Orb",
+        "Rune",
+        "Beacon"
+      ],
+      "answer": "Spike",
+      "aliases": [
+        "spike"
+      ],
+      "explanation": "Tim penyerang memasang Spike dan tim bertahan berusaha menjinakkannya."
+    },
+    {
+      "id": "TGAME-0014",
+      "no": 14,
+      "concept": "games:main-5-versus-5-map-league-summoner-s-rift",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "league-of-legends",
+        "moba",
+        "riot-games"
+      ],
+      "prompt": "Apa nama peta utama 5 lawan 5 di League of Legends?",
+      "choices": [
+        "Dust II",
+        "Summoner's Rift",
+        "King's Canyon",
+        "Erangel"
+      ],
+      "answer": "Summoner's Rift",
+      "aliases": [
+        "summoner's rift",
+        "summoners rift"
+      ],
+      "explanation": "Summoner's Rift adalah peta klasik League of Legends."
+    },
+    {
+      "id": "TGAME-0015",
+      "no": 15,
+      "concept": "games:dota-2-big-monster-drops-aegis-roshan",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dota",
+        "moba",
+        "valve"
+      ],
+      "prompt": "Di Dota 2, monster besar apa yang menjatuhkan Aegis of the Immortal?",
+      "choices": [
+        "Baron Nashor",
+        "Ender Dragon",
+        "Roshan",
+        "Kraken"
+      ],
+      "answer": "Roshan",
+      "aliases": [
+        "roshan"
+      ],
+      "explanation": "Roshan menjatuhkan Aegis yang menghidupkan kembali pembawanya."
+    },
+    {
+      "id": "TGAME-0016",
+      "no": 16,
+      "concept": "games:counter-strike-team-must-defuse-bomb-counter-terrorist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "counter-strike",
+        "shooter",
+        "valve"
+      ],
+      "prompt": "Di Counter-Strike, tim apa yang bertugas menjinakkan bom?",
+      "choices": [
+        "Terrorist",
+        "Spectator",
+        "Hostage",
+        "Counter-Terrorist"
+      ],
+      "answer": "Counter-Terrorist",
+      "aliases": [
+        "counter-terrorist",
+        "ct"
+      ],
+      "explanation": "Counter-Terrorist menang bila bom dijinakkan atau waktu habis."
+    },
+    {
+      "id": "TGAME-0017",
+      "no": 17,
+      "concept": "games:fictional-company-runs-testing-facility-portal-aperture-science",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "portal",
+        "valve",
+        "puzzle"
+      ],
+      "prompt": "Perusahaan fiksi apa yang membuat fasilitas pengujian di Portal?",
+      "choices": [
+        "Aperture Science",
+        "Umbrella Corporation",
+        "Vault-Tec",
+        "Abstergo"
+      ],
+      "answer": "Aperture Science",
+      "aliases": [
+        "aperture science",
+        "aperture"
+      ],
+      "explanation": "Aperture Science adalah perusahaan di balik portal gun dan GLaDOS."
+    },
+    {
+      "id": "TGAME-0018",
+      "no": 18,
+      "concept": "games:created-undertale-toby-fox",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "undertale",
+        "indie",
+        "creator"
+      ],
+      "prompt": "Siapa pencipta Undertale?",
+      "choices": [
+        "Eric Barone",
+        "Toby Fox",
+        "Markus Persson",
+        "Hideo Kojima"
+      ],
+      "answer": "Toby Fox",
+      "aliases": [
+        "toby fox"
+      ],
+      "explanation": "Undertale dibuat oleh Toby Fox."
+    },
+    {
+      "id": "TGAME-0019",
+      "no": 19,
+      "concept": "games:town-stardew-valley-set-pelican-town",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stardew-valley",
+        "farming",
+        "indie"
+      ],
+      "prompt": "Di kota apa Stardew Valley berlatar?",
+      "choices": [
+        "Stardew City",
+        "New Leaf",
+        "Pelican Town",
+        "Hogsmeade"
+      ],
+      "answer": "Pelican Town",
+      "aliases": [
+        "pelican town"
+      ],
+      "explanation": "Ladangmu berada dekat Pelican Town."
+    },
+    {
+      "id": "TGAME-0020",
+      "no": 20,
+      "concept": "games:name-kratos-s-son-god-war-atreus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "god-of-war",
+        "playstation",
+        "character"
+      ],
+      "prompt": "Siapa nama anak Kratos di God of War (2018)?",
+      "choices": [
+        "Thor",
+        "Baldur",
+        "Mimir",
+        "Atreus"
+      ],
+      "answer": "Atreus",
+      "aliases": [
+        "atreus"
+      ],
+      "explanation": "Atreus menemani Kratos dalam perjalanan ke puncak gunung."
+    },
+    {
+      "id": "TGAME-0021",
+      "no": 21,
+      "concept": "games:iconic-green-armored-supersoldier-halo-series-master-chief",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "halo",
+        "xbox",
+        "character"
+      ],
+      "prompt": "Siapa prajurit super berarmor hijau ikonik dari seri Halo?",
+      "choices": [
+        "Master Chief",
+        "Marcus Fenix",
+        "Samus Aran",
+        "Doom Slayer"
+      ],
+      "answer": "Master Chief",
+      "aliases": [
+        "master chief",
+        "john-117"
+      ],
+      "explanation": "Master Chief adalah protagonis utama seri Halo."
+    },
+    {
+      "id": "TGAME-0022",
+      "no": 22,
+      "concept": "games:evil-company-behind-outbreaks-resident-evil-umbrella-corporation",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "horror",
+        "capcom"
+      ],
+      "prompt": "Perusahaan jahat apa yang menjadi dalang wabah di Resident Evil?",
+      "choices": [
+        "Aperture Science",
+        "Umbrella Corporation",
+        "Shinra",
+        "Arasaka"
+      ],
+      "answer": "Umbrella Corporation",
+      "aliases": [
+        "umbrella corporation",
+        "umbrella"
+      ],
+      "explanation": "Umbrella Corporation mengembangkan virus bioweapon di seri ini."
+    },
+    {
+      "id": "TGAME-0023",
+      "no": 23,
+      "concept": "games:hero-huge-buster-sword-final-fantasy-cloud-strife",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "rpg",
+        "character"
+      ],
+      "prompt": "Siapa pahlawan berpedang besar Buster Sword di Final Fantasy VII?",
+      "choices": [
+        "Squall Leonhart",
+        "Tidus",
+        "Cloud Strife",
+        "Noctis"
+      ],
+      "answer": "Cloud Strife",
+      "aliases": [
+        "cloud strife",
+        "cloud"
+      ],
+      "explanation": "Cloud Strife adalah protagonis Final Fantasy VII."
+    },
+    {
+      "id": "TGAME-0024",
+      "no": 24,
+      "concept": "games:name-white-haired-witcher-protagonist-witcher-geralt-of-rivia",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "the-witcher",
+        "rpg",
+        "character"
+      ],
+      "prompt": "Siapa nama witcher berambut putih protagonis seri The Witcher?",
+      "choices": [
+        "Vesemir",
+        "Dandelion",
+        "Lambert",
+        "Geralt of Rivia"
+      ],
+      "answer": "Geralt of Rivia",
+      "aliases": [
+        "geralt of rivia",
+        "geralt"
+      ],
+      "explanation": "Geralt of Rivia adalah pemburu monster profesional."
+    },
+    {
+      "id": "TGAME-0025",
+      "no": 25,
+      "concept": "games:giant-glowing-tree-elden-ring-called-erdtree",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "elden-ring",
+        "fromsoftware",
+        "rpg"
+      ],
+      "prompt": "Apa nama pohon raksasa bercahaya di Elden Ring?",
+      "choices": [
+        "Erdtree",
+        "World Tree",
+        "Deku Tree",
+        "Yggdrasil"
+      ],
+      "answer": "Erdtree",
+      "aliases": [
+        "erdtree"
+      ],
+      "explanation": "Erdtree menjulang di tengah Lands Between."
+    },
+    {
+      "id": "TGAME-0026",
+      "no": 26,
+      "concept": "games:dark-souls-light-rest-set-respawn-bonfire",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dark-souls",
+        "fromsoftware",
+        "mechanic"
+      ],
+      "prompt": "Di Dark Souls, apa yang kamu nyalakan untuk beristirahat dan jadi titik respawn?",
+      "choices": [
+        "Lentera",
+        "Bonfire",
+        "Altar",
+        "Portal"
+      ],
+      "answer": "Bonfire",
+      "aliases": [
+        "bonfire",
+        "api unggun"
+      ],
+      "explanation": "Bonfire memulihkan Estus Flask dan menghidupkan lagi musuh biasa."
+    },
+    {
+      "id": "TGAME-0027",
+      "no": 27,
+      "concept": "games:legendary-sword-link-usually-wield-against-master-sword",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "zelda",
+        "nintendo",
+        "item"
+      ],
+      "prompt": "Pedang legendaris apa yang biasanya dipakai Link melawan kejahatan?",
+      "choices": [
+        "Buster Sword",
+        "Excalibur",
+        "Master Sword",
+        "Keyblade"
+      ],
+      "answer": "Master Sword",
+      "aliases": [
+        "master sword"
+      ],
+      "explanation": "Master Sword dikenal sebagai pedang yang menyegel kegelapan."
+    },
+    {
+      "id": "TGAME-0028",
+      "no": 28,
+      "concept": "games:charizard-final-evolution-pokemon-charmander",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "pokemon",
+        "evolution"
+      ],
+      "prompt": "Charizard adalah evolusi akhir dari Pokemon apa?",
+      "choices": [
+        "Cyndaquil",
+        "Torchic",
+        "Vulpix",
+        "Charmander"
+      ],
+      "answer": "Charmander",
+      "aliases": [
+        "charmander"
+      ],
+      "explanation": "Charmander berevolusi menjadi Charmeleon lalu Charizard."
+    },
+    {
+      "id": "TGAME-0029",
+      "no": 29,
+      "concept": "games:mario-kart-item-hunts-down-racer-spiny-shell",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "mario-kart",
+        "nintendo",
+        "item"
+      ],
+      "prompt": "Item apa di Mario Kart yang mengejar pembalap di posisi pertama?",
+      "choices": [
+        "Cangkang biru berduri",
+        "Kulit pisang",
+        "Jamur",
+        "Bintang"
+      ],
+      "answer": "Cangkang biru berduri",
+      "aliases": [
+        "cangkang biru berduri",
+        "blue shell",
+        "cangkang biru"
+      ],
+      "explanation": "Cangkang biru berduri terbang menuju pemimpin balapan."
+    },
+    {
+      "id": "TGAME-0030",
+      "no": 30,
+      "concept": "games:green-minecraft-mob-sneaks-up-explodes-creeper",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "minecraft",
+        "mob"
+      ],
+      "prompt": "Mob hijau apa di Minecraft yang mendekat lalu meledak?",
+      "choices": [
+        "Zombie",
+        "Creeper",
+        "Skeleton",
+        "Enderman"
+      ],
+      "answer": "Creeper",
+      "aliases": [
+        "creeper"
+      ],
+      "explanation": "Creeper meledak saat dekat dengan pemain."
+    },
+    {
+      "id": "TGAME-0031",
+      "no": 31,
+      "concept": "games:created-tetris-alexey-pajitnov",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "tetris",
+        "creator",
+        "classic"
+      ],
+      "prompt": "Siapa pencipta Tetris?",
+      "choices": [
+        "Shigeru Miyamoto",
+        "Toru Iwatani",
+        "Alexey Pajitnov",
+        "Sid Meier"
+      ],
+      "answer": "Alexey Pajitnov",
+      "aliases": [
+        "alexey pajitnov"
+      ],
+      "explanation": "Tetris dibuat Alexey Pajitnov pada tahun 1984."
+    },
+    {
+      "id": "TGAME-0032",
+      "no": 32,
+      "concept": "games:red-ghost-pac-man-called-blinky",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "pac-man",
+        "arcade",
+        "character"
+      ],
+      "prompt": "Hantu merah di Pac-Man bernama apa?",
+      "choices": [
+        "Pinky",
+        "Inky",
+        "Clyde",
+        "Blinky"
+      ],
+      "answer": "Blinky",
+      "aliases": [
+        "blinky"
+      ],
+      "explanation": "Blinky adalah hantu merah yang mengejar Pac-Man."
+    },
+    {
+      "id": "TGAME-0033",
+      "no": 33,
+      "concept": "games:many-chaos-emeralds-sonic-collect-classic-7",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sonic",
+        "sega",
+        "item"
+      ],
+      "prompt": "Berapa Chaos Emerald yang dikumpulkan Sonic dalam game klasiknya?",
+      "choices": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7",
+        "tujuh"
+      ],
+      "explanation": "Ada tujuh Chaos Emerald di seri Sonic."
+    },
+    {
+      "id": "TGAME-0034",
+      "no": 34,
+      "concept": "games:protagonist-grand-theft-auto-san-andreas-carl-johnson",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "gta",
+        "rockstar",
+        "character"
+      ],
+      "prompt": "Siapa protagonis Grand Theft Auto: San Andreas?",
+      "choices": [
+        "Tommy Vercetti",
+        "Carl Johnson",
+        "Niko Bellic",
+        "Michael De Santa"
+      ],
+      "answer": "Carl Johnson",
+      "aliases": [
+        "carl johnson",
+        "cj"
+      ],
+      "explanation": "Carl Johnson, atau CJ, pulang ke Los Santos di awal cerita."
+    },
+    {
+      "id": "TGAME-0035",
+      "no": 35,
+      "concept": "games:fortnite-s-game-currency-buying-skins-v-bucks",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fortnite",
+        "currency",
+        "epic-games"
+      ],
+      "prompt": "Apa mata uang dalam game Fortnite untuk membeli skin?",
+      "choices": [
+        "Robux",
+        "Minecoins",
+        "V-Bucks",
+        "RP"
+      ],
+      "answer": "V-Bucks",
+      "aliases": [
+        "v-bucks",
+        "vbucks"
+      ],
+      "explanation": "V-Bucks dipakai membeli item kosmetik Fortnite."
+    },
+    {
+      "id": "TGAME-0036",
+      "no": 36,
+      "concept": "games:elemental-reaction-happens-pyro-meets-hydro-vaporize",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "genshin-impact",
+        "mechanic",
+        "element"
+      ],
+      "prompt": "Reaksi elemen apa yang terjadi saat Pyro bertemu Hydro di Genshin Impact?",
+      "choices": [
+        "Frozen",
+        "Swirl",
+        "Crystallize",
+        "Vaporize"
+      ],
+      "answer": "Vaporize",
+      "aliases": [
+        "vaporize"
+      ],
+      "explanation": "Vaporize memberi bonus damage besar pada serangan pemicunya."
+    },
+    {
+      "id": "TGAME-0037",
+      "no": 37,
+      "concept": "games:valorant-agent-revive-teammate-ultimate-sage",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "valorant",
+        "agent",
+        "riot-games"
+      ],
+      "prompt": "Agent Valorant apa yang bisa menghidupkan kembali rekan tim dengan ultimate-nya?",
+      "choices": [
+        "Sage",
+        "Jett",
+        "Sova",
+        "Reyna"
+      ],
+      "answer": "Sage",
+      "aliases": [
+        "sage"
+      ],
+      "explanation": "Ultimate Sage, Resurrection, menghidupkan kembali satu rekan."
+    },
+    {
+      "id": "TGAME-0038",
+      "no": 38,
+      "concept": "games:major-objective-monster-league-legends-grants-baron-nashor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "league-of-legends",
+        "moba",
+        "objective"
+      ],
+      "prompt": "Monster objektif besar apa di League of Legends yang memberi buff Hand of Baron?",
+      "choices": [
+        "Dragon",
+        "Baron Nashor",
+        "Rift Herald",
+        "Blue Sentinel"
+      ],
+      "answer": "Baron Nashor",
+      "aliases": [
+        "baron nashor",
+        "baron"
+      ],
+      "explanation": "Baron Nashor adalah objektif late game terpenting di Summoner's Rift."
+    },
+    {
+      "id": "TGAME-0039",
+      "no": 39,
+      "concept": "games:dota-2-mechanic-killing-own-creep-deny",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "dota",
+        "moba",
+        "mechanic"
+      ],
+      "prompt": "Mekanik unik apa di Dota 2 yang membunuh creep sendiri untuk menolak gold lawan?",
+      "choices": [
+        "Gank",
+        "Roshan pit",
+        "Deny",
+        "Buyback"
+      ],
+      "answer": "Deny",
+      "aliases": [
+        "deny"
+      ],
+      "explanation": "Deny mengurangi gold dan pengalaman yang didapat lawan di lane."
+    },
+    {
+      "id": "TGAME-0040",
+      "no": 40,
+      "concept": "games:iconic-expensive-sniper-rifle-counter-strike-awp",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "counter-strike",
+        "weapon",
+        "valve"
+      ],
+      "prompt": "Senapan runduk mahal ikonik di Counter-Strike bernama apa?",
+      "choices": [
+        "AK-47",
+        "Desert Eagle",
+        "MP5",
+        "AWP"
+      ],
+      "answer": "AWP",
+      "aliases": [
+        "awp"
+      ],
+      "explanation": "AWP bisa membunuh dengan satu tembakan ke badan dalam banyak situasi."
+    },
+    {
+      "id": "TGAME-0041",
+      "no": 41,
+      "concept": "games:cube-portal-must-carry-care-according-companion-cube",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "portal",
+        "valve",
+        "item"
+      ],
+      "prompt": "Kubus apa di Portal yang harus kamu bawa dan kamu sayangi menurut GLaDOS?",
+      "choices": [
+        "Companion Cube",
+        "Tesseract",
+        "Rubik Cube",
+        "Storage Crate"
+      ],
+      "answer": "Companion Cube",
+      "aliases": [
+        "companion cube",
+        "weighted companion cube"
+      ],
+      "explanation": "Weighted Companion Cube menemanimu melewati satu ruang uji."
+    },
+    {
+      "id": "TGAME-0042",
+      "no": 42,
+      "concept": "games:undertale-power-lets-save-come-back-determination",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "undertale",
+        "indie",
+        "mechanic"
+      ],
+      "prompt": "Di Undertale, kemampuan apa yang memungkinkanmu SAVE dan kembali setelah mati?",
+      "choices": [
+        "Bravery",
+        "Determination",
+        "Kindness",
+        "Justice"
+      ],
+      "answer": "Determination",
+      "aliases": [
+        "determination"
+      ],
+      "explanation": "Determination adalah kekuatan jiwa merah milik protagonis."
+    },
+    {
+      "id": "TGAME-0043",
+      "no": 43,
+      "concept": "games:company-rivals-community-center-stardew-valley-joja-corporation",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stardew-valley",
+        "farming",
+        "story"
+      ],
+      "prompt": "Perusahaan apa yang menjadi rival Community Center di Stardew Valley?",
+      "choices": [
+        "Pierre's",
+        "Willy's Fish Shop",
+        "Joja Corporation",
+        "Gus's Saloon"
+      ],
+      "answer": "Joja Corporation",
+      "aliases": [
+        "joja corporation",
+        "joja"
+      ],
+      "explanation": "Joja Corporation ingin mengubah Community Center menjadi gudang."
+    },
+    {
+      "id": "TGAME-0044",
+      "no": 44,
+      "concept": "games:ice-axe-kratos-wield-god-war-leviathan-axe",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "god-of-war",
+        "playstation",
+        "weapon"
+      ],
+      "prompt": "Kapak es apa yang dipakai Kratos di God of War (2018)?",
+      "choices": [
+        "Blades of Chaos",
+        "Mjolnir",
+        "Draupnir Spear",
+        "Leviathan Axe"
+      ],
+      "answer": "Leviathan Axe",
+      "aliases": [
+        "leviathan axe"
+      ],
+      "explanation": "Leviathan Axe bisa dilempar dan dipanggil kembali ke tangan Kratos."
+    },
+    {
+      "id": "TGAME-0045",
+      "no": 45,
+      "concept": "games:parasitic-species-major-threat-halo-series-flood",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "halo",
+        "xbox",
+        "enemy"
+      ],
+      "prompt": "Ras parasit apa yang menjadi ancaman besar di seri Halo?",
+      "choices": [
+        "Flood",
+        "Covenant",
+        "Prometheans",
+        "Banished"
+      ],
+      "answer": "Flood",
+      "aliases": [
+        "flood",
+        "the flood"
+      ],
+      "explanation": "Flood menginfeksi makhluk hidup dan menyebar dengan cepat."
+    },
+    {
+      "id": "TGAME-0046",
+      "no": 46,
+      "concept": "games:city-resident-evil-2-3-take-raccoon-city",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "resident-evil",
+        "horror",
+        "story"
+      ],
+      "prompt": "Di kota apa peristiwa Resident Evil 2 dan 3 terjadi?",
+      "choices": [
+        "Silent Hill",
+        "Raccoon City",
+        "Midgar",
+        "Los Santos"
+      ],
+      "answer": "Raccoon City",
+      "aliases": [
+        "raccoon city"
+      ],
+      "explanation": "Raccoon City hancur akibat wabah T-virus."
+    },
+    {
+      "id": "TGAME-0047",
+      "no": 47,
+      "concept": "games:silver-haired-long-sword-villain-final-sephiroth",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "final-fantasy",
+        "rpg",
+        "villain"
+      ],
+      "prompt": "Siapa penjahat berambut perak berpedang panjang di Final Fantasy VII?",
+      "choices": [
+        "Kefka",
+        "Ardyn",
+        "Sephiroth",
+        "Garland"
+      ],
+      "answer": "Sephiroth",
+      "aliases": [
+        "sephiroth"
+      ],
+      "explanation": "Sephiroth adalah mantan SOLDIER yang menjadi musuh utama Cloud."
+    },
+    {
+      "id": "TGAME-0048",
+      "no": 48,
+      "concept": "games:sign-geralt-use-spray-fire-igni",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "the-witcher",
+        "rpg",
+        "mechanic"
+      ],
+      "prompt": "Sign apa yang dipakai Geralt untuk menyemburkan api?",
+      "choices": [
+        "Aard",
+        "Quen",
+        "Yrden",
+        "Igni"
+      ],
+      "answer": "Igni",
+      "aliases": [
+        "igni"
+      ],
+      "explanation": "Igni adalah sign api untuk membakar musuh."
+    },
+    {
+      "id": "TGAME-0049",
+      "no": 49,
+      "concept": "games:elden-ring-boss-known-blade-miquella-malenia",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "elden-ring",
+        "fromsoftware",
+        "boss"
+      ],
+      "prompt": "Bos Elden Ring apa yang dikenal sebagai Blade of Miquella dan menyebarkan Scarlet Rot?",
+      "choices": [
+        "Malenia",
+        "Radahn",
+        "Godrick",
+        "Morgott"
+      ],
+      "answer": "Malenia",
+      "aliases": [
+        "malenia"
+      ],
+      "explanation": "Malenia terkenal sebagai salah satu bos tersulit di Elden Ring."
+    },
+    {
+      "id": "TGAME-0050",
+      "no": 50,
+      "concept": "games:dark-souls-knight-famous-praise-sun-solaire-of-astora",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "dark-souls",
+        "fromsoftware",
+        "character"
+      ],
+      "prompt": "Ksatria apa di Dark Souls yang terkenal dengan pose Praise the Sun?",
+      "choices": [
+        "Artorias",
+        "Solaire of Astora",
+        "Siegmeyer",
+        "Lautrec"
+      ],
+      "answer": "Solaire of Astora",
+      "aliases": [
+        "solaire of astora",
+        "solaire"
+      ],
+      "explanation": "Solaire of Astora adalah ksatria matahari yang ramah."
+    },
+    {
+      "id": "TGAME-0051",
+      "no": 51,
+      "concept": "games:legend-zelda-breath-wild-launched-alongside-nintendo-switch",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "zelda",
+        "nintendo",
+        "console"
+      ],
+      "prompt": "The Legend of Zelda: Breath of the Wild pertama kali rilis bersamaan dengan konsol apa?",
+      "choices": [
+        "Wii U saja",
+        "Nintendo 3DS",
+        "Nintendo Switch",
+        "GameCube"
+      ],
+      "answer": "Nintendo Switch",
+      "aliases": [
+        "nintendo switch",
+        "switch"
+      ],
+      "explanation": "Breath of the Wild jadi game peluncuran Nintendo Switch pada 2017."
+    },
+    {
+      "id": "TGAME-0052",
+      "no": 52,
+      "concept": "games:legendary-pokemon-created-mew-s-dna-mewtwo",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "pokemon",
+        "lore"
+      ],
+      "prompt": "Pokemon legendaris apa yang diciptakan dari DNA Mew?",
+      "choices": [
+        "Lugia",
+        "Rayquaza",
+        "Dialga",
+        "Mewtwo"
+      ],
+      "answer": "Mewtwo",
+      "aliases": [
+        "mewtwo"
+      ],
+      "explanation": "Mewtwo adalah hasil rekayasa genetik dari Mew."
+    },
+    {
+      "id": "TGAME-0053",
+      "no": 53,
+      "concept": "games:created-mario-legend-zelda-shigeru-miyamoto",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "mario",
+        "nintendo",
+        "creator"
+      ],
+      "prompt": "Siapa pencipta Mario dan The Legend of Zelda?",
+      "choices": [
+        "Shigeru Miyamoto",
+        "Masahiro Sakurai",
+        "Hideo Kojima",
+        "Yuji Naka"
+      ],
+      "answer": "Shigeru Miyamoto",
+      "aliases": [
+        "shigeru miyamoto",
+        "miyamoto"
+      ],
+      "explanation": "Shigeru Miyamoto menciptakan Mario, Zelda, dan Donkey Kong."
+    },
+    {
+      "id": "TGAME-0054",
+      "no": 54,
+      "concept": "games:minecraft-material-used-build-circuits-automatic-redstone",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "minecraft",
+        "mechanic",
+        "redstone"
+      ],
+      "prompt": "Material apa di Minecraft yang dipakai membuat sirkuit dan mesin otomatis?",
+      "choices": [
+        "Glowstone",
+        "Redstone",
+        "Obsidian",
+        "Lapis Lazuli"
+      ],
+      "answer": "Redstone",
+      "aliases": [
+        "redstone"
+      ],
+      "explanation": "Redstone menghantarkan sinyal seperti kabel listrik."
+    },
+    {
+      "id": "TGAME-0055",
+      "no": 55,
+      "concept": "games:detachable-controllers-nintendo-switch-called-joy-con",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "console",
+        "nintendo",
+        "switch"
+      ],
+      "prompt": "Apa nama kontroler lepas-pasang Nintendo Switch?",
+      "choices": [
+        "DualSense",
+        "Pro Controller saja",
+        "Joy-Con",
+        "Wii Remote"
+      ],
+      "answer": "Joy-Con",
+      "aliases": [
+        "joy-con",
+        "joycon"
+      ],
+      "explanation": "Joy-Con bisa dipasang di sisi Switch atau dipakai terpisah."
+    },
+    {
+      "id": "TGAME-0056",
+      "no": 56,
+      "concept": "games:playstation-5-controller-called-dualsense",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "console",
+        "playstation",
+        "controller"
+      ],
+      "prompt": "Apa nama kontroler PlayStation 5?",
+      "choices": [
+        "DualShock 4",
+        "Sixaxis",
+        "Move",
+        "DualSense"
+      ],
+      "answer": "DualSense",
+      "aliases": [
+        "dualsense"
+      ],
+      "explanation": "DualSense punya adaptive trigger dan haptic feedback."
+    },
+    {
+      "id": "TGAME-0057",
+      "no": 57,
+      "concept": "games:protagonist-hades-trying-escape-underworld-zagreus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "hades",
+        "roguelike",
+        "indie"
+      ],
+      "prompt": "Siapa protagonis Hades yang berusaha kabur dari dunia bawah?",
+      "choices": [
+        "Zagreus",
+        "Hades",
+        "Thanatos",
+        "Achilles"
+      ],
+      "answer": "Zagreus",
+      "aliases": [
+        "zagreus"
+      ],
+      "explanation": "Zagreus adalah pangeran dunia bawah dan anak Hades."
+    },
+    {
+      "id": "TGAME-0058",
+      "no": 58,
+      "concept": "games:underground-kingdom-explore-hollow-knight-hallownest",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "hollow-knight",
+        "metroidvania",
+        "indie"
+      ],
+      "prompt": "Kerajaan bawah tanah apa yang dijelajahi di Hollow Knight?",
+      "choices": [
+        "Lordran",
+        "Hallownest",
+        "Yharnam",
+        "Drangleic"
+      ],
+      "answer": "Hallownest",
+      "aliases": [
+        "hallownest"
+      ],
+      "explanation": "Hallownest adalah kerajaan serangga yang telah runtuh."
+    },
+    {
+      "id": "TGAME-0059",
+      "no": 59,
+      "concept": "games:girl-climbing-mountain-celeste-madeline",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "celeste",
+        "platformer",
+        "indie"
+      ],
+      "prompt": "Siapa gadis yang memanjat gunung dalam game Celeste?",
+      "choices": [
+        "Theo",
+        "Granny",
+        "Madeline",
+        "Badeline"
+      ],
+      "answer": "Madeline",
+      "aliases": [
+        "madeline"
+      ],
+      "explanation": "Madeline memanjat Gunung Celeste sambil menghadapi dirinya sendiri."
+    },
+    {
+      "id": "TGAME-0060",
+      "no": 60,
+      "concept": "games:among-role-secretly-kills-crewmates-impostor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "among-us",
+        "multiplayer",
+        "indie"
+      ],
+      "prompt": "Di Among Us, peran apa yang diam-diam membunuh Crewmate?",
+      "choices": [
+        "Engineer",
+        "Scientist",
+        "Guardian Angel",
+        "Impostor"
+      ],
+      "answer": "Impostor",
+      "aliases": [
+        "impostor",
+        "imposter"
+      ],
+      "explanation": "Impostor menyabotase kapal dan membunuh Crewmate tanpa ketahuan."
+    },
+    {
+      "id": "TGAME-0061",
+      "no": 61,
+      "concept": "games:baldurs-gate-3-larian-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "baldurs-gate-3"
+      ],
+      "prompt": "Studio apa yang mengembangkan Baldur's Gate 3?",
+      "choices": [
+        "Larian Studios",
+        "BioWare",
+        "CD Projekt Red",
+        "Obsidian Entertainment"
+      ],
+      "answer": "Larian Studios",
+      "aliases": [
+        "larian studios"
+      ],
+      "explanation": "Baldur's Gate 3 dikembangkan oleh Larian Studios."
+    },
+    {
+      "id": "TGAME-0062",
+      "no": 62,
+      "concept": "games:cyberpunk-2077-night-city",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cyberpunk-2077"
+      ],
+      "prompt": "Di kota fiktif mana Cyberpunk 2077 berlatar?",
+      "choices": [
+        "Raccoon City",
+        "Night City",
+        "Vice City",
+        "Liberty City"
+      ],
+      "answer": "Night City",
+      "aliases": [
+        "night city"
+      ],
+      "explanation": "Cyberpunk 2077 berlatar di Night City."
+    },
+    {
+      "id": "TGAME-0063",
+      "no": 63,
+      "concept": "games:red-dead-redemption-2-arthur-morgan",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "red-dead-redemption"
+      ],
+      "prompt": "Siapa protagonis Red Dead Redemption 2?",
+      "choices": [
+        "John Marston",
+        "Dutch van der Linde",
+        "Arthur Morgan",
+        "Micah Bell"
+      ],
+      "answer": "Arthur Morgan",
+      "aliases": [
+        "arthur morgan"
+      ],
+      "explanation": "Arthur Morgan adalah protagonis Red Dead Redemption 2."
+    },
+    {
+      "id": "TGAME-0064",
+      "no": 64,
+      "concept": "games:animal-crossing-bells-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animal-crossing"
+      ],
+      "prompt": "Apa mata uang utama di Animal Crossing?",
+      "choices": [
+        "Rupees",
+        "Gil",
+        "Poké Dollars",
+        "Bells"
+      ],
+      "answer": "Bells",
+      "aliases": [
+        "bells"
+      ],
+      "explanation": "Mata uang Animal Crossing adalah Bells."
+    },
+    {
+      "id": "TGAME-0065",
+      "no": 65,
+      "concept": "games:kirby-copy-ability-inhale",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kirby"
+      ],
+      "prompt": "Kemampuan khas Kirby adalah apa?",
+      "choices": [
+        "Menghirup musuh dan menyalin kemampuan",
+        "Berlari secepat cahaya",
+        "Memanjat dinding dengan cakar",
+        "Berubah menjadi mobil"
+      ],
+      "answer": "Menghirup musuh dan menyalin kemampuan",
+      "aliases": [
+        "menghirup musuh dan menyalin kemampuan"
+      ],
+      "explanation": "Kirby menghirup musuh dan menyalin kemampuan mereka."
+    },
+    {
+      "id": "TGAME-0066",
+      "no": 66,
+      "concept": "games:metroid-samus-aran",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metroid"
+      ],
+      "prompt": "Siapa protagonis seri Metroid?",
+      "choices": [
+        "Fox McCloud",
+        "Samus Aran",
+        "Captain Falcon",
+        "Ness"
+      ],
+      "answer": "Samus Aran",
+      "aliases": [
+        "samus aran"
+      ],
+      "explanation": "Samus Aran adalah pemburu hadiah protagonis Metroid."
+    },
+    {
+      "id": "TGAME-0067",
+      "no": 67,
+      "concept": "games:street-fighter-ryu-hadouken",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "street-fighter"
+      ],
+      "prompt": "Jurus proyektil terkenal Ryu di Street Fighter bernama apa?",
+      "choices": [
+        "Shoryuken",
+        "Tatsumaki",
+        "Hadouken",
+        "Sonic Boom"
+      ],
+      "answer": "Hadouken",
+      "aliases": [
+        "hadouken"
+      ],
+      "explanation": "Hadouken adalah jurus proyektil Ryu."
+    },
+    {
+      "id": "TGAME-0068",
+      "no": 68,
+      "concept": "games:mortal-kombat-scorpion-spear",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mortal-kombat"
+      ],
+      "prompt": "Karakter Mortal Kombat mana yang terkenal dengan tombak dan teriakan Get over here?",
+      "choices": [
+        "Sub-Zero",
+        "Raiden",
+        "Liu Kang",
+        "Scorpion"
+      ],
+      "answer": "Scorpion",
+      "aliases": [
+        "scorpion"
+      ],
+      "explanation": "Scorpion menarik musuh dengan tombaknya."
+    },
+    {
+      "id": "TGAME-0069",
+      "no": 69,
+      "concept": "games:apex-legends-respawn-entertainment",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "apex-legends"
+      ],
+      "prompt": "Studio apa yang mengembangkan Apex Legends?",
+      "choices": [
+        "Respawn Entertainment",
+        "Bungie",
+        "Valve",
+        "Epic Games"
+      ],
+      "answer": "Respawn Entertainment",
+      "aliases": [
+        "respawn entertainment"
+      ],
+      "explanation": "Apex Legends dikembangkan oleh Respawn Entertainment."
+    },
+    {
+      "id": "TGAME-0070",
+      "no": 70,
+      "concept": "games:pubg-winner-winner-chicken-dinner",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pubg"
+      ],
+      "prompt": "Frasa kemenangan terkenal di PUBG adalah apa?",
+      "choices": [
+        "Victory Royale",
+        "Winner Winner Chicken Dinner",
+        "Booyah",
+        "Champion of the Arena"
+      ],
+      "answer": "Winner Winner Chicken Dinner",
+      "aliases": [
+        "winner winner chicken dinner"
+      ],
+      "explanation": "Pemenang PUBG mendapat frasa Winner Winner Chicken Dinner."
+    },
+    {
+      "id": "TGAME-0071",
+      "no": 71,
+      "concept": "games:clash-of-clans-supercell",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "clash-of-clans"
+      ],
+      "prompt": "Perusahaan apa yang mengembangkan Clash of Clans?",
+      "choices": [
+        "King",
+        "Zynga",
+        "Supercell",
+        "Niantic"
+      ],
+      "answer": "Supercell",
+      "aliases": [
+        "supercell"
+      ],
+      "explanation": "Clash of Clans dikembangkan oleh Supercell."
+    },
+    {
+      "id": "TGAME-0072",
+      "no": 72,
+      "concept": "games:plants-vs-zombies-sun-resource",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants-vs-zombies"
+      ],
+      "prompt": "Sumber daya apa yang dikumpulkan untuk menanam tanaman di Plants vs. Zombies?",
+      "choices": [
+        "Emas",
+        "Kristal",
+        "Kayu",
+        "Matahari"
+      ],
+      "answer": "Matahari",
+      "aliases": [
+        "matahari"
+      ],
+      "explanation": "Pemain mengumpulkan matahari untuk menanam tanaman."
+    },
+    {
+      "id": "TGAME-0073",
+      "no": 73,
+      "concept": "games:terraria-re-logic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "terraria"
+      ],
+      "prompt": "Studio apa yang mengembangkan Terraria?",
+      "choices": [
+        "Re-Logic",
+        "Mojang Studios",
+        "Chucklefish",
+        "ConcernedApe"
+      ],
+      "answer": "Re-Logic",
+      "aliases": [
+        "re-logic"
+      ],
+      "explanation": "Terraria dikembangkan oleh Re-Logic."
+    },
+    {
+      "id": "TGAME-0074",
+      "no": 74,
+      "concept": "games:persona-5-joker-phantom-thieves",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "persona-5"
+      ],
+      "prompt": "Apa nama kode protagonis Persona 5 sebagai Phantom Thief?",
+      "choices": [
+        "Skull",
+        "Joker",
+        "Panther",
+        "Fox"
+      ],
+      "answer": "Joker",
+      "aliases": [
+        "joker"
+      ],
+      "explanation": "Protagonis Persona 5 memakai nama kode Joker."
+    },
+    {
+      "id": "TGAME-0075",
+      "no": 75,
+      "concept": "games:bloodborne-yharnam",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "bloodborne"
+      ],
+      "prompt": "Di kota apa Bloodborne berlatar?",
+      "choices": [
+        "Lordran",
+        "Drangleic",
+        "Yharnam",
+        "Lothric"
+      ],
+      "answer": "Yharnam",
+      "aliases": [
+        "yharnam"
+      ],
+      "explanation": "Bloodborne berlatar di kota Yharnam."
+    },
+    {
+      "id": "TGAME-0076",
+      "no": 76,
+      "concept": "games:devil-may-cry-dante",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "devil-may-cry"
+      ],
+      "prompt": "Siapa pemburu iblis berambut putih yang menjadi protagonis utama Devil May Cry sejak game pertama?",
+      "choices": [
+        "Vergil",
+        "Nero",
+        "Sparda",
+        "Dante"
+      ],
+      "answer": "Dante",
+      "aliases": [
+        "dante"
+      ],
+      "explanation": "Dante adalah protagonis utama Devil May Cry."
+    },
+    {
+      "id": "TGAME-0077",
+      "no": 77,
+      "concept": "games:kingdom-hearts-sora-keyblade",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "kingdom-hearts"
+      ],
+      "prompt": "Senjata berbentuk kunci yang dipakai Sora di Kingdom Hearts bernama apa?",
+      "choices": [
+        "Keyblade",
+        "Master Sword",
+        "Buster Sword",
+        "Gunblade"
+      ],
+      "answer": "Keyblade",
+      "aliases": [
+        "keyblade"
+      ],
+      "explanation": "Sora memakai Keyblade."
+    },
+    {
+      "id": "TGAME-0078",
+      "no": 78,
+      "concept": "games:dragon-quest-slime-mascot",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-quest"
+      ],
+      "prompt": "Monster maskot seri Dragon Quest adalah apa?",
+      "choices": [
+        "Chocobo",
+        "Slime",
+        "Moogle",
+        "Pikachu"
+      ],
+      "answer": "Slime",
+      "aliases": [
+        "slime"
+      ],
+      "explanation": "Slime biru adalah maskot Dragon Quest."
+    },
+    {
+      "id": "TGAME-0079",
+      "no": 79,
+      "concept": "games:monster-hunter-palico-companion",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "monster-hunter"
+      ],
+      "prompt": "Kucing pendamping pemburu di Monster Hunter disebut apa?",
+      "choices": [
+        "Palamute",
+        "Moogle",
+        "Palico",
+        "Korok"
+      ],
+      "answer": "Palico",
+      "aliases": [
+        "palico"
+      ],
+      "explanation": "Palico adalah kucing pendamping pemburu."
+    },
+    {
+      "id": "TGAME-0080",
+      "no": 80,
+      "concept": "games:the-sims-maxis",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "the-sims"
+      ],
+      "prompt": "Studio apa yang menciptakan The Sims?",
+      "choices": [
+        "Bethesda",
+        "Ubisoft",
+        "Square Enix",
+        "Maxis"
+      ],
+      "answer": "Maxis",
+      "aliases": [
+        "maxis"
+      ],
+      "explanation": "The Sims diciptakan oleh Maxis."
+    },
+    {
+      "id": "TGAME-0081",
+      "no": 81,
+      "concept": "games:mario-brother-luigi",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "Siapa adik Mario yang biasanya berpakaian hijau?",
+      "choices": [
+        "Luigi",
+        "Wario",
+        "Toad",
+        "Yoshi"
+      ],
+      "answer": "Luigi",
+      "aliases": [
+        "luigi"
+      ],
+      "explanation": "Luigi adalah adik Mario."
+    },
+    {
+      "id": "TGAME-0082",
+      "no": 82,
+      "concept": "games:peach-mushroom-kingdom",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "Putri Peach memerintah kerajaan apa?",
+      "choices": [
+        "Hyrule",
+        "Mushroom Kingdom",
+        "Dream Land",
+        "Kanto"
+      ],
+      "answer": "Mushroom Kingdom",
+      "aliases": [
+        "mushroom kingdom"
+      ],
+      "explanation": "Peach adalah putri Mushroom Kingdom."
+    },
+    {
+      "id": "TGAME-0083",
+      "no": 83,
+      "concept": "games:mario-odyssey-cappy",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "Siapa nama teman topi Mario di Super Mario Odyssey?",
+      "choices": [
+        "Tiara",
+        "Pauline",
+        "Cappy",
+        "Toadette"
+      ],
+      "answer": "Cappy",
+      "aliases": [
+        "cappy"
+      ],
+      "explanation": "Cappy membuat Mario bisa mengendalikan musuh dan benda."
+    },
+    {
+      "id": "TGAME-0084",
+      "no": 84,
+      "concept": "games:mario-kart-rainbow-road",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "Lintasan Mario Kart warna-warni apa yang biasanya jadi balapan terakhir satu cup?",
+      "choices": [
+        "Mario Circuit",
+        "Bowser's Castle",
+        "Moo Moo Meadows",
+        "Rainbow Road"
+      ],
+      "answer": "Rainbow Road",
+      "aliases": [
+        "rainbow road"
+      ],
+      "explanation": "Rainbow Road adalah lintasan terakhir yang ikonik."
+    },
+    {
+      "id": "TGAME-0085",
+      "no": 85,
+      "concept": "games:zelda-triforce-wisdom",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "Bagian Triforce apa yang terkait dengan Putri Zelda?",
+      "choices": [
+        "Triforce of Wisdom",
+        "Triforce of Power",
+        "Triforce of Courage",
+        "Triforce of Time"
+      ],
+      "answer": "Triforce of Wisdom",
+      "aliases": [
+        "triforce of wisdom"
+      ],
+      "explanation": "Zelda terkait dengan Wisdom, Link dengan Courage, dan Ganondorf dengan Power."
+    },
+    {
+      "id": "TGAME-0086",
+      "no": 86,
+      "concept": "games:ocarina-of-time-release-1998",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "Tahun berapa The Legend of Zelda: Ocarina of Time pertama dirilis?",
+      "choices": [
+        "1996",
+        "1998",
+        "2000",
+        "2002"
+      ],
+      "answer": "1998",
+      "aliases": [
+        "1998"
+      ],
+      "explanation": "Ocarina of Time rilis untuk Nintendo 64 pada 1998."
+    },
+    {
+      "id": "TGAME-0087",
+      "no": 87,
+      "concept": "games:ganondorf-triforce-power",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "Bagian Triforce apa yang dimiliki Ganondorf?",
+      "choices": [
+        "Triforce of Wisdom",
+        "Triforce of Courage",
+        "Triforce of Power",
+        "Triforce of Shadow"
+      ],
+      "answer": "Triforce of Power",
+      "aliases": [
+        "triforce of power"
+      ],
+      "explanation": "Ganondorf memiliki Triforce of Power."
+    },
+    {
+      "id": "TGAME-0088",
+      "no": 88,
+      "concept": "games:zelda-tears-depths",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "Di Tears of the Kingdom, apa nama wilayah bawah tanah luas di bawah Hyrule?",
+      "choices": [
+        "The Twilight Realm",
+        "Lorule",
+        "Termina",
+        "The Depths"
+      ],
+      "answer": "The Depths",
+      "aliases": [
+        "the depths"
+      ],
+      "explanation": "The Depths berada jauh di bawah permukaan Hyrule."
+    },
+    {
+      "id": "TGAME-0089",
+      "no": 89,
+      "concept": "games:bulbasaur-grass-poison",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Apa dua tipe Bulbasaur?",
+      "choices": [
+        "Grass dan Poison",
+        "Grass dan Ground",
+        "Poison dan Bug",
+        "Grass dan Fairy"
+      ],
+      "answer": "Grass dan Poison",
+      "aliases": [
+        "grass dan poison"
+      ],
+      "explanation": "Bulbasaur bertipe Grass dan Poison."
+    },
+    {
+      "id": "TGAME-0090",
+      "no": 90,
+      "concept": "games:vaporeon-water-evolution",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Evolusi Eevee mana yang bertipe Water?",
+      "choices": [
+        "Jolteon",
+        "Vaporeon",
+        "Flareon",
+        "Espeon"
+      ],
+      "answer": "Vaporeon",
+      "aliases": [
+        "vaporeon"
+      ],
+      "explanation": "Vaporeon adalah evolusi Eevee bertipe Water."
+    },
+    {
+      "id": "TGAME-0091",
+      "no": 91,
+      "concept": "games:professor-oak-kanto",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Profesor Oak adalah profesor Pokemon dari region mana?",
+      "choices": [
+        "Johto",
+        "Hoenn",
+        "Kanto",
+        "Sinnoh"
+      ],
+      "answer": "Kanto",
+      "aliases": [
+        "kanto"
+      ],
+      "explanation": "Profesor Oak tinggal di Pallet Town, Kanto."
+    },
+    {
+      "id": "TGAME-0092",
+      "no": 92,
+      "concept": "games:pokemon-gold-silver-johto",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Pokemon Gold dan Silver utamanya berlatar di region mana?",
+      "choices": [
+        "Kanto",
+        "Unova",
+        "Kalos",
+        "Johto"
+      ],
+      "answer": "Johto",
+      "aliases": [
+        "johto"
+      ],
+      "explanation": "Gold dan Silver memperkenalkan region Johto."
+    },
+    {
+      "id": "TGAME-0093",
+      "no": 93,
+      "concept": "games:master-ball-catch",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Poke Ball mana yang dirancang untuk menangkap Pokemon liar tanpa gagal di game utama?",
+      "choices": [
+        "Master Ball",
+        "Ultra Ball",
+        "Great Ball",
+        "Timer Ball"
+      ],
+      "answer": "Master Ball",
+      "aliases": [
+        "master ball"
+      ],
+      "explanation": "Master Ball dirancang untuk menangkap Pokemon liar tanpa gagal."
+    },
+    {
+      "id": "TGAME-0094",
+      "no": 94,
+      "concept": "games:metroid-planet-zebes",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metroid",
+        "nintendo"
+      ],
+      "prompt": "Di planet mana game Metroid pertama berlatar?",
+      "choices": [
+        "SR388",
+        "Zebes",
+        "Tallon IV",
+        "Aether"
+      ],
+      "answer": "Zebes",
+      "aliases": [
+        "zebes"
+      ],
+      "explanation": "Samus pertama melawan Space Pirates di Zebes."
+    },
+    {
+      "id": "TGAME-0095",
+      "no": 95,
+      "concept": "games:metroid-ridley",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metroid",
+        "nintendo"
+      ],
+      "prompt": "Pemimpin Space Pirates mirip naga mana yang jadi musuh berulang Samus Aran?",
+      "choices": [
+        "Kraid",
+        "Mother Brain",
+        "Ridley",
+        "Dark Samus"
+      ],
+      "answer": "Ridley",
+      "aliases": [
+        "ridley"
+      ],
+      "explanation": "Ridley adalah petinggi Space Pirates."
+    },
+    {
+      "id": "TGAME-0096",
+      "no": 96,
+      "concept": "games:metroid-prime-retro-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "metroid",
+        "nintendo"
+      ],
+      "prompt": "Studio mana yang mengembangkan Metroid Prime?",
+      "choices": [
+        "Next Level Games",
+        "Monolith Soft",
+        "HAL Laboratory",
+        "Retro Studios"
+      ],
+      "answer": "Retro Studios",
+      "aliases": [
+        "retro studios"
+      ],
+      "explanation": "Retro Studios membuat trilogi Metroid Prime."
+    },
+    {
+      "id": "TGAME-0097",
+      "no": 97,
+      "concept": "games:kirby-planet-popstar",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "kirby",
+        "nintendo"
+      ],
+      "prompt": "Kirby tinggal di Dream Land di planet mana?",
+      "choices": [
+        "Planet Popstar",
+        "Planet Zebes",
+        "Planet Wisp",
+        "Planet Hocotate"
+      ],
+      "answer": "Planet Popstar",
+      "aliases": [
+        "planet popstar"
+      ],
+      "explanation": "Dream Land berada di Planet Popstar."
+    },
+    {
+      "id": "TGAME-0098",
+      "no": 98,
+      "concept": "games:kirby-king-dedede",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kirby",
+        "nintendo"
+      ],
+      "prompt": "Siapa raja Dream Land yang mengaku sendiri di seri Kirby?",
+      "choices": [
+        "Meta Knight",
+        "King Dedede",
+        "Magolor",
+        "Marx"
+      ],
+      "answer": "King Dedede",
+      "aliases": [
+        "king dedede"
+      ],
+      "explanation": "King Dedede memerintah Dream Land, setidaknya menurut klaimnya sendiri."
+    },
+    {
+      "id": "TGAME-0099",
+      "no": 99,
+      "concept": "games:animal-crossing-tom-nook",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animal-crossing",
+        "nintendo"
+      ],
+      "prompt": "Tanuki mana yang meminjamkan rumah kepadamu di Animal Crossing?",
+      "choices": [
+        "K.K. Slider",
+        "Blathers",
+        "Tom Nook",
+        "Resetti"
+      ],
+      "answer": "Tom Nook",
+      "aliases": [
+        "tom nook"
+      ],
+      "explanation": "Tom Nook mengurus pinjaman rumahmu."
+    },
+    {
+      "id": "TGAME-0100",
+      "no": 100,
+      "concept": "games:animal-crossing-isabelle",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animal-crossing",
+        "nintendo"
+      ],
+      "prompt": "Siapa asisten Shih Tzu yang membantu di Animal Crossing: New Leaf dan New Horizons?",
+      "choices": [
+        "Mabel",
+        "Celeste",
+        "Brewster",
+        "Isabelle"
+      ],
+      "answer": "Isabelle",
+      "aliases": [
+        "isabelle"
+      ],
+      "explanation": "Isabelle membantu di balai kota dan Resident Services."
+    },
+    {
+      "id": "TGAME-0101",
+      "no": 101,
+      "concept": "games:splatoon-turf-war",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "splatoon",
+        "nintendo"
+      ],
+      "prompt": "Di Turf War Splatoon, apa yang menentukan tim pemenang?",
+      "choices": [
+        "Menutupi tanah lebih luas dengan tinta",
+        "Knockout terbanyak",
+        "Waktu lap tercepat",
+        "Koin terkumpul terbanyak"
+      ],
+      "answer": "Menutupi tanah lebih luas dengan tinta",
+      "aliases": [
+        "menutupi tanah lebih luas dengan tinta"
+      ],
+      "explanation": "Turf War dimenangkan dengan mengecat area lebih luas."
+    },
+    {
+      "id": "TGAME-0102",
+      "no": 102,
+      "concept": "games:splatoon-3-splatsville",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "splatoon",
+        "nintendo"
+      ],
+      "prompt": "Apa kota hub utama saat Splatoon 3 diluncurkan?",
+      "choices": [
+        "Inkopolis",
+        "Splatsville",
+        "New Albacore",
+        "Barnacle Bay"
+      ],
+      "answer": "Splatsville",
+      "aliases": [
+        "splatsville"
+      ],
+      "explanation": "Splatsville adalah hub utama Splatoon 3 saat peluncuran, di Splatlands."
+    },
+    {
+      "id": "TGAME-0103",
+      "no": 103,
+      "concept": "games:fire-emblem-marth",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fire-emblem",
+        "nintendo"
+      ],
+      "prompt": "Siapa protagonis game Fire Emblem pertama?",
+      "choices": [
+        "Roy",
+        "Ike",
+        "Marth",
+        "Chrom"
+      ],
+      "answer": "Marth",
+      "aliases": [
+        "marth"
+      ],
+      "explanation": "Marth membintangi Fire Emblem: Shadow Dragon and the Blade of Light."
+    },
+    {
+      "id": "TGAME-0104",
+      "no": 104,
+      "concept": "games:fire-emblem-edelgard-black-eagles",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fire-emblem",
+        "nintendo"
+      ],
+      "prompt": "Di Fire Emblem: Three Houses, Edelgard memimpin house apa?",
+      "choices": [
+        "Blue Lions",
+        "Golden Deer",
+        "Ashen Wolves",
+        "Black Eagles"
+      ],
+      "answer": "Black Eagles",
+      "aliases": [
+        "black eagles"
+      ],
+      "explanation": "Edelgard memimpin Black Eagles."
+    },
+    {
+      "id": "TGAME-0105",
+      "no": 105,
+      "concept": "games:fire-emblem-weapon-triangle-sword-axe",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fire-emblem",
+        "nintendo"
+      ],
+      "prompt": "Di weapon triangle klasik Fire Emblem, pedang unggul atas senjata apa?",
+      "choices": [
+        "Kapak",
+        "Tombak",
+        "Busur",
+        "Tome"
+      ],
+      "answer": "Kapak",
+      "aliases": [
+        "kapak"
+      ],
+      "explanation": "Pedang mengalahkan kapak, kapak mengalahkan tombak, dan tombak mengalahkan pedang."
+    },
+    {
+      "id": "TGAME-0106",
+      "no": 106,
+      "concept": "games:xenoblade-shulk-monado",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "xenoblade",
+        "nintendo"
+      ],
+      "prompt": "Apa nama pedang merah Shulk di Xenoblade Chronicles?",
+      "choices": [
+        "Aegis",
+        "Monado",
+        "Falchion",
+        "Master Sword"
+      ],
+      "answer": "Monado",
+      "aliases": [
+        "monado"
+      ],
+      "explanation": "Monado membuat Shulk bisa melihat masa depan sekilas."
+    },
+    {
+      "id": "TGAME-0107",
+      "no": 107,
+      "concept": "games:xenoblade-3-noah",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "xenoblade",
+        "nintendo"
+      ],
+      "prompt": "Siapa protagonis pendekar Keves di Xenoblade Chronicles 3?",
+      "choices": [
+        "Rex",
+        "Shulk",
+        "Noah",
+        "Lao"
+      ],
+      "answer": "Noah",
+      "aliases": [
+        "noah"
+      ],
+      "explanation": "Noah adalah salah satu dari dua protagonis utama."
+    },
+    {
+      "id": "TGAME-0108",
+      "no": 108,
+      "concept": "games:pikmin-captain-olimar",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pikmin",
+        "nintendo"
+      ],
+      "prompt": "Kapten Hocotatian mana yang pertama memimpin Pikmin?",
+      "choices": [
+        "Captain Falcon",
+        "Louie",
+        "Alph",
+        "Captain Olimar"
+      ],
+      "answer": "Captain Olimar",
+      "aliases": [
+        "captain olimar"
+      ],
+      "explanation": "Olimar jatuh dan bertemu Pikmin."
+    },
+    {
+      "id": "TGAME-0109",
+      "no": 109,
+      "concept": "games:red-pikmin-fire-resistant",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pikmin",
+        "nintendo"
+      ],
+      "prompt": "Tipe Pikmin mana yang tahan api?",
+      "choices": [
+        "Red Pikmin",
+        "Blue Pikmin",
+        "Yellow Pikmin",
+        "Winged Pikmin"
+      ],
+      "answer": "Red Pikmin",
+      "aliases": [
+        "red pikmin"
+      ],
+      "explanation": "Red Pikmin bisa menahan api."
+    },
+    {
+      "id": "TGAME-0110",
+      "no": 110,
+      "concept": "games:zelda-wind-waker-great-sea",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "Di The Wind Waker, Link berlayar di laut apa?",
+      "choices": [
+        "The Sand Sea",
+        "The Great Sea",
+        "The Sea of Clouds",
+        "The Zora Sea"
+      ],
+      "answer": "The Great Sea",
+      "aliases": [
+        "the great sea"
+      ],
+      "explanation": "The Great Sea menutupi Hyrule yang tenggelam."
+    },
+    {
+      "id": "TGAME-0111",
+      "no": 111,
+      "concept": "games:god-of-war-ares",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "god-of-war",
+        "playstation"
+      ],
+      "prompt": "Dewa Yunani mana yang jadi musuh utama Kratos di God of War pertama?",
+      "choices": [
+        "Zeus",
+        "Hades",
+        "Ares",
+        "Poseidon"
+      ],
+      "answer": "Ares",
+      "aliases": [
+        "ares"
+      ],
+      "explanation": "Kratos membalas dendam kepada Ares."
+    },
+    {
+      "id": "TGAME-0112",
+      "no": 112,
+      "concept": "games:god-of-war-2018-norse",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "god-of-war",
+        "playstation"
+      ],
+      "prompt": "God of War (2018) memindahkan Kratos ke mitologi apa?",
+      "choices": [
+        "Mitologi Mesir",
+        "Mitologi Jepang",
+        "Mitologi Aztek",
+        "Mitologi Norse"
+      ],
+      "answer": "Mitologi Norse",
+      "aliases": [
+        "mitologi norse"
+      ],
+      "explanation": "Game 2018 itu berlatar di alam Norse."
+    },
+    {
+      "id": "TGAME-0113",
+      "no": 113,
+      "concept": "games:uncharted-nathan-drake",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "Siapa protagonis pemburu harta karun seri Uncharted?",
+      "choices": [
+        "Nathan Drake",
+        "Joel Miller",
+        "Desmond Miles",
+        "Lara Croft"
+      ],
+      "answer": "Nathan Drake",
+      "aliases": [
+        "nathan drake"
+      ],
+      "explanation": "Nathan Drake membintangi game utama Uncharted."
+    },
+    {
+      "id": "TGAME-0114",
+      "no": 114,
+      "concept": "games:uncharted-4-sam-drake",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "Di Uncharted 4, siapa nama kakak Nathan Drake?",
+      "choices": [
+        "Victor Sullivan",
+        "Sam Drake",
+        "Rafe Adler",
+        "Harry Flynn"
+      ],
+      "answer": "Sam Drake",
+      "aliases": [
+        "sam drake"
+      ],
+      "explanation": "Sam menarik Nathan kembali berburu harta karun."
+    },
+    {
+      "id": "TGAME-0115",
+      "no": 115,
+      "concept": "games:uncharted-elena-fisher",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "Jurnalis mana yang jadi pasangan dan kemudian istri Nathan Drake di Uncharted?",
+      "choices": [
+        "Chloe Frazer",
+        "Nadine Ross",
+        "Elena Fisher",
+        "Marlowe"
+      ],
+      "answer": "Elena Fisher",
+      "aliases": [
+        "elena fisher"
+      ],
+      "explanation": "Elena Fisher adalah jurnalis dan petualang."
+    },
+    {
+      "id": "TGAME-0116",
+      "no": 116,
+      "concept": "games:last-of-us-ellie-immune",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "the-last-of-us",
+        "playstation"
+      ],
+      "prompt": "Di The Last of Us, kenapa Ellie sangat penting bagi Fireflies?",
+      "choices": [
+        "Dia tahu resep obat",
+        "Dia memimpin Fireflies",
+        "Dia kebal peluru",
+        "Dia kebal terhadap infeksi"
+      ],
+      "answer": "Dia kebal terhadap infeksi",
+      "aliases": [
+        "dia kebal terhadap infeksi"
+      ],
+      "explanation": "Kekebalan Ellie bisa menghasilkan vaksin."
+    },
+    {
+      "id": "TGAME-0117",
+      "no": 117,
+      "concept": "games:last-of-us-cordyceps",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "the-last-of-us",
+        "playstation"
+      ],
+      "prompt": "Jamur apa yang menyebabkan wabah di The Last of Us?",
+      "choices": [
+        "Cordyceps",
+        "Aspergillus",
+        "Penicillium",
+        "Candida"
+      ],
+      "answer": "Cordyceps",
+      "aliases": [
+        "cordyceps"
+      ],
+      "explanation": "Cordyceps bermutasi menginfeksi otak manusia."
+    },
+    {
+      "id": "TGAME-0118",
+      "no": 118,
+      "concept": "games:last-of-us-part2-abby",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "the-last-of-us",
+        "playstation"
+      ],
+      "prompt": "Siapa protagonis playable pendamping Ellie di The Last of Us Part II?",
+      "choices": [
+        "Dina",
+        "Abby Anderson",
+        "Lev",
+        "Mel"
+      ],
+      "answer": "Abby Anderson",
+      "aliases": [
+        "abby anderson"
+      ],
+      "explanation": "Kisah Abby berjalan sejajar dengan Ellie."
+    },
+    {
+      "id": "TGAME-0119",
+      "no": 119,
+      "concept": "games:horizon-aloy",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "horizon",
+        "playstation"
+      ],
+      "prompt": "Siapa protagonis pemburu mesin Horizon Zero Dawn?",
+      "choices": [
+        "Senua",
+        "Jesse Faden",
+        "Aloy",
+        "Amicia"
+      ],
+      "answer": "Aloy",
+      "aliases": [
+        "aloy"
+      ],
+      "explanation": "Aloy adalah pemburu Nora yang dikucilkan."
+    },
+    {
+      "id": "TGAME-0120",
+      "no": 120,
+      "concept": "games:horizon-tallneck-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "horizon",
+        "playstation"
+      ],
+      "prompt": "Di Horizon, memanjat mesin apa yang membuka peta sekitar?",
+      "choices": [
+        "Thunderjaw",
+        "Sawtooth",
+        "Stormbird",
+        "Tallneck"
+      ],
+      "answer": "Tallneck",
+      "aliases": [
+        "tallneck"
+      ],
+      "explanation": "Meng-override Tallneck membuka data peta."
+    },
+    {
+      "id": "TGAME-0121",
+      "no": 121,
+      "concept": "games:horizon-sylens",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "horizon",
+        "playstation"
+      ],
+      "prompt": "Cendekiawan misterius mana yang memanipulasi peristiwa dari bayangan di seri Horizon?",
+      "choices": [
+        "Sylens",
+        "Rost",
+        "Erend",
+        "Varl"
+      ],
+      "answer": "Sylens",
+      "aliases": [
+        "sylens"
+      ],
+      "explanation": "Sylens mengejar pengetahuan tentang Old Ones."
+    },
+    {
+      "id": "TGAME-0122",
+      "no": 122,
+      "concept": "games:ghost-of-tsushima-jin-sakai",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ghost-of-tsushima",
+        "playstation"
+      ],
+      "prompt": "Siapa protagonis samurai Ghost of Tsushima?",
+      "choices": [
+        "Kazuma Kiryu",
+        "Jin Sakai",
+        "Sekiro",
+        "William Adams"
+      ],
+      "answer": "Jin Sakai",
+      "aliases": [
+        "jin sakai"
+      ],
+      "explanation": "Jin Sakai mempertahankan Tsushima dari Mongol."
+    },
+    {
+      "id": "TGAME-0123",
+      "no": 123,
+      "concept": "games:ghost-of-tsushima-sucker-punch",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ghost-of-tsushima",
+        "playstation"
+      ],
+      "prompt": "Studio mana yang mengembangkan Ghost of Tsushima?",
+      "choices": [
+        "Bend Studio",
+        "Insomniac Games",
+        "Sucker Punch Productions",
+        "Guerrilla Games"
+      ],
+      "answer": "Sucker Punch Productions",
+      "aliases": [
+        "sucker punch productions"
+      ],
+      "explanation": "Sucker Punch juga membuat seri inFamous."
+    },
+    {
+      "id": "TGAME-0124",
+      "no": 124,
+      "concept": "games:ratchet-clank-robot",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ratchet-and-clank",
+        "playstation"
+      ],
+      "prompt": "Teman robot kecil Ratchet bernama apa?",
+      "choices": [
+        "Daxter",
+        "Sparx",
+        "Orbot",
+        "Clank"
+      ],
+      "answer": "Clank",
+      "aliases": [
+        "clank"
+      ],
+      "explanation": "Clank menumpang di punggung Ratchet."
+    },
+    {
+      "id": "TGAME-0125",
+      "no": 125,
+      "concept": "games:ratchet-ryno-weapon",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ratchet-and-clank",
+        "playstation"
+      ],
+      "prompt": "Seri senjata yang terkenal terlalu kuat di Ratchet & Clank disingkat apa?",
+      "choices": [
+        "RYNO",
+        "BFG",
+        "MIRV",
+        "ZPG"
+      ],
+      "answer": "RYNO",
+      "aliases": [
+        "ryno"
+      ],
+      "explanation": "RYNO adalah singkatan Rip Ya a New One."
+    },
+    {
+      "id": "TGAME-0126",
+      "no": 126,
+      "concept": "games:jak-daxter-ottsel",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "jak-and-daxter",
+        "playstation"
+      ],
+      "prompt": "Di Jak and Daxter, Daxter berubah menjadi makhluk apa?",
+      "choices": [
+        "Wombat",
+        "Ottsel",
+        "Lemur",
+        "Ferret"
+      ],
+      "answer": "Ottsel",
+      "aliases": [
+        "ottsel"
+      ],
+      "explanation": "Ottsel adalah gabungan otter dan weasel."
+    },
+    {
+      "id": "TGAME-0127",
+      "no": 127,
+      "concept": "games:jak-precursor-orbs",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "jak-and-daxter",
+        "playstation"
+      ],
+      "prompt": "Orb koleksi apa yang dikumpulkan Jak dan Daxter di game pertama mereka?",
+      "choices": [
+        "Power Cells",
+        "Eco Crystals",
+        "Precursor Orbs",
+        "Lums"
+      ],
+      "answer": "Precursor Orbs",
+      "aliases": [
+        "precursor orbs"
+      ],
+      "explanation": "Precursor Orbs adalah koleksi penting."
+    },
+    {
+      "id": "TGAME-0128",
+      "no": 128,
+      "concept": "games:sly-cooper-raccoon",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sly-cooper",
+        "playstation"
+      ],
+      "prompt": "Sly Cooper adalah hewan apa?",
+      "choices": [
+        "Rubah",
+        "Kucing",
+        "Sigung",
+        "Rakun"
+      ],
+      "answer": "Rakun",
+      "aliases": [
+        "rakun"
+      ],
+      "explanation": "Sly adalah rakun pencuri ulung."
+    },
+    {
+      "id": "TGAME-0129",
+      "no": 129,
+      "concept": "games:sly-cooper-bentley-turtle",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sly-cooper",
+        "playstation"
+      ],
+      "prompt": "Di geng Sly Cooper, siapa kura-kura peretas dan perencana?",
+      "choices": [
+        "Bentley",
+        "Murray",
+        "Carmelita",
+        "Clockwerk"
+      ],
+      "answer": "Bentley",
+      "aliases": [
+        "bentley"
+      ],
+      "explanation": "Bentley merencanakan pencurian geng itu."
+    },
+    {
+      "id": "TGAME-0130",
+      "no": 130,
+      "concept": "games:bloodborne-trick-weapons",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "bloodborne",
+        "playstation"
+      ],
+      "prompt": "Senjata pemburu Bloodborne yang bisa berubah bentuk disebut apa?",
+      "choices": [
+        "Ashes of War",
+        "Trick weapons",
+        "Gunblades",
+        "Keyblades"
+      ],
+      "answer": "Trick weapons",
+      "aliases": [
+        "trick weapons"
+      ],
+      "explanation": "Trick weapons berganti antara dua bentuk."
+    },
+    {
+      "id": "TGAME-0131",
+      "no": 131,
+      "concept": "games:bloodborne-fromsoftware",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "bloodborne",
+        "playstation"
+      ],
+      "prompt": "Studio mana yang mengembangkan Bloodborne?",
+      "choices": [
+        "Team Ninja",
+        "PlatinumGames",
+        "FromSoftware",
+        "Shift Up"
+      ],
+      "answer": "FromSoftware",
+      "aliases": [
+        "fromsoftware"
+      ],
+      "explanation": "FromSoftware juga menciptakan Dark Souls."
+    },
+    {
+      "id": "TGAME-0132",
+      "no": 132,
+      "concept": "games:demons-souls-nexus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "demons-souls",
+        "playstation"
+      ],
+      "prompt": "Apa nama area hub di Demon's Souls?",
+      "choices": [
+        "Firelink Shrine",
+        "Majula",
+        "The Hunter's Dream",
+        "The Nexus"
+      ],
+      "answer": "The Nexus",
+      "aliases": [
+        "the nexus"
+      ],
+      "explanation": "The Nexus menghubungkan archstone."
+    },
+    {
+      "id": "TGAME-0133",
+      "no": 133,
+      "concept": "games:demons-souls-remake-bluepoint",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "demons-souls",
+        "playstation"
+      ],
+      "prompt": "Studio mana yang membuat remake Demon's Souls untuk PlayStation 5?",
+      "choices": [
+        "Bluepoint Games",
+        "Housemarque",
+        "Bend Studio",
+        "Pixelopus"
+      ],
+      "answer": "Bluepoint Games",
+      "aliases": [
+        "bluepoint games"
+      ],
+      "explanation": "Bluepoint dikenal dengan remake berkualitas tinggi."
+    },
+    {
+      "id": "TGAME-0134",
+      "no": 134,
+      "concept": "games:god-of-war-ragnarok-odin",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "god-of-war",
+        "playstation"
+      ],
+      "prompt": "Di God of War Ragnarok, siapa All-Father penguasa Asgard?",
+      "choices": [
+        "Thor",
+        "Odin",
+        "Tyr",
+        "Baldur"
+      ],
+      "answer": "Odin",
+      "aliases": [
+        "odin"
+      ],
+      "explanation": "Odin memerintah Asgard dan Aesir."
+    },
+    {
+      "id": "TGAME-0135",
+      "no": 135,
+      "concept": "games:uncharted-2-shambhala",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "Di Uncharted 2, Nathan Drake mencari kota legendaris apa?",
+      "choices": [
+        "El Dorado",
+        "Iram of the Pillars",
+        "Shambhala",
+        "Libertalia"
+      ],
+      "answer": "Shambhala",
+      "aliases": [
+        "shambhala"
+      ],
+      "explanation": "Shambhala menyimpan Cintamani Stone."
+    },
+    {
+      "id": "TGAME-0136",
+      "no": 136,
+      "concept": "games:halo-cortana-ai",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "Siapa nama teman AI Master Chief di Halo?",
+      "choices": [
+        "EDI",
+        "343 Guilty Spark",
+        "Serina",
+        "Cortana"
+      ],
+      "answer": "Cortana",
+      "aliases": [
+        "cortana"
+      ],
+      "explanation": "Cortana membantu Master Chief di sebagian besar seri."
+    },
+    {
+      "id": "TGAME-0137",
+      "no": 137,
+      "concept": "games:halo-elites-sangheili",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "Elite Covenant di Halo berasal dari spesies apa?",
+      "choices": [
+        "Sangheili",
+        "Jiralhanae",
+        "Unggoy",
+        "Kig-Yar"
+      ],
+      "answer": "Sangheili",
+      "aliases": [
+        "sangheili"
+      ],
+      "explanation": "Elite adalah Sangheili."
+    },
+    {
+      "id": "TGAME-0138",
+      "no": 138,
+      "concept": "games:halo-original-developer-bungie",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "Studio mana yang menciptakan seri Halo?",
+      "choices": [
+        "343 Industries",
+        "Bungie",
+        "Gearbox Software",
+        "Respawn Entertainment"
+      ],
+      "answer": "Bungie",
+      "aliases": [
+        "bungie"
+      ],
+      "explanation": "Bungie menciptakan Halo sebelum pindah ke Destiny."
+    },
+    {
+      "id": "TGAME-0139",
+      "no": 139,
+      "concept": "games:halo-infinite-zeta-halo",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "Halo Infinite berlatar di instalasi cincin mana?",
+      "choices": [
+        "Alpha Halo",
+        "Delta Halo",
+        "Zeta Halo",
+        "Gamma Halo"
+      ],
+      "answer": "Zeta Halo",
+      "aliases": [
+        "zeta halo"
+      ],
+      "explanation": "Zeta Halo adalah Installation 07."
+    },
+    {
+      "id": "TGAME-0140",
+      "no": 140,
+      "concept": "games:gears-marcus-fenix",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "Siapa protagonis utama trilogi Gears of War asli?",
+      "choices": [
+        "Dominic Santiago",
+        "Augustus Cole",
+        "JD Fenix",
+        "Marcus Fenix"
+      ],
+      "answer": "Marcus Fenix",
+      "aliases": [
+        "marcus fenix"
+      ],
+      "explanation": "Marcus Fenix memimpin Delta Squad."
+    },
+    {
+      "id": "TGAME-0141",
+      "no": 141,
+      "concept": "games:gears-locust-horde",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "Musuh bawah tanah apa yang dilawan manusia di Gears of War?",
+      "choices": [
+        "Locust Horde",
+        "Covenant",
+        "Reapers",
+        "Helghast"
+      ],
+      "answer": "Locust Horde",
+      "aliases": [
+        "locust horde"
+      ],
+      "explanation": "Locust muncul dari bawah permukaan Sera."
+    },
+    {
+      "id": "TGAME-0142",
+      "no": 142,
+      "concept": "games:gears-lancer-chainsaw",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "Apa yang terpasang di bawah laras senapan Lancer ikonik Gears of War?",
+      "choices": [
+        "Penyembur api",
+        "Gergaji mesin",
+        "Kait grappling",
+        "Hanya bayonet"
+      ],
+      "answer": "Gergaji mesin",
+      "aliases": [
+        "gergaji mesin"
+      ],
+      "explanation": "Chainsaw bayonet Lancer adalah ciri khas seri ini."
+    },
+    {
+      "id": "TGAME-0143",
+      "no": 143,
+      "concept": "games:gears-original-developer-epic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "Studio mana yang menciptakan Gears of War?",
+      "choices": [
+        "The Coalition",
+        "id Software",
+        "Epic Games",
+        "People Can Fly"
+      ],
+      "answer": "Epic Games",
+      "aliases": [
+        "epic games"
+      ],
+      "explanation": "Epic Games menciptakan Gears sebelum diambil alih The Coalition."
+    },
+    {
+      "id": "TGAME-0144",
+      "no": 144,
+      "concept": "games:forza-horizon-5-mexico",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "forza",
+        "xbox"
+      ],
+      "prompt": "Forza Horizon 5 berlatar di negara mana?",
+      "choices": [
+        "Australia",
+        "Inggris",
+        "Jepang",
+        "Meksiko"
+      ],
+      "answer": "Meksiko",
+      "aliases": [
+        "meksiko"
+      ],
+      "explanation": "Festival Horizon 5 berlangsung di Meksiko."
+    },
+    {
+      "id": "TGAME-0145",
+      "no": 145,
+      "concept": "games:forza-motorsport-turn10",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "forza",
+        "xbox"
+      ],
+      "prompt": "Studio mana yang menciptakan seri Forza Motorsport?",
+      "choices": [
+        "Turn 10 Studios",
+        "Playground Games",
+        "Polyphony Digital",
+        "Codemasters"
+      ],
+      "answer": "Turn 10 Studios",
+      "aliases": [
+        "turn 10 studios"
+      ],
+      "explanation": "Playground Games membuat Forza Horizon."
+    },
+    {
+      "id": "TGAME-0146",
+      "no": 146,
+      "concept": "games:fable-albion",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fable",
+        "xbox"
+      ],
+      "prompt": "Seri Fable berlatar di negeri mana?",
+      "choices": [
+        "Tamriel",
+        "Albion",
+        "Ferelden",
+        "Hyrule"
+      ],
+      "answer": "Albion",
+      "aliases": [
+        "albion"
+      ],
+      "explanation": "Albion adalah kerajaan dongeng Fable."
+    },
+    {
+      "id": "TGAME-0147",
+      "no": 147,
+      "concept": "games:fable-lionhead-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fable",
+        "xbox"
+      ],
+      "prompt": "Studio mana yang menciptakan seri Fable?",
+      "choices": [
+        "Rare",
+        "BioWare",
+        "Lionhead Studios",
+        "Obsidian Entertainment"
+      ],
+      "answer": "Lionhead Studios",
+      "aliases": [
+        "lionhead studios"
+      ],
+      "explanation": "Lionhead ikut didirikan Peter Molyneux."
+    },
+    {
+      "id": "TGAME-0148",
+      "no": 148,
+      "concept": "games:sonic-tails-fox",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "Teman rubah berekor dua Sonic bernama apa?",
+      "choices": [
+        "Knuckles",
+        "Amy",
+        "Cream",
+        "Tails"
+      ],
+      "answer": "Tails",
+      "aliases": [
+        "tails"
+      ],
+      "explanation": "Miles 'Tails' Prower terbang dengan ekor kembarnya."
+    },
+    {
+      "id": "TGAME-0149",
+      "no": 149,
+      "concept": "games:sonic-doctor-eggman",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "Siapa musuh berkumis Sonic the Hedgehog?",
+      "choices": [
+        "Dr. Eggman",
+        "Dr. Wily",
+        "Dr. Cortex",
+        "Dr. Nefarious"
+      ],
+      "answer": "Dr. Eggman",
+      "aliases": [
+        "dr. eggman"
+      ],
+      "explanation": "Dr. Eggman membangun pasukan robot untuk menghentikan Sonic."
+    },
+    {
+      "id": "TGAME-0150",
+      "no": 150,
+      "concept": "games:sonic-rings-protect",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "Di game Sonic klasik, mengumpulkan apa yang membuat Sonic selamat dari satu serangan?",
+      "choices": [
+        "Chaos Emeralds",
+        "Ring emas",
+        "Nyawa",
+        "Bintang"
+      ],
+      "answer": "Ring emas",
+      "aliases": [
+        "ring emas"
+      ],
+      "explanation": "Kehilangan ring lebih baik daripada kehilangan nyawa."
+    },
+    {
+      "id": "TGAME-0151",
+      "no": 151,
+      "concept": "games:sonic-knuckles-master-emerald",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "Knuckles the Echidna menjaga permata raksasa apa?",
+      "choices": [
+        "Chaos Emerald",
+        "Time Stone",
+        "Master Emerald",
+        "Phantom Ruby"
+      ],
+      "answer": "Master Emerald",
+      "aliases": [
+        "master emerald"
+      ],
+      "explanation": "Knuckles melindungi Master Emerald di Angel Island."
+    },
+    {
+      "id": "TGAME-0152",
+      "no": 152,
+      "concept": "games:yakuza-kazuma-kiryu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "yakuza",
+        "sega"
+      ],
+      "prompt": "Siapa protagonis lama seri Yakuza?",
+      "choices": [
+        "Goro Majima",
+        "Ichiban Kasuga",
+        "Akira Nishikiyama",
+        "Kazuma Kiryu"
+      ],
+      "answer": "Kazuma Kiryu",
+      "aliases": [
+        "kazuma kiryu"
+      ],
+      "explanation": "Kiryu adalah Dragon of Dojima."
+    },
+    {
+      "id": "TGAME-0153",
+      "no": 153,
+      "concept": "games:yakuza-kamurocho",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "yakuza",
+        "sega"
+      ],
+      "prompt": "Distrik fiksi Tokyo mana yang jadi latar utama kebanyakan game Yakuza?",
+      "choices": [
+        "Kamurocho",
+        "Shibuya",
+        "Akihabara",
+        "Sotenbori"
+      ],
+      "answer": "Kamurocho",
+      "aliases": [
+        "kamurocho"
+      ],
+      "explanation": "Kamurocho dimodelkan dari Kabukicho."
+    },
+    {
+      "id": "TGAME-0154",
+      "no": 154,
+      "concept": "games:like-a-dragon-ichiban-kasuga",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "yakuza",
+        "sega"
+      ],
+      "prompt": "Siapa protagonis Yakuza: Like a Dragon?",
+      "choices": [
+        "Kazuma Kiryu",
+        "Ichiban Kasuga",
+        "Takayuki Yagami",
+        "Masayoshi Tanimura"
+      ],
+      "answer": "Ichiban Kasuga",
+      "aliases": [
+        "ichiban kasuga"
+      ],
+      "explanation": "Ichiban membayangkan pertarungan seperti game role-playing."
+    },
+    {
+      "id": "TGAME-0155",
+      "no": 155,
+      "concept": "games:persona-3-dark-hour",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "persona",
+        "atlus"
+      ],
+      "prompt": "Di Persona 3, apa nama jam tersembunyi di antara hari?",
+      "choices": [
+        "Midnight Channel",
+        "Metaverse",
+        "Dark Hour",
+        "TV World"
+      ],
+      "answer": "Dark Hour",
+      "aliases": [
+        "dark hour"
+      ],
+      "explanation": "Shadow berkeliaran saat Dark Hour."
+    },
+    {
+      "id": "TGAME-0156",
+      "no": 156,
+      "concept": "games:persona-4-inaba",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "persona",
+        "atlus"
+      ],
+      "prompt": "Persona 4 berlatar di kota pedesaan Jepang mana?",
+      "choices": [
+        "Iwatodai",
+        "Sumaru City",
+        "Okina City",
+        "Inaba"
+      ],
+      "answer": "Inaba",
+      "aliases": [
+        "inaba"
+      ],
+      "explanation": "Investigation Team tinggal di Inaba."
+    },
+    {
+      "id": "TGAME-0157",
+      "no": 157,
+      "concept": "games:persona-velvet-room-igor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "persona",
+        "atlus"
+      ],
+      "prompt": "Siapa yang mengawasi Velvet Room di seri Persona?",
+      "choices": [
+        "Igor",
+        "Philemon",
+        "Nyarlathotep",
+        "Lavenza"
+      ],
+      "answer": "Igor",
+      "aliases": [
+        "igor"
+      ],
+      "explanation": "Igor menyambut tamu di Velvet Room."
+    },
+    {
+      "id": "TGAME-0158",
+      "no": 158,
+      "concept": "games:resident-evil-jill-valentine",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "capcom"
+      ],
+      "prompt": "Petugas S.T.A.R.S. mana yang menjadi salah satu dari dua protagonis utama yang bisa dipilih di awal Resident Evil pertama?",
+      "choices": [
+        "Claire Redfield",
+        "Jill Valentine",
+        "Ada Wong",
+        "Rebecca Chambers"
+      ],
+      "answer": "Jill Valentine",
+      "aliases": [
+        "jill valentine"
+      ],
+      "explanation": "Jill Valentine menjelajahi Spencer Mansion."
+    },
+    {
+      "id": "TGAME-0159",
+      "no": 159,
+      "concept": "games:resident-evil-4-ashley-graham",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "capcom"
+      ],
+      "prompt": "Di Resident Evil 4, Leon S. Kennedy harus menyelamatkan siapa?",
+      "choices": [
+        "Sherry Birkin",
+        "Moira Burton",
+        "Ashley Graham",
+        "Helena Harper"
+      ],
+      "answer": "Ashley Graham",
+      "aliases": [
+        "ashley graham"
+      ],
+      "explanation": "Ashley adalah putri presiden."
+    },
+    {
+      "id": "TGAME-0160",
+      "no": 160,
+      "concept": "games:resident-evil-village-dimitrescu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "capcom"
+      ],
+      "prompt": "Wanita menjulang mana yang memerintah kastil di Resident Evil Village?",
+      "choices": [
+        "Mother Miranda",
+        "Donna Beneviento",
+        "Mia Winters",
+        "Alcina Dimitrescu"
+      ],
+      "answer": "Alcina Dimitrescu",
+      "aliases": [
+        "alcina dimitrescu"
+      ],
+      "explanation": "Lady Dimitrescu memburu Ethan di kastilnya."
+    },
+    {
+      "id": "TGAME-0161",
+      "no": 161,
+      "concept": "games:street-fighter-chun-li",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "street-fighter",
+        "capcom"
+      ],
+      "prompt": "Petarung Street Fighter mana yang terkenal dengan Lightning Kick?",
+      "choices": [
+        "Chun-Li",
+        "Cammy",
+        "Sakura",
+        "Ibuki"
+      ],
+      "answer": "Chun-Li",
+      "aliases": [
+        "chun-li"
+      ],
+      "explanation": "Hyakuretsukyaku Chun-Li adalah Lightning Kick."
+    },
+    {
+      "id": "TGAME-0162",
+      "no": 162,
+      "concept": "games:street-fighter-ii-release-1991",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "street-fighter",
+        "capcom"
+      ],
+      "prompt": "Tahun berapa Street Fighter II pertama rilis di arcade?",
+      "choices": [
+        "1987",
+        "1991",
+        "1993",
+        "1995"
+      ],
+      "answer": "1991",
+      "aliases": [
+        "1991"
+      ],
+      "explanation": "Street Fighter II mendefinisikan booming game fighting pada 1991."
+    },
+    {
+      "id": "TGAME-0163",
+      "no": 163,
+      "concept": "games:street-fighter-m-bison-shadaloo",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "street-fighter",
+        "capcom"
+      ],
+      "prompt": "Siapa pemimpin organisasi kriminal Shadaloo di Street Fighter?",
+      "choices": [
+        "Akuma",
+        "Sagat",
+        "M. Bison",
+        "Gill"
+      ],
+      "answer": "M. Bison",
+      "aliases": [
+        "m. bison"
+      ],
+      "explanation": "M. Bison menggunakan Psycho Power."
+    },
+    {
+      "id": "TGAME-0164",
+      "no": 164,
+      "concept": "games:mega-man-doctor-light",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mega-man",
+        "capcom"
+      ],
+      "prompt": "Ilmuwan mana yang menciptakan Mega Man?",
+      "choices": [
+        "Dr. Wily",
+        "Dr. Eggman",
+        "Dr. Cossack",
+        "Dr. Light"
+      ],
+      "answer": "Dr. Light",
+      "aliases": [
+        "dr. light"
+      ],
+      "explanation": "Dr. Thomas Light membangun Mega Man."
+    },
+    {
+      "id": "TGAME-0165",
+      "no": 165,
+      "concept": "games:mega-man-x-zero",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mega-man",
+        "capcom"
+      ],
+      "prompt": "Di Mega Man X, siapa partner berzirah merah X?",
+      "choices": [
+        "Zero",
+        "Axl",
+        "Proto Man",
+        "Bass"
+      ],
+      "answer": "Zero",
+      "aliases": [
+        "zero"
+      ],
+      "explanation": "Zero bertarung bersama X sebagai Maverick Hunter."
+    },
+    {
+      "id": "TGAME-0166",
+      "no": 166,
+      "concept": "games:monster-hunter-rathalos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "monster-hunter",
+        "capcom"
+      ],
+      "prompt": "Wyvern terbang merah mana yang jadi monster flagship Monster Hunter?",
+      "choices": [
+        "Rathian",
+        "Rathalos",
+        "Diablos",
+        "Tigrex"
+      ],
+      "answer": "Rathalos",
+      "aliases": [
+        "rathalos"
+      ],
+      "explanation": "Rathalos adalah King of the Skies."
+    },
+    {
+      "id": "TGAME-0167",
+      "no": 167,
+      "concept": "games:monster-hunter-great-sword-charge",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "monster-hunter",
+        "capcom"
+      ],
+      "prompt": "Senjata Monster Hunter mana yang dikenal dengan tebasan charge lambat tapi kuat?",
+      "choices": [
+        "Long Sword",
+        "Dual Blades",
+        "Great Sword",
+        "Insect Glaive"
+      ],
+      "answer": "Great Sword",
+      "aliases": [
+        "great sword"
+      ],
+      "explanation": "Great Sword di-charge untuk serangan besar."
+    },
+    {
+      "id": "TGAME-0168",
+      "no": 168,
+      "concept": "games:devil-may-cry-vergil-twin",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "devil-may-cry",
+        "capcom"
+      ],
+      "prompt": "Siapa nama saudara kembar Dante di Devil May Cry?",
+      "choices": [
+        "Nero",
+        "Sparda",
+        "Credo",
+        "Vergil"
+      ],
+      "answer": "Vergil",
+      "aliases": [
+        "vergil"
+      ],
+      "explanation": "Vergil mengejar kekuatan di atas segalanya."
+    },
+    {
+      "id": "TGAME-0169",
+      "no": 169,
+      "concept": "games:final-fantasy-vii-midgar",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Final Fantasy VII dibuka di kota industri mana?",
+      "choices": [
+        "Midgar",
+        "Junon",
+        "Nibelheim",
+        "Costa del Sol"
+      ],
+      "answer": "Midgar",
+      "aliases": [
+        "midgar"
+      ],
+      "explanation": "Midgar dikuasai perusahaan Shinra."
+    },
+    {
+      "id": "TGAME-0170",
+      "no": 170,
+      "concept": "games:final-fantasy-x-tidus-blitzball",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Protagonis Final Fantasy X mana yang bintang pemain blitzball?",
+      "choices": [
+        "Seymour",
+        "Tidus",
+        "Auron",
+        "Kimahri"
+      ],
+      "answer": "Tidus",
+      "aliases": [
+        "tidus"
+      ],
+      "explanation": "Tidus bermain untuk Zanarkand Abes."
+    },
+    {
+      "id": "TGAME-0171",
+      "no": 171,
+      "concept": "games:final-fantasy-xiv-eorzea",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Final Fantasy XIV utamanya berlatar di alam mana?",
+      "choices": [
+        "Ivalice",
+        "Vana'diel",
+        "Eorzea",
+        "Spira"
+      ],
+      "answer": "Eorzea",
+      "aliases": [
+        "eorzea"
+      ],
+      "explanation": "Eorzea adalah rumah city-state Hydaelyn."
+    },
+    {
+      "id": "TGAME-0172",
+      "no": 172,
+      "concept": "games:final-fantasy-xvi-clive-rosfield",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Siapa protagonis Final Fantasy XVI?",
+      "choices": [
+        "Noctis Lucis Caelum",
+        "Lightning",
+        "Vaan",
+        "Clive Rosfield"
+      ],
+      "answer": "Clive Rosfield",
+      "aliases": [
+        "clive rosfield"
+      ],
+      "explanation": "Clive membalas dendam di Valisthea."
+    },
+    {
+      "id": "TGAME-0173",
+      "no": 173,
+      "concept": "games:final-fantasy-first-release-1987",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Tahun berapa Final Fantasy pertama rilis di Jepang?",
+      "choices": [
+        "1987",
+        "1985",
+        "1989",
+        "1990"
+      ],
+      "answer": "1987",
+      "aliases": [
+        "1987"
+      ],
+      "explanation": "Final Fantasy rilis di Famicom pada 1987."
+    },
+    {
+      "id": "TGAME-0174",
+      "no": 174,
+      "concept": "games:kingdom-hearts-kairi",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kingdom-hearts",
+        "square-enix"
+      ],
+      "prompt": "Teman Sora dan Riku mana yang salah satu Princesses of Heart di Kingdom Hearts?",
+      "choices": [
+        "Namine",
+        "Kairi",
+        "Xion",
+        "Aqua"
+      ],
+      "answer": "Kairi",
+      "aliases": [
+        "kairi"
+      ],
+      "explanation": "Kairi adalah Princess of Heart."
+    },
+    {
+      "id": "TGAME-0175",
+      "no": 175,
+      "concept": "games:kingdom-hearts-organization-xiii",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "kingdom-hearts",
+        "square-enix"
+      ],
+      "prompt": "Apa nama kelompok Nobody berjubah hitam di Kingdom Hearts?",
+      "choices": [
+        "Organization VII",
+        "The Turks",
+        "Organization XIII",
+        "Avalanche"
+      ],
+      "answer": "Organization XIII",
+      "aliases": [
+        "organization xiii"
+      ],
+      "explanation": "Organization XIII mengejar Kingdom Hearts."
+    },
+    {
+      "id": "TGAME-0176",
+      "no": 176,
+      "concept": "games:kingdom-hearts-king-mickey",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kingdom-hearts",
+        "square-enix"
+      ],
+      "prompt": "Siapa raja Disney Castle di Kingdom Hearts?",
+      "choices": [
+        "King Triton",
+        "Yen Sid",
+        "Scrooge McDuck",
+        "King Mickey"
+      ],
+      "answer": "King Mickey",
+      "aliases": [
+        "king mickey"
+      ],
+      "explanation": "King Mickey memegang Keyblade-nya sendiri."
+    },
+    {
+      "id": "TGAME-0177",
+      "no": 177,
+      "concept": "games:dragon-quest-erdrick",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-quest",
+        "square-enix"
+      ],
+      "prompt": "Pahlawan legendaris mana yang warisannya melintasi trilogi Dragon Quest pertama?",
+      "choices": [
+        "Erdrick",
+        "Eight",
+        "Alena",
+        "Yangus"
+      ],
+      "answer": "Erdrick",
+      "aliases": [
+        "erdrick"
+      ],
+      "explanation": "Erdrick menyelamatkan Alefgard di masa lalu."
+    },
+    {
+      "id": "TGAME-0178",
+      "no": 178,
+      "concept": "games:dragon-quest-yuji-horii",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-quest",
+        "square-enix"
+      ],
+      "prompt": "Siapa pencipta seri Dragon Quest?",
+      "choices": [
+        "Hironobu Sakaguchi",
+        "Yuji Horii",
+        "Tetsuya Nomura",
+        "Shigeru Miyamoto"
+      ],
+      "answer": "Yuji Horii",
+      "aliases": [
+        "yuji horii"
+      ],
+      "explanation": "Yuji Horii merancang Dragon Quest."
+    },
+    {
+      "id": "TGAME-0179",
+      "no": 179,
+      "concept": "games:nier-automata-2b-yorha",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nier",
+        "square-enix"
+      ],
+      "prompt": "Di NieR: Automata, 2B adalah prajurit android organisasi apa?",
+      "choices": [
+        "Shinra",
+        "Avalanche",
+        "YoRHa",
+        "SeeD"
+      ],
+      "answer": "YoRHa",
+      "aliases": [
+        "yorha"
+      ],
+      "explanation": "Android YoRHa melawan machine lifeform demi manusia."
+    },
+    {
+      "id": "TGAME-0180",
+      "no": 180,
+      "concept": "games:chrono-trigger-lavos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "chrono",
+        "square-enix"
+      ],
+      "prompt": "Entitas parasit mana yang mengancam dunia lintas waktu di Chrono Trigger?",
+      "choices": [
+        "Jenova",
+        "Kefka",
+        "Ultimecia",
+        "Lavos"
+      ],
+      "answer": "Lavos",
+      "aliases": [
+        "lavos"
+      ],
+      "explanation": "Kelompok Crono menjelajah waktu untuk menghentikan Lavos."
+    },
+    {
+      "id": "TGAME-0181",
+      "no": 181,
+      "concept": "games:minecraft-villager-emerald-trading",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "minecraft",
+        "villager"
+      ],
+      "prompt": "Item apa yang terutama dipakai villager sebagai mata uang saat berdagang di Minecraft?",
+      "choices": [
+        "Emerald",
+        "Diamond",
+        "Gold Ingot",
+        "Lapis Lazuli"
+      ],
+      "answer": "Emerald",
+      "aliases": [
+        "emerald"
+      ],
+      "explanation": "Villager menukar barang dengan emerald di Minecraft."
+    },
+    {
+      "id": "TGAME-0182",
+      "no": 182,
+      "concept": "games:minecraft-ender-dragon-the-end",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "minecraft",
+        "boss"
+      ],
+      "prompt": "Di dimensi mana kamu melawan Ender Dragon di Minecraft?",
+      "choices": [
+        "The Nether",
+        "The End",
+        "The Overworld",
+        "The Deep Dark"
+      ],
+      "answer": "The End",
+      "aliases": [
+        "the end"
+      ],
+      "explanation": "Ender Dragon dilawan di The End."
+    },
+    {
+      "id": "TGAME-0183",
+      "no": 183,
+      "concept": "games:minecraft-nether-portal-obsidian",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "minecraft",
+        "nether"
+      ],
+      "prompt": "Blok apa yang membentuk bingkai portal Nether di Minecraft?",
+      "choices": [
+        "Bedrock",
+        "Blackstone",
+        "Obsidian",
+        "Basalt"
+      ],
+      "answer": "Obsidian",
+      "aliases": [
+        "obsidian"
+      ],
+      "explanation": "Bingkai portal Nether dibuat dari blok obsidian."
+    },
+    {
+      "id": "TGAME-0184",
+      "no": 184,
+      "concept": "games:roblox-robux-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "roblox",
+        "currency"
+      ],
+      "prompt": "Apa mata uang virtual utama di Roblox?",
+      "choices": [
+        "V-Bucks",
+        "Minecoins",
+        "Simoleons",
+        "Robux"
+      ],
+      "answer": "Robux",
+      "aliases": [
+        "robux"
+      ],
+      "explanation": "Robux adalah mata uang virtual yang dipakai di Roblox."
+    },
+    {
+      "id": "TGAME-0185",
+      "no": 185,
+      "concept": "games:roblox-studio-creation-tool",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "roblox",
+        "creation"
+      ],
+      "prompt": "Apa nama alat resmi untuk membuat experience di Roblox?",
+      "choices": [
+        "Roblox Studio",
+        "Roblox Forge",
+        "Blox Builder",
+        "Studio Blocks"
+      ],
+      "answer": "Roblox Studio",
+      "aliases": [
+        "roblox studio"
+      ],
+      "explanation": "Kreator membuat experience Roblox dengan Roblox Studio."
+    },
+    {
+      "id": "TGAME-0186",
+      "no": 186,
+      "concept": "games:fortnite-battle-bus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale"
+      ],
+      "prompt": "Bagaimana pemain turun ke pulau pada awal pertandingan Fortnite?",
+      "choices": [
+        "Dari pesawat kargo",
+        "Dari Battle Bus",
+        "Lewat portal",
+        "Dari helikopter"
+      ],
+      "answer": "Dari Battle Bus",
+      "aliases": [
+        "dari battle bus"
+      ],
+      "explanation": "Pemain melompat dari Battle Bus di Fortnite."
+    },
+    {
+      "id": "TGAME-0187",
+      "no": 187,
+      "concept": "games:fortnite-victory-royale",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale"
+      ],
+      "prompt": "Frasa apa yang muncul saat kamu memenangkan pertandingan Fortnite Battle Royale?",
+      "choices": [
+        "Winner Winner",
+        "Champion Crown",
+        "Victory Royale",
+        "Last Legend"
+      ],
+      "answer": "Victory Royale",
+      "aliases": [
+        "victory royale"
+      ],
+      "explanation": "Memenangkan pertandingan Fortnite memberi Victory Royale."
+    },
+    {
+      "id": "TGAME-0188",
+      "no": 188,
+      "concept": "games:fortnite-storm-shrinks-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale"
+      ],
+      "prompt": "Apa yang memaksa pemain Fortnite makin berdekatan seiring pertandingan berjalan?",
+      "choices": [
+        "Lava yang naik",
+        "Dinding bergerak",
+        "Meteor jatuh",
+        "The Storm"
+      ],
+      "answer": "The Storm",
+      "aliases": [
+        "the storm"
+      ],
+      "explanation": "The Storm mengecilkan area aman di Fortnite."
+    },
+    {
+      "id": "TGAME-0189",
+      "no": 189,
+      "concept": "games:gta-iv-niko-bellic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "gta",
+        "protagonist"
+      ],
+      "prompt": "Siapa protagonis Grand Theft Auto IV?",
+      "choices": [
+        "Niko Bellic",
+        "Tommy Vercetti",
+        "Michael De Santa",
+        "Franklin Clinton"
+      ],
+      "answer": "Niko Bellic",
+      "aliases": [
+        "niko bellic"
+      ],
+      "explanation": "Niko Bellic adalah protagonis GTA IV."
+    },
+    {
+      "id": "TGAME-0190",
+      "no": 190,
+      "concept": "games:gta-v-los-santos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gta",
+        "city"
+      ],
+      "prompt": "Di kota fiktif mana sebagian besar Grand Theft Auto V berlangsung?",
+      "choices": [
+        "Liberty City",
+        "Los Santos",
+        "Vice City",
+        "San Fierro"
+      ],
+      "answer": "Los Santos",
+      "aliases": [
+        "los santos"
+      ],
+      "explanation": "GTA V terutama berlangsung di Los Santos."
+    },
+    {
+      "id": "TGAME-0191",
+      "no": 191,
+      "concept": "games:gta-vice-city-tommy-vercetti",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "gta",
+        "protagonist"
+      ],
+      "prompt": "Siapa protagonis Grand Theft Auto: Vice City?",
+      "choices": [
+        "Carl Johnson",
+        "Niko Bellic",
+        "Tommy Vercetti",
+        "Trevor Philips"
+      ],
+      "answer": "Tommy Vercetti",
+      "aliases": [
+        "tommy vercetti"
+      ],
+      "explanation": "Tommy Vercetti memimpin GTA: Vice City."
+    },
+    {
+      "id": "TGAME-0192",
+      "no": 192,
+      "concept": "games:red-dead-van-der-linde-gang",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "red-dead",
+        "gang"
+      ],
+      "prompt": "Geng penjahat mana yang diikuti Arthur Morgan di Red Dead Redemption 2?",
+      "choices": [
+        "O'Driscoll Boys",
+        "Lemoyne Raiders",
+        "Geng Del Lobo",
+        "Geng Van der Linde"
+      ],
+      "answer": "Geng Van der Linde",
+      "aliases": [
+        "geng van der linde"
+      ],
+      "explanation": "Arthur ikut geng Van der Linde."
+    },
+    {
+      "id": "TGAME-0193",
+      "no": 193,
+      "concept": "games:red-dead-dead-eye-ability",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "red-dead",
+        "ability"
+      ],
+      "prompt": "Apa nama kemampuan membidik slow-motion di Red Dead Redemption?",
+      "choices": [
+        "Dead Eye",
+        "Eagle Vision",
+        "Focus Shot",
+        "Bullet Time"
+      ],
+      "answer": "Dead Eye",
+      "aliases": [
+        "dead eye"
+      ],
+      "explanation": "Dead Eye memperlambat waktu saat membidik di Red Dead Redemption."
+    },
+    {
+      "id": "TGAME-0194",
+      "no": 194,
+      "concept": "games:witcher-roach-horse",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "witcher",
+        "horse"
+      ],
+      "prompt": "Nama apa yang diberikan Geralt untuk kuda-kudanya di The Witcher?",
+      "choices": [
+        "Kelpie",
+        "Roach",
+        "Shadowmere",
+        "Agro"
+      ],
+      "answer": "Roach",
+      "aliases": [
+        "roach"
+      ],
+      "explanation": "Geralt memanggil kuda-kudanya Roach."
+    },
+    {
+      "id": "TGAME-0195",
+      "no": 195,
+      "concept": "games:witcher-yennefer-sorceress",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "witcher",
+        "character"
+      ],
+      "prompt": "Penyihir kuat mana yang menjadi figur ibu bagi Ciri dan kekasih lama Geralt di The Witcher?",
+      "choices": [
+        "Triss Merigold",
+        "Keira Metz",
+        "Yennefer of Vengerberg",
+        "Philippa Eilhart"
+      ],
+      "answer": "Yennefer of Vengerberg",
+      "aliases": [
+        "yennefer of vengerberg"
+      ],
+      "explanation": "Yennefer of Vengerberg adalah kekasih lama Geralt."
+    },
+    {
+      "id": "TGAME-0196",
+      "no": 196,
+      "concept": "games:witcher-ciri-adopted-daughter",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "witcher",
+        "character"
+      ],
+      "prompt": "Siapa anak angkat Geralt yang menjadi pusat cerita The Witcher 3?",
+      "choices": [
+        "Yennefer",
+        "Triss",
+        "Shani",
+        "Ciri"
+      ],
+      "answer": "Ciri",
+      "aliases": [
+        "ciri"
+      ],
+      "explanation": "Ciri adalah anak angkat Geralt."
+    },
+    {
+      "id": "TGAME-0197",
+      "no": 197,
+      "concept": "games:cyberpunk-johnny-silverhand-keanu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cyberpunk",
+        "character"
+      ],
+      "prompt": "Aktor mana yang memerankan Johnny Silverhand di Cyberpunk 2077?",
+      "choices": [
+        "Keanu Reeves",
+        "Idris Elba",
+        "Norman Reedus",
+        "Giancarlo Esposito"
+      ],
+      "answer": "Keanu Reeves",
+      "aliases": [
+        "keanu reeves"
+      ],
+      "explanation": "Keanu Reeves memerankan Johnny Silverhand."
+    },
+    {
+      "id": "TGAME-0198",
+      "no": 198,
+      "concept": "games:cyberpunk-arasaka-corporation",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cyberpunk",
+        "corporation"
+      ],
+      "prompt": "Megakorporasi mana yang membuat Relic berisi engram Johnny Silverhand di Cyberpunk 2077?",
+      "choices": [
+        "Militech",
+        "Arasaka",
+        "Kang Tao",
+        "Biotechnica"
+      ],
+      "answer": "Arasaka",
+      "aliases": [
+        "arasaka"
+      ],
+      "explanation": "Arasaka adalah korporasi antagonis sentral di Cyberpunk 2077."
+    },
+    {
+      "id": "TGAME-0199",
+      "no": 199,
+      "concept": "games:elden-ring-runes-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "elden-ring",
+        "currency"
+      ],
+      "prompt": "Apa yang kamu belanjakan untuk naik level dan membeli item di Elden Ring?",
+      "choices": [
+        "Souls",
+        "Blood Echoes",
+        "Runes",
+        "Sen"
+      ],
+      "answer": "Runes",
+      "aliases": [
+        "runes"
+      ],
+      "explanation": "Runes dipakai untuk naik level dan membeli di Elden Ring."
+    },
+    {
+      "id": "TGAME-0200",
+      "no": 200,
+      "concept": "games:elden-ring-sites-of-grace",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "elden-ring",
+        "checkpoint"
+      ],
+      "prompt": "Di mana kamu beristirahat dan naik level di Elden Ring?",
+      "choices": [
+        "Bonfires",
+        "Shrines of Amana",
+        "Hunter's Dream",
+        "Sites of Grace"
+      ],
+      "answer": "Sites of Grace",
+      "aliases": [
+        "sites of grace"
+      ],
+      "explanation": "Sites of Grace adalah titik istirahat di Elden Ring."
+    },
+    {
+      "id": "TGAME-0201",
+      "no": 201,
+      "concept": "games:dark-souls-estus-flask",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dark-souls",
+        "item"
+      ],
+      "prompt": "Labu mana yang memulihkan kesehatan di Dark Souls?",
+      "choices": [
+        "Estus Flask",
+        "Ashen Flask",
+        "Crimson Flask",
+        "Gourd Flask"
+      ],
+      "answer": "Estus Flask",
+      "aliases": [
+        "estus flask"
+      ],
+      "explanation": "Estus Flask memulihkan kesehatan di Dark Souls."
+    },
+    {
+      "id": "TGAME-0202",
+      "no": 202,
+      "concept": "games:dark-souls-lordran-setting",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dark-souls",
+        "setting"
+      ],
+      "prompt": "Di negeri mana game Dark Souls pertama berlangsung?",
+      "choices": [
+        "Drangleic",
+        "Lordran",
+        "Lothric",
+        "Boletaria"
+      ],
+      "answer": "Lordran",
+      "aliases": [
+        "lordran"
+      ],
+      "explanation": "Dark Souls berlangsung di Lordran."
+    },
+    {
+      "id": "TGAME-0203",
+      "no": 203,
+      "concept": "games:sekiro-wolf-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sekiro",
+        "protagonist"
+      ],
+      "prompt": "Shinobi protagonis Sekiro biasa dipanggil apa?",
+      "choices": [
+        "Owl",
+        "Genichiro",
+        "Wolf",
+        "Isshin"
+      ],
+      "answer": "Wolf",
+      "aliases": [
+        "wolf"
+      ],
+      "explanation": "Protagonis Sekiro dikenal sebagai Wolf."
+    },
+    {
+      "id": "TGAME-0204",
+      "no": 204,
+      "concept": "games:sekiro-ashina-setting",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sekiro",
+        "setting"
+      ],
+      "prompt": "Negeri mana yang menjadi latar utama Sekiro: Shadows Die Twice?",
+      "choices": [
+        "Yharnam",
+        "Tsushima",
+        "Hirata",
+        "Ashina"
+      ],
+      "answer": "Ashina",
+      "aliases": [
+        "ashina"
+      ],
+      "explanation": "Sekiro terutama berlangsung di Ashina."
+    },
+    {
+      "id": "TGAME-0205",
+      "no": 205,
+      "concept": "games:baldurs-gate-3-mind-flayer-tadpole",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "baldurs-gate-3",
+        "story"
+      ],
+      "prompt": "Apa yang ditanam di kepala karakter pemain pada awal Baldur's Gate 3?",
+      "choices": [
+        "Kecebong mind flayer",
+        "Kristal sihir",
+        "Telur naga",
+        "Koin terkutuk"
+      ],
+      "answer": "Kecebong mind flayer",
+      "aliases": [
+        "kecebong mind flayer"
+      ],
+      "explanation": "Kecebong mind flayer ditanam di kepalamu di Baldur's Gate 3."
+    },
+    {
+      "id": "TGAME-0206",
+      "no": 206,
+      "concept": "games:baldurs-gate-3-astarion-vampire-spawn",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "baldurs-gate-3",
+        "companion"
+      ],
+      "prompt": "Companion Baldur's Gate 3 mana yang merupakan vampire spawn?",
+      "choices": [
+        "Gale",
+        "Astarion",
+        "Wyll",
+        "Halsin"
+      ],
+      "answer": "Astarion",
+      "aliases": [
+        "astarion"
+      ],
+      "explanation": "Astarion adalah vampire spawn."
+    },
+    {
+      "id": "TGAME-0207",
+      "no": 207,
+      "concept": "games:divinity-rivellon-world",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "divinity",
+        "world"
+      ],
+      "prompt": "Di dunia mana Divinity: Original Sin 2 berlangsung?",
+      "choices": [
+        "Faerun",
+        "Thedas",
+        "Rivellon",
+        "Tamriel"
+      ],
+      "answer": "Rivellon",
+      "aliases": [
+        "rivellon"
+      ],
+      "explanation": "Divinity: Original Sin 2 berlangsung di Rivellon."
+    },
+    {
+      "id": "TGAME-0208",
+      "no": 208,
+      "concept": "games:divinity-fort-joy-prison-island",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "divinity",
+        "location"
+      ],
+      "prompt": "Di pulau penjara mana Divinity: Original Sin 2 dimulai?",
+      "choices": [
+        "Reaper's Coast",
+        "Bloodmoon Island",
+        "Nameless Isle",
+        "Fort Joy"
+      ],
+      "answer": "Fort Joy",
+      "aliases": [
+        "fort joy"
+      ],
+      "explanation": "Game ini dimulai di Fort Joy."
+    },
+    {
+      "id": "TGAME-0209",
+      "no": 209,
+      "concept": "games:stardew-valley-junimos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stardew-valley",
+        "spirits"
+      ],
+      "prompt": "Roh hutan mana yang meminta bundle di Community Center di Stardew Valley?",
+      "choices": [
+        "Junimos",
+        "Krobus",
+        "Dwarves",
+        "Shadow People"
+      ],
+      "answer": "Junimos",
+      "aliases": [
+        "junimos"
+      ],
+      "explanation": "Junimos meminta bundle Community Center."
+    },
+    {
+      "id": "TGAME-0210",
+      "no": 210,
+      "concept": "games:stardew-valley-season-28-days",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stardew-valley",
+        "calendar"
+      ],
+      "prompt": "Berapa hari lamanya tiap musim di Stardew Valley?",
+      "choices": [
+        "30",
+        "28",
+        "31",
+        "90"
+      ],
+      "answer": "28",
+      "aliases": [
+        "28"
+      ],
+      "explanation": "Tiap musim Stardew Valley berlangsung 28 hari."
+    },
+    {
+      "id": "TGAME-0211",
+      "no": 211,
+      "concept": "games:terraria-wall-of-flesh-hardmode",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "terraria",
+        "boss"
+      ],
+      "prompt": "Mengalahkan boss Terraria mana yang memicu Hardmode?",
+      "choices": [
+        "Eye of Cthulhu",
+        "Skeletron",
+        "Wall of Flesh",
+        "King Slime"
+      ],
+      "answer": "Wall of Flesh",
+      "aliases": [
+        "wall of flesh"
+      ],
+      "explanation": "Mengalahkan Wall of Flesh memulai Hardmode di Terraria."
+    },
+    {
+      "id": "TGAME-0212",
+      "no": 212,
+      "concept": "games:terraria-eye-of-cthulhu-boss",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "terraria",
+        "boss"
+      ],
+      "prompt": "Mata raksasa melayang mana yang merupakan boss awal di Terraria?",
+      "choices": [
+        "Brain of Cthulhu",
+        "Eater of Worlds",
+        "Queen Bee",
+        "Eye of Cthulhu"
+      ],
+      "answer": "Eye of Cthulhu",
+      "aliases": [
+        "eye of cthulhu"
+      ],
+      "explanation": "Eye of Cthulhu adalah boss awal Terraria."
+    },
+    {
+      "id": "TGAME-0213",
+      "no": 213,
+      "concept": "games:hollow-knight-geo-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hollow-knight",
+        "currency"
+      ],
+      "prompt": "Mata uang apa yang dijatuhkan musuh di Hollow Knight?",
+      "choices": [
+        "Geo",
+        "Soul",
+        "Essence",
+        "Pale Ore"
+      ],
+      "answer": "Geo",
+      "aliases": [
+        "geo"
+      ],
+      "explanation": "Musuh menjatuhkan Geo di Hollow Knight."
+    },
+    {
+      "id": "TGAME-0214",
+      "no": 214,
+      "concept": "games:hollow-knight-hornet-needle",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hollow-knight",
+        "character"
+      ],
+      "prompt": "Senjata apa yang dipakai Hornet di Hollow Knight?",
+      "choices": [
+        "Paku",
+        "Jarum",
+        "Greatnail",
+        "Pinwheel"
+      ],
+      "answer": "Jarum",
+      "aliases": [
+        "jarum"
+      ],
+      "explanation": "Hornet bertarung dengan jarum dan benang."
+    },
+    {
+      "id": "TGAME-0215",
+      "no": 215,
+      "concept": "games:celeste-strawberries-collectible",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celeste",
+        "collectible"
+      ],
+      "prompt": "Buah apa yang menjadi koleksi utama di Celeste?",
+      "choices": [
+        "Ceri",
+        "Apel",
+        "Stroberi",
+        "Jeruk"
+      ],
+      "answer": "Stroberi",
+      "aliases": [
+        "stroberi"
+      ],
+      "explanation": "Stroberi adalah koleksi utama Celeste."
+    },
+    {
+      "id": "TGAME-0216",
+      "no": 216,
+      "concept": "games:celeste-badeline-part-of-madeline",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "celeste",
+        "character"
+      ],
+      "prompt": "Siapa Badeline di Celeste?",
+      "choices": [
+        "Saudara perempuan Madeline",
+        "Pemandu gunung",
+        "Nenek Theo",
+        "Bagian dari Madeline"
+      ],
+      "answer": "Bagian dari Madeline",
+      "aliases": [
+        "bagian dari madeline"
+      ],
+      "explanation": "Badeline adalah bagian dari diri Madeline."
+    },
+    {
+      "id": "TGAME-0217",
+      "no": 217,
+      "concept": "games:hades-megaera-first-boss",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hades",
+        "boss"
+      ],
+      "prompt": "Fury mana yang pertama kali kamu lawan sebagai boss di Hades?",
+      "choices": [
+        "Megaera",
+        "Alecto",
+        "Tisiphone",
+        "Nyx"
+      ],
+      "answer": "Megaera",
+      "aliases": [
+        "megaera"
+      ],
+      "explanation": "Megaera adalah boss Fury pertama yang kamu lawan di Hades."
+    },
+    {
+      "id": "TGAME-0218",
+      "no": 218,
+      "concept": "games:hades-cerberus-three-headed-dog",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hades",
+        "character"
+      ],
+      "prompt": "Anjing berkepala tiga mana yang menjaga House of Hades?",
+      "choices": [
+        "Orthrus",
+        "Cerberus",
+        "Chimera",
+        "Hydra"
+      ],
+      "answer": "Cerberus",
+      "aliases": [
+        "cerberus"
+      ],
+      "explanation": "Cerberus menjaga House of Hades."
+    },
+    {
+      "id": "TGAME-0219",
+      "no": 219,
+      "concept": "games:undertale-papyrus-sans-brother",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "undertale",
+        "character"
+      ],
+      "prompt": "Siapa saudara Sans yang tinggi dan bersemangat di Undertale?",
+      "choices": [
+        "Asgore",
+        "Mettaton",
+        "Papyrus",
+        "Undyne"
+      ],
+      "answer": "Papyrus",
+      "aliases": [
+        "papyrus"
+      ],
+      "explanation": "Papyrus adalah saudara Sans."
+    },
+    {
+      "id": "TGAME-0220",
+      "no": 220,
+      "concept": "games:undertale-flowey-talking-flower",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "undertale",
+        "character"
+      ],
+      "prompt": "Bunga yang bisa bicara mana yang pertama menyapamu di Undertale?",
+      "choices": [
+        "Toriel",
+        "Napstablook",
+        "Alphys",
+        "Flowey"
+      ],
+      "answer": "Flowey",
+      "aliases": [
+        "flowey"
+      ],
+      "explanation": "Flowey menyapamu pada awal Undertale."
+    },
+    {
+      "id": "TGAME-0221",
+      "no": 221,
+      "concept": "games:deltarune-kris-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "deltarune",
+        "protagonist"
+      ],
+      "prompt": "Siapa protagonis utama Deltarune?",
+      "choices": [
+        "Kris",
+        "Frisk",
+        "Susie",
+        "Noelle"
+      ],
+      "answer": "Kris",
+      "aliases": [
+        "kris"
+      ],
+      "explanation": "Kris adalah protagonis Deltarune."
+    },
+    {
+      "id": "TGAME-0222",
+      "no": 222,
+      "concept": "games:deltarune-ralsei-prince",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "deltarune",
+        "character"
+      ],
+      "prompt": "Pangeran Darkner berjubah hijau mana yang bergabung dengan Kris dan Susie di Dark World Deltarune?",
+      "choices": [
+        "Lancer",
+        "Ralsei",
+        "Jevil",
+        "Spamton"
+      ],
+      "answer": "Ralsei",
+      "aliases": [
+        "ralsei"
+      ],
+      "explanation": "Ralsei bergabung dengan party di Dark World."
+    },
+    {
+      "id": "TGAME-0223",
+      "no": 223,
+      "concept": "games:among-us-the-skeld-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "among-us",
+        "map"
+      ],
+      "prompt": "Apa peta pesawat luar angkasa asli di Among Us?",
+      "choices": [
+        "MIRA HQ",
+        "Polus",
+        "The Skeld",
+        "The Airship"
+      ],
+      "answer": "The Skeld",
+      "aliases": [
+        "the skeld"
+      ],
+      "explanation": "The Skeld adalah peta asli Among Us."
+    },
+    {
+      "id": "TGAME-0224",
+      "no": 224,
+      "concept": "games:among-us-emergency-button",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "among-us",
+        "meeting"
+      ],
+      "prompt": "Apa yang ditekan Crewmate untuk memanggil rapat darurat di Among Us?",
+      "choices": [
+        "Ventilasi",
+        "Reaktor",
+        "Panel tugas",
+        "Tombol darurat"
+      ],
+      "answer": "Tombol darurat",
+      "aliases": [
+        "tombol darurat"
+      ],
+      "explanation": "Tombol darurat memanggil rapat di Among Us."
+    },
+    {
+      "id": "TGAME-0225",
+      "no": 225,
+      "concept": "games:fall-guys-crown-win",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fall-guys",
+        "goal"
+      ],
+      "prompt": "Apa yang didapat pemenang pada akhir pertandingan Fall Guys?",
+      "choices": [
+        "Mahkota",
+        "Trofi",
+        "Kacang emas",
+        "Bendera"
+      ],
+      "answer": "Mahkota",
+      "aliases": [
+        "mahkota"
+      ],
+      "explanation": "Pemenang Fall Guys mendapat mahkota."
+    },
+    {
+      "id": "TGAME-0226",
+      "no": 226,
+      "concept": "games:fall-guys-mediatonic-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fall-guys",
+        "studio"
+      ],
+      "prompt": "Studio mana yang mengembangkan Fall Guys?",
+      "choices": [
+        "InnerSloth",
+        "Mediatonic",
+        "Supergiant Games",
+        "Hello Games"
+      ],
+      "answer": "Mediatonic",
+      "aliases": [
+        "mediatonic"
+      ],
+      "explanation": "Mediatonic mengembangkan Fall Guys."
+    },
+    {
+      "id": "TGAME-0227",
+      "no": 227,
+      "concept": "games:apex-legends-kings-canyon-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "apex-legends",
+        "map"
+      ],
+      "prompt": "Apa peta asli Apex Legends?",
+      "choices": [
+        "World's Edge",
+        "Olympus",
+        "Kings Canyon",
+        "Storm Point"
+      ],
+      "answer": "Kings Canyon",
+      "aliases": [
+        "kings canyon"
+      ],
+      "explanation": "Kings Canyon adalah peta asli Apex Legends."
+    },
+    {
+      "id": "TGAME-0228",
+      "no": 228,
+      "concept": "games:apex-legends-pathfinder-robot",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "apex-legends",
+        "legend"
+      ],
+      "prompt": "Legend robot ceria mana yang memakai grappling hook di Apex Legends?",
+      "choices": [
+        "Revenant",
+        "Ash",
+        "Crypto",
+        "Pathfinder"
+      ],
+      "answer": "Pathfinder",
+      "aliases": [
+        "pathfinder"
+      ],
+      "explanation": "Pathfinder adalah Legend robot bergrapple."
+    },
+    {
+      "id": "TGAME-0229",
+      "no": 229,
+      "concept": "games:valorant-riot-games-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "valorant",
+        "studio"
+      ],
+      "prompt": "Perusahaan mana yang mengembangkan Valorant?",
+      "choices": [
+        "Riot Games",
+        "Valve",
+        "Blizzard Entertainment",
+        "Epic Games"
+      ],
+      "answer": "Riot Games",
+      "aliases": [
+        "riot games"
+      ],
+      "explanation": "Riot Games mengembangkan Valorant."
+    },
+    {
+      "id": "TGAME-0230",
+      "no": 230,
+      "concept": "games:valorant-radiant-highest-rank",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "valorant",
+        "rank"
+      ],
+      "prompt": "Per 2026, apa rank kompetitif tertinggi di Valorant?",
+      "choices": [
+        "Immortal",
+        "Radiant",
+        "Ascendant",
+        "Diamond"
+      ],
+      "answer": "Radiant",
+      "aliases": [
+        "radiant"
+      ],
+      "explanation": "Per 2026, Radiant adalah rank tertinggi Valorant."
+    },
+    {
+      "id": "TGAME-0231",
+      "no": 231,
+      "concept": "games:league-of-legends-nexus-objective",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "league-of-legends",
+        "objective"
+      ],
+      "prompt": "Apa yang harus dihancurkan tim untuk memenangkan pertandingan League of Legends?",
+      "choices": [
+        "Inhibitor musuh",
+        "Baron Nashor",
+        "Nexus musuh",
+        "Lubang Dragon"
+      ],
+      "answer": "Nexus musuh",
+      "aliases": [
+        "nexus musuh"
+      ],
+      "explanation": "Menghancurkan Nexus musuh memenangkan pertandingan."
+    },
+    {
+      "id": "TGAME-0232",
+      "no": 232,
+      "concept": "games:league-of-legends-ahri-nine-tailed-fox",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "league-of-legends",
+        "champion"
+      ],
+      "prompt": "Champion League of Legends mana yang merupakan rubah berekor sembilan?",
+      "choices": [
+        "Yasuo",
+        "Lux",
+        "Teemo",
+        "Ahri"
+      ],
+      "answer": "Ahri",
+      "aliases": [
+        "ahri"
+      ],
+      "explanation": "Ahri adalah champion rubah berekor sembilan."
+    },
+    {
+      "id": "TGAME-0233",
+      "no": 233,
+      "concept": "games:dota-2-radiant-and-dire",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dota-2",
+        "teams"
+      ],
+      "prompt": "Apa sebutan dua pihak di Dota 2?",
+      "choices": [
+        "Radiant dan Dire",
+        "Merah dan Biru",
+        "Sentinel dan Scourge",
+        "Cahaya dan Void"
+      ],
+      "answer": "Radiant dan Dire",
+      "aliases": [
+        "radiant dan dire"
+      ],
+      "explanation": "Tim Dota 2 adalah Radiant dan Dire."
+    },
+    {
+      "id": "TGAME-0234",
+      "no": 234,
+      "concept": "games:dota-2-pudge-meat-hook",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dota-2",
+        "hero"
+      ],
+      "prompt": "Hero Dota 2 mana yang terkenal dengan kemampuan Meat Hook?",
+      "choices": [
+        "Invoker",
+        "Pudge",
+        "Axe",
+        "Crystal Maiden"
+      ],
+      "answer": "Pudge",
+      "aliases": [
+        "pudge"
+      ],
+      "explanation": "Pudge menarik musuh dengan Meat Hook."
+    },
+    {
+      "id": "TGAME-0235",
+      "no": 235,
+      "concept": "games:cs2-dust-ii-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cs2",
+        "map"
+      ],
+      "prompt": "Peta gurun mana yang termasuk paling ikonik di Counter-Strike?",
+      "choices": [
+        "Ancient",
+        "Inferno",
+        "Dust II",
+        "Nuke"
+      ],
+      "answer": "Dust II",
+      "aliases": [
+        "dust ii"
+      ],
+      "explanation": "Dust II adalah peta ikonik Counter-Strike."
+    },
+    {
+      "id": "TGAME-0236",
+      "no": 236,
+      "concept": "games:cs2-source-2-engine",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cs2",
+        "engine"
+      ],
+      "prompt": "Engine apa yang dipakai Counter-Strike 2?",
+      "choices": [
+        "Unreal Engine 5",
+        "Unity",
+        "id Tech 7",
+        "Source 2"
+      ],
+      "answer": "Source 2",
+      "aliases": [
+        "source 2"
+      ],
+      "explanation": "Counter-Strike 2 memakai Source 2."
+    },
+    {
+      "id": "TGAME-0237",
+      "no": 237,
+      "concept": "games:overwatch-tracer-blink",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "overwatch",
+        "hero"
+      ],
+      "prompt": "Hero Overwatch mana yang bisa Blink dan Recall melewati waktu?",
+      "choices": [
+        "Tracer",
+        "Reaper",
+        "Genji",
+        "Sombra"
+      ],
+      "answer": "Tracer",
+      "aliases": [
+        "tracer"
+      ],
+      "explanation": "Tracer blink dan recall melewati waktu."
+    },
+    {
+      "id": "TGAME-0238",
+      "no": 238,
+      "concept": "games:overwatch-reinhardt-rocket-hammer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "overwatch",
+        "hero"
+      ],
+      "prompt": "Tank Overwatch mana yang bertarung dengan palu roket dan perisai penghalang?",
+      "choices": [
+        "Winston",
+        "Reinhardt",
+        "D.Va",
+        "Sigma"
+      ],
+      "answer": "Reinhardt",
+      "aliases": [
+        "reinhardt"
+      ],
+      "explanation": "Reinhardt memakai palu roket dan penghalang."
+    },
+    {
+      "id": "TGAME-0239",
+      "no": 239,
+      "concept": "games:team-fortress-red-and-blu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "team-fortress",
+        "teams"
+      ],
+      "prompt": "Apa sebutan dua tim di Team Fortress 2?",
+      "choices": [
+        "Radiant dan Dire",
+        "Penyerang dan Bertahan",
+        "RED dan BLU",
+        "Alpha dan Omega"
+      ],
+      "answer": "RED dan BLU",
+      "aliases": [
+        "red dan blu"
+      ],
+      "explanation": "Team Fortress 2 mempertemukan RED melawan BLU."
+    },
+    {
+      "id": "TGAME-0240",
+      "no": 240,
+      "concept": "games:team-fortress-medic-ubercharge",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "team-fortress",
+        "class"
+      ],
+      "prompt": "Kelas Team Fortress 2 mana yang bisa membuat rekan kebal dengan UberCharge?",
+      "choices": [
+        "Engineer",
+        "Spy",
+        "Scout",
+        "Medic"
+      ],
+      "answer": "Medic",
+      "aliases": [
+        "medic"
+      ],
+      "explanation": "UberCharge Medic memberi kekebalan."
+    },
+    {
+      "id": "TGAME-0241",
+      "no": 241,
+      "concept": "games:portal-glados-ai",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "portal",
+        "character"
+      ],
+      "prompt": "AI mana yang mengawasi tes di game Portal pertama?",
+      "choices": [
+        "GLaDOS",
+        "Wheatley",
+        "SHODAN",
+        "Cortana"
+      ],
+      "answer": "GLaDOS",
+      "aliases": [
+        "glados"
+      ],
+      "explanation": "GLaDOS mengawasi tes Portal."
+    },
+    {
+      "id": "TGAME-0242",
+      "no": 242,
+      "concept": "games:portal-chell-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "portal",
+        "protagonist"
+      ],
+      "prompt": "Siapa protagonis pendiam Portal?",
+      "choices": [
+        "Alyx Vance",
+        "Chell",
+        "Faith Connors",
+        "Lara Croft"
+      ],
+      "answer": "Chell",
+      "aliases": [
+        "chell"
+      ],
+      "explanation": "Chell adalah protagonis Portal."
+    },
+    {
+      "id": "TGAME-0243",
+      "no": 243,
+      "concept": "games:half-life-gordon-freeman",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "half-life",
+        "protagonist"
+      ],
+      "prompt": "Siapa protagonis fisikawan teoretis Half-Life?",
+      "choices": [
+        "Barney Calhoun",
+        "Adrian Shephard",
+        "Gordon Freeman",
+        "Isaac Kleiner"
+      ],
+      "answer": "Gordon Freeman",
+      "aliases": [
+        "gordon freeman"
+      ],
+      "explanation": "Gordon Freeman membintangi Half-Life."
+    },
+    {
+      "id": "TGAME-0244",
+      "no": 244,
+      "concept": "games:half-life-black-mesa-facility",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "half-life",
+        "location"
+      ],
+      "prompt": "Di fasilitas riset mana Half-Life pertama berlangsung?",
+      "choices": [
+        "Aperture Science",
+        "City 17",
+        "Ravenholm",
+        "Black Mesa"
+      ],
+      "answer": "Black Mesa",
+      "aliases": [
+        "black mesa"
+      ],
+      "explanation": "Half-Life berlangsung di Black Mesa."
+    },
+    {
+      "id": "TGAME-0245",
+      "no": 245,
+      "concept": "games:doom-bfg-9000-weapon",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "doom",
+        "weapon"
+      ],
+      "prompt": "Apa nama senjata energi raksasa yang terkenal di Doom?",
+      "choices": [
+        "BFG 9000",
+        "Plasma Cutter",
+        "Gravity Gun",
+        "Railgun"
+      ],
+      "answer": "BFG 9000",
+      "aliases": [
+        "bfg 9000"
+      ],
+      "explanation": "BFG 9000 adalah senjata raksasa terkenal Doom."
+    },
+    {
+      "id": "TGAME-0246",
+      "no": 246,
+      "concept": "games:doom-id-software-creator",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "doom",
+        "studio"
+      ],
+      "prompt": "Studio mana yang menciptakan Doom?",
+      "choices": [
+        "Valve",
+        "id Software",
+        "Bungie",
+        "Gearbox Software"
+      ],
+      "answer": "id Software",
+      "aliases": [
+        "id software"
+      ],
+      "explanation": "id Software menciptakan Doom."
+    },
+    {
+      "id": "TGAME-0247",
+      "no": 247,
+      "concept": "games:wolfenstein-bj-blazkowicz",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "wolfenstein",
+        "protagonist"
+      ],
+      "prompt": "Siapa pahlawan seri Wolfenstein?",
+      "choices": [
+        "Doom Slayer",
+        "Duke Nukem",
+        "B.J. Blazkowicz",
+        "Sam Stone"
+      ],
+      "answer": "B.J. Blazkowicz",
+      "aliases": [
+        "b.j. blazkowicz"
+      ],
+      "explanation": "B.J. Blazkowicz memimpin Wolfenstein."
+    },
+    {
+      "id": "TGAME-0248",
+      "no": 248,
+      "concept": "games:wolfenstein-machinegames-modern",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "wolfenstein",
+        "studio"
+      ],
+      "prompt": "Studio mana yang mengembangkan Wolfenstein: The New Order?",
+      "choices": [
+        "Arkane Studios",
+        "Tango Gameworks",
+        "Remedy Entertainment",
+        "MachineGames"
+      ],
+      "answer": "MachineGames",
+      "aliases": [
+        "machinegames"
+      ],
+      "explanation": "MachineGames mengembangkan The New Order."
+    },
+    {
+      "id": "TGAME-0249",
+      "no": 249,
+      "concept": "games:elder-scrolls-tamriel-continent",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "elder-scrolls",
+        "world"
+      ],
+      "prompt": "Di benua mana game The Elder Scrolls terutama berlangsung?",
+      "choices": [
+        "Tamriel",
+        "Thedas",
+        "Azeroth",
+        "Westeros"
+      ],
+      "answer": "Tamriel",
+      "aliases": [
+        "tamriel"
+      ],
+      "explanation": "The Elder Scrolls terutama berlangsung di Tamriel."
+    },
+    {
+      "id": "TGAME-0250",
+      "no": 250,
+      "concept": "games:elder-scrolls-fus-ro-dah-shout",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "elder-scrolls",
+        "skyrim"
+      ],
+      "prompt": "Teriakan naga terkenal mana yang mendorong musuh menjauh di Skyrim?",
+      "choices": [
+        "Yol Toor Shul",
+        "Fus Ro Dah",
+        "Wuld Nah Kest",
+        "Feim Zii Gron"
+      ],
+      "answer": "Fus Ro Dah",
+      "aliases": [
+        "fus ro dah"
+      ],
+      "explanation": "Fus Ro Dah adalah teriakan Unrelenting Force."
+    },
+    {
+      "id": "TGAME-0251",
+      "no": 251,
+      "concept": "games:elder-scrolls-skyrim-dragonborn",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "elder-scrolls",
+        "skyrim"
+      ],
+      "prompt": "Karakter pemain Skyrim dikenal sebagai apa?",
+      "choices": [
+        "The Nerevarine",
+        "The Hero of Kvatch",
+        "The Dragonborn",
+        "The Vestige"
+      ],
+      "answer": "The Dragonborn",
+      "aliases": [
+        "the dragonborn"
+      ],
+      "explanation": "Pahlawan Skyrim adalah Dragonborn."
+    },
+    {
+      "id": "TGAME-0252",
+      "no": 252,
+      "concept": "games:fallout-pip-boy-wrist-computer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fallout",
+        "item"
+      ],
+      "prompt": "Komputer yang dipakai di pergelangan tangan apa yang dipakai protagonis Fallout?",
+      "choices": [
+        "Omni-tool",
+        "Focus",
+        "Codec",
+        "Pip-Boy"
+      ],
+      "answer": "Pip-Boy",
+      "aliases": [
+        "pip-boy"
+      ],
+      "explanation": "Pahlawan Fallout memakai Pip-Boy."
+    },
+    {
+      "id": "TGAME-0253",
+      "no": 253,
+      "concept": "games:fallout-nuka-cola-soda",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fallout",
+        "drink"
+      ],
+      "prompt": "Merek cola mana yang ikonik di seri Fallout?",
+      "choices": [
+        "Nuka-Cola",
+        "Sunset Sarsaparilla",
+        "Quantum Cola",
+        "Vault Soda"
+      ],
+      "answer": "Nuka-Cola",
+      "aliases": [
+        "nuka-cola"
+      ],
+      "explanation": "Nuka-Cola adalah cola ikonik Fallout."
+    },
+    {
+      "id": "TGAME-0254",
+      "no": 254,
+      "concept": "games:fallout-vault-tec-vaults",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fallout",
+        "corporation"
+      ],
+      "prompt": "Perusahaan mana yang membangun Vault bawah tanah di Fallout?",
+      "choices": [
+        "RobCo",
+        "Vault-Tec",
+        "West Tek",
+        "Poseidon Energy"
+      ],
+      "answer": "Vault-Tec",
+      "aliases": [
+        "vault-tec"
+      ],
+      "explanation": "Vault-Tec membangun Vault Fallout."
+    },
+    {
+      "id": "TGAME-0255",
+      "no": 255,
+      "concept": "games:mass-effect-normandy-ship",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mass-effect",
+        "ship"
+      ],
+      "prompt": "Apa nama pesawat luar angkasa Commander Shepard di Mass Effect?",
+      "choices": [
+        "Tempest",
+        "Enterprise",
+        "Normandy",
+        "Pillar of Autumn"
+      ],
+      "answer": "Normandy",
+      "aliases": [
+        "normandy"
+      ],
+      "explanation": "Shepard memimpin Normandy."
+    },
+    {
+      "id": "TGAME-0256",
+      "no": 256,
+      "concept": "games:mass-effect-reapers-ancient-machines",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mass-effect",
+        "enemy"
+      ],
+      "prompt": "Ras mesin kuno mana yang mengancam galaksi di Mass Effect?",
+      "choices": [
+        "The Geth",
+        "The Collectors",
+        "The Kett",
+        "The Reapers"
+      ],
+      "answer": "The Reapers",
+      "aliases": [
+        "the reapers"
+      ],
+      "explanation": "The Reapers mengancam galaksi di Mass Effect."
+    },
+    {
+      "id": "TGAME-0257",
+      "no": 257,
+      "concept": "games:dragon-age-grey-wardens",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dragon-age",
+        "order"
+      ],
+      "prompt": "Ordo mana yang melawan Blight di Dragon Age?",
+      "choices": [
+        "Grey Wardens",
+        "Templars",
+        "Seekers of Truth",
+        "Antivan Crows"
+      ],
+      "answer": "Grey Wardens",
+      "aliases": [
+        "grey wardens"
+      ],
+      "explanation": "Grey Wardens melawan Blight."
+    },
+    {
+      "id": "TGAME-0258",
+      "no": 258,
+      "concept": "games:dragon-age-thedas-continent",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-age",
+        "world"
+      ],
+      "prompt": "Di benua mana Dragon Age berlangsung?",
+      "choices": [
+        "Tamriel",
+        "Thedas",
+        "Rivellon",
+        "Faerun"
+      ],
+      "answer": "Thedas",
+      "aliases": [
+        "thedas"
+      ],
+      "explanation": "Dragon Age berlangsung di Thedas."
+    },
+    {
+      "id": "TGAME-0259",
+      "no": 259,
+      "concept": "games:assassins-creed-animus-machine",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "assassins-creed",
+        "device"
+      ],
+      "prompt": "Mesin mana yang memungkinkan pengguna menghidupkan kembali ingatan leluhur di Assassin's Creed?",
+      "choices": [
+        "The Helix",
+        "The Nexus",
+        "The Animus",
+        "The Shroud"
+      ],
+      "answer": "The Animus",
+      "aliases": [
+        "the animus"
+      ],
+      "explanation": "The Animus memutar ulang ingatan leluhur."
+    },
+    {
+      "id": "TGAME-0260",
+      "no": 260,
+      "concept": "games:assassins-creed-ezio-renaissance-italy",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "assassins-creed",
+        "character"
+      ],
+      "prompt": "Assassin mana yang membintangi game Italia Renaisans Assassin's Creed?",
+      "choices": [
+        "Altair Ibn-La'Ahad",
+        "Connor Kenway",
+        "Bayek of Siwa",
+        "Ezio Auditore"
+      ],
+      "answer": "Ezio Auditore",
+      "aliases": [
+        "ezio auditore"
+      ],
+      "explanation": "Ezio Auditore membintangi Italia Renaisans."
+    },
+    {
+      "id": "TGAME-0261",
+      "no": 261,
+      "concept": "games:far-cry-vaas-villain",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "far-cry",
+        "villain"
+      ],
+      "prompt": "Penjahat mana yang bertanya soal definisi kegilaan di Far Cry 3?",
+      "choices": [
+        "Vaas Montenegro",
+        "Pagan Min",
+        "Joseph Seed",
+        "Anton Castillo"
+      ],
+      "answer": "Vaas Montenegro",
+      "aliases": [
+        "vaas montenegro"
+      ],
+      "explanation": "Vaas Montenegro adalah penjahat terkenal Far Cry 3."
+    },
+    {
+      "id": "TGAME-0262",
+      "no": 262,
+      "concept": "games:far-cry-kyrat-country",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "far-cry",
+        "setting"
+      ],
+      "prompt": "Di negara Himalaya fiktif mana Far Cry 4 berlangsung?",
+      "choices": [
+        "Yara",
+        "Kyrat",
+        "Hope County",
+        "Rook Islands"
+      ],
+      "answer": "Kyrat",
+      "aliases": [
+        "kyrat"
+      ],
+      "explanation": "Far Cry 4 berlangsung di Kyrat."
+    },
+    {
+      "id": "TGAME-0263",
+      "no": 263,
+      "concept": "games:watch-dogs-ctos-system",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "watch-dogs",
+        "technology"
+      ],
+      "prompt": "Sistem operasi kota mana yang dieksploitasi hacker di Watch Dogs?",
+      "choices": [
+        "OSIRIS",
+        "SKYNET",
+        "ctOS",
+        "Aperture OS"
+      ],
+      "answer": "ctOS",
+      "aliases": [
+        "ctos"
+      ],
+      "explanation": "Hacker mengeksploitasi ctOS di Watch Dogs."
+    },
+    {
+      "id": "TGAME-0264",
+      "no": 264,
+      "concept": "games:watch-dogs-dedsec-hacker-group",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "watch-dogs",
+        "group"
+      ],
+      "prompt": "Kolektif hacker mana yang sentral di Watch Dogs 2?",
+      "choices": [
+        "Anonymous Legion",
+        "Blume",
+        "The Fixers",
+        "DedSec"
+      ],
+      "answer": "DedSec",
+      "aliases": [
+        "dedsec"
+      ],
+      "explanation": "DedSec sentral di Watch Dogs 2."
+    },
+    {
+      "id": "TGAME-0265",
+      "no": 265,
+      "concept": "games:tomb-raider-lara-croft",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tomb-raider",
+        "protagonist"
+      ],
+      "prompt": "Siapa protagonis arkeolog Tomb Raider?",
+      "choices": [
+        "Lara Croft",
+        "Nathan Drake",
+        "Chloe Frazer",
+        "Indiana Jones"
+      ],
+      "answer": "Lara Croft",
+      "aliases": [
+        "lara croft"
+      ],
+      "explanation": "Lara Croft membintangi Tomb Raider."
+    },
+    {
+      "id": "TGAME-0266",
+      "no": 266,
+      "concept": "games:tomb-raider-yamatai-island-2013",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "tomb-raider",
+        "setting"
+      ],
+      "prompt": "Di pulau mana Lara terdampar di Tomb Raider (2013)?",
+      "choices": [
+        "Kitezh",
+        "Yamatai",
+        "Paititi",
+        "Avalon"
+      ],
+      "answer": "Yamatai",
+      "aliases": [
+        "yamatai"
+      ],
+      "explanation": "Lara terdampar di Yamatai di Tomb Raider (2013)."
+    },
+    {
+      "id": "TGAME-0267",
+      "no": 267,
+      "concept": "games:hitman-agent-47-barcode",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hitman",
+        "protagonist"
+      ],
+      "prompt": "Pembunuh bayaran mana yang punya tato barcode di belakang kepalanya?",
+      "choices": [
+        "Sam Fisher",
+        "Garrett",
+        "Agent 47",
+        "Corvo Attano"
+      ],
+      "answer": "Agent 47",
+      "aliases": [
+        "agent 47"
+      ],
+      "explanation": "Agent 47 punya tato barcode."
+    },
+    {
+      "id": "TGAME-0268",
+      "no": 268,
+      "concept": "games:hitman-diana-burnwood-handler",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hitman",
+        "character"
+      ],
+      "prompt": "Siapa handler Agent 47 di seri Hitman?",
+      "choices": [
+        "Olivia Hall",
+        "Victoria",
+        "Jade Nguyen",
+        "Diana Burnwood"
+      ],
+      "answer": "Diana Burnwood",
+      "aliases": [
+        "diana burnwood"
+      ],
+      "explanation": "Diana Burnwood adalah handler Agent 47."
+    },
+    {
+      "id": "TGAME-0269",
+      "no": 269,
+      "concept": "games:metal-gear-cardboard-box-hiding",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "metal-gear",
+        "item"
+      ],
+      "prompt": "Benda sederhana apa yang terkenal dipakai Snake untuk bersembunyi di Metal Gear?",
+      "choices": [
+        "Kotak kardus",
+        "Tong",
+        "Loker",
+        "Tumpukan jerami"
+      ],
+      "answer": "Kotak kardus",
+      "aliases": [
+        "kotak kardus"
+      ],
+      "explanation": "Snake terkenal bersembunyi di bawah kotak kardus."
+    },
+    {
+      "id": "TGAME-0270",
+      "no": 270,
+      "concept": "games:metal-gear-hideo-kojima-creator",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metal-gear",
+        "creator"
+      ],
+      "prompt": "Siapa yang menciptakan seri Metal Gear?",
+      "choices": [
+        "Shinji Mikami",
+        "Hideo Kojima",
+        "Hideki Kamiya",
+        "Yoko Taro"
+      ],
+      "answer": "Hideo Kojima",
+      "aliases": [
+        "hideo kojima"
+      ],
+      "explanation": "Hideo Kojima menciptakan Metal Gear."
+    },
+    {
+      "id": "TGAME-0271",
+      "no": 271,
+      "concept": "games:death-stranding-sam-porter-bridges",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "death-stranding",
+        "protagonist"
+      ],
+      "prompt": "Siapa protagonis porter Death Stranding?",
+      "choices": [
+        "Cliff Unger",
+        "Higgs Monaghan",
+        "Sam Porter Bridges",
+        "Die-Hardman"
+      ],
+      "answer": "Sam Porter Bridges",
+      "aliases": [
+        "sam porter bridges"
+      ],
+      "explanation": "Sam Porter Bridges adalah protagonisnya."
+    },
+    {
+      "id": "TGAME-0272",
+      "no": 272,
+      "concept": "games:death-stranding-bridge-baby-bt",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "death-stranding",
+        "story"
+      ],
+      "prompt": "Apa yang dibawa Sam dalam pod untuk merasakan BT di Death Stranding?",
+      "choices": [
+        "Kristal chiral",
+        "Cryptobiote",
+        "Odradek",
+        "Bridge Baby"
+      ],
+      "answer": "Bridge Baby",
+      "aliases": [
+        "bridge baby"
+      ],
+      "explanation": "Bridge Baby membantu Sam merasakan BT."
+    },
+    {
+      "id": "TGAME-0273",
+      "no": 273,
+      "concept": "games:genshin-impact-paimon-companion",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genshin-impact",
+        "companion"
+      ],
+      "prompt": "Siapa pendamping melayang Traveler di Genshin Impact?",
+      "choices": [
+        "Paimon",
+        "Amber",
+        "Lisa",
+        "Kaeya"
+      ],
+      "answer": "Paimon",
+      "aliases": [
+        "paimon"
+      ],
+      "explanation": "Paimon bepergian bersama Traveler."
+    },
+    {
+      "id": "TGAME-0274",
+      "no": 274,
+      "concept": "games:genshin-impact-mora-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genshin-impact",
+        "currency"
+      ],
+      "prompt": "Apa mata uang utama Teyvat di Genshin Impact?",
+      "choices": [
+        "Primogems",
+        "Mora",
+        "Resin",
+        "Sigils"
+      ],
+      "answer": "Mora",
+      "aliases": [
+        "mora"
+      ],
+      "explanation": "Mora adalah mata uang utama Teyvat."
+    },
+    {
+      "id": "TGAME-0275",
+      "no": 275,
+      "concept": "games:honkai-star-rail-astral-express",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "honkai-star-rail",
+        "train"
+      ],
+      "prompt": "Apa nama kereta penjelajah bintang di Honkai: Star Rail?",
+      "choices": [
+        "Stellar Liner",
+        "Galaxy Rail",
+        "Astral Express",
+        "Cosmic Ark"
+      ],
+      "answer": "Astral Express",
+      "aliases": [
+        "astral express"
+      ],
+      "explanation": "Astral Express bepergian antar dunia."
+    },
+    {
+      "id": "TGAME-0276",
+      "no": 276,
+      "concept": "games:honkai-star-rail-pom-pom-conductor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "honkai-star-rail",
+        "character"
+      ],
+      "prompt": "Siapa kondektur Astral Express di Honkai: Star Rail?",
+      "choices": [
+        "Himeko",
+        "Welt Yang",
+        "March 7th",
+        "Pom-Pom"
+      ],
+      "answer": "Pom-Pom",
+      "aliases": [
+        "pom-pom"
+      ],
+      "explanation": "Pom-Pom menjadi kondektur Astral Express."
+    },
+    {
+      "id": "TGAME-0277",
+      "no": 277,
+      "concept": "games:wuthering-waves-rover-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "wuthering-waves",
+        "protagonist"
+      ],
+      "prompt": "Protagonis Wuthering Waves dipanggil apa?",
+      "choices": [
+        "Rover",
+        "Traveler",
+        "Trailblazer",
+        "Proxy"
+      ],
+      "answer": "Rover",
+      "aliases": [
+        "rover"
+      ],
+      "explanation": "Rover adalah protagonis Wuthering Waves."
+    },
+    {
+      "id": "TGAME-0278",
+      "no": 278,
+      "concept": "games:wuthering-waves-kuro-games-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "wuthering-waves",
+        "studio"
+      ],
+      "prompt": "Studio mana yang mengembangkan Wuthering Waves?",
+      "choices": [
+        "HoYoverse",
+        "Kuro Games",
+        "Hypergryph",
+        "Shift Up"
+      ],
+      "answer": "Kuro Games",
+      "aliases": [
+        "kuro games"
+      ],
+      "explanation": "Kuro Games mengembangkan Wuthering Waves."
+    },
+    {
+      "id": "TGAME-0279",
+      "no": 279,
+      "concept": "games:zenless-zone-zero-new-eridu-city",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zenless-zone-zero",
+        "city"
+      ],
+      "prompt": "Di kota mana Zenless Zone Zero terutama berlangsung?",
+      "choices": [
+        "Belobog",
+        "Penacony",
+        "New Eridu",
+        "Mondstadt"
+      ],
+      "answer": "New Eridu",
+      "aliases": [
+        "new eridu"
+      ],
+      "explanation": "Zenless Zone Zero berlangsung di New Eridu."
+    },
+    {
+      "id": "TGAME-0280",
+      "no": 280,
+      "concept": "games:zenless-zone-zero-bangboo-companions",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zenless-zone-zero",
+        "companions"
+      ],
+      "prompt": "Apa sebutan pendamping robot kecil mirip kelinci di Zenless Zone Zero?",
+      "choices": [
+        "Hollows",
+        "Ethereals",
+        "W-Engines",
+        "Bangboo"
+      ],
+      "answer": "Bangboo",
+      "aliases": [
+        "bangboo"
+      ],
+      "explanation": "Bangboo adalah pendamping robot kecilnya."
+    },
+    {
+      "id": "TGAME-0281",
+      "no": 281,
+      "concept": "games:pong-1972-atari-arcade",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "Game arcade tenis meja sederhana apa yang dirilis Atari pada 1972?",
+      "choices": [
+        "Pong",
+        "Asteroids",
+        "Breakout",
+        "Space Invaders"
+      ],
+      "answer": "Pong",
+      "aliases": [
+        "pong"
+      ],
+      "explanation": "Pong dirilis Atari pada 1972 dan menjadi salah satu game arcade komersial awal yang sukses."
+    },
+    {
+      "id": "TGAME-0282",
+      "no": 282,
+      "concept": "games:space-invaders-1978-taito",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "Perusahaan Jepang apa yang merilis Space Invaders pada 1978?",
+      "choices": [
+        "Konami",
+        "Taito",
+        "Capcom",
+        "Namco"
+      ],
+      "answer": "Taito",
+      "aliases": [
+        "taito"
+      ],
+      "explanation": "Space Invaders dirancang Tomohiro Nishikado dan dirilis Taito pada 1978."
+    },
+    {
+      "id": "TGAME-0283",
+      "no": 283,
+      "concept": "games:donkey-kong-1981-jumpman",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "Di rilis arcade Amerika Donkey Kong tahun 1981, karakter yang kelak dikenal sebagai Mario disebut apa?",
+      "choices": [
+        "Plumber Pete",
+        "Jumping Jack",
+        "Jumpman",
+        "Mr. Video"
+      ],
+      "answer": "Jumpman",
+      "aliases": [
+        "jumpman"
+      ],
+      "explanation": "Dalam rilis arcade Amerika Donkey Kong tahun 1981, sang pahlawan dikenal sebagai Jumpman."
+    },
+    {
+      "id": "TGAME-0284",
+      "no": 284,
+      "concept": "games:frogger-1981-crossing",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "Di Frogger (1981), apa tujuan utama katak yang dimainkan?",
+      "choices": [
+        "Membangun sarang di pohon",
+        "Menangkap lalat emas",
+        "Menyelam mencari mutiara",
+        "Menyeberangi jalan dan sungai dengan selamat"
+      ],
+      "answer": "Menyeberangi jalan dan sungai dengan selamat",
+      "aliases": [
+        "menyeberangi jalan dan sungai dengan selamat"
+      ],
+      "explanation": "Pemain memandu katak melewati lalu lintas dan sungai menuju tempat aman di seberang."
+    },
+    {
+      "id": "TGAME-0285",
+      "no": 285,
+      "concept": "games:galaga-1981-tractor-beam",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "Di Galaga (1981), apa yang terjadi bila pesawat pemain tertangkap sinar traktor musuh dan kemudian diselamatkan?",
+      "choices": [
+        "Pemain mendapat pesawat ganda",
+        "Level langsung selesai",
+        "Skor berlipat sepuluh kali",
+        "Pesawat menjadi tidak terlihat"
+      ],
+      "answer": "Pemain mendapat pesawat ganda",
+      "aliases": [
+        "pesawat ganda",
+        "dual fighter"
+      ],
+      "explanation": "Pesawat yang diselamatkan bergabung dengan pesawat pemain sehingga bisa menembak sebagai pesawat ganda."
+    },
+    {
+      "id": "TGAME-0286",
+      "no": 286,
+      "concept": "games:atari-2600-original-vcs-name",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "console"
+      ],
+      "prompt": "Konsol Atari 2600 yang dirilis pada 1977 awalnya dipasarkan dengan nama apa?",
+      "choices": [
+        "Atari Pong Console",
+        "Atari Video Computer System",
+        "Atari Jaguar",
+        "Atari Lynx"
+      ],
+      "answer": "Atari Video Computer System",
+      "aliases": [
+        "atari video computer system",
+        "video computer system",
+        "vcs"
+      ],
+      "explanation": "Konsol itu awalnya bernama Atari Video Computer System, lalu dikenal sebagai Atari 2600."
+    },
+    {
+      "id": "TGAME-0287",
+      "no": 287,
+      "concept": "games:famicom-1983-family-computer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "console"
+      ],
+      "prompt": "NES pertama kali dirilis di Jepang pada 1983 dengan nama apa?",
+      "choices": [
+        "PC Engine",
+        "Super Famicom",
+        "Family Computer",
+        "GameCube"
+      ],
+      "answer": "Family Computer",
+      "aliases": [
+        "family computer",
+        "famicom"
+      ],
+      "explanation": "Di Jepang konsol itu bernama Family Computer, disingkat Famicom, sebelum versi NES dirilis di luar Jepang."
+    },
+    {
+      "id": "TGAME-0288",
+      "no": 288,
+      "concept": "games:game-boy-1989-gunpei-yokoi",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "handheld"
+      ],
+      "prompt": "Siapa desainer utama Game Boy asli Nintendo yang dirilis pada 1989?",
+      "choices": [
+        "Hiroshi Yamauchi",
+        "Shigeru Miyamoto",
+        "Satoru Iwata",
+        "Gunpei Yokoi"
+      ],
+      "answer": "Gunpei Yokoi",
+      "aliases": [
+        "gunpei yokoi"
+      ],
+      "explanation": "Game Boy dirancang oleh tim yang dipimpin Gunpei Yokoi dan dirilis pada 1989."
+    },
+    {
+      "id": "TGAME-0289",
+      "no": 289,
+      "concept": "games:sega-mega-drive-genesis-name",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "console"
+      ],
+      "prompt": "Konsol Sega Genesis dikenal dengan nama apa di Jepang dan Eropa?",
+      "choices": [
+        "Sega Mega Drive",
+        "Sega Dreamcast",
+        "Sega Master System",
+        "Sega Saturn"
+      ],
+      "answer": "Sega Mega Drive",
+      "aliases": [
+        "sega mega drive",
+        "mega drive"
+      ],
+      "explanation": "Konsol 16-bit Sega itu bernama Mega Drive di Jepang dan Eropa, serta Genesis di Amerika Utara."
+    },
+    {
+      "id": "TGAME-0290",
+      "no": 290,
+      "concept": "games:dualshock-1997-vibration-analog",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "controller"
+      ],
+      "prompt": "Controller PlayStation apa yang diperkenalkan pada 1997 dengan dua stik analog dan getaran?",
+      "choices": [
+        "DualSense",
+        "DualShock",
+        "Sixaxis",
+        "PlayStation Move"
+      ],
+      "answer": "DualShock",
+      "aliases": [
+        "dualshock"
+      ],
+      "explanation": "DualShock diperkenalkan pada 1997 dengan dua stik analog dan umpan balik getaran."
+    },
+    {
+      "id": "TGAME-0291",
+      "no": 291,
+      "concept": "games:candy-crush-king-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "Studio apa yang mengembangkan Candy Crush Saga, yang dirilis untuk Facebook pada 2012 lalu ke perangkat mobile?",
+      "choices": [
+        "Zynga",
+        "Rovio",
+        "King",
+        "Supercell"
+      ],
+      "answer": "King",
+      "aliases": [
+        "king"
+      ],
+      "explanation": "Candy Crush Saga dikembangkan oleh King dan dirilis pada 2012."
+    },
+    {
+      "id": "TGAME-0292",
+      "no": 292,
+      "concept": "games:angry-birds-2009-rovio-finland",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "Angry Birds pertama kali dirilis pada 2009 oleh studio asal negara mana?",
+      "choices": [
+        "Jepang",
+        "Kanada",
+        "Swedia",
+        "Finlandia"
+      ],
+      "answer": "Finlandia",
+      "aliases": [
+        "finlandia"
+      ],
+      "explanation": "Angry Birds dikembangkan oleh Rovio, studio asal Finlandia, dan dirilis pada 2009."
+    },
+    {
+      "id": "TGAME-0293",
+      "no": 293,
+      "concept": "games:subway-surfers-jake-inspector",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "Di Subway Surfers (2012), siapa yang mengejar Jake dan teman-temannya di rel kereta?",
+      "choices": [
+        "Seorang inspektur dan anjingnya",
+        "Seorang polisi dan kudanya",
+        "Seorang penjaga dan burungnya",
+        "Seorang masinis dan kucingnya"
+      ],
+      "answer": "Seorang inspektur dan anjingnya",
+      "aliases": [
+        "inspektur dan anjingnya",
+        "seorang inspektur dan anjingnya"
+      ],
+      "explanation": "Jake berlari di rel sambil dikejar inspektur dan anjingnya."
+    },
+    {
+      "id": "TGAME-0294",
+      "no": 294,
+      "concept": "games:temple-run-2011-golden-idol",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "Di Temple Run (2011), benda apa yang diambil pelari sehingga dikejar makhluk penjaga kuil?",
+      "choices": [
+        "Peta harta karun",
+        "Berhala emas",
+        "Kunci kristal",
+        "Mahkota perak"
+      ],
+      "answer": "Berhala emas",
+      "aliases": [
+        "berhala emas",
+        "idol emas"
+      ],
+      "explanation": "Pelari mengambil berhala emas dari kuil lalu dikejar makhluk penjaga."
+    },
+    {
+      "id": "TGAME-0295",
+      "no": 295,
+      "concept": "games:plants-vs-zombies-2009-popcap-pc",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mobile",
+        "history"
+      ],
+      "prompt": "Plants vs. Zombies pertama kali dirilis PopCap pada 2009 untuk platform apa, sebelum versi mobile-nya populer?",
+      "choices": [
+        "PlayStation 3 saja",
+        "Ponsel Java saja",
+        "PC dan Mac",
+        "Nintendo DS saja"
+      ],
+      "answer": "PC dan Mac",
+      "aliases": [
+        "pc dan mac",
+        "pc",
+        "mac"
+      ],
+      "explanation": "Plants vs. Zombies awalnya dirilis untuk PC dan Mac pada 2009, kemudian dibawa ke platform mobile."
+    },
+    {
+      "id": "TGAME-0296",
+      "no": 296,
+      "concept": "games:clash-of-clans-town-hall",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "Di Clash of Clans (2012), bangunan pusat apa yang menjadi jantung desa pemain?",
+      "choices": [
+        "Kastel Klan",
+        "Laboratorium",
+        "Menara Penyihir",
+        "Balai Kota"
+      ],
+      "answer": "Balai Kota",
+      "aliases": [
+        "balai kota",
+        "town hall"
+      ],
+      "explanation": "Balai Kota adalah bangunan pusat desa dan levelnya membatasi banyak peningkatan lain."
+    },
+    {
+      "id": "TGAME-0297",
+      "no": 297,
+      "concept": "games:free-fire-50-players",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mobile",
+        "battle-royale"
+      ],
+      "prompt": "Dalam pertandingan battle royale standar Free Fire (2017), berapa pemain yang bertanding di satu pulau?",
+      "choices": [
+        "50 pemain",
+        "100 pemain",
+        "150 pemain",
+        "24 pemain"
+      ],
+      "answer": "50 pemain",
+      "aliases": [
+        "50 pemain",
+        "50"
+      ],
+      "explanation": "Free Fire menempatkan 50 pemain dalam satu pertandingan battle royale standar."
+    },
+    {
+      "id": "TGAME-0298",
+      "no": 298,
+      "concept": "games:pubg-mobile-erangel-first-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile",
+        "battle-royale"
+      ],
+      "prompt": "Apa nama peta klasik pertama di PUBG Mobile yang dirilis pada 2018?",
+      "choices": [
+        "Sanhok",
+        "Erangel",
+        "Livik",
+        "Miramar"
+      ],
+      "answer": "Erangel",
+      "aliases": [
+        "erangel"
+      ],
+      "explanation": "Erangel adalah peta klasik pertama PUBG dan hadir saat PUBG Mobile dirilis pada 2018."
+    },
+    {
+      "id": "TGAME-0299",
+      "no": 299,
+      "concept": "games:mobile-legends-lord-objective",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mobile",
+        "moba"
+      ],
+      "prompt": "Di Mobile Legends: Bang Bang, monster objektif besar apa yang bila dikalahkan akan membantu tim menyerang jalur?",
+      "choices": [
+        "Serpent",
+        "Turtle",
+        "Lord",
+        "Lithowanderer"
+      ],
+      "answer": "Lord",
+      "aliases": [
+        "lord"
+      ],
+      "explanation": "Mengalahkan Lord memberinya peran membantu tim mendorong jalur dan menyerang pertahanan lawan."
+    },
+    {
+      "id": "TGAME-0300",
+      "no": 300,
+      "concept": "games:speedrun-any-percent-meaning",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "speedrunning",
+        "esports"
+      ],
+      "prompt": "Dalam speedrunning, apa arti kategori any%?",
+      "choices": [
+        "Bermain tanpa menerima kerusakan sama sekali",
+        "Menyelesaikan semua misi sampingan",
+        "Bermain hanya dengan persen baterai tertentu",
+        "Menyelesaikan game secepat mungkin tanpa harus 100%"
+      ],
+      "answer": "Menyelesaikan game secepat mungkin tanpa harus 100%",
+      "aliases": [
+        "menyelesaikan game secepat mungkin tanpa harus 100%",
+        "any percent",
+        "any%"
+      ],
+      "explanation": "Kategori any% berarti mencapai akhir game secepat mungkin, tanpa kewajiban menyelesaikan semua konten."
+    }
+  ]
+}

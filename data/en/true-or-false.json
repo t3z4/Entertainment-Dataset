@@ -1,0 +1,6438 @@
+{
+  "locale": "en",
+  "category": "true-or-false",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TOF-0001",
+      "no": 1,
+      "concept": "statement:water-boils-100-degrees-celsius-sea-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Water boils at 100 degrees Celsius at sea level.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "That is water's boiling point at sea level."
+    },
+    {
+      "id": "TOF-0002",
+      "no": 2,
+      "concept": "statement:ice-heavier-same-volume-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Ice is heavier than the same volume of water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Ice is lighter, so it floats."
+    },
+    {
+      "id": "TOF-0003",
+      "no": 3,
+      "concept": "statement:earth-orbits-sun-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Earth orbits the Sun.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "One orbit takes about one year."
+    },
+    {
+      "id": "TOF-0004",
+      "no": 4,
+      "concept": "statement:moon-planet-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "The Moon is a planet.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Moon is Earth's natural satellite."
+    },
+    {
+      "id": "TOF-0005",
+      "no": 5,
+      "concept": "statement:group-wolves-called-pack-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A group of wolves is called a pack.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Wolves usually live and hunt in a pack."
+    },
+    {
+      "id": "TOF-0006",
+      "no": 6,
+      "concept": "statement:bats-blind-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Bats are blind.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Bats can see, and many bats also use echolocation to navigate and hunt."
+    },
+    {
+      "id": "TOF-0007",
+      "no": 7,
+      "concept": "statement:amazon-rainforest-south-america-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "The Amazon rainforest is in South America.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Most of it lies in Brazil."
+    },
+    {
+      "id": "TOF-0008",
+      "no": 8,
+      "concept": "statement:nile-river-south-america-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "The Nile River is in South America.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Nile is in Africa."
+    },
+    {
+      "id": "TOF-0009",
+      "no": 9,
+      "concept": "statement:femur-longest-human-bone-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "body"
+      ],
+      "prompt": "The femur is the longest human bone.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The thigh bone is called the femur."
+    },
+    {
+      "id": "TOF-0010",
+      "no": 10,
+      "concept": "statement:humans-only-use-ten-percent-brains-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Humans only use ten percent of their brains.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "That is a myth; almost all of the brain is active."
+    },
+    {
+      "id": "TOF-0011",
+      "no": 11,
+      "concept": "statement:potatoes-originated-andes-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Potatoes originated in the Andes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "They were first cultivated in South America."
+    },
+    {
+      "id": "TOF-0012",
+      "no": 12,
+      "concept": "statement:strawberries-grow-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Strawberries grow on trees.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Strawberries grow on low plants near the ground."
+    },
+    {
+      "id": "TOF-0013",
+      "no": 13,
+      "concept": "statement:roman-empire-once-ruled-lands-around-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The Roman Empire once ruled lands around the Mediterranean Sea.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Its territory surrounded much of that sea."
+    },
+    {
+      "id": "TOF-0014",
+      "no": 14,
+      "concept": "statement:pyramids-giza-built-during-roman-empire-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The Pyramids of Giza were built during the Roman Empire.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "They were built about 4,500 years ago."
+    },
+    {
+      "id": "TOF-0015",
+      "no": 15,
+      "concept": "statement:salt-dissolves-faster-warm-water-cold-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Salt dissolves faster in warm water than in cold water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Heat speeds up dissolving."
+    },
+    {
+      "id": "TOF-0016",
+      "no": 16,
+      "concept": "statement:lightning-never-strikes-same-place-twice-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Lightning never strikes the same place twice.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Lightning can strike the same place repeatedly."
+    },
+    {
+      "id": "TOF-0017",
+      "no": 17,
+      "concept": "statement:elephants-pick-up-objects-trunks-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Elephants can pick up objects with their trunks.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The trunk works like a grasping hand."
+    },
+    {
+      "id": "TOF-0018",
+      "no": 18,
+      "concept": "statement:sharks-mammals-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Sharks are mammals.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Sharks are cartilaginous fish."
+    },
+    {
+      "id": "TOF-0019",
+      "no": 19,
+      "concept": "statement:saturn-prominent-rings-made-mostly-ice-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Saturn has prominent rings made mostly of ice particles.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The rings also contain rock and dust."
+    },
+    {
+      "id": "TOF-0020",
+      "no": 20,
+      "concept": "statement:sun-orbits-earth-every-day-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "The Sun orbits Earth every day.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Earth's rotation makes the Sun appear to move."
+    },
+    {
+      "id": "TOF-0021",
+      "no": 21,
+      "concept": "statement:mount-bromo-east-java-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Mount Bromo is in East Java.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It stands in the Tengger massif."
+    },
+    {
+      "id": "TOF-0022",
+      "no": 22,
+      "concept": "statement:capital-australia-sydney-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "The capital of Australia is Sydney.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Australia's capital is Canberra."
+    },
+    {
+      "id": "TOF-0023",
+      "no": 23,
+      "concept": "statement:human-heart-four-chambers-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "The human heart has four chambers.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Two atria and two ventricles."
+    },
+    {
+      "id": "TOF-0024",
+      "no": 24,
+      "concept": "statement:hair-keeps-growing-after-person-dies-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Hair keeps growing after a person dies.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Skin shrinks, making hair look longer."
+    },
+    {
+      "id": "TOF-0025",
+      "no": 25,
+      "concept": "statement:www-stands-world-wide-web-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "WWW stands for World Wide Web.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "That is its full form."
+    },
+    {
+      "id": "TOF-0026",
+      "no": 26,
+      "concept": "statement:internet-world-wide-web-exactly-same-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "The internet and the World Wide Web are exactly the same.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Web is a service on the internet."
+    },
+    {
+      "id": "TOF-0027",
+      "no": 27,
+      "concept": "statement:soccer-team-fields-eleven-players-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "A soccer team fields eleven players.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Including the goalkeeper."
+    },
+    {
+      "id": "TOF-0028",
+      "no": 28,
+      "concept": "statement:first-modern-olympics-held-rome-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "The first modern Olympics were held in Rome.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The first modern Olympics were in Athens in 1896."
+    },
+    {
+      "id": "TOF-0029",
+      "no": 29,
+      "concept": "statement:chemical-symbol-gold-au-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "The chemical symbol for gold is Au.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Au comes from aurum, Latin for gold."
+    },
+    {
+      "id": "TOF-0030",
+      "no": 30,
+      "concept": "statement:pure-water-excellent-conductor-electricity-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Pure water is an excellent conductor of electricity.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Dissolved substances make water conduct."
+    },
+    {
+      "id": "TOF-0031",
+      "no": 31,
+      "concept": "statement:male-seahorses-carry-babies-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Male seahorses carry the babies.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The male keeps eggs in a special pouch."
+    },
+    {
+      "id": "TOF-0032",
+      "no": 32,
+      "concept": "statement:frogs-reptiles-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Frogs are reptiles.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Frogs are amphibians."
+    },
+    {
+      "id": "TOF-0033",
+      "no": 33,
+      "concept": "statement:tofu-made-soybeans-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Tofu is made from soybeans.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It is curdled soy milk pressed into blocks."
+    },
+    {
+      "id": "TOF-0034",
+      "no": 34,
+      "concept": "statement:sushi-always-means-raw-fish-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Sushi always means raw fish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Sushi is vinegared rice; fillings can be cooked."
+    },
+    {
+      "id": "TOF-0035",
+      "no": 35,
+      "concept": "statement:first-human-moon-landing-1969-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The first human Moon landing was in 1969.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Apollo 11 landed on 20 July 1969."
+    },
+    {
+      "id": "TOF-0036",
+      "no": 36,
+      "concept": "statement:world-war-ii-ended-1940-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history"
+      ],
+      "prompt": "World War II ended in 1940.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "World War II ended in 1945."
+    },
+    {
+      "id": "TOF-0037",
+      "no": 37,
+      "concept": "statement:group-of-owls-parliament-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of owls is called a parliament.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Parliament is the traditional collective noun for owls."
+    },
+    {
+      "id": "TOF-0038",
+      "no": 38,
+      "concept": "statement:africa-smallest-continent-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Africa is the smallest continent.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Africa is second largest after Asia."
+    },
+    {
+      "id": "TOF-0039",
+      "no": 39,
+      "concept": "statement:estimated-number-stars-observable-universe-outnumbers-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "The estimated number of stars in the observable universe outnumbers grains of sand on Earth's beaches.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Estimates for stars in the observable universe are far higher than grains of sand on Earth's beaches."
+    },
+    {
+      "id": "TOF-0040",
+      "no": 40,
+      "concept": "statement:venus-closest-sun-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Venus is closest to the Sun.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Mercury is closest to the Sun."
+    },
+    {
+      "id": "TOF-0041",
+      "no": 41,
+      "concept": "statement:tongue-taste-umami-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "body"
+      ],
+      "prompt": "The tongue can taste umami.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Umami is the fifth basic taste."
+    },
+    {
+      "id": "TOF-0042",
+      "no": 42,
+      "concept": "statement:humans-exactly-five-senses-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Humans have exactly five senses.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "There are also balance and body position senses."
+    },
+    {
+      "id": "TOF-0043",
+      "no": 43,
+      "concept": "statement:diamond-form-carbon-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Diamond is a form of carbon.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Its carbon atoms form a hard crystal."
+    },
+    {
+      "id": "TOF-0044",
+      "no": 44,
+      "concept": "statement:all-metals-magnetic-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "All metals are magnetic.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Many metals, such as copper and aluminium, are not attracted to ordinary magnets."
+    },
+    {
+      "id": "TOF-0045",
+      "no": 45,
+      "concept": "statement:some-tortoises-live-over-hundred-years-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Some tortoises live over a hundred years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Giant tortoises are very long lived."
+    },
+    {
+      "id": "TOF-0046",
+      "no": 46,
+      "concept": "statement:koalas-bears-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Koalas are bears.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Koalas are marsupials."
+    },
+    {
+      "id": "TOF-0047",
+      "no": 47,
+      "concept": "statement:qr-codes-store-web-addresses-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "QR codes can store web addresses.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Scanning one can open the linked page."
+    },
+    {
+      "id": "TOF-0048",
+      "no": 48,
+      "concept": "statement:airplane-mode-turns-phone-off-forever-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Airplane mode turns a phone off forever.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "It only temporarily disables wireless radios."
+    },
+    {
+      "id": "TOF-0049",
+      "no": 49,
+      "concept": "statement:marathon-about-42-kilometers-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "A marathon is about 42 kilometers.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The official distance is 42.195 kilometers."
+    },
+    {
+      "id": "TOF-0050",
+      "no": 50,
+      "concept": "statement:chess-king-moves-like-knight-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "In chess, the king moves like a knight.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The king moves one square in any direction, except when castling, when it moves two squares sideways."
+    },
+    {
+      "id": "TOF-0051",
+      "no": 51,
+      "concept": "statement:bamboo-is-a-grass-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Bamboo is a type of grass.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Despite its woody stems, bamboo belongs to the grass family."
+    },
+    {
+      "id": "TOF-0052",
+      "no": 52,
+      "concept": "statement:borobudur-built-under-dutch-colonial-rule-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Borobudur was built under Dutch colonial rule.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "It was built in the 8th to 9th century."
+    },
+    {
+      "id": "TOF-0053",
+      "no": 53,
+      "concept": "statement:lake-toba-north-sumatra-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Lake Toba is in North Sumatra.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Lake Toba is a large volcanic lake."
+    },
+    {
+      "id": "TOF-0054",
+      "no": 54,
+      "concept": "statement:java-indonesia-s-largest-island-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Java is Indonesia's largest island.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Kalimantan and Papua are larger than Java."
+    },
+    {
+      "id": "TOF-0055",
+      "no": 55,
+      "concept": "statement:dna-double-helix-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "science"
+      ],
+      "prompt": "DNA is a double helix.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Its structure is like a twisted ladder."
+    },
+    {
+      "id": "TOF-0056",
+      "no": 56,
+      "concept": "statement:atoms-mostly-solid-matter-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Atoms are mostly solid matter.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Atoms are mostly empty space."
+    },
+    {
+      "id": "TOF-0057",
+      "no": 57,
+      "concept": "statement:cheetah-fastest-land-animal-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "The cheetah is the fastest land animal.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Cheetahs are very fast over short distances."
+    },
+    {
+      "id": "TOF-0058",
+      "no": 58,
+      "concept": "statement:ostriches-fly-long-distances-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Ostriches can fly long distances.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Ostriches cannot fly."
+    },
+    {
+      "id": "TOF-0059",
+      "no": 59,
+      "concept": "statement:coffee-comes-coffee-fruit-seeds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Coffee comes from coffee fruit seeds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Beans sit inside coffee cherries."
+    },
+    {
+      "id": "TOF-0060",
+      "no": 60,
+      "concept": "statement:peanuts-grow-peanut-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Peanuts grow on peanut trees.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Peanut pods develop underground."
+    },
+    {
+      "id": "TOF-0061",
+      "no": 61,
+      "concept": "statement:mercury-year-shorter-earth-year-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A Mercury year is shorter than an Earth year.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Mercury orbits in about 88 days."
+    },
+    {
+      "id": "TOF-0062",
+      "no": 62,
+      "concept": "statement:shooting-stars-real-falling-stars-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Shooting stars are real falling stars.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Shooting stars are burning meteors."
+    },
+    {
+      "id": "TOF-0063",
+      "no": 63,
+      "concept": "statement:human-brain-mostly-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "The human brain is mostly water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "About three quarters is water."
+    },
+    {
+      "id": "TOF-0064",
+      "no": 64,
+      "concept": "statement:human-blood-blue-before-meeting-oxygen-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Human blood is blue before meeting oxygen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Blood is always red."
+    },
+    {
+      "id": "TOF-0065",
+      "no": 65,
+      "concept": "statement:long-unique-passwords-safer-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Long unique passwords are safer.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Length and uniqueness resist guessing."
+    },
+    {
+      "id": "TOF-0066",
+      "no": 66,
+      "concept": "statement:emptying-trash-always-erases-data-forever-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Emptying trash always erases data forever immediately.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Data can be recovered until overwritten."
+    },
+    {
+      "id": "TOF-0067",
+      "no": 67,
+      "concept": "statement:helium-lighter-air-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Helium is lighter than air.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "That is why helium balloons float upward."
+    },
+    {
+      "id": "TOF-0068",
+      "no": 68,
+      "concept": "statement:glass-liquid-flowing-old-windows-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Glass is a liquid flowing in old windows.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Glass is an amorphous solid."
+    },
+    {
+      "id": "TOF-0069",
+      "no": 69,
+      "concept": "statement:axolotls-regrow-body-parts-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Axolotls can regrow body parts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "They regenerate limbs and tails."
+    },
+    {
+      "id": "TOF-0070",
+      "no": 70,
+      "concept": "statement:bats-closely-related-house-mice-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Bats are closely related to house mice.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Bats are not rodents."
+    },
+    {
+      "id": "TOF-0071",
+      "no": 71,
+      "concept": "statement:sumerian-cuneiform-among-oldest-writing-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Sumerian cuneiform is among the oldest writing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It comes from ancient Mesopotamia."
+    },
+    {
+      "id": "TOF-0072",
+      "no": 72,
+      "concept": "statement:cleopatra-lived-closer-pyramids-building-today-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Cleopatra lived closer to the pyramids' building than to today.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The pyramids long predated Cleopatra."
+    },
+    {
+      "id": "TOF-0073",
+      "no": 73,
+      "concept": "statement:russia-spans-europe-asia-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Russia spans Europe and Asia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Russia crosses the Ural Mountains."
+    },
+    {
+      "id": "TOF-0074",
+      "no": 74,
+      "concept": "statement:all-iceland-ice-covered-all-year-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "All of Iceland is ice-covered all year.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Iceland has green summers."
+    },
+    {
+      "id": "TOF-0075",
+      "no": 75,
+      "concept": "statement:light-year-unit-distance-not-time-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A light-year is a unit of distance, not time.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It is how far light travels in one year."
+    },
+    {
+      "id": "TOF-0076",
+      "no": 76,
+      "concept": "statement:mars-thicker-atmosphere-earth-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Mars has a thicker atmosphere than Earth.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Mars has a much thinner atmosphere than Earth."
+    },
+    {
+      "id": "TOF-0077",
+      "no": 77,
+      "concept": "statement:water-triple-point-three-states-balance-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Water has a triple point where three states balance.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Solid, liquid, and gas balance there."
+    },
+    {
+      "id": "TOF-0078",
+      "no": 78,
+      "concept": "statement:vacuum-heavy-objects-always-fall-faster-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "science"
+      ],
+      "prompt": "In a vacuum heavy objects always fall faster.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Fall acceleration is equal without air resistance."
+    },
+    {
+      "id": "TOF-0079",
+      "no": 79,
+      "concept": "statement:evaporation-happens-liquid-water-becomes-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Evaporation happens when liquid water becomes water vapor.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The vapor then mixes into the air."
+    },
+    {
+      "id": "TOF-0080",
+      "no": 80,
+      "concept": "statement:bacteria-larger-human-cells-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Bacteria are larger than human cells.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Bacteria are much smaller than human cells."
+    },
+    {
+      "id": "TOF-0081",
+      "no": 81,
+      "concept": "statement:venus-spins-backward-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Venus spins in the opposite direction to most planets.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Its rotation is retrograde compared with most other planets."
+    },
+    {
+      "id": "TOF-0082",
+      "no": 82,
+      "concept": "statement:bamboo-is-grass-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Bamboo is a kind of grass.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Some bamboo grows tall and woody, but it belongs to the grass family."
+    },
+    {
+      "id": "TOF-0083",
+      "no": 83,
+      "concept": "statement:antarctica-is-desert-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Antarctica is considered a desert.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It receives very little precipitation, even though it is covered in ice."
+    },
+    {
+      "id": "TOF-0084",
+      "no": 84,
+      "concept": "statement:moon-has-moonquakes-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "The Moon experiences moonquakes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Instruments left by Apollo missions detected shaking inside the Moon."
+    },
+    {
+      "id": "TOF-0085",
+      "no": 85,
+      "concept": "statement:sharks-older-than-trees-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Sharks appeared on Earth before trees did.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Shark ancestors lived hundreds of millions of years ago, before the first forests."
+    },
+    {
+      "id": "TOF-0086",
+      "no": 86,
+      "concept": "statement:flamingo-group-flamboyance-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "A group of flamingos can be called a flamboyance.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It is one of the traditional collective names for the birds."
+    },
+    {
+      "id": "TOF-0087",
+      "no": 87,
+      "concept": "statement:scotland-national-animal-unicorn-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Scotland's national animal is the unicorn.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The mythical creature has long appeared in Scottish heraldry."
+    },
+    {
+      "id": "TOF-0088",
+      "no": 88,
+      "concept": "statement:oxford-older-than-aztec-empire-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Teaching at Oxford began before the Aztec Empire was founded.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Teaching there is recorded from 1096, while the Aztec Empire formed in 1428."
+    },
+    {
+      "id": "TOF-0089",
+      "no": 89,
+      "concept": "statement:nintendo-founded-1889-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Nintendo was founded in 1889.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It originally made handmade playing cards, long before video games."
+    },
+    {
+      "id": "TOF-0090",
+      "no": 90,
+      "concept": "statement:eiffel-tower-grows-summer-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "The Eiffel Tower can grow slightly taller in summer heat.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Its iron expands as it warms, adding several centimetres."
+    },
+    {
+      "id": "TOF-0091",
+      "no": 91,
+      "concept": "statement:goldfish-three-second-memory-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Goldfish have a memory of only three seconds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Goldfish can remember things for weeks or longer."
+    },
+    {
+      "id": "TOF-0092",
+      "no": 92,
+      "concept": "statement:bulls-angered-by-red-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Bulls become angry because they hate the color red.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Bulls react mainly to movement; red is not the trigger."
+    },
+    {
+      "id": "TOF-0093",
+      "no": 93,
+      "concept": "statement:swallow-spiders-sleep-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "People regularly swallow spiders in their sleep.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "There is no evidence for this popular claim."
+    },
+    {
+      "id": "TOF-0094",
+      "no": 94,
+      "concept": "statement:einstein-failed-school-math-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Albert Einstein failed mathematics at school.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "He excelled at mathematics from a young age."
+    },
+    {
+      "id": "TOF-0095",
+      "no": 95,
+      "concept": "statement:chameleon-mainly-camouflage-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Chameleons change color mainly to blend into any background.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Chameleons cannot match any background; their color change is mainly for communication and temperature regulation, and camouflage is limited."
+    },
+    {
+      "id": "TOF-0096",
+      "no": 96,
+      "concept": "statement:ostrich-buries-head-sand-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Ostriches bury their heads in sand when frightened.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "They may lower their heads or tend eggs in ground nests, but they do not bury their heads."
+    },
+    {
+      "id": "TOF-0097",
+      "no": 97,
+      "concept": "statement:bananas-grow-on-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Bananas grow on trees.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Banana plants are giant herbs, not trees."
+    },
+    {
+      "id": "TOF-0098",
+      "no": 98,
+      "concept": "statement:carrots-give-night-vision-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Eating carrots gives people unusually strong night vision.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Vitamin A helps normal vision, but extra carrots do not create super vision."
+    },
+    {
+      "id": "TOF-0099",
+      "no": 99,
+      "concept": "statement:sharks-never-get-cancer-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Sharks never get cancer.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Tumors have been documented in sharks."
+    },
+    {
+      "id": "TOF-0100",
+      "no": 100,
+      "concept": "statement:houseflies-live-one-day-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Houseflies live for only one day.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Adult houseflies usually live for several weeks."
+    },
+    {
+      "id": "TOF-0101",
+      "no": 101,
+      "concept": "statement:komodo-dragons-native-indonesia-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Komodo dragons are native to Indonesia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "In the wild, Komodo dragons are found only on a few Indonesian islands, such as Komodo, Rinca, and Flores."
+    },
+    {
+      "id": "TOF-0102",
+      "no": 102,
+      "concept": "statement:polar-bears-live-antarctica-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals",
+        "earth"
+      ],
+      "prompt": "Wild polar bears live in Antarctica.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Polar bears live in the Arctic in the north, while Antarctica has no polar bears."
+    },
+    {
+      "id": "TOF-0103",
+      "no": 103,
+      "concept": "statement:cats-five-front-toes-four-back-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Most cats have five toes on each front paw and four on each back paw.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "That is the usual toe pattern in cats, although polydactyl cats can have extra toes."
+    },
+    {
+      "id": "TOF-0104",
+      "no": 104,
+      "concept": "statement:dogs-see-only-black-white-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Dogs can see only black and white.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Dogs can see some colors, mainly blues and yellows, but fewer than humans can."
+    },
+    {
+      "id": "TOF-0105",
+      "no": 105,
+      "concept": "statement:sesame-seeds-grow-in-pods-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Sesame seeds grow inside pods on the sesame plant.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The plant's seed pods split open when ripe, releasing the seeds."
+    },
+    {
+      "id": "TOF-0106",
+      "no": 106,
+      "concept": "statement:all-snakes-venomous-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "All snakes are venomous.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Most snake species are not venomous."
+    },
+    {
+      "id": "TOF-0107",
+      "no": 107,
+      "concept": "statement:horses-cannot-vomit-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Horses are generally unable to vomit.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The anatomy of a horse's digestive tract makes vomiting almost impossible."
+    },
+    {
+      "id": "TOF-0108",
+      "no": 108,
+      "concept": "statement:tigers-native-africa-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Tigers naturally live in Africa.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Wild tigers are native to Asia, not Africa."
+    },
+    {
+      "id": "TOF-0109",
+      "no": 109,
+      "concept": "statement:group-zebras-dazzle-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "A group of zebras can be called a dazzle.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Dazzle is one collective noun for a group of zebras."
+    },
+    {
+      "id": "TOF-0110",
+      "no": 110,
+      "concept": "statement:camel-humps-store-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "A camel's humps store water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "A camel's humps store fat, not water."
+    },
+    {
+      "id": "TOF-0111",
+      "no": 111,
+      "concept": "statement:aye-aye-long-middle-finger-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "An aye-aye uses its very long middle finger to pull insects out of wood.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The aye-aye's thin middle finger helps it extract larvae and insects from holes in wood."
+    },
+    {
+      "id": "TOF-0112",
+      "no": 112,
+      "concept": "statement:centipedes-exactly-100-legs-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Centipedes always have exactly 100 legs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The number of legs varies by centipede species and is not always 100."
+    },
+    {
+      "id": "TOF-0113",
+      "no": 113,
+      "concept": "statement:butterflies-taste-feet-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Butterflies taste with their feet.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Taste sensors on their feet help butterflies recognize plants."
+    },
+    {
+      "id": "TOF-0114",
+      "no": 114,
+      "concept": "statement:fireflies-are-flies-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Fireflies are flies.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Fireflies are beetles, not true flies."
+    },
+    {
+      "id": "TOF-0115",
+      "no": 115,
+      "concept": "statement:snow-leopards-cannot-roar-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Snow leopards cannot roar.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Snow leopards can purr and make other sounds, but they cannot roar."
+    },
+    {
+      "id": "TOF-0116",
+      "no": 116,
+      "concept": "statement:female-peafowl-larger-tail-fans-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Female peafowl have larger and more colorful tail fans than males.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Males have the large colorful tail fans, while females are duller."
+    },
+    {
+      "id": "TOF-0117",
+      "no": 117,
+      "concept": "statement:raspberry-many-drupelets-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "A raspberry is made of many tiny drupelets joined together.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Each small bead is a drupelet with its own tiny seed inside."
+    },
+    {
+      "id": "TOF-0118",
+      "no": 118,
+      "concept": "statement:turtles-leave-shells-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Turtles can crawl out of their shells.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "A turtle's shell is fused to its ribs and spine."
+    },
+    {
+      "id": "TOF-0119",
+      "no": 119,
+      "concept": "statement:earthworms-breathe-skin-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Earthworms breathe through their moist skin.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Oxygen passes through an earthworm's moist skin."
+    },
+    {
+      "id": "TOF-0120",
+      "no": 120,
+      "concept": "statement:hedgehogs-shoot-quills-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Hedgehogs shoot their quills at attackers.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Hedgehog quills stay attached and cannot be shot."
+    },
+    {
+      "id": "TOF-0121",
+      "no": 121,
+      "concept": "statement:venus-flytrap-traps-insects-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Venus flytrap plants trap insects.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Its leaves snap shut around insects that touch trigger hairs inside."
+    },
+    {
+      "id": "TOF-0122",
+      "no": 122,
+      "concept": "statement:mushrooms-are-plants-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "nature",
+        "food-science"
+      ],
+      "prompt": "Mushrooms are plants.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Mushrooms are fungi, not plants."
+    },
+    {
+      "id": "TOF-0123",
+      "no": 123,
+      "concept": "statement:some-bamboo-flower-after-decades-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Some kinds of bamboo flower only after many decades.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Some bamboo species wait several decades before flowering for the first and only time."
+    },
+    {
+      "id": "TOF-0124",
+      "no": 124,
+      "concept": "statement:pine-cones-are-fruits-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Pine cones are fruits.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Pines are gymnosperms and do not make true fruits; their seeds form in cones."
+    },
+    {
+      "id": "TOF-0125",
+      "no": 125,
+      "concept": "statement:cacti-store-water-stems-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Cacti store water mainly in their thick stems.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "A cactus stem stores water for dry periods."
+    },
+    {
+      "id": "TOF-0126",
+      "no": 126,
+      "concept": "statement:adult-sunflowers-follow-sun-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Adult sunflowers follow the Sun across the sky every day.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Young plants track the Sun, but mature flowers usually face east."
+    },
+    {
+      "id": "TOF-0127",
+      "no": 127,
+      "concept": "statement:rafflesia-parasite-host-vine-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Rafflesia plants live as parasites on host vines.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Rafflesia takes nutrients from its host vine instead of making its own food."
+    },
+    {
+      "id": "TOF-0128",
+      "no": 128,
+      "concept": "statement:mosses-produce-flowers-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Mosses produce flowers.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Mosses make neither flowers nor seeds; they reproduce with spores."
+    },
+    {
+      "id": "TOF-0129",
+      "no": 129,
+      "concept": "statement:giant-sequoias-largest-volume-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "nature"
+      ],
+      "prompt": "Giant sequoias are among the largest trees in the world by trunk volume.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Giant sequoias can have the greatest trunk volume of any living trees."
+    },
+    {
+      "id": "TOF-0130",
+      "no": 130,
+      "concept": "statement:seaweed-flowering-plant-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "nature"
+      ],
+      "prompt": "Seaweed is a flowering plant.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Seaweed is algae and does not produce flowers."
+    },
+    {
+      "id": "TOF-0131",
+      "no": 131,
+      "concept": "statement:cinnamon-inner-bark-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Cinnamon comes from the inner bark of a tree.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Cinnamon spice is made from dried inner bark that curls into sticks."
+    },
+    {
+      "id": "TOF-0132",
+      "no": 132,
+      "concept": "statement:saffron-from-roots-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Saffron comes from the roots of a crocus flower.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Saffron comes from the stigmas of crocus flowers, not the roots."
+    },
+    {
+      "id": "TOF-0133",
+      "no": 133,
+      "concept": "statement:cloves-dried-flower-buds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Cloves are dried flower buds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Cloves are picked as flower buds and then dried."
+    },
+    {
+      "id": "TOF-0134",
+      "no": 134,
+      "concept": "statement:ginger-is-root-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Ginger is a root.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The part of ginger we eat is a rhizome, an underground stem, not a true root."
+    },
+    {
+      "id": "TOF-0135",
+      "no": 135,
+      "concept": "statement:pineapple-many-flowers-fused-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "A pineapple forms from many flowers fused together.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "A pineapple is a multiple fruit formed from many fused flowers."
+    },
+    {
+      "id": "TOF-0136",
+      "no": 136,
+      "concept": "statement:pineapples-grow-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Pineapples grow on trees.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Pineapples grow on low plants on the ground, not on trees."
+    },
+    {
+      "id": "TOF-0137",
+      "no": 137,
+      "concept": "statement:popcorn-steam-pressure-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Popcorn pops because of steam pressure inside the kernel.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Water inside the kernel turns to steam and the pressure makes it burst open."
+    },
+    {
+      "id": "TOF-0138",
+      "no": 138,
+      "concept": "statement:five-second-rule-safe-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Dropped food is safe to eat if it is picked up within five seconds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Bacteria can transfer to dropped food immediately, so picking it up quickly does not make it safe."
+    },
+    {
+      "id": "TOF-0139",
+      "no": 139,
+      "concept": "statement:yeast-fungus-bread-rise-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Yeast is a fungus that helps bread dough rise by producing carbon dioxide.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Yeast is a fungus; it produces carbon dioxide bubbles that make the dough rise."
+    },
+    {
+      "id": "TOF-0140",
+      "no": 140,
+      "concept": "statement:searing-meat-seals-juices-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Searing meat seals in its juices.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Searing adds browned flavor, but it does not seal in juices."
+    },
+    {
+      "id": "TOF-0141",
+      "no": 141,
+      "concept": "statement:lecithin-mayonnaise-emulsifier-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Lecithin in egg yolk helps oil and water stay mixed in mayonnaise.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Lecithin acts as an emulsifier, helping oil and water stay mixed in mayonnaise."
+    },
+    {
+      "id": "TOF-0142",
+      "no": 142,
+      "concept": "statement:microwaves-make-food-radioactive-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Microwave ovens make food radioactive.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Microwaves are non-ionizing radiation and do not make food radioactive."
+    },
+    {
+      "id": "TOF-0143",
+      "no": 143,
+      "concept": "statement:baking-soda-acid-carbon-dioxide-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Baking soda releases carbon dioxide when it meets an acid.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "When baking soda meets an acid, it releases carbon dioxide, and that gas helps batters and doughs rise."
+    },
+    {
+      "id": "TOF-0144",
+      "no": 144,
+      "concept": "statement:baking-soda-powder-same-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Baking soda and baking powder are exactly the same ingredient.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Baking powder already contains an acid, while baking soda needs another acidic ingredient."
+    },
+    {
+      "id": "TOF-0145",
+      "no": 145,
+      "concept": "statement:agar-from-seaweed-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Agar is made from seaweed.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Agar is extracted from red algae."
+    },
+    {
+      "id": "TOF-0146",
+      "no": 146,
+      "concept": "statement:gelatin-made-plants-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Gelatin is made from plants.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Gelatin is made from animal collagen."
+    },
+    {
+      "id": "TOF-0147",
+      "no": 147,
+      "concept": "statement:papaya-papain-tenderizes-meat-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food-science",
+        "plants"
+      ],
+      "prompt": "Papaya contains an enzyme called papain that can tenderize meat.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Papaya contains papain, an enzyme that breaks down some proteins in meat and tenderizes it."
+    },
+    {
+      "id": "TOF-0148",
+      "no": 148,
+      "concept": "statement:brown-eggs-more-nutritious-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Brown eggs are always more nutritious than white eggs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Shell color mainly depends on the hen's breed, while nutrition depends more on feed."
+    },
+    {
+      "id": "TOF-0149",
+      "no": 149,
+      "concept": "statement:salt-preserves-drawing-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Salt can preserve food by drawing out water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Salt draws water out of food and makes water less available to many microbes, helping preserve it."
+    },
+    {
+      "id": "TOF-0150",
+      "no": 150,
+      "concept": "statement:alcohol-cooks-off-completely-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Alcohol always cooks off completely.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Some alcohol can remain, depending on cooking time and method."
+    },
+    {
+      "id": "TOF-0151",
+      "no": 151,
+      "concept": "statement:adult-humans-32-teeth-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Adult humans typically have 32 teeth, including wisdom teeth.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "That total includes four wisdom teeth, if they all grow in."
+    },
+    {
+      "id": "TOF-0152",
+      "no": 152,
+      "concept": "statement:tongue-separate-taste-zones-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The tongue has separate zones that can each taste only one flavor.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "All parts of the tongue with taste buds can detect the basic tastes."
+    },
+    {
+      "id": "TOF-0153",
+      "no": 153,
+      "concept": "statement:peanuts-are-legumes-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Peanuts are legumes, not true nuts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Peanuts grow in pods and belong to the legume family with beans and peas."
+    },
+    {
+      "id": "TOF-0154",
+      "no": 154,
+      "concept": "statement:shaving-hair-thicker-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Shaving hair makes it grow back thicker.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Cut hair feels coarser at the blunt tip, but its thickness does not change."
+    },
+    {
+      "id": "TOF-0155",
+      "no": 155,
+      "concept": "statement:babies-born-more-bones-than-adults-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Babies are born with more bones than adults.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Babies are born with about 300 bones, and many of them fuse as they grow up."
+    },
+    {
+      "id": "TOF-0156",
+      "no": 156,
+      "concept": "statement:most-heat-lost-through-head-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Humans lose most of their body heat through their heads.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Heat loss is roughly proportional to exposed skin, so the head is not special in this way."
+    },
+    {
+      "id": "TOF-0157",
+      "no": 157,
+      "concept": "statement:tongue-print-unique-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Studies suggest that tongue prints differ from person to person.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Studies of tongue shape and surface patterns have found differences between individuals."
+    },
+    {
+      "id": "TOF-0158",
+      "no": 158,
+      "concept": "statement:knuckle-cracking-causes-arthritis-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Cracking knuckles is proven to cause arthritis.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Studies have not found a causal link between knuckle cracking and arthritis."
+    },
+    {
+      "id": "TOF-0159",
+      "no": 159,
+      "concept": "statement:gallbladder-stores-bile-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The gallbladder stores bile.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Bile is made in the liver and stored in the gallbladder."
+    },
+    {
+      "id": "TOF-0160",
+      "no": 160,
+      "concept": "statement:antibiotics-cure-viruses-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Antibiotics cure viral infections.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Antibiotics act against bacteria, not viruses."
+    },
+    {
+      "id": "TOF-0161",
+      "no": 161,
+      "concept": "statement:left-lung-smaller-than-right-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The human left lung is slightly smaller than the right lung.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The left lung is slightly smaller than the right because it makes room for the heart on the left side of the chest."
+    },
+    {
+      "id": "TOF-0162",
+      "no": 162,
+      "concept": "statement:swallowed-gum-seven-years-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body",
+        "food-science"
+      ],
+      "prompt": "Swallowed chewing gum stays in the stomach for seven years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Chewing gum is not digested, but it usually passes through the digestive tract."
+    },
+    {
+      "id": "TOF-0163",
+      "no": 163,
+      "concept": "statement:saliva-amylase-breaks-starch-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body",
+        "food-science"
+      ],
+      "prompt": "Saliva contains amylase, which begins breaking down starch.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Saliva contains amylase, so starch digestion already begins in the mouth."
+    },
+    {
+      "id": "TOF-0164",
+      "no": 164,
+      "concept": "statement:left-brained-logical-right-creative-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Left-brained people are logical and right-brained people are creative.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Both brain hemispheres work together, and personality is not split so simply."
+    },
+    {
+      "id": "TOF-0165",
+      "no": 165,
+      "concept": "statement:right-lung-three-lobes-left-two-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The right lung has three lobes and the left lung has two.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The right lung has three lobes, while the smaller left lung has two lobes."
+    },
+    {
+      "id": "TOF-0166",
+      "no": 166,
+      "concept": "statement:heart-entirely-left-chest-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The heart is located entirely on the left side of the chest.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The heart sits in the center of the chest and tilts to the left."
+    },
+    {
+      "id": "TOF-0167",
+      "no": 167,
+      "concept": "statement:avocado-botanically-berry-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Botanically, an avocado is a single-seeded berry.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Its fleshy fruit develops from one ovary and holds one large seed."
+    },
+    {
+      "id": "TOF-0168",
+      "no": 168,
+      "concept": "statement:pores-open-close-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Skin pores open and close in hot or cold water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Pores have no muscles to open or close them."
+    },
+    {
+      "id": "TOF-0169",
+      "no": 169,
+      "concept": "statement:fingernails-grow-faster-toenails-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Fingernails usually grow faster than toenails.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Fingernails generally grow about twice as fast as toenails."
+    },
+    {
+      "id": "TOF-0170",
+      "no": 170,
+      "concept": "statement:teeth-are-bones-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Teeth are bones.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Teeth are made of enamel, dentin, and pulp, not bone tissue."
+    },
+    {
+      "id": "TOF-0171",
+      "no": 171,
+      "concept": "statement:tectonic-plates-move-slowly-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Earth's tectonic plates move slowly.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Earth's tectonic plates move only a few centimetres a year, yet their movement can cause earthquakes and build mountains over very long times."
+    },
+    {
+      "id": "TOF-0172",
+      "no": 172,
+      "concept": "statement:arctic-is-continent-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The Arctic is a continent.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Arctic is an ocean partly covered by sea ice and surrounded by land."
+    },
+    {
+      "id": "TOF-0173",
+      "no": 173,
+      "concept": "statement:magma-called-lava-surface-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Magma is called lava once it reaches Earth's surface.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Magma is underground, while lava is magma that has erupted to the surface."
+    },
+    {
+      "id": "TOF-0174",
+      "no": 174,
+      "concept": "statement:icebergs-mostly-above-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Most of an iceberg is above the water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "About nine-tenths of an iceberg's volume is below the water."
+    },
+    {
+      "id": "TOF-0175",
+      "no": 175,
+      "concept": "statement:fog-cloud-near-ground-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Fog is a cloud at or near the ground.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Fog forms from tiny water droplets floating near the ground."
+    },
+    {
+      "id": "TOF-0176",
+      "no": 176,
+      "concept": "statement:raindrops-tear-shaped-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Raindrops are tear-shaped.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Small raindrops are nearly round, and larger ones flatten at the bottom."
+    },
+    {
+      "id": "TOF-0177",
+      "no": 177,
+      "concept": "statement:hail-layers-thunderstorm-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Hailstones grow as layers of ice build up inside thunderstorm clouds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Strong updrafts can carry hailstones up and down while more ice layers form."
+    },
+    {
+      "id": "TOF-0178",
+      "no": 178,
+      "concept": "statement:clouds-weigh-almost-nothing-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Clouds weigh almost nothing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The water droplets in a single cumulus cloud can total hundreds of tonnes."
+    },
+    {
+      "id": "TOF-0179",
+      "no": 179,
+      "concept": "statement:petrichor-smell-after-rain-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "The earthy smell after rain has a special name, petrichor.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Petrichor is the name for the distinctive scent when rain wets dry soil."
+    },
+    {
+      "id": "TOF-0180",
+      "no": 180,
+      "concept": "statement:rubber-tires-protect-lightning-car-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Rubber tires are the main thing that protects car occupants from lightning.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The car's metal body conducts lightning current around the occupants."
+    },
+    {
+      "id": "TOF-0181",
+      "no": 181,
+      "concept": "statement:hurricanes-warm-ocean-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "earth"
+      ],
+      "prompt": "Hurricanes form over warm ocean water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Hurricanes form over warm ocean water, which supplies their energy."
+    },
+    {
+      "id": "TOF-0182",
+      "no": 182,
+      "concept": "statement:open-windows-safest-tornado-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Opening all the windows is the safest thing to do during a tornado.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Sheltering in a small interior room is far safer."
+    },
+    {
+      "id": "TOF-0183",
+      "no": 183,
+      "concept": "statement:ozone-absorbs-ultraviolet-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "weather"
+      ],
+      "prompt": "The ozone layer absorbs much of the Sun's ultraviolet light.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Ozone in the upper atmosphere absorbs much harmful ultraviolet light."
+    },
+    {
+      "id": "TOF-0184",
+      "no": 184,
+      "concept": "statement:sky-blue-reflects-ocean-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "weather"
+      ],
+      "prompt": "The sky is blue mainly because it reflects the ocean's color.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Air molecules scatter blue sunlight more strongly than other colors."
+    },
+    {
+      "id": "TOF-0185",
+      "no": 185,
+      "concept": "statement:hot-air-rises-less-dense-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "earth"
+      ],
+      "prompt": "Hot air rises because it is lighter than the cooler air around it.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Heated air expands and becomes less dense, so it rises."
+    },
+    {
+      "id": "TOF-0186",
+      "no": 186,
+      "concept": "statement:sea-level-same-everywhere-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Sea level is exactly the same height everywhere on Earth.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Sea level varies because of currents, winds, and gravity."
+    },
+    {
+      "id": "TOF-0187",
+      "no": 187,
+      "concept": "statement:coffee-beans-are-seeds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Coffee beans are the seeds of coffee cherries.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The seed inside the cherry fruit is roasted to make coffee."
+    },
+    {
+      "id": "TOF-0188",
+      "no": 188,
+      "concept": "statement:solar-eclipse-every-month-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "A solar eclipse happens every month.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Moon's orbit is tilted, so the exact alignment for an eclipse does not happen monthly."
+    },
+    {
+      "id": "TOF-0189",
+      "no": 189,
+      "concept": "statement:oceans-cover-71-percent-earth-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Oceans cover about 71 percent of Earth's surface.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Oceans cover about 71 percent of Earth's surface, so most of it is covered by water."
+    },
+    {
+      "id": "TOF-0190",
+      "no": 190,
+      "concept": "statement:fossil-fuels-mainly-dinosaurs-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Fossil fuels formed mainly from dinosaurs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Coal came mainly from ancient plants, while oil and gas came mainly from tiny ancient sea organisms."
+    },
+    {
+      "id": "TOF-0191",
+      "no": 191,
+      "concept": "statement:stalactites-hang-cave-ceilings-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Stalactites hang from cave ceilings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Stalactites form from minerals dripping from cave ceilings."
+    },
+    {
+      "id": "TOF-0192",
+      "no": 192,
+      "concept": "statement:glaciers-do-not-move-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Glaciers do not move.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Glaciers flow slowly because of gravity."
+    },
+    {
+      "id": "TOF-0193",
+      "no": 193,
+      "concept": "statement:birds-living-dinosaurs-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animals",
+        "nature"
+      ],
+      "prompt": "Birds are living dinosaurs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Birds are descendants of theropod dinosaurs."
+    },
+    {
+      "id": "TOF-0194",
+      "no": 194,
+      "concept": "statement:pterosaurs-were-dinosaurs-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animals",
+        "nature"
+      ],
+      "prompt": "Pterosaurs were dinosaurs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Pterosaurs were flying reptiles closely related to dinosaurs, but they were not dinosaurs."
+    },
+    {
+      "id": "TOF-0195",
+      "no": 195,
+      "concept": "statement:hydrothermal-vent-life-no-sunlight-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "nature",
+        "earth"
+      ],
+      "prompt": "Communities around deep-sea hydrothermal vents can thrive without sunlight.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Many organisms there depend on chemical energy from the vents."
+    },
+    {
+      "id": "TOF-0196",
+      "no": 196,
+      "concept": "statement:plankton-only-tiny-plants-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Plankton consist only of tiny plants.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Plankton also include tiny animals and microbes."
+    },
+    {
+      "id": "TOF-0197",
+      "no": 197,
+      "concept": "statement:wetlands-filter-water-reduce-floods-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "nature",
+        "earth"
+      ],
+      "prompt": "Wetlands can filter water and reduce flooding.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Wetlands slow and store water and trap some pollutants."
+    },
+    {
+      "id": "TOF-0198",
+      "no": 198,
+      "concept": "statement:earthquakes-predicted-exactly-days-ahead-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Earthquakes can be predicted exactly several days in advance.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Scientists can estimate earthquake risk, but cannot predict the exact time days in advance."
+    },
+    {
+      "id": "TOF-0199",
+      "no": 199,
+      "concept": "statement:snowflakes-six-sided-symmetry-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "nature"
+      ],
+      "prompt": "Snowflakes typically have six-sided symmetry.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The structure of ice crystals gives snowflakes a six-sided pattern."
+    },
+    {
+      "id": "TOF-0200",
+      "no": 200,
+      "concept": "statement:snow-only-below-freezing-ground-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Snow can fall only when the ground temperature is below freezing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Snow can fall when the surface is slightly above freezing if the air above is cold enough."
+    },
+    {
+      "id": "TOF-0201",
+      "no": 201,
+      "concept": "statement:great-fire-london-1666",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "london"
+      ],
+      "prompt": "The Great Fire of London began in 1666.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The fire started in September 1666 and destroyed much of the City of London."
+    },
+    {
+      "id": "TOF-0202",
+      "no": 202,
+      "concept": "statement:eiffel-tower-completed-1800",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "paris"
+      ],
+      "prompt": "The Eiffel Tower was completed in 1800.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "It was completed in 1889 for the World's Fair in Paris."
+    },
+    {
+      "id": "TOF-0203",
+      "no": 203,
+      "concept": "statement:ancient-vending-machine-holy-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "inventions"
+      ],
+      "prompt": "Hero of Alexandria described an ancient coin-operated machine in Egypt that dispensed holy water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Hero of Alexandria described a coin machine that dispensed holy water in an ancient Egyptian temple."
+    },
+    {
+      "id": "TOF-0204",
+      "no": 204,
+      "concept": "statement:stonehenge-ireland",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "landmarks"
+      ],
+      "prompt": "Stonehenge is located in Ireland.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Stonehenge stands on Salisbury Plain in Wiltshire, England."
+    },
+    {
+      "id": "TOF-0205",
+      "no": 205,
+      "concept": "statement:einstein-offered-israel-presidency-1952-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Albert Einstein was offered the presidency of Israel in 1952.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "In 1952 Einstein was offered the presidency of Israel, but he politely declined, feeling he lacked experience in government affairs."
+    },
+    {
+      "id": "TOF-0206",
+      "no": 206,
+      "concept": "statement:korean-war-began-1970",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "korea"
+      ],
+      "prompt": "The Korean War began in 1970.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Korean War began in 1950 and ended in an armistice in 1953."
+    },
+    {
+      "id": "TOF-0207",
+      "no": 207,
+      "concept": "statement:cuban-missile-crisis-1962",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "cold-war"
+      ],
+      "prompt": "The Cuban Missile Crisis took place in 1962.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The crisis between the United States and the Soviet Union happened in October 1962."
+    },
+    {
+      "id": "TOF-0208",
+      "no": 208,
+      "concept": "statement:vietnam-war-ended-1954",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "vietnam"
+      ],
+      "prompt": "The Vietnam War ended in 1954.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The war ended in 1975; 1954 was the year of the Geneva Accords."
+    },
+    {
+      "id": "TOF-0209",
+      "no": 209,
+      "concept": "statement:moon-footprints-last-millions-years-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "space"
+      ],
+      "prompt": "Astronaut footprints on the Moon can last for millions of years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The Moon has no wind or water to erode the prints, so they endure for a very long time."
+    },
+    {
+      "id": "TOF-0210",
+      "no": 210,
+      "concept": "statement:marco-polo-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "explorers"
+      ],
+      "prompt": "Marco Polo came from Spain.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Marco Polo was a Venetian merchant who travelled to China in the 13th century."
+    },
+    {
+      "id": "TOF-0211",
+      "no": 211,
+      "concept": "statement:ibn-battuta-moroccan-traveller",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "explorers"
+      ],
+      "prompt": "Ibn Battuta was a Moroccan traveller of the 14th century.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Ibn Battuta was a 14th-century Moroccan traveller who journeyed across Africa, the Middle East, India, and China over about thirty years."
+    },
+    {
+      "id": "TOF-0212",
+      "no": 212,
+      "concept": "statement:zheng-he-nineteenth-century",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "china"
+      ],
+      "prompt": "Zheng He's voyages took place in the 19th century.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Ming dynasty admiral made his voyages in the early 15th century."
+    },
+    {
+      "id": "TOF-0213",
+      "no": 213,
+      "concept": "statement:hadrians-wall-northern-britain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "rome"
+      ],
+      "prompt": "Hadrian's Wall was built across northern Britain in Roman times.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Roman soldiers built the wall across northern Britain in the 2nd century CE, near the frontier with Scotland."
+    },
+    {
+      "id": "TOF-0214",
+      "no": 214,
+      "concept": "statement:aksum-south-america",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "africa"
+      ],
+      "prompt": "The Kingdom of Aksum was located in South America.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Aksum was a kingdom in north-eastern Africa, in present-day Ethiopia and Eritrea."
+    },
+    {
+      "id": "TOF-0215",
+      "no": 215,
+      "concept": "statement:indus-valley-mohenjo-daro",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "indus"
+      ],
+      "prompt": "The Indus Valley civilization built cities such as Mohenjo-daro.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Mohenjo-daro was a city of the Indus Valley civilization, in present-day Pakistan, with planned streets and drainage."
+    },
+    {
+      "id": "TOF-0216",
+      "no": 216,
+      "concept": "statement:maya-ancient-egypt",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "maya"
+      ],
+      "prompt": "The Maya civilization was based in ancient Egypt.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Maya lived in Mesoamerica, in present-day Mexico and Central America."
+    },
+    {
+      "id": "TOF-0217",
+      "no": 217,
+      "concept": "statement:south-africa-election-1994",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "south-africa"
+      ],
+      "prompt": "South Africa held its first election open to all adult citizens in 1994.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The 1994 election was South Africa's first open to all adult citizens and marked the end of the apartheid era."
+    },
+    {
+      "id": "TOF-0218",
+      "no": 218,
+      "concept": "statement:edison-telephone-patent-1876",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "inventions"
+      ],
+      "prompt": "Thomas Edison received the first telephone patent in 1876.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Alexander Graham Bell, not Edison, received the first telephone patent in 1876."
+    },
+    {
+      "id": "TOF-0219",
+      "no": 219,
+      "concept": "statement:antarctic-treaty-1959",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "antarctica"
+      ],
+      "prompt": "The Antarctic Treaty was signed in 1959.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The Antarctic Treaty was signed in 1959 and set Antarctica aside for peaceful scientific research."
+    },
+    {
+      "id": "TOF-0220",
+      "no": 220,
+      "concept": "statement:world-war-one-began-1939",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "world-war"
+      ],
+      "prompt": "World War I began in 1939.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "World War I began in 1914; 1939 was the start of World War II."
+    },
+    {
+      "id": "TOF-0221",
+      "no": 221,
+      "concept": "statement:crete-belongs-greece",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "greece"
+      ],
+      "prompt": "The island of Crete belongs to Greece.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Crete is the largest island of Greece, in the Mediterranean Sea."
+    },
+    {
+      "id": "TOF-0222",
+      "no": 222,
+      "concept": "statement:corsica-belongs-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "france"
+      ],
+      "prompt": "The island of Corsica belongs to Spain.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Corsica is a French island in the Mediterranean Sea."
+    },
+    {
+      "id": "TOF-0223",
+      "no": 223,
+      "concept": "statement:hudson-bay-canada",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "canada"
+      ],
+      "prompt": "Hudson Bay is in Canada.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The large bay in north-eastern Canada is named after explorer Henry Hudson."
+    },
+    {
+      "id": "TOF-0224",
+      "no": 224,
+      "concept": "statement:yukon-river-florida",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "rivers"
+      ],
+      "prompt": "The Yukon River flows through Florida.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Yukon River flows through Canada's Yukon and the US state of Alaska."
+    },
+    {
+      "id": "TOF-0225",
+      "no": 225,
+      "concept": "statement:hokkaido-northernmost-main-island",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "japan"
+      ],
+      "prompt": "Hokkaido is the northernmost of Japan's main islands.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Japan's main islands from north to south are Hokkaido, Honshu, Shikoku, and Kyushu."
+    },
+    {
+      "id": "TOF-0226",
+      "no": 226,
+      "concept": "statement:okinawa-northern-japan",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "japan"
+      ],
+      "prompt": "The Okinawa Islands are in northern Japan.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Okinawa lies in the south-western part of Japan, between Kyushu and Taiwan."
+    },
+    {
+      "id": "TOF-0227",
+      "no": 227,
+      "concept": "statement:sri-lanka-southeast-india",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "sri-lanka"
+      ],
+      "prompt": "Sri Lanka is an island off the south-eastern coast of India.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Sri Lanka lies in the Indian Ocean off India's south-eastern coast, separated from India by the Palk Strait."
+    },
+    {
+      "id": "TOF-0228",
+      "no": 228,
+      "concept": "statement:nepal-coastline-indian-ocean",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "nepal"
+      ],
+      "prompt": "Nepal has a coastline on the Indian Ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Nepal is landlocked, between India and China in the Himalayas."
+    },
+    {
+      "id": "TOF-0229",
+      "no": 229,
+      "concept": "statement:bhutan-landlocked-himalayas",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "bhutan"
+      ],
+      "prompt": "Bhutan is a landlocked country in the Himalayas.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Bhutan is a landlocked Himalayan country between India and China, with no sea coast."
+    },
+    {
+      "id": "TOF-0230",
+      "no": 230,
+      "concept": "statement:mongolia-borders-india",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "mongolia"
+      ],
+      "prompt": "Mongolia shares a border with India.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Mongolia borders only Russia and China."
+    },
+    {
+      "id": "TOF-0231",
+      "no": 231,
+      "concept": "statement:liechtenstein-doubly-landlocked",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "liechtenstein"
+      ],
+      "prompt": "Liechtenstein is a doubly landlocked country.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "It is landlocked and surrounded only by other landlocked countries, Switzerland and Austria."
+    },
+    {
+      "id": "TOF-0232",
+      "no": 232,
+      "concept": "statement:switzerland-sea-coast",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "switzerland"
+      ],
+      "prompt": "Switzerland has a coastline on the sea.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Switzerland is landlocked, although it has many large lakes."
+    },
+    {
+      "id": "TOF-0233",
+      "no": 233,
+      "concept": "statement:cricket-century-hundred-runs",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "cricket"
+      ],
+      "prompt": "In cricket, a batter who scores 100 runs in an innings has scored a century.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "A score of 100 runs or more by one batter in an innings is called a century."
+    },
+    {
+      "id": "TOF-0234",
+      "no": 234,
+      "concept": "statement:olympic-flag-six-rings-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "olympics"
+      ],
+      "prompt": "The Olympic flag has six rings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Olympic flag has five interlaced rings."
+    },
+    {
+      "id": "TOF-0235",
+      "no": 235,
+      "concept": "statement:cyprus-mediterranean-sea",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "cyprus"
+      ],
+      "prompt": "Cyprus is an island in the Mediterranean Sea.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Cyprus lies in the eastern Mediterranean, south of Turkey."
+    },
+    {
+      "id": "TOF-0236",
+      "no": 236,
+      "concept": "statement:malta-pacific-ocean",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "malta"
+      ],
+      "prompt": "Malta is an island in the Pacific Ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Malta is a Mediterranean island south of Sicily."
+    },
+    {
+      "id": "TOF-0237",
+      "no": 237,
+      "concept": "statement:azores-belong-portugal",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "portugal"
+      ],
+      "prompt": "The Azores islands belong to Portugal.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The Azores are an autonomous region of Portugal in the Atlantic Ocean."
+    },
+    {
+      "id": "TOF-0238",
+      "no": 238,
+      "concept": "statement:canary-islands-morocco",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "spain"
+      ],
+      "prompt": "The Canary Islands belong to Morocco.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The Canary Islands are Spanish, even though they lie near the Moroccan coast."
+    },
+    {
+      "id": "TOF-0239",
+      "no": 239,
+      "concept": "statement:africa-four-hemispheres-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Africa is the only continent located in all four hemispheres at once.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Africa is crossed by the equator and the prime meridian, making it the only continent in the northern, southern, eastern, and western hemispheres at once."
+    },
+    {
+      "id": "TOF-0240",
+      "no": 240,
+      "concept": "statement:lake-geneva-france-italy",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "lakes"
+      ],
+      "prompt": "Lake Geneva borders France and Italy.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Lake Geneva borders only France and Switzerland."
+    },
+    {
+      "id": "TOF-0241",
+      "no": 241,
+      "concept": "statement:haiku-five-seven-five",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "poetry"
+      ],
+      "prompt": "A traditional Japanese haiku has lines of five, seven, and five sound units.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The 5-7-5 pattern is the classic haiku form."
+    },
+    {
+      "id": "TOF-0242",
+      "no": 242,
+      "concept": "statement:sonnet-twenty-lines",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "poetry"
+      ],
+      "prompt": "A sonnet traditionally has twenty lines.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "A sonnet traditionally has fourteen lines."
+    },
+    {
+      "id": "TOF-0243",
+      "no": 243,
+      "concept": "statement:origami-paper-folding",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "japan"
+      ],
+      "prompt": "Origami is the Japanese art of folding paper.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Origami is the Japanese art of folding a flat sheet of paper into shapes such as cranes."
+    },
+    {
+      "id": "TOF-0244",
+      "no": 244,
+      "concept": "statement:reggae-originated-brazil",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Reggae music originated in Brazil.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Reggae developed in Jamaica in the late 1960s."
+    },
+    {
+      "id": "TOF-0245",
+      "no": 245,
+      "concept": "statement:flamenco-andalusia-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Flamenco is associated with Andalusia in Spain.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Flamenco, combining singing, guitar, and dance, is associated with Andalusia in southern Spain."
+    },
+    {
+      "id": "TOF-0246",
+      "no": 246,
+      "concept": "statement:tango-originated-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "The tango originated in Spain.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Tango developed around the Rio de la Plata, in Argentina and Uruguay."
+    },
+    {
+      "id": "TOF-0247",
+      "no": 247,
+      "concept": "statement:kimono-traditional-japanese",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "A kimono is a traditional Japanese garment.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The kimono is a traditional Japanese long robe worn with a wide belt called an obi."
+    },
+    {
+      "id": "TOF-0248",
+      "no": 248,
+      "concept": "statement:sari-traditional-japan",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "A sari is a traditional garment from Japan.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The sari is a traditional garment from South Asia, especially India, not Japan."
+    },
+    {
+      "id": "TOF-0249",
+      "no": 249,
+      "concept": "statement:prime-number-greater-than-two-odd-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "mathematics"
+      ],
+      "prompt": "A prime number greater than 2 is always odd.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "An even number greater than 2 is divisible by 2, so it cannot be prime."
+    },
+    {
+      "id": "TOF-0250",
+      "no": 250,
+      "concept": "statement:kilt-traditional-greece",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "A kilt is a traditional garment from Greece.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "The kilt is a traditional garment from Scotland."
+    },
+    {
+      "id": "TOF-0251",
+      "no": 251,
+      "concept": "statement:finnish-hungarian-uralic",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "uralic"
+      ],
+      "prompt": "Finnish and Hungarian are related Uralic languages.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Both belong to the Uralic language family, unlike most European languages."
+    },
+    {
+      "id": "TOF-0252",
+      "no": 252,
+      "concept": "statement:basque-romance-language",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "basque"
+      ],
+      "prompt": "Basque is a Romance language.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Basque is a language isolate, unrelated to Spanish or French."
+    },
+    {
+      "id": "TOF-0253",
+      "no": 253,
+      "concept": "statement:welsh-celtic-language",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "welsh"
+      ],
+      "prompt": "Welsh is a Celtic language.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Welsh is a Celtic language, related to Irish and Scottish Gaelic."
+    },
+    {
+      "id": "TOF-0254",
+      "no": 254,
+      "concept": "statement:hangul-logographic",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "korean"
+      ],
+      "prompt": "Hangul is a logographic script in which each symbol stands for a whole word.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Hangul is an alphabet; its letters combine into syllable blocks."
+    },
+    {
+      "id": "TOF-0255",
+      "no": 255,
+      "concept": "statement:mandarin-tones-meaning",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "mandarin"
+      ],
+      "prompt": "In Mandarin, tones can change the meaning of a syllable.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The same syllable said with different tones can mean different things."
+    },
+    {
+      "id": "TOF-0256",
+      "no": 256,
+      "concept": "statement:hebrew-left-to-right",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "hebrew"
+      ],
+      "prompt": "Hebrew is written from left to right.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Hebrew is written from right to left."
+    },
+    {
+      "id": "TOF-0257",
+      "no": 257,
+      "concept": "statement:ice-hockey-hat-trick",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "ice-hockey"
+      ],
+      "prompt": "In ice hockey, a hat trick is three goals by one player in a game.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "A hat trick is three goals by one player in a game, and fans sometimes throw hats onto the ice to celebrate it."
+    },
+    {
+      "id": "TOF-0258",
+      "no": 258,
+      "concept": "statement:ice-hockey-puck-spherical",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "ice-hockey"
+      ],
+      "prompt": "An ice hockey puck is a spherical ball.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "A puck is a flat disc made of hard rubber."
+    },
+    {
+      "id": "TOF-0259",
+      "no": 259,
+      "concept": "statement:esperanto-created-nineteenth-century",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "esperanto"
+      ],
+      "prompt": "Esperanto was created in the 19th century as an international language.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "L. L. Zamenhof published Esperanto in 1887, creating it as an international language."
+    },
+    {
+      "id": "TOF-0260",
+      "no": 260,
+      "concept": "statement:swahili-southeast-asia",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "swahili"
+      ],
+      "prompt": "Swahili originated in South-East Asia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Swahili developed on the East African coast."
+    },
+    {
+      "id": "TOF-0261",
+      "no": 261,
+      "concept": "statement:quechua-andes-language",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "quechua"
+      ],
+      "prompt": "Quechua is an Indigenous language of the Andes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Quechua was the language of the Inca Empire and is still spoken in the Andes."
+    },
+    {
+      "id": "TOF-0262",
+      "no": 262,
+      "concept": "statement:maori-indigenous-australia",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "maori"
+      ],
+      "prompt": "Maori is an Indigenous language of Australia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Te reo Maori is the Indigenous language of New Zealand."
+    },
+    {
+      "id": "TOF-0263",
+      "no": 263,
+      "concept": "statement:swan-lake-tchaikovsky",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "ballet"
+      ],
+      "prompt": "The music for the ballet Swan Lake was composed by Tchaikovsky.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Pyotr Ilyich Tchaikovsky composed Swan Lake in the 1870s."
+    },
+    {
+      "id": "TOF-0264",
+      "no": 264,
+      "concept": "statement:chopin-mainly-operas",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "music"
+      ],
+      "prompt": "Chopin is mainly known for his operas.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Chopin is mainly known for piano music and wrote no opera."
+    },
+    {
+      "id": "TOF-0265",
+      "no": 265,
+      "concept": "statement:kabuki-japanese-theatre",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "theatre"
+      ],
+      "prompt": "Kabuki is a form of Japanese theatre.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Kabuki is a form of Japanese theatre known for stylised acting, elaborate makeup, and costumes."
+    },
+    {
+      "id": "TOF-0266",
+      "no": 266,
+      "concept": "statement:opera-originated-japan",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "opera"
+      ],
+      "prompt": "Opera originated in Japan.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Opera originated in Italy around the year 1600."
+    },
+    {
+      "id": "TOF-0267",
+      "no": 267,
+      "concept": "statement:frida-kahlo-mexican-artist",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "painting"
+      ],
+      "prompt": "Frida Kahlo was a Mexican artist.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Frida Kahlo was a Mexican artist famous for self-portraits drawing on Mexican folk art."
+    },
+    {
+      "id": "TOF-0268",
+      "no": 268,
+      "concept": "statement:picasso-born-france",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "painting"
+      ],
+      "prompt": "Pablo Picasso was born in France.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Picasso was born in Malaga, Spain, and later lived in France."
+    },
+    {
+      "id": "TOF-0269",
+      "no": 269,
+      "concept": "statement:table-tennis-serve-both-sides",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "table-tennis"
+      ],
+      "prompt": "In table tennis, a serve must bounce on both sides of the table.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The ball first bounces on the server's side, then on the receiver's side."
+    },
+    {
+      "id": "TOF-0270",
+      "no": 270,
+      "concept": "statement:table-tennis-ball-solid-wood",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "table-tennis"
+      ],
+      "prompt": "A table tennis ball is made of solid wood.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "It is a hollow, lightweight plastic ball."
+    },
+    {
+      "id": "TOF-0271",
+      "no": 271,
+      "concept": "statement:kimchi-fermented-vegetables-korea",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "korea"
+      ],
+      "prompt": "Kimchi is a Korean dish of fermented vegetables.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Kimchi is a Korean dish of fermented vegetables, often made with cabbage, chili, garlic, and ginger."
+    },
+    {
+      "id": "TOF-0272",
+      "no": 272,
+      "concept": "statement:sauerkraut-fermented-rice",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "germany"
+      ],
+      "prompt": "Sauerkraut is traditionally made from fermented rice.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Sauerkraut is fermented cabbage."
+    },
+    {
+      "id": "TOF-0273",
+      "no": 273,
+      "concept": "statement:couscous-semolina-grains",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "north-africa"
+      ],
+      "prompt": "Couscous is made from small grains of semolina.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Couscous is made from small grains of semolina and is a staple food in much of North Africa."
+    },
+    {
+      "id": "TOF-0274",
+      "no": 274,
+      "concept": "statement:falafel-mainly-beef",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "middle-east"
+      ],
+      "prompt": "Falafel is traditionally made mainly from beef.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Falafel is made from ground chickpeas, fava beans, or both."
+    },
+    {
+      "id": "TOF-0275",
+      "no": 275,
+      "concept": "statement:miso-fermented-soybean-paste",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "japan"
+      ],
+      "prompt": "Miso is a fermented soybean paste used in Japanese cooking.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Miso is a fermented soybean paste used in Japanese cooking, commonly to make miso soup."
+    },
+    {
+      "id": "TOF-0276",
+      "no": 276,
+      "concept": "statement:chopsticks-originated-italy",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "customs"
+      ],
+      "prompt": "Chopsticks originated in Italy.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Chopsticks originated in ancient China."
+    },
+    {
+      "id": "TOF-0277",
+      "no": 277,
+      "concept": "statement:injera-ethiopian-flatbread",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "ethiopia"
+      ],
+      "prompt": "Injera is a spongy Ethiopian flatbread used to scoop up food.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Injera is a spongy Ethiopian flatbread; diners tear pieces of it to scoop up stews and vegetables."
+    },
+    {
+      "id": "TOF-0278",
+      "no": 278,
+      "concept": "statement:hanukkah-thirty-days",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Hanukkah lasts for thirty days.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Hanukkah is celebrated for eight nights."
+    },
+    {
+      "id": "TOF-0279",
+      "no": 279,
+      "concept": "statement:holi-coloured-powder-festival-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Holi is celebrated by throwing coloured powder at one another.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The Holi festival in India and nearby regions is known for people throwing colourful powder and water at one another."
+    },
+    {
+      "id": "TOF-0280",
+      "no": 280,
+      "concept": "statement:christmas-all-traditions-december-25",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "All Christian traditions celebrate Christmas on 25 December.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Some Orthodox churches celebrate Christmas on 7 January in the Gregorian calendar."
+    },
+    {
+      "id": "TOF-0281",
+      "no": 281,
+      "concept": "statement:bakers-dozen-thirteen",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "everyday-life",
+        "words"
+      ],
+      "prompt": "A baker's dozen means thirteen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The phrase traditionally meant thirteen items instead of twelve."
+    },
+    {
+      "id": "TOF-0282",
+      "no": 282,
+      "concept": "statement:fortnight-three-weeks",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "everyday-life",
+        "words"
+      ],
+      "prompt": "A fortnight is a period of three weeks.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "A fortnight is two weeks, or fourteen nights."
+    },
+    {
+      "id": "TOF-0283",
+      "no": 283,
+      "concept": "statement:fencing-foil-weapon",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "fencing"
+      ],
+      "prompt": "The foil is one of the weapons used in fencing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The three fencing weapons are foil, epee, and sabre."
+    },
+    {
+      "id": "TOF-0284",
+      "no": 284,
+      "concept": "statement:sumo-originated-china",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "sumo"
+      ],
+      "prompt": "Sumo wrestling originated in China.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Sumo originated in Japan, where it is a traditional sport."
+    },
+    {
+      "id": "TOF-0285",
+      "no": 285,
+      "concept": "statement:euro-used-in-germany",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "everyday-life",
+        "money"
+      ],
+      "prompt": "Germany uses the euro as its currency.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Germany adopted the euro in 1999 for banking and in 2002 as cash."
+    },
+    {
+      "id": "TOF-0286",
+      "no": 286,
+      "concept": "statement:pound-currency-of-france",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "everyday-life",
+        "money"
+      ],
+      "prompt": "The pound is the currency of France.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "France uses the euro; the pound is used in the United Kingdom."
+    },
+    {
+      "id": "TOF-0287",
+      "no": 287,
+      "concept": "statement:chess-queen-moves-diagonally",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "chess"
+      ],
+      "prompt": "In chess, the queen can move diagonally, horizontally, and vertically.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "The queen combines the rook's horizontal and vertical moves with the bishop's diagonal moves."
+    },
+    {
+      "id": "TOF-0288",
+      "no": 288,
+      "concept": "statement:chess-pawns-move-backward",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "chess"
+      ],
+      "prompt": "In chess, pawns normally move backward.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Pawns move forward and capture diagonally forward."
+    },
+    {
+      "id": "TOF-0289",
+      "no": 289,
+      "concept": "statement:us-thanksgiving-fourth-thursday",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Thanksgiving in the United States falls on the fourth Thursday of November.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Federal law sets Thanksgiving in the United States on the fourth Thursday of November."
+    },
+    {
+      "id": "TOF-0290",
+      "no": 290,
+      "concept": "statement:halloween-31-november",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Halloween falls on 31 November.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Halloween is on 31 October, and November has only thirty days."
+    },
+    {
+      "id": "TOF-0291",
+      "no": 291,
+      "concept": "statement:soccer-two-halves",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "soccer"
+      ],
+      "prompt": "A standard soccer match is played in two halves.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "A standard match has two halves, each normally lasting 45 minutes, plus added time."
+    },
+    {
+      "id": "TOF-0292",
+      "no": 292,
+      "concept": "statement:soccer-match-sixty-minutes",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "soccer"
+      ],
+      "prompt": "A standard soccer match lasts 60 minutes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "A standard match lasts 90 minutes of playing time, in two halves."
+    },
+    {
+      "id": "TOF-0293",
+      "no": 293,
+      "concept": "statement:basketball-travelling-violation",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "basketball"
+      ],
+      "prompt": "In basketball, travelling is a violation for moving illegally with the ball.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Travelling is the violation called when a player moves their feet illegally with the ball without dribbling."
+    },
+    {
+      "id": "TOF-0294",
+      "no": 294,
+      "concept": "statement:basketball-kicking-legal-pass",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "basketball"
+      ],
+      "prompt": "In basketball, kicking the ball is a legal way to pass it.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Intentionally kicking the ball is a violation in basketball."
+    },
+    {
+      "id": "TOF-0295",
+      "no": 295,
+      "concept": "statement:mustard-from-ground-seeds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Mustard is made from ground mustard seeds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "Prepared mustard is made by grinding mustard seeds and mixing them with liquid."
+    },
+    {
+      "id": "TOF-0296",
+      "no": 296,
+      "concept": "statement:tennis-change-ends-every-point",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "tennis"
+      ],
+      "prompt": "Tennis players change ends after every point.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "Players change ends after odd-numbered games in a set."
+    },
+    {
+      "id": "TOF-0297",
+      "no": 297,
+      "concept": "statement:golf-birdie-under-par",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "golf"
+      ],
+      "prompt": "In golf, a birdie is one stroke under par on a hole.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "A birdie is one stroke under par, the expected number of strokes for a hole."
+    },
+    {
+      "id": "TOF-0298",
+      "no": 298,
+      "concept": "statement:golf-eagle-over-par",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "golf"
+      ],
+      "prompt": "In golf, an eagle is one stroke over par on a hole.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "An eagle is two strokes under par; one over par is a bogey."
+    },
+    {
+      "id": "TOF-0299",
+      "no": 299,
+      "concept": "statement:baseball-three-strikes-out",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "baseball"
+      ],
+      "prompt": "In baseball, a batter is normally out after three strikes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "explanation": "A batter with three strikes is out, unless the third strike is dropped under certain conditions."
+    },
+    {
+      "id": "TOF-0300",
+      "no": 300,
+      "concept": "statement:baseball-home-run-always-one-run",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "baseball"
+      ],
+      "prompt": "A home run in baseball always scores exactly one run.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "aliases": [
+        "false"
+      ],
+      "explanation": "A home run also scores any runners already on base, up to four runs in total."
+    }
+  ]
+}

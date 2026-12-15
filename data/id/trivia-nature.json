@@ -1,0 +1,4684 @@
+{
+  "locale": "id",
+  "category": "trivia-nature",
+  "version": "1.0.0",
+  "count": 200,
+  "items": [
+    {
+      "id": "TNAT-0001",
+      "no": 1,
+      "concept": "nature:chlorophyll-pigment",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Pigmen hijau pada daun yang menangkap cahaya untuk fotosintesis disebut apa?",
+      "choices": [
+        "Klorofil",
+        "Karoten",
+        "Melanin",
+        "Hemoglobin"
+      ],
+      "answer": "Klorofil",
+      "aliases": [
+        "klorofil"
+      ],
+      "explanation": "Klorofil adalah pigmen hijau utama yang menyerap cahaya untuk fotosintesis."
+    },
+    {
+      "id": "TNAT-0002",
+      "no": 2,
+      "concept": "nature:stomata-pores",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Lubang kecil pada daun tempat pertukaran gas terjadi disebut apa?",
+      "choices": [
+        "Lentisel",
+        "Stomata",
+        "Kutikula",
+        "Trikoma"
+      ],
+      "answer": "Stomata",
+      "aliases": [
+        "stomata"
+      ],
+      "explanation": "Stomata membuka dan menutup untuk mengatur pertukaran gas dan kehilangan air."
+    },
+    {
+      "id": "TNAT-0003",
+      "no": 3,
+      "concept": "nature:xylem-water-transport",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Jaringan tumbuhan apa yang mengangkut air dari akar ke daun?",
+      "choices": [
+        "Floem",
+        "Kambium",
+        "Xilem",
+        "Epidermis"
+      ],
+      "answer": "Xilem",
+      "aliases": [
+        "xilem"
+      ],
+      "explanation": "Xilem membawa air dan mineral terlarut ke atas dari akar."
+    },
+    {
+      "id": "TNAT-0004",
+      "no": 4,
+      "concept": "nature:phloem-sugar-transport",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Jaringan tumbuhan apa yang mengedarkan gula hasil fotosintesis ke seluruh tubuh tumbuhan?",
+      "choices": [
+        "Xilem",
+        "Korteks",
+        "Perisikel",
+        "Floem"
+      ],
+      "answer": "Floem",
+      "aliases": [
+        "floem"
+      ],
+      "explanation": "Floem mengangkut gula dari daun ke bagian tumbuhan yang membutuhkannya."
+    },
+    {
+      "id": "TNAT-0005",
+      "no": 5,
+      "concept": "nature:transpiration",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "water-cycle"
+      ],
+      "prompt": "Proses lepasnya uap air dari daun tumbuhan ke udara disebut apa?",
+      "choices": [
+        "Transpirasi",
+        "Kondensasi",
+        "Infiltrasi",
+        "Presipitasi"
+      ],
+      "answer": "Transpirasi",
+      "aliases": [
+        "transpirasi"
+      ],
+      "explanation": "Transpirasi membantu menarik air naik dari akar melalui tumbuhan."
+    },
+    {
+      "id": "TNAT-0006",
+      "no": 6,
+      "concept": "nature:seed-germination-needs",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Selain suhu yang sesuai, apa yang paling dibutuhkan biji kering untuk mulai berkecambah?",
+      "choices": [
+        "Cahaya terang",
+        "Air",
+        "Pupuk",
+        "Angin kencang"
+      ],
+      "answer": "Air",
+      "aliases": [
+        "air"
+      ],
+      "explanation": "Air mengaktifkan enzim dalam biji sehingga embrio mulai tumbuh."
+    },
+    {
+      "id": "TNAT-0007",
+      "no": 7,
+      "concept": "nature:cotyledon",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Daun pertama yang sudah terbentuk di dalam biji dan menyimpan atau menyerap makanan disebut apa?",
+      "choices": [
+        "Radikula",
+        "Plumula",
+        "Kotiledon",
+        "Koleoptil"
+      ],
+      "answer": "Kotiledon",
+      "aliases": [
+        "kotiledon"
+      ],
+      "explanation": "Kotiledon adalah daun biji yang membantu memberi makan kecambah muda."
+    },
+    {
+      "id": "TNAT-0008",
+      "no": 8,
+      "concept": "nature:monocot-parallel-veins",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Tumbuhan monokotil seperti rumput dan jagung umumnya memiliki tulang daun yang bagaimana?",
+      "choices": [
+        "Menjari",
+        "Menyirip",
+        "Menjala",
+        "Sejajar"
+      ],
+      "answer": "Sejajar",
+      "aliases": [
+        "sejajar"
+      ],
+      "explanation": "Daun monokotil khasnya bertulang sejajar dari pangkal ke ujung daun."
+    },
+    {
+      "id": "TNAT-0009",
+      "no": 9,
+      "concept": "nature:gymnosperm-naked-seeds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Mengapa tumbuhan runjung seperti pinus disebut gymnospermae?",
+      "choices": [
+        "Bijinya tidak terbungkus buah",
+        "Daunnya selalu gugur",
+        "Bunganya sangat besar",
+        "Akarnya hidup di air"
+      ],
+      "answer": "Bijinya tidak terbungkus buah",
+      "aliases": [
+        "bijinya tidak terbungkus buah"
+      ],
+      "explanation": "Gymnospermae berarti berbiji terbuka karena bijinya tidak berada di dalam buah."
+    },
+    {
+      "id": "TNAT-0010",
+      "no": 10,
+      "concept": "nature:mimosa-touch-leaves",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "adaptation"
+      ],
+      "prompt": "Tanaman apa yang daunnya menguncup saat disentuh?",
+      "choices": [
+        "Bambu",
+        "Putri malu",
+        "Bunga matahari",
+        "Kaktus"
+      ],
+      "answer": "Putri malu",
+      "aliases": [
+        "putri malu",
+        "mimosa pudica"
+      ],
+      "explanation": "Daun putri malu menguncup saat disentuh, lalu membuka lagi setelah beberapa waktu."
+    },
+    {
+      "id": "TNAT-0011",
+      "no": 11,
+      "concept": "nature:moss-rhizoids",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Lumut menempel pada permukaan dengan struktur mirip akar halus yang disebut apa?",
+      "choices": [
+        "Akar tunggang",
+        "Akar napas",
+        "Rizoid",
+        "Sulur"
+      ],
+      "answer": "Rizoid",
+      "aliases": [
+        "rizoid"
+      ],
+      "explanation": "Rizoid menambatkan lumut, tetapi bukan akar sejati."
+    },
+    {
+      "id": "TNAT-0012",
+      "no": 12,
+      "concept": "nature:cactus-spines",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "adaptation"
+      ],
+      "prompt": "Duri pada kaktus sebenarnya adalah daun yang berubah fungsi untuk apa?",
+      "choices": [
+        "Menangkap serangga",
+        "Menyimpan biji",
+        "Melakukan fotosintesis utama",
+        "Mengurangi kehilangan air dan melindungi tumbuhan"
+      ],
+      "answer": "Mengurangi kehilangan air dan melindungi tumbuhan",
+      "aliases": [
+        "mengurangi kehilangan air dan melindungi tumbuhan"
+      ],
+      "explanation": "Duri mengurangi permukaan penguapan dan menghalau hewan pemakan tumbuhan."
+    },
+    {
+      "id": "TNAT-0013",
+      "no": 13,
+      "concept": "nature:mangrove-pneumatophores",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "coast"
+      ],
+      "prompt": "Akar bakau tegak seperti pasak yang mencuat dari lumpur untuk mengambil oksigen disebut apa?",
+      "choices": [
+        "Akar napas",
+        "Akar gantung",
+        "Akar tunjang udara",
+        "Akar serabut"
+      ],
+      "answer": "Akar napas",
+      "aliases": [
+        "akar napas"
+      ],
+      "explanation": "Akar napas atau pneumatofor membantu bakau bernapas di lumpur miskin oksigen."
+    },
+    {
+      "id": "TNAT-0014",
+      "no": 14,
+      "concept": "nature:pitcher-plant-nitrogen",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "adaptation"
+      ],
+      "prompt": "Mengapa tumbuhan kantong semar menangkap serangga?",
+      "choices": [
+        "Untuk mendapat cahaya",
+        "Untuk mendapat nitrogen karena tanahnya miskin hara",
+        "Untuk menyebarkan biji",
+        "Untuk menyimpan air hujan"
+      ],
+      "answer": "Untuk mendapat nitrogen karena tanahnya miskin hara",
+      "aliases": [
+        "untuk mendapat nitrogen karena tanahnya miskin hara"
+      ],
+      "explanation": "Kantong semar hidup di tanah miskin nitrogen, jadi serangga menjadi sumber hara tambahan."
+    },
+    {
+      "id": "TNAT-0015",
+      "no": 15,
+      "concept": "nature:epiphyte-orchid",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Anggrek yang menempel di pohon tanpa mengambil makanan dari pohon itu disebut apa?",
+      "choices": [
+        "Parasit",
+        "Saprofit",
+        "Epifit",
+        "Karnivora"
+      ],
+      "answer": "Epifit",
+      "aliases": [
+        "epifit"
+      ],
+      "explanation": "Epifit hanya memakai pohon sebagai tempat menempel untuk mendapat cahaya."
+    },
+    {
+      "id": "TNAT-0016",
+      "no": 16,
+      "concept": "nature:bamboo-grass",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Bambu termasuk keluarga tumbuhan apa?",
+      "choices": [
+        "Palem",
+        "Pinus",
+        "Kacang-kacangan",
+        "Rumput-rumputan"
+      ],
+      "answer": "Rumput-rumputan",
+      "aliases": [
+        "rumput-rumputan"
+      ],
+      "explanation": "Meski batangnya keras dan tinggi, bambu adalah anggota keluarga rumput."
+    },
+    {
+      "id": "TNAT-0017",
+      "no": 17,
+      "concept": "nature:sunflower-heliotropism",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Gerakan bunga matahari muda mengikuti arah matahari disebut apa?",
+      "choices": [
+        "Heliotropisme",
+        "Geotropisme",
+        "Tigmotropisme",
+        "Hidrotropisme"
+      ],
+      "answer": "Heliotropisme",
+      "aliases": [
+        "heliotropisme"
+      ],
+      "explanation": "Bunga matahari muda menghadap ke timur di pagi hari dan mengikuti matahari."
+    },
+    {
+      "id": "TNAT-0018",
+      "no": 18,
+      "concept": "nature:deciduous-trees",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Pohon yang menggugurkan daunnya pada musim tertentu disebut pohon apa?",
+      "choices": [
+        "Pohon hijau abadi",
+        "Pohon peluruh",
+        "Pohon epifit",
+        "Pohon karnivora"
+      ],
+      "answer": "Pohon peluruh",
+      "aliases": [
+        "pohon peluruh"
+      ],
+      "explanation": "Pohon peluruh meranggas untuk menghemat air dan energi di musim yang sulit."
+    },
+    {
+      "id": "TNAT-0019",
+      "no": 19,
+      "concept": "nature:evergreen-trees",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Pohon yang tetap berdaun hijau sepanjang tahun disebut pohon apa?",
+      "choices": [
+        "Pohon peluruh",
+        "Pohon semusim",
+        "Pohon hijau abadi",
+        "Perdu"
+      ],
+      "answer": "Pohon hijau abadi",
+      "aliases": [
+        "pohon hijau abadi"
+      ],
+      "explanation": "Pohon hijau abadi mengganti daunnya sedikit demi sedikit, bukan sekaligus."
+    },
+    {
+      "id": "TNAT-0020",
+      "no": 20,
+      "concept": "nature:annual-plant",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Tumbuhan yang menyelesaikan seluruh daur hidupnya dalam satu musim tanam disebut apa?",
+      "choices": [
+        "Tumbuhan menahun",
+        "Tumbuhan dwi-tahunan",
+        "Tumbuhan berkayu",
+        "Tumbuhan semusim"
+      ],
+      "answer": "Tumbuhan semusim",
+      "aliases": [
+        "tumbuhan semusim"
+      ],
+      "explanation": "Tumbuhan semusim tumbuh, berbunga, berbiji, lalu mati dalam satu musim."
+    },
+    {
+      "id": "TNAT-0021",
+      "no": 21,
+      "concept": "nature:perennial-plant",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Tumbuhan yang hidup lebih dari dua tahun dan berbunga berulang kali disebut apa?",
+      "choices": [
+        "Tumbuhan menahun",
+        "Tumbuhan semusim",
+        "Tumbuhan dwi-tahunan",
+        "Tumbuhan epifit"
+      ],
+      "answer": "Tumbuhan menahun",
+      "aliases": [
+        "tumbuhan menahun"
+      ],
+      "explanation": "Tumbuhan menahun atau perennial hidup bertahun-tahun."
+    },
+    {
+      "id": "TNAT-0022",
+      "no": 22,
+      "concept": "nature:bulb-storage",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Bagian bawah tanah bawang dan tulip yang menyimpan makanan disebut apa?",
+      "choices": [
+        "Rimpang",
+        "Umbi lapis",
+        "Geragih",
+        "Sulur"
+      ],
+      "answer": "Umbi lapis",
+      "aliases": [
+        "umbi lapis"
+      ],
+      "explanation": "Umbi lapis tersusun dari daun-daun tebal yang menyimpan cadangan makanan."
+    },
+    {
+      "id": "TNAT-0023",
+      "no": 23,
+      "concept": "nature:rhizome-ginger",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Jahe berkembang biak dengan batang bawah tanah yang tumbuh mendatar, disebut apa?",
+      "choices": [
+        "Umbi batang",
+        "Umbi lapis",
+        "Rimpang",
+        "Akar tunggang"
+      ],
+      "answer": "Rimpang",
+      "aliases": [
+        "rimpang"
+      ],
+      "explanation": "Rimpang adalah batang mendatar di bawah tanah yang dapat menumbuhkan tunas baru."
+    },
+    {
+      "id": "TNAT-0024",
+      "no": 24,
+      "concept": "nature:potato-tuber",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Kentang yang kita makan sebenarnya adalah bagian tumbuhan apa?",
+      "choices": [
+        "Akar",
+        "Buah",
+        "Biji",
+        "Umbi batang"
+      ],
+      "answer": "Umbi batang",
+      "aliases": [
+        "umbi batang"
+      ],
+      "explanation": "Kentang adalah batang bawah tanah yang membengkak dan menyimpan pati."
+    },
+    {
+      "id": "TNAT-0025",
+      "no": 25,
+      "concept": "nature:tendril-climbing",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Bagian tumbuhan kacang polong yang melilit penyangga untuk memanjat disebut apa?",
+      "choices": [
+        "Sulur",
+        "Duri",
+        "Rizoid",
+        "Kuncup"
+      ],
+      "answer": "Sulur",
+      "aliases": [
+        "sulur"
+      ],
+      "explanation": "Sulur melilit tiang atau tanaman lain sehingga tumbuhan bisa memanjat ke cahaya."
+    },
+    {
+      "id": "TNAT-0026",
+      "no": 26,
+      "concept": "nature:pollination-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Perpindahan serbuk sari ke kepala putik bunga disebut apa?",
+      "choices": [
+        "Pembuahan",
+        "Penyerbukan",
+        "Perkecambahan",
+        "Fotosintesis"
+      ],
+      "answer": "Penyerbukan",
+      "aliases": [
+        "penyerbukan"
+      ],
+      "explanation": "Penyerbukan mendahului pembuahan yang membentuk biji."
+    },
+    {
+      "id": "TNAT-0027",
+      "no": 27,
+      "concept": "nature:cross-pollination-diversity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Penyerbukan silang antar tumbuhan berbeda bermanfaat terutama karena apa?",
+      "choices": [
+        "Membuat buah tanpa biji",
+        "Menghentikan pertumbuhan akar",
+        "Menambah keragaman genetik",
+        "Mengurangi kebutuhan air"
+      ],
+      "answer": "Menambah keragaman genetik",
+      "aliases": [
+        "menambah keragaman genetik"
+      ],
+      "explanation": "Keragaman genetik membantu keturunan lebih tahan terhadap penyakit dan perubahan lingkungan."
+    },
+    {
+      "id": "TNAT-0028",
+      "no": 28,
+      "concept": "nature:nectar-pollinators",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "animals"
+      ],
+      "prompt": "Cairan manis pada bunga yang menarik lebah dan kupu-kupu disebut apa?",
+      "choices": [
+        "Getah",
+        "Resin",
+        "Lateks",
+        "Nektar"
+      ],
+      "answer": "Nektar",
+      "aliases": [
+        "nektar"
+      ],
+      "explanation": "Nektar adalah hadiah makanan bagi hewan penyerbuk."
+    },
+    {
+      "id": "TNAT-0029",
+      "no": 29,
+      "concept": "nature:fruit-from-ovary",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Secara botani, buah berkembang dari bagian bunga apa setelah pembuahan?",
+      "choices": [
+        "Bakal buah",
+        "Daun kelopak",
+        "Daun mahkota",
+        "Benang sari"
+      ],
+      "answer": "Bakal buah",
+      "aliases": [
+        "bakal buah"
+      ],
+      "explanation": "Bakal buah atau ovarium membesar menjadi buah yang melindungi biji."
+    },
+    {
+      "id": "TNAT-0030",
+      "no": 30,
+      "concept": "nature:dandelion-wind-dispersal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Biji dandelion yang berambut halus disebarkan terutama oleh apa?",
+      "choices": [
+        "Air sungai",
+        "Angin",
+        "Semut",
+        "Ledakan buah"
+      ],
+      "answer": "Angin",
+      "aliases": [
+        "angin"
+      ],
+      "explanation": "Rambut halus membuat biji dandelion melayang terbawa angin."
+    },
+    {
+      "id": "TNAT-0031",
+      "no": 31,
+      "concept": "nature:burr-animal-dispersal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Biji berduri kait yang menempel pada bulu hewan disebarkan dengan cara apa?",
+      "choices": [
+        "Terbawa angin",
+        "Mengapung di laut",
+        "Menumpang pada hewan",
+        "Dilempar buah yang meledak"
+      ],
+      "answer": "Menumpang pada hewan",
+      "aliases": [
+        "menumpang pada hewan"
+      ],
+      "explanation": "Kait kecil membuat biji menempel lalu jatuh di tempat lain."
+    },
+    {
+      "id": "TNAT-0032",
+      "no": 32,
+      "concept": "nature:seed-dormancy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Keadaan biji hidup tetapi belum tumbuh sampai kondisi tepat disebut apa?",
+      "choices": [
+        "Transpirasi",
+        "Absisi",
+        "Etiolasi",
+        "Dormansi"
+      ],
+      "answer": "Dormansi",
+      "aliases": [
+        "dormansi"
+      ],
+      "explanation": "Dormansi mencegah biji berkecambah pada musim yang tidak menguntungkan."
+    },
+    {
+      "id": "TNAT-0033",
+      "no": 33,
+      "concept": "nature:phototropism",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Pertumbuhan tumbuhan menuju arah cahaya disebut apa?",
+      "choices": [
+        "Fototropisme",
+        "Geotropisme",
+        "Kemotropisme",
+        "Tigmotropisme"
+      ],
+      "answer": "Fototropisme",
+      "aliases": [
+        "fototropisme"
+      ],
+      "explanation": "Fototropisme membuat batang membengkok ke arah cahaya."
+    },
+    {
+      "id": "TNAT-0034",
+      "no": 34,
+      "concept": "nature:gravitropism",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Akar tumbuh ke bawah dan batang tumbuh ke atas karena tanggapan terhadap apa?",
+      "choices": [
+        "Cahaya",
+        "Gravitasi",
+        "Sentuhan",
+        "Suhu"
+      ],
+      "answer": "Gravitasi",
+      "aliases": [
+        "gravitasi"
+      ],
+      "explanation": "Tanggapan terhadap gravitasi disebut geotropisme atau gravitropisme."
+    },
+    {
+      "id": "TNAT-0035",
+      "no": 35,
+      "concept": "nature:auxin-hormone",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Hormon tumbuhan yang berperan besar dalam pemanjangan sel dan fototropisme adalah apa?",
+      "choices": [
+        "Etilen",
+        "Asam absisat",
+        "Auksin",
+        "Giberelin"
+      ],
+      "answer": "Auksin",
+      "aliases": [
+        "auksin"
+      ],
+      "explanation": "Auksin berkumpul di sisi batang yang teduh sehingga sisi itu memanjang lebih cepat."
+    },
+    {
+      "id": "TNAT-0036",
+      "no": 36,
+      "concept": "nature:ethylene-ripening",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Gas hormon tumbuhan apa yang mempercepat pematangan buah seperti pisang?",
+      "choices": [
+        "Oksigen",
+        "Nitrogen",
+        "Karbon dioksida",
+        "Etilen"
+      ],
+      "answer": "Etilen",
+      "aliases": [
+        "etilen"
+      ],
+      "explanation": "Pisang matang mengeluarkan etilen yang membuat buah di dekatnya ikut matang."
+    },
+    {
+      "id": "TNAT-0037",
+      "no": 37,
+      "concept": "nature:abscission-leaf-fall",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Proses terlepasnya daun, bunga, atau buah dari tumbuhan disebut apa?",
+      "choices": [
+        "Absisi",
+        "Dormansi",
+        "Transpirasi",
+        "Penyerbukan"
+      ],
+      "answer": "Absisi",
+      "aliases": [
+        "absisi"
+      ],
+      "explanation": "Absisi terjadi ketika lapisan pemisah terbentuk di pangkal tangkai daun."
+    },
+    {
+      "id": "TNAT-0038",
+      "no": 38,
+      "concept": "nature:leaf-blade-lamina",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Bagian daun yang lebar dan pipih untuk menangkap cahaya disebut apa?",
+      "choices": [
+        "Tangkai daun",
+        "Helaian daun",
+        "Pelepah daun",
+        "Ujung akar"
+      ],
+      "answer": "Helaian daun",
+      "aliases": [
+        "helaian daun"
+      ],
+      "explanation": "Helaian daun atau lamina adalah permukaan utama penangkap cahaya."
+    },
+    {
+      "id": "TNAT-0039",
+      "no": 39,
+      "concept": "nature:petiole-stalk",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Tangkai yang menghubungkan helaian daun dengan batang disebut apa?",
+      "choices": [
+        "Helaian daun",
+        "Buku batang",
+        "Tangkai daun",
+        "Kuncup ketiak"
+      ],
+      "answer": "Tangkai daun",
+      "aliases": [
+        "tangkai daun"
+      ],
+      "explanation": "Tangkai daun atau petiolus menahan daun agar mendapat cahaya."
+    },
+    {
+      "id": "TNAT-0040",
+      "no": 40,
+      "concept": "nature:bark-protection",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Lapisan luar batang pohon yang melindungi jaringan di dalamnya disebut apa?",
+      "choices": [
+        "Kambium",
+        "Empulur",
+        "Kayu teras",
+        "Kulit kayu"
+      ],
+      "answer": "Kulit kayu",
+      "aliases": [
+        "kulit kayu"
+      ],
+      "explanation": "Kulit kayu melindungi pohon dari kekeringan, hama, dan kerusakan."
+    },
+    {
+      "id": "TNAT-0041",
+      "no": 41,
+      "concept": "nature:cambium-growth",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Lapisan sel tipis di batang yang menghasilkan kayu baru dan kulit kayu baru disebut apa?",
+      "choices": [
+        "Kambium",
+        "Xilem tua",
+        "Epidermis daun",
+        "Korteks akar"
+      ],
+      "answer": "Kambium",
+      "aliases": [
+        "kambium"
+      ],
+      "explanation": "Kambium membelah membentuk xilem ke dalam dan floem ke luar."
+    },
+    {
+      "id": "TNAT-0042",
+      "no": 42,
+      "concept": "nature:tree-rings-age",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Lingkaran tahun pada potongan batang pohon dapat dipakai untuk memperkirakan apa?",
+      "choices": [
+        "Tinggi pohon persis",
+        "Umur pohon",
+        "Jumlah daun",
+        "Kedalaman akar"
+      ],
+      "answer": "Umur pohon",
+      "aliases": [
+        "umur pohon"
+      ],
+      "explanation": "Satu lingkaran umumnya terbentuk tiap musim tumbuh."
+    },
+    {
+      "id": "TNAT-0043",
+      "no": 43,
+      "concept": "nature:heartwood",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Kayu tua di tengah batang yang sudah mati tetapi memberi kekuatan disebut apa?",
+      "choices": [
+        "Kayu gubal",
+        "Kambium",
+        "Kayu teras",
+        "Floem"
+      ],
+      "answer": "Kayu teras",
+      "aliases": [
+        "kayu teras"
+      ],
+      "explanation": "Kayu teras menopang pohon, sedangkan pengangkutan air dilakukan kayu gubal."
+    },
+    {
+      "id": "TNAT-0044",
+      "no": 44,
+      "concept": "nature:sapwood",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Kayu muda di bagian luar batang yang masih mengangkut air disebut apa?",
+      "choices": [
+        "Kayu teras",
+        "Kulit kayu",
+        "Empulur",
+        "Kayu gubal"
+      ],
+      "answer": "Kayu gubal",
+      "aliases": [
+        "kayu gubal"
+      ],
+      "explanation": "Kayu gubal adalah xilem aktif pengangkut air."
+    },
+    {
+      "id": "TNAT-0045",
+      "no": 45,
+      "concept": "nature:lichen-symbiosis",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Lumut kerak atau lichen adalah gabungan hidup bersama antara jamur dan apa?",
+      "choices": [
+        "Alga atau bakteri fotosintetik",
+        "Akar pohon",
+        "Serangga kecil",
+        "Lumut daun"
+      ],
+      "answer": "Alga atau bakteri fotosintetik",
+      "aliases": [
+        "alga atau bakteri fotosintetik"
+      ],
+      "explanation": "Pasangan fotosintetik membuat makanan, jamur memberi tempat tinggal dan air."
+    },
+    {
+      "id": "TNAT-0046",
+      "no": 46,
+      "concept": "nature:phytoplankton-base",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean"
+      ],
+      "prompt": "Organisme mikroskopis berfotosintesis yang menjadi dasar banyak rantai makanan laut disebut apa?",
+      "choices": [
+        "Zooplankton",
+        "Fitoplankton",
+        "Karang",
+        "Rumput laut besar"
+      ],
+      "answer": "Fitoplankton",
+      "aliases": [
+        "fitoplankton"
+      ],
+      "explanation": "Fitoplankton dimakan zooplankton dan hewan laut kecil lainnya."
+    },
+    {
+      "id": "TNAT-0047",
+      "no": 47,
+      "concept": "nature:producer-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Makhluk hidup yang membuat makanannya sendiri, seperti tumbuhan hijau, disebut apa?",
+      "choices": [
+        "Konsumen primer",
+        "Pengurai",
+        "Produsen",
+        "Detritivor"
+      ],
+      "answer": "Produsen",
+      "aliases": [
+        "produsen"
+      ],
+      "explanation": "Produsen umumnya mengubah energi cahaya menjadi makanan bagi makhluk lain."
+    },
+    {
+      "id": "TNAT-0048",
+      "no": 48,
+      "concept": "nature:primary-consumer",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Hewan pemakan tumbuhan dalam rantai makanan disebut konsumen tingkat apa?",
+      "choices": [
+        "Konsumen sekunder",
+        "Produsen",
+        "Pengurai",
+        "Konsumen primer"
+      ],
+      "answer": "Konsumen primer",
+      "aliases": [
+        "konsumen primer"
+      ],
+      "explanation": "Konsumen primer atau herbivora memakan produsen langsung."
+    },
+    {
+      "id": "TNAT-0049",
+      "no": 49,
+      "concept": "nature:secondary-consumer",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Hewan yang memakan herbivora disebut apa dalam rantai makanan?",
+      "choices": [
+        "Konsumen sekunder",
+        "Produsen",
+        "Konsumen primer",
+        "Detritivor"
+      ],
+      "answer": "Konsumen sekunder",
+      "aliases": [
+        "konsumen sekunder"
+      ],
+      "explanation": "Konsumen sekunder mendapat energi dari memakan konsumen primer."
+    },
+    {
+      "id": "TNAT-0050",
+      "no": 50,
+      "concept": "nature:decomposer-fungi-bacteria",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Jamur dan bakteri yang menguraikan sisa makhluk mati menjadi zat sederhana disebut apa?",
+      "choices": [
+        "Produsen",
+        "Pengurai",
+        "Predator puncak",
+        "Parasit"
+      ],
+      "answer": "Pengurai",
+      "aliases": [
+        "pengurai"
+      ],
+      "explanation": "Pengurai mengembalikan hara ke tanah sehingga dapat dipakai tumbuhan lagi."
+    },
+    {
+      "id": "TNAT-0051",
+      "no": 51,
+      "concept": "nature:detritivore-earthworm",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Cacing tanah yang memakan sisa daun dan bahan organik mati disebut apa?",
+      "choices": [
+        "Produsen",
+        "Karnivora",
+        "Detritivor",
+        "Parasit"
+      ],
+      "answer": "Detritivor",
+      "aliases": [
+        "detritivor"
+      ],
+      "explanation": "Detritivor memakan detritus, yaitu sisa bahan organik yang membusuk."
+    },
+    {
+      "id": "TNAT-0052",
+      "no": 52,
+      "concept": "nature:food-chain-energy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Urutan makhluk hidup yang menunjukkan aliran energi dari yang dimakan ke pemakan disebut apa?",
+      "choices": [
+        "Daur karbon",
+        "Daur air",
+        "Suksesi",
+        "Rantai makanan"
+      ],
+      "answer": "Rantai makanan",
+      "aliases": [
+        "rantai makanan"
+      ],
+      "explanation": "Contohnya rumput dimakan belalang, lalu belalang dimakan katak."
+    },
+    {
+      "id": "TNAT-0053",
+      "no": 53,
+      "concept": "nature:food-web",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Banyak rantai makanan yang saling terhubung dalam satu ekosistem membentuk apa?",
+      "choices": [
+        "Jaring-jaring makanan",
+        "Piramida biomassa",
+        "Daur nitrogen",
+        "Habitat"
+      ],
+      "answer": "Jaring-jaring makanan",
+      "aliases": [
+        "jaring-jaring makanan"
+      ],
+      "explanation": "Jaring-jaring makanan menunjukkan satu hewan dapat dimakan banyak predator."
+    },
+    {
+      "id": "TNAT-0054",
+      "no": 54,
+      "concept": "nature:trophic-level",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Posisi makhluk hidup dalam rantai makanan menurut sumber energinya disebut apa?",
+      "choices": [
+        "Relung ekologi",
+        "Tingkat trofik",
+        "Daya dukung",
+        "Bioma"
+      ],
+      "answer": "Tingkat trofik",
+      "aliases": [
+        "tingkat trofik"
+      ],
+      "explanation": "Produsen berada di tingkat trofik pertama."
+    },
+    {
+      "id": "TNAT-0055",
+      "no": 55,
+      "concept": "nature:apex-predator",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Predator dewasa yang hampir tidak punya pemangsa alami disebut apa?",
+      "choices": [
+        "Konsumen primer",
+        "Detritivor",
+        "Predator puncak",
+        "Herbivora"
+      ],
+      "answer": "Predator puncak",
+      "aliases": [
+        "predator puncak"
+      ],
+      "explanation": "Contoh predator puncak adalah harimau dan hiu besar."
+    },
+    {
+      "id": "TNAT-0056",
+      "no": 56,
+      "concept": "nature:keystone-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Spesies yang pengaruhnya terhadap ekosistem jauh lebih besar daripada jumlahnya disebut apa?",
+      "choices": [
+        "Spesies endemik",
+        "Spesies invasif",
+        "Spesies pionir",
+        "Spesies kunci"
+      ],
+      "answer": "Spesies kunci",
+      "aliases": [
+        "spesies kunci"
+      ],
+      "explanation": "Hilangnya spesies kunci dapat mengubah seluruh ekosistem."
+    },
+    {
+      "id": "TNAT-0057",
+      "no": 57,
+      "concept": "nature:invasive-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Spesies pendatang yang menyebar cepat dan merugikan spesies asli disebut apa?",
+      "choices": [
+        "Spesies invasif",
+        "Spesies endemik",
+        "Spesies kunci",
+        "Spesies asli"
+      ],
+      "answer": "Spesies invasif",
+      "aliases": [
+        "spesies invasif"
+      ],
+      "explanation": "Spesies invasif sering tidak punya pemangsa alami di tempat barunya."
+    },
+    {
+      "id": "TNAT-0058",
+      "no": 58,
+      "concept": "nature:endemic-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Spesies yang hanya ditemukan alami di satu wilayah tertentu disebut apa?",
+      "choices": [
+        "Invasif",
+        "Endemik",
+        "Migran",
+        "Kosmopolit"
+      ],
+      "answer": "Endemik",
+      "aliases": [
+        "endemik"
+      ],
+      "explanation": "Komodo endemik di beberapa pulau di Indonesia bagian timur."
+    },
+    {
+      "id": "TNAT-0059",
+      "no": 59,
+      "concept": "nature:habitat-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Tempat alami suatu makhluk hidup tinggal dan memenuhi kebutuhannya disebut apa?",
+      "choices": [
+        "Relung",
+        "Populasi",
+        "Habitat",
+        "Komunitas"
+      ],
+      "answer": "Habitat",
+      "aliases": [
+        "habitat"
+      ],
+      "explanation": "Habitat menyediakan makanan, air, dan tempat berlindung."
+    },
+    {
+      "id": "TNAT-0060",
+      "no": 60,
+      "concept": "nature:ecological-niche",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Peran suatu spesies dalam ekosistem, termasuk makanan dan cara hidupnya, disebut apa?",
+      "choices": [
+        "Habitat",
+        "Bioma",
+        "Daya dukung",
+        "Relung ekologi"
+      ],
+      "answer": "Relung ekologi",
+      "aliases": [
+        "relung ekologi"
+      ],
+      "explanation": "Dua spesies sulit menempati relung yang persis sama dalam waktu lama."
+    },
+    {
+      "id": "TNAT-0061",
+      "no": 61,
+      "concept": "nature:biodiversity-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Keanekaragaman makhluk hidup dalam suatu wilayah disebut apa?",
+      "choices": [
+        "Biodiversitas",
+        "Biomassa",
+        "Bioma",
+        "Biosfer"
+      ],
+      "answer": "Biodiversitas",
+      "aliases": [
+        "biodiversitas"
+      ],
+      "explanation": "Biodiversitas mencakup keragaman spesies, gen, dan ekosistem."
+    },
+    {
+      "id": "TNAT-0062",
+      "no": 62,
+      "concept": "nature:carrying-capacity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Jumlah terbesar suatu populasi yang dapat didukung lingkungan dalam jangka panjang disebut apa?",
+      "choices": [
+        "Tingkat trofik",
+        "Daya dukung lingkungan",
+        "Relung ekologi",
+        "Suksesi"
+      ],
+      "answer": "Daya dukung lingkungan",
+      "aliases": [
+        "daya dukung lingkungan"
+      ],
+      "explanation": "Jika populasi melewati daya dukung, makanan dan ruang menjadi langka."
+    },
+    {
+      "id": "TNAT-0063",
+      "no": 63,
+      "concept": "nature:population-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Kumpulan individu dari spesies yang sama di wilayah dan waktu yang sama disebut apa?",
+      "choices": [
+        "Komunitas",
+        "Ekosistem",
+        "Populasi",
+        "Bioma"
+      ],
+      "answer": "Populasi",
+      "aliases": [
+        "populasi"
+      ],
+      "explanation": "Contohnya semua rusa di satu hutan pada waktu tertentu."
+    },
+    {
+      "id": "TNAT-0064",
+      "no": 64,
+      "concept": "nature:community-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Kumpulan berbagai populasi spesies berbeda yang saling berinteraksi di satu wilayah disebut apa?",
+      "choices": [
+        "Populasi",
+        "Habitat",
+        "Relung",
+        "Komunitas"
+      ],
+      "answer": "Komunitas",
+      "aliases": [
+        "komunitas"
+      ],
+      "explanation": "Komunitas mencakup semua makhluk hidup di wilayah itu."
+    },
+    {
+      "id": "TNAT-0065",
+      "no": 65,
+      "concept": "nature:ecosystem-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Kesatuan makhluk hidup dengan lingkungan tak hidupnya yang saling berinteraksi disebut apa?",
+      "choices": [
+        "Ekosistem",
+        "Bioma",
+        "Populasi",
+        "Habitat"
+      ],
+      "answer": "Ekosistem",
+      "aliases": [
+        "ekosistem"
+      ],
+      "explanation": "Ekosistem mencakup faktor biotik dan abiotik seperti air dan cahaya."
+    },
+    {
+      "id": "TNAT-0066",
+      "no": 66,
+      "concept": "nature:biome-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Wilayah luas dengan iklim dan tumbuhan khas, seperti tundra atau savana, disebut apa?",
+      "choices": [
+        "Habitat",
+        "Bioma",
+        "Relung",
+        "Komunitas kecil"
+      ],
+      "answer": "Bioma",
+      "aliases": [
+        "bioma"
+      ],
+      "explanation": "Bioma ditentukan terutama oleh iklim wilayah yang luas."
+    },
+    {
+      "id": "TNAT-0067",
+      "no": 67,
+      "concept": "nature:tundra-permafrost",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Bioma dingin tanpa pohon dengan tanah bawah yang membeku permanen disebut apa?",
+      "choices": [
+        "Taiga",
+        "Savana",
+        "Tundra",
+        "Stepa"
+      ],
+      "answer": "Tundra",
+      "aliases": [
+        "tundra"
+      ],
+      "explanation": "Tanah beku permanen di tundra disebut permafrost."
+    },
+    {
+      "id": "TNAT-0068",
+      "no": 68,
+      "concept": "nature:taiga-boreal-forest",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Hutan konifer luas di wilayah utara yang dingin disebut apa?",
+      "choices": [
+        "Tundra",
+        "Hutan hujan",
+        "Mangrove",
+        "Taiga"
+      ],
+      "answer": "Taiga",
+      "aliases": [
+        "taiga"
+      ],
+      "explanation": "Taiga atau hutan boreal didominasi pinus, cemara, dan sejenisnya."
+    },
+    {
+      "id": "TNAT-0069",
+      "no": 69,
+      "concept": "nature:savanna-grassland",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Padang rumput luas dengan pohon tersebar dan musim hujan-kering yang jelas disebut apa?",
+      "choices": [
+        "Savana",
+        "Tundra",
+        "Rawa gambut",
+        "Hutan bakau"
+      ],
+      "answer": "Savana",
+      "aliases": [
+        "savana"
+      ],
+      "explanation": "Savana terkenal di Afrika dengan zebra, jerapah, dan singa."
+    },
+    {
+      "id": "TNAT-0070",
+      "no": 70,
+      "concept": "nature:wetland-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Lahan yang tanahnya jenuh atau tertutup air dangkal, seperti rawa, disebut apa?",
+      "choices": [
+        "Gurun",
+        "Lahan basah",
+        "Stepa",
+        "Tundra kering"
+      ],
+      "answer": "Lahan basah",
+      "aliases": [
+        "lahan basah"
+      ],
+      "explanation": "Lahan basah menyaring air dan menjadi rumah banyak burung dan ikan muda."
+    },
+    {
+      "id": "TNAT-0071",
+      "no": 71,
+      "concept": "nature:estuary-brackish",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "coast"
+      ],
+      "prompt": "Muara tempat air sungai tawar bercampur air laut disebut apa?",
+      "choices": [
+        "Danau air tawar",
+        "Laguna gunung",
+        "Estuari",
+        "Waduk"
+      ],
+      "answer": "Estuari",
+      "aliases": [
+        "estuari"
+      ],
+      "explanation": "Air estuari bersifat payau, campuran tawar dan asin."
+    },
+    {
+      "id": "TNAT-0072",
+      "no": 72,
+      "concept": "nature:coral-reef-conditions",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean"
+      ],
+      "prompt": "Terumbu karang tropis tumbuh paling baik di perairan laut yang bagaimana?",
+      "choices": [
+        "Dingin dan gelap dalam",
+        "Tawar dan berlumpur",
+        "Beku sepanjang tahun",
+        "Hangat, dangkal, dan jernih"
+      ],
+      "answer": "Hangat, dangkal, dan jernih",
+      "aliases": [
+        "hangat, dangkal, dan jernih"
+      ],
+      "explanation": "Karang membutuhkan cahaya untuk alga simbion di jaringannya."
+    },
+    {
+      "id": "TNAT-0073",
+      "no": 73,
+      "concept": "nature:kelp-forest",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean"
+      ],
+      "prompt": "Hutan bawah laut yang dibentuk alga cokelat raksasa di perairan dingin disebut apa?",
+      "choices": [
+        "Hutan kelp",
+        "Terumbu karang",
+        "Padang lamun tropis",
+        "Hutan bakau"
+      ],
+      "answer": "Hutan kelp",
+      "aliases": [
+        "hutan kelp"
+      ],
+      "explanation": "Kelp menyediakan tempat tinggal dan makanan bagi banyak hewan laut."
+    },
+    {
+      "id": "TNAT-0074",
+      "no": 74,
+      "concept": "nature:mangrove-nursery",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "coast"
+      ],
+      "prompt": "Mengapa hutan bakau penting bagi ikan dan udang muda?",
+      "choices": [
+        "Membuat air laut menjadi tawar",
+        "Menjadi tempat berlindung dan mencari makan yang aman",
+        "Menghalangi semua gelombang besar selamanya",
+        "Menyediakan es untuk berlindung"
+      ],
+      "answer": "Menjadi tempat berlindung dan mencari makan yang aman",
+      "aliases": [
+        "menjadi tempat berlindung dan mencari makan yang aman"
+      ],
+      "explanation": "Akar bakau yang rapat melindungi hewan muda dari predator."
+    },
+    {
+      "id": "TNAT-0075",
+      "no": 75,
+      "concept": "nature:rainforest-canopy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Lapisan atas hutan hujan yang dibentuk tajuk pohon-pohon tinggi disebut apa?",
+      "choices": [
+        "Lantai hutan",
+        "Semak bawah",
+        "Kanopi",
+        "Serasah"
+      ],
+      "answer": "Kanopi",
+      "aliases": [
+        "kanopi"
+      ],
+      "explanation": "Kanopi menerima sebagian besar cahaya matahari di hutan hujan."
+    },
+    {
+      "id": "TNAT-0076",
+      "no": 76,
+      "concept": "nature:rainforest-understory",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Lapisan tumbuhan di bawah kanopi hutan hujan yang teduh disebut apa?",
+      "choices": [
+        "Kanopi",
+        "Lapisan emergent",
+        "Dasar sungai",
+        "Lapisan bawah tajuk"
+      ],
+      "answer": "Lapisan bawah tajuk",
+      "aliases": [
+        "lapisan bawah tajuk"
+      ],
+      "explanation": "Tumbuhan lapisan bawah tajuk beradaptasi dengan cahaya yang sedikit."
+    },
+    {
+      "id": "TNAT-0077",
+      "no": 77,
+      "concept": "nature:mutualism-bee-flower",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Hubungan lebah dan bunga, keduanya diuntungkan, disebut apa?",
+      "choices": [
+        "Mutualisme",
+        "Parasitisme",
+        "Kompetisi",
+        "Predasi"
+      ],
+      "answer": "Mutualisme",
+      "aliases": [
+        "mutualisme"
+      ],
+      "explanation": "Lebah mendapat nektar, bunga terbantu penyerbukannya."
+    },
+    {
+      "id": "TNAT-0078",
+      "no": 78,
+      "concept": "nature:commensalism-barnacle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Teritip menempel pada paus untuk ikut berpindah tanpa merugikan paus secara berarti. Hubungan ini disebut apa?",
+      "choices": [
+        "Mutualisme",
+        "Komensalisme",
+        "Parasitisme",
+        "Predasi"
+      ],
+      "answer": "Komensalisme",
+      "aliases": [
+        "komensalisme"
+      ],
+      "explanation": "Dalam komensalisme satu pihak untung, pihak lain tidak untung maupun rugi berarti."
+    },
+    {
+      "id": "TNAT-0079",
+      "no": 79,
+      "concept": "nature:parasitism-tick",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Kutu yang mengisap darah hewan dan merugikan inangnya adalah contoh apa?",
+      "choices": [
+        "Mutualisme",
+        "Komensalisme",
+        "Parasitisme",
+        "Kompetisi"
+      ],
+      "answer": "Parasitisme",
+      "aliases": [
+        "parasitisme"
+      ],
+      "explanation": "Parasit hidup dari inang dan merugikannya."
+    },
+    {
+      "id": "TNAT-0080",
+      "no": 80,
+      "concept": "nature:competition-resources",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Dua spesies yang berebut makanan dan ruang yang terbatas mengalami apa?",
+      "choices": [
+        "Mutualisme",
+        "Suksesi",
+        "Migrasi",
+        "Kompetisi"
+      ],
+      "answer": "Kompetisi",
+      "aliases": [
+        "kompetisi"
+      ],
+      "explanation": "Kompetisi dapat membuat satu spesies menyingkir atau beradaptasi."
+    },
+    {
+      "id": "TNAT-0081",
+      "no": 81,
+      "concept": "nature:camouflage-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "adaptation"
+      ],
+      "prompt": "Warna atau pola tubuh yang membuat hewan menyatu dengan lingkungan disebut apa?",
+      "choices": [
+        "Kamuflase",
+        "Mimikri",
+        "Hibernasi",
+        "Ekolokasi"
+      ],
+      "answer": "Kamuflase",
+      "aliases": [
+        "kamuflase"
+      ],
+      "explanation": "Kamuflase membantu hewan menghindari predator atau mendekati mangsa."
+    },
+    {
+      "id": "TNAT-0082",
+      "no": 82,
+      "concept": "nature:mimicry-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "adaptation"
+      ],
+      "prompt": "Hewan tidak berbahaya yang meniru penampilan hewan berbahaya disebut melakukan apa?",
+      "choices": [
+        "Kamuflase",
+        "Mimikri",
+        "Estivasi",
+        "Metamorfosis"
+      ],
+      "answer": "Mimikri",
+      "aliases": [
+        "mimikri"
+      ],
+      "explanation": "Predator menghindari peniru karena mengira hewan itu berbahaya."
+    },
+    {
+      "id": "TNAT-0083",
+      "no": 83,
+      "concept": "nature:hibernation-winter",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "adaptation"
+      ],
+      "prompt": "Keadaan tidur panjang beruang di musim dingin untuk menghemat energi disebut apa?",
+      "choices": [
+        "Migrasi",
+        "Estivasi",
+        "Hibernasi",
+        "Metamorfosis"
+      ],
+      "answer": "Hibernasi",
+      "aliases": [
+        "hibernasi"
+      ],
+      "explanation": "Selama hibernasi suhu tubuh dan detak jantung menurun."
+    },
+    {
+      "id": "TNAT-0084",
+      "no": 84,
+      "concept": "nature:migration-seasonal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Perpindahan hewan secara musiman dari satu wilayah ke wilayah lain disebut apa?",
+      "choices": [
+        "Hibernasi",
+        "Suksesi",
+        "Adaptasi",
+        "Migrasi"
+      ],
+      "answer": "Migrasi",
+      "aliases": [
+        "migrasi"
+      ],
+      "explanation": "Burung bermigrasi untuk mencari makanan dan tempat berbiak yang lebih baik."
+    },
+    {
+      "id": "TNAT-0085",
+      "no": 85,
+      "concept": "nature:diurnal-animals",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Hewan yang aktif terutama pada siang hari disebut apa?",
+      "choices": [
+        "Diurnal",
+        "Nokturnal",
+        "Krepuskular",
+        "Fosorial"
+      ],
+      "answer": "Diurnal",
+      "aliases": [
+        "diurnal"
+      ],
+      "explanation": "Kebanyakan burung penyanyi adalah hewan diurnal."
+    },
+    {
+      "id": "TNAT-0086",
+      "no": 86,
+      "concept": "nature:adaptation-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "evolution"
+      ],
+      "prompt": "Sifat yang membantu makhluk hidup bertahan dan berkembang biak di lingkungannya disebut apa?",
+      "choices": [
+        "Mutasi",
+        "Adaptasi",
+        "Suksesi",
+        "Kompetisi"
+      ],
+      "answer": "Adaptasi",
+      "aliases": [
+        "adaptasi"
+      ],
+      "explanation": "Adaptasi dapat berupa bentuk tubuh, perilaku, atau proses tubuh."
+    },
+    {
+      "id": "TNAT-0087",
+      "no": 87,
+      "concept": "nature:natural-selection",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "evolution"
+      ],
+      "prompt": "Proses sifat menguntungkan menjadi lebih umum karena pemiliknya lebih berhasil berkembang biak disebut apa?",
+      "choices": [
+        "Seleksi buatan",
+        "Suksesi ekologi",
+        "Seleksi alam",
+        "Komensalisme"
+      ],
+      "answer": "Seleksi alam",
+      "aliases": [
+        "seleksi alam"
+      ],
+      "explanation": "Seleksi alam adalah salah satu mekanisme utama evolusi menurut Darwin."
+    },
+    {
+      "id": "TNAT-0088",
+      "no": 88,
+      "concept": "nature:extinction-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Keadaan suatu spesies tidak lagi memiliki individu hidup di mana pun disebut apa?",
+      "choices": [
+        "Langka",
+        "Endemik",
+        "Migran",
+        "Punah"
+      ],
+      "answer": "Punah",
+      "aliases": [
+        "punah"
+      ],
+      "explanation": "Dodo adalah contoh burung yang telah punah."
+    },
+    {
+      "id": "TNAT-0089",
+      "no": 89,
+      "concept": "nature:endangered-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Spesies yang berisiko tinggi punah di alam liar disebut apa?",
+      "choices": [
+        "Terancam punah",
+        "Aman dan melimpah",
+        "Invasif",
+        "Pionir"
+      ],
+      "answer": "Terancam punah",
+      "aliases": [
+        "terancam punah"
+      ],
+      "explanation": "Harimau sumatra termasuk satwa yang terancam punah."
+    },
+    {
+      "id": "TNAT-0090",
+      "no": 90,
+      "concept": "nature:fossil-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ecosystems",
+        "earth"
+      ],
+      "prompt": "Sisa atau jejak makhluk hidup masa lalu yang terawetkan dalam batuan disebut apa?",
+      "choices": [
+        "Mineral murni",
+        "Fosil",
+        "Kristal",
+        "Sedimen segar"
+      ],
+      "answer": "Fosil",
+      "aliases": [
+        "fosil"
+      ],
+      "explanation": "Fosil membantu ilmuwan mempelajari kehidupan masa lampau."
+    },
+    {
+      "id": "TNAT-0091",
+      "no": 91,
+      "concept": "nature:ecological-succession",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Perubahan bertahap komunitas makhluk hidup setelah gangguan, misalnya lahan kosong menjadi hutan, disebut apa?",
+      "choices": [
+        "Migrasi",
+        "Kompetisi",
+        "Suksesi ekologi",
+        "Dormansi"
+      ],
+      "answer": "Suksesi ekologi",
+      "aliases": [
+        "suksesi ekologi"
+      ],
+      "explanation": "Tumbuhan pionir datang lebih dulu, lalu digantikan spesies lain secara bertahap."
+    },
+    {
+      "id": "TNAT-0092",
+      "no": 92,
+      "concept": "nature:habitat-fragmentation",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Terpecahnya habitat luas menjadi potongan kecil yang terpisah oleh jalan atau ladang disebut apa?",
+      "choices": [
+        "Suksesi",
+        "Migrasi",
+        "Komensalisme",
+        "Fragmentasi habitat"
+      ],
+      "answer": "Fragmentasi habitat",
+      "aliases": [
+        "fragmentasi habitat"
+      ],
+      "explanation": "Fragmentasi menyulitkan hewan berpindah dan mencari pasangan."
+    },
+    {
+      "id": "TNAT-0093",
+      "no": 93,
+      "concept": "nature:wildlife-corridor",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Jalur vegetasi yang menghubungkan dua habitat terpisah agar hewan dapat berpindah disebut apa?",
+      "choices": [
+        "Koridor satwa liar",
+        "Zona penyangga kota",
+        "Pagar listrik",
+        "Jalan raya"
+      ],
+      "answer": "Koridor satwa liar",
+      "aliases": [
+        "koridor satwa liar"
+      ],
+      "explanation": "Koridor membantu populasi tetap terhubung secara genetik."
+    },
+    {
+      "id": "TNAT-0094",
+      "no": 94,
+      "concept": "nature:coral-bleaching",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "ocean",
+        "climate"
+      ],
+      "prompt": "Karang yang memutih karena kehilangan alga simbionnya saat air terlalu hangat disebut apa?",
+      "choices": [
+        "Eutrofikasi",
+        "Pemutihan karang",
+        "Upwelling",
+        "Suksesi karang"
+      ],
+      "answer": "Pemutihan karang",
+      "aliases": [
+        "pemutihan karang"
+      ],
+      "explanation": "Tanpa alga simbion, karang kehilangan sumber makanan utamanya."
+    },
+    {
+      "id": "TNAT-0095",
+      "no": 95,
+      "concept": "nature:eutrophication",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "environment",
+        "water"
+      ],
+      "prompt": "Masuknya hara berlebih ke danau sehingga alga meledak dan oksigen air turun disebut apa?",
+      "choices": [
+        "Fiksasi nitrogen",
+        "Infiltrasi",
+        "Eutrofikasi",
+        "Pengendapan"
+      ],
+      "answer": "Eutrofikasi",
+      "aliases": [
+        "eutrofikasi"
+      ],
+      "explanation": "Pupuk dan limbah yang terbawa ke air adalah penyebab umum eutrofikasi."
+    },
+    {
+      "id": "TNAT-0096",
+      "no": 96,
+      "concept": "nature:peatland-carbon",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "climate"
+      ],
+      "prompt": "Lahan gambut penting bagi iklim terutama karena apa?",
+      "choices": [
+        "Memantulkan semua cahaya matahari",
+        "Menghasilkan oksigen dari batuan",
+        "Menahan gempa bumi",
+        "Menyimpan karbon sangat banyak di tanahnya yang basah"
+      ],
+      "answer": "Menyimpan karbon sangat banyak di tanahnya yang basah",
+      "aliases": [
+        "menyimpan karbon sangat banyak di tanahnya yang basah"
+      ],
+      "explanation": "Gambut yang dikeringkan melepaskan karbon yang tersimpan ribuan tahun."
+    },
+    {
+      "id": "TNAT-0097",
+      "no": 97,
+      "concept": "nature:soil-seed-bank",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "plants"
+      ],
+      "prompt": "Kumpulan biji dorman yang tersimpan di dalam tanah dan dapat tumbuh bertahun-tahun kemudian disebut apa?",
+      "choices": [
+        "Bank biji tanah",
+        "Bank gen beku",
+        "Rimpang",
+        "Serasah"
+      ],
+      "answer": "Bank biji tanah",
+      "aliases": [
+        "bank biji tanah"
+      ],
+      "explanation": "Bank biji membantu tumbuhan kembali setelah kebakaran atau gangguan."
+    },
+    {
+      "id": "TNAT-0098",
+      "no": 98,
+      "concept": "nature:old-growth-forest",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems"
+      ],
+      "prompt": "Hutan tua yang belum banyak diganggu manusia dan memiliki pohon besar berbagai umur disebut apa?",
+      "choices": [
+        "Hutan tanaman industri",
+        "Hutan tua",
+        "Kebun raya",
+        "Hutan bakau muda"
+      ],
+      "answer": "Hutan tua",
+      "aliases": [
+        "hutan tua"
+      ],
+      "explanation": "Hutan tua menyimpan karbon dan keanekaragaman hayati yang tinggi."
+    },
+    {
+      "id": "TNAT-0099",
+      "no": 99,
+      "concept": "nature:species-reintroduction",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Melepas kembali spesies hasil penangkaran ke habitat aslinya untuk memulihkan populasi disebut apa?",
+      "choices": [
+        "Introduksi invasif",
+        "Domestikasi",
+        "Reintroduksi",
+        "Hibridisasi"
+      ],
+      "answer": "Reintroduksi",
+      "aliases": [
+        "reintroduksi"
+      ],
+      "explanation": "Reintroduksi berhasil bila penyebab kepunahan setempat sudah diatasi."
+    },
+    {
+      "id": "TNAT-0100",
+      "no": 100,
+      "concept": "nature:indicator-species",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ecosystems",
+        "environment"
+      ],
+      "prompt": "Spesies peka yang keberadaannya menunjukkan kesehatan lingkungan, misalnya lumut kerak untuk udara bersih, disebut apa?",
+      "choices": [
+        "Spesies invasif",
+        "Spesies kunci",
+        "Spesies pionir",
+        "Spesies indikator"
+      ],
+      "answer": "Spesies indikator",
+      "aliases": [
+        "spesies indikator"
+      ],
+      "explanation": "Hilangnya spesies indikator memberi peringatan pencemaran."
+    },
+    {
+      "id": "TNAT-0101",
+      "no": 101,
+      "concept": "nature:weather-vs-climate-short",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kondisi atmosfer dalam waktu singkat, seperti hujan sore ini, disebut apa?",
+      "choices": [
+        "Cuaca",
+        "Iklim",
+        "Musim",
+        "Mikroiklim"
+      ],
+      "answer": "Cuaca",
+      "aliases": [
+        "cuaca"
+      ],
+      "explanation": "Cuaca berubah dari jam ke jam dan hari ke hari."
+    },
+    {
+      "id": "TNAT-0102",
+      "no": 102,
+      "concept": "nature:climate-long-term",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "climate"
+      ],
+      "prompt": "Pola cuaca rata-rata suatu wilayah selama puluhan tahun disebut apa?",
+      "choices": [
+        "Cuaca harian",
+        "Iklim",
+        "Badai",
+        "Front dingin"
+      ],
+      "answer": "Iklim",
+      "aliases": [
+        "iklim"
+      ],
+      "explanation": "Iklim menggambarkan pola jangka panjang, bukan cuaca satu hari."
+    },
+    {
+      "id": "TNAT-0103",
+      "no": 103,
+      "concept": "nature:humidity-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kandungan uap air di udara disebut apa?",
+      "choices": [
+        "Tekanan udara",
+        "Curah hujan",
+        "Kelembapan udara",
+        "Titik embun"
+      ],
+      "answer": "Kelembapan udara",
+      "aliases": [
+        "kelembapan udara"
+      ],
+      "explanation": "Udara lembap terasa pengap karena banyak mengandung uap air."
+    },
+    {
+      "id": "TNAT-0104",
+      "no": 104,
+      "concept": "nature:dew-point",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Suhu ketika udara menjadi jenuh dan uap air mulai mengembun disebut apa?",
+      "choices": [
+        "Titik didih",
+        "Titik beku",
+        "Suhu maksimum",
+        "Titik embun"
+      ],
+      "answer": "Titik embun",
+      "aliases": [
+        "titik embun"
+      ],
+      "explanation": "Jika suhu turun mencapai titik embun, embun atau kabut dapat terbentuk."
+    },
+    {
+      "id": "TNAT-0105",
+      "no": 105,
+      "concept": "nature:relative-humidity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Persentase uap air di udara dibandingkan jumlah maksimum yang dapat ditampung pada suhu itu disebut apa?",
+      "choices": [
+        "Kelembapan relatif",
+        "Kelembapan mutlak",
+        "Tekanan uap jenuh",
+        "Curah hujan"
+      ],
+      "answer": "Kelembapan relatif",
+      "aliases": [
+        "kelembapan relatif"
+      ],
+      "explanation": "Kelembapan relatif 100 persen berarti udara jenuh uap air."
+    },
+    {
+      "id": "TNAT-0106",
+      "no": 106,
+      "concept": "nature:barometer-pressure",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Alat untuk mengukur tekanan udara disebut apa?",
+      "choices": [
+        "Anemometer",
+        "Barometer",
+        "Higrometer",
+        "Penakar hujan"
+      ],
+      "answer": "Barometer",
+      "aliases": [
+        "barometer"
+      ],
+      "explanation": "Tekanan udara yang turun sering menandakan cuaca buruk mendekat."
+    },
+    {
+      "id": "TNAT-0107",
+      "no": 107,
+      "concept": "nature:anemometer-wind-speed",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Alat untuk mengukur kecepatan angin disebut apa?",
+      "choices": [
+        "Barometer",
+        "Higrometer",
+        "Anemometer",
+        "Termometer tanah"
+      ],
+      "answer": "Anemometer",
+      "aliases": [
+        "anemometer"
+      ],
+      "explanation": "Anemometer cangkir berputar makin cepat saat angin makin kencang."
+    },
+    {
+      "id": "TNAT-0108",
+      "no": 108,
+      "concept": "nature:rain-gauge",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Alat untuk mengukur jumlah curah hujan disebut apa?",
+      "choices": [
+        "Barometer",
+        "Anemometer",
+        "Higrometer",
+        "Penakar hujan"
+      ],
+      "answer": "Penakar hujan",
+      "aliases": [
+        "penakar hujan"
+      ],
+      "explanation": "Penakar hujan mengukur kedalaman air hujan yang terkumpul."
+    },
+    {
+      "id": "TNAT-0109",
+      "no": 109,
+      "concept": "nature:hygrometer-humidity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Alat untuk mengukur kelembapan udara disebut apa?",
+      "choices": [
+        "Higrometer",
+        "Barometer",
+        "Anemometer",
+        "Penakar hujan"
+      ],
+      "answer": "Higrometer",
+      "aliases": [
+        "higrometer"
+      ],
+      "explanation": "Higrometer membantu peramal cuaca menilai peluang embun dan kabut."
+    },
+    {
+      "id": "TNAT-0110",
+      "no": 110,
+      "concept": "nature:wind-vane-direction",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Alat berbentuk panah di atap yang menunjukkan arah datangnya angin disebut apa?",
+      "choices": [
+        "Anemometer",
+        "Penunjuk arah angin",
+        "Barometer",
+        "Penakar hujan"
+      ],
+      "answer": "Penunjuk arah angin",
+      "aliases": [
+        "penunjuk arah angin"
+      ],
+      "explanation": "Penunjuk arah angin berputar menghadap arah angin datang."
+    },
+    {
+      "id": "TNAT-0111",
+      "no": 111,
+      "concept": "nature:cumulus-clouds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Awan putih bergumpal seperti kapas yang sering muncul di cuaca cerah disebut awan apa?",
+      "choices": [
+        "Sirus",
+        "Stratus",
+        "Kumulus",
+        "Nimbostratus"
+      ],
+      "answer": "Kumulus",
+      "aliases": [
+        "kumulus"
+      ],
+      "explanation": "Kumulus kecil biasanya menandakan cuaca yang cukup baik."
+    },
+    {
+      "id": "TNAT-0112",
+      "no": 112,
+      "concept": "nature:cumulonimbus-thunderstorm",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Awan menjulang sangat tinggi yang menghasilkan hujan lebat, petir, dan kadang hujan es disebut apa?",
+      "choices": [
+        "Sirus",
+        "Stratus tipis",
+        "Kumulus kecil",
+        "Kumulonimbus"
+      ],
+      "answer": "Kumulonimbus",
+      "aliases": [
+        "kumulonimbus"
+      ],
+      "explanation": "Kumulonimbus adalah awan badai petir."
+    },
+    {
+      "id": "TNAT-0113",
+      "no": 113,
+      "concept": "nature:stratus-clouds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Awan berlapis seperti selimut abu-abu yang menutupi langit disebut apa?",
+      "choices": [
+        "Stratus",
+        "Kumulus",
+        "Sirus",
+        "Kumulonimbus"
+      ],
+      "answer": "Stratus",
+      "aliases": [
+        "stratus"
+      ],
+      "explanation": "Stratus sering membawa gerimis atau hujan ringan yang merata."
+    },
+    {
+      "id": "TNAT-0114",
+      "no": 114,
+      "concept": "nature:cirrus-ice-crystals",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Awan tipis berserat seperti bulu di langit sangat tinggi tersusun dari kristal es dan disebut apa?",
+      "choices": [
+        "Stratus",
+        "Sirus",
+        "Kumulus",
+        "Kabut"
+      ],
+      "answer": "Sirus",
+      "aliases": [
+        "sirus"
+      ],
+      "explanation": "Sirus terbentuk di ketinggian besar tempat udara sangat dingin."
+    },
+    {
+      "id": "TNAT-0115",
+      "no": 115,
+      "concept": "nature:fog-ground-cloud",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Awan yang terbentuk di dekat permukaan tanah dan membatasi jarak pandang disebut apa?",
+      "choices": [
+        "Sirus",
+        "Hujan es",
+        "Kabut",
+        "Embun"
+      ],
+      "answer": "Kabut",
+      "aliases": [
+        "kabut"
+      ],
+      "explanation": "Kabut sebenarnya adalah awan stratus yang menyentuh tanah."
+    },
+    {
+      "id": "TNAT-0116",
+      "no": 116,
+      "concept": "nature:dew-formation",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Tetes air yang muncul di rumput pada pagi hari karena uap air mengembun disebut apa?",
+      "choices": [
+        "Hujan es",
+        "Salju",
+        "Kabut asap",
+        "Embun"
+      ],
+      "answer": "Embun",
+      "aliases": [
+        "embun"
+      ],
+      "explanation": "Embun terbentuk saat permukaan mendingin hingga titik embun."
+    },
+    {
+      "id": "TNAT-0117",
+      "no": 117,
+      "concept": "nature:frost-formation",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kristal es putih di permukaan saat suhu di bawah titik beku disebut apa?",
+      "choices": [
+        "Embun beku",
+        "Embun",
+        "Hujan gerimis",
+        "Kabut"
+      ],
+      "answer": "Embun beku",
+      "aliases": [
+        "embun beku"
+      ],
+      "explanation": "Embun beku terbentuk ketika uap air langsung menjadi es di permukaan dingin."
+    },
+    {
+      "id": "TNAT-0118",
+      "no": 118,
+      "concept": "nature:hail-thunderstorm",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Bola atau gumpalan es berlapis yang jatuh dari awan badai petir disebut apa?",
+      "choices": [
+        "Salju",
+        "Hujan es",
+        "Embun beku",
+        "Gerimis"
+      ],
+      "answer": "Hujan es",
+      "aliases": [
+        "hujan es"
+      ],
+      "explanation": "Arus naik kuat dalam badai membuat tetes air membeku berlapis-lapis menjadi hujan es."
+    },
+    {
+      "id": "TNAT-0119",
+      "no": 119,
+      "concept": "nature:snowflake-six-sides",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kristal salju umumnya berbentuk segi berapa?",
+      "choices": [
+        "Empat sisi",
+        "Lima sisi",
+        "Enam sisi",
+        "Delapan sisi"
+      ],
+      "answer": "Enam sisi",
+      "aliases": [
+        "enam sisi"
+      ],
+      "explanation": "Molekul air membeku dalam pola heksagonal bersisi enam."
+    },
+    {
+      "id": "TNAT-0120",
+      "no": 120,
+      "concept": "nature:rainbow-refraction",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Pelangi terbentuk ketika cahaya matahari diuraikan dan dipantulkan oleh apa?",
+      "choices": [
+        "Kristal garam",
+        "Debu vulkanik",
+        "Awan sirus",
+        "Tetes air hujan"
+      ],
+      "answer": "Tetes air hujan",
+      "aliases": [
+        "tetes air hujan"
+      ],
+      "explanation": "Tetes hujan membiaskan dan memantulkan cahaya menjadi spektrum warna."
+    },
+    {
+      "id": "TNAT-0121",
+      "no": 121,
+      "concept": "nature:thunder-sound",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Suara gemuruh yang terdengar setelah kilat disebabkan oleh apa?",
+      "choices": [
+        "Udara yang memanas dan mengembang sangat cepat",
+        "Awan yang bertabrakan",
+        "Hujan yang jatuh",
+        "Angin yang berputar"
+      ],
+      "answer": "Udara yang memanas dan mengembang sangat cepat",
+      "aliases": [
+        "udara yang memanas dan mengembang sangat cepat"
+      ],
+      "explanation": "Petir memanaskan udara di sekitarnya sehingga mengembang dan menimbulkan gelombang suara."
+    },
+    {
+      "id": "TNAT-0122",
+      "no": 122,
+      "concept": "nature:lightning-discharge",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kilat adalah peristiwa alam berupa apa?",
+      "choices": [
+        "Pantulan cahaya bulan",
+        "Lepasan listrik besar di atmosfer",
+        "Ledakan awan",
+        "Gesekan hujan"
+      ],
+      "answer": "Lepasan listrik besar di atmosfer",
+      "aliases": [
+        "lepasan listrik besar di atmosfer"
+      ],
+      "explanation": "Kilat terjadi ketika muatan listrik berpindah antara awan dan tanah atau antarawan."
+    },
+    {
+      "id": "TNAT-0123",
+      "no": 123,
+      "concept": "nature:tropical-cyclone-warm-ocean",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "Badai tropis besar seperti hurikan dan topan terbentuk di atas apa?",
+      "choices": [
+        "Gurun panas",
+        "Pegunungan bersalju",
+        "Laut hangat",
+        "Danau air tawar kecil"
+      ],
+      "answer": "Laut hangat",
+      "aliases": [
+        "laut hangat"
+      ],
+      "explanation": "Air laut hangat memberi energi dan uap air bagi siklon tropis."
+    },
+    {
+      "id": "TNAT-0124",
+      "no": 124,
+      "concept": "nature:tornado-column",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kolom udara berputar sangat kencang yang turun dari badai petir menyentuh tanah disebut apa?",
+      "choices": [
+        "Hurikan",
+        "Front dingin",
+        "Angin muson",
+        "Tornado"
+      ],
+      "answer": "Tornado",
+      "aliases": [
+        "tornado"
+      ],
+      "explanation": "Tornado berbeda dari hurikan karena ukurannya jauh lebih kecil tetapi anginnya sangat kencang."
+    },
+    {
+      "id": "TNAT-0125",
+      "no": 125,
+      "concept": "nature:hurricane-eye",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Bagian tengah hurikan yang relatif tenang dan cerah disebut apa?",
+      "choices": [
+        "Mata badai",
+        "Dinding mata",
+        "Front hangat",
+        "Pita hujan"
+      ],
+      "answer": "Mata badai",
+      "aliases": [
+        "mata badai"
+      ],
+      "explanation": "Di sekeliling mata badai terdapat dinding mata dengan angin terkuat."
+    },
+    {
+      "id": "TNAT-0126",
+      "no": 126,
+      "concept": "nature:cold-front",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Batas ketika massa udara dingin mendorong dan menggantikan udara hangat disebut apa?",
+      "choices": [
+        "Front hangat",
+        "Front dingin",
+        "Front stasioner",
+        "Mata badai"
+      ],
+      "answer": "Front dingin",
+      "aliases": [
+        "front dingin"
+      ],
+      "explanation": "Front dingin sering membawa hujan deras singkat lalu udara lebih sejuk."
+    },
+    {
+      "id": "TNAT-0127",
+      "no": 127,
+      "concept": "nature:warm-front",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Batas ketika udara hangat naik perlahan di atas udara dingin dan membawa hujan ringan lama disebut apa?",
+      "choices": [
+        "Front dingin",
+        "Tornado",
+        "Front hangat",
+        "Angin darat"
+      ],
+      "answer": "Front hangat",
+      "aliases": [
+        "front hangat"
+      ],
+      "explanation": "Front hangat bergerak lambat sehingga hujannya bisa berlangsung lama."
+    },
+    {
+      "id": "TNAT-0128",
+      "no": 128,
+      "concept": "nature:high-pressure-fair",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Daerah tekanan udara tinggi umumnya berkaitan dengan cuaca bagaimana?",
+      "choices": [
+        "Hujan badai terus-menerus",
+        "Tornado",
+        "Kabut tebal selalu",
+        "Cerah dan tenang"
+      ],
+      "answer": "Cerah dan tenang",
+      "aliases": [
+        "cerah dan tenang"
+      ],
+      "explanation": "Udara yang turun di daerah tekanan tinggi menghambat pembentukan awan."
+    },
+    {
+      "id": "TNAT-0129",
+      "no": 129,
+      "concept": "nature:low-pressure-rain",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Daerah tekanan udara rendah umumnya berkaitan dengan cuaca bagaimana?",
+      "choices": [
+        "Berawan dan berpeluang hujan",
+        "Cerah kering selalu",
+        "Salju di tropis",
+        "Angin berhenti total"
+      ],
+      "answer": "Berawan dan berpeluang hujan",
+      "aliases": [
+        "berawan dan berpeluang hujan"
+      ],
+      "explanation": "Udara naik di daerah tekanan rendah, mendingin, dan membentuk awan."
+    },
+    {
+      "id": "TNAT-0130",
+      "no": 130,
+      "concept": "nature:sea-breeze-day",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "coast"
+      ],
+      "prompt": "Angin dari laut ke darat pada siang hari karena daratan lebih cepat panas disebut apa?",
+      "choices": [
+        "Angin darat",
+        "Angin laut",
+        "Angin muson",
+        "Angin pasat"
+      ],
+      "answer": "Angin laut",
+      "aliases": [
+        "angin laut"
+      ],
+      "explanation": "Udara di atas daratan yang panas naik sehingga udara laut yang sejuk bergerak masuk."
+    },
+    {
+      "id": "TNAT-0131",
+      "no": 131,
+      "concept": "nature:virga-evaporating-rain",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Garis hujan yang menguap sebelum mencapai tanah disebut apa?",
+      "choices": [
+        "Hujan es",
+        "Kabut",
+        "Virga",
+        "Embun"
+      ],
+      "answer": "Virga",
+      "aliases": [
+        "virga"
+      ],
+      "explanation": "Virga terlihat seperti garis hujan di bawah awan, tetapi airnya menguap di udara kering sebelum sampai ke tanah."
+    },
+    {
+      "id": "TNAT-0132",
+      "no": 132,
+      "concept": "nature:monsoon-seasonal",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "Angin yang berganti arah secara musiman dan membawa musim hujan di Asia disebut apa?",
+      "choices": [
+        "Pasat",
+        "Angin laut",
+        "Arus jet",
+        "Muson"
+      ],
+      "answer": "Muson",
+      "aliases": [
+        "muson"
+      ],
+      "explanation": "Muson basah membawa udara lembap dari laut ke daratan."
+    },
+    {
+      "id": "TNAT-0133",
+      "no": 133,
+      "concept": "nature:el-nino-warming",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "climate",
+        "ocean"
+      ],
+      "prompt": "Pemanasan tidak biasa air permukaan Samudra Pasifik tengah dan timur disebut apa?",
+      "choices": [
+        "El Nino",
+        "La Nina",
+        "Muson",
+        "Arus Humboldt"
+      ],
+      "answer": "El Nino",
+      "aliases": [
+        "el nino"
+      ],
+      "explanation": "El Nino dapat mengubah pola hujan di banyak wilayah dunia."
+    },
+    {
+      "id": "TNAT-0134",
+      "no": 134,
+      "concept": "nature:la-nina-cooling",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "climate",
+        "ocean"
+      ],
+      "prompt": "Pendinginan tidak biasa air permukaan Samudra Pasifik tengah dan timur disebut apa?",
+      "choices": [
+        "El Nino",
+        "La Nina",
+        "Muson kering",
+        "Gelombang panas"
+      ],
+      "answer": "La Nina",
+      "aliases": [
+        "la nina"
+      ],
+      "explanation": "La Nina adalah fase dingin yang berlawanan dengan El Nino."
+    },
+    {
+      "id": "TNAT-0135",
+      "no": 135,
+      "concept": "nature:greenhouse-effect",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "Proses gas atmosfer menahan sebagian panas yang dipancarkan Bumi sehingga planet tetap hangat disebut apa?",
+      "choices": [
+        "Efek albedo",
+        "Inversi suhu",
+        "Efek rumah kaca",
+        "Front dingin"
+      ],
+      "answer": "Efek rumah kaca",
+      "aliases": [
+        "efek rumah kaca"
+      ],
+      "explanation": "Tanpa efek rumah kaca alami, Bumi akan jauh lebih dingin."
+    },
+    {
+      "id": "TNAT-0136",
+      "no": 136,
+      "concept": "nature:ozone-layer-uv",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "Lapisan ozon di stratosfer melindungi kehidupan terutama dari apa?",
+      "choices": [
+        "Hujan asam",
+        "Gelombang radio",
+        "Cahaya tampak",
+        "Sinar ultraviolet matahari"
+      ],
+      "answer": "Sinar ultraviolet matahari",
+      "aliases": [
+        "sinar ultraviolet matahari"
+      ],
+      "explanation": "Ozon menyerap sebagian besar radiasi ultraviolet yang berbahaya."
+    },
+    {
+      "id": "TNAT-0137",
+      "no": 137,
+      "concept": "nature:acid-rain-causes",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Hujan asam terutama disebabkan gas buangan apa yang bereaksi di atmosfer?",
+      "choices": [
+        "Oksida belerang dan nitrogen",
+        "Oksigen dan argon",
+        "Uap air murni",
+        "Helium"
+      ],
+      "answer": "Oksida belerang dan nitrogen",
+      "aliases": [
+        "oksida belerang dan nitrogen"
+      ],
+      "explanation": "Gas dari pembakaran bahan bakar fosil membentuk asam di udara."
+    },
+    {
+      "id": "TNAT-0138",
+      "no": 138,
+      "concept": "nature:aurora-solar-wind",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "space"
+      ],
+      "prompt": "Cahaya warna-warni di langit kutub malam hari, aurora, disebabkan partikel dari apa yang menabrak gas atmosfer?",
+      "choices": [
+        "Bulan",
+        "Angin matahari",
+        "Petir",
+        "Debu gurun"
+      ],
+      "answer": "Angin matahari",
+      "aliases": [
+        "angin matahari"
+      ],
+      "explanation": "Partikel bermuatan dari Matahari membuat gas atmosfer atas bercahaya."
+    },
+    {
+      "id": "TNAT-0139",
+      "no": 139,
+      "concept": "nature:coriolis-effect",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "Pembelokan arah angin dan arus laut karena rotasi Bumi disebut apa?",
+      "choices": [
+        "Efek rumah kaca",
+        "Efek albedo",
+        "Efek Coriolis",
+        "Inversi"
+      ],
+      "answer": "Efek Coriolis",
+      "aliases": [
+        "efek coriolis"
+      ],
+      "explanation": "Efek Coriolis membuat siklon berputar berlawanan arah di belahan Bumi utara dan selatan."
+    },
+    {
+      "id": "TNAT-0140",
+      "no": 140,
+      "concept": "nature:trade-winds",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "climate"
+      ],
+      "prompt": "Angin tetap di daerah tropis yang bertiup menuju khatulistiwa disebut apa?",
+      "choices": [
+        "Angin muson",
+        "Angin darat",
+        "Arus jet",
+        "Angin pasat"
+      ],
+      "answer": "Angin pasat",
+      "aliases": [
+        "angin pasat"
+      ],
+      "explanation": "Angin pasat dulu membantu kapal layar menyeberangi samudra."
+    },
+    {
+      "id": "TNAT-0141",
+      "no": 141,
+      "concept": "nature:jet-stream",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Arus udara sangat kencang di ketinggian besar yang memengaruhi jalur badai dan pesawat disebut apa?",
+      "choices": [
+        "Arus jet",
+        "Angin pasat",
+        "Angin laut",
+        "Front hangat"
+      ],
+      "answer": "Arus jet",
+      "aliases": [
+        "arus jet"
+      ],
+      "explanation": "Pesawat dapat menghemat waktu dengan terbang searah arus jet."
+    },
+    {
+      "id": "TNAT-0142",
+      "no": 142,
+      "concept": "nature:albedo-reflectivity",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "climate"
+      ],
+      "prompt": "Ukuran seberapa banyak cahaya matahari dipantulkan suatu permukaan, misalnya salju yang tinggi nilainya, disebut apa?",
+      "choices": [
+        "Kelembapan",
+        "Albedo",
+        "Tekanan udara",
+        "Titik embun"
+      ],
+      "answer": "Albedo",
+      "aliases": [
+        "albedo"
+      ],
+      "explanation": "Salju segar memantulkan sebagian besar cahaya matahari sehingga albedonya tinggi."
+    },
+    {
+      "id": "TNAT-0143",
+      "no": 143,
+      "concept": "nature:urban-heat-island",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "Kota yang lebih panas daripada daerah sekitarnya karena aspal dan bangunan disebut mengalami apa?",
+      "choices": [
+        "Inversi kabut",
+        "Efek Coriolis",
+        "Pulau panas perkotaan",
+        "Muson kota"
+      ],
+      "answer": "Pulau panas perkotaan",
+      "aliases": [
+        "pulau panas perkotaan"
+      ],
+      "explanation": "Permukaan gelap kota menyerap panas dan sedikit pohon memberi naungan."
+    },
+    {
+      "id": "TNAT-0144",
+      "no": 144,
+      "concept": "nature:drought-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "climate",
+        "environment"
+      ],
+      "prompt": "Masa panjang dengan curah hujan jauh di bawah normal yang mengeringkan tanah dan waduk disebut apa?",
+      "choices": [
+        "Banjir",
+        "Gelombang pasang",
+        "Hujan es",
+        "Kekeringan"
+      ],
+      "answer": "Kekeringan",
+      "aliases": [
+        "kekeringan"
+      ],
+      "explanation": "Kekeringan dapat berlangsung berbulan-bulan hingga bertahun-tahun."
+    },
+    {
+      "id": "TNAT-0145",
+      "no": 145,
+      "concept": "nature:flood-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "Air yang meluap dan menutupi lahan yang biasanya kering disebut apa?",
+      "choices": [
+        "Banjir",
+        "Kekeringan",
+        "Pasang surut biasa",
+        "Embun"
+      ],
+      "answer": "Banjir",
+      "aliases": [
+        "banjir"
+      ],
+      "explanation": "Banjir dapat disebabkan hujan lebat, sungai meluap, atau gelombang badai."
+    },
+    {
+      "id": "TNAT-0146",
+      "no": 146,
+      "concept": "nature:watershed-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "Wilayah daratan tempat semua air hujan mengalir ke sungai atau danau yang sama disebut apa?",
+      "choices": [
+        "Estuari",
+        "Daerah aliran sungai",
+        "Akuifer",
+        "Delta"
+      ],
+      "answer": "Daerah aliran sungai",
+      "aliases": [
+        "daerah aliran sungai"
+      ],
+      "explanation": "Batas daerah aliran sungai biasanya berupa punggungan tanah tinggi."
+    },
+    {
+      "id": "TNAT-0147",
+      "no": 147,
+      "concept": "nature:groundwater-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "Air yang tersimpan di bawah permukaan tanah di celah batuan dan tanah disebut apa?",
+      "choices": [
+        "Air permukaan",
+        "Uap air",
+        "Air tanah",
+        "Air embun"
+      ],
+      "answer": "Air tanah",
+      "aliases": [
+        "air tanah"
+      ],
+      "explanation": "Sumur mengambil air dari simpanan air tanah."
+    },
+    {
+      "id": "TNAT-0148",
+      "no": 148,
+      "concept": "nature:aquifer-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "Lapisan batuan atau sedimen berpori bawah tanah yang menyimpan dan mengalirkan air tanah disebut apa?",
+      "choices": [
+        "Akuaduk",
+        "Estuari",
+        "Waduk permukaan",
+        "Akuifer"
+      ],
+      "answer": "Akuifer",
+      "aliases": [
+        "akuifer"
+      ],
+      "explanation": "Pasir dan batu kapur berpori dapat menjadi akuifer yang baik."
+    },
+    {
+      "id": "TNAT-0149",
+      "no": 149,
+      "concept": "nature:water-table",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "environment",
+        "water"
+      ],
+      "prompt": "Permukaan atas zona tanah jenuh air di bawah tanah disebut apa?",
+      "choices": [
+        "Muka air tanah",
+        "Dasar sungai",
+        "Permukaan laut",
+        "Lapisan ozon"
+      ],
+      "answer": "Muka air tanah",
+      "aliases": [
+        "muka air tanah"
+      ],
+      "explanation": "Muka air tanah naik setelah hujan dan turun pada musim kemarau."
+    },
+    {
+      "id": "TNAT-0150",
+      "no": 150,
+      "concept": "nature:erosion-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Pengikisan dan pengangkutan tanah atau batuan oleh air, angin, atau es disebut apa?",
+      "choices": [
+        "Pelapukan",
+        "Erosi",
+        "Pengendapan",
+        "Pembekuan"
+      ],
+      "answer": "Erosi",
+      "aliases": [
+        "erosi"
+      ],
+      "explanation": "Sungai yang deras dapat mengerosi tebingnya."
+    },
+    {
+      "id": "TNAT-0151",
+      "no": 151,
+      "concept": "nature:weathering-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Penghancuran batuan menjadi potongan kecil di tempatnya oleh air, suhu, atau akar disebut apa?",
+      "choices": [
+        "Erosi",
+        "Pengendapan",
+        "Pelapukan",
+        "Sedimentasi laut"
+      ],
+      "answer": "Pelapukan",
+      "aliases": [
+        "pelapukan"
+      ],
+      "explanation": "Pelapukan berbeda dari erosi karena bahannya belum berpindah jauh."
+    },
+    {
+      "id": "TNAT-0152",
+      "no": 152,
+      "concept": "nature:deposition-sediment",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Proses jatuhnya dan menumpuknya sedimen yang dibawa air atau angin disebut apa?",
+      "choices": [
+        "Pelapukan",
+        "Erosi",
+        "Sublimasi",
+        "Pengendapan"
+      ],
+      "answer": "Pengendapan",
+      "aliases": [
+        "pengendapan"
+      ],
+      "explanation": "Pengendapan di muara sungai dapat membentuk delta."
+    },
+    {
+      "id": "TNAT-0153",
+      "no": 153,
+      "concept": "nature:sediment-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Butiran pasir, lumpur, dan kerikil yang diangkut air atau angin disebut apa?",
+      "choices": [
+        "Sedimen",
+        "Magma",
+        "Humus",
+        "Kristal garam"
+      ],
+      "answer": "Sedimen",
+      "aliases": [
+        "sedimen"
+      ],
+      "explanation": "Sedimen yang menumpuk dan memadat dapat menjadi batuan sedimen."
+    },
+    {
+      "id": "TNAT-0154",
+      "no": 154,
+      "concept": "nature:glacier-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "ice"
+      ],
+      "prompt": "Massa es besar yang bergerak sangat lambat menuruni lembah atau menyebar di daratan disebut apa?",
+      "choices": [
+        "Gunung es",
+        "Gletser",
+        "Lapisan salju musiman",
+        "Danau beku"
+      ],
+      "answer": "Gletser",
+      "aliases": [
+        "gletser"
+      ],
+      "explanation": "Gletser terbentuk dari salju yang memadat selama bertahun-tahun."
+    },
+    {
+      "id": "TNAT-0155",
+      "no": 155,
+      "concept": "nature:moraine-glacier-debris",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ice"
+      ],
+      "prompt": "Tumpukan puing batuan yang ditinggalkan gletser disebut apa?",
+      "choices": [
+        "Delta",
+        "Bukit pasir",
+        "Morena",
+        "Stalaktit"
+      ],
+      "answer": "Morena",
+      "aliases": [
+        "morena"
+      ],
+      "explanation": "Morena menandai tempat gletser pernah berada."
+    },
+    {
+      "id": "TNAT-0156",
+      "no": 156,
+      "concept": "nature:iceberg-calving",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "ice",
+        "ocean"
+      ],
+      "prompt": "Potongan es besar yang lepas dari gletser atau lapisan es dan mengapung di laut disebut apa?",
+      "choices": [
+        "Gletser darat",
+        "Salju abadi",
+        "Es laut",
+        "Gunung es"
+      ],
+      "answer": "Gunung es",
+      "aliases": [
+        "gunung es"
+      ],
+      "explanation": "Sebagian besar gunung es berada di bawah permukaan air."
+    },
+    {
+      "id": "TNAT-0157",
+      "no": 157,
+      "concept": "nature:avalanche-snow",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "mountains"
+      ],
+      "prompt": "Longsoran salju besar yang meluncur cepat menuruni lereng gunung disebut apa?",
+      "choices": [
+        "Avalans",
+        "Tanah longsor lumpur",
+        "Gempa bumi",
+        "Banjir bandang"
+      ],
+      "answer": "Avalans",
+      "aliases": [
+        "avalans"
+      ],
+      "explanation": "Avalans berbahaya bagi pendaki dan pemain ski di lereng curam."
+    },
+    {
+      "id": "TNAT-0158",
+      "no": 158,
+      "concept": "nature:landslide-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Gerakan tanah dan batuan menuruni lereng karena gravitasi disebut apa?",
+      "choices": [
+        "Erosi angin",
+        "Tanah longsor",
+        "Pengendapan",
+        "Pasang surut"
+      ],
+      "answer": "Tanah longsor",
+      "aliases": [
+        "tanah longsor"
+      ],
+      "explanation": "Hujan lebat dan gempa dapat memicu tanah longsor."
+    },
+    {
+      "id": "TNAT-0159",
+      "no": 159,
+      "concept": "nature:earthquake-fault-slip",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Guncangan tanah tiba-tiba akibat pergeseran batuan di bawah permukaan disebut apa?",
+      "choices": [
+        "Letusan gunung",
+        "Avalans",
+        "Gempa bumi",
+        "Gelombang pasang"
+      ],
+      "answer": "Gempa bumi",
+      "aliases": [
+        "gempa bumi"
+      ],
+      "explanation": "Kebanyakan gempa terjadi di sepanjang patahan aktif."
+    },
+    {
+      "id": "TNAT-0160",
+      "no": 160,
+      "concept": "nature:epicenter-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Titik di permukaan Bumi tepat di atas pusat gempa di bawah tanah disebut apa?",
+      "choices": [
+        "Hiposentrum",
+        "Patahan",
+        "Kawah",
+        "Episentrum"
+      ],
+      "answer": "Episentrum",
+      "aliases": [
+        "episentrum"
+      ],
+      "explanation": "Pusat gempa di bawah tanahnya sendiri disebut hiposentrum atau fokus."
+    },
+    {
+      "id": "TNAT-0161",
+      "no": 161,
+      "concept": "nature:fault-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Retakan pada batuan tempat kedua sisinya bergeser disebut apa?",
+      "choices": [
+        "Patahan",
+        "Lipatan batuan",
+        "Kawah",
+        "Morena"
+      ],
+      "answer": "Patahan",
+      "aliases": [
+        "patahan"
+      ],
+      "explanation": "Pergeseran mendadak di patahan menimbulkan gempa bumi."
+    },
+    {
+      "id": "TNAT-0162",
+      "no": 162,
+      "concept": "nature:magma-underground",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "volcano"
+      ],
+      "prompt": "Batuan cair panas yang masih berada di bawah permukaan Bumi disebut apa?",
+      "choices": [
+        "Lava",
+        "Magma",
+        "Abu vulkanik",
+        "Batu apung"
+      ],
+      "answer": "Magma",
+      "aliases": [
+        "magma"
+      ],
+      "explanation": "Magma yang mencapai permukaan berubah nama menjadi lava."
+    },
+    {
+      "id": "TNAT-0163",
+      "no": 163,
+      "concept": "nature:lava-surface",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "volcano"
+      ],
+      "prompt": "Batuan cair panas yang mengalir di permukaan saat gunung meletus disebut apa?",
+      "choices": [
+        "Magma",
+        "Sedimen",
+        "Lava",
+        "Humus"
+      ],
+      "answer": "Lava",
+      "aliases": [
+        "lava"
+      ],
+      "explanation": "Lava yang mendingin mengeras menjadi batuan beku."
+    },
+    {
+      "id": "TNAT-0164",
+      "no": 164,
+      "concept": "nature:tectonic-plates",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Potongan besar lapisan luar Bumi yang bergerak sangat lambat disebut apa?",
+      "choices": [
+        "Benua terapung bebas",
+        "Lapisan ozon",
+        "Inti Bumi",
+        "Lempeng tektonik"
+      ],
+      "answer": "Lempeng tektonik",
+      "aliases": [
+        "lempeng tektonik"
+      ],
+      "explanation": "Pergerakan lempeng membentuk gunung, gempa, dan gunung berapi."
+    },
+    {
+      "id": "TNAT-0165",
+      "no": 165,
+      "concept": "nature:subduction-zone",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Proses satu lempeng tektonik menunjam ke bawah lempeng lain disebut apa?",
+      "choices": [
+        "Subduksi",
+        "Pemekaran dasar laut",
+        "Pelapukan",
+        "Pengendapan"
+      ],
+      "answer": "Subduksi",
+      "aliases": [
+        "subduksi"
+      ],
+      "explanation": "Subduksi sering membentuk palung laut dalam dan gunung berapi."
+    },
+    {
+      "id": "TNAT-0166",
+      "no": 166,
+      "concept": "nature:mid-ocean-ridge",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ocean"
+      ],
+      "prompt": "Pegunungan bawah laut tempat kerak samudra baru terbentuk saat lempeng menjauh disebut apa?",
+      "choices": [
+        "Palung laut",
+        "Punggungan tengah samudra",
+        "Delta",
+        "Estuari"
+      ],
+      "answer": "Punggungan tengah samudra",
+      "aliases": [
+        "punggungan tengah samudra"
+      ],
+      "explanation": "Magma naik di punggungan tengah samudra lalu membeku menjadi kerak baru."
+    },
+    {
+      "id": "TNAT-0167",
+      "no": 167,
+      "concept": "nature:anticline-arch-fold",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Lipatan lapisan batuan yang melengkung ke atas seperti busur disebut apa?",
+      "choices": [
+        "Patahan",
+        "Morena",
+        "Delta sungai",
+        "Antiklinal"
+      ],
+      "answer": "Antiklinal",
+      "aliases": [
+        "antiklinal"
+      ],
+      "explanation": "Pada antiklinal, lapisan batuan tertua berada di bagian tengah lipatan."
+    },
+    {
+      "id": "TNAT-0168",
+      "no": 168,
+      "concept": "nature:rock-cycle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Proses batuan beku, batuan sedimen, dan batuan metamorf saling berubah dalam waktu sangat lama disebut apa?",
+      "choices": [
+        "Daur air",
+        "Daur karbon",
+        "Daur nitrogen",
+        "Daur batuan"
+      ],
+      "answer": "Daur batuan",
+      "aliases": [
+        "daur batuan"
+      ],
+      "explanation": "Panas, tekanan, pelapukan, dan peleburan menggerakkan daur batuan."
+    },
+    {
+      "id": "TNAT-0169",
+      "no": 169,
+      "concept": "nature:pyrite-fools-gold",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Mineral berwarna kuning keemasan yang sering dikira emas disebut apa?",
+      "choices": [
+        "Kuarsa",
+        "Pirit",
+        "Felspar",
+        "Kalsit"
+      ],
+      "answer": "Pirit",
+      "aliases": [
+        "pirit"
+      ],
+      "explanation": "Pirit dijuluki emas palsu karena warnanya mirip emas, padahal lebih keras dan rapuh."
+    },
+    {
+      "id": "TNAT-0170",
+      "no": 170,
+      "concept": "nature:sedimentary-rock",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Batuan yang terbentuk dari lapisan sedimen yang memadat dan menyatu disebut batuan apa?",
+      "choices": [
+        "Batuan beku",
+        "Batuan sedimen",
+        "Batuan metamorf",
+        "Batuan buatan"
+      ],
+      "answer": "Batuan sedimen",
+      "aliases": [
+        "batuan sedimen"
+      ],
+      "explanation": "Batu pasir dan batu kapur adalah batuan sedimen yang sering mengandung fosil."
+    },
+    {
+      "id": "TNAT-0171",
+      "no": 171,
+      "concept": "nature:metamorphic-rock",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Batuan yang berubah bentuk karena panas dan tekanan besar di bawah tanah disebut batuan apa?",
+      "choices": [
+        "Batuan beku",
+        "Batuan sedimen",
+        "Batuan metamorf",
+        "Batuan cair"
+      ],
+      "answer": "Batuan metamorf",
+      "aliases": [
+        "batuan metamorf"
+      ],
+      "explanation": "Marmer terbentuk dari batu kapur yang mengalami panas dan tekanan."
+    },
+    {
+      "id": "TNAT-0172",
+      "no": 172,
+      "concept": "nature:mineral-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Zat padat alami anorganik dengan komposisi kimia dan struktur kristal tertentu, seperti kuarsa, disebut apa?",
+      "choices": [
+        "Batuan campuran",
+        "Fosil",
+        "Humus",
+        "Mineral"
+      ],
+      "answer": "Mineral",
+      "aliases": [
+        "mineral"
+      ],
+      "explanation": "Batuan umumnya tersusun dari satu atau lebih mineral."
+    },
+    {
+      "id": "TNAT-0173",
+      "no": 173,
+      "concept": "nature:stalactite-ceiling",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "caves"
+      ],
+      "prompt": "Formasi batu kapur yang menggantung dari langit-langit gua disebut apa?",
+      "choices": [
+        "Stalaktit",
+        "Stalagmit",
+        "Morena",
+        "Delta"
+      ],
+      "answer": "Stalaktit",
+      "aliases": [
+        "stalaktit"
+      ],
+      "explanation": "Stalaktit tumbuh dari tetesan air kaya mineral di langit-langit gua."
+    },
+    {
+      "id": "TNAT-0174",
+      "no": 174,
+      "concept": "nature:stalagmite-floor",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "caves"
+      ],
+      "prompt": "Formasi batu kapur yang tumbuh ke atas dari lantai gua disebut apa?",
+      "choices": [
+        "Stalaktit",
+        "Stalagmit",
+        "Bukit pasir",
+        "Kawah"
+      ],
+      "answer": "Stalagmit",
+      "aliases": [
+        "stalagmit"
+      ],
+      "explanation": "Stalagmit terbentuk dari tetesan air yang jatuh ke lantai gua."
+    },
+    {
+      "id": "TNAT-0175",
+      "no": 175,
+      "concept": "nature:sand-dune-wind",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Bukit pasir yang dibentuk dan dipindahkan oleh angin disebut apa?",
+      "choices": [
+        "Delta",
+        "Morena",
+        "Gumuk pasir",
+        "Estuari"
+      ],
+      "answer": "Gumuk pasir",
+      "aliases": [
+        "gumuk pasir"
+      ],
+      "explanation": "Gumuk pasir di gurun dapat berpindah perlahan mengikuti angin."
+    },
+    {
+      "id": "TNAT-0176",
+      "no": 176,
+      "concept": "nature:river-delta",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "Daratan baru di muara sungai yang terbentuk dari endapan sedimen disebut apa?",
+      "choices": [
+        "Estuari",
+        "Waduk",
+        "Palung",
+        "Delta"
+      ],
+      "answer": "Delta",
+      "aliases": [
+        "delta"
+      ],
+      "explanation": "Delta Nil dan delta Mekong adalah lahan subur yang terkenal."
+    },
+    {
+      "id": "TNAT-0177",
+      "no": 177,
+      "concept": "nature:meander-river-bend",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "Kelokan lebar berbentuk huruf S pada sungai di dataran rendah disebut apa?",
+      "choices": [
+        "Meander",
+        "Delta",
+        "Jeram",
+        "Air terjun"
+      ],
+      "answer": "Meander",
+      "aliases": [
+        "meander"
+      ],
+      "explanation": "Arus mengerosi tepi luar kelokan dan mengendapkan sedimen di tepi dalam."
+    },
+    {
+      "id": "TNAT-0178",
+      "no": 178,
+      "concept": "nature:oxbow-lake",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "Danau berbentuk bulan sabit yang terbentuk ketika kelokan sungai terpotong dari aliran utama disebut apa?",
+      "choices": [
+        "Danau kawah",
+        "Danau tapal kuda",
+        "Waduk",
+        "Laguna"
+      ],
+      "answer": "Danau tapal kuda",
+      "aliases": [
+        "danau tapal kuda"
+      ],
+      "explanation": "Danau tapal kuda adalah bekas meander yang ditinggalkan sungai."
+    },
+    {
+      "id": "TNAT-0179",
+      "no": 179,
+      "concept": "nature:oasis-desert-water",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "water"
+      ],
+      "prompt": "Tempat subur di gurun yang memiliki sumber air disebut apa?",
+      "choices": [
+        "Gumuk pasir",
+        "Ngarai",
+        "Oasis",
+        "Dataran tinggi"
+      ],
+      "answer": "Oasis",
+      "aliases": [
+        "oasis"
+      ],
+      "explanation": "Oasis terbentuk di tempat air tanah mencapai permukaan gurun sehingga tumbuhan dapat tumbuh."
+    },
+    {
+      "id": "TNAT-0180",
+      "no": 180,
+      "concept": "nature:spring-tide-alignment",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ocean"
+      ],
+      "prompt": "Pasang dengan perbedaan tinggi terbesar terjadi ketika Matahari, Bulan, dan Bumi segaris. Pasang ini disebut apa?",
+      "choices": [
+        "Pasang perbani",
+        "Pasang surut harian biasa",
+        "Gelombang badai",
+        "Pasang purnama"
+      ],
+      "answer": "Pasang purnama",
+      "aliases": [
+        "pasang purnama"
+      ],
+      "explanation": "Saat segaris, gravitasi Matahari dan Bulan saling menguatkan."
+    },
+    {
+      "id": "TNAT-0181",
+      "no": 181,
+      "concept": "nature:neap-tide-right-angle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "ocean"
+      ],
+      "prompt": "Pasang dengan perbedaan tinggi terkecil, saat Matahari dan Bulan membentuk sudut siku-siku terhadap Bumi, disebut apa?",
+      "choices": [
+        "Pasang perbani",
+        "Pasang purnama",
+        "Tsunami",
+        "Gelombang badai"
+      ],
+      "answer": "Pasang perbani",
+      "aliases": [
+        "pasang perbani"
+      ],
+      "explanation": "Pada pasang perbani gravitasi Matahari dan Bulan saling melemahkan sebagian."
+    },
+    {
+      "id": "TNAT-0182",
+      "no": 182,
+      "concept": "nature:ocean-current-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Aliran air laut yang terus bergerak ke arah tertentu, seperti Arus Kuroshio, disebut apa?",
+      "choices": [
+        "Gelombang biasa",
+        "Arus laut",
+        "Pasang surut",
+        "Kabut laut"
+      ],
+      "answer": "Arus laut",
+      "aliases": [
+        "arus laut"
+      ],
+      "explanation": "Arus laut memindahkan panas dan hara ke berbagai wilayah."
+    },
+    {
+      "id": "TNAT-0183",
+      "no": 183,
+      "concept": "nature:upwelling-nutrients",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Naiknya air dingin kaya hara dari laut dalam ke permukaan disebut apa?",
+      "choices": [
+        "Downwelling",
+        "Pasang purnama",
+        "Upwelling",
+        "Erosi pantai"
+      ],
+      "answer": "Upwelling",
+      "aliases": [
+        "upwelling"
+      ],
+      "explanation": "Upwelling menyuburkan perairan dan mendukung banyak ikan."
+    },
+    {
+      "id": "TNAT-0184",
+      "no": 184,
+      "concept": "nature:precipitation-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "water"
+      ],
+      "prompt": "Air yang jatuh dari atmosfer ke Bumi sebagai hujan, salju, atau hujan es disebut apa?",
+      "choices": [
+        "Kondensasi",
+        "Infiltrasi",
+        "Transpirasi",
+        "Presipitasi"
+      ],
+      "answer": "Presipitasi",
+      "aliases": [
+        "presipitasi"
+      ],
+      "explanation": "Presipitasi adalah bagian daur air yang mengembalikan air ke permukaan."
+    },
+    {
+      "id": "TNAT-0185",
+      "no": 185,
+      "concept": "nature:infiltration-soil",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "water",
+        "environment"
+      ],
+      "prompt": "Masuknya air hujan meresap ke dalam tanah disebut apa?",
+      "choices": [
+        "Infiltrasi",
+        "Limpasan permukaan",
+        "Penguapan",
+        "Presipitasi"
+      ],
+      "answer": "Infiltrasi",
+      "aliases": [
+        "infiltrasi"
+      ],
+      "explanation": "Infiltrasi mengisi simpanan air tanah."
+    },
+    {
+      "id": "TNAT-0186",
+      "no": 186,
+      "concept": "nature:surface-runoff",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "water",
+        "environment"
+      ],
+      "prompt": "Air hujan yang mengalir di permukaan tanah menuju sungai atau danau disebut apa?",
+      "choices": [
+        "Infiltrasi",
+        "Limpasan permukaan",
+        "Perkolasi",
+        "Kondensasi"
+      ],
+      "answer": "Limpasan permukaan",
+      "aliases": [
+        "limpasan permukaan"
+      ],
+      "explanation": "Tanah jenuh atau permukaan beton memperbesar limpasan permukaan."
+    },
+    {
+      "id": "TNAT-0187",
+      "no": 187,
+      "concept": "nature:nitrogen-fixation-legumes",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "environment",
+        "plants"
+      ],
+      "prompt": "Bakteri di bintil akar kacang-kacangan mengubah nitrogen udara menjadi bentuk yang dapat dipakai tumbuhan. Proses ini disebut apa?",
+      "choices": [
+        "Denitrifikasi",
+        "Fotosintesis",
+        "Fiksasi nitrogen",
+        "Pembusukan"
+      ],
+      "answer": "Fiksasi nitrogen",
+      "aliases": [
+        "fiksasi nitrogen"
+      ],
+      "explanation": "Karena itu tanaman kacang dapat menyuburkan tanah."
+    },
+    {
+      "id": "TNAT-0188",
+      "no": 188,
+      "concept": "nature:carbon-cycle",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "climate"
+      ],
+      "prompt": "Perpindahan karbon antara atmosfer, makhluk hidup, tanah, dan lautan disebut apa?",
+      "choices": [
+        "Daur air",
+        "Daur batuan",
+        "Daur nitrogen",
+        "Daur karbon"
+      ],
+      "answer": "Daur karbon",
+      "aliases": [
+        "daur karbon"
+      ],
+      "explanation": "Fotosintesis dan respirasi adalah bagian penting daur karbon."
+    },
+    {
+      "id": "TNAT-0189",
+      "no": 189,
+      "concept": "nature:humus-soil",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "soil"
+      ],
+      "prompt": "Bahan organik gelap hasil pembusukan sisa tumbuhan dan hewan di tanah disebut apa?",
+      "choices": [
+        "Humus",
+        "Pasir",
+        "Lempung murni",
+        "Kerikil"
+      ],
+      "answer": "Humus",
+      "aliases": [
+        "humus"
+      ],
+      "explanation": "Humus membuat tanah subur dan mampu menahan air."
+    },
+    {
+      "id": "TNAT-0190",
+      "no": 190,
+      "concept": "nature:topsoil-layer",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "soil"
+      ],
+      "prompt": "Lapisan tanah paling atas yang paling subur dan kaya humus disebut apa?",
+      "choices": [
+        "Batuan induk",
+        "Tanah pucuk",
+        "Lapisan lempung bawah",
+        "Kerak Bumi"
+      ],
+      "answer": "Tanah pucuk",
+      "aliases": [
+        "tanah pucuk"
+      ],
+      "explanation": "Akar kebanyakan tumbuhan mengambil hara dari tanah pucuk."
+    },
+    {
+      "id": "TNAT-0191",
+      "no": 191,
+      "concept": "nature:clay-smallest-particles",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "soil"
+      ],
+      "prompt": "Partikel tanah terkecil yang membuat tanah lengket dan menahan air disebut apa?",
+      "choices": [
+        "Pasir",
+        "Kerikil",
+        "Lempung",
+        "Lanau"
+      ],
+      "answer": "Lempung",
+      "aliases": [
+        "lempung"
+      ],
+      "explanation": "Partikel lempung jauh lebih kecil daripada partikel pasir."
+    },
+    {
+      "id": "TNAT-0192",
+      "no": 192,
+      "concept": "nature:sandy-soil-drainage",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "soil"
+      ],
+      "prompt": "Tanah berpasir mengalirkan air dengan cepat terutama karena apa?",
+      "choices": [
+        "Pori-porinya sangat kecil",
+        "Banyak humusnya",
+        "Selalu membeku",
+        "Pori-porinya besar"
+      ],
+      "answer": "Pori-porinya besar",
+      "aliases": [
+        "pori-porinya besar"
+      ],
+      "explanation": "Pori besar membuat air mudah lewat tetapi hara mudah tercuci."
+    },
+    {
+      "id": "TNAT-0193",
+      "no": 193,
+      "concept": "nature:loam-soil",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "soil"
+      ],
+      "prompt": "Tanah campuran seimbang pasir, lanau, dan lempung yang ideal untuk bertanam disebut apa?",
+      "choices": [
+        "Tanah geluh",
+        "Tanah gambut murni",
+        "Tanah pasir",
+        "Tanah lempung berat"
+      ],
+      "answer": "Tanah geluh",
+      "aliases": [
+        "tanah geluh"
+      ],
+      "explanation": "Tanah geluh atau loam menahan air secukupnya tetapi tidak becek."
+    },
+    {
+      "id": "TNAT-0194",
+      "no": 194,
+      "concept": "nature:deforestation-effect",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Penebangan hutan besar-besaran tanpa penanaman kembali disebut apa?",
+      "choices": [
+        "Reboisasi",
+        "Deforestasi",
+        "Suksesi",
+        "Konservasi"
+      ],
+      "answer": "Deforestasi",
+      "aliases": [
+        "deforestasi"
+      ],
+      "explanation": "Deforestasi menghilangkan habitat dan mempercepat erosi serta perubahan iklim."
+    },
+    {
+      "id": "TNAT-0195",
+      "no": 195,
+      "concept": "nature:reforestation-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Penanaman kembali pohon di lahan yang sebelumnya berhutan disebut apa?",
+      "choices": [
+        "Deforestasi",
+        "Urbanisasi",
+        "Reboisasi",
+        "Irigasi"
+      ],
+      "answer": "Reboisasi",
+      "aliases": [
+        "reboisasi"
+      ],
+      "explanation": "Reboisasi membantu memulihkan habitat dan menahan tanah."
+    },
+    {
+      "id": "TNAT-0196",
+      "no": 196,
+      "concept": "nature:recycling-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment"
+      ],
+      "prompt": "Mengolah barang bekas seperti botol plastik menjadi bahan atau produk baru disebut apa?",
+      "choices": [
+        "Pembakaran terbuka",
+        "Penimbunan",
+        "Pengomposan",
+        "Daur ulang"
+      ],
+      "answer": "Daur ulang",
+      "aliases": [
+        "daur ulang"
+      ],
+      "explanation": "Daur ulang menghemat bahan mentah dan energi."
+    },
+    {
+      "id": "TNAT-0197",
+      "no": 197,
+      "concept": "nature:composting-definition",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "soil"
+      ],
+      "prompt": "Menguraikan sisa makanan dan daun menjadi pupuk alami disebut apa?",
+      "choices": [
+        "Pengomposan",
+        "Daur ulang plastik",
+        "Pembakaran",
+        "Pengendapan"
+      ],
+      "answer": "Pengomposan",
+      "aliases": [
+        "pengomposan"
+      ],
+      "explanation": "Kompos menambah humus dan hara ke tanah."
+    },
+    {
+      "id": "TNAT-0198",
+      "no": 198,
+      "concept": "nature:renewable-energy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "environment",
+        "energy"
+      ],
+      "prompt": "Sumber energi yang terisi kembali secara alami, seperti matahari dan angin, disebut energi apa?",
+      "choices": [
+        "Energi fosil",
+        "Energi terbarukan",
+        "Energi batu bara",
+        "Energi gas alam"
+      ],
+      "answer": "Energi terbarukan",
+      "aliases": [
+        "energi terbarukan"
+      ],
+      "explanation": "Energi terbarukan umumnya tidak habis dipakai dalam skala waktu manusia."
+    },
+    {
+      "id": "TNAT-0199",
+      "no": 199,
+      "concept": "nature:bog-acidic-peat-wetland",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "wetland"
+      ],
+      "prompt": "Rawa gambut adalah lahan basah yang dikenal dengan tanah apa?",
+      "choices": [
+        "Tanah berpasir kering",
+        "Tanah asin",
+        "Tanah gambut asam",
+        "Tanah beku"
+      ],
+      "answer": "Tanah gambut asam",
+      "aliases": [
+        "tanah gambut asam"
+      ],
+      "explanation": "Rawa gambut menumpuk gambut asam dari tumbuhan yang membusuk sebagian."
+    },
+    {
+      "id": "TNAT-0200",
+      "no": 200,
+      "concept": "nature:geothermal-energy",
+      "category": "trivia-nature",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "environment",
+        "energy",
+        "earth"
+      ],
+      "prompt": "Energi yang memanfaatkan panas dari dalam Bumi, misalnya di daerah vulkanik, disebut apa?",
+      "choices": [
+        "Energi pasang surut",
+        "Energi angin",
+        "Energi biomassa",
+        "Energi panas bumi"
+      ],
+      "answer": "Energi panas bumi",
+      "aliases": [
+        "energi panas bumi"
+      ],
+      "explanation": "Air panas atau uap bawah tanah dapat memutar turbin pembangkit listrik."
+    }
+  ]
+}

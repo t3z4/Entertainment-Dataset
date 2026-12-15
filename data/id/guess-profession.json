@@ -1,0 +1,3308 @@
+{
+  "locale": "id",
+  "category": "guess-profession",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "GPROF-0001",
+      "no": 1,
+      "concept": "profession:doctor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mendiagnosis penyakit dan menentukan pengobatan bagi pasien?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧑‍⚕️"
+      },
+      "answer": "Dokter",
+      "aliases": [
+        "dokter"
+      ],
+      "hint": "Bekerja di rumah sakit atau klinik.",
+      "explanation": "Jawabannya adalah Dokter, karena tugas utamanya mendiagnosis penyakit dan menentukan pengobatan bagi pasien."
+    },
+    {
+      "id": "GPROF-0002",
+      "no": 2,
+      "concept": "profession:nurse",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mendampingi pasien, memberi obat sesuai jadwal, dan memantau kondisi mereka di bangsal?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🩺"
+      },
+      "answer": "Perawat",
+      "aliases": [
+        "perawat"
+      ],
+      "hint": "Sering bekerja bergiliran siang dan malam.",
+      "explanation": "Jawabannya adalah Perawat, karena tugas utamanya mendampingi pasien, memberi obat sesuai jadwal, dan memantau kondisi mereka di bangsal."
+    },
+    {
+      "id": "GPROF-0003",
+      "no": 3,
+      "concept": "profession:teacher",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyampaikan pelajaran dan membimbing murid di kelas?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🏫"
+      },
+      "answer": "Guru",
+      "aliases": [
+        "guru"
+      ],
+      "hint": "Tempat kerjanya penuh papan tulis dan buku.",
+      "explanation": "Jawabannya adalah Guru, karena tugas utamanya menyampaikan pelajaran dan membimbing murid di kelas."
+    },
+    {
+      "id": "GPROF-0004",
+      "no": 4,
+      "concept": "profession:police-officer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menjaga ketertiban, mengatur lalu lintas, dan menindak pelanggaran hukum?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👮"
+      },
+      "answer": "Polisi",
+      "aliases": [
+        "polisi"
+      ],
+      "hint": "Sering terlihat berseragam di jalan.",
+      "explanation": "Jawabannya adalah Polisi, karena tugas utamanya menjaga ketertiban, mengatur lalu lintas, dan menindak pelanggaran hukum."
+    },
+    {
+      "id": "GPROF-0005",
+      "no": 5,
+      "concept": "profession:firefighter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengendalikan api yang membahayakan dan menyelamatkan orang dari gedung?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🚒"
+      },
+      "answer": "Petugas pemadam kebakaran",
+      "aliases": [
+        "petugas pemadam kebakaran"
+      ],
+      "hint": "Datang dengan mobil merah dan selang air besar.",
+      "explanation": "Jawabannya adalah Petugas pemadam kebakaran, karena tugas utamanya mengendalikan api yang membahayakan dan menyelamatkan orang dari gedung."
+    },
+    {
+      "id": "GPROF-0006",
+      "no": 6,
+      "concept": "profession:farmer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menanam padi dan sayuran lalu memanen hasilnya untuk dijual?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🌾"
+      },
+      "answer": "Petani",
+      "aliases": [
+        "petani"
+      ],
+      "hint": "Bekerja mengikuti musim di lahan terbuka.",
+      "explanation": "Jawabannya adalah Petani, karena tugas utamanya menanam padi dan sayuran lalu memanen hasilnya untuk dijual."
+    },
+    {
+      "id": "GPROF-0007",
+      "no": 7,
+      "concept": "profession:chef",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memasak hidangan profesional di dapur restoran dan menentukan cita rasanya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🍳"
+      },
+      "answer": "Koki",
+      "aliases": [
+        "koki"
+      ],
+      "hint": "Memakai topi tinggi berwarna putih.",
+      "explanation": "Jawabannya adalah Koki, karena tugas utamanya memasak hidangan profesional di dapur restoran dan menentukan cita rasanya."
+    },
+    {
+      "id": "GPROF-0008",
+      "no": 8,
+      "concept": "profession:pilot",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menerbangkan pesawat dan bertanggung jawab atas keselamatan penumpang selama perjalanan udara?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍✈️"
+      },
+      "answer": "Pilot",
+      "aliases": [
+        "pilot"
+      ],
+      "hint": "Duduk di kokpit paling depan.",
+      "explanation": "Jawabannya adalah Pilot, karena tugas utamanya menerbangkan pesawat dan bertanggung jawab atas keselamatan penumpang selama perjalanan udara."
+    },
+    {
+      "id": "GPROF-0009",
+      "no": 9,
+      "concept": "profession:astronaut",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang terbang ke luar angkasa untuk meneliti dan tinggal di stasiun orbit?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🚀"
+      },
+      "answer": "Astronot",
+      "aliases": [
+        "astronot"
+      ],
+      "hint": "Memakai pakaian khusus bertekanan.",
+      "explanation": "Jawabannya adalah Astronot, karena tugas utamanya terbang ke luar angkasa untuk meneliti dan tinggal di stasiun orbit."
+    },
+    {
+      "id": "GPROF-0010",
+      "no": 10,
+      "concept": "profession:engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merancang solusi teknis dan memastikan mesin atau struktur bekerja aman?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛠️"
+      },
+      "answer": "Insinyur",
+      "aliases": [
+        "insinyur"
+      ],
+      "hint": "Banyak bekerja dengan hitungan dan gambar teknis.",
+      "explanation": "Jawabannya adalah Insinyur, karena tugas utamanya merancang solusi teknis dan memastikan mesin atau struktur bekerja aman."
+    },
+    {
+      "id": "GPROF-0011",
+      "no": 11,
+      "concept": "profession:lawyer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membela klien dan menyusun argumen hukum di persidangan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚖️"
+      },
+      "answer": "Pengacara",
+      "aliases": [
+        "pengacara"
+      ],
+      "hint": "Bekerja dengan berkas perkara dan pasal.",
+      "explanation": "Jawabannya adalah Pengacara, karena tugas utamanya membela klien dan menyusun argumen hukum di persidangan."
+    },
+    {
+      "id": "GPROF-0012",
+      "no": 12,
+      "concept": "profession:judge",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memimpin persidangan dan memutuskan perkara berdasarkan bukti?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍⚖️"
+      },
+      "answer": "Hakim",
+      "aliases": [
+        "hakim"
+      ],
+      "hint": "Duduk di kursi tertinggi ruang sidang.",
+      "explanation": "Jawabannya adalah Hakim, karena tugas utamanya memimpin persidangan dan memutuskan perkara berdasarkan bukti."
+    },
+    {
+      "id": "GPROF-0013",
+      "no": 13,
+      "concept": "profession:dentist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa mulut, menambal lubang, dan merawat gusi serta rahang pasien?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦷"
+      },
+      "answer": "Dokter gigi",
+      "aliases": [
+        "dokter gigi"
+      ],
+      "hint": "Pasien duduk di kursi khusus sambil membuka mulut lebar.",
+      "explanation": "Jawabannya adalah Dokter gigi, karena tugas utamanya memeriksa mulut, menambal lubang, dan merawat gusi serta rahang pasien."
+    },
+    {
+      "id": "GPROF-0014",
+      "no": 14,
+      "concept": "profession:pharmacist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyiapkan obat sesuai resep dan menjelaskan cara pakainya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💊"
+      },
+      "answer": "Apoteker",
+      "aliases": [
+        "apoteker"
+      ],
+      "hint": "Bekerja di balik etalase berisi botol dan strip.",
+      "explanation": "Jawabannya adalah Apoteker, karena tugas utamanya menyiapkan obat sesuai resep dan menjelaskan cara pakainya."
+    },
+    {
+      "id": "GPROF-0015",
+      "no": 15,
+      "concept": "profession:veterinarian",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa dan mengobati anjing, kucing, serta ternak yang sakit?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐾"
+      },
+      "answer": "Dokter hewan",
+      "aliases": [
+        "dokter hewan"
+      ],
+      "hint": "Pasiennya tidak bisa bicara.",
+      "explanation": "Jawabannya adalah Dokter hewan, karena tugas utamanya memeriksa dan mengobati anjing, kucing, serta ternak yang sakit."
+    },
+    {
+      "id": "GPROF-0016",
+      "no": 16,
+      "concept": "profession:architect",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merancang bentuk dan tata ruang gedung sebelum dibangun?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📐"
+      },
+      "answer": "Arsitek",
+      "aliases": [
+        "arsitek"
+      ],
+      "hint": "Hasil kerjanya berupa denah dan maket.",
+      "explanation": "Jawabannya adalah Arsitek, karena tugas utamanya merancang bentuk dan tata ruang gedung sebelum dibangun."
+    },
+    {
+      "id": "GPROF-0017",
+      "no": 17,
+      "concept": "profession:plumber",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memasang dan memperbaiki pipa air serta saluran pembuangan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔧"
+      },
+      "answer": "Tukang ledeng",
+      "aliases": [
+        "tukang ledeng"
+      ],
+      "hint": "Dipanggil saat keran bocor.",
+      "explanation": "Jawabannya adalah Tukang ledeng, karena tugas utamanya memasang dan memperbaiki pipa air serta saluran pembuangan."
+    },
+    {
+      "id": "GPROF-0018",
+      "no": 18,
+      "concept": "profession:electrician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memasang kabel dan memperbaiki instalasi daya di rumah atau gedung?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚡"
+      },
+      "answer": "Teknisi listrik",
+      "aliases": [
+        "teknisi listrik"
+      ],
+      "hint": "Bekerja dengan obeng tes dan panel sekering.",
+      "explanation": "Jawabannya adalah Teknisi listrik, karena tugas utamanya memasang kabel dan memperbaiki instalasi daya di rumah atau gedung."
+    },
+    {
+      "id": "GPROF-0019",
+      "no": 19,
+      "concept": "profession:carpenter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membuat kusen pintu, rangka atap, dan lemari dari papan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪚"
+      },
+      "answer": "Tukang kayu",
+      "aliases": [
+        "tukang kayu"
+      ],
+      "hint": "Alat andalannya gergaji dan palu.",
+      "explanation": "Jawabannya adalah Tukang kayu, karena tugas utamanya membuat kusen pintu, rangka atap, dan lemari dari papan."
+    },
+    {
+      "id": "GPROF-0020",
+      "no": 20,
+      "concept": "profession:mechanic",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa dan memperbaiki mesin kendaraan yang rusak?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔩"
+      },
+      "answer": "Mekanik",
+      "aliases": [
+        "mekanik"
+      ],
+      "hint": "Bengkel adalah tempat kerjanya.",
+      "explanation": "Jawabannya adalah Mekanik, karena tugas utamanya memeriksa dan memperbaiki mesin kendaraan yang rusak."
+    },
+    {
+      "id": "GPROF-0021",
+      "no": 21,
+      "concept": "profession:painter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menciptakan karya gambar di kanvas dengan kuas dan warna?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎨"
+      },
+      "answer": "Pelukis",
+      "aliases": [
+        "pelukis"
+      ],
+      "hint": "Karyanya dipajang di galeri.",
+      "explanation": "Jawabannya adalah Pelukis, karena tugas utamanya menciptakan karya gambar di kanvas dengan kuas dan warna."
+    },
+    {
+      "id": "GPROF-0022",
+      "no": 22,
+      "concept": "profession:singer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membawakan lagu dengan suara di panggung atau studio?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎤"
+      },
+      "answer": "Penyanyi",
+      "aliases": [
+        "penyanyi"
+      ],
+      "hint": "Mikrofon selalu di tangan.",
+      "explanation": "Jawabannya adalah Penyanyi, karena tugas utamanya membawakan lagu dengan suara di panggung atau studio."
+    },
+    {
+      "id": "GPROF-0023",
+      "no": 23,
+      "concept": "profession:actor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memerankan tokoh dalam film, drama, atau pertunjukan panggung?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Aktor",
+      "aliases": [
+        "aktor"
+      ],
+      "hint": "Harus menghafal dialog.",
+      "explanation": "Jawabannya adalah Aktor, karena tugas utamanya memerankan tokoh dalam film, drama, atau pertunjukan panggung."
+    },
+    {
+      "id": "GPROF-0024",
+      "no": 24,
+      "concept": "profession:writer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menciptakan berbagai tulisan, dari cerita dan novel sampai esai, untuk dibaca orang?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✍️"
+      },
+      "answer": "Penulis",
+      "aliases": [
+        "penulis"
+      ],
+      "hint": "Bekerja dengan kata demi kata.",
+      "explanation": "Jawabannya adalah Penulis, karena tugas utamanya menciptakan berbagai tulisan, dari cerita dan novel sampai esai, untuk dibaca orang."
+    },
+    {
+      "id": "GPROF-0025",
+      "no": 25,
+      "concept": "profession:journalist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mencari fakta peristiwa lalu melaporkannya menjadi berita?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📰"
+      },
+      "answer": "Wartawan",
+      "aliases": [
+        "wartawan"
+      ],
+      "hint": "Selalu mengejar tenggat terbit.",
+      "explanation": "Jawabannya adalah Wartawan, karena tugas utamanya mencari fakta peristiwa lalu melaporkannya menjadi berita."
+    },
+    {
+      "id": "GPROF-0026",
+      "no": 26,
+      "concept": "profession:photographer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengambil gambar orang dan pemandangan dengan kamera?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📸"
+      },
+      "answer": "Fotografer",
+      "aliases": [
+        "fotografer"
+      ],
+      "hint": "Mengatur cahaya dan sudut pandang.",
+      "explanation": "Jawabannya adalah Fotografer, karena tugas utamanya mengambil gambar orang dan pemandangan dengan kamera."
+    },
+    {
+      "id": "GPROF-0027",
+      "no": 27,
+      "concept": "profession:barber",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memotong dan merapikan rambut pria serta merapikan janggut dengan pisau?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💈"
+      },
+      "answer": "Tukang cukur",
+      "aliases": [
+        "tukang cukur"
+      ],
+      "hint": "Tempatnya ditandai tiang bergaris berputar.",
+      "explanation": "Jawabannya adalah Tukang cukur, karena tugas utamanya memotong dan merapikan rambut pria serta merapikan janggut dengan pisau."
+    },
+    {
+      "id": "GPROF-0028",
+      "no": 28,
+      "concept": "profession:hairdresser",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membentuk gaya di kepala klien, mewarnai, dan mengeritingnya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💇"
+      },
+      "answer": "Penata rambut",
+      "aliases": [
+        "penata rambut"
+      ],
+      "hint": "Bekerja di salon dengan cermin besar.",
+      "explanation": "Jawabannya adalah Penata rambut, karena tugas utamanya membentuk gaya di kepala klien, mewarnai, dan mengeritingnya."
+    },
+    {
+      "id": "GPROF-0029",
+      "no": 29,
+      "concept": "profession:baker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memfermentasi adonan beragi sejak dini hari lalu memanggangnya menjadi makanan pokok panggang untuk dijual?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥖"
+      },
+      "answer": "Pembuat roti",
+      "aliases": [
+        "pembuat roti"
+      ],
+      "hint": "Aroma hangat keluar dari ovennya.",
+      "explanation": "Jawabannya adalah Pembuat roti, karena tugas utamanya memfermentasi adonan beragi sejak dini hari lalu memanggangnya menjadi makanan pokok panggang untuk dijual."
+    },
+    {
+      "id": "GPROF-0030",
+      "no": 30,
+      "concept": "profession:butcher",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memotong karkas menjadi potongan siap masak untuk pembeli?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥩"
+      },
+      "answer": "Tukang daging",
+      "aliases": [
+        "tukang daging"
+      ],
+      "hint": "Bekerja dengan pisau besar dan talenan.",
+      "explanation": "Jawabannya adalah Tukang daging, karena tugas utamanya memotong karkas menjadi potongan siap masak untuk pembeli."
+    },
+    {
+      "id": "GPROF-0031",
+      "no": 31,
+      "concept": "profession:fisherman",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menangkap ikan di sungai atau laut untuk dijual?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎣"
+      },
+      "answer": "Nelayan",
+      "aliases": [
+        "nelayan"
+      ],
+      "hint": "Berangkat dengan perahu dan jaring.",
+      "explanation": "Jawabannya adalah Nelayan, karena tugas utamanya menangkap ikan di sungai atau laut untuk dijual."
+    },
+    {
+      "id": "GPROF-0032",
+      "no": 32,
+      "concept": "profession:soldier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menjaga kedaulatan negara dan berlatih menghadapi ancaman bersenjata?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪖"
+      },
+      "answer": "Tentara",
+      "aliases": [
+        "tentara"
+      ],
+      "hint": "Memakai seragam loreng.",
+      "explanation": "Jawabannya adalah Tentara, karena tugas utamanya menjaga kedaulatan negara dan berlatih menghadapi ancaman bersenjata."
+    },
+    {
+      "id": "GPROF-0033",
+      "no": 33,
+      "concept": "profession:sailor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang bekerja di kapal, mengurus tali, dek, dan pelayaran jarak jauh?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚓"
+      },
+      "answer": "Pelaut",
+      "aliases": [
+        "pelaut"
+      ],
+      "hint": "Hidup berbulan-bulan jauh dari daratan.",
+      "explanation": "Jawabannya adalah Pelaut, karena tugas utamanya bekerja di kapal, mengurus tali, dek, dan pelayaran jarak jauh."
+    },
+    {
+      "id": "GPROF-0034",
+      "no": 34,
+      "concept": "profession:driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengemudikan kendaraan untuk mengantar orang atau barang?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚗"
+      },
+      "answer": "Sopir",
+      "aliases": [
+        "sopir"
+      ],
+      "hint": "Tangannya selalu di setir.",
+      "explanation": "Jawabannya adalah Sopir, karena tugas utamanya mengemudikan kendaraan untuk mengantar orang atau barang."
+    },
+    {
+      "id": "GPROF-0035",
+      "no": 35,
+      "concept": "profession:taxi-driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengantar penumpang yang membayar tarif sesuai jarak tempuh?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚕"
+      },
+      "answer": "Sopir taksi",
+      "aliases": [
+        "sopir taksi"
+      ],
+      "hint": "Kendaraannya punya argo.",
+      "explanation": "Jawabannya adalah Sopir taksi, karena tugas utamanya mengantar penumpang yang membayar tarif sesuai jarak tempuh."
+    },
+    {
+      "id": "GPROF-0036",
+      "no": 36,
+      "concept": "profession:bus-driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengemudikan kendaraan besar berjadwal yang berhenti di banyak halte?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚌"
+      },
+      "answer": "Sopir bus",
+      "aliases": [
+        "sopir bus"
+      ],
+      "hint": "Membawa puluhan penumpang sekaligus.",
+      "explanation": "Jawabannya adalah Sopir bus, karena tugas utamanya mengemudikan kendaraan besar berjadwal yang berhenti di banyak halte."
+    },
+    {
+      "id": "GPROF-0037",
+      "no": 37,
+      "concept": "profession:train-conductor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa tiket penumpang dan mengumumkan pemberhentian selama perjalanan rel?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚆"
+      },
+      "answer": "Kondektur kereta",
+      "aliases": [
+        "kondektur kereta"
+      ],
+      "hint": "Berjalan menyusuri gerbong.",
+      "explanation": "Jawabannya adalah Kondektur kereta, karena tugas utamanya memeriksa tiket penumpang dan mengumumkan pemberhentian selama perjalanan rel."
+    },
+    {
+      "id": "GPROF-0038",
+      "no": 38,
+      "concept": "profession:flight-attendant",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang melayani penumpang, menyajikan makanan, dan menjaga keselamatan selama penerbangan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✈️"
+      },
+      "answer": "Awak kabin",
+      "aliases": [
+        "awak kabin"
+      ],
+      "hint": "Berdiri menyambut di pintu pesawat.",
+      "explanation": "Jawabannya adalah Awak kabin, karena tugas utamanya melayani penumpang, menyajikan makanan, dan menjaga keselamatan selama penerbangan."
+    },
+    {
+      "id": "GPROF-0039",
+      "no": 39,
+      "concept": "profession:air-traffic-controller",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memandu pesawat lepas landas dan mendarat dengan aman dari menara kontrol?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗼"
+      },
+      "answer": "Pengatur lalu lintas udara",
+      "aliases": [
+        "pengatur lalu lintas udara"
+      ],
+      "hint": "Berbicara lewat radio dengan banyak awak pesawat.",
+      "explanation": "Jawabannya adalah Pengatur lalu lintas udara, karena tugas utamanya memandu pesawat lepas landas dan mendarat dengan aman dari menara kontrol."
+    },
+    {
+      "id": "GPROF-0040",
+      "no": 40,
+      "concept": "profession:scientist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang melakukan eksperimen untuk memahami cara kerja alam?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔬"
+      },
+      "answer": "Ilmuwan",
+      "aliases": [
+        "ilmuwan"
+      ],
+      "hint": "Bekerja di laboratorium.",
+      "explanation": "Jawabannya adalah Ilmuwan, karena tugas utamanya melakukan eksperimen untuk memahami cara kerja alam."
+    },
+    {
+      "id": "GPROF-0041",
+      "no": 41,
+      "concept": "profession:biologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mempelajari makhluk hidup, sel, dan ekosistem?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧬"
+      },
+      "answer": "Ahli biologi",
+      "aliases": [
+        "ahli biologi"
+      ],
+      "hint": "Sering mengamati lewat mikroskop.",
+      "explanation": "Jawabannya adalah Ahli biologi, karena tugas utamanya mempelajari makhluk hidup, sel, dan ekosistem."
+    },
+    {
+      "id": "GPROF-0042",
+      "no": 42,
+      "concept": "profession:chemist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mempelajari zat, campuran, dan bagaimana zat berubah menjadi zat lain?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧪"
+      },
+      "answer": "Ahli kimia",
+      "aliases": [
+        "ahli kimia"
+      ],
+      "hint": "Tabung reaksi adalah alat khasnya.",
+      "explanation": "Jawabannya adalah Ahli kimia, karena tugas utamanya mempelajari zat, campuran, dan bagaimana zat berubah menjadi zat lain."
+    },
+    {
+      "id": "GPROF-0043",
+      "no": 43,
+      "concept": "profession:physicist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mempelajari gaya, energi, gerak, dan struktur materi?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚛️"
+      },
+      "answer": "Fisikawan",
+      "aliases": [
+        "fisikawan"
+      ],
+      "hint": "Rumus panjang memenuhi papannya.",
+      "explanation": "Jawabannya adalah Fisikawan, karena tugas utamanya mempelajari gaya, energi, gerak, dan struktur materi."
+    },
+    {
+      "id": "GPROF-0044",
+      "no": 44,
+      "concept": "profession:mathematician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memecahkan persoalan angka, pola, dan pembuktian logis?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "➗"
+      },
+      "answer": "Matematikawan",
+      "aliases": [
+        "matematikawan"
+      ],
+      "hint": "Bekerja dengan simbol dan teorema.",
+      "explanation": "Jawabannya adalah Matematikawan, karena tugas utamanya memecahkan persoalan angka, pola, dan pembuktian logis."
+    },
+    {
+      "id": "GPROF-0045",
+      "no": 45,
+      "concept": "profession:astronomer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengamati bintang, planet, dan galaksi dari observatorium?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔭"
+      },
+      "answer": "Astronom",
+      "aliases": [
+        "astronom"
+      ],
+      "hint": "Bekerja paling sibuk saat malam cerah.",
+      "explanation": "Jawabannya adalah Astronom, karena tugas utamanya mengamati bintang, planet, dan galaksi dari observatorium."
+    },
+    {
+      "id": "GPROF-0046",
+      "no": 46,
+      "concept": "profession:geologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mempelajari batuan, lapisan bumi, dan riwayat pembentukannya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪨"
+      },
+      "answer": "Ahli geologi",
+      "aliases": [
+        "ahli geologi"
+      ],
+      "hint": "Membawa palu kecil ke lapangan.",
+      "explanation": "Jawabannya adalah Ahli geologi, karena tugas utamanya mempelajari batuan, lapisan bumi, dan riwayat pembentukannya."
+    },
+    {
+      "id": "GPROF-0047",
+      "no": 47,
+      "concept": "profession:meteorologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memprediksi hujan, angin, dan suhu untuk beberapa hari ke depan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌦️"
+      },
+      "answer": "Ahli cuaca",
+      "aliases": [
+        "ahli cuaca"
+      ],
+      "hint": "Peta awan adalah bahan kerjanya.",
+      "explanation": "Jawabannya adalah Ahli cuaca, karena tugas utamanya memprediksi hujan, angin, dan suhu untuk beberapa hari ke depan."
+    },
+    {
+      "id": "GPROF-0048",
+      "no": 48,
+      "concept": "profession:archaeologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menggali sisa peradaban kuno untuk memahami kehidupan masa lampau?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏺"
+      },
+      "answer": "Arkeolog",
+      "aliases": [
+        "arkeolog"
+      ],
+      "hint": "Bekerja hati-hati dengan kuas kecil di situs galian.",
+      "explanation": "Jawabannya adalah Arkeolog, karena tugas utamanya menggali sisa peradaban kuno untuk memahami kehidupan masa lampau."
+    },
+    {
+      "id": "GPROF-0049",
+      "no": 49,
+      "concept": "profession:historian",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mempelajari peristiwa masa lalu dari arsip dan sumber tertulis?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📜"
+      },
+      "answer": "Sejarawan",
+      "aliases": [
+        "sejarawan"
+      ],
+      "hint": "Berkutat dengan dokumen tua.",
+      "explanation": "Jawabannya adalah Sejarawan, karena tugas utamanya mempelajari peristiwa masa lalu dari arsip dan sumber tertulis."
+    },
+    {
+      "id": "GPROF-0050",
+      "no": 50,
+      "concept": "profession:librarian",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengelola koleksi buku dan membantu pengunjung menemukan bacaan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📚"
+      },
+      "answer": "Pustakawan",
+      "aliases": [
+        "pustakawan"
+      ],
+      "hint": "Tahu letak rak tanpa melihat katalog.",
+      "explanation": "Jawabannya adalah Pustakawan, karena tugas utamanya mengelola koleksi buku dan membantu pengunjung menemukan bacaan."
+    },
+    {
+      "id": "GPROF-0051",
+      "no": 51,
+      "concept": "profession:translator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengubah teks tertulis dari satu bahasa ke bahasa lain?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌐"
+      },
+      "answer": "Penerjemah",
+      "aliases": [
+        "penerjemah"
+      ],
+      "hint": "Bekerja dengan kamus dan dokumen.",
+      "explanation": "Jawabannya adalah Penerjemah, karena tugas utamanya mengubah teks tertulis dari satu bahasa ke bahasa lain."
+    },
+    {
+      "id": "GPROF-0052",
+      "no": 52,
+      "concept": "profession:interpreter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyampaikan ucapan lisan antarpenutur secara langsung saat pertemuan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗣️"
+      },
+      "answer": "Juru bahasa",
+      "aliases": [
+        "juru bahasa"
+      ],
+      "hint": "Harus cepat dan tepat dalam hitungan detik.",
+      "explanation": "Jawabannya adalah Juru bahasa, karena tugas utamanya menyampaikan ucapan lisan antarpenutur secara langsung saat pertemuan."
+    },
+    {
+      "id": "GPROF-0053",
+      "no": 53,
+      "concept": "profession:accountant",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mencatat, memeriksa, dan menyusun laporan keuangan perusahaan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧮"
+      },
+      "answer": "Akuntan",
+      "aliases": [
+        "akuntan"
+      ],
+      "hint": "Berkutat dengan neraca dan jurnal.",
+      "explanation": "Jawabannya adalah Akuntan, karena tugas utamanya mencatat, memeriksa, dan menyusun laporan keuangan perusahaan."
+    },
+    {
+      "id": "GPROF-0054",
+      "no": 54,
+      "concept": "profession:banker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengelola dana lembaga keuangan dan memutuskan pinjaman besar serta investasi nasabah?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏦"
+      },
+      "answer": "Bankir",
+      "aliases": [
+        "bankir"
+      ],
+      "hint": "Bekerja di lembaga keuangan besar.",
+      "explanation": "Jawabannya adalah Bankir, karena tugas utamanya mengelola dana lembaga keuangan dan memutuskan pinjaman besar serta investasi nasabah."
+    },
+    {
+      "id": "GPROF-0055",
+      "no": 55,
+      "concept": "profession:cashier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menerima pembayaran dan memberi kembalian di toko?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛒"
+      },
+      "answer": "Kasir",
+      "aliases": [
+        "kasir"
+      ],
+      "hint": "Berdiri di dekat mesin pembayaran.",
+      "explanation": "Jawabannya adalah Kasir, karena tugas utamanya menerima pembayaran dan memberi kembalian di toko."
+    },
+    {
+      "id": "GPROF-0056",
+      "no": 56,
+      "concept": "profession:salesperson",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membantu pelanggan memilih barang dan menjelaskan produk di toko?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛍️"
+      },
+      "answer": "Pramuniaga",
+      "aliases": [
+        "pramuniaga"
+      ],
+      "hint": "Ramah menyapa setiap pengunjung.",
+      "explanation": "Jawabannya adalah Pramuniaga, karena tugas utamanya membantu pelanggan memilih barang dan menjelaskan produk di toko."
+    },
+    {
+      "id": "GPROF-0057",
+      "no": 57,
+      "concept": "profession:real-estate-agent",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membantu orang membeli, menjual, dan menyewa rumah?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏠"
+      },
+      "answer": "Agen properti",
+      "aliases": [
+        "agen properti"
+      ],
+      "hint": "Sering mengantar calon pembeli berkeliling.",
+      "explanation": "Jawabannya adalah Agen properti, karena tugas utamanya membantu orang membeli, menjual, dan menyewa rumah."
+    },
+    {
+      "id": "GPROF-0058",
+      "no": 58,
+      "concept": "profession:insurance-agent",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menawarkan perlindungan finansial atas risiko sakit atau kecelakaan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "☂️"
+      },
+      "answer": "Agen asuransi",
+      "aliases": [
+        "agen asuransi"
+      ],
+      "hint": "Menjelaskan polis dan premi.",
+      "explanation": "Jawabannya adalah Agen asuransi, karena tugas utamanya menawarkan perlindungan finansial atas risiko sakit atau kecelakaan."
+    },
+    {
+      "id": "GPROF-0059",
+      "no": 59,
+      "concept": "profession:marketing-specialist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang meneliti pasar dan menyusun strategi promosi agar produk dikenal dan diminati pembeli?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📣"
+      },
+      "answer": "Spesialis pemasaran",
+      "aliases": [
+        "spesialis pemasaran"
+      ],
+      "hint": "Bekerja dengan iklan dan media sosial.",
+      "explanation": "Jawabannya adalah Spesialis pemasaran, karena tugas utamanya meneliti pasar dan menyusun strategi promosi agar produk dikenal dan diminati pembeli."
+    },
+    {
+      "id": "GPROF-0060",
+      "no": 60,
+      "concept": "profession:graphic-designer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membuat visual logo, poster, dan kemasan produk?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🖌️"
+      },
+      "answer": "Desainer grafis",
+      "aliases": [
+        "desainer grafis"
+      ],
+      "hint": "Bekerja dengan warna dan tipografi.",
+      "explanation": "Jawabannya adalah Desainer grafis, karena tugas utamanya membuat visual logo, poster, dan kemasan produk."
+    },
+    {
+      "id": "GPROF-0061",
+      "no": 61,
+      "concept": "profession:web-developer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membangun situs dan aplikasi yang dibuka lewat peramban?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💻"
+      },
+      "answer": "Pengembang web",
+      "aliases": [
+        "pengembang web"
+      ],
+      "hint": "Menulis kode tampilan dan server.",
+      "explanation": "Jawabannya adalah Pengembang web, karena tugas utamanya membangun situs dan aplikasi yang dibuka lewat peramban."
+    },
+    {
+      "id": "GPROF-0062",
+      "no": 62,
+      "concept": "profession:software-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merancang arsitektur, membangun, dan memelihara sistem program komputer yang andal dalam jangka panjang?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👨‍💻"
+      },
+      "answer": "Insinyur perangkat lunak",
+      "aliases": [
+        "insinyur perangkat lunak"
+      ],
+      "hint": "Bekerja dengan kode dan pengujian.",
+      "explanation": "Jawabannya adalah Insinyur perangkat lunak, karena tugas utamanya merancang arsitektur, membangun, dan memelihara sistem program komputer yang andal dalam jangka panjang."
+    },
+    {
+      "id": "GPROF-0063",
+      "no": 63,
+      "concept": "profession:data-analyst",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengolah angka dan catatan untuk menemukan pola bagi keputusan bisnis?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📊"
+      },
+      "answer": "Analis data",
+      "aliases": [
+        "analis data"
+      ],
+      "hint": "Hasil kerjanya berupa grafik dan dasbor.",
+      "explanation": "Jawabannya adalah Analis data, karena tugas utamanya mengolah angka dan catatan untuk menemukan pola bagi keputusan bisnis."
+    },
+    {
+      "id": "GPROF-0064",
+      "no": 64,
+      "concept": "profession:cybersecurity-analyst",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang melindungi sistem komputer dari serangan peretas?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛡️"
+      },
+      "answer": "Analis keamanan siber",
+      "aliases": [
+        "analis keamanan siber"
+      ],
+      "hint": "Memantau ancaman digital setiap hari.",
+      "explanation": "Jawabannya adalah Analis keamanan siber, karena tugas utamanya melindungi sistem komputer dari serangan peretas."
+    },
+    {
+      "id": "GPROF-0065",
+      "no": 65,
+      "concept": "profession:network-administrator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengelola koneksi antarperangkat komputer dalam kantor?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌐"
+      },
+      "answer": "Administrator jaringan",
+      "aliases": [
+        "administrator jaringan"
+      ],
+      "hint": "Mengurus router dan kabel penghubung.",
+      "explanation": "Jawabannya adalah Administrator jaringan, karena tugas utamanya mengelola koneksi antarperangkat komputer dalam kantor."
+    },
+    {
+      "id": "GPROF-0066",
+      "no": 66,
+      "concept": "profession:database-administrator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengelola penyimpanan catatan digital agar aman dan cepat dicari?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗄️"
+      },
+      "answer": "Administrator basis data",
+      "aliases": [
+        "administrator basis data"
+      ],
+      "hint": "Menjaga cadangan dan hak akses.",
+      "explanation": "Jawabannya adalah Administrator basis data, karena tugas utamanya mengelola penyimpanan catatan digital agar aman dan cepat dicari."
+    },
+    {
+      "id": "GPROF-0067",
+      "no": 67,
+      "concept": "profession:game-developer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membuat permainan video dari konsep sampai rilis?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎮"
+      },
+      "answer": "Pengembang gim",
+      "aliases": [
+        "pengembang gim"
+      ],
+      "hint": "Menggabungkan kode, gambar, dan bunyi.",
+      "explanation": "Jawabannya adalah Pengembang gim, karena tugas utamanya membuat permainan video dari konsep sampai rilis."
+    },
+    {
+      "id": "GPROF-0068",
+      "no": 68,
+      "concept": "profession:animator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menggerakkan gambar tokoh bingkai demi bingkai menjadi adegan hidup?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎞️"
+      },
+      "answer": "Animator",
+      "aliases": [
+        "animator"
+      ],
+      "hint": "Kesabaran adalah modal utamanya.",
+      "explanation": "Jawabannya adalah Animator, karena tugas utamanya menggerakkan gambar tokoh bingkai demi bingkai menjadi adegan hidup."
+    },
+    {
+      "id": "GPROF-0069",
+      "no": 69,
+      "concept": "profession:video-editor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memotong dan menyusun rekaman menjadi tayangan akhir?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Penyunting video",
+      "aliases": [
+        "penyunting video"
+      ],
+      "hint": "Bekerja dengan garis waktu di layar.",
+      "explanation": "Jawabannya adalah Penyunting video, karena tugas utamanya memotong dan menyusun rekaman menjadi tayangan akhir."
+    },
+    {
+      "id": "GPROF-0070",
+      "no": 70,
+      "concept": "profession:sound-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengatur kualitas bunyi rekaman dan konser langsung?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎚️"
+      },
+      "answer": "Teknisi suara",
+      "aliases": [
+        "teknisi suara"
+      ],
+      "hint": "Duduk di depan papan mixer.",
+      "explanation": "Jawabannya adalah Teknisi suara, karena tugas utamanya mengatur kualitas bunyi rekaman dan konser langsung."
+    },
+    {
+      "id": "GPROF-0071",
+      "no": 71,
+      "concept": "profession:musician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memainkan instrumen atau menggubah komposisi untuk pendengar?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Musisi",
+      "aliases": [
+        "musisi"
+      ],
+      "hint": "Latihan bertahun-tahun sebelum tampil.",
+      "explanation": "Jawabannya adalah Musisi, karena tugas utamanya memainkan instrumen atau menggubah komposisi untuk pendengar."
+    },
+    {
+      "id": "GPROF-0072",
+      "no": 72,
+      "concept": "profession:dancer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang bergerak mengikuti irama di panggung untuk menghibur penonton?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💃"
+      },
+      "answer": "Penari",
+      "aliases": [
+        "penari"
+      ],
+      "hint": "Tubuhnya adalah alat ekspresinya.",
+      "explanation": "Jawabannya adalah Penari, karena tugas utamanya bergerak mengikuti irama di panggung untuk menghibur penonton."
+    },
+    {
+      "id": "GPROF-0073",
+      "no": 73,
+      "concept": "profession:choreographer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyusun gerakan untuk pertunjukan tari dan melatih para penampilnya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🩰"
+      },
+      "answer": "Koreografer",
+      "aliases": [
+        "koreografer"
+      ],
+      "hint": "Menghitung ketukan sambil memberi aba-aba.",
+      "explanation": "Jawabannya adalah Koreografer, karena tugas utamanya menyusun gerakan untuk pertunjukan tari dan melatih para penampilnya."
+    },
+    {
+      "id": "GPROF-0074",
+      "no": 74,
+      "concept": "profession:director",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memimpin pembuatan film dan mengarahkan para pemeran di lokasi syuting?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎥"
+      },
+      "answer": "Sutradara",
+      "aliases": [
+        "sutradara"
+      ],
+      "hint": "Kata aksinya memulai adegan.",
+      "explanation": "Jawabannya adalah Sutradara, karena tugas utamanya memimpin pembuatan film dan mengarahkan para pemeran di lokasi syuting."
+    },
+    {
+      "id": "GPROF-0075",
+      "no": 75,
+      "concept": "profession:producer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengelola pendanaan dan jalannya pembuatan film atau acara?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Produser",
+      "aliases": [
+        "produser"
+      ],
+      "hint": "Mengatur jadwal dan anggaran.",
+      "explanation": "Jawabannya adalah Produser, karena tugas utamanya mengelola pendanaan dan jalannya pembuatan film atau acara."
+    },
+    {
+      "id": "GPROF-0076",
+      "no": 76,
+      "concept": "profession:model",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memperagakan pakaian dan produk di depan kamera atau di landasan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👗"
+      },
+      "answer": "Model",
+      "aliases": [
+        "model"
+      ],
+      "hint": "Pose adalah keahliannya.",
+      "explanation": "Jawabannya adalah Model, karena tugas utamanya memperagakan pakaian dan produk di depan kamera atau di landasan."
+    },
+    {
+      "id": "GPROF-0077",
+      "no": 77,
+      "concept": "profession:fashion-designer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menciptakan gaya pakaian baru untuk musim berikutnya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👠"
+      },
+      "answer": "Perancang busana",
+      "aliases": [
+        "perancang busana"
+      ],
+      "hint": "Mulai dari sketsa di kertas.",
+      "explanation": "Jawabannya adalah Perancang busana, karena tugas utamanya menciptakan gaya pakaian baru untuk musim berikutnya."
+    },
+    {
+      "id": "GPROF-0078",
+      "no": 78,
+      "concept": "profession:tailor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membuat dan memperbaiki pakaian sesuai ukuran badan pelanggan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧵"
+      },
+      "answer": "Penjahit",
+      "aliases": [
+        "penjahit"
+      ],
+      "hint": "Mengukur dengan meteran kain.",
+      "explanation": "Jawabannya adalah Penjahit, karena tugas utamanya membuat dan memperbaiki pakaian sesuai ukuran badan pelanggan."
+    },
+    {
+      "id": "GPROF-0079",
+      "no": 79,
+      "concept": "profession:shoemaker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merakit alas kaki dari kulit dan sol sesuai pesanan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👞"
+      },
+      "answer": "Pembuat sepatu",
+      "aliases": [
+        "pembuat sepatu"
+      ],
+      "hint": "Bengkelnya berbau kulit.",
+      "explanation": "Jawabannya adalah Pembuat sepatu, karena tugas utamanya merakit alas kaki dari kulit dan sol sesuai pesanan."
+    },
+    {
+      "id": "GPROF-0080",
+      "no": 80,
+      "concept": "profession:jeweler",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membuat cincin dan kalung dari logam mulia dan batu permata?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💎"
+      },
+      "answer": "Perajin perhiasan",
+      "aliases": [
+        "perajin perhiasan"
+      ],
+      "hint": "Bekerja dengan kaca pembesar.",
+      "explanation": "Jawabannya adalah Perajin perhiasan, karena tugas utamanya membuat cincin dan kalung dari logam mulia dan batu permata."
+    },
+    {
+      "id": "GPROF-0081",
+      "no": 81,
+      "concept": "profession:blacksmith",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menempa logam panas menjadi alat dan perkakas?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔨"
+      },
+      "answer": "Pandai besi",
+      "aliases": [
+        "pandai besi"
+      ],
+      "hint": "Api dan landasan adalah ciri tempatnya.",
+      "explanation": "Jawabannya adalah Pandai besi, karena tugas utamanya menempa logam panas menjadi alat dan perkakas."
+    },
+    {
+      "id": "GPROF-0082",
+      "no": 82,
+      "concept": "profession:welder",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyambung logam dengan panas tinggi dan percikan api?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔥"
+      },
+      "answer": "Tukang las",
+      "aliases": [
+        "tukang las"
+      ],
+      "hint": "Memakai topeng pelindung gelap.",
+      "explanation": "Jawabannya adalah Tukang las, karena tugas utamanya menyambung logam dengan panas tinggi dan percikan api."
+    },
+    {
+      "id": "GPROF-0083",
+      "no": 83,
+      "concept": "profession:bricklayer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyusun bata dengan semen menjadi dinding yang kokoh?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧱"
+      },
+      "answer": "Tukang batu",
+      "aliases": [
+        "tukang batu"
+      ],
+      "hint": "Bekerja lapis demi lapis.",
+      "explanation": "Jawabannya adalah Tukang batu, karena tugas utamanya menyusun bata dengan semen menjadi dinding yang kokoh."
+    },
+    {
+      "id": "GPROF-0084",
+      "no": 84,
+      "concept": "profession:roofer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memasang dan memperbaiki penutup atas rumah agar tidak bocor?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏚️"
+      },
+      "answer": "Tukang atap",
+      "aliases": [
+        "tukang atap"
+      ],
+      "hint": "Bekerja di ketinggian dengan hati-hati.",
+      "explanation": "Jawabannya adalah Tukang atap, karena tugas utamanya memasang dan memperbaiki penutup atas rumah agar tidak bocor."
+    },
+    {
+      "id": "GPROF-0085",
+      "no": 85,
+      "concept": "profession:house-painter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memberi warna pada dinding rumah dengan kuas dan roller?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🖼️"
+      },
+      "answer": "Tukang cat bangunan",
+      "aliases": [
+        "tukang cat bangunan"
+      ],
+      "hint": "Hasilnya membuat ruangan terasa baru.",
+      "explanation": "Jawabannya adalah Tukang cat bangunan, karena tugas utamanya memberi warna pada dinding rumah dengan kuas dan roller."
+    },
+    {
+      "id": "GPROF-0086",
+      "no": 86,
+      "concept": "profession:gardener",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merawat tanaman, memangkas semak, dan menjaga halaman tetap rapi?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌱"
+      },
+      "answer": "Tukang kebun",
+      "aliases": [
+        "tukang kebun"
+      ],
+      "hint": "Tangannya sering berlumpur.",
+      "explanation": "Jawabannya adalah Tukang kebun, karena tugas utamanya merawat tanaman, memangkas semak, dan menjaga halaman tetap rapi."
+    },
+    {
+      "id": "GPROF-0087",
+      "no": 87,
+      "concept": "profession:florist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyusun buket untuk hadiah, pernikahan, dan acara?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💐"
+      },
+      "answer": "Perangkai bunga",
+      "aliases": [
+        "perangkai bunga"
+      ],
+      "hint": "Tokonya harum dan penuh warna.",
+      "explanation": "Jawabannya adalah Perangkai bunga, karena tugas utamanya menyusun buket untuk hadiah, pernikahan, dan acara."
+    },
+    {
+      "id": "GPROF-0088",
+      "no": 88,
+      "concept": "profession:zookeeper",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memberi makan dan merawat singa, gajah, serta satwa lain di taman satwa?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦁"
+      },
+      "answer": "Penjaga kebun binatang",
+      "aliases": [
+        "penjaga kebun binatang"
+      ],
+      "hint": "Mengenal nama setiap satwa asuhannya.",
+      "explanation": "Jawabannya adalah Penjaga kebun binatang, karena tugas utamanya memberi makan dan merawat singa, gajah, serta satwa lain di taman satwa."
+    },
+    {
+      "id": "GPROF-0089",
+      "no": 89,
+      "concept": "profession:animal-trainer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengajari anjing, kuda, dan satwa pertunjukan melakukan perintah dan trik?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐕"
+      },
+      "answer": "Pelatih hewan",
+      "aliases": [
+        "pelatih hewan"
+      ],
+      "hint": "Imbalan makanan membantu prosesnya.",
+      "explanation": "Jawabannya adalah Pelatih hewan, karena tugas utamanya mengajari anjing, kuda, dan satwa pertunjukan melakukan perintah dan trik."
+    },
+    {
+      "id": "GPROF-0090",
+      "no": 90,
+      "concept": "profession:lifeguard",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengawasi perenang dan menyelamatkan yang tenggelam di tepi laut?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏖️"
+      },
+      "answer": "Penjaga pantai",
+      "aliases": [
+        "penjaga pantai"
+      ],
+      "hint": "Duduk di menara tinggi menghadap air.",
+      "explanation": "Jawabannya adalah Penjaga pantai, karena tugas utamanya mengawasi perenang dan menyelamatkan yang tenggelam di tepi laut."
+    },
+    {
+      "id": "GPROF-0091",
+      "no": 91,
+      "concept": "profession:paramedic",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memberi pertolongan pertama dan membawa pasien dengan ambulans?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚑"
+      },
+      "answer": "Paramedis",
+      "aliases": [
+        "paramedis"
+      ],
+      "hint": "Bekerja di ambulans dan di lokasi keadaan darurat.",
+      "explanation": "Jawabannya adalah Paramedis, karena tugas utamanya memberi pertolongan pertama dan membawa pasien dengan ambulans."
+    },
+    {
+      "id": "GPROF-0092",
+      "no": 92,
+      "concept": "profession:surgeon",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang melakukan operasi untuk mengobati penyakit di dalam tubuh?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥼"
+      },
+      "answer": "Ahli bedah",
+      "aliases": [
+        "ahli bedah"
+      ],
+      "hint": "Bekerja di ruang steril.",
+      "explanation": "Jawabannya adalah Ahli bedah, karena tugas utamanya melakukan operasi untuk mengobati penyakit di dalam tubuh."
+    },
+    {
+      "id": "GPROF-0093",
+      "no": 93,
+      "concept": "profession:pediatrician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merawat kesehatan bayi, balita, dan remaja?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧒"
+      },
+      "answer": "Dokter anak",
+      "aliases": [
+        "dokter anak"
+      ],
+      "hint": "Ruang praktiknya penuh mainan.",
+      "explanation": "Jawabannya adalah Dokter anak, karena tugas utamanya merawat kesehatan bayi, balita, dan remaja."
+    },
+    {
+      "id": "GPROF-0094",
+      "no": 94,
+      "concept": "profession:psychologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memakai asesmen dan terapi untuk membantu orang memahami pikiran dan perilaku?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧠"
+      },
+      "answer": "Psikolog",
+      "aliases": [
+        "psikolog"
+      ],
+      "hint": "Sesi bicaranya bersifat rahasia.",
+      "explanation": "Jawabannya adalah Psikolog, karena tugas utamanya memakai asesmen dan terapi untuk membantu orang memahami pikiran dan perilaku."
+    },
+    {
+      "id": "GPROF-0095",
+      "no": 95,
+      "concept": "profession:psychiatrist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menangani gangguan mental dan dapat meresepkan obat?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛋️"
+      },
+      "answer": "Psikiater",
+      "aliases": [
+        "psikiater"
+      ],
+      "hint": "Menggabungkan terapi bicara dan resep.",
+      "explanation": "Jawabannya adalah Psikiater, karena tugas utamanya menangani gangguan mental dan dapat meresepkan obat."
+    },
+    {
+      "id": "GPROF-0096",
+      "no": 96,
+      "concept": "profession:physical-therapist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membantu pasien memulihkan gerak sesudah cedera lewat latihan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏃"
+      },
+      "answer": "Fisioterapis",
+      "aliases": [
+        "fisioterapis"
+      ],
+      "hint": "Mendampingi langkah pertama sesudah operasi.",
+      "explanation": "Jawabannya adalah Fisioterapis, karena tugas utamanya membantu pasien memulihkan gerak sesudah cedera lewat latihan."
+    },
+    {
+      "id": "GPROF-0097",
+      "no": 97,
+      "concept": "profession:nutritionist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyusun pola makan sehat sesuai kebutuhan tubuh seseorang?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥗"
+      },
+      "answer": "Ahli gizi",
+      "aliases": [
+        "ahli gizi"
+      ],
+      "hint": "Menghitung kalori dan protein.",
+      "explanation": "Jawabannya adalah Ahli gizi, karena tugas utamanya menyusun pola makan sehat sesuai kebutuhan tubuh seseorang."
+    },
+    {
+      "id": "GPROF-0098",
+      "no": 98,
+      "concept": "profession:optometrist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa penglihatan dan menentukan ukuran kacamata?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👓"
+      },
+      "answer": "Optometris",
+      "aliases": [
+        "optometris"
+      ],
+      "hint": "Memakai alat dengan banyak lensa.",
+      "explanation": "Jawabannya adalah Optometris, karena tugas utamanya memeriksa penglihatan dan menentukan ukuran kacamata."
+    },
+    {
+      "id": "GPROF-0099",
+      "no": 99,
+      "concept": "profession:audiologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa kemampuan mendengar dan menyesuaikan alat bantu dengar?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👂"
+      },
+      "answer": "Audiolog",
+      "aliases": [
+        "audiolog"
+      ],
+      "hint": "Bekerja di ruang kedap bunyi.",
+      "explanation": "Jawabannya adalah Audiolog, karena tugas utamanya memeriksa kemampuan mendengar dan menyesuaikan alat bantu dengar."
+    },
+    {
+      "id": "GPROF-0100",
+      "no": 100,
+      "concept": "profession:speech-therapist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membantu orang berbicara jelas sesudah gangguan bahasa?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗨️"
+      },
+      "answer": "Terapis wicara",
+      "aliases": [
+        "terapis wicara"
+      ],
+      "hint": "Latihannya berupa bunyi dan kata.",
+      "explanation": "Jawabannya adalah Terapis wicara, karena tugas utamanya membantu orang berbicara jelas sesudah gangguan bahasa."
+    },
+    {
+      "id": "GPROF-0101",
+      "no": 101,
+      "concept": "profession:midwife",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mendampingi ibu hamil sehat dan membantu persalinan normal tanpa operasi?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🤱"
+      },
+      "answer": "Bidan",
+      "aliases": [
+        "bidan"
+      ],
+      "hint": "Sering dipanggil tengah malam.",
+      "explanation": "Jawabannya adalah Bidan, karena tugas utamanya mendampingi ibu hamil sehat dan membantu persalinan normal tanpa operasi."
+    },
+    {
+      "id": "GPROF-0102",
+      "no": 102,
+      "concept": "profession:radiographer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengoperasikan alat sinar-X dan pemindai CT untuk menghasilkan gambar bagian dalam tubuh?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🩻"
+      },
+      "answer": "Radiografer",
+      "aliases": [
+        "radiografer"
+      ],
+      "hint": "Memakai pelindung timbal.",
+      "explanation": "Jawabannya adalah Radiografer, karena tugas utamanya mengoperasikan alat sinar-X dan pemindai CT untuk menghasilkan gambar bagian dalam tubuh."
+    },
+    {
+      "id": "GPROF-0103",
+      "no": 103,
+      "concept": "profession:lab-technician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa sampel darah dan menyiapkan bahan uji?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧫"
+      },
+      "answer": "Teknisi laboratorium",
+      "aliases": [
+        "teknisi laboratorium"
+      ],
+      "hint": "Bekerja dengan tabung dan mikroskop.",
+      "explanation": "Jawabannya adalah Teknisi laboratorium, karena tugas utamanya memeriksa sampel darah dan menyiapkan bahan uji."
+    },
+    {
+      "id": "GPROF-0104",
+      "no": 104,
+      "concept": "profession:professor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memegang jabatan akademik tertinggi, mengajar di universitas, dan memimpin penelitian bidangnya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎓"
+      },
+      "answer": "Profesor",
+      "aliases": [
+        "profesor"
+      ],
+      "hint": "Dipanggil dengan gelar kehormatan di kampus.",
+      "explanation": "Jawabannya adalah Profesor, karena tugas utamanya memegang jabatan akademik tertinggi, mengajar di universitas, dan memimpin penelitian bidangnya."
+    },
+    {
+      "id": "GPROF-0105",
+      "no": 105,
+      "concept": "profession:school-principal",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memimpin seluruh guru, murid, dan kegiatan di sebuah lembaga pendidikan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏫"
+      },
+      "answer": "Kepala sekolah",
+      "aliases": [
+        "kepala sekolah"
+      ],
+      "hint": "Kantornya dekat ruang guru.",
+      "explanation": "Jawabannya adalah Kepala sekolah, karena tugas utamanya memimpin seluruh guru, murid, dan kegiatan di sebuah lembaga pendidikan."
+    },
+    {
+      "id": "GPROF-0106",
+      "no": 106,
+      "concept": "profession:tutor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membimbing satu atau beberapa murid di luar jam kelas?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📖"
+      },
+      "answer": "Guru les",
+      "aliases": [
+        "guru les"
+      ],
+      "hint": "Datang ke rumah murid atau mengajar daring.",
+      "explanation": "Jawabannya adalah Guru les, karena tugas utamanya membimbing satu atau beberapa murid di luar jam kelas."
+    },
+    {
+      "id": "GPROF-0107",
+      "no": 107,
+      "concept": "profession:coach",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membina atlet dan menyusun strategi pertandingan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏅"
+      },
+      "answer": "Pelatih olahraga",
+      "aliases": [
+        "pelatih olahraga"
+      ],
+      "hint": "Berteriak memberi arahan dari tepi lapangan.",
+      "explanation": "Jawabannya adalah Pelatih olahraga, karena tugas utamanya membina atlet dan menyusun strategi pertandingan."
+    },
+    {
+      "id": "GPROF-0108",
+      "no": 108,
+      "concept": "profession:referee",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memimpin pertandingan dan menegakkan aturan permainan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏁"
+      },
+      "answer": "Wasit",
+      "aliases": [
+        "wasit"
+      ],
+      "hint": "Peluitnya menghentikan permainan.",
+      "explanation": "Jawabannya adalah Wasit, karena tugas utamanya memimpin pertandingan dan menegakkan aturan permainan."
+    },
+    {
+      "id": "GPROF-0109",
+      "no": 109,
+      "concept": "profession:athlete",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang berlatih dan bertanding dalam cabang lomba untuk meraih medali?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏃‍♂️"
+      },
+      "answer": "Atlet",
+      "aliases": [
+        "atlet"
+      ],
+      "hint": "Jadwal latihannya sangat ketat.",
+      "explanation": "Jawabannya adalah Atlet, karena tugas utamanya berlatih dan bertanding dalam cabang lomba untuk meraih medali."
+    },
+    {
+      "id": "GPROF-0110",
+      "no": 110,
+      "concept": "profession:boxer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang bertanding di ring dengan pukulan dan pertahanan diri?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥊"
+      },
+      "answer": "Petinju",
+      "aliases": [
+        "petinju"
+      ],
+      "hint": "Memakai sarung tangan besar.",
+      "explanation": "Jawabannya adalah Petinju, karena tugas utamanya bertanding di ring dengan pukulan dan pertahanan diri."
+    },
+    {
+      "id": "GPROF-0111",
+      "no": 111,
+      "concept": "profession:swimmer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang berlomba melintasi kolam dengan gaya bebas atau kupu-kupu?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏊"
+      },
+      "answer": "Perenang",
+      "aliases": [
+        "perenang"
+      ],
+      "hint": "Memakai kacamata khusus di air.",
+      "explanation": "Jawabannya adalah Perenang, karena tugas utamanya berlomba melintasi kolam dengan gaya bebas atau kupu-kupu."
+    },
+    {
+      "id": "GPROF-0112",
+      "no": 112,
+      "concept": "profession:mountain-guide",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memimpin pendaki mencapai puncak dengan aman?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏔️"
+      },
+      "answer": "Pemandu gunung",
+      "aliases": [
+        "pemandu gunung"
+      ],
+      "hint": "Tahu jalur dan cuaca di ketinggian.",
+      "explanation": "Jawabannya adalah Pemandu gunung, karena tugas utamanya memimpin pendaki mencapai puncak dengan aman."
+    },
+    {
+      "id": "GPROF-0113",
+      "no": 113,
+      "concept": "profession:tour-guide",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengantar rombongan mengunjungi tempat menarik sambil bercerita?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗺️"
+      },
+      "answer": "Pemandu wisata",
+      "aliases": [
+        "pemandu wisata"
+      ],
+      "hint": "Membawa bendera kecil agar mudah diikuti.",
+      "explanation": "Jawabannya adalah Pemandu wisata, karena tugas utamanya mengantar rombongan mengunjungi tempat menarik sambil bercerita."
+    },
+    {
+      "id": "GPROF-0114",
+      "no": 114,
+      "concept": "profession:travel-agent",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengurus tiket, hotel, dan rencana liburan pelanggan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧳"
+      },
+      "answer": "Agen perjalanan",
+      "aliases": [
+        "agen perjalanan"
+      ],
+      "hint": "Punya banyak brosur tujuan.",
+      "explanation": "Jawabannya adalah Agen perjalanan, karena tugas utamanya mengurus tiket, hotel, dan rencana liburan pelanggan."
+    },
+    {
+      "id": "GPROF-0115",
+      "no": 115,
+      "concept": "profession:hotel-receptionist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyambut tamu, mengurus check-in, dan menyerahkan kunci kamar?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛎️"
+      },
+      "answer": "Resepsionis hotel",
+      "aliases": [
+        "resepsionis hotel"
+      ],
+      "hint": "Berdiri di meja depan lobi.",
+      "explanation": "Jawabannya adalah Resepsionis hotel, karena tugas utamanya menyambut tamu, mengurus check-in, dan menyerahkan kunci kamar."
+    },
+    {
+      "id": "GPROF-0116",
+      "no": 116,
+      "concept": "profession:housekeeper",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membersihkan dan merapikan kamar tamu setiap hari?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛏️"
+      },
+      "answer": "Petugas tata graha",
+      "aliases": [
+        "petugas tata graha"
+      ],
+      "hint": "Mendorong troli berisi handuk bersih.",
+      "explanation": "Jawabannya adalah Petugas tata graha, karena tugas utamanya membersihkan dan merapikan kamar tamu setiap hari."
+    },
+    {
+      "id": "GPROF-0117",
+      "no": 117,
+      "concept": "profession:waiter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mencatat pesanan dan mengantar hidangan ke meja tamu?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍽️"
+      },
+      "answer": "Pelayan restoran",
+      "aliases": [
+        "pelayan restoran"
+      ],
+      "hint": "Membawa nampan dengan satu tangan.",
+      "explanation": "Jawabannya adalah Pelayan restoran, karena tugas utamanya mencatat pesanan dan mengantar hidangan ke meja tamu."
+    },
+    {
+      "id": "GPROF-0118",
+      "no": 118,
+      "concept": "profession:bartender",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang meracik minuman dan melayani tamu di balik meja minuman?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍸"
+      },
+      "answer": "Bartender",
+      "aliases": [
+        "bartender"
+      ],
+      "hint": "Mengocok wadah logam dengan gaya.",
+      "explanation": "Jawabannya adalah Bartender, karena tugas utamanya meracik minuman dan melayani tamu di balik meja minuman."
+    },
+    {
+      "id": "GPROF-0119",
+      "no": 119,
+      "concept": "profession:barista",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyeduh kopi dan membuat gambar di permukaan susu?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "☕"
+      },
+      "answer": "Barista",
+      "aliases": [
+        "barista"
+      ],
+      "hint": "Aroma biji sangrai memenuhi tempatnya.",
+      "explanation": "Jawabannya adalah Barista, karena tugas utamanya menyeduh kopi dan membuat gambar di permukaan susu."
+    },
+    {
+      "id": "GPROF-0120",
+      "no": 120,
+      "concept": "profession:sommelier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memilih dan menyajikan anggur yang cocok dengan hidangan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍷"
+      },
+      "answer": "Sommelier",
+      "aliases": [
+        "sommelier"
+      ],
+      "hint": "Mencium dan mencicipi sebelum menuang.",
+      "explanation": "Jawabannya adalah Sommelier, karena tugas utamanya memilih dan menyajikan anggur yang cocok dengan hidangan."
+    },
+    {
+      "id": "GPROF-0121",
+      "no": 121,
+      "concept": "profession:cleaner",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyapu, mengepel, dan merapikan ruangan agar tetap higienis?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧽"
+      },
+      "answer": "Petugas kebersihan",
+      "aliases": [
+        "petugas kebersihan"
+      ],
+      "hint": "Bekerja sesudah jam kantor usai.",
+      "explanation": "Jawabannya adalah Petugas kebersihan, karena tugas utamanya menyapu, mengepel, dan merapikan ruangan agar tetap higienis."
+    },
+    {
+      "id": "GPROF-0122",
+      "no": 122,
+      "concept": "profession:janitor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merawat fasilitas bangunan dan memperbaiki kerusakan kecil?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧹"
+      },
+      "answer": "Penjaga gedung",
+      "aliases": [
+        "penjaga gedung"
+      ],
+      "hint": "Memegang banyak kunci ruangan.",
+      "explanation": "Jawabannya adalah Penjaga gedung, karena tugas utamanya merawat fasilitas bangunan dan memperbaiki kerusakan kecil."
+    },
+    {
+      "id": "GPROF-0123",
+      "no": 123,
+      "concept": "profession:security-guard",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengawasi area, memeriksa pengunjung, dan mencegah gangguan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💂"
+      },
+      "answer": "Petugas keamanan",
+      "aliases": [
+        "petugas keamanan"
+      ],
+      "hint": "Berpatroli terutama pada malam hari.",
+      "explanation": "Jawabannya adalah Petugas keamanan, karena tugas utamanya mengawasi area, memeriksa pengunjung, dan mencegah gangguan."
+    },
+    {
+      "id": "GPROF-0124",
+      "no": 124,
+      "concept": "profession:detective",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyelidiki kejahatan dan mengumpulkan petunjuk untuk menemukan pelaku?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔍"
+      },
+      "answer": "Detektif",
+      "aliases": [
+        "detektif"
+      ],
+      "hint": "Memeriksa tempat kejadian dengan teliti.",
+      "explanation": "Jawabannya adalah Detektif, karena tugas utamanya menyelidiki kejahatan dan mengumpulkan petunjuk untuk menemukan pelaku."
+    },
+    {
+      "id": "GPROF-0125",
+      "no": 125,
+      "concept": "profession:prison-guard",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengawasi narapidana dan menjaga ketertiban di lembaga pemasyarakatan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔐"
+      },
+      "answer": "Sipir penjara",
+      "aliases": [
+        "sipir penjara"
+      ],
+      "hint": "Bekerja di balik gerbang berjeruji.",
+      "explanation": "Jawabannya adalah Sipir penjara, karena tugas utamanya mengawasi narapidana dan menjaga ketertiban di lembaga pemasyarakatan."
+    },
+    {
+      "id": "GPROF-0126",
+      "no": 126,
+      "concept": "profession:customs-officer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa barang bawaan pelintas batas dan memungut pungutan impor?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛃"
+      },
+      "answer": "Petugas bea cukai",
+      "aliases": [
+        "petugas bea cukai"
+      ],
+      "hint": "Bertugas di bandara dan pelabuhan.",
+      "explanation": "Jawabannya adalah Petugas bea cukai, karena tugas utamanya memeriksa barang bawaan pelintas batas dan memungut pungutan impor."
+    },
+    {
+      "id": "GPROF-0127",
+      "no": 127,
+      "concept": "profession:immigration-officer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memeriksa paspor dan izin masuk orang dari negara lain?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛂"
+      },
+      "answer": "Petugas imigrasi",
+      "aliases": [
+        "petugas imigrasi"
+      ],
+      "hint": "Duduk di konter perbatasan.",
+      "explanation": "Jawabannya adalah Petugas imigrasi, karena tugas utamanya memeriksa paspor dan izin masuk orang dari negara lain."
+    },
+    {
+      "id": "GPROF-0128",
+      "no": 128,
+      "concept": "profession:politician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang berkampanye, membuat kebijakan, dan mewakili rakyat di pemerintahan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏛️"
+      },
+      "answer": "Politikus",
+      "aliases": [
+        "politikus"
+      ],
+      "hint": "Sering tampil di debat publik.",
+      "explanation": "Jawabannya adalah Politikus, karena tugas utamanya berkampanye, membuat kebijakan, dan mewakili rakyat di pemerintahan."
+    },
+    {
+      "id": "GPROF-0129",
+      "no": 129,
+      "concept": "profession:mayor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memimpin pemerintahan sebuah wilayah urban dan layanan publiknya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏙️"
+      },
+      "answer": "Wali kota",
+      "aliases": [
+        "wali kota"
+      ],
+      "hint": "Kantornya di balai pemerintahan setempat.",
+      "explanation": "Jawabannya adalah Wali kota, karena tugas utamanya memimpin pemerintahan sebuah wilayah urban dan layanan publiknya."
+    },
+    {
+      "id": "GPROF-0130",
+      "no": 130,
+      "concept": "profession:diplomat",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mewakili negara pada berbagai jenjang dalam hubungan dan perundingan dengan negara lain?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🤝"
+      },
+      "answer": "Diplomat",
+      "aliases": [
+        "diplomat"
+      ],
+      "hint": "Bekerja di kedutaan.",
+      "explanation": "Jawabannya adalah Diplomat, karena tugas utamanya mewakili negara pada berbagai jenjang dalam hubungan dan perundingan dengan negara lain."
+    },
+    {
+      "id": "GPROF-0131",
+      "no": 131,
+      "concept": "profession:ambassador",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menjadi wakil tertinggi negara di negara sahabat?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌍"
+      },
+      "answer": "Duta besar",
+      "aliases": [
+        "duta besar"
+      ],
+      "hint": "Menyerahkan surat kepercayaan kepada kepala negara.",
+      "explanation": "Jawabannya adalah Duta besar, karena tugas utamanya menjadi wakil tertinggi negara di negara sahabat."
+    },
+    {
+      "id": "GPROF-0132",
+      "no": 132,
+      "concept": "profession:postal-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengantar surat dan paket melalui jaringan layanan surat negara ke alamat penerima?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📮"
+      },
+      "answer": "Petugas pos",
+      "aliases": [
+        "petugas pos"
+      ],
+      "hint": "Berkendara keliling lingkungan setiap hari.",
+      "explanation": "Jawabannya adalah Petugas pos, karena tugas utamanya mengantar surat dan paket melalui jaringan layanan surat negara ke alamat penerima."
+    },
+    {
+      "id": "GPROF-0133",
+      "no": 133,
+      "concept": "profession:courier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengantar paket dari pengirim ke penerima dengan cepat?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📦"
+      },
+      "answer": "Kurir",
+      "aliases": [
+        "kurir"
+      ],
+      "hint": "Melacak kiriman lewat aplikasi.",
+      "explanation": "Jawabannya adalah Kurir, karena tugas utamanya mengantar paket dari pengirim ke penerima dengan cepat."
+    },
+    {
+      "id": "GPROF-0134",
+      "no": 134,
+      "concept": "profession:warehouse-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyimpan, menghitung, dan menyiapkan barang untuk dikirim?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏭"
+      },
+      "answer": "Pekerja gudang",
+      "aliases": [
+        "pekerja gudang"
+      ],
+      "hint": "Bekerja di antara rak tinggi.",
+      "explanation": "Jawabannya adalah Pekerja gudang, karena tugas utamanya menyimpan, menghitung, dan menyiapkan barang untuk dikirim."
+    },
+    {
+      "id": "GPROF-0135",
+      "no": 135,
+      "concept": "profession:forklift-operator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengemudikan kendaraan pengangkat untuk memindahkan palet berat?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📦⬆️"
+      },
+      "answer": "Operator forklift",
+      "aliases": [
+        "operator forklift"
+      ],
+      "hint": "Garpu besinya masuk ke bawah beban.",
+      "explanation": "Jawabannya adalah Operator forklift, karena tugas utamanya mengemudikan kendaraan pengangkat untuk memindahkan palet berat."
+    },
+    {
+      "id": "GPROF-0136",
+      "no": 136,
+      "concept": "profession:crane-operator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengendalikan alat pengangkat raksasa di lokasi pembangunan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏗️"
+      },
+      "answer": "Operator derek",
+      "aliases": [
+        "operator derek"
+      ],
+      "hint": "Duduk tinggi di kabin sempit.",
+      "explanation": "Jawabannya adalah Operator derek, karena tugas utamanya mengendalikan alat pengangkat raksasa di lokasi pembangunan."
+    },
+    {
+      "id": "GPROF-0137",
+      "no": 137,
+      "concept": "profession:truck-driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengemudikan kendaraan besar pengangkut muatan jarak jauh?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚚"
+      },
+      "answer": "Sopir truk",
+      "aliases": [
+        "sopir truk"
+      ],
+      "hint": "Sering bermalam di perjalanan.",
+      "explanation": "Jawabannya adalah Sopir truk, karena tugas utamanya mengemudikan kendaraan besar pengangkut muatan jarak jauh."
+    },
+    {
+      "id": "GPROF-0138",
+      "no": 138,
+      "concept": "profession:delivery-rider",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membawa pesanan santapan dari warung ke rumah pelanggan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛵"
+      },
+      "answer": "Kurir pengantar makanan",
+      "aliases": [
+        "kurir pengantar makanan"
+      ],
+      "hint": "Membawa kotak besar di punggung motor.",
+      "explanation": "Jawabannya adalah Kurir pengantar makanan, karena tugas utamanya membawa pesanan santapan dari warung ke rumah pelanggan."
+    },
+    {
+      "id": "GPROF-0139",
+      "no": 139,
+      "concept": "profession:garbage-collector",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang mengumpulkan limbah rumah tangga dari lingkungan ke tempat pembuangan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚛"
+      },
+      "answer": "Petugas pengangkut sampah",
+      "aliases": [
+        "petugas pengangkut sampah"
+      ],
+      "hint": "Bekerja sejak subuh.",
+      "explanation": "Jawabannya adalah Petugas pengangkut sampah, karena tugas utamanya mengumpulkan limbah rumah tangga dari lingkungan ke tempat pembuangan."
+    },
+    {
+      "id": "GPROF-0140",
+      "no": 140,
+      "concept": "profession:recycling-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memilah plastik, kertas, dan logam bekas untuk diolah kembali?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "♻️"
+      },
+      "answer": "Petugas daur ulang",
+      "aliases": [
+        "petugas daur ulang"
+      ],
+      "hint": "Mengubah limbah menjadi bahan baru.",
+      "explanation": "Jawabannya adalah Petugas daur ulang, karena tugas utamanya memilah plastik, kertas, dan logam bekas untuk diolah kembali."
+    },
+    {
+      "id": "GPROF-0141",
+      "no": 141,
+      "concept": "profession:miner",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menggali batu bara atau mineral dari dalam bumi?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⛏️"
+      },
+      "answer": "Penambang",
+      "aliases": [
+        "penambang"
+      ],
+      "hint": "Memakai helm berlampu.",
+      "explanation": "Jawabannya adalah Penambang, karena tugas utamanya menggali batu bara atau mineral dari dalam bumi."
+    },
+    {
+      "id": "GPROF-0142",
+      "no": 142,
+      "concept": "profession:oil-rig-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang bekerja di anjungan lepas pantai untuk mengambil bahan bakar fosil cair dari bawah laut?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛢️"
+      },
+      "answer": "Pekerja anjungan minyak lepas pantai",
+      "aliases": [
+        "pekerja anjungan minyak lepas pantai"
+      ],
+      "hint": "Tinggal berminggu-minggu di tengah samudra.",
+      "explanation": "Jawabannya adalah Pekerja anjungan minyak lepas pantai, karena tugas utamanya bekerja di anjungan lepas pantai untuk mengambil bahan bakar fosil cair dari bawah laut."
+    },
+    {
+      "id": "GPROF-0143",
+      "no": 143,
+      "concept": "profession:construction-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang membangun gedung dan jalan dengan alat berat dan bahan bangunan?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👷"
+      },
+      "answer": "Pekerja konstruksi",
+      "aliases": [
+        "pekerja konstruksi"
+      ],
+      "hint": "Memakai helm keselamatan kuning.",
+      "explanation": "Jawabannya adalah Pekerja konstruksi, karena tugas utamanya membangun gedung dan jalan dengan alat berat dan bahan bangunan."
+    },
+    {
+      "id": "GPROF-0144",
+      "no": 144,
+      "concept": "profession:surveyor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang memetakan batas lahan dan ketinggian permukaan untuk peta?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📏"
+      },
+      "answer": "Juru ukur tanah",
+      "aliases": [
+        "juru ukur tanah"
+      ],
+      "hint": "Memakai alat bidik berkaki tiga.",
+      "explanation": "Jawabannya adalah Juru ukur tanah, karena tugas utamanya memetakan batas lahan dan ketinggian permukaan untuk peta."
+    },
+    {
+      "id": "GPROF-0145",
+      "no": 145,
+      "concept": "profession:urban-planner",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang menyusun tata ruang kawasan urban, termasuk transportasi dan kawasan permukimannya?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌆"
+      },
+      "answer": "Perencana kota",
+      "aliases": [
+        "perencana kota"
+      ],
+      "hint": "Memikirkan masa depan kawasan urban.",
+      "explanation": "Jawabannya adalah Perencana kota, karena tugas utamanya menyusun tata ruang kawasan urban, termasuk transportasi dan kawasan permukimannya."
+    },
+    {
+      "id": "GPROF-0146",
+      "no": 146,
+      "concept": "profession:civil-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merancang jembatan, jalan, dan bendungan yang aman?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌉"
+      },
+      "answer": "Insinyur sipil",
+      "aliases": [
+        "insinyur sipil"
+      ],
+      "hint": "Hitungannya menentukan kekuatan struktur.",
+      "explanation": "Jawabannya adalah Insinyur sipil, karena tugas utamanya merancang jembatan, jalan, dan bendungan yang aman."
+    },
+    {
+      "id": "GPROF-0147",
+      "no": 147,
+      "concept": "profession:mechanical-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merancang turbin, pompa, dan peralatan bergerak?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚙️"
+      },
+      "answer": "Insinyur mesin",
+      "aliases": [
+        "insinyur mesin"
+      ],
+      "hint": "Berkutat dengan roda gigi dan poros.",
+      "explanation": "Jawabannya adalah Insinyur mesin, karena tugas utamanya merancang turbin, pompa, dan peralatan bergerak."
+    },
+    {
+      "id": "GPROF-0148",
+      "no": 148,
+      "concept": "profession:electrical-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merancang rangkaian daya dan sistem kendali listrik?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔌"
+      },
+      "answer": "Insinyur elektro",
+      "aliases": [
+        "insinyur elektro"
+      ],
+      "hint": "Bekerja dengan tegangan dan arus.",
+      "explanation": "Jawabannya adalah Insinyur elektro, karena tugas utamanya merancang rangkaian daya dan sistem kendali listrik."
+    },
+    {
+      "id": "GPROF-0149",
+      "no": 149,
+      "concept": "profession:chemical-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang merancang proses pabrik yang mengubah bahan mentah menjadi produk?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧪"
+      },
+      "answer": "Insinyur kimia",
+      "aliases": [
+        "insinyur kimia"
+      ],
+      "hint": "Mengawasi reaktor dan pipa proses.",
+      "explanation": "Jawabannya adalah Insinyur kimia, karena tugas utamanya merancang proses pabrik yang mengubah bahan mentah menjadi produk."
+    },
+    {
+      "id": "GPROF-0150",
+      "no": 150,
+      "concept": "profession:environmental-scientist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Profesi apa yang meneliti polusi serta kualitas air, udara, dan tanah untuk menjaga alam tetap lestari?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌿"
+      },
+      "answer": "Ilmuwan lingkungan",
+      "aliases": [
+        "ilmuwan lingkungan"
+      ],
+      "hint": "Mengambil sampel air dan udara.",
+      "explanation": "Jawabannya adalah Ilmuwan lingkungan, karena tugas utamanya meneliti polusi serta kualitas air, udara, dan tanah untuk menjaga alam tetap lestari."
+    }
+  ]
+}

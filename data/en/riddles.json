@@ -1,0 +1,5566 @@
+{
+  "locale": "en",
+  "category": "riddles",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "RIDDLE-0001",
+      "no": 1,
+      "concept": "riddle:shadow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "light",
+        "body"
+      ],
+      "prompt": "I follow your body when there is light, but I disappear in total darkness. What am I?",
+      "answer": "Shadow",
+      "aliases": [
+        "shadow"
+      ],
+      "hint": "I form on a surface.",
+      "explanation": "A shadow forms when a body blocks light."
+    },
+    {
+      "id": "RIDDLE-0002",
+      "no": 2,
+      "concept": "riddle:echo",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "sound"
+      ],
+      "prompt": "I repeat your voice from a wall or cliff, but I have no mouth. What am I?",
+      "answer": "Echo",
+      "aliases": [
+        "echo"
+      ],
+      "hint": "I am a returning sound.",
+      "explanation": "An echo is reflected sound heard again."
+    },
+    {
+      "id": "RIDDLE-0003",
+      "no": 3,
+      "concept": "riddle:mirror",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "glass"
+      ],
+      "prompt": "I show your face, but I am not a camera and I do not store pictures. What am I?",
+      "answer": "Mirror",
+      "aliases": [
+        "mirror"
+      ],
+      "hint": "I reflect light.",
+      "explanation": "A mirror reflects the image of objects in front of it."
+    },
+    {
+      "id": "RIDDLE-0004",
+      "no": 4,
+      "concept": "riddle:clock",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "time",
+        "home"
+      ],
+      "prompt": "I have hands, but I cannot sew. I show the time all day. What am I?",
+      "answer": "Clock",
+      "aliases": [
+        "clock",
+        "wall clock"
+      ],
+      "hint": "I often hang on a wall.",
+      "explanation": "A clock has hands and shows the time."
+    },
+    {
+      "id": "RIDDLE-0005",
+      "no": 5,
+      "concept": "riddle:candle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "light",
+        "wax"
+      ],
+      "prompt": "I grow shorter while giving light, and my body is made of wax. What am I?",
+      "answer": "Candle",
+      "aliases": [
+        "candle"
+      ],
+      "hint": "I am lit with fire.",
+      "explanation": "A candle melts and becomes shorter as it burns."
+    },
+    {
+      "id": "RIDDLE-0006",
+      "no": 6,
+      "concept": "riddle:sponge",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "kitchen",
+        "cleaning"
+      ],
+      "prompt": "I am full of small holes, but I am good at holding water. What am I?",
+      "answer": "Sponge",
+      "aliases": [
+        "sponge"
+      ],
+      "hint": "I am often used to wash dishes.",
+      "explanation": "A sponge absorbs and holds water in its pores."
+    },
+    {
+      "id": "RIDDLE-0007",
+      "no": 7,
+      "concept": "riddle:towel",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "bathroom",
+        "cloth"
+      ],
+      "prompt": "I become wet by drying your body after a bath. What am I?",
+      "answer": "Towel",
+      "aliases": [
+        "towel"
+      ],
+      "hint": "I am made of cloth.",
+      "explanation": "A towel absorbs water from the body."
+    },
+    {
+      "id": "RIDDLE-0008",
+      "no": 8,
+      "concept": "riddle:map",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "travel",
+        "paper"
+      ],
+      "prompt": "I show roads, cities, and rivers, but I never travel. What am I?",
+      "answer": "Map",
+      "aliases": [
+        "map"
+      ],
+      "hint": "I help people find directions.",
+      "explanation": "A map is a drawing of an area and the places in it."
+    },
+    {
+      "id": "RIDDLE-0009",
+      "no": 9,
+      "concept": "riddle:key",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "door",
+        "metal"
+      ],
+      "prompt": "I am small, made of metal, and can open a door lock. What am I?",
+      "answer": "Key",
+      "aliases": [
+        "key"
+      ],
+      "hint": "I turn inside a lock.",
+      "explanation": "A key locks and unlocks a door."
+    },
+    {
+      "id": "RIDDLE-0010",
+      "no": 10,
+      "concept": "riddle:book",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "reading",
+        "paper"
+      ],
+      "prompt": "I am thick and bound, divided into chapters, and do not come out periodically like a magazine. What am I?",
+      "answer": "Book",
+      "aliases": [
+        "book"
+      ],
+      "hint": "I am read chapter by chapter.",
+      "explanation": "A book consists of pages and a cover."
+    },
+    {
+      "id": "RIDDLE-0011",
+      "no": 11,
+      "concept": "riddle:egg",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "animal"
+      ],
+      "prompt": "My shell is thin and fragile. Inside me are white and yolk before I hatch or am cooked. What am I?",
+      "answer": "Egg",
+      "aliases": [
+        "egg"
+      ],
+      "hint": "Chickens produce me.",
+      "explanation": "An egg has a shell, egg white, and yolk."
+    },
+    {
+      "id": "RIDDLE-0012",
+      "no": 12,
+      "concept": "riddle:ice",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "water",
+        "cold"
+      ],
+      "prompt": "I am frozen water and I melt when heated. What am I?",
+      "answer": "Ice",
+      "aliases": [
+        "ice"
+      ],
+      "hint": "I feel very cold.",
+      "explanation": "Ice is water in solid form."
+    },
+    {
+      "id": "RIDDLE-0013",
+      "no": 13,
+      "concept": "riddle:fire",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "heat",
+        "light"
+      ],
+      "prompt": "I give heat and light, but touching me can burn skin. What am I?",
+      "answer": "Fire",
+      "aliases": [
+        "fire"
+      ],
+      "hint": "I need fuel and oxygen.",
+      "explanation": "Fire produces heat and light and can burn."
+    },
+    {
+      "id": "RIDDLE-0014",
+      "no": 14,
+      "concept": "riddle:wind",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "air",
+        "weather"
+      ],
+      "prompt": "You cannot see me, but you can feel me blow and see leaves move because of me. What am I?",
+      "answer": "Wind",
+      "aliases": [
+        "wind"
+      ],
+      "hint": "I am moving air.",
+      "explanation": "Wind is moving air and can move leaves."
+    },
+    {
+      "id": "RIDDLE-0015",
+      "no": 15,
+      "concept": "riddle:cloud",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "sky",
+        "water"
+      ],
+      "prompt": "I gather in the sky and can bring rain. What am I?",
+      "answer": "Cloud",
+      "aliases": [
+        "cloud"
+      ],
+      "hint": "I am made of tiny water droplets or ice crystals.",
+      "explanation": "A cloud can produce rain when its droplets grow large enough."
+    },
+    {
+      "id": "RIDDLE-0016",
+      "no": 16,
+      "concept": "riddle:moon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "sky",
+        "night"
+      ],
+      "prompt": "I shine at night by reflecting sunlight and my apparent shape changes. What am I?",
+      "answer": "Moon",
+      "aliases": [
+        "moon"
+      ],
+      "hint": "I orbit Earth.",
+      "explanation": "The Moon reflects sunlight and its visible phase changes."
+    },
+    {
+      "id": "RIDDLE-0017",
+      "no": 17,
+      "concept": "riddle:sun",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "sky",
+        "star"
+      ],
+      "prompt": "I am the closest star to Earth and give light during the day. What am I?",
+      "answer": "Sun",
+      "aliases": [
+        "sun",
+        "the sun"
+      ],
+      "hint": "I am at the center of the solar system.",
+      "explanation": "The Sun is the closest star to Earth."
+    },
+    {
+      "id": "RIDDLE-0018",
+      "no": 18,
+      "concept": "riddle:star",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "sky",
+        "night"
+      ],
+      "prompt": "I look like a small point of light in the night sky, but I am really a distant ball of hot gas. What am I?",
+      "answer": "Star",
+      "aliases": [
+        "star"
+      ],
+      "hint": "The Sun is one of me.",
+      "explanation": "A star is a ball of hot gas that looks small because it is far away."
+    },
+    {
+      "id": "RIDDLE-0019",
+      "no": 19,
+      "concept": "riddle:river",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "water",
+        "land"
+      ],
+      "prompt": "I flow from high places toward a lake or the sea, and fish can live in me. What am I?",
+      "answer": "River",
+      "aliases": [
+        "river"
+      ],
+      "hint": "I have a current.",
+      "explanation": "A river flows toward a lake or sea and can be a fish habitat."
+    },
+    {
+      "id": "RIDDLE-0020",
+      "no": 20,
+      "concept": "riddle:mountain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "land",
+        "high"
+      ],
+      "prompt": "I am much higher than a hill and my peak can be covered with snow. What am I?",
+      "answer": "Mountain",
+      "aliases": [
+        "mountain"
+      ],
+      "hint": "Climbers try to reach my peak.",
+      "explanation": "A mountain rises high and its peak can have snow."
+    },
+    {
+      "id": "RIDDLE-0021",
+      "no": 21,
+      "concept": "riddle:tree",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "plant",
+        "wood"
+      ],
+      "prompt": "I have a trunk, branches, and leaves, and I provide shade. What am I?",
+      "answer": "Tree",
+      "aliases": [
+        "tree"
+      ],
+      "hint": "Birds can nest in me.",
+      "explanation": "A tree has a trunk, branches, and leaves."
+    },
+    {
+      "id": "RIDDLE-0022",
+      "no": 22,
+      "concept": "riddle:seed",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "plant",
+        "growth"
+      ],
+      "prompt": "I am small and sleep in the soil, but with water and light I can grow into a plant. What am I?",
+      "answer": "Seed",
+      "aliases": [
+        "seed"
+      ],
+      "hint": "I come from a plant.",
+      "explanation": "A seed can sprout and grow into a plant."
+    },
+    {
+      "id": "RIDDLE-0023",
+      "no": 23,
+      "concept": "riddle:flower",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "plant",
+        "color"
+      ],
+      "prompt": "I am colorful, fragrant in many kinds, and attract bees. What am I?",
+      "answer": "Flower",
+      "aliases": [
+        "flower"
+      ],
+      "hint": "I grow on a plant.",
+      "explanation": "Colorful fragrant flowers attract pollinators such as bees."
+    },
+    {
+      "id": "RIDDLE-0024",
+      "no": 24,
+      "concept": "riddle:bee",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "insect"
+      ],
+      "prompt": "I have wings, make honey, and can sting. What am I?",
+      "answer": "Bee",
+      "aliases": [
+        "bee",
+        "honeybee",
+        "honey bee"
+      ],
+      "hint": "I visit flowers.",
+      "explanation": "Bees make honey and can sting."
+    },
+    {
+      "id": "RIDDLE-0025",
+      "no": 25,
+      "concept": "riddle:spider",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "web"
+      ],
+      "prompt": "I have eight legs and make a web to catch prey. What am I?",
+      "answer": "Spider",
+      "aliases": [
+        "spider"
+      ],
+      "hint": "I am not an insect.",
+      "explanation": "Spiders have eight legs and many kinds make webs."
+    },
+    {
+      "id": "RIDDLE-0026",
+      "no": 26,
+      "concept": "riddle:fish",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "water"
+      ],
+      "prompt": "I live in water, breathe with gills, and swim with fins. What am I?",
+      "answer": "Fish",
+      "aliases": [
+        "fish"
+      ],
+      "hint": "My body often has scales.",
+      "explanation": "Fish breathe with gills and swim with fins."
+    },
+    {
+      "id": "RIDDLE-0027",
+      "no": 27,
+      "concept": "riddle:bird",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "wings"
+      ],
+      "prompt": "I have feathers, a beak, and wings, and many of my kind can fly. What am I?",
+      "answer": "Bird",
+      "aliases": [
+        "bird"
+      ],
+      "hint": "I lay eggs.",
+      "explanation": "Birds have feathers, beaks, and wings."
+    },
+    {
+      "id": "RIDDLE-0028",
+      "no": 28,
+      "concept": "riddle:snail",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "shell"
+      ],
+      "prompt": "I move very slowly and carry a shell home on my back. What am I?",
+      "answer": "Snail",
+      "aliases": [
+        "snail"
+      ],
+      "hint": "My body is soft and slimy.",
+      "explanation": "A snail moves slowly and has a shell on its back."
+    },
+    {
+      "id": "RIDDLE-0029",
+      "no": 29,
+      "concept": "riddle:turtle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "shell"
+      ],
+      "prompt": "I have a hard shell, move slowly on land, and some of my kind can swim. What am I?",
+      "answer": "Turtle",
+      "aliases": [
+        "turtle"
+      ],
+      "hint": "I am a reptile.",
+      "explanation": "Turtles have hard shells."
+    },
+    {
+      "id": "RIDDLE-0030",
+      "no": 30,
+      "concept": "riddle:butterfly",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "insect"
+      ],
+      "prompt": "I was once a caterpillar, then I changed and flew with beautiful colored wings. What am I?",
+      "answer": "Butterfly",
+      "aliases": [
+        "butterfly"
+      ],
+      "hint": "I go through metamorphosis.",
+      "explanation": "A butterfly changes from a caterpillar through metamorphosis."
+    },
+    {
+      "id": "RIDDLE-0031",
+      "no": 31,
+      "concept": "riddle:chair",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "furniture"
+      ],
+      "prompt": "I have a back and a seat, and you use me for sitting. What am I?",
+      "answer": "Chair",
+      "aliases": [
+        "chair"
+      ],
+      "hint": "I am often near a table.",
+      "explanation": "A chair is used for sitting and usually has a back."
+    },
+    {
+      "id": "RIDDLE-0032",
+      "no": 32,
+      "concept": "riddle:bed",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "sleep"
+      ],
+      "prompt": "You lie on me at night to sleep. What am I?",
+      "answer": "Bed",
+      "aliases": [
+        "bed"
+      ],
+      "hint": "I usually have a pillow and blanket.",
+      "explanation": "A bed is used for lying down and sleeping."
+    },
+    {
+      "id": "RIDDLE-0033",
+      "no": 33,
+      "concept": "riddle:door",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "entrance"
+      ],
+      "prompt": "I can be opened and closed so people can enter or leave a room. What am I?",
+      "answer": "Door",
+      "aliases": [
+        "door"
+      ],
+      "hint": "I have a handle.",
+      "explanation": "A door opens a way into and out of a room."
+    },
+    {
+      "id": "RIDDLE-0034",
+      "no": 34,
+      "concept": "riddle:window",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "glass"
+      ],
+      "prompt": "I am made of glass in a wall and let light and air enter. What am I?",
+      "answer": "Window",
+      "aliases": [
+        "window"
+      ],
+      "hint": "You can look outside through me.",
+      "explanation": "A window lets light and air into a room."
+    },
+    {
+      "id": "RIDDLE-0035",
+      "no": 35,
+      "concept": "riddle:stairs",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "home",
+        "steps"
+      ],
+      "prompt": "I consist of steps that take you up or down. What am I?",
+      "answer": "Stairs",
+      "aliases": [
+        "stairs",
+        "staircase"
+      ],
+      "hint": "I connect two floors.",
+      "explanation": "Stairs consist of steps for going up and down."
+    },
+    {
+      "id": "RIDDLE-0036",
+      "no": 36,
+      "concept": "riddle:bridge",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "travel",
+        "river"
+      ],
+      "prompt": "I stretch over a river or ravine so people and vehicles can cross. What am I?",
+      "answer": "Bridge",
+      "aliases": [
+        "bridge"
+      ],
+      "hint": "I connect two sides.",
+      "explanation": "A bridge helps people cross a river or ravine."
+    },
+    {
+      "id": "RIDDLE-0037",
+      "no": 37,
+      "concept": "riddle:road",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "land"
+      ],
+      "prompt": "Vehicles travel on me to go from one place to another. What am I?",
+      "answer": "Road",
+      "aliases": [
+        "road"
+      ],
+      "hint": "I can be made of asphalt.",
+      "explanation": "A road is a route for vehicles and pedestrians."
+    },
+    {
+      "id": "RIDDLE-0038",
+      "no": 38,
+      "concept": "riddle:train",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "rail"
+      ],
+      "prompt": "I travel on rails and pull long cars. What am I?",
+      "answer": "Train",
+      "aliases": [
+        "train"
+      ],
+      "hint": "I stop at stations.",
+      "explanation": "A train travels on rails and pulls cars."
+    },
+    {
+      "id": "RIDDLE-0039",
+      "no": 39,
+      "concept": "riddle:bicycle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "wheels"
+      ],
+      "prompt": "I have two wheels and move when my rider pedals. What am I?",
+      "answer": "Bicycle",
+      "aliases": [
+        "bicycle",
+        "bike"
+      ],
+      "hint": "I have handlebars and a saddle.",
+      "explanation": "A bicycle moves by pedaling on its two wheels."
+    },
+    {
+      "id": "RIDDLE-0040",
+      "no": 40,
+      "concept": "riddle:boat",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "water"
+      ],
+      "prompt": "I float on water and carry people across a lake or sea. What am I?",
+      "answer": "Boat",
+      "aliases": [
+        "boat"
+      ],
+      "hint": "I can be moved by oars, sails, or an engine.",
+      "explanation": "A boat floats and carries people on water."
+    },
+    {
+      "id": "RIDDLE-0041",
+      "no": 41,
+      "concept": "riddle:airplane",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "air"
+      ],
+      "prompt": "I have wings and engines, and I carry passengers through the sky. What am I?",
+      "answer": "Airplane",
+      "aliases": [
+        "airplane",
+        "plane",
+        "aeroplane"
+      ],
+      "hint": "I take off from an airport.",
+      "explanation": "An airplane carries passengers through the air."
+    },
+    {
+      "id": "RIDDLE-0042",
+      "no": 42,
+      "concept": "riddle:umbrella",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "rain",
+        "object"
+      ],
+      "prompt": "I open above your head to protect you from rain. What am I?",
+      "answer": "Umbrella",
+      "aliases": [
+        "umbrella"
+      ],
+      "hint": "I can be folded.",
+      "explanation": "An umbrella protects its user from rain."
+    },
+    {
+      "id": "RIDDLE-0043",
+      "no": 43,
+      "concept": "riddle:shoes",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing",
+        "feet"
+      ],
+      "prompt": "You wear me on your feet; I cover your toes and heels and am often tied with laces. What am I?",
+      "answer": "Shoes",
+      "aliases": [
+        "shoes",
+        "shoe"
+      ],
+      "hint": "I usually come in a pair and am worn with socks.",
+      "explanation": "Shoes are worn on the feet for walking."
+    },
+    {
+      "id": "RIDDLE-0044",
+      "no": 44,
+      "concept": "riddle:hat",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing",
+        "head"
+      ],
+      "prompt": "I am worn on the head for protection from the sun or as clothing. What am I?",
+      "answer": "Hat",
+      "aliases": [
+        "hat",
+        "cap"
+      ],
+      "hint": "I can have a wide brim.",
+      "explanation": "A hat is worn on the head."
+    },
+    {
+      "id": "RIDDLE-0045",
+      "no": 45,
+      "concept": "riddle:gloves",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "clothing",
+        "hands"
+      ],
+      "prompt": "I have a place for each finger and keep hands warm. What am I?",
+      "answer": "Gloves",
+      "aliases": [
+        "gloves",
+        "glove"
+      ],
+      "hint": "I usually come in a pair.",
+      "explanation": "Gloves cover the hands and fingers."
+    },
+    {
+      "id": "RIDDLE-0046",
+      "no": 46,
+      "concept": "riddle:glasses",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "eyes",
+        "glass"
+      ],
+      "prompt": "I sit on the nose and help eyes see more clearly. What am I?",
+      "answer": "Glasses",
+      "aliases": [
+        "glasses",
+        "eyeglasses",
+        "spectacles"
+      ],
+      "hint": "I have two lenses.",
+      "explanation": "Glasses help vision with their lenses."
+    },
+    {
+      "id": "RIDDLE-0047",
+      "no": 47,
+      "concept": "riddle:scissors",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool",
+        "cutting"
+      ],
+      "prompt": "I have two sharp blades that open and close to cut paper. What am I?",
+      "answer": "Scissors",
+      "aliases": [
+        "scissors"
+      ],
+      "hint": "I have two handle holes.",
+      "explanation": "Scissors cut with two sharp blades."
+    },
+    {
+      "id": "RIDDLE-0048",
+      "no": 48,
+      "concept": "riddle:pencil",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "school",
+        "writing"
+      ],
+      "prompt": "I am made of wood and graphite, and you use me to write or draw. What am I?",
+      "answer": "Pencil",
+      "aliases": [
+        "pencil"
+      ],
+      "hint": "My tip needs sharpening.",
+      "explanation": "A pencil writes with its graphite tip."
+    },
+    {
+      "id": "RIDDLE-0049",
+      "no": 49,
+      "concept": "riddle:paper",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "school",
+        "material"
+      ],
+      "prompt": "I am thin and flat, and words or pictures can be written on my surface. What am I?",
+      "answer": "Paper",
+      "aliases": [
+        "paper"
+      ],
+      "hint": "I am made from plant fibers.",
+      "explanation": "Paper is a thin sheet for writing and drawing."
+    },
+    {
+      "id": "RIDDLE-0050",
+      "no": 50,
+      "concept": "riddle:envelope",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "mail",
+        "paper"
+      ],
+      "prompt": "A letter is put inside me before sending, then I am sealed. What am I?",
+      "answer": "Envelope",
+      "aliases": [
+        "envelope"
+      ],
+      "hint": "An address is written on my front.",
+      "explanation": "An envelope encloses a letter for sending."
+    },
+    {
+      "id": "RIDDLE-0051",
+      "no": 51,
+      "concept": "riddle:bottle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "container"
+      ],
+      "prompt": "I have a narrow neck and a cap, and I store water or drinks. What am I?",
+      "answer": "Bottle",
+      "aliases": [
+        "bottle"
+      ],
+      "hint": "I can be made of glass or plastic.",
+      "explanation": "A bottle stores liquid and has a cap."
+    },
+    {
+      "id": "RIDDLE-0052",
+      "no": 52,
+      "concept": "riddle:teapot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "kitchen",
+        "tea"
+      ],
+      "prompt": "I have a spout and handle, and I am used to brew and pour tea. What am I?",
+      "answer": "Teapot",
+      "aliases": [
+        "teapot",
+        "tea pot"
+      ],
+      "hint": "I am often on a dining table.",
+      "explanation": "A teapot is used to brew and pour tea."
+    },
+    {
+      "id": "RIDDLE-0053",
+      "no": 53,
+      "concept": "riddle:spoon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "eating"
+      ],
+      "prompt": "I have a small bowl at one end and am used to take soup or rice. What am I?",
+      "answer": "Spoon",
+      "aliases": [
+        "spoon"
+      ],
+      "hint": "I sit beside a fork at the table.",
+      "explanation": "A spoon is used to take liquid or soft food."
+    },
+    {
+      "id": "RIDDLE-0054",
+      "no": 54,
+      "concept": "riddle:fork",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "eating"
+      ],
+      "prompt": "I have small prongs at one end and am used to pierce food. What am I?",
+      "answer": "Fork",
+      "aliases": [
+        "fork"
+      ],
+      "hint": "I sit beside a spoon.",
+      "explanation": "A fork pierces food with its small prongs."
+    },
+    {
+      "id": "RIDDLE-0055",
+      "no": 55,
+      "concept": "riddle:broom",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "cleaning"
+      ],
+      "prompt": "I have a long handle and fibers at the end for sweeping the floor. What am I?",
+      "answer": "Broom",
+      "aliases": [
+        "broom"
+      ],
+      "hint": "I gather dust and dirt.",
+      "explanation": "A broom is used to clean floors."
+    },
+    {
+      "id": "RIDDLE-0056",
+      "no": 56,
+      "concept": "riddle:soap",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "bathroom",
+        "cleaning"
+      ],
+      "prompt": "I make foam with water and help clean dirt from skin. What am I?",
+      "answer": "Soap",
+      "aliases": [
+        "soap"
+      ],
+      "hint": "I am used when bathing or washing hands.",
+      "explanation": "Soap foams and helps clean skin."
+    },
+    {
+      "id": "RIDDLE-0057",
+      "no": 57,
+      "concept": "riddle:toothbrush",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "bathroom",
+        "teeth"
+      ],
+      "prompt": "I have small bristles and am used to clean teeth. What am I?",
+      "answer": "Toothbrush",
+      "aliases": [
+        "toothbrush",
+        "tooth brush"
+      ],
+      "hint": "I am used with toothpaste.",
+      "explanation": "A toothbrush cleans teeth with its bristles."
+    },
+    {
+      "id": "RIDDLE-0058",
+      "no": 58,
+      "concept": "riddle:comb",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "hair",
+        "grooming"
+      ],
+      "prompt": "I have close teeth for tidying hair. What am I?",
+      "answer": "Comb",
+      "aliases": [
+        "comb"
+      ],
+      "hint": "I am used after bathing or before going out.",
+      "explanation": "A comb tidies hair with its teeth."
+    },
+    {
+      "id": "RIDDLE-0059",
+      "no": 59,
+      "concept": "riddle:pillow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sleep",
+        "soft"
+      ],
+      "prompt": "I am soft and support your head while you sleep. What am I?",
+      "answer": "Pillow",
+      "aliases": [
+        "pillow"
+      ],
+      "hint": "I am on a bed.",
+      "explanation": "A pillow supports the head during sleep."
+    },
+    {
+      "id": "RIDDLE-0060",
+      "no": 60,
+      "concept": "riddle:blanket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sleep",
+        "warm"
+      ],
+      "prompt": "I cover your body in bed to keep you warm. What am I?",
+      "answer": "Blanket",
+      "aliases": [
+        "blanket"
+      ],
+      "hint": "I am made of thick or soft cloth.",
+      "explanation": "A blanket keeps the body warm during sleep."
+    },
+    {
+      "id": "RIDDLE-0061",
+      "no": 61,
+      "concept": "riddle:mobile-phone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "communication"
+      ],
+      "prompt": "I have a screen and can be used to call, send messages, and access the internet. What am I?",
+      "answer": "Mobile phone",
+      "aliases": [
+        "mobile phone",
+        "cell phone",
+        "smartphone",
+        "phone"
+      ],
+      "hint": "I am carried in a pocket.",
+      "explanation": "A mobile phone is used for communication and internet access."
+    },
+    {
+      "id": "RIDDLE-0062",
+      "no": 62,
+      "concept": "riddle:camera",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "photo"
+      ],
+      "prompt": "I capture light to make photographs. What am I?",
+      "answer": "Camera",
+      "aliases": [
+        "camera"
+      ],
+      "hint": "I have a lens.",
+      "explanation": "A camera makes photographs by capturing light."
+    },
+    {
+      "id": "RIDDLE-0063",
+      "no": 63,
+      "concept": "riddle:television",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "screen"
+      ],
+      "prompt": "I have a large screen and show programs, films, and news at home. What am I?",
+      "answer": "Television",
+      "aliases": [
+        "television",
+        "tv"
+      ],
+      "hint": "I am controlled with a remote.",
+      "explanation": "A television shows programs and films on its screen."
+    },
+    {
+      "id": "RIDDLE-0064",
+      "no": 64,
+      "concept": "riddle:keyboard",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "technology",
+        "computer"
+      ],
+      "prompt": "I have many letter and number keys for typing into a computer. What am I?",
+      "answer": "Keyboard",
+      "aliases": [
+        "keyboard"
+      ],
+      "hint": "I sit in front of a monitor.",
+      "explanation": "A keyboard is used to enter letters and numbers into a computer."
+    },
+    {
+      "id": "RIDDLE-0065",
+      "no": 65,
+      "concept": "riddle:battery",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "technology",
+        "energy"
+      ],
+      "prompt": "I store electrical energy and power a flashlight or remote. What am I?",
+      "answer": "Battery",
+      "aliases": [
+        "battery"
+      ],
+      "hint": "I can run out and need replacing or recharging.",
+      "explanation": "A battery stores electrical energy for devices."
+    },
+    {
+      "id": "RIDDLE-0066",
+      "no": 66,
+      "concept": "riddle:lamp",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "light"
+      ],
+      "prompt": "I light up when electricity flows and brighten a room at night. What am I?",
+      "answer": "Lamp",
+      "aliases": [
+        "lamp",
+        "light bulb",
+        "bulb"
+      ],
+      "hint": "I am often installed on the ceiling.",
+      "explanation": "A lamp produces light to brighten a room."
+    },
+    {
+      "id": "RIDDLE-0067",
+      "no": 67,
+      "concept": "riddle:fan",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "air"
+      ],
+      "prompt": "My blades spin to blow air and make a room feel cooler. What am I?",
+      "answer": "Fan",
+      "aliases": [
+        "fan",
+        "electric fan"
+      ],
+      "hint": "I can stand on the floor or hang from the ceiling.",
+      "explanation": "A fan blows air with its blades."
+    },
+    {
+      "id": "RIDDLE-0068",
+      "no": 68,
+      "concept": "riddle:refrigerator",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "cold"
+      ],
+      "prompt": "I keep food cold so it does not spoil quickly. What am I?",
+      "answer": "Refrigerator",
+      "aliases": [
+        "refrigerator",
+        "fridge"
+      ],
+      "hint": "I have a door and shelves inside.",
+      "explanation": "A refrigerator cools food to keep it fresh longer."
+    },
+    {
+      "id": "RIDDLE-0069",
+      "no": 69,
+      "concept": "riddle:oven",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "kitchen",
+        "heat"
+      ],
+      "prompt": "I am a heated enclosed space for baking bread or cakes. What am I?",
+      "answer": "Oven",
+      "aliases": [
+        "oven"
+      ],
+      "hint": "I am often part of a stove.",
+      "explanation": "An oven bakes food with heat in an enclosed space."
+    },
+    {
+      "id": "RIDDLE-0070",
+      "no": 70,
+      "concept": "riddle:guitar",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "music",
+        "strings"
+      ],
+      "prompt": "I have six strings and a wooden body larger than a small Hawaiian plucked instrument, and I am played by plucking my strings. What am I?",
+      "answer": "Guitar",
+      "aliases": [
+        "guitar"
+      ],
+      "hint": "I often accompany songs and I have six strings.",
+      "explanation": "A guitar is played by plucking or strumming its strings."
+    },
+    {
+      "id": "RIDDLE-0071",
+      "no": 71,
+      "concept": "riddle:drum",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "music",
+        "percussion"
+      ],
+      "prompt": "I make sound when my skin or surface is hit with hands or sticks. What am I?",
+      "answer": "Drum",
+      "aliases": [
+        "drum"
+      ],
+      "hint": "I provide rhythm in music.",
+      "explanation": "A drum makes sound when struck."
+    },
+    {
+      "id": "RIDDLE-0072",
+      "no": 72,
+      "concept": "riddle:piano",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "music",
+        "keys"
+      ],
+      "prompt": "I have black and white keys that are pressed to produce notes. What am I?",
+      "answer": "Piano",
+      "aliases": [
+        "piano"
+      ],
+      "hint": "I am a large musical instrument.",
+      "explanation": "A piano produces notes when its keys are pressed."
+    },
+    {
+      "id": "RIDDLE-0073",
+      "no": 73,
+      "concept": "riddle:ball",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sport",
+        "round"
+      ],
+      "prompt": "I am round and can be kicked, thrown, or bounced in games. What am I?",
+      "answer": "Ball",
+      "aliases": [
+        "ball"
+      ],
+      "hint": "I am used on a field and at a hoop.",
+      "explanation": "A ball is round and used in many games."
+    },
+    {
+      "id": "RIDDLE-0074",
+      "no": 74,
+      "concept": "riddle:kite",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "toy",
+        "wind"
+      ],
+      "prompt": "I am made of a light frame covered with paper or plastic and fly when pulled by a string against the wind. What am I?",
+      "answer": "Kite",
+      "aliases": [
+        "kite"
+      ],
+      "hint": "I am played with in an open field.",
+      "explanation": "A kite flies because of wind and string control."
+    },
+    {
+      "id": "RIDDLE-0075",
+      "no": 75,
+      "concept": "riddle:balloon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "toy",
+        "air"
+      ],
+      "prompt": "I expand when blown up, can float, and pop if pricked with a needle. What am I?",
+      "answer": "Balloon",
+      "aliases": [
+        "balloon"
+      ],
+      "hint": "I am often at birthday parties.",
+      "explanation": "A balloon expands with air and can pop when pricked."
+    },
+    {
+      "id": "RIDDLE-0076",
+      "no": 76,
+      "concept": "riddle:snow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "cold"
+      ],
+      "prompt": "I fall from the sky as white ice crystals and cover the ground in winter. What am I?",
+      "answer": "Snow",
+      "aliases": [
+        "snow"
+      ],
+      "hint": "I feel cold and can be shaped into a white figure.",
+      "explanation": "Snow is ice crystals falling from the sky."
+    },
+    {
+      "id": "RIDDLE-0077",
+      "no": 77,
+      "concept": "riddle:rainbow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "sky",
+        "color"
+      ],
+      "prompt": "I appear as an arc of colors when sunlight passes through raindrops. What am I?",
+      "answer": "Rainbow",
+      "aliases": [
+        "rainbow"
+      ],
+      "hint": "I can be seen after or during light rain.",
+      "explanation": "A rainbow forms from sunlight in water droplets."
+    },
+    {
+      "id": "RIDDLE-0078",
+      "no": 78,
+      "concept": "riddle:lightning",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "weather",
+        "electric"
+      ],
+      "prompt": "I am a bright flash of light in the sky during a storm, followed by thunder. What am I?",
+      "answer": "Lightning",
+      "aliases": [
+        "lightning"
+      ],
+      "hint": "I am an electrical discharge in the atmosphere.",
+      "explanation": "Lightning is an electrical flash in the sky followed by thunder."
+    },
+    {
+      "id": "RIDDLE-0079",
+      "no": 79,
+      "concept": "riddle:silence",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 5,
+      "tags": [
+        "sound",
+        "abstract"
+      ],
+      "prompt": "I exist when there is no sound, but saying my name can break me. What am I?",
+      "answer": "Silence",
+      "aliases": [
+        "silence"
+      ],
+      "hint": "I am the state of no sound.",
+      "explanation": "Silence is the absence of sound, and speaking breaks it."
+    },
+    {
+      "id": "RIDDLE-0080",
+      "no": 80,
+      "concept": "riddle:tomorrow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 5,
+      "tags": [
+        "time",
+        "abstract"
+      ],
+      "prompt": "I always come after today, but when I arrive my name changes to today. What am I?",
+      "answer": "Tomorrow",
+      "aliases": [
+        "tomorrow"
+      ],
+      "hint": "I am the next day.",
+      "explanation": "Tomorrow becomes today when that day arrives."
+    },
+    {
+      "id": "RIDDLE-0081",
+      "no": 81,
+      "concept": "riddle:needle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I have an eye but cannot see, and I pull thread through cloth. What am I?",
+      "answer": "Needle",
+      "aliases": [
+        "needle"
+      ],
+      "hint": "I am thin and sharp, with a small hole at one end.",
+      "explanation": "I am used for sewing."
+    },
+    {
+      "id": "RIDDLE-0082",
+      "no": 82,
+      "concept": "riddle:anchor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sea"
+      ],
+      "prompt": "I am dropped from a ship to hold it in place, then lifted when it sails. What am I?",
+      "answer": "Anchor",
+      "aliases": [
+        "anchor"
+      ],
+      "hint": "I am heavy and often shaped with curved arms.",
+      "explanation": "I rest on the seabed."
+    },
+    {
+      "id": "RIDDLE-0083",
+      "no": 83,
+      "concept": "riddle:hammer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "I swing to drive nails into wood, but I never build anything alone. What am I?",
+      "answer": "Hammer",
+      "aliases": [
+        "hammer"
+      ],
+      "hint": "One of my ends is flat and heavy.",
+      "explanation": "A carpenter holds my handle."
+    },
+    {
+      "id": "RIDDLE-0084",
+      "no": 84,
+      "concept": "riddle:coin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "I am round, made of metal, and people trade me for small things. What am I?",
+      "answer": "Coin",
+      "aliases": [
+        "coin"
+      ],
+      "hint": "I can be flipped to make a choice.",
+      "explanation": "I often have a number on one side."
+    },
+    {
+      "id": "RIDDLE-0085",
+      "no": 85,
+      "concept": "riddle:footprint",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I appear after someone walks on wet sand, but I never take a step. What am I?",
+      "answer": "Footprint",
+      "aliases": [
+        "footprint",
+        "foot print"
+      ],
+      "hint": "I show the shape of a sole and toes.",
+      "explanation": "I fade when waves wash over me."
+    },
+    {
+      "id": "RIDDLE-0086",
+      "no": 86,
+      "concept": "riddle:dream",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "mind"
+      ],
+      "prompt": "I visit while you sleep and vanish when you wake. What am I?",
+      "answer": "Dream",
+      "aliases": [
+        "dream"
+      ],
+      "hint": "People sometimes try to remember me in the morning.",
+      "explanation": "I can feel real but happen in your mind."
+    },
+    {
+      "id": "RIDDLE-0087",
+      "no": 87,
+      "concept": "riddle:name",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "word"
+      ],
+      "prompt": "Everyone has me, people call me out loud, but I am not a person. What am I?",
+      "answer": "Name",
+      "aliases": [
+        "name"
+      ],
+      "hint": "I can be given at birth.",
+      "explanation": "I am written on your school books."
+    },
+    {
+      "id": "RIDDLE-0088",
+      "no": 88,
+      "concept": "riddle:alphabet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "I have letters from first to last, and every word borrows pieces of me. What am I?",
+      "answer": "Alphabet",
+      "aliases": [
+        "alphabet"
+      ],
+      "hint": "In English I have twenty-six members.",
+      "explanation": "Children sing me in order."
+    },
+    {
+      "id": "RIDDLE-0089",
+      "no": 89,
+      "concept": "riddle:dictionary",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "book"
+      ],
+      "prompt": "I explain words with more words, arranged from A to Z. What am I?",
+      "answer": "Dictionary",
+      "aliases": [
+        "dictionary"
+      ],
+      "hint": "My pages are full of definitions.",
+      "explanation": "Look me up when a word is unfamiliar."
+    },
+    {
+      "id": "RIDDLE-0090",
+      "no": 90,
+      "concept": "riddle:thermometer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "I rise when it is hot and fall when it is cold, but I never move my feet. What am I?",
+      "answer": "Thermometer",
+      "aliases": [
+        "thermometer"
+      ],
+      "hint": "Doctors and weather stations both use me.",
+      "explanation": "I have numbers and a scale."
+    },
+    {
+      "id": "RIDDLE-0091",
+      "no": 91,
+      "concept": "riddle:magnet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "I pull iron toward me without hands or string. What am I?",
+      "answer": "Magnet",
+      "aliases": [
+        "magnet"
+      ],
+      "hint": "Paper clips stick to me.",
+      "explanation": "I have two poles."
+    },
+    {
+      "id": "RIDDLE-0092",
+      "no": 92,
+      "concept": "riddle:rocket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "I blast upward with fire below me and carry people or satellites to space. What am I?",
+      "answer": "Rocket",
+      "aliases": [
+        "rocket"
+      ],
+      "hint": "I can leave Earth's atmosphere.",
+      "explanation": "I launch from a pad."
+    },
+    {
+      "id": "RIDDLE-0093",
+      "no": 93,
+      "concept": "riddle:submarine",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sea"
+      ],
+      "prompt": "I travel under the waves with people inside, then rise to the surface. What am I?",
+      "answer": "Submarine",
+      "aliases": [
+        "submarine"
+      ],
+      "hint": "I can stay underwater for a long time.",
+      "explanation": "I have a periscope in old stories."
+    },
+    {
+      "id": "RIDDLE-0094",
+      "no": 94,
+      "concept": "riddle:elevator",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "building"
+      ],
+      "prompt": "I carry people up and down inside a tall building without stairs. What am I?",
+      "answer": "Elevator",
+      "aliases": [
+        "elevator",
+        "lift"
+      ],
+      "hint": "My doors slide open at each floor.",
+      "explanation": "You press a button to call me."
+    },
+    {
+      "id": "RIDDLE-0095",
+      "no": 95,
+      "concept": "riddle:wheel",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I am round, I roll, and carts and cars depend on me. What am I?",
+      "answer": "Wheel",
+      "aliases": [
+        "wheel"
+      ],
+      "hint": "Bicycles have two of me.",
+      "explanation": "I turn around an axle."
+    },
+    {
+      "id": "RIDDLE-0096",
+      "no": 96,
+      "concept": "riddle:zipper",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "My teeth lock together when a small slider pulls me shut. What am I?",
+      "answer": "Zipper",
+      "aliases": [
+        "zipper",
+        "zip"
+      ],
+      "hint": "Pull me down to open, up to close.",
+      "explanation": "I close jackets and bags."
+    },
+    {
+      "id": "RIDDLE-0097",
+      "no": 97,
+      "concept": "riddle:button",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am small and round, and I slip through a hole to hold a shirt closed. What am I?",
+      "answer": "Button",
+      "aliases": [
+        "button"
+      ],
+      "hint": "I can also be pressed on a machine, but this clue is about clothes.",
+      "explanation": "I am sewn onto cloth."
+    },
+    {
+      "id": "RIDDLE-0098",
+      "no": 98,
+      "concept": "riddle:tongue",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I help you taste food and shape words, but I never leave your mouth for long. What am I?",
+      "answer": "Tongue",
+      "aliases": [
+        "tongue"
+      ],
+      "hint": "Sweet and salty are noticed with my help.",
+      "explanation": "I am a muscle."
+    },
+    {
+      "id": "RIDDLE-0099",
+      "no": 99,
+      "concept": "riddle:breath",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "You take me in and let me out all day, but you rarely notice me. What am I?",
+      "answer": "Breath",
+      "aliases": [
+        "breath"
+      ],
+      "hint": "Holding me is hard for more than a short time.",
+      "explanation": "I can fog a cold mirror."
+    },
+    {
+      "id": "RIDDLE-0100",
+      "no": 100,
+      "concept": "riddle:calendar",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "time"
+      ],
+      "prompt": "I show days, weeks, and months, and I change every year. What am I?",
+      "answer": "Calendar",
+      "aliases": [
+        "calendar"
+      ],
+      "hint": "I hang on walls or live in phones.",
+      "explanation": "People mark birthdays on me."
+    },
+    {
+      "id": "RIDDLE-0101",
+      "no": 101,
+      "concept": "riddle:table",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I have a flat top on legs, and meals are served on me. What am I?",
+      "answer": "Table",
+      "aliases": [
+        "table"
+      ],
+      "hint": "Several chairs are pulled up to me for a shared meal.",
+      "explanation": "A flat top supported by legs is used for meals and work."
+    },
+    {
+      "id": "RIDDLE-0102",
+      "no": 102,
+      "concept": "riddle:sofa",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a long cushioned seat in the living room where several people can sit together. What am I?",
+      "answer": "Sofa",
+      "aliases": [
+        "sofa",
+        "couch"
+      ],
+      "hint": "I often face the television.",
+      "explanation": "A sofa is a long upholstered seat for several people."
+    },
+    {
+      "id": "RIDDLE-0103",
+      "no": 103,
+      "concept": "riddle:wardrobe",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a tall cabinet with doors, and shirts and dresses hang inside me. What am I?",
+      "answer": "Wardrobe",
+      "aliases": [
+        "wardrobe"
+      ],
+      "hint": "A rail inside me holds a row of hangers.",
+      "explanation": "A wardrobe stores hanging clothes behind doors."
+    },
+    {
+      "id": "RIDDLE-0104",
+      "no": 104,
+      "concept": "riddle:bookshelf",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Rows of bound volumes stand upright on my levels in a study or library. What am I?",
+      "answer": "Bookshelf",
+      "aliases": [
+        "bookshelf",
+        "bookcase"
+      ],
+      "hint": "The spines of volumes line up facing outward on my levels.",
+      "explanation": "A bookshelf has shelves for storing books."
+    },
+    {
+      "id": "RIDDLE-0105",
+      "no": 105,
+      "concept": "riddle:curtain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am cloth hanging beside a window, drawn shut for privacy and shade. What am I?",
+      "answer": "Curtain",
+      "aliases": [
+        "curtain",
+        "curtains",
+        "drapes"
+      ],
+      "hint": "I slide along a rod.",
+      "explanation": "A curtain covers a window for privacy and light control."
+    },
+    {
+      "id": "RIDDLE-0106",
+      "no": 106,
+      "concept": "riddle:carpet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a thick soft covering spread over a floor, warm under bare feet. What am I?",
+      "answer": "Carpet",
+      "aliases": [
+        "carpet",
+        "rug"
+      ],
+      "hint": "I can cover most of a room.",
+      "explanation": "A carpet is a thick textile floor covering."
+    },
+    {
+      "id": "RIDDLE-0107",
+      "no": 107,
+      "concept": "riddle:bathtub",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a large basin you fill with water so you can soak your whole body. What am I?",
+      "answer": "Bathtub",
+      "aliases": [
+        "bathtub",
+        "bath tub",
+        "tub"
+      ],
+      "hint": "I am fixed in a washroom.",
+      "explanation": "A bathtub holds water for bathing the whole body."
+    },
+    {
+      "id": "RIDDLE-0108",
+      "no": 108,
+      "concept": "riddle:shower",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Water sprays down on you from above while you stand and wash. What am I?",
+      "answer": "Shower",
+      "aliases": [
+        "shower",
+        "shower head",
+        "showerhead"
+      ],
+      "hint": "My round face is dotted with many tiny holes.",
+      "explanation": "A shower sprays water over a standing person."
+    },
+    {
+      "id": "RIDDLE-0109",
+      "no": 109,
+      "concept": "riddle:toilet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I have a seat and a bowl of water, and I flush waste away through pipes. What am I?",
+      "answer": "Toilet",
+      "aliases": [
+        "toilet"
+      ],
+      "hint": "The tank behind me refills after a flush.",
+      "explanation": "A toilet flushes human waste into plumbing."
+    },
+    {
+      "id": "RIDDLE-0110",
+      "no": 110,
+      "concept": "riddle:sink",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a fixed bowl with a drain beneath a faucet, where you rinse hands and dishes. What am I?",
+      "answer": "Sink",
+      "aliases": [
+        "sink",
+        "washbasin"
+      ],
+      "hint": "Water runs into me from a tap.",
+      "explanation": "A sink is a drained basin for washing."
+    },
+    {
+      "id": "RIDDLE-0111",
+      "no": 111,
+      "concept": "riddle:faucet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "You turn my handle and water starts or stops flowing into a basin. What am I?",
+      "answer": "Faucet",
+      "aliases": [
+        "faucet",
+        "tap"
+      ],
+      "hint": "My spout points down into a basin.",
+      "explanation": "A faucet controls water flow from a pipe."
+    },
+    {
+      "id": "RIDDLE-0112",
+      "no": 112,
+      "concept": "riddle:bucket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am an open container with a handle, used to carry water or sand. What am I?",
+      "answer": "Bucket",
+      "aliases": [
+        "bucket",
+        "pail"
+      ],
+      "hint": "My curved handle rises above my rim when I am carried.",
+      "explanation": "A bucket is a handled container for carrying liquids or loose material."
+    },
+    {
+      "id": "RIDDLE-0113",
+      "no": 113,
+      "concept": "riddle:mop",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My strands or cloth head get wet so I can wash a dirty floor. What am I?",
+      "answer": "Mop",
+      "aliases": [
+        "mop"
+      ],
+      "hint": "I work with a container of soapy water.",
+      "explanation": "A mop washes floors with a wet absorbent head."
+    },
+    {
+      "id": "RIDDLE-0114",
+      "no": 114,
+      "concept": "riddle:vacuum-cleaner",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I hum loudly and suck dust and crumbs from floors into my body. What am I?",
+      "answer": "Vacuum cleaner",
+      "aliases": [
+        "vacuum cleaner",
+        "vacuum"
+      ],
+      "hint": "My hose reaches into corners.",
+      "explanation": "A vacuum cleaner uses suction to remove dust and debris."
+    },
+    {
+      "id": "RIDDLE-0115",
+      "no": 115,
+      "concept": "riddle:washing-machine",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I fill with water and detergent, tumble your clothes, then spin them nearly dry. What am I?",
+      "answer": "Washing machine",
+      "aliases": [
+        "washing machine"
+      ],
+      "hint": "I vibrate while spinning clothes at the end of a cycle.",
+      "explanation": "A washing machine launders clothes with water, detergent, and spinning."
+    },
+    {
+      "id": "RIDDLE-0116",
+      "no": 116,
+      "concept": "riddle:iron",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My hot flat sole glides over fabric to press out wrinkles. What am I?",
+      "answer": "Iron",
+      "aliases": [
+        "iron",
+        "clothes iron"
+      ],
+      "hint": "Steam may rise from me.",
+      "explanation": "An iron presses clothes smooth with a heated flat plate."
+    },
+    {
+      "id": "RIDDLE-0117",
+      "no": 117,
+      "concept": "riddle:clothes-hanger",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My hook holds me on a rail while my sloped shoulders carry a shirt. What am I?",
+      "answer": "Clothes hanger",
+      "aliases": [
+        "clothes hanger",
+        "hanger"
+      ],
+      "hint": "I keep garments from creasing in storage.",
+      "explanation": "A clothes hanger suspends a garment by its shoulders."
+    },
+    {
+      "id": "RIDDLE-0118",
+      "no": 118,
+      "concept": "riddle:trash-can",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I stand in a corner with a lid, collecting wrappers, peels, and other waste. What am I?",
+      "answer": "Trash can",
+      "aliases": [
+        "trash can",
+        "rubbish bin",
+        "garbage can"
+      ],
+      "hint": "The liner inside me is replaced when I am full.",
+      "explanation": "A trash can is a container for discarded waste."
+    },
+    {
+      "id": "RIDDLE-0119",
+      "no": 119,
+      "concept": "riddle:ladder",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "I am portable, with two sides and rungs, leaned or opened so you can climb to a high shelf. What am I?",
+      "answer": "Ladder",
+      "aliases": [
+        "ladder"
+      ],
+      "hint": "I am not fixed like steps in a house.",
+      "explanation": "A ladder has rungs for climbing to reach high places."
+    },
+    {
+      "id": "RIDDLE-0120",
+      "no": 120,
+      "concept": "riddle:dustpan",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a flat scoop with a handle that receives sweepings from a brush. What am I?",
+      "answer": "Dustpan",
+      "aliases": [
+        "dustpan"
+      ],
+      "hint": "My thin lip lies flat on the floor so sweepings slide up easily.",
+      "explanation": "A dustpan collects swept dirt for disposal."
+    },
+    {
+      "id": "RIDDLE-0121",
+      "no": 121,
+      "concept": "riddle:watering-can",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My spout ends in a rose head that sprinkles gentle rain over garden plants. What am I?",
+      "answer": "Watering can",
+      "aliases": [
+        "watering can"
+      ],
+      "hint": "My perforated head is removable for a stronger stream.",
+      "explanation": "A watering can sprinkles water over plants through its spout."
+    },
+    {
+      "id": "RIDDLE-0122",
+      "no": 122,
+      "concept": "riddle:screwdriver",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My tip fits a slot or cross so you can turn threaded fasteners in or out. What am I?",
+      "answer": "Screwdriver",
+      "aliases": [
+        "screwdriver"
+      ],
+      "hint": "My tips come flat or cross-shaped.",
+      "explanation": "A screwdriver turns screws by fitting their head."
+    },
+    {
+      "id": "RIDDLE-0123",
+      "no": 123,
+      "concept": "riddle:wrench",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My sliding jaw grips nuts and bolts so you can tighten or loosen them. What am I?",
+      "answer": "Adjustable wrench",
+      "aliases": [
+        "wrench",
+        "spanner",
+        "adjustable wrench"
+      ],
+      "hint": "A small knurled wheel moves my jaw.",
+      "explanation": "An adjustable wrench grips and turns nuts and bolts."
+    },
+    {
+      "id": "RIDDLE-0124",
+      "no": 124,
+      "concept": "riddle:pliers",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My two handles close metal jaws that grip, bend, or cut wire. What am I?",
+      "answer": "Pliers",
+      "aliases": [
+        "pliers"
+      ],
+      "hint": "The hinge in my middle multiplies squeezing force.",
+      "explanation": "Pliers use hinged jaws to grip or cut material."
+    },
+    {
+      "id": "RIDDLE-0125",
+      "no": 125,
+      "concept": "riddle:saw",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My toothed blade moves back and forth to cut through wood. What am I?",
+      "answer": "Saw",
+      "aliases": [
+        "saw",
+        "handsaw"
+      ],
+      "hint": "My teeth tear wood fibers with every stroke.",
+      "explanation": "A saw cuts material with a toothed blade."
+    },
+    {
+      "id": "RIDDLE-0126",
+      "no": 126,
+      "concept": "riddle:drill",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My rotating bit makes round holes in wood, metal, or walls. What am I?",
+      "answer": "Drill",
+      "aliases": [
+        "drill",
+        "power drill"
+      ],
+      "hint": "Interchangeable bits determine the width of my holes.",
+      "explanation": "A drill makes holes with a rotating bit."
+    },
+    {
+      "id": "RIDDLE-0127",
+      "no": 127,
+      "concept": "riddle:nail",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "I am a pointed steel pin hammered into wood to hold boards together. What am I?",
+      "answer": "Nail",
+      "aliases": [
+        "nail",
+        "metal nail"
+      ],
+      "hint": "I have a flat head at one end.",
+      "explanation": "A nail is driven into wood to fasten pieces together."
+    },
+    {
+      "id": "RIDDLE-0128",
+      "no": 128,
+      "concept": "riddle:screw",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My spiral thread bites into wood as you turn me, holding parts tightly. What am I?",
+      "answer": "Screw",
+      "aliases": [
+        "screw"
+      ],
+      "hint": "I can be removed by turning the other way.",
+      "explanation": "A screw fastens material with its helical thread."
+    },
+    {
+      "id": "RIDDLE-0129",
+      "no": 129,
+      "concept": "riddle:tape-measure",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My marked flexible strip pulls out to show length, then snaps back into its case. What am I?",
+      "answer": "Tape measure",
+      "aliases": [
+        "tape measure",
+        "measuring tape"
+      ],
+      "hint": "A metal hook at my end catches the edge of the object.",
+      "explanation": "A tape measure extends a marked strip to measure length."
+    },
+    {
+      "id": "RIDDLE-0130",
+      "no": 130,
+      "concept": "riddle:paintbrush",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My bristles on a handle spread color smoothly over a wall or canvas. What am I?",
+      "answer": "Paintbrush",
+      "aliases": [
+        "paintbrush"
+      ],
+      "hint": "My bristles leave stroke marks in a still-wet coat.",
+      "explanation": "A paintbrush applies paint with its bristles."
+    },
+    {
+      "id": "RIDDLE-0131",
+      "no": 131,
+      "concept": "riddle:sandpaper",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "My rough gritty sheet is rubbed over wood to make it smooth. What am I?",
+      "answer": "Sandpaper",
+      "aliases": [
+        "sandpaper"
+      ],
+      "hint": "I come in coarse and fine grades.",
+      "explanation": "Sandpaper smooths surfaces with abrasive grit."
+    },
+    {
+      "id": "RIDDLE-0132",
+      "no": 132,
+      "concept": "riddle:glue",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "I am a sticky substance that bonds paper or wood together as I dry. What am I?",
+      "answer": "Glue",
+      "aliases": [
+        "glue",
+        "adhesive"
+      ],
+      "hint": "I must be left to dry so the bond grows strong.",
+      "explanation": "Glue adheres materials together as it sets."
+    },
+    {
+      "id": "RIDDLE-0133",
+      "no": 133,
+      "concept": "riddle:adhesive-tape",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "I am a transparent strip on a roll, torn off to seal a box or mend paper. What am I?",
+      "answer": "Adhesive tape",
+      "aliases": [
+        "adhesive tape",
+        "tape",
+        "sticky tape",
+        "clear tape"
+      ],
+      "hint": "My coated side bonds to surfaces; my other side stays smooth.",
+      "explanation": "Adhesive tape seals or joins with a sticky strip."
+    },
+    {
+      "id": "RIDDLE-0134",
+      "no": 134,
+      "concept": "riddle:stapler",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "You press my top and I drive a small bent wire through sheets to bind them. What am I?",
+      "answer": "Stapler",
+      "aliases": [
+        "stapler"
+      ],
+      "hint": "My refill is a strip of small joined wires.",
+      "explanation": "A stapler binds paper sheets with metal staples."
+    },
+    {
+      "id": "RIDDLE-0135",
+      "no": 135,
+      "concept": "riddle:eraser",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "You move me back and forth over pencil marks and they fade away from the page. What am I?",
+      "answer": "Eraser",
+      "aliases": [
+        "eraser",
+        "rubber"
+      ],
+      "hint": "I leave small crumbs behind.",
+      "explanation": "An eraser removes pencil marks by rubbing."
+    },
+    {
+      "id": "RIDDLE-0136",
+      "no": 136,
+      "concept": "riddle:ruler",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "My straight marked edge helps you measure centimeters and draw neat lines. What am I?",
+      "answer": "Ruler",
+      "aliases": [
+        "ruler"
+      ],
+      "hint": "I am often thirty centimeters long.",
+      "explanation": "A ruler measures length and guides straight lines."
+    },
+    {
+      "id": "RIDDLE-0137",
+      "no": 137,
+      "concept": "riddle:backpack",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Two straps let you carry books and supplies behind your shoulders. What am I?",
+      "answer": "Backpack",
+      "aliases": [
+        "backpack",
+        "rucksack"
+      ],
+      "hint": "My side pocket often holds a water bottle.",
+      "explanation": "A backpack is carried on the back with two shoulder straps."
+    },
+    {
+      "id": "RIDDLE-0138",
+      "no": 138,
+      "concept": "riddle:wallet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I fold shut in your pocket, holding cash, cards, and an identity card. What am I?",
+      "answer": "Wallet",
+      "aliases": [
+        "wallet"
+      ],
+      "hint": "You open me at the checkout.",
+      "explanation": "A wallet holds money and cards in a pocket."
+    },
+    {
+      "id": "RIDDLE-0139",
+      "no": 139,
+      "concept": "riddle:suitcase",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I am a large container with a handle and wheels, packed with clothes for a trip. What am I?",
+      "answer": "Suitcase",
+      "aliases": [
+        "suitcase"
+      ],
+      "hint": "A baggage tag often hangs on me during long trips.",
+      "explanation": "A suitcase carries clothes and belongings while traveling."
+    },
+    {
+      "id": "RIDDLE-0140",
+      "no": 140,
+      "concept": "riddle:sunglasses",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "My dark lenses shield your eyes from bright daylight while you still see through them. What am I?",
+      "answer": "Sunglasses",
+      "aliases": [
+        "sunglasses"
+      ],
+      "hint": "My frame and arms rest on your nose and ears.",
+      "explanation": "Sunglasses reduce glare with tinted lenses."
+    },
+    {
+      "id": "RIDDLE-0141",
+      "no": 141,
+      "concept": "riddle:wristwatch",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I strap around your lower arm and show the hour wherever you go. What am I?",
+      "answer": "Wristwatch",
+      "aliases": [
+        "wristwatch",
+        "watch"
+      ],
+      "hint": "My strap holds me in place all day.",
+      "explanation": "A wristwatch tells time while worn on the wrist."
+    },
+    {
+      "id": "RIDDLE-0142",
+      "no": 142,
+      "concept": "riddle:necklace",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a chain or cord looped above the shoulders, sometimes with a pendant. What am I?",
+      "answer": "Necklace",
+      "aliases": [
+        "necklace"
+      ],
+      "hint": "A small clasp at the back joins my two ends.",
+      "explanation": "A necklace is jewelry worn around the neck."
+    },
+    {
+      "id": "RIDDLE-0143",
+      "no": 143,
+      "concept": "riddle:bracelet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a decorative circle worn around the wrist. What am I?",
+      "answer": "Bracelet",
+      "aliases": [
+        "bracelet"
+      ],
+      "hint": "I slip over the hand or clasp at the wrist.",
+      "explanation": "A bracelet is jewelry worn around the wrist."
+    },
+    {
+      "id": "RIDDLE-0144",
+      "no": 144,
+      "concept": "riddle:ring",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a small metal circle worn on a finger, sometimes set with a gem. What am I?",
+      "answer": "Ring",
+      "aliases": [
+        "ring"
+      ],
+      "hint": "I slide onto one digit.",
+      "explanation": "A ring is a circular band worn on a finger."
+    },
+    {
+      "id": "RIDDLE-0145",
+      "no": 145,
+      "concept": "riddle:belt",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a strap with a buckle that holds trousers up around your middle. What am I?",
+      "answer": "Belt",
+      "aliases": [
+        "belt"
+      ],
+      "hint": "You tighten me by one hole.",
+      "explanation": "A belt fastens around the waist to hold clothing up."
+    },
+    {
+      "id": "RIDDLE-0146",
+      "no": 146,
+      "concept": "riddle:socks",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "We are a soft pair worn on your feet inside shoes. What am I?",
+      "answer": "Socks",
+      "aliases": [
+        "socks",
+        "sock"
+      ],
+      "hint": "We keep feet warm and absorb sweat.",
+      "explanation": "Socks are soft coverings worn on the feet."
+    },
+    {
+      "id": "RIDDLE-0147",
+      "no": 147,
+      "concept": "riddle:jacket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a short outer garment reaching the hips, with sleeves and a zip, worn over a shirt in cool weather. What am I?",
+      "answer": "Jacket",
+      "aliases": [
+        "jacket"
+      ],
+      "hint": "My zip opens as the weather warms.",
+      "explanation": "A jacket is a short outer coat with sleeves."
+    },
+    {
+      "id": "RIDDLE-0148",
+      "no": 148,
+      "concept": "riddle:dress",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a one-piece garment where the top and skirt are joined together. What am I?",
+      "answer": "Dress",
+      "aliases": [
+        "dress"
+      ],
+      "hint": "I am worn with no separate bottoms.",
+      "explanation": "A dress combines a bodice and skirt in one garment."
+    },
+    {
+      "id": "RIDDLE-0149",
+      "no": 149,
+      "concept": "riddle:shirt",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I cover your upper body, with a collar and buttons down the front. What am I?",
+      "answer": "Shirt",
+      "aliases": [
+        "shirt"
+      ],
+      "hint": "My buttons unfasten one by one from top to bottom.",
+      "explanation": "A shirt is a collared upper-body garment with buttons."
+    },
+    {
+      "id": "RIDDLE-0150",
+      "no": 150,
+      "concept": "riddle:trousers",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I have two legs of cloth running from your waist to your ankles. What am I?",
+      "answer": "Trousers",
+      "aliases": [
+        "trousers",
+        "pants"
+      ],
+      "hint": "My button and zip sit at the front waist.",
+      "explanation": "Trousers cover each leg separately from waist to ankle."
+    },
+    {
+      "id": "RIDDLE-0151",
+      "no": 151,
+      "concept": "riddle:skirt",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I hang from the waist around both legs, with no separate leg tubes. What am I?",
+      "answer": "Skirt",
+      "aliases": [
+        "skirt"
+      ],
+      "hint": "I may swirl when you spin.",
+      "explanation": "A skirt hangs from the waist around the legs."
+    },
+    {
+      "id": "RIDDLE-0152",
+      "no": 152,
+      "concept": "riddle:scarf",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a long strip of cloth wrapped around the neck for warmth or style. What am I?",
+      "answer": "Scarf",
+      "aliases": [
+        "scarf"
+      ],
+      "hint": "My ends hang down the chest.",
+      "explanation": "A scarf wraps around the neck for warmth or decoration."
+    },
+    {
+      "id": "RIDDLE-0153",
+      "no": 153,
+      "concept": "riddle:tie",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a long narrow cloth knotted at the collar of a formal shirt. What am I?",
+      "answer": "Tie",
+      "aliases": [
+        "tie",
+        "necktie"
+      ],
+      "hint": "My wide end hangs down the chest.",
+      "explanation": "A tie is knotted at the collar as formal neckwear."
+    },
+    {
+      "id": "RIDDLE-0154",
+      "no": 154,
+      "concept": "riddle:apron",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I cover the front of your clothes to protect them while you cook. What am I?",
+      "answer": "Apron",
+      "aliases": [
+        "apron"
+      ],
+      "hint": "I tie behind your back.",
+      "explanation": "An apron protects clothing during cooking or work."
+    },
+    {
+      "id": "RIDDLE-0155",
+      "no": 155,
+      "concept": "riddle:pajamas",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "I am a loose matching top and bottom worn for sleeping at night. What am I?",
+      "answer": "Pajamas",
+      "aliases": [
+        "pajamas",
+        "pyjamas"
+      ],
+      "hint": "My fabric is soft and loose for rolling over comfortably.",
+      "explanation": "Pajamas are loose garments worn for sleeping."
+    },
+    {
+      "id": "RIDDLE-0156",
+      "no": 156,
+      "concept": "riddle:boots",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "We are sturdy footwear rising over the ankles, ready for mud or rain. What am I?",
+      "answer": "Boots",
+      "aliases": [
+        "boots",
+        "boot"
+      ],
+      "hint": "Our soles have deep tread.",
+      "explanation": "Boots are sturdy footwear covering the ankle and above."
+    },
+    {
+      "id": "RIDDLE-0157",
+      "no": 157,
+      "concept": "riddle:sandals",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "We are open footwear held by straps, leaving the toes visible. What am I?",
+      "answer": "Sandals",
+      "aliases": [
+        "sandals",
+        "sandal"
+      ],
+      "hint": "Straps between the toes or across the top of the foot hold me on.",
+      "explanation": "Sandals are open footwear with straps over the foot."
+    },
+    {
+      "id": "RIDDLE-0158",
+      "no": 158,
+      "concept": "riddle:helmet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "My hard shell covers your head to protect it in a fall from a motorcycle or bicycle. What am I?",
+      "answer": "Helmet",
+      "aliases": [
+        "helmet"
+      ],
+      "hint": "A strap fastens under your chin.",
+      "explanation": "A helmet protects the head with a hard shell."
+    },
+    {
+      "id": "RIDDLE-0159",
+      "no": 159,
+      "concept": "riddle:toothpaste",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I am a minty cream in a tube, squeezed onto a brush to clean your mouth. What am I?",
+      "answer": "Toothpaste",
+      "aliases": [
+        "toothpaste"
+      ],
+      "hint": "A pea-sized amount is enough.",
+      "explanation": "Toothpaste is a cleaning paste used with a toothbrush."
+    },
+    {
+      "id": "RIDDLE-0160",
+      "no": 160,
+      "concept": "riddle:shampoo",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I am a liquid in a bottle that lathers as you wash your hair. What am I?",
+      "answer": "Shampoo",
+      "aliases": [
+        "shampoo"
+      ],
+      "hint": "My lather lifts oil and dirt from the scalp.",
+      "explanation": "Shampoo cleans hair with lather."
+    },
+    {
+      "id": "RIDDLE-0161",
+      "no": 161,
+      "concept": "riddle:hair-dryer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I blow hot air until wet strands on your head lose their dampness. What am I?",
+      "answer": "Hair dryer",
+      "aliases": [
+        "hair dryer",
+        "hairdryer"
+      ],
+      "hint": "My heat and speed settings can be chosen.",
+      "explanation": "A hair dryer dries hair with heated airflow."
+    },
+    {
+      "id": "RIDDLE-0162",
+      "no": 162,
+      "concept": "riddle:razor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "My sharp edge glides over skin to remove beard or stubble. What am I?",
+      "answer": "Razor",
+      "aliases": [
+        "razor"
+      ],
+      "hint": "Handle me carefully to avoid nicks.",
+      "explanation": "A razor shaves hair from skin with a sharp blade."
+    },
+    {
+      "id": "RIDDLE-0163",
+      "no": 163,
+      "concept": "riddle:nail-clippers",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "My small lever presses curved blades that trim the hard tips of your fingers. What am I?",
+      "answer": "Nail clippers",
+      "aliases": [
+        "nail clippers",
+        "nail clipper"
+      ],
+      "hint": "Small curved pieces fall each time I press.",
+      "explanation": "Nail clippers trim fingernails with curved blades."
+    },
+    {
+      "id": "RIDDLE-0164",
+      "no": 164,
+      "concept": "riddle:earrings",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "We are small ornaments worn on the soft lobes at the sides of the head, usually as a matching pair. What am I?",
+      "answer": "Earrings",
+      "aliases": [
+        "earrings",
+        "earring"
+      ],
+      "hint": "We may dangle or sit as studs.",
+      "explanation": "Earrings are jewelry worn on the ears."
+    },
+    {
+      "id": "RIDDLE-0165",
+      "no": 165,
+      "concept": "riddle:perfume",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I am a scented liquid sprayed on the neck or wrist to smell pleasant. What am I?",
+      "answer": "Perfume",
+      "aliases": [
+        "perfume"
+      ],
+      "hint": "A little of me goes a long way.",
+      "explanation": "Perfume is a fragrant liquid applied to skin or clothing."
+    },
+    {
+      "id": "RIDDLE-0166",
+      "no": 166,
+      "concept": "riddle:plate",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am flat and round, holding a serving of food at the table. What am I?",
+      "answer": "Plate",
+      "aliases": [
+        "plate"
+      ],
+      "hint": "Rice and side dishes sit on me.",
+      "explanation": "A plate is a flat dish for serving food."
+    },
+    {
+      "id": "RIDDLE-0167",
+      "no": 167,
+      "concept": "riddle:bowl",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am deep and curved, holding soup or cereal without spilling. What am I?",
+      "answer": "Bowl",
+      "aliases": [
+        "bowl"
+      ],
+      "hint": "A spoon often rests on my rim.",
+      "explanation": "A bowl is a deep round container for food or liquid."
+    },
+    {
+      "id": "RIDDLE-0168",
+      "no": 168,
+      "concept": "riddle:cup",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I hold hot tea or coffee and have a handle so your fingers stay cool. What am I?",
+      "answer": "Cup",
+      "aliases": [
+        "cup"
+      ],
+      "hint": "I often sit on a saucer.",
+      "explanation": "A cup holds hot drinks and usually has a handle."
+    },
+    {
+      "id": "RIDDLE-0169",
+      "no": 169,
+      "concept": "riddle:drinking-glass",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a transparent container with no handle, filled with water or juice. What am I?",
+      "answer": "Drinking glass",
+      "aliases": [
+        "drinking glass",
+        "glass"
+      ],
+      "hint": "You can see how full I am through my wall.",
+      "explanation": "A drinking glass is a handleless container for beverages."
+    },
+    {
+      "id": "RIDDLE-0170",
+      "no": 170,
+      "concept": "riddle:knife",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My sharp blade and handle let you slice bread, fruit, or meat. What am I?",
+      "answer": "Knife",
+      "aliases": [
+        "knife"
+      ],
+      "hint": "My edge is sharpened so slicing stays easy.",
+      "explanation": "A knife cuts with a sharp blade and handle."
+    },
+    {
+      "id": "RIDDLE-0171",
+      "no": 171,
+      "concept": "riddle:chopsticks",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "We are a pair of slender rods pinched together to lift noodles and rice. What am I?",
+      "answer": "Chopsticks",
+      "aliases": [
+        "chopsticks"
+      ],
+      "hint": "We are used as a pair, never alone.",
+      "explanation": "Chopsticks are paired sticks used to pick up food."
+    },
+    {
+      "id": "RIDDLE-0172",
+      "no": 172,
+      "concept": "riddle:frying-pan",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am shallow with a long handle, used to cook eggs in oil over heat. What am I?",
+      "answer": "Frying pan",
+      "aliases": [
+        "frying pan",
+        "pan",
+        "skillet"
+      ],
+      "hint": "Oil sizzles on my flat base.",
+      "explanation": "A frying pan cooks food in a shallow layer of oil or fat."
+    },
+    {
+      "id": "RIDDLE-0173",
+      "no": 173,
+      "concept": "riddle:cooking-pot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am deep with a lid and two side handles, used to boil soup or stew. What am I?",
+      "answer": "Cooking pot",
+      "aliases": [
+        "cooking pot",
+        "pot"
+      ],
+      "hint": "Steam escapes when my lid lifts.",
+      "explanation": "A cooking pot boils or simmers food in liquid."
+    },
+    {
+      "id": "RIDDLE-0174",
+      "no": 174,
+      "concept": "riddle:kettle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I heat water until it boils, often whistling through my spout. What am I?",
+      "answer": "Kettle",
+      "aliases": [
+        "kettle"
+      ],
+      "hint": "You pour from me into a cup.",
+      "explanation": "A kettle boils water for drinks or cooking."
+    },
+    {
+      "id": "RIDDLE-0175",
+      "no": 175,
+      "concept": "riddle:toaster",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "You drop slices of bread into my slots and I pop them up browned and crisp. What am I?",
+      "answer": "Toaster",
+      "aliases": [
+        "toaster"
+      ],
+      "hint": "My dial sets the browning level.",
+      "explanation": "A toaster browns bread slices with heated elements."
+    },
+    {
+      "id": "RIDDLE-0176",
+      "no": 176,
+      "concept": "riddle:microwave",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My box with a door and turntable heats leftovers quickly using invisible energy. What am I?",
+      "answer": "Microwave",
+      "aliases": [
+        "microwave",
+        "microwave oven"
+      ],
+      "hint": "I beep when the timer ends.",
+      "explanation": "A microwave oven heats food with microwave radiation."
+    },
+    {
+      "id": "RIDDLE-0177",
+      "no": 177,
+      "concept": "riddle:blender",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My spinning blades in a tall jar turn fruit and ice into a smooth drink. What am I?",
+      "answer": "Blender",
+      "aliases": [
+        "blender"
+      ],
+      "hint": "I roar while crushing ice.",
+      "explanation": "A blender liquefies ingredients with rotating blades."
+    },
+    {
+      "id": "RIDDLE-0178",
+      "no": 178,
+      "concept": "riddle:rice-cooker",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I turn white staple grains and water into fluffy servings in a covered vessel, then switch to warm. What am I?",
+      "answer": "Rice cooker",
+      "aliases": [
+        "rice cooker"
+      ],
+      "hint": "A measuring cup comes with me.",
+      "explanation": "A rice cooker cooks rice and keeps it warm."
+    },
+    {
+      "id": "RIDDLE-0179",
+      "no": 179,
+      "concept": "riddle:cutting-board",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "I am a flat slab that protects the counter while you slice vegetables on me. What am I?",
+      "answer": "Cutting board",
+      "aliases": [
+        "cutting board",
+        "chopping board"
+      ],
+      "hint": "Blade marks cover my surface.",
+      "explanation": "A cutting board provides a surface for chopping food."
+    },
+    {
+      "id": "RIDDLE-0180",
+      "no": 180,
+      "concept": "riddle:ladle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My deep small bowl on a long handle scoops soup from a pot to a bowl. What am I?",
+      "answer": "Ladle",
+      "aliases": [
+        "ladle"
+      ],
+      "hint": "My long handle keeps your hand away from hot broth.",
+      "explanation": "A ladle serves soup or sauce with a deep bowl and long handle."
+    },
+    {
+      "id": "RIDDLE-0181",
+      "no": 181,
+      "concept": "riddle:spatula",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "My flat flexible head slides under a pancake to flip it over. What am I?",
+      "answer": "Spatula",
+      "aliases": [
+        "spatula"
+      ],
+      "hint": "My long handle keeps your hand away from a hot pan.",
+      "explanation": "A spatula lifts, flips, or scrapes food with a flat head."
+    },
+    {
+      "id": "RIDDLE-0182",
+      "no": 182,
+      "concept": "riddle:bread",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am baked from dough into a rounded block, sliced for sandwiches or toast. What am I?",
+      "answer": "Bread",
+      "aliases": [
+        "bread",
+        "loaf"
+      ],
+      "hint": "Yeast makes my dough rise before baking.",
+      "explanation": "Bread is a baked food made from flour dough."
+    },
+    {
+      "id": "RIDDLE-0183",
+      "no": 183,
+      "concept": "riddle:butter",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am a pale yellow block churned from cream that melts over hot toast. What am I?",
+      "answer": "Butter",
+      "aliases": [
+        "butter"
+      ],
+      "hint": "I soften at room temperature and harden when cold.",
+      "explanation": "Butter is a dairy spread made by churning cream."
+    },
+    {
+      "id": "RIDDLE-0184",
+      "no": 184,
+      "concept": "riddle:cheese",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am made by curdling milk and sometimes aging it, sliced for burgers or melted over pizza. What am I?",
+      "answer": "Cheese",
+      "aliases": [
+        "cheese"
+      ],
+      "hint": "Some of me has holes.",
+      "explanation": "Cheese is a dairy food made from curdled, aged milk."
+    },
+    {
+      "id": "RIDDLE-0185",
+      "no": 185,
+      "concept": "riddle:honey",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am golden and sweet, gathered from hives built by bees. What am I?",
+      "answer": "Honey",
+      "aliases": [
+        "honey"
+      ],
+      "hint": "I drizzle slowly from a spoon.",
+      "explanation": "Honey is the sweet substance bees produce and store."
+    },
+    {
+      "id": "RIDDLE-0186",
+      "no": 186,
+      "concept": "riddle:jam",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am a sweet spread in a jar, often made from strawberries, smeared on toast. What am I?",
+      "answer": "Jam",
+      "aliases": [
+        "jam",
+        "fruit jam",
+        "preserves"
+      ],
+      "hint": "Sugar helps keep me from spoiling.",
+      "explanation": "Jam is a sweet spread made from fruit and sugar."
+    },
+    {
+      "id": "RIDDLE-0187",
+      "no": 187,
+      "concept": "riddle:banana",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am a curved yellow fruit in a bunch, peeled to reveal soft sweet flesh. What am I?",
+      "answer": "Banana",
+      "aliases": [
+        "banana"
+      ],
+      "hint": "My peel yellows as I ripen and spots brown afterward.",
+      "explanation": "A banana is a curved yellow fruit with peelable skin."
+    },
+    {
+      "id": "RIDDLE-0188",
+      "no": 188,
+      "concept": "riddle:watermelon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am a large fruit with green rind, red juicy flesh, and black seeds. What am I?",
+      "answer": "Watermelon",
+      "aliases": [
+        "watermelon"
+      ],
+      "hint": "Tapping my rind makes a hollow sound.",
+      "explanation": "A watermelon is a large melon with red flesh and dark seeds."
+    },
+    {
+      "id": "RIDDLE-0189",
+      "no": 189,
+      "concept": "riddle:pineapple",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I wear a spiky crown and rough skin over sweet yellow tropical flesh. What am I?",
+      "answer": "Pineapple",
+      "aliases": [
+        "pineapple"
+      ],
+      "hint": "My flesh is sweet, tart, and fibrous.",
+      "explanation": "A pineapple is a tropical fruit with spiky skin and a leafy crown."
+    },
+    {
+      "id": "RIDDLE-0190",
+      "no": 190,
+      "concept": "riddle:carrot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am an orange crunchy root that rabbits are said to love. What am I?",
+      "answer": "Carrot",
+      "aliases": [
+        "carrot"
+      ],
+      "hint": "My green tops grow above ground.",
+      "explanation": "A carrot is an orange taproot vegetable."
+    },
+    {
+      "id": "RIDDLE-0191",
+      "no": 191,
+      "concept": "riddle:potato",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am a brown tuber dug from underground, mashed, baked, or cut into fries. What am I?",
+      "answer": "Potato",
+      "aliases": [
+        "potato"
+      ],
+      "hint": "My eyes sprout if left too long.",
+      "explanation": "A potato is a starchy tuber grown underground."
+    },
+    {
+      "id": "RIDDLE-0192",
+      "no": 192,
+      "concept": "riddle:tomato",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "I am round and red with juicy seeds inside, sliced into salads and cooked into sauce. What am I?",
+      "answer": "Tomato",
+      "aliases": [
+        "tomato"
+      ],
+      "hint": "Botanically I count as a fruit.",
+      "explanation": "A tomato is a red fruit commonly used as a vegetable in cooking."
+    },
+    {
+      "id": "RIDDLE-0193",
+      "no": 193,
+      "concept": "riddle:violin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Four strings stretch over my wooden body, played with a bow while tucked under the chin. What am I?",
+      "answer": "Violin",
+      "aliases": [
+        "violin"
+      ],
+      "hint": "I am the smallest of my string family.",
+      "explanation": "A violin is a four-stringed instrument played with a bow under the chin."
+    },
+    {
+      "id": "RIDDLE-0194",
+      "no": 194,
+      "concept": "riddle:trumpet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "My brass tube ends in a flared bell, and three valves change the notes your lips buzz. What am I?",
+      "answer": "Trumpet",
+      "aliases": [
+        "trumpet"
+      ],
+      "hint": "I announce fanfares brightly.",
+      "explanation": "A trumpet is a brass instrument with valves and a flared bell."
+    },
+    {
+      "id": "RIDDLE-0195",
+      "no": 195,
+      "concept": "riddle:flute",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "You blow across my mouth hole while fingers cover holes along my slender tube. What am I?",
+      "answer": "Flute",
+      "aliases": [
+        "flute"
+      ],
+      "hint": "I am held sideways to play.",
+      "explanation": "A flute produces sound when air is blown across its mouth hole."
+    },
+    {
+      "id": "RIDDLE-0196",
+      "no": 196,
+      "concept": "riddle:harmonica",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "I am small enough for a pocket, and you blow or draw air through my many holes to play tunes. What am I?",
+      "answer": "Harmonica",
+      "aliases": [
+        "harmonica",
+        "mouth organ"
+      ],
+      "hint": "My reeds vibrate inside.",
+      "explanation": "A harmonica sounds free reeds as air passes through its holes."
+    },
+    {
+      "id": "RIDDLE-0197",
+      "no": 197,
+      "concept": "riddle:cello",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "I am a large four-stringed instrument played with a bow while held between the knees, resting on a spike. What am I?",
+      "answer": "Cello",
+      "aliases": [
+        "cello",
+        "violoncello"
+      ],
+      "hint": "My voice is deep and warm.",
+      "explanation": "A cello is a large bowed string instrument played upright between the knees."
+    },
+    {
+      "id": "RIDDLE-0198",
+      "no": 198,
+      "concept": "riddle:harp",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "My triangular frame holds many strings that fingers pluck to make flowing notes. What am I?",
+      "answer": "Harp",
+      "aliases": [
+        "harp"
+      ],
+      "hint": "Angels are pictured playing me.",
+      "explanation": "A harp has many strings stretched on a triangular frame."
+    },
+    {
+      "id": "RIDDLE-0199",
+      "no": 199,
+      "concept": "riddle:saxophone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "My curved brass body uses a reed and keys, and I am a star of jazz bands. What am I?",
+      "answer": "Saxophone",
+      "aliases": [
+        "saxophone",
+        "sax"
+      ],
+      "hint": "My bell points upward at the front.",
+      "explanation": "A saxophone is a single-reed woodwind with a curved brass body."
+    },
+    {
+      "id": "RIDDLE-0200",
+      "no": 200,
+      "concept": "riddle:xylophone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "My tuned wooden bars are struck with mallets, each bar giving a different pitch. What am I?",
+      "answer": "Xylophone",
+      "aliases": [
+        "xylophone"
+      ],
+      "hint": "Longer bars sound lower.",
+      "explanation": "A xylophone sounds tuned wooden bars struck with mallets."
+    },
+    {
+      "id": "RIDDLE-0201",
+      "no": 201,
+      "concept": "riddle:rain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "I fall from the sky in drops, wetting the ground and forming puddles. What am I?",
+      "answer": "Rain",
+      "aliases": [
+        "rain"
+      ],
+      "hint": "Dark clouds often signal my arrival.",
+      "explanation": "Rain is water falling from clouds to the ground."
+    },
+    {
+      "id": "RIDDLE-0202",
+      "no": 202,
+      "concept": "riddle:thunder",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "My rumbling sound is heard after a flash of light in the sky during a storm. What am I?",
+      "answer": "Thunder",
+      "aliases": [
+        "thunder"
+      ],
+      "hint": "I am the sound, not the light.",
+      "explanation": "Thunder is the sound produced by lightning."
+    },
+    {
+      "id": "RIDDLE-0203",
+      "no": 203,
+      "concept": "riddle:fog",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "I make roads look white and blurry on a cold morning, though I am only tiny droplets floating near the ground. What am I?",
+      "answer": "Fog",
+      "aliases": [
+        "fog"
+      ],
+      "hint": "Visibility shrinks when I arrive.",
+      "explanation": "Fog is tiny water droplets floating near the ground."
+    },
+    {
+      "id": "RIDDLE-0204",
+      "no": 204,
+      "concept": "riddle:dew",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "In the morning I cling as tiny drops on leaves and grass, even though nothing fell from the sky overnight. What am I?",
+      "answer": "Dew",
+      "aliases": [
+        "dew"
+      ],
+      "hint": "I form when surfaces cool overnight.",
+      "explanation": "Dew forms when water vapor condenses on cool surfaces."
+    },
+    {
+      "id": "RIDDLE-0205",
+      "no": 205,
+      "concept": "riddle:hail",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Hard frozen pellets the size of pebbles fall from storm clouds and can damage roofs and crops. What am I?",
+      "answer": "Hail",
+      "aliases": [
+        "hail"
+      ],
+      "hint": "My pellets clatter loudly on metal roofs.",
+      "explanation": "Hail is pellets of ice falling from storm clouds."
+    },
+    {
+      "id": "RIDDLE-0206",
+      "no": 206,
+      "concept": "riddle:ocean",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a vast expanse of salt water separating continents. What am I?",
+      "answer": "Ocean",
+      "aliases": [
+        "ocean"
+      ],
+      "hint": "Ships cross me for days.",
+      "explanation": "An ocean is a vast expanse of salt water."
+    },
+    {
+      "id": "RIDDLE-0207",
+      "no": 207,
+      "concept": "riddle:lake",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a large natural basin of water surrounded by land on all sides. What am I?",
+      "answer": "Lake",
+      "aliases": [
+        "lake"
+      ],
+      "hint": "Small boats can sail on my surface.",
+      "explanation": "A lake is a body of water surrounded by land."
+    },
+    {
+      "id": "RIDDLE-0208",
+      "no": 208,
+      "concept": "riddle:waterfall",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "A rushing stream plunges from a high cliff into a pool below with a roaring sound. What am I?",
+      "answer": "Waterfall",
+      "aliases": [
+        "waterfall"
+      ],
+      "hint": "Gravity pulls me down at the edge of a stream.",
+      "explanation": "A waterfall is water plunging from a height."
+    },
+    {
+      "id": "RIDDLE-0209",
+      "no": 209,
+      "concept": "riddle:island",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a piece of earth whose every edge is surrounded by water. What am I?",
+      "answer": "Island",
+      "aliases": [
+        "island"
+      ],
+      "hint": "You need a boat or a plane to reach me from a continent.",
+      "explanation": "An island is land surrounded by water."
+    },
+    {
+      "id": "RIDDLE-0210",
+      "no": 210,
+      "concept": "riddle:desert",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a very dry region rarely visited by drops from the sky; some of me is wide sand with scorching days. What am I?",
+      "answer": "Desert",
+      "aliases": [
+        "desert"
+      ],
+      "hint": "Camels are suited to living where I am.",
+      "explanation": "A desert is a dry region with very little rainfall."
+    },
+    {
+      "id": "RIDDLE-0211",
+      "no": 211,
+      "concept": "riddle:forest",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a wide area filled with dense trees where many wild animals shelter. What am I?",
+      "answer": "Forest",
+      "aliases": [
+        "forest"
+      ],
+      "hint": "A leafy canopy above me shades a damp floor.",
+      "explanation": "A forest is a wide area filled with trees."
+    },
+    {
+      "id": "RIDDLE-0212",
+      "no": 212,
+      "concept": "riddle:cave",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a natural dark chamber inside a rocky hill, where bats hang from my ceiling. What am I?",
+      "answer": "Cave",
+      "aliases": [
+        "cave"
+      ],
+      "hint": "The air inside me stays cool and damp all year.",
+      "explanation": "A cave is a natural chamber in rock or a hill."
+    },
+    {
+      "id": "RIDDLE-0213",
+      "no": 213,
+      "concept": "riddle:volcano",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a towering peak that sometimes erupts and spews hot lava from deep underground. What am I?",
+      "answer": "Volcano",
+      "aliases": [
+        "volcano"
+      ],
+      "hint": "My eruption can cover the sky with ash.",
+      "explanation": "A volcano can erupt and release lava."
+    },
+    {
+      "id": "RIDDLE-0214",
+      "no": 214,
+      "concept": "riddle:earthquake",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "The ground shakes violently, buildings sway, and dishes rattle with nobody touching them. What am I?",
+      "answer": "Earthquake",
+      "aliases": [
+        "earthquake"
+      ],
+      "hint": "Moving plates below the surface cause me.",
+      "explanation": "An earthquake is ground shaking from moving plates."
+    },
+    {
+      "id": "RIDDLE-0215",
+      "no": 215,
+      "concept": "riddle:wave",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a rolling swell on the sea surface that travels toward the shore and breaks at its edge. What am I?",
+      "answer": "Wave",
+      "aliases": [
+        "wave"
+      ],
+      "hint": "Surfers ride me.",
+      "explanation": "A wave is a swell of sea water moving toward shore."
+    },
+    {
+      "id": "RIDDLE-0216",
+      "no": 216,
+      "concept": "riddle:beach",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am the sandy shore where land meets the sea, where people sunbathe and play in the sand. What am I?",
+      "answer": "Beach",
+      "aliases": [
+        "beach"
+      ],
+      "hint": "Waves break at my edge.",
+      "explanation": "A beach is the shore where land meets the sea."
+    },
+    {
+      "id": "RIDDLE-0217",
+      "no": 217,
+      "concept": "riddle:glacier",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a giant frozen mass moving very slowly down a valley over many years. What am I?",
+      "answer": "Glacier",
+      "aliases": [
+        "glacier"
+      ],
+      "hint": "I form from snow compacted over centuries.",
+      "explanation": "A glacier is a large mass of ice moving slowly."
+    },
+    {
+      "id": "RIDDLE-0218",
+      "no": 218,
+      "concept": "riddle:valley",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a long hollow between two mountain ranges, often with a river along my floor. What am I?",
+      "answer": "Valley",
+      "aliases": [
+        "valley"
+      ],
+      "hint": "Mountain walls rise on both my sides.",
+      "explanation": "A valley is a hollow between mountain ranges."
+    },
+    {
+      "id": "RIDDLE-0219",
+      "no": 219,
+      "concept": "riddle:cliff",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am a steep rock wall rising at the edge of the sea or a ravine. What am I?",
+      "answer": "Cliff",
+      "aliases": [
+        "cliff"
+      ],
+      "hint": "Seabirds often nest in cracks in my wall.",
+      "explanation": "A cliff is a steep rock wall."
+    },
+    {
+      "id": "RIDDLE-0220",
+      "no": 220,
+      "concept": "riddle:horizon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am the distant line where the sky seems to meet land or sea, yet you can never reach me. What am I?",
+      "answer": "Horizon",
+      "aliases": [
+        "horizon"
+      ],
+      "hint": "The setting sun seems to sink at my line.",
+      "explanation": "The horizon is the apparent line where sky meets earth."
+    },
+    {
+      "id": "RIDDLE-0221",
+      "no": 221,
+      "concept": "riddle:dawn",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am the first light on the eastern skyline before the sun appears, greeted by crowing roosters. What am I?",
+      "answer": "Dawn",
+      "aliases": [
+        "dawn"
+      ],
+      "hint": "Darkness begins to retreat from the eastern sky when I arrive.",
+      "explanation": "Dawn is the first light before sunrise."
+    },
+    {
+      "id": "RIDDLE-0222",
+      "no": 222,
+      "concept": "riddle:dusk",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am the reddish light in the western sky after the sun sets, before full darkness. What am I?",
+      "answer": "Dusk",
+      "aliases": [
+        "dusk"
+      ],
+      "hint": "Streetlights come on as my light fades.",
+      "explanation": "Dusk is the light after the sun sets."
+    },
+    {
+      "id": "RIDDLE-0223",
+      "no": 223,
+      "concept": "riddle:season",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "I am a stretch of several months with a typical weather pattern, such as wet or dry, changing through the year. What am I?",
+      "answer": "Season",
+      "aliases": [
+        "season"
+      ],
+      "hint": "Many countries have four of me in a year.",
+      "explanation": "A season is a stretch of months with a typical weather pattern."
+    },
+    {
+      "id": "RIDDLE-0224",
+      "no": 224,
+      "concept": "riddle:tide",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "The sea surface rises and falls regularly following the pull of the moon, often twice a day. What am I?",
+      "answer": "Tide",
+      "aliases": [
+        "tide"
+      ],
+      "hint": "Fishermen check my schedule before sailing.",
+      "explanation": "The tide is the regular rise and fall of the sea surface."
+    },
+    {
+      "id": "RIDDLE-0225",
+      "no": 225,
+      "concept": "riddle:sand",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "I am very fine grains of rock by the sea that feel gritty between your toes. What am I?",
+      "answer": "Sand",
+      "aliases": [
+        "sand"
+      ],
+      "hint": "I am a main ingredient of glass and concrete.",
+      "explanation": "Sand is fine grains of rock."
+    },
+    {
+      "id": "RIDDLE-0226",
+      "no": 226,
+      "concept": "riddle:compass",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I have a needle that always points to magnetic north, but I never sew anything. What am I?",
+      "answer": "Compass",
+      "aliases": [
+        "compass"
+      ],
+      "hint": "Sailors and hikers carry me so they do not get lost.",
+      "explanation": "A compass shows direction with a magnetic needle that points north."
+    },
+    {
+      "id": "RIDDLE-0227",
+      "no": 227,
+      "concept": "riddle:lion",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a big cat with a thick mane around my neck, called king of the savanna, and my roar carries far. What am I?",
+      "answer": "Lion",
+      "aliases": [
+        "lion"
+      ],
+      "hint": "The females do most of the hunting for my pride.",
+      "explanation": "A lion is a big cat whose males have a thick mane."
+    },
+    {
+      "id": "RIDDLE-0228",
+      "no": 228,
+      "concept": "riddle:tiger",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a big orange cat with black stripes that hunts alone in Asian forests. What am I?",
+      "answer": "Tiger",
+      "aliases": [
+        "tiger"
+      ],
+      "hint": "My stripes are unique like fingerprints.",
+      "explanation": "A tiger is a big cat with black stripes."
+    },
+    {
+      "id": "RIDDLE-0229",
+      "no": 229,
+      "concept": "riddle:horse",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a four-legged animal with a mane that people ride and that gallops while neighing. What am I?",
+      "answer": "Horse",
+      "aliases": [
+        "horse"
+      ],
+      "hint": "Iron shoes are fitted to my hooves.",
+      "explanation": "A horse is a maned animal commonly ridden."
+    },
+    {
+      "id": "RIDDLE-0230",
+      "no": 230,
+      "concept": "riddle:hourglass",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I measure time with sand falling slowly from an upper chamber to a lower one. What am I?",
+      "answer": "Hourglass",
+      "aliases": [
+        "hourglass"
+      ],
+      "hint": "Flip me over to start counting again.",
+      "explanation": "An hourglass measures time by sand flowing between two glass chambers."
+    },
+    {
+      "id": "RIDDLE-0231",
+      "no": 231,
+      "concept": "riddle:goat",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am small bearded livestock skilled at climbing rocks, and I bleat. What am I?",
+      "answer": "Goat",
+      "aliases": [
+        "goat"
+      ],
+      "hint": "I love jumping onto high places.",
+      "explanation": "A goat is small livestock skilled at climbing."
+    },
+    {
+      "id": "RIDDLE-0232",
+      "no": 232,
+      "concept": "riddle:chicken",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am poultry that clucks while scratching the ground, lays eggs, and whose wings rarely carry me far. What am I?",
+      "answer": "Chicken",
+      "aliases": [
+        "chicken"
+      ],
+      "hint": "My young hatch from eggs.",
+      "explanation": "A chicken is poultry that clucks and lays eggs."
+    },
+    {
+      "id": "RIDDLE-0233",
+      "no": 233,
+      "concept": "riddle:duck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am poultry with a wide flat bill that swims in ponds and says quack. What am I?",
+      "answer": "Duck",
+      "aliases": [
+        "duck"
+      ],
+      "hint": "My webbed feet work like paddles.",
+      "explanation": "A duck is wide-billed poultry that swims."
+    },
+    {
+      "id": "RIDDLE-0234",
+      "no": 234,
+      "concept": "riddle:frog",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a green amphibian that leaps far, has moist skin, and starts life as a tadpole. What am I?",
+      "answer": "Frog",
+      "aliases": [
+        "frog"
+      ],
+      "hint": "I change form completely as I grow up.",
+      "explanation": "A frog is an amphibian that begins as a tadpole."
+    },
+    {
+      "id": "RIDDLE-0235",
+      "no": 235,
+      "concept": "riddle:snake",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a long legless reptile that slithers on the ground and flicks a forked tongue. What am I?",
+      "answer": "Snake",
+      "aliases": [
+        "snake"
+      ],
+      "hint": "Some kinds of me are venomous.",
+      "explanation": "A snake is a long legless reptile."
+    },
+    {
+      "id": "RIDDLE-0236",
+      "no": 236,
+      "concept": "riddle:shark",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a large predatory fish with sharp triangular teeth that swims in the sea. What am I?",
+      "answer": "Shark",
+      "aliases": [
+        "shark"
+      ],
+      "hint": "My dorsal fin often breaks the surface.",
+      "explanation": "A shark is a large predatory fish with sharp teeth."
+    },
+    {
+      "id": "RIDDLE-0237",
+      "no": 237,
+      "concept": "riddle:whale",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a huge sea mammal that breathes through a blowhole on my head and nurses my young. What am I?",
+      "answer": "Whale",
+      "aliases": [
+        "whale"
+      ],
+      "hint": "I breathe with lungs, not gills.",
+      "explanation": "A whale is a sea mammal that nurses its young."
+    },
+    {
+      "id": "RIDDLE-0238",
+      "no": 238,
+      "concept": "riddle:dolphin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a clever sea mammal with a long beak that leaps out of the water and communicates with clicks. What am I?",
+      "answer": "Dolphin",
+      "aliases": [
+        "dolphin"
+      ],
+      "hint": "I use echoes to find prey.",
+      "explanation": "A dolphin is a clever sea mammal with a long beak."
+    },
+    {
+      "id": "RIDDLE-0239",
+      "no": 239,
+      "concept": "riddle:penguin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a black and white seabird that cannot fly, walks upright, and swims swiftly in cold waters. What am I?",
+      "answer": "Penguin",
+      "aliases": [
+        "penguin"
+      ],
+      "hint": "Many of my kind breed in cold southern colonies.",
+      "explanation": "A penguin is a flightless seabird."
+    },
+    {
+      "id": "RIDDLE-0240",
+      "no": 240,
+      "concept": "riddle:owl",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a night predator with large forward-facing eyes that can turn my head up to three-quarters of a circle. What am I?",
+      "answer": "Owl",
+      "aliases": [
+        "owl"
+      ],
+      "hint": "My flight is almost silent.",
+      "explanation": "An owl is a night predator with large eyes."
+    },
+    {
+      "id": "RIDDLE-0241",
+      "no": 241,
+      "concept": "riddle:sieve",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "My body is full of small holes. I hold back the coarse parts and let the fine parts through. What am I?",
+      "answer": "Sieve",
+      "aliases": [
+        "sieve",
+        "sifter"
+      ],
+      "hint": "I am often used for flour.",
+      "explanation": "A sieve separates coarse material from fine material through its small holes."
+    },
+    {
+      "id": "RIDDLE-0242",
+      "no": 242,
+      "concept": "riddle:monkey",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a long-tailed primate that swings through trees and loves eating fruit. What am I?",
+      "answer": "Monkey",
+      "aliases": [
+        "monkey"
+      ],
+      "hint": "My hands grip branches well.",
+      "explanation": "A monkey is a long-tailed primate."
+    },
+    {
+      "id": "RIDDLE-0243",
+      "no": 243,
+      "concept": "riddle:bear",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a large thick-furred mammal with strong claws; some of my kind sleep through winter. What am I?",
+      "answer": "Bear",
+      "aliases": [
+        "bear"
+      ],
+      "hint": "I can stand on my hind legs.",
+      "explanation": "A bear is a large thick-furred mammal."
+    },
+    {
+      "id": "RIDDLE-0244",
+      "no": 244,
+      "concept": "riddle:binoculars",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I have two glass eyes that make distant birds look close, but I cannot blink. What am I?",
+      "answer": "Binoculars",
+      "aliases": [
+        "binoculars"
+      ],
+      "hint": "Birdwatchers hang me around their necks.",
+      "explanation": "Binoculars magnify distant objects through two lens tubes."
+    },
+    {
+      "id": "RIDDLE-0245",
+      "no": 245,
+      "concept": "riddle:deer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a slender-legged forest animal whose males grow branching antlers shed every year. What am I?",
+      "answer": "Deer",
+      "aliases": [
+        "deer"
+      ],
+      "hint": "I am very alert and quick to leap away.",
+      "explanation": "Male deer grow branching antlers shed yearly."
+    },
+    {
+      "id": "RIDDLE-0246",
+      "no": 246,
+      "concept": "riddle:rabbit",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a long-eared animal that hops, has large front teeth, and loves green leaves. What am I?",
+      "answer": "Rabbit",
+      "aliases": [
+        "rabbit"
+      ],
+      "hint": "I dig burrows for shelter.",
+      "explanation": "A rabbit is a long-eared hopping animal."
+    },
+    {
+      "id": "RIDDLE-0247",
+      "no": 247,
+      "concept": "riddle:mouse",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a very small rodent with relatively large ears, a pointed nose, and a long tail that loves cheese in stories. What am I?",
+      "answer": "Mouse",
+      "aliases": [
+        "mouse"
+      ],
+      "hint": "Cats are my natural hunters.",
+      "explanation": "A mouse is a small rodent with a pointed nose."
+    },
+    {
+      "id": "RIDDLE-0248",
+      "no": 248,
+      "concept": "riddle:ant",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a tiny insect living in a colony, lifting loads far heavier than my body, marching in neat lines. What am I?",
+      "answer": "Ant",
+      "aliases": [
+        "ant"
+      ],
+      "hint": "My feelers help me follow scent trails.",
+      "explanation": "An ant is a tiny insect living in colonies."
+    },
+    {
+      "id": "RIDDLE-0249",
+      "no": 249,
+      "concept": "riddle:smoke",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "fire",
+        "air"
+      ],
+      "prompt": "I rise from a fire, drift with the wind, and sting your eyes, yet I have no solid body. What am I?",
+      "answer": "Smoke",
+      "aliases": [
+        "smoke"
+      ],
+      "hint": "I am made of tiny particles carried in hot air.",
+      "explanation": "Smoke is a cloud of tiny particles and gases rising from burning material."
+    },
+    {
+      "id": "RIDDLE-0250",
+      "no": 250,
+      "concept": "riddle:octopus",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "I am a sea animal with eight arms that squirts ink when threatened. What am I?",
+      "answer": "Octopus",
+      "aliases": [
+        "octopus"
+      ],
+      "hint": "I can change the color of my skin.",
+      "explanation": "An octopus is a sea animal with eight arms."
+    },
+    {
+      "id": "RIDDLE-0251",
+      "no": 251,
+      "concept": "riddle:eye",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the round organ on your face that captures light so you can see. What am I?",
+      "answer": "Eye",
+      "aliases": [
+        "eye"
+      ],
+      "hint": "Lids close over me when you sleep.",
+      "explanation": "The eye is the organ of sight."
+    },
+    {
+      "id": "RIDDLE-0252",
+      "no": 252,
+      "concept": "riddle:ear",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the organ on the side of your head that captures sound and helps you keep balance. What am I?",
+      "answer": "Ear",
+      "aliases": [
+        "ear"
+      ],
+      "hint": "The visible outer part is only a small part of me.",
+      "explanation": "The ear is the organ of hearing and balance."
+    },
+    {
+      "id": "RIDDLE-0253",
+      "no": 253,
+      "concept": "riddle:nose",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the bump in the middle of your face that helps you smell and breathe in air. What am I?",
+      "answer": "Nose",
+      "aliases": [
+        "nose"
+      ],
+      "hint": "My two nostrils filter dust.",
+      "explanation": "The nose is the organ of smell."
+    },
+    {
+      "id": "RIDDLE-0254",
+      "no": 254,
+      "concept": "riddle:mouth",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the opening in your face where food goes in and words come out. What am I?",
+      "answer": "Mouth",
+      "aliases": [
+        "mouth"
+      ],
+      "hint": "Lips surround me.",
+      "explanation": "The mouth is the opening where food enters."
+    },
+    {
+      "id": "RIDDLE-0255",
+      "no": 255,
+      "concept": "riddle:teeth",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the row of hard white parts in your mouth that chew food and show when you smile. What am I?",
+      "answer": "Teeth",
+      "aliases": [
+        "teeth"
+      ],
+      "hint": "Brush me twice a day.",
+      "explanation": "Teeth are for chewing food."
+    },
+    {
+      "id": "RIDDLE-0256",
+      "no": 256,
+      "concept": "riddle:hand",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the part at the end of your arm with five fingers that grips and writes. What am I?",
+      "answer": "Hand",
+      "aliases": [
+        "hand"
+      ],
+      "hint": "The palm is my inner side.",
+      "explanation": "The hand is the five-fingered part at the end of the arm."
+    },
+    {
+      "id": "RIDDLE-0257",
+      "no": 257,
+      "concept": "riddle:foot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the lowest part of your body that steps on the ground, tiptoes, and wears shoes. What am I?",
+      "answer": "Foot",
+      "aliases": [
+        "foot"
+      ],
+      "hint": "The heel and toes are parts of me.",
+      "explanation": "The foot is the lowest body part for stepping."
+    },
+    {
+      "id": "RIDDLE-0258",
+      "no": 258,
+      "concept": "riddle:heart",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the muscular organ in your chest that beats to pump blood through your body. What am I?",
+      "answer": "Heart",
+      "aliases": [
+        "heart"
+      ],
+      "hint": "My beat is felt when you run.",
+      "explanation": "The heart pumps blood through the body."
+    },
+    {
+      "id": "RIDDLE-0259",
+      "no": 259,
+      "concept": "riddle:brain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the soft organ inside your skull that thinks, remembers, and controls your body. What am I?",
+      "answer": "Brain",
+      "aliases": [
+        "brain"
+      ],
+      "hint": "I use much energy despite my small weight.",
+      "explanation": "The brain is the center of thought and body control."
+    },
+    {
+      "id": "RIDDLE-0260",
+      "no": 260,
+      "concept": "riddle:hair",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the fine strands growing on your head that can be cut, combed, and dyed. What am I?",
+      "answer": "Hair",
+      "aliases": [
+        "hair"
+      ],
+      "hint": "I shield your scalp from the sun.",
+      "explanation": "Hair is fine strands growing on the head."
+    },
+    {
+      "id": "RIDDLE-0261",
+      "no": 261,
+      "concept": "riddle:skin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the outermost layer of your body that wraps you and feels touch and temperature. What am I?",
+      "answer": "Skin",
+      "aliases": [
+        "skin"
+      ],
+      "hint": "I am the largest organ of your body.",
+      "explanation": "Skin is the outermost layer of the body."
+    },
+    {
+      "id": "RIDDLE-0262",
+      "no": 262,
+      "concept": "riddle:bone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am one hard piece of the framework inside your body that supports you and protects vital organs. What am I?",
+      "answer": "Bone",
+      "aliases": [
+        "bone"
+      ],
+      "hint": "Calcium keeps me strong, and some of me contain marrow.",
+      "explanation": "A bone is a hard piece of the supporting framework of the body."
+    },
+    {
+      "id": "RIDDLE-0263",
+      "no": 263,
+      "concept": "riddle:blood",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the red fluid flowing in vessels carrying oxygen through your body. What am I?",
+      "answer": "Blood",
+      "aliases": [
+        "blood"
+      ],
+      "hint": "My red cells carry oxygen.",
+      "explanation": "Blood carries oxygen through the body."
+    },
+    {
+      "id": "RIDDLE-0264",
+      "no": 264,
+      "concept": "riddle:finger",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am one of four slender parts at the end of your hand beside the thumb, that points and types. What am I?",
+      "answer": "Finger",
+      "aliases": [
+        "finger"
+      ],
+      "hint": "The print on my tip is unique to each person.",
+      "explanation": "A finger is a slender part at the end of the hand."
+    },
+    {
+      "id": "RIDDLE-0265",
+      "no": 265,
+      "concept": "riddle:neck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "I am the body part connecting your head to your shoulders, turning when you look aside. What am I?",
+      "answer": "Neck",
+      "aliases": [
+        "neck"
+      ],
+      "hint": "A scarf wraps around me in cold weather.",
+      "explanation": "The neck connects the head to the shoulders."
+    },
+    {
+      "id": "RIDDLE-0266",
+      "no": 266,
+      "concept": "riddle:time",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I keep moving forward, cannot be repeated, and am measured in seconds, minutes, and hours. What am I?",
+      "answer": "Time",
+      "aliases": [
+        "time"
+      ],
+      "hint": "Everyone gets the same amount of me each day.",
+      "explanation": "Time keeps moving forward and cannot be repeated."
+    },
+    {
+      "id": "RIDDLE-0267",
+      "no": 267,
+      "concept": "riddle:past",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the stretch that has already happened and can only be remembered, never changed. What am I?",
+      "answer": "Past",
+      "aliases": [
+        "past"
+      ],
+      "hint": "History tells my story.",
+      "explanation": "The past is the stretch that has already happened."
+    },
+    {
+      "id": "RIDDLE-0268",
+      "no": 268,
+      "concept": "riddle:future",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the stretch that has not happened yet and that you always plan for and hope about. What am I?",
+      "answer": "Future",
+      "aliases": [
+        "future"
+      ],
+      "hint": "Forecasts and plans always point to me.",
+      "explanation": "The future is the stretch that has not happened yet."
+    },
+    {
+      "id": "RIDDLE-0269",
+      "no": 269,
+      "concept": "riddle:memory",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the ability to store experiences and recall them years later. What am I?",
+      "answer": "Memory",
+      "aliases": [
+        "memory"
+      ],
+      "hint": "Old photos often wake me up.",
+      "explanation": "Memory stores and recalls experiences."
+    },
+    {
+      "id": "RIDDLE-0270",
+      "no": 270,
+      "concept": "riddle:thought",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am an idea that appears in your mind before you say it aloud. What am I?",
+      "answer": "Thought",
+      "aliases": [
+        "thought"
+      ],
+      "hint": "I can arrive while you daydream.",
+      "explanation": "A thought is an idea appearing in the mind."
+    },
+    {
+      "id": "RIDDLE-0271",
+      "no": 271,
+      "concept": "riddle:voice",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the sound produced by cords in your throat when you speak or sing. What am I?",
+      "answer": "Voice",
+      "aliases": [
+        "voice"
+      ],
+      "hint": "Each person has a distinctive version of me.",
+      "explanation": "The voice is produced by vocal cords in the throat."
+    },
+    {
+      "id": "RIDDLE-0272",
+      "no": 272,
+      "concept": "riddle:secret",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am something hidden from others and only whispered to those who are trusted. What am I?",
+      "answer": "Secret",
+      "aliases": [
+        "secret"
+      ],
+      "hint": "Leaking me can break trust.",
+      "explanation": "A secret is something hidden from others."
+    },
+    {
+      "id": "RIDDLE-0273",
+      "no": 273,
+      "concept": "riddle:promise",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am a spoken commitment that must be kept so people trust you. What am I?",
+      "answer": "Promise",
+      "aliases": [
+        "promise"
+      ],
+      "hint": "Breaking me disappoints people.",
+      "explanation": "A promise is a commitment that must be kept."
+    },
+    {
+      "id": "RIDDLE-0274",
+      "no": 274,
+      "concept": "riddle:truth",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am reality that matches the facts, the opposite of a lie. What am I?",
+      "answer": "Truth",
+      "aliases": [
+        "truth"
+      ],
+      "hint": "Evidence helps you find me.",
+      "explanation": "Truth is reality that matches the facts."
+    },
+    {
+      "id": "RIDDLE-0275",
+      "no": 275,
+      "concept": "riddle:lie",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am a statement that does not match the facts, made on purpose to deceive. What am I?",
+      "answer": "Lie",
+      "aliases": [
+        "lie"
+      ],
+      "hint": "A storybook character's nose grows because of me.",
+      "explanation": "A lie is a false statement made to deceive."
+    },
+    {
+      "id": "RIDDLE-0276",
+      "no": 276,
+      "concept": "riddle:luck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am good chance that lets you win a draw without special effort. What am I?",
+      "answer": "Luck",
+      "aliases": [
+        "luck"
+      ],
+      "hint": "A four-leaf clover symbolizes me.",
+      "explanation": "Luck is good chance."
+    },
+    {
+      "id": "RIDDLE-0277",
+      "no": 277,
+      "concept": "riddle:age",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the number of years since you were born, growing at each birthday. What am I?",
+      "answer": "Age",
+      "aliases": [
+        "age"
+      ],
+      "hint": "Candles on a cake show me.",
+      "explanation": "Age is the number of years since birth."
+    },
+    {
+      "id": "RIDDLE-0278",
+      "no": 278,
+      "concept": "riddle:yesterday",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the one day before now, already gone when you wake in the morning. What am I?",
+      "answer": "Yesterday",
+      "aliases": [
+        "yesterday"
+      ],
+      "hint": "Tomorrow is my counterpart in the order of days.",
+      "explanation": "Yesterday is the day before today."
+    },
+    {
+      "id": "RIDDLE-0279",
+      "no": 279,
+      "concept": "riddle:today",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the twenty-four hours you are living through now, between yesterday and tomorrow. What am I?",
+      "answer": "Today",
+      "aliases": [
+        "today"
+      ],
+      "hint": "The date on a calendar shows me.",
+      "explanation": "Today is the day being lived now."
+    },
+    {
+      "id": "RIDDLE-0280",
+      "no": 280,
+      "concept": "riddle:darkness",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "I am the state with no light at all, where eyes can see nothing. What am I?",
+      "answer": "Darkness",
+      "aliases": [
+        "darkness"
+      ],
+      "hint": "A lamp drives me from a room.",
+      "explanation": "Darkness is the state of having no light."
+    },
+    {
+      "id": "RIDDLE-0281",
+      "no": 281,
+      "concept": "riddle:school",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "I am the place where children learn with teachers, do assignments, and play at break time. What am I?",
+      "answer": "School",
+      "aliases": [
+        "school"
+      ],
+      "hint": "A bell rings to mark lesson changes at my place.",
+      "explanation": "A school is where children learn."
+    },
+    {
+      "id": "RIDDLE-0282",
+      "no": 282,
+      "concept": "riddle:hospital",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "I am the place where people receive treatment, stay for care, and are handled by medical staff in emergencies. What am I?",
+      "answer": "Hospital",
+      "aliases": [
+        "hospital"
+      ],
+      "hint": "Ambulances often stop in front of me.",
+      "explanation": "A hospital is where people receive treatment and care."
+    },
+    {
+      "id": "RIDDLE-0283",
+      "no": 283,
+      "concept": "riddle:library",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "I am the place where thousands of books sit on shelves and can be borrowed to read. What am I?",
+      "answer": "Library",
+      "aliases": [
+        "library"
+      ],
+      "hint": "My visitors must keep quiet.",
+      "explanation": "A library is where books are kept and borrowed."
+    },
+    {
+      "id": "RIDDLE-0284",
+      "no": 284,
+      "concept": "riddle:market",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "I am the place where traders sell vegetables, fruit, and daily needs at stalls. What am I?",
+      "answer": "Market",
+      "aliases": [
+        "market"
+      ],
+      "hint": "Bargaining commonly happens at my place.",
+      "explanation": "A market is where traders sell daily needs."
+    },
+    {
+      "id": "RIDDLE-0285",
+      "no": 285,
+      "concept": "riddle:airport",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "I am the place where planes take off and land, with passengers waiting in terminals. What am I?",
+      "answer": "Airport",
+      "aliases": [
+        "airport"
+      ],
+      "hint": "A runway is my longest part.",
+      "explanation": "An airport is where planes take off and land."
+    },
+    {
+      "id": "RIDDLE-0286",
+      "no": 286,
+      "concept": "riddle:harbor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "I am the place where ships dock, load and unload goods, and depart across the sea. What am I?",
+      "answer": "Harbor",
+      "aliases": [
+        "harbor"
+      ],
+      "hint": "Piers and docked ships mark my edge.",
+      "explanation": "A harbor is where ships dock and handle cargo."
+    },
+    {
+      "id": "RIDDLE-0287",
+      "no": 287,
+      "concept": "riddle:lighthouse",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "I am a tall tower by the sea whose rotating beam guides ships at night. What am I?",
+      "answer": "Lighthouse",
+      "aliases": [
+        "lighthouse"
+      ],
+      "hint": "My beam is visible from far away in the dark.",
+      "explanation": "A lighthouse guides ships with a rotating light."
+    },
+    {
+      "id": "RIDDLE-0288",
+      "no": 288,
+      "concept": "riddle:car",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "I am a four-wheeled motor vehicle steered with a wheel on public roads. What am I?",
+      "answer": "Car",
+      "aliases": [
+        "car"
+      ],
+      "hint": "A seat belt must be worn inside me.",
+      "explanation": "A car is a four-wheeled motor vehicle."
+    },
+    {
+      "id": "RIDDLE-0289",
+      "no": 289,
+      "concept": "riddle:bus",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "I am a large vehicle that carries many passengers and stops at shelters along a route. What am I?",
+      "answer": "Bus",
+      "aliases": [
+        "bus"
+      ],
+      "hint": "A driver collects fares or checks tickets on me.",
+      "explanation": "A bus is a large vehicle carrying many passengers."
+    },
+    {
+      "id": "RIDDLE-0290",
+      "no": 290,
+      "concept": "riddle:motorcycle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "I am a two-wheeled engine vehicle ridden with handlebars, whose rider wears a helmet. What am I?",
+      "answer": "Motorcycle",
+      "aliases": [
+        "motorcycle"
+      ],
+      "hint": "The throttle twists on my right handlebar.",
+      "explanation": "A motorcycle is a two-wheeled engine vehicle."
+    },
+    {
+      "id": "RIDDLE-0291",
+      "no": 291,
+      "concept": "riddle:helicopter",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "I am a flying vehicle with rotor blades above that can hover still and land on rooftops. What am I?",
+      "answer": "Helicopter",
+      "aliases": [
+        "helicopter"
+      ],
+      "hint": "My tail rotor counteracts the spin of my body.",
+      "explanation": "A helicopter can hover with its rotors."
+    },
+    {
+      "id": "RIDDLE-0292",
+      "no": 292,
+      "concept": "riddle:ship",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "I am a large sea vehicle carrying passengers and goods across oceans. What am I?",
+      "answer": "Ship",
+      "aliases": [
+        "ship"
+      ],
+      "hint": "A captain commands me from the bridge.",
+      "explanation": "A ship is a large sea vehicle."
+    },
+    {
+      "id": "RIDDLE-0293",
+      "no": 293,
+      "concept": "riddle:truck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "I am a large vehicle with a bed or box that hauls heavy goods on highways. What am I?",
+      "answer": "Truck",
+      "aliases": [
+        "truck"
+      ],
+      "hint": "My cargo space holds far more than a passenger car.",
+      "explanation": "A truck hauls heavy goods on highways."
+    },
+    {
+      "id": "RIDDLE-0294",
+      "no": 294,
+      "concept": "riddle:ambulance",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "I am an emergency vehicle with a siren that rushes emergency patients to medical help. What am I?",
+      "answer": "Ambulance",
+      "aliases": [
+        "ambulance"
+      ],
+      "hint": "My siren and flashing lights ask for the road.",
+      "explanation": "An ambulance is an emergency vehicle for emergency patients."
+    },
+    {
+      "id": "RIDDLE-0295",
+      "no": 295,
+      "concept": "riddle:doctor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "I am a medical professional who examines patients, diagnoses illness, and prescribes medicine. What am I?",
+      "answer": "Doctor",
+      "aliases": [
+        "doctor"
+      ],
+      "hint": "A stethoscope often hangs around my neck.",
+      "explanation": "A doctor examines patients and prescribes medicine."
+    },
+    {
+      "id": "RIDDLE-0296",
+      "no": 296,
+      "concept": "riddle:teacher",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "I am the person who guides students through lessons in class, explains ideas, and grades assignments. What am I?",
+      "answer": "Teacher",
+      "aliases": [
+        "teacher"
+      ],
+      "hint": "Students call on me when they need an explanation.",
+      "explanation": "A teacher teaches students in class."
+    },
+    {
+      "id": "RIDDLE-0297",
+      "no": 297,
+      "concept": "riddle:farmer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "I am the person who works rice fields and plots, planting food crops for many people to eat. What am I?",
+      "answer": "Farmer",
+      "aliases": [
+        "farmer"
+      ],
+      "hint": "Planting season sets my schedule.",
+      "explanation": "A farmer works fields and plots."
+    },
+    {
+      "id": "RIDDLE-0298",
+      "no": 298,
+      "concept": "riddle:firefighter",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "I am an officer in heat-resistant gear who sprays water on large blazes and rescues people from smoky buildings. What am I?",
+      "answer": "Firefighter",
+      "aliases": [
+        "firefighter"
+      ],
+      "hint": "Hoses and ladders are my equipment.",
+      "explanation": "A firefighter sprays water on blazes."
+    },
+    {
+      "id": "RIDDLE-0299",
+      "no": 299,
+      "concept": "riddle:telescope",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "I am a giant eye pointed at the sky to see very distant planets and stars. What am I?",
+      "answer": "Telescope",
+      "aliases": [
+        "telescope"
+      ],
+      "hint": "Galileo used an instrument like me to observe the Moon.",
+      "explanation": "A telescope gathers light so distant sky objects appear clearer."
+    },
+    {
+      "id": "RIDDLE-0300",
+      "no": 300,
+      "concept": "riddle:chef",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "I am the person who blends spices and cooks delicious dishes in a restaurant kitchen. What am I?",
+      "answer": "Chef",
+      "aliases": [
+        "chef"
+      ],
+      "hint": "The menu and the flavor of the dishes are my responsibility.",
+      "explanation": "A chef cooks dishes in a restaurant kitchen."
+    }
+  ]
+}

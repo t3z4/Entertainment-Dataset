@@ -1,0 +1,4755 @@
+{
+  "locale": "id",
+  "category": "trivia-movies",
+  "version": "1.0.0",
+  "count": 200,
+  "items": [
+    {
+      "id": "TMOV-0001",
+      "no": 1,
+      "concept": "movies:godfather-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "crime"
+      ],
+      "prompt": "Siapa sutradara film The Godfather (1972)?",
+      "choices": [
+        "Francis Ford Coppola",
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "Brian De Palma"
+      ],
+      "answer": "Francis Ford Coppola",
+      "aliases": [
+        "francis ford coppola"
+      ],
+      "explanation": "Francis Ford Coppola menyutradarai The Godfather."
+    },
+    {
+      "id": "TMOV-0002",
+      "no": 2,
+      "concept": "movies:titanic-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "romance"
+      ],
+      "prompt": "Siapa sutradara film Titanic (1997)?",
+      "choices": [
+        "Ridley Scott",
+        "James Cameron",
+        "Peter Jackson",
+        "Christopher Nolan"
+      ],
+      "answer": "James Cameron",
+      "aliases": [
+        "james cameron"
+      ],
+      "explanation": "James Cameron menyutradarai Titanic."
+    },
+    {
+      "id": "TMOV-0003",
+      "no": 3,
+      "concept": "movies:avatar-pandora",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Di bulan fiktif apa film Avatar (2009) berlatar?",
+      "choices": [
+        "Arrakis",
+        "Tatooine",
+        "Pandora",
+        "Krypton"
+      ],
+      "answer": "Pandora",
+      "aliases": [
+        "pandora"
+      ],
+      "explanation": "Avatar berlatar di Pandora."
+    },
+    {
+      "id": "TMOV-0004",
+      "no": 4,
+      "concept": "movies:star-wars-creator",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi",
+        "franchise"
+      ],
+      "prompt": "Siapa pencipta waralaba Star Wars?",
+      "choices": [
+        "Gene Roddenberry",
+        "James Cameron",
+        "Ridley Scott",
+        "George Lucas"
+      ],
+      "answer": "George Lucas",
+      "aliases": [
+        "george lucas"
+      ],
+      "explanation": "George Lucas menciptakan Star Wars."
+    },
+    {
+      "id": "TMOV-0005",
+      "no": 5,
+      "concept": "movies:singin-in-the-rain-gene-kelly",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "musical"
+      ],
+      "prompt": "Siapa bintang adegan tari hujan terkenal dalam Singin' in the Rain (1952)?",
+      "choices": [
+        "Gene Kelly",
+        "Fred Astaire",
+        "Bing Crosby",
+        "Frank Sinatra"
+      ],
+      "answer": "Gene Kelly",
+      "aliases": [
+        "gene kelly"
+      ],
+      "explanation": "Gene Kelly membawakan tarian judul dalam Singin' in the Rain."
+    },
+    {
+      "id": "TMOV-0006",
+      "no": 6,
+      "concept": "movies:hermione-actress",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Hermione Granger dalam film Harry Potter?",
+      "choices": [
+        "Emma Stone",
+        "Emma Watson",
+        "Bonnie Wright",
+        "Evanna Lynch"
+      ],
+      "answer": "Emma Watson",
+      "aliases": [
+        "emma watson"
+      ],
+      "explanation": "Emma Watson memerankan Hermione."
+    },
+    {
+      "id": "TMOV-0007",
+      "no": 7,
+      "concept": "movies:ron-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Ron Weasley dalam film Harry Potter?",
+      "choices": [
+        "Daniel Radcliffe",
+        "Tom Felton",
+        "Rupert Grint",
+        "Matthew Lewis"
+      ],
+      "answer": "Rupert Grint",
+      "aliases": [
+        "rupert grint"
+      ],
+      "explanation": "Rupert Grint memerankan Ron."
+    },
+    {
+      "id": "TMOV-0008",
+      "no": 8,
+      "concept": "movies:hagrid-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Rubeus Hagrid dalam film Harry Potter?",
+      "choices": [
+        "Richard Harris",
+        "Alan Rickman",
+        "Gary Oldman",
+        "Robbie Coltrane"
+      ],
+      "answer": "Robbie Coltrane",
+      "aliases": [
+        "robbie coltrane"
+      ],
+      "explanation": "Robbie Coltrane memerankan Hagrid."
+    },
+    {
+      "id": "TMOV-0009",
+      "no": 9,
+      "concept": "movies:lotr-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "fantasy"
+      ],
+      "prompt": "Siapa sutradara trilogi film The Lord of the Rings?",
+      "choices": [
+        "Peter Jackson",
+        "Guillermo del Toro",
+        "Sam Raimi",
+        "Andrew Adamson"
+      ],
+      "answer": "Peter Jackson",
+      "aliases": [
+        "peter jackson"
+      ],
+      "explanation": "Peter Jackson menyutradarai triloginya."
+    },
+    {
+      "id": "TMOV-0010",
+      "no": 10,
+      "concept": "movies:frodo-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Frodo Baggins?",
+      "choices": [
+        "Sean Astin",
+        "Elijah Wood",
+        "Orlando Bloom",
+        "Viggo Mortensen"
+      ],
+      "answer": "Elijah Wood",
+      "aliases": [
+        "elijah wood"
+      ],
+      "explanation": "Elijah Wood memerankan Frodo."
+    },
+    {
+      "id": "TMOV-0011",
+      "no": 11,
+      "concept": "movies:gandalf-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Gandalf dalam The Lord of the Rings?",
+      "choices": [
+        "Christopher Lee",
+        "Ian Holm",
+        "Ian McKellen",
+        "Hugo Weaving"
+      ],
+      "answer": "Ian McKellen",
+      "aliases": [
+        "ian mckellen"
+      ],
+      "explanation": "Ian McKellen memerankan Gandalf."
+    },
+    {
+      "id": "TMOV-0012",
+      "no": 12,
+      "concept": "movies:bilbo-hobbit-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Bilbo Baggins muda dalam trilogi The Hobbit?",
+      "choices": [
+        "Benedict Cumberbatch",
+        "Richard Armitage",
+        "James Nesbitt",
+        "Martin Freeman"
+      ],
+      "answer": "Martin Freeman",
+      "aliases": [
+        "martin freeman"
+      ],
+      "explanation": "Martin Freeman memerankan Bilbo muda."
+    },
+    {
+      "id": "TMOV-0013",
+      "no": 13,
+      "concept": "movies:neo-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Neo dalam The Matrix?",
+      "choices": [
+        "Keanu Reeves",
+        "Brad Pitt",
+        "Will Smith",
+        "Tom Cruise"
+      ],
+      "answer": "Keanu Reeves",
+      "aliases": [
+        "keanu reeves"
+      ],
+      "explanation": "Keanu Reeves memerankan Neo."
+    },
+    {
+      "id": "TMOV-0014",
+      "no": 14,
+      "concept": "movies:matrix-directors",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "sci-fi"
+      ],
+      "prompt": "Siapa sutradara The Matrix (1999)?",
+      "choices": [
+        "Joel dan Ethan Coen",
+        "Lana dan Lilly Wachowski",
+        "Anthony dan Joe Russo",
+        "Peter dan Bobby Farrelly"
+      ],
+      "answer": "Lana dan Lilly Wachowski",
+      "aliases": [
+        "lana and lilly wachowski",
+        "lana dan lilly wachowski"
+      ],
+      "explanation": "Film itu disutradarai Wachowski bersaudara."
+    },
+    {
+      "id": "TMOV-0015",
+      "no": 15,
+      "concept": "movies:inception-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "sci-fi"
+      ],
+      "prompt": "Siapa sutradara Inception (2010)?",
+      "choices": [
+        "Denis Villeneuve",
+        "David Fincher",
+        "Christopher Nolan",
+        "Darren Aronofsky"
+      ],
+      "answer": "Christopher Nolan",
+      "aliases": [
+        "christopher nolan"
+      ],
+      "explanation": "Christopher Nolan menyutradarai Inception."
+    },
+    {
+      "id": "TMOV-0016",
+      "no": 16,
+      "concept": "movies:interstellar-cooper-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Cooper dalam Interstellar?",
+      "choices": [
+        "Matt Damon",
+        "Casey Affleck",
+        "Michael Caine",
+        "Matthew McConaughey"
+      ],
+      "answer": "Matthew McConaughey",
+      "aliases": [
+        "matthew mcconaughey"
+      ],
+      "explanation": "Matthew McConaughey memerankan Cooper."
+    },
+    {
+      "id": "TMOV-0017",
+      "no": 17,
+      "concept": "movies:dark-knight-joker",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "superhero"
+      ],
+      "prompt": "Siapa pemeran Joker dalam The Dark Knight (2008)?",
+      "choices": [
+        "Heath Ledger",
+        "Joaquin Phoenix",
+        "Jared Leto",
+        "Jack Nicholson"
+      ],
+      "answer": "Heath Ledger",
+      "aliases": [
+        "heath ledger"
+      ],
+      "explanation": "Heath Ledger memerankan Joker dan memenangi Oscar anumerta."
+    },
+    {
+      "id": "TMOV-0018",
+      "no": 18,
+      "concept": "movies:batman-bale",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "superhero"
+      ],
+      "prompt": "Siapa pemeran Bruce Wayne dalam trilogi The Dark Knight?",
+      "choices": [
+        "Ben Affleck",
+        "Christian Bale",
+        "Robert Pattinson",
+        "Michael Keaton"
+      ],
+      "answer": "Christian Bale",
+      "aliases": [
+        "christian bale"
+      ],
+      "explanation": "Christian Bale memerankan Bruce Wayne."
+    },
+    {
+      "id": "TMOV-0019",
+      "no": 19,
+      "concept": "movies:joker-2019-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "drama"
+      ],
+      "prompt": "Siapa pemeran Arthur Fleck dalam Joker (2019)?",
+      "choices": [
+        "Heath Ledger",
+        "Willem Dafoe",
+        "Joaquin Phoenix",
+        "Adrien Brody"
+      ],
+      "answer": "Joaquin Phoenix",
+      "aliases": [
+        "joaquin phoenix"
+      ],
+      "explanation": "Joaquin Phoenix memerankan Arthur Fleck."
+    },
+    {
+      "id": "TMOV-0020",
+      "no": 20,
+      "concept": "movies:avengers-villain",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "superhero",
+        "marvel"
+      ],
+      "prompt": "Siapa penjahat utama dalam The Avengers (2012)?",
+      "choices": [
+        "Thanos",
+        "Ultron",
+        "Red Skull",
+        "Loki"
+      ],
+      "answer": "Loki",
+      "aliases": [
+        "loki"
+      ],
+      "explanation": "Loki memimpin invasi dalam film itu."
+    },
+    {
+      "id": "TMOV-0021",
+      "no": 21,
+      "concept": "movies:iron-man-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "marvel"
+      ],
+      "prompt": "Siapa pemeran Tony Stark atau Iron Man di MCU?",
+      "choices": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Mark Ruffalo",
+        "Jeremy Renner"
+      ],
+      "answer": "Robert Downey Jr.",
+      "aliases": [
+        "robert downey jr."
+      ],
+      "explanation": "Robert Downey Jr. memerankan Tony Stark."
+    },
+    {
+      "id": "TMOV-0022",
+      "no": 22,
+      "concept": "movies:captain-america-shield-material",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "marvel"
+      ],
+      "prompt": "Di MCU, dari bahan fiktif apa perisai Captain America dibuat?",
+      "choices": [
+        "Adamantium",
+        "Vibranium",
+        "Kryptonite",
+        "Mithril"
+      ],
+      "answer": "Vibranium",
+      "aliases": [
+        "vibranium"
+      ],
+      "explanation": "Perisainya terbuat dari vibranium."
+    },
+    {
+      "id": "TMOV-0023",
+      "no": 23,
+      "concept": "movies:thor-hammer",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "marvel"
+      ],
+      "prompt": "Apa nama palu Thor?",
+      "choices": [
+        "Stormbreaker",
+        "Gungnir",
+        "Mjolnir",
+        "Excalibur"
+      ],
+      "answer": "Mjolnir",
+      "aliases": [
+        "mjolnir"
+      ],
+      "explanation": "Palu Thor bernama Mjolnir."
+    },
+    {
+      "id": "TMOV-0024",
+      "no": 24,
+      "concept": "movies:hulk-identity",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "marvel"
+      ],
+      "prompt": "Siapa identitas manusia Hulk?",
+      "choices": [
+        "Tony Stark",
+        "Steve Rogers",
+        "Peter Parker",
+        "Bruce Banner"
+      ],
+      "answer": "Bruce Banner",
+      "aliases": [
+        "bruce banner"
+      ],
+      "explanation": "Hulk adalah Bruce Banner."
+    },
+    {
+      "id": "TMOV-0025",
+      "no": 25,
+      "concept": "movies:mcu-spiderman-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "marvel"
+      ],
+      "prompt": "Siapa pemeran utama Peter Parker di MCU sejak Captain America: Civil War?",
+      "choices": [
+        "Tom Holland",
+        "Tobey Maguire",
+        "Andrew Garfield",
+        "Tom Hardy"
+      ],
+      "answer": "Tom Holland",
+      "aliases": [
+        "tom holland"
+      ],
+      "explanation": "Tom Holland memerankan Peter Parker di MCU."
+    },
+    {
+      "id": "TMOV-0026",
+      "no": 26,
+      "concept": "movies:black-panther-kingdom",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "marvel"
+      ],
+      "prompt": "Apa nama kerajaan asal Black Panther?",
+      "choices": [
+        "Genovia",
+        "Wakanda",
+        "Zamunda",
+        "Latveria"
+      ],
+      "answer": "Wakanda",
+      "aliases": [
+        "wakanda"
+      ],
+      "explanation": "Black Panther berasal dari Wakanda."
+    },
+    {
+      "id": "TMOV-0027",
+      "no": 27,
+      "concept": "movies:doctor-strange-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "marvel"
+      ],
+      "prompt": "Siapa pemeran Stephen Strange di MCU?",
+      "choices": [
+        "Martin Freeman",
+        "Chiwetel Ejiofor",
+        "Benedict Cumberbatch",
+        "Tom Hiddleston"
+      ],
+      "answer": "Benedict Cumberbatch",
+      "aliases": [
+        "benedict cumberbatch"
+      ],
+      "explanation": "Benedict Cumberbatch memerankan Stephen Strange."
+    },
+    {
+      "id": "TMOV-0028",
+      "no": 28,
+      "concept": "movies:groot-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "voice",
+        "marvel"
+      ],
+      "prompt": "Siapa pengisi suara Groot di MCU?",
+      "choices": [
+        "Bradley Cooper",
+        "Dave Bautista",
+        "Chris Pratt",
+        "Vin Diesel"
+      ],
+      "answer": "Vin Diesel",
+      "aliases": [
+        "vin diesel"
+      ],
+      "explanation": "Vin Diesel mengisi suara Groot."
+    },
+    {
+      "id": "TMOV-0029",
+      "no": 29,
+      "concept": "movies:deadpool-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "superhero"
+      ],
+      "prompt": "Siapa pemeran Deadpool?",
+      "choices": [
+        "Ryan Reynolds",
+        "Ryan Gosling",
+        "Hugh Jackman",
+        "Chris Hemsworth"
+      ],
+      "answer": "Ryan Reynolds",
+      "aliases": [
+        "ryan reynolds"
+      ],
+      "explanation": "Ryan Reynolds memerankan Deadpool."
+    },
+    {
+      "id": "TMOV-0030",
+      "no": 30,
+      "concept": "movies:wolverine-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "superhero"
+      ],
+      "prompt": "Siapa pemeran Wolverine dalam film X-Men?",
+      "choices": [
+        "James McAvoy",
+        "Hugh Jackman",
+        "Michael Fassbender",
+        "Patrick Stewart"
+      ],
+      "answer": "Hugh Jackman",
+      "aliases": [
+        "hugh jackman"
+      ],
+      "explanation": "Hugh Jackman memerankan Wolverine."
+    },
+    {
+      "id": "TMOV-0031",
+      "no": 31,
+      "concept": "movies:professor-x-original",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "superhero"
+      ],
+      "prompt": "Siapa pemeran Professor X dalam film X-Men pertama (2000)?",
+      "choices": [
+        "James McAvoy",
+        "Ian McKellen",
+        "Patrick Stewart",
+        "Kelsey Grammer"
+      ],
+      "answer": "Patrick Stewart",
+      "aliases": [
+        "patrick stewart"
+      ],
+      "explanation": "Patrick Stewart memerankan Professor X."
+    },
+    {
+      "id": "TMOV-0032",
+      "no": 32,
+      "concept": "movies:superman-alter-ego",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "superhero",
+        "dc"
+      ],
+      "prompt": "Apa identitas sipil Superman?",
+      "choices": [
+        "Bruce Wayne",
+        "Barry Allen",
+        "Hal Jordan",
+        "Clark Kent"
+      ],
+      "answer": "Clark Kent",
+      "aliases": [
+        "clark kent"
+      ],
+      "explanation": "Superman menyamar sebagai Clark Kent."
+    },
+    {
+      "id": "TMOV-0033",
+      "no": 33,
+      "concept": "movies:wonder-woman-actress",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "dc"
+      ],
+      "prompt": "Siapa pemeran Wonder Woman dalam film Wonder Woman (2017)?",
+      "choices": [
+        "Gal Gadot",
+        "Ana de Armas",
+        "Margot Robbie",
+        "Zoe Saldana"
+      ],
+      "answer": "Gal Gadot",
+      "aliases": [
+        "gal gadot"
+      ],
+      "explanation": "Gal Gadot memerankan Diana Prince."
+    },
+    {
+      "id": "TMOV-0034",
+      "no": 34,
+      "concept": "movies:aquaman-identity",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dc"
+      ],
+      "prompt": "Siapa nama manusia Aquaman?",
+      "choices": [
+        "Victor Stone",
+        "Arthur Curry",
+        "Oliver Queen",
+        "Billy Batson"
+      ],
+      "answer": "Arthur Curry",
+      "aliases": [
+        "arthur curry"
+      ],
+      "explanation": "Aquaman adalah Arthur Curry."
+    },
+    {
+      "id": "TMOV-0035",
+      "no": 35,
+      "concept": "movies:flash-identity",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dc"
+      ],
+      "prompt": "Siapa identitas The Flash dalam film Justice League?",
+      "choices": [
+        "Wally West",
+        "Jay Garrick",
+        "Barry Allen",
+        "Bart Allen"
+      ],
+      "answer": "Barry Allen",
+      "aliases": [
+        "barry allen"
+      ],
+      "explanation": "The Flash dalam film itu adalah Barry Allen."
+    },
+    {
+      "id": "TMOV-0036",
+      "no": 36,
+      "concept": "movies:jurassic-park-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director"
+      ],
+      "prompt": "Siapa sutradara Jurassic Park (1993)?",
+      "choices": [
+        "James Cameron",
+        "Robert Zemeckis",
+        "Joe Johnston",
+        "Steven Spielberg"
+      ],
+      "answer": "Steven Spielberg",
+      "aliases": [
+        "steven spielberg"
+      ],
+      "explanation": "Steven Spielberg menyutradarai Jurassic Park."
+    },
+    {
+      "id": "TMOV-0037",
+      "no": 37,
+      "concept": "movies:jurassic-park-dna-source",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Dalam Jurassic Park, DNA dinosaurus diambil dari apa?",
+      "choices": [
+        "Nyamuk dalam amber",
+        "Fosil tulang utuh",
+        "Telur dinosaurus",
+        "Kulit dinosaurus beku"
+      ],
+      "answer": "Nyamuk dalam amber",
+      "aliases": [
+        "mosquitoes in amber",
+        "nyamuk dalam amber"
+      ],
+      "explanation": "DNA diambil dari nyamuk yang terperangkap dalam amber."
+    },
+    {
+      "id": "TMOV-0038",
+      "no": 38,
+      "concept": "movies:jaws-animal",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "thriller"
+      ],
+      "prompt": "Hewan apa yang meneror pantai dalam Jaws (1975)?",
+      "choices": [
+        "Paus pembunuh",
+        "Hiu putih besar",
+        "Buaya raksasa",
+        "Gurita raksasa"
+      ],
+      "answer": "Hiu putih besar",
+      "aliases": [
+        "a great white shark",
+        "hiu putih besar"
+      ],
+      "explanation": "Ancaman dalam Jaws adalah hiu putih besar."
+    },
+    {
+      "id": "TMOV-0039",
+      "no": 39,
+      "concept": "movies:et-goal",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Apa tujuan utama E.T. dalam E.T. the Extra-Terrestrial?",
+      "choices": [
+        "Menaklukkan Bumi",
+        "Mencari harta karun",
+        "Pulang ke planet asalnya",
+        "Menjadi manusia"
+      ],
+      "answer": "Pulang ke planet asalnya",
+      "aliases": [
+        "return to his home planet",
+        "pulang ke planet asalnya"
+      ],
+      "explanation": "E.T. ingin pulang ke rumahnya."
+    },
+    {
+      "id": "TMOV-0040",
+      "no": 40,
+      "concept": "movies:indiana-jones-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "adventure"
+      ],
+      "prompt": "Siapa pemeran Indiana Jones?",
+      "choices": [
+        "Tom Selleck",
+        "Chris Pratt",
+        "Brendan Fraser",
+        "Harrison Ford"
+      ],
+      "answer": "Harrison Ford",
+      "aliases": [
+        "harrison ford"
+      ],
+      "explanation": "Harrison Ford memerankan Indiana Jones."
+    },
+    {
+      "id": "TMOV-0041",
+      "no": 41,
+      "concept": "movies:back-to-future-car",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Mobil apa yang diubah menjadi mesin waktu dalam Back to the Future?",
+      "choices": [
+        "DeLorean",
+        "Ford Mustang",
+        "Volkswagen Beetle",
+        "Chevrolet Camaro"
+      ],
+      "answer": "DeLorean",
+      "aliases": [
+        "delorean"
+      ],
+      "explanation": "Mesin waktunya adalah DeLorean."
+    },
+    {
+      "id": "TMOV-0042",
+      "no": 42,
+      "concept": "movies:marty-mcfly-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Marty McFly?",
+      "choices": [
+        "Corey Feldman",
+        "Michael J. Fox",
+        "Christopher Lloyd",
+        "Crispin Glover"
+      ],
+      "answer": "Michael J. Fox",
+      "aliases": [
+        "michael j. fox"
+      ],
+      "explanation": "Michael J. Fox memerankan Marty."
+    },
+    {
+      "id": "TMOV-0043",
+      "no": 43,
+      "concept": "movies:terminator-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Terminator T-800 dalam The Terminator (1984)?",
+      "choices": [
+        "Sylvester Stallone",
+        "Dolph Lundgren",
+        "Arnold Schwarzenegger",
+        "Jean-Claude Van Damme"
+      ],
+      "answer": "Arnold Schwarzenegger",
+      "aliases": [
+        "arnold schwarzenegger"
+      ],
+      "explanation": "Arnold Schwarzenegger memerankan T-800."
+    },
+    {
+      "id": "TMOV-0044",
+      "no": 44,
+      "concept": "movies:alien-1979-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "sci-fi"
+      ],
+      "prompt": "Siapa sutradara Alien (1979)?",
+      "choices": [
+        "James Cameron",
+        "John Carpenter",
+        "David Cronenberg",
+        "Ridley Scott"
+      ],
+      "answer": "Ridley Scott",
+      "aliases": [
+        "ridley scott"
+      ],
+      "explanation": "Ridley Scott menyutradarai Alien."
+    },
+    {
+      "id": "TMOV-0045",
+      "no": 45,
+      "concept": "movies:ripley-actress",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Ellen Ripley dalam Alien?",
+      "choices": [
+        "Sigourney Weaver",
+        "Linda Hamilton",
+        "Jamie Lee Curtis",
+        "Carrie Fisher"
+      ],
+      "answer": "Sigourney Weaver",
+      "aliases": [
+        "sigourney weaver"
+      ],
+      "explanation": "Sigourney Weaver memerankan Ripley."
+    },
+    {
+      "id": "TMOV-0046",
+      "no": 46,
+      "concept": "movies:dune-2021-paul",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Paul Atreides dalam Dune (2021)?",
+      "choices": [
+        "Austin Butler",
+        "Timothee Chalamet",
+        "Tom Holland",
+        "Jacob Elordi"
+      ],
+      "answer": "Timothee Chalamet",
+      "aliases": [
+        "timothee chalamet"
+      ],
+      "explanation": "Timothee Chalamet memerankan Paul."
+    },
+    {
+      "id": "TMOV-0047",
+      "no": 47,
+      "concept": "movies:dune-author",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "adaptation",
+        "sci-fi"
+      ],
+      "prompt": "Siapa penulis novel Dune?",
+      "choices": [
+        "Isaac Asimov",
+        "Arthur C. Clarke",
+        "Frank Herbert",
+        "Robert A. Heinlein"
+      ],
+      "answer": "Frank Herbert",
+      "aliases": [
+        "frank herbert"
+      ],
+      "explanation": "Frank Herbert menulis Dune."
+    },
+    {
+      "id": "TMOV-0048",
+      "no": 48,
+      "concept": "movies:mad-max-fury-road-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "action"
+      ],
+      "prompt": "Siapa sutradara Mad Max: Fury Road (2015)?",
+      "choices": [
+        "George Lucas",
+        "Peter Weir",
+        "Baz Luhrmann",
+        "George Miller"
+      ],
+      "answer": "George Miller",
+      "aliases": [
+        "george miller"
+      ],
+      "explanation": "George Miller menyutradarai Fury Road."
+    },
+    {
+      "id": "TMOV-0049",
+      "no": 49,
+      "concept": "movies:john-wick-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "action"
+      ],
+      "prompt": "Siapa pemeran John Wick?",
+      "choices": [
+        "Keanu Reeves",
+        "Jason Statham",
+        "Liam Neeson",
+        "Matt Damon"
+      ],
+      "answer": "Keanu Reeves",
+      "aliases": [
+        "keanu reeves"
+      ],
+      "explanation": "Keanu Reeves memerankan John Wick."
+    },
+    {
+      "id": "TMOV-0050",
+      "no": 50,
+      "concept": "movies:mission-impossible-ethan",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "action"
+      ],
+      "prompt": "Siapa pemeran Ethan Hunt dalam Mission: Impossible?",
+      "choices": [
+        "Brad Pitt",
+        "Tom Cruise",
+        "Matt Damon",
+        "Daniel Craig"
+      ],
+      "answer": "Tom Cruise",
+      "aliases": [
+        "tom cruise"
+      ],
+      "explanation": "Tom Cruise memerankan Ethan Hunt."
+    },
+    {
+      "id": "TMOV-0051",
+      "no": 51,
+      "concept": "movies:top-gun-aircraft",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "action"
+      ],
+      "prompt": "Pesawat tempur apa yang terutama diterbangkan Maverick dalam Top Gun (1986)?",
+      "choices": [
+        "F-16 Fighting Falcon",
+        "F/A-18 Hornet",
+        "F-14 Tomcat",
+        "MiG-29"
+      ],
+      "answer": "F-14 Tomcat",
+      "aliases": [
+        "f-14 tomcat"
+      ],
+      "explanation": "Maverick menerbangkan F-14 Tomcat."
+    },
+    {
+      "id": "TMOV-0052",
+      "no": 52,
+      "concept": "movies:forrest-gump-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "drama"
+      ],
+      "prompt": "Siapa pemeran Forrest Gump?",
+      "choices": [
+        "Robin Williams",
+        "Gary Sinise",
+        "Kevin Costner",
+        "Tom Hanks"
+      ],
+      "answer": "Tom Hanks",
+      "aliases": [
+        "tom hanks"
+      ],
+      "explanation": "Tom Hanks memerankan Forrest Gump."
+    },
+    {
+      "id": "TMOV-0053",
+      "no": 53,
+      "concept": "movies:shawshank-andy",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "drama"
+      ],
+      "prompt": "Siapa pemeran Andy Dufresne dalam The Shawshank Redemption?",
+      "choices": [
+        "Tim Robbins",
+        "Morgan Freeman",
+        "Tom Hanks",
+        "Kevin Spacey"
+      ],
+      "answer": "Tim Robbins",
+      "aliases": [
+        "tim robbins"
+      ],
+      "explanation": "Tim Robbins memerankan Andy."
+    },
+    {
+      "id": "TMOV-0054",
+      "no": 54,
+      "concept": "movies:pulp-fiction-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "crime"
+      ],
+      "prompt": "Siapa sutradara Pulp Fiction (1994)?",
+      "choices": [
+        "Guy Ritchie",
+        "Quentin Tarantino",
+        "David Lynch",
+        "Joel Coen"
+      ],
+      "answer": "Quentin Tarantino",
+      "aliases": [
+        "quentin tarantino"
+      ],
+      "explanation": "Quentin Tarantino menyutradarai Pulp Fiction."
+    },
+    {
+      "id": "TMOV-0055",
+      "no": 55,
+      "concept": "movies:fight-club-tyler",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "drama"
+      ],
+      "prompt": "Siapa pemeran Tyler Durden dalam Fight Club?",
+      "choices": [
+        "Edward Norton",
+        "Jared Leto",
+        "Brad Pitt",
+        "Matt Damon"
+      ],
+      "answer": "Brad Pitt",
+      "aliases": [
+        "brad pitt"
+      ],
+      "explanation": "Brad Pitt memerankan Tyler Durden."
+    },
+    {
+      "id": "TMOV-0056",
+      "no": 56,
+      "concept": "movies:se7en-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "thriller"
+      ],
+      "prompt": "Siapa sutradara Se7en (1995)?",
+      "choices": [
+        "Jonathan Demme",
+        "Denis Villeneuve",
+        "Michael Mann",
+        "David Fincher"
+      ],
+      "answer": "David Fincher",
+      "aliases": [
+        "david fincher"
+      ],
+      "explanation": "David Fincher menyutradarai Se7en."
+    },
+    {
+      "id": "TMOV-0057",
+      "no": 57,
+      "concept": "movies:silence-lambs-hannibal",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "thriller"
+      ],
+      "prompt": "Siapa pemeran Hannibal Lecter dalam The Silence of the Lambs?",
+      "choices": [
+        "Anthony Hopkins",
+        "Gary Oldman",
+        "Brian Cox",
+        "Mads Mikkelsen"
+      ],
+      "answer": "Anthony Hopkins",
+      "aliases": [
+        "anthony hopkins"
+      ],
+      "explanation": "Anthony Hopkins memerankan Hannibal Lecter."
+    },
+    {
+      "id": "TMOV-0058",
+      "no": 58,
+      "concept": "movies:godfather-vito",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "crime"
+      ],
+      "prompt": "Siapa pemeran Vito Corleone dalam The Godfather (1972)?",
+      "choices": [
+        "Robert De Niro",
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "answer": "Marlon Brando",
+      "aliases": [
+        "marlon brando"
+      ],
+      "explanation": "Marlon Brando memerankan Vito Corleone."
+    },
+    {
+      "id": "TMOV-0059",
+      "no": 59,
+      "concept": "movies:scarface-tony",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "crime"
+      ],
+      "prompt": "Siapa pemeran Tony Montana dalam Scarface (1983)?",
+      "choices": [
+        "Robert De Niro",
+        "Andy Garcia",
+        "Al Pacino",
+        "Joe Pesci"
+      ],
+      "answer": "Al Pacino",
+      "aliases": [
+        "al pacino"
+      ],
+      "explanation": "Al Pacino memerankan Tony Montana."
+    },
+    {
+      "id": "TMOV-0060",
+      "no": 60,
+      "concept": "movies:goodfellas-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "crime"
+      ],
+      "prompt": "Siapa sutradara Goodfellas (1990)?",
+      "choices": [
+        "Francis Ford Coppola",
+        "Brian De Palma",
+        "Oliver Stone",
+        "Martin Scorsese"
+      ],
+      "answer": "Martin Scorsese",
+      "aliases": [
+        "martin scorsese"
+      ],
+      "explanation": "Martin Scorsese menyutradarai Goodfellas."
+    },
+    {
+      "id": "TMOV-0061",
+      "no": 61,
+      "concept": "movies:taxi-driver-travis",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "drama"
+      ],
+      "prompt": "Siapa pemeran Travis Bickle dalam Taxi Driver?",
+      "choices": [
+        "Robert De Niro",
+        "Harvey Keitel",
+        "Al Pacino",
+        "Jack Nicholson"
+      ],
+      "answer": "Robert De Niro",
+      "aliases": [
+        "robert de niro"
+      ],
+      "explanation": "Robert De Niro memerankan Travis Bickle."
+    },
+    {
+      "id": "TMOV-0062",
+      "no": 62,
+      "concept": "movies:saving-private-ryan-landing",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "war"
+      ],
+      "prompt": "Pendaratan Perang Dunia II apa yang membuka Saving Private Ryan?",
+      "choices": [
+        "Pendaratan Iwo Jima",
+        "Pendaratan Normandia",
+        "Pendaratan Anzio",
+        "Pendaratan Sisilia"
+      ],
+      "answer": "Pendaratan Normandia",
+      "aliases": [
+        "the normandy landings",
+        "pendaratan normandia"
+      ],
+      "explanation": "Film dibuka dengan pendaratan Normandia."
+    },
+    {
+      "id": "TMOV-0063",
+      "no": 63,
+      "concept": "movies:schindlers-list-oskar",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "drama"
+      ],
+      "prompt": "Siapa pemeran Oskar Schindler dalam Schindler's List?",
+      "choices": [
+        "Ralph Fiennes",
+        "Ben Kingsley",
+        "Liam Neeson",
+        "Daniel Day-Lewis"
+      ],
+      "answer": "Liam Neeson",
+      "aliases": [
+        "liam neeson"
+      ],
+      "explanation": "Liam Neeson memerankan Oskar Schindler."
+    },
+    {
+      "id": "TMOV-0064",
+      "no": 64,
+      "concept": "movies:gladiator-maximus",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Maximus dalam Gladiator (2000)?",
+      "choices": [
+        "Joaquin Phoenix",
+        "Gerard Butler",
+        "Brad Pitt",
+        "Russell Crowe"
+      ],
+      "answer": "Russell Crowe",
+      "aliases": [
+        "russell crowe"
+      ],
+      "explanation": "Russell Crowe memerankan Maximus."
+    },
+    {
+      "id": "TMOV-0065",
+      "no": 65,
+      "concept": "movies:braveheart-wallace",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor"
+      ],
+      "prompt": "Siapa pemeran William Wallace dalam Braveheart?",
+      "choices": [
+        "Mel Gibson",
+        "Kevin Costner",
+        "Sean Connery",
+        "Liam Neeson"
+      ],
+      "answer": "Mel Gibson",
+      "aliases": [
+        "mel gibson"
+      ],
+      "explanation": "Mel Gibson memerankan William Wallace."
+    },
+    {
+      "id": "TMOV-0066",
+      "no": 66,
+      "concept": "movies:titanic-iceberg",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "drama"
+      ],
+      "prompt": "Apa yang ditabrak kapal dalam film Titanic?",
+      "choices": [
+        "Karang",
+        "Gunung es",
+        "Kapal lain",
+        "Mercusuar"
+      ],
+      "answer": "Gunung es",
+      "aliases": [
+        "an iceberg",
+        "gunung es"
+      ],
+      "explanation": "Kapal menabrak gunung es."
+    },
+    {
+      "id": "TMOV-0067",
+      "no": 67,
+      "concept": "movies:avatar-navi",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Apa nama penduduk asli Pandora dalam Avatar?",
+      "choices": [
+        "Ewok",
+        "Vulcan",
+        "Na'vi",
+        "Klingon"
+      ],
+      "answer": "Na'vi",
+      "aliases": [
+        "na'vi"
+      ],
+      "explanation": "Penduduk asli Pandora adalah Na'vi."
+    },
+    {
+      "id": "TMOV-0068",
+      "no": 68,
+      "concept": "movies:toy-story-first-cgi-feature",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Film apa yang menjadi film fitur pertama yang sepenuhnya dibuat dengan animasi komputer?",
+      "choices": [
+        "Shrek",
+        "Toy Story",
+        "Finding Nemo",
+        "Antz"
+      ],
+      "answer": "Toy Story",
+      "aliases": [
+        "toy story"
+      ],
+      "explanation": "Toy Story (1995) adalah film fitur animasi komputer penuh pertama."
+    },
+    {
+      "id": "TMOV-0069",
+      "no": 69,
+      "concept": "movies:vertigo-director-hitchcock",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "thriller"
+      ],
+      "prompt": "Siapa sutradara film Vertigo (1958)?",
+      "choices": [
+        "Alfred Hitchcock",
+        "Howard Hawks",
+        "Frank Capra",
+        "Elia Kazan"
+      ],
+      "answer": "Alfred Hitchcock",
+      "aliases": [
+        "alfred hitchcock"
+      ],
+      "explanation": "Alfred Hitchcock menyutradarai Vertigo, dibintangi James Stewart dan Kim Novak."
+    },
+    {
+      "id": "TMOV-0070",
+      "no": 70,
+      "concept": "movies:darth-vader-identity",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Siapa identitas asli Darth Vader?",
+      "choices": [
+        "Luke Skywalker",
+        "Anakin Skywalker",
+        "Obi-Wan Kenobi",
+        "Han Solo"
+      ],
+      "answer": "Anakin Skywalker",
+      "aliases": [
+        "anakin skywalker"
+      ],
+      "explanation": "Darth Vader adalah Anakin Skywalker."
+    },
+    {
+      "id": "TMOV-0071",
+      "no": 71,
+      "concept": "movies:jedi-weapon",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Apa senjata khas Jedi dalam Star Wars?",
+      "choices": [
+        "Blaster",
+        "Bowcaster",
+        "Lightsaber",
+        "Thermal detonator"
+      ],
+      "answer": "Lightsaber",
+      "aliases": [
+        "lightsaber"
+      ],
+      "explanation": "Jedi memakai lightsaber."
+    },
+    {
+      "id": "TMOV-0072",
+      "no": 72,
+      "concept": "movies:empire-strikes-back-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "director",
+        "sci-fi"
+      ],
+      "prompt": "Siapa sutradara Star Wars: Episode V - The Empire Strikes Back?",
+      "choices": [
+        "George Lucas",
+        "Richard Marquand",
+        "J.J. Abrams",
+        "Irvin Kershner"
+      ],
+      "answer": "Irvin Kershner",
+      "aliases": [
+        "irvin kershner"
+      ],
+      "explanation": "Irvin Kershner menyutradarai Episode V."
+    },
+    {
+      "id": "TMOV-0073",
+      "no": 73,
+      "concept": "movies:return-jedi-ewoks",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Di bulan hutan apa Ewok tinggal dalam Return of the Jedi?",
+      "choices": [
+        "Endor",
+        "Dagobah",
+        "Naboo",
+        "Hoth"
+      ],
+      "answer": "Endor",
+      "aliases": [
+        "endor"
+      ],
+      "explanation": "Ewok tinggal di Endor."
+    },
+    {
+      "id": "TMOV-0074",
+      "no": 74,
+      "concept": "movies:force-awakens-rey",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Rey dalam trilogi sekuel Star Wars?",
+      "choices": [
+        "Felicity Jones",
+        "Daisy Ridley",
+        "Natalie Portman",
+        "Carrie Fisher"
+      ],
+      "answer": "Daisy Ridley",
+      "aliases": [
+        "daisy ridley"
+      ],
+      "explanation": "Daisy Ridley memerankan Rey."
+    },
+    {
+      "id": "TMOV-0075",
+      "no": 75,
+      "concept": "movies:mandalorian-grogu",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Apa nama asli anak yang dijuluki Baby Yoda dalam The Mandalorian?",
+      "choices": [
+        "Din Djarin",
+        "Ahsoka Tano",
+        "Grogu",
+        "Boba Fett"
+      ],
+      "answer": "Grogu",
+      "aliases": [
+        "grogu"
+      ],
+      "explanation": "Anak itu bernama Grogu."
+    },
+    {
+      "id": "TMOV-0076",
+      "no": 76,
+      "concept": "movies:jack-sparrow-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "adventure"
+      ],
+      "prompt": "Siapa pemeran Jack Sparrow?",
+      "choices": [
+        "Orlando Bloom",
+        "Geoffrey Rush",
+        "Javier Bardem",
+        "Johnny Depp"
+      ],
+      "answer": "Johnny Depp",
+      "aliases": [
+        "johnny depp"
+      ],
+      "explanation": "Johnny Depp memerankan Jack Sparrow."
+    },
+    {
+      "id": "TMOV-0077",
+      "no": 77,
+      "concept": "movies:black-pearl-ship",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Apa nama kapal ikonik Jack Sparrow?",
+      "choices": [
+        "Black Pearl",
+        "Flying Dutchman",
+        "Queen Anne's Revenge",
+        "Interceptor"
+      ],
+      "answer": "Black Pearl",
+      "aliases": [
+        "black pearl"
+      ],
+      "explanation": "Kapalnya adalah Black Pearl."
+    },
+    {
+      "id": "TMOV-0078",
+      "no": 78,
+      "concept": "movies:shrek-donkey-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation",
+        "voice"
+      ],
+      "prompt": "Siapa pengisi suara Donkey dalam Shrek?",
+      "choices": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Antonio Banderas",
+        "Chris Rock"
+      ],
+      "answer": "Eddie Murphy",
+      "aliases": [
+        "eddie murphy"
+      ],
+      "explanation": "Eddie Murphy mengisi suara Donkey."
+    },
+    {
+      "id": "TMOV-0079",
+      "no": 79,
+      "concept": "movies:shrek-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation",
+        "voice"
+      ],
+      "prompt": "Siapa pengisi suara Shrek?",
+      "choices": [
+        "Eddie Murphy",
+        "John Goodman",
+        "Mike Myers",
+        "Billy Crystal"
+      ],
+      "answer": "Mike Myers",
+      "aliases": [
+        "mike myers"
+      ],
+      "explanation": "Mike Myers mengisi suara Shrek."
+    },
+    {
+      "id": "TMOV-0080",
+      "no": 80,
+      "concept": "movies:woody-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation",
+        "voice"
+      ],
+      "prompt": "Siapa pengisi suara Woody dalam Toy Story?",
+      "choices": [
+        "Tim Allen",
+        "Don Rickles",
+        "Wallace Shawn",
+        "Tom Hanks"
+      ],
+      "answer": "Tom Hanks",
+      "aliases": [
+        "tom hanks"
+      ],
+      "explanation": "Tom Hanks mengisi suara Woody."
+    },
+    {
+      "id": "TMOV-0081",
+      "no": 81,
+      "concept": "movies:buzz-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation",
+        "voice"
+      ],
+      "prompt": "Siapa pengisi suara Buzz Lightyear dalam Toy Story?",
+      "choices": [
+        "Tim Allen",
+        "Tom Hanks",
+        "John Ratzenberger",
+        "Jim Varney"
+      ],
+      "answer": "Tim Allen",
+      "aliases": [
+        "tim allen"
+      ],
+      "explanation": "Tim Allen mengisi suara Buzz."
+    },
+    {
+      "id": "TMOV-0082",
+      "no": 82,
+      "concept": "movies:finding-nemo-fish",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Jenis ikan apa Nemo dalam Finding Nemo?",
+      "choices": [
+        "Ikan mas",
+        "Ikan badut",
+        "Ikan buntal",
+        "Ikan pari"
+      ],
+      "answer": "Ikan badut",
+      "aliases": [
+        "a clownfish",
+        "ikan badut"
+      ],
+      "explanation": "Nemo adalah ikan badut."
+    },
+    {
+      "id": "TMOV-0083",
+      "no": 83,
+      "concept": "movies:finding-dory-memory",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Masalah ingatan apa yang dimiliki Dory?",
+      "choices": [
+        "Tidak bisa mengingat wajah",
+        "Lupa cara berenang",
+        "Kehilangan ingatan jangka pendek",
+        "Tidak ingat namanya sendiri"
+      ],
+      "answer": "Kehilangan ingatan jangka pendek",
+      "aliases": [
+        "short-term memory loss",
+        "kehilangan ingatan jangka pendek"
+      ],
+      "explanation": "Dory mengalami kehilangan ingatan jangka pendek."
+    },
+    {
+      "id": "TMOV-0084",
+      "no": 84,
+      "concept": "movies:lion-king-mufasa",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Siapa ayah Simba dalam The Lion King?",
+      "choices": [
+        "Scar",
+        "Rafiki",
+        "Zazu",
+        "Mufasa"
+      ],
+      "answer": "Mufasa",
+      "aliases": [
+        "mufasa"
+      ],
+      "explanation": "Ayah Simba adalah Mufasa."
+    },
+    {
+      "id": "TMOV-0085",
+      "no": 85,
+      "concept": "movies:lion-king-scar-relation",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Apa hubungan Scar dengan Mufasa dalam The Lion King?",
+      "choices": [
+        "Saudaranya",
+        "Ayahnya",
+        "Anaknya",
+        "Sepupunya"
+      ],
+      "answer": "Saudaranya",
+      "aliases": [
+        "his brother",
+        "saudaranya"
+      ],
+      "explanation": "Scar adalah saudara Mufasa."
+    },
+    {
+      "id": "TMOV-0086",
+      "no": 86,
+      "concept": "movies:frozen-elsa-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation",
+        "voice"
+      ],
+      "prompt": "Siapa pengisi suara Elsa dalam versi bahasa Inggris Frozen?",
+      "choices": [
+        "Kristen Bell",
+        "Idina Menzel",
+        "Mandy Moore",
+        "Auli'i Cravalho"
+      ],
+      "answer": "Idina Menzel",
+      "aliases": [
+        "idina menzel"
+      ],
+      "explanation": "Idina Menzel mengisi suara Elsa."
+    },
+    {
+      "id": "TMOV-0087",
+      "no": 87,
+      "concept": "movies:frozen-olaf",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Olaf dalam Frozen adalah apa?",
+      "choices": [
+        "Rusa kutub",
+        "Troll batu",
+        "Manusia salju",
+        "Pangeran"
+      ],
+      "answer": "Manusia salju",
+      "aliases": [
+        "a snowman",
+        "manusia salju"
+      ],
+      "explanation": "Olaf adalah manusia salju."
+    },
+    {
+      "id": "TMOV-0088",
+      "no": 88,
+      "concept": "movies:moana-maui",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Siapa demigod yang menemani Moana?",
+      "choices": [
+        "Hercules",
+        "Thor",
+        "Poseidon",
+        "Maui"
+      ],
+      "answer": "Maui",
+      "aliases": [
+        "maui"
+      ],
+      "explanation": "Moana ditemani Maui."
+    },
+    {
+      "id": "TMOV-0089",
+      "no": 89,
+      "concept": "movies:coco-instrument",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Alat musik apa yang ingin dimainkan Miguel dalam Coco?",
+      "choices": [
+        "Gitar",
+        "Biola",
+        "Piano",
+        "Terompet"
+      ],
+      "answer": "Gitar",
+      "aliases": [
+        "guitar",
+        "gitar"
+      ],
+      "explanation": "Miguel ingin bermain gitar."
+    },
+    {
+      "id": "TMOV-0090",
+      "no": 90,
+      "concept": "movies:up-balloons",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Dengan apa rumah Carl terbang dalam Up?",
+      "choices": [
+        "Baling-baling",
+        "Ribuan balon",
+        "Mesin roket",
+        "Sayap raksasa"
+      ],
+      "answer": "Ribuan balon",
+      "aliases": [
+        "thousands of balloons",
+        "ribuan balon"
+      ],
+      "explanation": "Rumah Carl terbang dengan ribuan balon."
+    },
+    {
+      "id": "TMOV-0091",
+      "no": 91,
+      "concept": "movies:inside-out-joy",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Emosi apa yang memimpin markas Riley di awal Inside Out?",
+      "choices": [
+        "Sadness",
+        "Anger",
+        "Joy",
+        "Fear"
+      ],
+      "answer": "Joy",
+      "aliases": [
+        "joy"
+      ],
+      "explanation": "Joy memimpin markas Riley."
+    },
+    {
+      "id": "TMOV-0092",
+      "no": 92,
+      "concept": "movies:ratatouille-remy",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Apa nama tikus koki dalam Ratatouille?",
+      "choices": [
+        "Emile",
+        "Django",
+        "Linguini",
+        "Remy"
+      ],
+      "answer": "Remy",
+      "aliases": [
+        "remy"
+      ],
+      "explanation": "Tikus koki itu bernama Remy."
+    },
+    {
+      "id": "TMOV-0093",
+      "no": 93,
+      "concept": "movies:wall-e-job",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation",
+        "sci-fi"
+      ],
+      "prompt": "Apa pekerjaan WALL-E di Bumi?",
+      "choices": [
+        "Memadatkan sampah",
+        "Menanam pohon",
+        "Memperbaiki satelit",
+        "Menjaga museum"
+      ],
+      "answer": "Memadatkan sampah",
+      "aliases": [
+        "compacting trash",
+        "memadatkan sampah"
+      ],
+      "explanation": "WALL-E memadatkan sampah."
+    },
+    {
+      "id": "TMOV-0094",
+      "no": 94,
+      "concept": "movies:mr-incredible-identity",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation",
+        "superhero"
+      ],
+      "prompt": "Siapa identitas asli Mr. Incredible?",
+      "choices": [
+        "Dash Parr",
+        "Bob Parr",
+        "Lucius Best",
+        "Syndrome"
+      ],
+      "answer": "Bob Parr",
+      "aliases": [
+        "bob parr"
+      ],
+      "explanation": "Mr. Incredible adalah Bob Parr."
+    },
+    {
+      "id": "TMOV-0095",
+      "no": 95,
+      "concept": "movies:monsters-inc-mike",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Siapa partner Sulley dalam Monsters, Inc.?",
+      "choices": [
+        "Randall Boggs",
+        "Boo",
+        "Mike Wazowski",
+        "Roz"
+      ],
+      "answer": "Mike Wazowski",
+      "aliases": [
+        "mike wazowski"
+      ],
+      "explanation": "Partner Sulley adalah Mike Wazowski."
+    },
+    {
+      "id": "TMOV-0096",
+      "no": 96,
+      "concept": "movies:spirited-away-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation",
+        "director"
+      ],
+      "prompt": "Siapa sutradara Spirited Away (2001)?",
+      "choices": [
+        "Isao Takahata",
+        "Mamoru Hosoda",
+        "Makoto Shinkai",
+        "Hayao Miyazaki"
+      ],
+      "answer": "Hayao Miyazaki",
+      "aliases": [
+        "hayao miyazaki"
+      ],
+      "explanation": "Hayao Miyazaki menyutradarai Spirited Away."
+    },
+    {
+      "id": "TMOV-0097",
+      "no": 97,
+      "concept": "movies:totoro-studio",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Studio apa yang membuat My Neighbor Totoro?",
+      "choices": [
+        "Studio Ghibli",
+        "Pixar",
+        "Toei Animation",
+        "Kyoto Animation"
+      ],
+      "answer": "Studio Ghibli",
+      "aliases": [
+        "studio ghibli"
+      ],
+      "explanation": "Totoro dibuat Studio Ghibli."
+    },
+    {
+      "id": "TMOV-0098",
+      "no": 98,
+      "concept": "movies:coco-director-lee-unkrich",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation",
+        "director"
+      ],
+      "prompt": "Siapa sutradara film Coco (2017)?",
+      "choices": [
+        "Andrew Stanton",
+        "Lee Unkrich",
+        "Pete Docter",
+        "Brad Bird"
+      ],
+      "answer": "Lee Unkrich",
+      "aliases": [
+        "lee unkrich"
+      ],
+      "explanation": "Coco disutradarai oleh Lee Unkrich."
+    },
+    {
+      "id": "TMOV-0099",
+      "no": 99,
+      "concept": "movies:parasite-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "drama"
+      ],
+      "prompt": "Siapa sutradara Parasite (2019)?",
+      "choices": [
+        "Park Chan-wook",
+        "Kim Jee-woon",
+        "Bong Joon-ho",
+        "Lee Chang-dong"
+      ],
+      "answer": "Bong Joon-ho",
+      "aliases": [
+        "bong joon-ho"
+      ],
+      "explanation": "Bong Joon-ho menyutradarai Parasite."
+    },
+    {
+      "id": "TMOV-0100",
+      "no": 100,
+      "concept": "movies:parasite-oscar-first",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "award"
+      ],
+      "prompt": "Parasite menjadi film berbahasa non-Inggris pertama yang memenangi Oscar kategori apa pada 2020?",
+      "choices": [
+        "Sutradara Terbaik",
+        "Skenario Asli Terbaik",
+        "Film Internasional Terbaik",
+        "Film Terbaik"
+      ],
+      "answer": "Film Terbaik",
+      "aliases": [
+        "best picture",
+        "film terbaik"
+      ],
+      "explanation": "Parasite memenangi Oscar Film Terbaik."
+    },
+    {
+      "id": "TMOV-0101",
+      "no": 101,
+      "concept": "movies:oldboy-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "thriller"
+      ],
+      "prompt": "Siapa sutradara Oldboy (2003)?",
+      "choices": [
+        "Park Chan-wook",
+        "Bong Joon-ho",
+        "Kim Ki-duk",
+        "Na Hong-jin"
+      ],
+      "answer": "Park Chan-wook",
+      "aliases": [
+        "park chan-wook"
+      ],
+      "explanation": "Park Chan-wook menyutradarai Oldboy."
+    },
+    {
+      "id": "TMOV-0102",
+      "no": 102,
+      "concept": "movies:crouching-tiger-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "martial-arts"
+      ],
+      "prompt": "Siapa sutradara Crouching Tiger, Hidden Dragon (2000)?",
+      "choices": [
+        "Zhang Yimou",
+        "Ang Lee",
+        "Wong Kar-wai",
+        "John Woo"
+      ],
+      "answer": "Ang Lee",
+      "aliases": [
+        "ang lee"
+      ],
+      "explanation": "Ang Lee menyutradarai film itu."
+    },
+    {
+      "id": "TMOV-0103",
+      "no": 103,
+      "concept": "movies:ip-man-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "martial-arts"
+      ],
+      "prompt": "Siapa pemeran Ip Man dalam seri film Ip Man?",
+      "choices": [
+        "Jet Li",
+        "Jackie Chan",
+        "Donnie Yen",
+        "Tony Leung"
+      ],
+      "answer": "Donnie Yen",
+      "aliases": [
+        "donnie yen"
+      ],
+      "explanation": "Donnie Yen memerankan Ip Man."
+    },
+    {
+      "id": "TMOV-0104",
+      "no": 104,
+      "concept": "movies:kung-fu-panda-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation",
+        "voice"
+      ],
+      "prompt": "Siapa pengisi suara Po dalam Kung Fu Panda?",
+      "choices": [
+        "Dustin Hoffman",
+        "Jackie Chan",
+        "Seth Rogen",
+        "Jack Black"
+      ],
+      "answer": "Jack Black",
+      "aliases": [
+        "jack black"
+      ],
+      "explanation": "Jack Black mengisi suara Po."
+    },
+    {
+      "id": "TMOV-0105",
+      "no": 105,
+      "concept": "movies:mulan-mushu",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Apa nama naga kecil dalam Mulan (1998)?",
+      "choices": [
+        "Mushu",
+        "Cri-Kee",
+        "Khan",
+        "Shan Yu"
+      ],
+      "answer": "Mushu",
+      "aliases": [
+        "mushu"
+      ],
+      "explanation": "Naga kecil itu bernama Mushu."
+    },
+    {
+      "id": "TMOV-0106",
+      "no": 106,
+      "concept": "movies:aladdin-genie-voice",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation",
+        "voice"
+      ],
+      "prompt": "Siapa pengisi suara Genie dalam Aladdin (1992)?",
+      "choices": [
+        "Will Smith",
+        "Robin Williams",
+        "Dan Castellaneta",
+        "Jim Carrey"
+      ],
+      "answer": "Robin Williams",
+      "aliases": [
+        "robin williams"
+      ],
+      "explanation": "Robin Williams mengisi suara Genie."
+    },
+    {
+      "id": "TMOV-0107",
+      "no": 107,
+      "concept": "movies:beauty-beast-rose",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Benda apa yang menunjukkan waktu Beast yang tersisa dalam Beauty and the Beast (1991)?",
+      "choices": [
+        "Jam pasir",
+        "Lilin raksasa",
+        "Mawar yang terpesona",
+        "Cermin ajaib"
+      ],
+      "answer": "Mawar yang terpesona",
+      "aliases": [
+        "an enchanted rose",
+        "mawar yang terpesona"
+      ],
+      "explanation": "Mawar terpesona menunjukkan waktunya."
+    },
+    {
+      "id": "TMOV-0108",
+      "no": 108,
+      "concept": "movies:little-mermaid-ursula",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Siapa penyihir laut dalam The Little Mermaid (1989)?",
+      "choices": [
+        "Maleficent",
+        "Cruella de Vil",
+        "Madam Mim",
+        "Ursula"
+      ],
+      "answer": "Ursula",
+      "aliases": [
+        "ursula"
+      ],
+      "explanation": "Penyihir laut itu adalah Ursula."
+    },
+    {
+      "id": "TMOV-0109",
+      "no": 109,
+      "concept": "movies:snow-white-year",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animation",
+        "history"
+      ],
+      "prompt": "Pada tahun berapa Snow White and the Seven Dwarfs, film animasi panjang pertama Disney, dirilis?",
+      "choices": [
+        "1937",
+        "1928",
+        "1940",
+        "1950"
+      ],
+      "answer": "1937",
+      "aliases": [
+        "1937"
+      ],
+      "explanation": "Snow White dirilis pada 1937."
+    },
+    {
+      "id": "TMOV-0110",
+      "no": 110,
+      "concept": "movies:cinderella-slipper",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Sepatu apa yang tertinggal di tangga istana dalam Cinderella?",
+      "choices": [
+        "Sepatu kulit",
+        "Sepatu kaca",
+        "Sepatu balet",
+        "Sepatu emas"
+      ],
+      "answer": "Sepatu kaca",
+      "aliases": [
+        "a glass slipper",
+        "sepatu kaca"
+      ],
+      "explanation": "Cinderella meninggalkan sepatu kaca."
+    },
+    {
+      "id": "TMOV-0111",
+      "no": 111,
+      "concept": "movies:sleeping-beauty-aurora",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Siapa nama putri dalam Sleeping Beauty (1959)?",
+      "choices": [
+        "Ariel",
+        "Belle",
+        "Aurora",
+        "Jasmine"
+      ],
+      "answer": "Aurora",
+      "aliases": [
+        "aurora"
+      ],
+      "explanation": "Putrinya bernama Aurora."
+    },
+    {
+      "id": "TMOV-0112",
+      "no": 112,
+      "concept": "movies:jungle-book-baloo",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Hewan apa Baloo dalam The Jungle Book?",
+      "choices": [
+        "Harimau",
+        "Ular",
+        "Serigala",
+        "Beruang"
+      ],
+      "answer": "Beruang",
+      "aliases": [
+        "a bear",
+        "beruang"
+      ],
+      "explanation": "Baloo adalah beruang."
+    },
+    {
+      "id": "TMOV-0113",
+      "no": 113,
+      "concept": "movies:dumbo-ears",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Apa yang membuat Dumbo bisa terbang?",
+      "choices": [
+        "Telinganya yang besar",
+        "Sayap kecil",
+        "Bulu ajaib saja",
+        "Balon udara"
+      ],
+      "answer": "Telinganya yang besar",
+      "aliases": [
+        "his large ears",
+        "telinganya yang besar"
+      ],
+      "explanation": "Telinga besar Dumbo membuatnya terbang."
+    },
+    {
+      "id": "TMOV-0114",
+      "no": 114,
+      "concept": "movies:pinocchio-nose",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Apa yang terjadi pada hidung Pinocchio saat ia berbohong?",
+      "choices": [
+        "Hidungnya menyusut",
+        "Hidungnya memanjang",
+        "Hidungnya berubah warna",
+        "Hidungnya hilang"
+      ],
+      "answer": "Hidungnya memanjang",
+      "aliases": [
+        "it grows longer",
+        "hidungnya memanjang"
+      ],
+      "explanation": "Hidung Pinocchio memanjang saat berbohong."
+    },
+    {
+      "id": "TMOV-0115",
+      "no": 115,
+      "concept": "movies:peter-pan-never-land",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Ke mana Peter Pan membawa Wendy dan saudara-saudaranya?",
+      "choices": [
+        "Wonderland",
+        "Narnia",
+        "Never Land",
+        "Oz"
+      ],
+      "answer": "Never Land",
+      "aliases": [
+        "never land"
+      ],
+      "explanation": "Peter Pan membawa mereka ke Never Land."
+    },
+    {
+      "id": "TMOV-0116",
+      "no": 116,
+      "concept": "movies:alice-cheshire-cat",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Kucing apa yang bisa menghilang dan hanya menyisakan senyum dalam Alice in Wonderland?",
+      "choices": [
+        "Mad Hatter",
+        "March Hare",
+        "White Rabbit",
+        "Cheshire Cat"
+      ],
+      "answer": "Cheshire Cat",
+      "aliases": [
+        "cheshire cat"
+      ],
+      "explanation": "Kucing itu adalah Cheshire Cat."
+    },
+    {
+      "id": "TMOV-0117",
+      "no": 117,
+      "concept": "movies:mary-poppins-umbrella",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "musical"
+      ],
+      "prompt": "Dengan benda apa Mary Poppins terbang?",
+      "choices": [
+        "Payung",
+        "Sapu",
+        "Karpet",
+        "Balon"
+      ],
+      "answer": "Payung",
+      "aliases": [
+        "an umbrella",
+        "payung"
+      ],
+      "explanation": "Mary Poppins terbang dengan payung."
+    },
+    {
+      "id": "TMOV-0118",
+      "no": 118,
+      "concept": "movies:sound-of-music-maria",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "musical"
+      ],
+      "prompt": "Siapa pemeran Maria dalam The Sound of Music (1965)?",
+      "choices": [
+        "Audrey Hepburn",
+        "Julie Andrews",
+        "Debbie Reynolds",
+        "Doris Day"
+      ],
+      "answer": "Julie Andrews",
+      "aliases": [
+        "julie andrews"
+      ],
+      "explanation": "Julie Andrews memerankan Maria."
+    },
+    {
+      "id": "TMOV-0119",
+      "no": 119,
+      "concept": "movies:wizard-oz-toto",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fantasy"
+      ],
+      "prompt": "Apa nama anjing Dorothy dalam The Wizard of Oz?",
+      "choices": [
+        "Spot",
+        "Lassie",
+        "Toto",
+        "Benji"
+      ],
+      "answer": "Toto",
+      "aliases": [
+        "toto"
+      ],
+      "explanation": "Anjing Dorothy bernama Toto."
+    },
+    {
+      "id": "TMOV-0120",
+      "no": 120,
+      "concept": "movies:gone-wind-scarlett",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "actor",
+        "classic"
+      ],
+      "prompt": "Siapa pemeran Scarlett O'Hara dalam Gone with the Wind (1939)?",
+      "choices": [
+        "Bette Davis",
+        "Joan Crawford",
+        "Katharine Hepburn",
+        "Vivien Leigh"
+      ],
+      "answer": "Vivien Leigh",
+      "aliases": [
+        "vivien leigh"
+      ],
+      "explanation": "Vivien Leigh memerankan Scarlett."
+    },
+    {
+      "id": "TMOV-0121",
+      "no": 121,
+      "concept": "movies:casablanca-rick",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "actor",
+        "classic"
+      ],
+      "prompt": "Siapa pemeran Rick Blaine dalam Casablanca (1942)?",
+      "choices": [
+        "Humphrey Bogart",
+        "Cary Grant",
+        "Clark Gable",
+        "James Stewart"
+      ],
+      "answer": "Humphrey Bogart",
+      "aliases": [
+        "humphrey bogart"
+      ],
+      "explanation": "Humphrey Bogart memerankan Rick."
+    },
+    {
+      "id": "TMOV-0122",
+      "no": 122,
+      "concept": "movies:psycho-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "horror"
+      ],
+      "prompt": "Siapa sutradara Psycho (1960)?",
+      "choices": [
+        "Orson Welles",
+        "Alfred Hitchcock",
+        "Billy Wilder",
+        "John Ford"
+      ],
+      "answer": "Alfred Hitchcock",
+      "aliases": [
+        "alfred hitchcock"
+      ],
+      "explanation": "Alfred Hitchcock menyutradarai Psycho."
+    },
+    {
+      "id": "TMOV-0123",
+      "no": 123,
+      "concept": "movies:rear-window-photographer",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "thriller"
+      ],
+      "prompt": "Dalam Rear Window, mengapa fotografer Jeff terjebak di apartemennya?",
+      "choices": [
+        "Ia bersembunyi dari polisi",
+        "Pintunya terkunci",
+        "Kakinya patah",
+        "Ia sakit flu"
+      ],
+      "answer": "Kakinya patah",
+      "aliases": [
+        "he has a broken leg",
+        "kakinya patah"
+      ],
+      "explanation": "Jeff terjebak karena kakinya patah."
+    },
+    {
+      "id": "TMOV-0124",
+      "no": 124,
+      "concept": "movies:north-by-northwest-rushmore",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "thriller"
+      ],
+      "prompt": "Monumen apa menjadi latar adegan klimaks North by Northwest?",
+      "choices": [
+        "Patung Liberty",
+        "Grand Canyon",
+        "Jembatan Golden Gate",
+        "Mount Rushmore"
+      ],
+      "answer": "Mount Rushmore",
+      "aliases": [
+        "mount rushmore"
+      ],
+      "explanation": "Klimaksnya terjadi di Mount Rushmore."
+    },
+    {
+      "id": "TMOV-0125",
+      "no": 125,
+      "concept": "movies:citizen-kane-rosebud",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classic"
+      ],
+      "prompt": "Apa sebenarnya Rosebud dalam Citizen Kane?",
+      "choices": [
+        "Kereta luncur salju masa kecil Kane",
+        "Nama kapal Kane",
+        "Nama surat kabar Kane",
+        "Nama rumah Kane"
+      ],
+      "answer": "Kereta luncur salju masa kecil Kane",
+      "aliases": [
+        "kane's childhood sled",
+        "kereta luncur salju masa kecil kane"
+      ],
+      "explanation": "Rosebud adalah kereta luncur masa kecil Kane."
+    },
+    {
+      "id": "TMOV-0126",
+      "no": 126,
+      "concept": "movies:seven-samurai-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "director",
+        "classic"
+      ],
+      "prompt": "Siapa sutradara Seven Samurai (1954)?",
+      "choices": [
+        "Yasujiro Ozu",
+        "Akira Kurosawa",
+        "Kenji Mizoguchi",
+        "Hiroshi Inagaki"
+      ],
+      "answer": "Akira Kurosawa",
+      "aliases": [
+        "akira kurosawa"
+      ],
+      "explanation": "Akira Kurosawa menyutradarai Seven Samurai."
+    },
+    {
+      "id": "TMOV-0127",
+      "no": 127,
+      "concept": "movies:seven-samurai-farmers",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classic"
+      ],
+      "prompt": "Dalam Seven Samurai, siapa yang menyewa para samurai untuk perlindungan?",
+      "choices": [
+        "Kaisar",
+        "Pedagang kaya",
+        "Petani desa",
+        "Biksu kuil"
+      ],
+      "answer": "Petani desa",
+      "aliases": [
+        "village farmers",
+        "petani desa"
+      ],
+      "explanation": "Petani desa menyewa para samurai."
+    },
+    {
+      "id": "TMOV-0128",
+      "no": 128,
+      "concept": "movies:bicycle-thieves-country",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "classic"
+      ],
+      "prompt": "Bicycle Thieves (1948) adalah film klasik dari negara apa?",
+      "choices": [
+        "Prancis",
+        "Jepang",
+        "Spanyol",
+        "Italia"
+      ],
+      "answer": "Italia",
+      "aliases": [
+        "italy",
+        "italia"
+      ],
+      "explanation": "Bicycle Thieves berasal dari Italia."
+    },
+    {
+      "id": "TMOV-0129",
+      "no": 129,
+      "concept": "movies:amelie-actress",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Amelie dalam Amelie (2001)?",
+      "choices": [
+        "Audrey Tautou",
+        "Marion Cotillard",
+        "Juliette Binoche",
+        "Lea Seydoux"
+      ],
+      "answer": "Audrey Tautou",
+      "aliases": [
+        "audrey tautou"
+      ],
+      "explanation": "Audrey Tautou memerankan Amelie."
+    },
+    {
+      "id": "TMOV-0130",
+      "no": 130,
+      "concept": "movies:la-la-land-mia",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "musical"
+      ],
+      "prompt": "Siapa pemeran Mia dalam La La Land?",
+      "choices": [
+        "Emma Watson",
+        "Emma Stone",
+        "Rachel McAdams",
+        "Anne Hathaway"
+      ],
+      "answer": "Emma Stone",
+      "aliases": [
+        "emma stone"
+      ],
+      "explanation": "Emma Stone memerankan Mia."
+    },
+    {
+      "id": "TMOV-0131",
+      "no": 131,
+      "concept": "movies:whiplash-instrument",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "drama"
+      ],
+      "prompt": "Alat musik apa yang dimainkan Andrew dalam Whiplash?",
+      "choices": [
+        "Piano",
+        "Saksofon",
+        "Drum",
+        "Biola"
+      ],
+      "answer": "Drum",
+      "aliases": [
+        "drums",
+        "drum"
+      ],
+      "explanation": "Andrew bermain drum."
+    },
+    {
+      "id": "TMOV-0132",
+      "no": 132,
+      "concept": "movies:grand-budapest-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director"
+      ],
+      "prompt": "Siapa sutradara The Grand Budapest Hotel?",
+      "choices": [
+        "Paul Thomas Anderson",
+        "Taika Waititi",
+        "Edgar Wright",
+        "Wes Anderson"
+      ],
+      "answer": "Wes Anderson",
+      "aliases": [
+        "wes anderson"
+      ],
+      "explanation": "Wes Anderson menyutradarai film itu."
+    },
+    {
+      "id": "TMOV-0133",
+      "no": 133,
+      "concept": "movies:moonlight-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "director",
+        "drama"
+      ],
+      "prompt": "Siapa sutradara Moonlight (2016)?",
+      "choices": [
+        "Barry Jenkins",
+        "Jordan Peele",
+        "Steve McQueen",
+        "Ava DuVernay"
+      ],
+      "answer": "Barry Jenkins",
+      "aliases": [
+        "barry jenkins"
+      ],
+      "explanation": "Barry Jenkins menyutradarai Moonlight."
+    },
+    {
+      "id": "TMOV-0134",
+      "no": 134,
+      "concept": "movies:get-out-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "horror"
+      ],
+      "prompt": "Siapa sutradara Get Out (2017)?",
+      "choices": [
+        "Ari Aster",
+        "Jordan Peele",
+        "Robert Eggers",
+        "M. Night Shyamalan"
+      ],
+      "answer": "Jordan Peele",
+      "aliases": [
+        "jordan peele"
+      ],
+      "explanation": "Jordan Peele menyutradarai Get Out."
+    },
+    {
+      "id": "TMOV-0135",
+      "no": 135,
+      "concept": "movies:everything-everywhere-actress",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran Evelyn Wang dalam Everything Everywhere All at Once?",
+      "choices": [
+        "Awkwafina",
+        "Lucy Liu",
+        "Michelle Yeoh",
+        "Maggie Cheung"
+      ],
+      "answer": "Michelle Yeoh",
+      "aliases": [
+        "michelle yeoh"
+      ],
+      "explanation": "Michelle Yeoh memerankan Evelyn."
+    },
+    {
+      "id": "TMOV-0136",
+      "no": 136,
+      "concept": "movies:oscar-2023-best-picture",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "award"
+      ],
+      "prompt": "Film apa yang memenangi Oscar Film Terbaik pada Academy Awards ke-95 tahun 2023?",
+      "choices": [
+        "Top Gun: Maverick",
+        "The Banshees of Inisherin",
+        "Elvis",
+        "Everything Everywhere All at Once"
+      ],
+      "answer": "Everything Everywhere All at Once",
+      "aliases": [
+        "everything everywhere all at once"
+      ],
+      "explanation": "Everything Everywhere All at Once memenangi Film Terbaik."
+    },
+    {
+      "id": "TMOV-0137",
+      "no": 137,
+      "concept": "movies:oppenheimer-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "drama"
+      ],
+      "prompt": "Siapa sutradara Oppenheimer (2023)?",
+      "choices": [
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Sam Mendes",
+        "Damien Chazelle"
+      ],
+      "answer": "Christopher Nolan",
+      "aliases": [
+        "christopher nolan"
+      ],
+      "explanation": "Christopher Nolan menyutradarai Oppenheimer."
+    },
+    {
+      "id": "TMOV-0138",
+      "no": 138,
+      "concept": "movies:oppenheimer-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "drama"
+      ],
+      "prompt": "Siapa pemeran J. Robert Oppenheimer dalam Oppenheimer?",
+      "choices": [
+        "Robert Downey Jr.",
+        "Cillian Murphy",
+        "Matt Damon",
+        "Josh Hartnett"
+      ],
+      "answer": "Cillian Murphy",
+      "aliases": [
+        "cillian murphy"
+      ],
+      "explanation": "Cillian Murphy memerankan Oppenheimer."
+    },
+    {
+      "id": "TMOV-0139",
+      "no": 139,
+      "concept": "movies:barbie-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "comedy"
+      ],
+      "prompt": "Siapa sutradara Barbie (2023)?",
+      "choices": [
+        "Sofia Coppola",
+        "Lulu Wang",
+        "Greta Gerwig",
+        "Celine Song"
+      ],
+      "answer": "Greta Gerwig",
+      "aliases": [
+        "greta gerwig"
+      ],
+      "explanation": "Greta Gerwig menyutradarai Barbie."
+    },
+    {
+      "id": "TMOV-0140",
+      "no": 140,
+      "concept": "movies:barbie-ken",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "comedy"
+      ],
+      "prompt": "Siapa pemeran Ken utama dalam Barbie (2023)?",
+      "choices": [
+        "Ryan Reynolds",
+        "Chris Evans",
+        "Simu Liu",
+        "Ryan Gosling"
+      ],
+      "answer": "Ryan Gosling",
+      "aliases": [
+        "ryan gosling"
+      ],
+      "explanation": "Ryan Gosling memerankan Ken."
+    },
+    {
+      "id": "TMOV-0141",
+      "no": 141,
+      "concept": "movies:poor-things-bella",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Bella Baxter dalam Poor Things?",
+      "choices": [
+        "Emma Stone",
+        "Margot Robbie",
+        "Florence Pugh",
+        "Anya Taylor-Joy"
+      ],
+      "answer": "Emma Stone",
+      "aliases": [
+        "emma stone"
+      ],
+      "explanation": "Emma Stone memerankan Bella Baxter."
+    },
+    {
+      "id": "TMOV-0142",
+      "no": 142,
+      "concept": "movies:dune-part-two-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "director",
+        "sci-fi"
+      ],
+      "prompt": "Siapa sutradara Dune: Part Two (2024)?",
+      "choices": [
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Ridley Scott",
+        "Alex Garland"
+      ],
+      "answer": "Denis Villeneuve",
+      "aliases": [
+        "denis villeneuve"
+      ],
+      "explanation": "Denis Villeneuve menyutradarai Dune: Part Two."
+    },
+    {
+      "id": "TMOV-0143",
+      "no": 143,
+      "concept": "movies:arrival-linguist",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran ahli bahasa Louise Banks dalam Arrival?",
+      "choices": [
+        "Jessica Chastain",
+        "Emily Blunt",
+        "Amy Adams",
+        "Natalie Portman"
+      ],
+      "answer": "Amy Adams",
+      "aliases": [
+        "amy adams"
+      ],
+      "explanation": "Amy Adams memerankan Louise Banks."
+    },
+    {
+      "id": "TMOV-0144",
+      "no": 144,
+      "concept": "movies:ex-machina-ava",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "actor",
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemeran robot Ava dalam Ex Machina?",
+      "choices": [
+        "Scarlett Johansson",
+        "Ana de Armas",
+        "Saoirse Ronan",
+        "Alicia Vikander"
+      ],
+      "answer": "Alicia Vikander",
+      "aliases": [
+        "alicia vikander"
+      ],
+      "explanation": "Alicia Vikander memerankan Ava."
+    },
+    {
+      "id": "TMOV-0145",
+      "no": 145,
+      "concept": "movies:hereditary-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "director",
+        "horror"
+      ],
+      "prompt": "Siapa sutradara Hereditary (2018)?",
+      "choices": [
+        "Ari Aster",
+        "Jordan Peele",
+        "Robert Eggers",
+        "James Wan"
+      ],
+      "answer": "Ari Aster",
+      "aliases": [
+        "ari aster"
+      ],
+      "explanation": "Ari Aster menyutradarai Hereditary."
+    },
+    {
+      "id": "TMOV-0146",
+      "no": 146,
+      "concept": "movies:it-pennywise",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Apa nama badut dalam It?",
+      "choices": [
+        "Art the Clown",
+        "Pennywise",
+        "Captain Spaulding",
+        "Krusty"
+      ],
+      "answer": "Pennywise",
+      "aliases": [
+        "pennywise"
+      ],
+      "explanation": "Badut itu bernama Pennywise."
+    },
+    {
+      "id": "TMOV-0147",
+      "no": 147,
+      "concept": "movies:psycho-bates-motel",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Apa nama motel dalam film Psycho (1960)?",
+      "choices": [
+        "Bates Motel",
+        "Overlook Motel",
+        "Dusk Motel",
+        "Palmer Motel"
+      ],
+      "answer": "Bates Motel",
+      "aliases": [
+        "bates motel"
+      ],
+      "explanation": "Norman Bates mengelola Bates Motel dalam Psycho."
+    },
+    {
+      "id": "TMOV-0148",
+      "no": 148,
+      "concept": "movies:exorcist-regan",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Siapa nama gadis yang kerasukan dalam The Exorcist (1973)?",
+      "choices": [
+        "Carrie White",
+        "Rosemary Woodhouse",
+        "Samara Morgan",
+        "Regan MacNeil"
+      ],
+      "answer": "Regan MacNeil",
+      "aliases": [
+        "regan macneil"
+      ],
+      "explanation": "Gadis itu bernama Regan MacNeil."
+    },
+    {
+      "id": "TMOV-0149",
+      "no": 149,
+      "concept": "movies:halloween-michael-myers",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Siapa pembunuh bertopeng dalam Halloween (1978)?",
+      "choices": [
+        "Michael Myers",
+        "Jason Voorhees",
+        "Freddy Krueger",
+        "Ghostface"
+      ],
+      "answer": "Michael Myers",
+      "aliases": [
+        "michael myers"
+      ],
+      "explanation": "Pembunuhnya adalah Michael Myers."
+    },
+    {
+      "id": "TMOV-0150",
+      "no": 150,
+      "concept": "movies:scream-ghostface",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Apa julukan pembunuh bertopeng dalam Scream?",
+      "choices": [
+        "Leatherface",
+        "Ghostface",
+        "Pinhead",
+        "Chucky"
+      ],
+      "answer": "Ghostface",
+      "aliases": [
+        "ghostface"
+      ],
+      "explanation": "Pembunuh dalam Scream dijuluki Ghostface."
+    },
+    {
+      "id": "TMOV-0151",
+      "no": 151,
+      "concept": "movies:freddy-krueger",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Siapa penjahat yang menyerang korban dalam mimpi di A Nightmare on Elm Street?",
+      "choices": [
+        "Michael Myers",
+        "Jason Voorhees",
+        "Freddy Krueger",
+        "Pennywise"
+      ],
+      "answer": "Freddy Krueger",
+      "aliases": [
+        "freddy krueger"
+      ],
+      "explanation": "Freddy Krueger menyerang dalam mimpi."
+    },
+    {
+      "id": "TMOV-0152",
+      "no": 152,
+      "concept": "movies:conjuring-warrens",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Pasangan penyelidik paranormal apa yang menjadi tokoh utama The Conjuring?",
+      "choices": [
+        "Mulder dan Scully",
+        "Sam dan Dean Winchester",
+        "Peter dan Egon",
+        "Ed dan Lorraine Warren"
+      ],
+      "answer": "Ed dan Lorraine Warren",
+      "aliases": [
+        "ed and lorraine warren",
+        "ed dan lorraine warren"
+      ],
+      "explanation": "Tokoh utamanya Ed dan Lorraine Warren."
+    },
+    {
+      "id": "TMOV-0153",
+      "no": 153,
+      "concept": "movies:quiet-place-creatures",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Indera apa yang sangat tajam pada makhluk dalam A Quiet Place?",
+      "choices": [
+        "Pendengaran",
+        "Penglihatan",
+        "Penciuman",
+        "Perasa"
+      ],
+      "answer": "Pendengaran",
+      "aliases": [
+        "hearing",
+        "pendengaran"
+      ],
+      "explanation": "Makhluk itu berburu dengan pendengaran."
+    },
+    {
+      "id": "TMOV-0154",
+      "no": 154,
+      "concept": "movies:train-to-busan-threat",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "horror"
+      ],
+      "prompt": "Ancaman apa yang menyebar di kereta dalam Train to Busan?",
+      "choices": [
+        "Vampir",
+        "Zombie",
+        "Alien",
+        "Hantu"
+      ],
+      "answer": "Zombie",
+      "aliases": [
+        "zombies",
+        "zombie"
+      ],
+      "explanation": "Ancaman dalam film itu adalah zombie."
+    },
+    {
+      "id": "TMOV-0155",
+      "no": 155,
+      "concept": "movies:godzilla-origin-country",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "monster"
+      ],
+      "prompt": "Godzilla berasal dari sinema negara apa?",
+      "choices": [
+        "Amerika Serikat",
+        "Korea Selatan",
+        "Jepang",
+        "Inggris"
+      ],
+      "answer": "Jepang",
+      "aliases": [
+        "japan",
+        "jepang"
+      ],
+      "explanation": "Godzilla berasal dari Jepang."
+    },
+    {
+      "id": "TMOV-0156",
+      "no": 156,
+      "concept": "movies:king-kong-island",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Di pulau apa King Kong ditemukan dalam film King Kong?",
+      "choices": [
+        "Monster Island",
+        "Isla Nublar",
+        "Treasure Island",
+        "Skull Island"
+      ],
+      "answer": "Skull Island",
+      "aliases": [
+        "skull island"
+      ],
+      "explanation": "Kong ditemukan di Skull Island."
+    },
+    {
+      "id": "TMOV-0157",
+      "no": 157,
+      "concept": "movies:planet-apes-caesar",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Siapa nama simpanse cerdas tokoh utama Rise of the Planet of the Apes?",
+      "choices": [
+        "Caesar",
+        "Koba",
+        "Maurice",
+        "Cornelius"
+      ],
+      "answer": "Caesar",
+      "aliases": [
+        "caesar"
+      ],
+      "explanation": "Simpanse itu bernama Caesar."
+    },
+    {
+      "id": "TMOV-0158",
+      "no": 158,
+      "concept": "movies:hunger-games-katniss",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Katniss Everdeen dalam The Hunger Games?",
+      "choices": [
+        "Shailene Woodley",
+        "Jennifer Lawrence",
+        "Kristen Stewart",
+        "Emma Watson"
+      ],
+      "answer": "Jennifer Lawrence",
+      "aliases": [
+        "jennifer lawrence"
+      ],
+      "explanation": "Jennifer Lawrence memerankan Katniss."
+    },
+    {
+      "id": "TMOV-0159",
+      "no": 159,
+      "concept": "movies:hunger-games-district",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dystopia"
+      ],
+      "prompt": "Dari distrik berapa Katniss berasal dalam The Hunger Games?",
+      "choices": [
+        "Distrik 1",
+        "Distrik 4",
+        "Distrik 12",
+        "Distrik 13"
+      ],
+      "answer": "Distrik 12",
+      "aliases": [
+        "district 12",
+        "distrik 12"
+      ],
+      "explanation": "Katniss berasal dari Distrik 12."
+    },
+    {
+      "id": "TMOV-0160",
+      "no": 160,
+      "concept": "movies:katharine-hepburn-oscars",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "award"
+      ],
+      "prompt": "Berapa Oscar Aktris Terbaik yang dimenangi Katharine Hepburn sepanjang kariernya?",
+      "choices": [
+        "Dua",
+        "Tiga",
+        "Lima",
+        "Empat"
+      ],
+      "answer": "Empat",
+      "aliases": [
+        "four",
+        "empat"
+      ],
+      "explanation": "Katharine Hepburn memenangi empat Oscar Aktris Terbaik."
+    },
+    {
+      "id": "TMOV-0161",
+      "no": 161,
+      "concept": "movies:daniel-day-lewis-oscars",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "award"
+      ],
+      "prompt": "Hingga 2026, berapa Oscar Aktor Terbaik yang dimenangi Daniel Day-Lewis?",
+      "choices": [
+        "Tiga",
+        "Satu",
+        "Dua",
+        "Empat"
+      ],
+      "answer": "Tiga",
+      "aliases": [
+        "three",
+        "tiga"
+      ],
+      "explanation": "Daniel Day-Lewis memenangi tiga Oscar Aktor Terbaik."
+    },
+    {
+      "id": "TMOV-0162",
+      "no": 162,
+      "concept": "movies:titanic-oscars-count",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "award"
+      ],
+      "prompt": "Berapa Oscar yang dimenangi Titanic (1997)?",
+      "choices": [
+        "Sembilan",
+        "Sebelas",
+        "Sepuluh",
+        "Dua belas"
+      ],
+      "answer": "Sebelas",
+      "aliases": [
+        "eleven",
+        "sebelas"
+      ],
+      "explanation": "Titanic memenangi sebelas Oscar."
+    },
+    {
+      "id": "TMOV-0163",
+      "no": 163,
+      "concept": "movies:first-best-picture-winner",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "award",
+        "classic"
+      ],
+      "prompt": "Film apa yang memenangi Oscar Film Terbaik pertama untuk tahun 1927/28?",
+      "choices": [
+        "The Jazz Singer",
+        "7th Heaven",
+        "Wings",
+        "Metropolis"
+      ],
+      "answer": "Wings",
+      "aliases": [
+        "wings"
+      ],
+      "explanation": "Wings memenangi Oscar Film Terbaik pertama."
+    },
+    {
+      "id": "TMOV-0164",
+      "no": 164,
+      "concept": "movies:twilight-bella",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Bella Swan dalam Twilight?",
+      "choices": [
+        "Lily Collins",
+        "Nina Dobrev",
+        "Dakota Fanning",
+        "Kristen Stewart"
+      ],
+      "answer": "Kristen Stewart",
+      "aliases": [
+        "kristen stewart"
+      ],
+      "explanation": "Kristen Stewart memerankan Bella."
+    },
+    {
+      "id": "TMOV-0165",
+      "no": 165,
+      "concept": "movies:twilight-edward",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fantasy"
+      ],
+      "prompt": "Edward Cullen dalam Twilight adalah apa?",
+      "choices": [
+        "Vampir",
+        "Manusia serigala",
+        "Penyihir",
+        "Malaikat"
+      ],
+      "answer": "Vampir",
+      "aliases": [
+        "a vampire",
+        "vampir"
+      ],
+      "explanation": "Edward adalah vampir."
+    },
+    {
+      "id": "TMOV-0166",
+      "no": 166,
+      "concept": "movies:bond-first-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "spy"
+      ],
+      "prompt": "Siapa pemeran James Bond pertama dalam Dr. No (1962)?",
+      "choices": [
+        "Roger Moore",
+        "Sean Connery",
+        "Pierce Brosnan",
+        "Daniel Craig"
+      ],
+      "answer": "Sean Connery",
+      "aliases": [
+        "sean connery"
+      ],
+      "explanation": "Sean Connery memerankan Bond dalam Dr. No."
+    },
+    {
+      "id": "TMOV-0167",
+      "no": 167,
+      "concept": "movies:bond-boss-m",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "spy"
+      ],
+      "prompt": "Siapa kode nama atasan James Bond di MI6?",
+      "choices": [
+        "Q",
+        "R",
+        "M",
+        "007"
+      ],
+      "answer": "M",
+      "aliases": [
+        "m"
+      ],
+      "explanation": "Atasan Bond berkode M."
+    },
+    {
+      "id": "TMOV-0168",
+      "no": 168,
+      "concept": "movies:bond-drink",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "spy"
+      ],
+      "prompt": "Bagaimana James Bond biasa memesan martininya?",
+      "choices": [
+        "Diaduk, bukan dikocok",
+        "Tanpa es",
+        "Dengan soda",
+        "Dikocok, bukan diaduk"
+      ],
+      "answer": "Dikocok, bukan diaduk",
+      "aliases": [
+        "shaken, not stirred",
+        "dikocok, bukan diaduk"
+      ],
+      "explanation": "Bond memesan martini dikocok, bukan diaduk."
+    },
+    {
+      "id": "TMOV-0169",
+      "no": 169,
+      "concept": "movies:bond-db5",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "spy"
+      ],
+      "prompt": "Mobil ikonik apa yang dikendarai Bond dalam Goldfinger?",
+      "choices": [
+        "Aston Martin DB5",
+        "Lotus Esprit",
+        "BMW Z3",
+        "Ford Mustang"
+      ],
+      "answer": "Aston Martin DB5",
+      "aliases": [
+        "aston martin db5"
+      ],
+      "explanation": "Bond mengendarai Aston Martin DB5."
+    },
+    {
+      "id": "TMOV-0170",
+      "no": 170,
+      "concept": "movies:skyfall-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "director",
+        "spy"
+      ],
+      "prompt": "Siapa sutradara Skyfall (2012)?",
+      "choices": [
+        "Martin Campbell",
+        "Sam Mendes",
+        "Marc Forster",
+        "Cary Joji Fukunaga"
+      ],
+      "answer": "Sam Mendes",
+      "aliases": [
+        "sam mendes"
+      ],
+      "explanation": "Sam Mendes menyutradarai Skyfall."
+    },
+    {
+      "id": "TMOV-0171",
+      "no": 171,
+      "concept": "movies:fast-furious-dom",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "action"
+      ],
+      "prompt": "Siapa pemeran Dominic Toretto dalam Fast & Furious?",
+      "choices": [
+        "Paul Walker",
+        "Dwayne Johnson",
+        "Vin Diesel",
+        "Jason Statham"
+      ],
+      "answer": "Vin Diesel",
+      "aliases": [
+        "vin diesel"
+      ],
+      "explanation": "Vin Diesel memerankan Dom."
+    },
+    {
+      "id": "TMOV-0172",
+      "no": 172,
+      "concept": "movies:fast-furious-brian",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "action"
+      ],
+      "prompt": "Siapa pemeran Brian O'Conner dalam Fast & Furious?",
+      "choices": [
+        "Vin Diesel",
+        "Tyrese Gibson",
+        "Ludacris",
+        "Paul Walker"
+      ],
+      "answer": "Paul Walker",
+      "aliases": [
+        "paul walker"
+      ],
+      "explanation": "Paul Walker memerankan Brian."
+    },
+    {
+      "id": "TMOV-0173",
+      "no": 173,
+      "concept": "movies:transformers-optimus",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Siapa pemimpin Autobots dalam Transformers?",
+      "choices": [
+        "Optimus Prime",
+        "Megatron",
+        "Bumblebee",
+        "Starscream"
+      ],
+      "answer": "Optimus Prime",
+      "aliases": [
+        "optimus prime"
+      ],
+      "explanation": "Optimus Prime memimpin Autobots."
+    },
+    {
+      "id": "TMOV-0174",
+      "no": 174,
+      "concept": "movies:bumblebee-car",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Dalam film Transformers (2007), Bumblebee berubah menjadi mobil apa?",
+      "choices": [
+        "Ford Mustang",
+        "Chevrolet Camaro",
+        "Volkswagen Beetle",
+        "Dodge Charger"
+      ],
+      "answer": "Chevrolet Camaro",
+      "aliases": [
+        "chevrolet camaro"
+      ],
+      "explanation": "Bumblebee berubah menjadi Chevrolet Camaro."
+    },
+    {
+      "id": "TMOV-0175",
+      "no": 175,
+      "concept": "movies:men-in-black-neuralyzer",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi"
+      ],
+      "prompt": "Alat apa yang dipakai agen Men in Black untuk menghapus ingatan saksi?",
+      "choices": [
+        "Lightsaber",
+        "Proton pack",
+        "Neuralyzer",
+        "Sonic screwdriver"
+      ],
+      "answer": "Neuralyzer",
+      "aliases": [
+        "neuralyzer"
+      ],
+      "explanation": "Alat itu bernama Neuralyzer."
+    },
+    {
+      "id": "TMOV-0176",
+      "no": 176,
+      "concept": "movies:ghostbusters-proton-pack",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "comedy"
+      ],
+      "prompt": "Senjata ransel apa yang dipakai Ghostbusters untuk melawan hantu?",
+      "choices": [
+        "Neuralyzer",
+        "Phaser",
+        "Repulsor",
+        "Proton pack"
+      ],
+      "answer": "Proton pack",
+      "aliases": [
+        "proton pack"
+      ],
+      "explanation": "Ghostbusters memakai proton pack."
+    },
+    {
+      "id": "TMOV-0177",
+      "no": 177,
+      "concept": "movies:home-alone-kevin",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "comedy"
+      ],
+      "prompt": "Siapa pemeran Kevin McCallister dalam Home Alone?",
+      "choices": [
+        "Macaulay Culkin",
+        "Haley Joel Osment",
+        "Freddie Highmore",
+        "Elijah Wood"
+      ],
+      "answer": "Macaulay Culkin",
+      "aliases": [
+        "macaulay culkin"
+      ],
+      "explanation": "Macaulay Culkin memerankan Kevin."
+    },
+    {
+      "id": "TMOV-0178",
+      "no": 178,
+      "concept": "movies:elf-buddy",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "comedy"
+      ],
+      "prompt": "Siapa pemeran Buddy dalam Elf (2003)?",
+      "choices": [
+        "Adam Sandler",
+        "Will Ferrell",
+        "Jim Carrey",
+        "Ben Stiller"
+      ],
+      "answer": "Will Ferrell",
+      "aliases": [
+        "will ferrell"
+      ],
+      "explanation": "Will Ferrell memerankan Buddy."
+    },
+    {
+      "id": "TMOV-0179",
+      "no": 179,
+      "concept": "movies:grinch-town",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animation"
+      ],
+      "prompt": "Kota apa yang dibenci Grinch karena perayaan Natalnya?",
+      "choices": [
+        "Halloweentown",
+        "Bikini Bottom",
+        "Whoville",
+        "Springfield"
+      ],
+      "answer": "Whoville",
+      "aliases": [
+        "whoville"
+      ],
+      "explanation": "Grinch membenci perayaan Natal Whoville."
+    },
+    {
+      "id": "TMOV-0180",
+      "no": 180,
+      "concept": "movies:wonka-1971-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Willy Wonka dalam Willy Wonka & the Chocolate Factory (1971)?",
+      "choices": [
+        "Johnny Depp",
+        "Timothee Chalamet",
+        "Dick Van Dyke",
+        "Gene Wilder"
+      ],
+      "answer": "Gene Wilder",
+      "aliases": [
+        "gene wilder"
+      ],
+      "explanation": "Gene Wilder memerankan Willy Wonka."
+    },
+    {
+      "id": "TMOV-0181",
+      "no": 181,
+      "concept": "movies:voldemort-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Lord Voldemort dalam sebagian besar film Harry Potter?",
+      "choices": [
+        "Ralph Fiennes",
+        "Alan Rickman",
+        "Jason Isaacs",
+        "Gary Oldman"
+      ],
+      "answer": "Ralph Fiennes",
+      "aliases": [
+        "ralph fiennes"
+      ],
+      "explanation": "Ralph Fiennes memerankan Voldemort."
+    },
+    {
+      "id": "TMOV-0182",
+      "no": 182,
+      "concept": "movies:fantastic-beasts-newt",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "actor",
+        "fantasy"
+      ],
+      "prompt": "Siapa pemeran Newt Scamander dalam Fantastic Beasts?",
+      "choices": [
+        "Jude Law",
+        "Eddie Redmayne",
+        "Johnny Depp",
+        "Dan Fogler"
+      ],
+      "answer": "Eddie Redmayne",
+      "aliases": [
+        "eddie redmayne"
+      ],
+      "explanation": "Eddie Redmayne memerankan Newt."
+    },
+    {
+      "id": "TMOV-0183",
+      "no": 183,
+      "concept": "movies:narnia-wardrobe",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fantasy"
+      ],
+      "prompt": "Dalam The Lion, the Witch and the Wardrobe, melalui apa anak-anak Pevensie masuk ke Narnia?",
+      "choices": [
+        "Cermin",
+        "Pintu rahasia di perpustakaan",
+        "Lemari pakaian",
+        "Lukisan"
+      ],
+      "answer": "Lemari pakaian",
+      "aliases": [
+        "a wardrobe",
+        "lemari pakaian"
+      ],
+      "explanation": "Mereka masuk melalui lemari pakaian."
+    },
+    {
+      "id": "TMOV-0184",
+      "no": 184,
+      "concept": "movies:narnia-aslan",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fantasy"
+      ],
+      "prompt": "Aslan dalam Narnia adalah hewan apa?",
+      "choices": [
+        "Serigala",
+        "Rusa",
+        "Kuda",
+        "Singa"
+      ],
+      "answer": "Singa",
+      "aliases": [
+        "a lion",
+        "singa"
+      ],
+      "explanation": "Aslan adalah singa."
+    },
+    {
+      "id": "TMOV-0185",
+      "no": 185,
+      "concept": "movies:percy-jackson-father",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fantasy"
+      ],
+      "prompt": "Siapa ayah dewa Percy Jackson?",
+      "choices": [
+        "Poseidon",
+        "Zeus",
+        "Hades",
+        "Apollo"
+      ],
+      "answer": "Poseidon",
+      "aliases": [
+        "poseidon"
+      ],
+      "explanation": "Ayah Percy adalah Poseidon."
+    },
+    {
+      "id": "TMOV-0186",
+      "no": 186,
+      "concept": "movies:laskarpelangi-author",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesian",
+        "adaptation"
+      ],
+      "prompt": "Siapa penulis novel Laskar Pelangi yang diadaptasi menjadi film?",
+      "choices": [
+        "Tere Liye",
+        "Andrea Hirata",
+        "Habiburrahman El Shirazy",
+        "Ahmad Fuadi"
+      ],
+      "answer": "Andrea Hirata",
+      "aliases": [
+        "andrea hirata"
+      ],
+      "explanation": "Andrea Hirata menulis Laskar Pelangi."
+    },
+    {
+      "id": "TMOV-0187",
+      "no": 187,
+      "concept": "movies:ayat-ayat-cinta-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "indonesian",
+        "director"
+      ],
+      "prompt": "Siapa sutradara Ayat-Ayat Cinta (2008)?",
+      "choices": [
+        "Riri Riza",
+        "Joko Anwar",
+        "Hanung Bramantyo",
+        "Garin Nugroho"
+      ],
+      "answer": "Hanung Bramantyo",
+      "aliases": [
+        "hanung bramantyo"
+      ],
+      "explanation": "Hanung Bramantyo menyutradarai Ayat-Ayat Cinta."
+    },
+    {
+      "id": "TMOV-0188",
+      "no": 188,
+      "concept": "movies:aadc-rangga",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesian",
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Rangga dalam Ada Apa dengan Cinta?",
+      "choices": [
+        "Dimas Anggara",
+        "Reza Rahadian",
+        "Adipati Dolken",
+        "Nicholas Saputra"
+      ],
+      "answer": "Nicholas Saputra",
+      "aliases": [
+        "nicholas saputra"
+      ],
+      "explanation": "Nicholas Saputra memerankan Rangga."
+    },
+    {
+      "id": "TMOV-0189",
+      "no": 189,
+      "concept": "movies:aadc-cinta",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesian",
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Cinta dalam Ada Apa dengan Cinta?",
+      "choices": [
+        "Dian Sastrowardoyo",
+        "Titi Kamal",
+        "Ladya Cheryl",
+        "Sissy Priscillia"
+      ],
+      "answer": "Dian Sastrowardoyo",
+      "aliases": [
+        "dian sastrowardoyo"
+      ],
+      "explanation": "Dian Sastrowardoyo memerankan Cinta."
+    },
+    {
+      "id": "TMOV-0190",
+      "no": 190,
+      "concept": "movies:habibie-ainun-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesian",
+        "actor"
+      ],
+      "prompt": "Siapa pemeran B.J. Habibie dalam Habibie & Ainun?",
+      "choices": [
+        "Vino G. Bastian",
+        "Reza Rahadian",
+        "Fedi Nuril",
+        "Nicholas Saputra"
+      ],
+      "answer": "Reza Rahadian",
+      "aliases": [
+        "reza rahadian"
+      ],
+      "explanation": "Reza Rahadian memerankan Habibie."
+    },
+    {
+      "id": "TMOV-0191",
+      "no": 191,
+      "concept": "movies:the-raid-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesian",
+        "director"
+      ],
+      "prompt": "Siapa sutradara The Raid (2011)?",
+      "choices": [
+        "Joko Anwar",
+        "Timo Tjahjanto",
+        "Gareth Evans",
+        "Kimo Stamboel"
+      ],
+      "answer": "Gareth Evans",
+      "aliases": [
+        "gareth evans"
+      ],
+      "explanation": "Gareth Evans menyutradarai The Raid."
+    },
+    {
+      "id": "TMOV-0192",
+      "no": 192,
+      "concept": "movies:the-raid-actor",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesian",
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Rama dalam The Raid?",
+      "choices": [
+        "Joe Taslim",
+        "Yayan Ruhian",
+        "Donny Alamsyah",
+        "Iko Uwais"
+      ],
+      "answer": "Iko Uwais",
+      "aliases": [
+        "iko uwais"
+      ],
+      "explanation": "Iko Uwais memerankan Rama."
+    },
+    {
+      "id": "TMOV-0193",
+      "no": 193,
+      "concept": "movies:pengabdi-setan-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesian",
+        "horror"
+      ],
+      "prompt": "Siapa sutradara Pengabdi Setan (2017)?",
+      "choices": [
+        "Joko Anwar",
+        "Kimo Stamboel",
+        "Timo Tjahjanto",
+        "Rocky Soraya"
+      ],
+      "answer": "Joko Anwar",
+      "aliases": [
+        "joko anwar"
+      ],
+      "explanation": "Joko Anwar menyutradarai Pengabdi Setan."
+    },
+    {
+      "id": "TMOV-0194",
+      "no": 194,
+      "concept": "movies:bumi-manusia-minke",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesian",
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Minke dalam Bumi Manusia (2019)?",
+      "choices": [
+        "Angga Yunanda",
+        "Iqbaal Ramadhan",
+        "Jefri Nichol",
+        "Bio One"
+      ],
+      "answer": "Iqbaal Ramadhan",
+      "aliases": [
+        "iqbaal ramadhan"
+      ],
+      "explanation": "Iqbaal Ramadhan memerankan Minke."
+    },
+    {
+      "id": "TMOV-0195",
+      "no": 195,
+      "concept": "movies:dilan-milea",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesian",
+        "actor"
+      ],
+      "prompt": "Siapa pemeran Milea dalam Dilan 1990?",
+      "choices": [
+        "Adhisty Zara",
+        "Prilly Latuconsina",
+        "Vanesha Prescilla",
+        "Amanda Rawles"
+      ],
+      "answer": "Vanesha Prescilla",
+      "aliases": [
+        "vanesha prescilla"
+      ],
+      "explanation": "Vanesha Prescilla memerankan Milea."
+    },
+    {
+      "id": "TMOV-0196",
+      "no": 196,
+      "concept": "movies:warkop-dki-trio",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesian",
+        "comedy"
+      ],
+      "prompt": "Siapa trio komedian utama Warkop DKI?",
+      "choices": [
+        "Benyamin, Bing, dan Ateng",
+        "Srimulat, Tarsan, dan Gogon",
+        "Raditya, Ernest, dan Kemal",
+        "Dono, Kasino, dan Indro"
+      ],
+      "answer": "Dono, Kasino, dan Indro",
+      "aliases": [
+        "dono, kasino, and indro",
+        "dono, kasino, dan indro"
+      ],
+      "explanation": "Trio Warkop DKI adalah Dono, Kasino, dan Indro."
+    },
+    {
+      "id": "TMOV-0197",
+      "no": 197,
+      "concept": "movies:garuda-dadaku-sport",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesian"
+      ],
+      "prompt": "Olahraga apa yang menjadi impian Bayu dalam Garuda di Dadaku?",
+      "choices": [
+        "Sepak bola",
+        "Bulu tangkis",
+        "Basket",
+        "Renang"
+      ],
+      "answer": "Sepak bola",
+      "aliases": [
+        "soccer",
+        "sepak bola"
+      ],
+      "explanation": "Bayu bermimpi bermain sepak bola."
+    },
+    {
+      "id": "TMOV-0198",
+      "no": 198,
+      "concept": "movies:cek-toko-sebelah-director",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesian",
+        "director"
+      ],
+      "prompt": "Siapa sutradara Cek Toko Sebelah (2016)?",
+      "choices": [
+        "Raditya Dika",
+        "Ernest Prakasa",
+        "Hanung Bramantyo",
+        "Monty Tiwa"
+      ],
+      "answer": "Ernest Prakasa",
+      "aliases": [
+        "ernest prakasa"
+      ],
+      "explanation": "Ernest Prakasa menyutradarai Cek Toko Sebelah."
+    },
+    {
+      "id": "TMOV-0199",
+      "no": 199,
+      "concept": "movies:kkn-desa-penari-genre",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "indonesian"
+      ],
+      "prompt": "KKN di Desa Penari termasuk genre apa?",
+      "choices": [
+        "Komedi romantis",
+        "Aksi",
+        "Horor",
+        "Musikal"
+      ],
+      "answer": "Horor",
+      "aliases": [
+        "horror",
+        "horor"
+      ],
+      "explanation": "KKN di Desa Penari adalah film horor."
+    },
+    {
+      "id": "TMOV-0200",
+      "no": 200,
+      "concept": "movies:sri-asih-actress",
+      "category": "trivia-movies",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "indonesian",
+        "superhero"
+      ],
+      "prompt": "Siapa pemeran Sri Asih dalam film Sri Asih (2022)?",
+      "choices": [
+        "Chelsea Islan",
+        "Tara Basro",
+        "Atiqah Hasiholan",
+        "Pevita Pearce"
+      ],
+      "answer": "Pevita Pearce",
+      "aliases": [
+        "pevita pearce"
+      ],
+      "explanation": "Pevita Pearce memerankan Sri Asih."
+    }
+  ]
+}

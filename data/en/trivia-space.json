@@ -1,0 +1,3563 @@
+{
+  "locale": "en",
+  "category": "trivia-space",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "TSPACE-0001",
+      "no": 1,
+      "concept": "space:mercury-orbital-period-88-days",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "mercury"
+      ],
+      "prompt": "About how long does Mercury take to orbit the Sun once?",
+      "choices": [
+        "88 Earth days",
+        "225 Earth days",
+        "365 Earth days",
+        "687 Earth days"
+      ],
+      "answer": "88 Earth days",
+      "aliases": [
+        "88 earth days"
+      ],
+      "explanation": "Mercury, the innermost planet, completes an orbit in about 88 Earth days."
+    },
+    {
+      "id": "TSPACE-0002",
+      "no": 2,
+      "concept": "space:mercury-caloris-basin",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "planets",
+        "mercury"
+      ],
+      "prompt": "What is the name of the huge impact basin on Mercury?",
+      "choices": [
+        "Hellas Basin",
+        "Caloris Basin",
+        "Chicxulub Basin",
+        "South Pole-Aitken Basin"
+      ],
+      "answer": "Caloris Basin",
+      "aliases": [
+        "caloris basin"
+      ],
+      "explanation": "Caloris Basin is one of the largest impact basins in the solar system."
+    },
+    {
+      "id": "TSPACE-0003",
+      "no": 3,
+      "concept": "space:venus-surface-pressure",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "venus"
+      ],
+      "prompt": "About how many times Earth's sea-level pressure is the surface pressure on Venus?",
+      "choices": [
+        "About 9 times",
+        "About 2 times",
+        "About 92 times",
+        "About 900 times"
+      ],
+      "answer": "About 92 times",
+      "aliases": [
+        "about 92 times"
+      ],
+      "explanation": "Venus has a crushing surface pressure of about 92 Earth atmospheres."
+    },
+    {
+      "id": "TSPACE-0004",
+      "no": 4,
+      "concept": "space:venus-rotation-243-days",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "venus"
+      ],
+      "prompt": "About how long does Venus take to rotate once on its axis?",
+      "choices": [
+        "24 Earth hours",
+        "88 Earth days",
+        "365 Earth days",
+        "243 Earth days"
+      ],
+      "answer": "243 Earth days",
+      "aliases": [
+        "243 earth days"
+      ],
+      "explanation": "Venus rotates extremely slowly, taking about 243 Earth days per rotation."
+    },
+    {
+      "id": "TSPACE-0005",
+      "no": 5,
+      "concept": "space:earth-perihelion-january",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "earth"
+      ],
+      "prompt": "In which month is Earth usually closest to the Sun, at perihelion?",
+      "choices": [
+        "January",
+        "July",
+        "March",
+        "September"
+      ],
+      "answer": "January",
+      "aliases": [
+        "january"
+      ],
+      "explanation": "Earth reaches perihelion in early January each year."
+    },
+    {
+      "id": "TSPACE-0006",
+      "no": 6,
+      "concept": "space:mars-olympus-mons",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "mars"
+      ],
+      "prompt": "What is Olympus Mons on Mars?",
+      "choices": [
+        "A deep ocean trench",
+        "A huge shield volcano",
+        "A polar ice cap",
+        "A dried river delta"
+      ],
+      "answer": "A huge shield volcano",
+      "aliases": [
+        "a huge shield volcano"
+      ],
+      "explanation": "Olympus Mons is a giant shield volcano, far taller than Everest."
+    },
+    {
+      "id": "TSPACE-0007",
+      "no": 7,
+      "concept": "space:mars-valles-marineris",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "mars"
+      ],
+      "prompt": "What is Valles Marineris on Mars?",
+      "choices": [
+        "A chain of volcanoes",
+        "A frozen lake",
+        "A vast canyon system",
+        "A mountain range of ice"
+      ],
+      "answer": "A vast canyon system",
+      "aliases": [
+        "a vast canyon system"
+      ],
+      "explanation": "Valles Marineris is a canyon system stretching thousands of kilometres."
+    },
+    {
+      "id": "TSPACE-0008",
+      "no": 8,
+      "concept": "space:mars-smaller-moon-deimos",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "mars"
+      ],
+      "prompt": "Which of Mars's two moons is the smaller one?",
+      "choices": [
+        "Phobos",
+        "Charon",
+        "Mimas",
+        "Deimos"
+      ],
+      "answer": "Deimos",
+      "aliases": [
+        "deimos"
+      ],
+      "explanation": "Deimos is smaller and farther from Mars than Phobos."
+    },
+    {
+      "id": "TSPACE-0009",
+      "no": 9,
+      "concept": "space:jupiter-great-red-spot-storm",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "jupiter"
+      ],
+      "prompt": "What is Jupiter's Great Red Spot?",
+      "choices": [
+        "A long-lived giant storm",
+        "A volcanic crater",
+        "A continent of red rock",
+        "A hole in the clouds"
+      ],
+      "answer": "A long-lived giant storm",
+      "aliases": [
+        "a long-lived giant storm"
+      ],
+      "explanation": "The Great Red Spot is a huge anticyclonic storm observed since the early 19th century."
+    },
+    {
+      "id": "TSPACE-0010",
+      "no": 10,
+      "concept": "space:jupiter-orbital-period",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "jupiter"
+      ],
+      "prompt": "About how long does Jupiter take to orbit the Sun once?",
+      "choices": [
+        "About 2 Earth years",
+        "About 12 Earth years",
+        "About 29 Earth years",
+        "About 84 Earth years"
+      ],
+      "answer": "About 12 Earth years",
+      "aliases": [
+        "about 12 earth years"
+      ],
+      "explanation": "Jupiter's orbital period is about 11.9 Earth years."
+    },
+    {
+      "id": "TSPACE-0011",
+      "no": 11,
+      "concept": "space:saturn-north-pole-hexagon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "planets",
+        "saturn"
+      ],
+      "prompt": "What unusual shape surrounds Saturn's north pole in its clouds?",
+      "choices": [
+        "A perfect triangle",
+        "A square spiral",
+        "A hexagon",
+        "A five-pointed star"
+      ],
+      "answer": "A hexagon",
+      "aliases": [
+        "a hexagon"
+      ],
+      "explanation": "Saturn has a persistent hexagonal jet stream around its north pole."
+    },
+    {
+      "id": "TSPACE-0012",
+      "no": 12,
+      "concept": "space:uranus-blue-green-methane",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "uranus"
+      ],
+      "prompt": "Which gas gives Uranus its blue-green colour?",
+      "choices": [
+        "Chlorine",
+        "Oxygen",
+        "Carbon dioxide",
+        "Methane"
+      ],
+      "answer": "Methane",
+      "aliases": [
+        "methane"
+      ],
+      "explanation": "Methane in Uranus's atmosphere absorbs red light, leaving a blue-green tint."
+    },
+    {
+      "id": "TSPACE-0013",
+      "no": 13,
+      "concept": "space:uranus-discovered-1781-herschel",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "history"
+      ],
+      "prompt": "Who discovered Uranus in 1781?",
+      "choices": [
+        "William Herschel",
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Edwin Hubble"
+      ],
+      "answer": "William Herschel",
+      "aliases": [
+        "william herschel"
+      ],
+      "explanation": "William Herschel discovered Uranus in 1781 with a telescope he built."
+    },
+    {
+      "id": "TSPACE-0014",
+      "no": 14,
+      "concept": "space:neptune-observed-1846-galle",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "planets",
+        "history"
+      ],
+      "prompt": "Who first observed and recognised Neptune as a planet in 1846, close to its predicted position?",
+      "choices": [
+        "William Herschel",
+        "Johann Galle",
+        "Christiaan Huygens",
+        "Clyde Tombaugh"
+      ],
+      "answer": "Johann Galle",
+      "aliases": [
+        "johann galle"
+      ],
+      "explanation": "Johann Galle observed Neptune in 1846 using Urbain Le Verrier's calculations."
+    },
+    {
+      "id": "TSPACE-0015",
+      "no": 15,
+      "concept": "space:neptune-fastest-winds",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "neptune"
+      ],
+      "prompt": "Which planet has the fastest recorded winds in the solar system?",
+      "choices": [
+        "Jupiter",
+        "Venus",
+        "Neptune",
+        "Mars"
+      ],
+      "answer": "Neptune",
+      "aliases": [
+        "neptune"
+      ],
+      "explanation": "Neptune's winds can exceed 2,000 kilometres per hour."
+    },
+    {
+      "id": "TSPACE-0016",
+      "no": 16,
+      "concept": "space:pluto-discovered-1930-tombaugh",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dwarf-planets",
+        "history"
+      ],
+      "prompt": "Who discovered Pluto in 1930?",
+      "choices": [
+        "Percival Lowell",
+        "Carl Sagan",
+        "Gerard Kuiper",
+        "Clyde Tombaugh"
+      ],
+      "answer": "Clyde Tombaugh",
+      "aliases": [
+        "clyde tombaugh"
+      ],
+      "explanation": "Clyde Tombaugh found Pluto in 1930 at Lowell Observatory."
+    },
+    {
+      "id": "TSPACE-0017",
+      "no": 17,
+      "concept": "space:pluto-largest-moon-charon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "moons",
+        "dwarf-planets"
+      ],
+      "prompt": "What is Pluto's largest moon?",
+      "choices": [
+        "Charon",
+        "Styx",
+        "Nix",
+        "Kerberos"
+      ],
+      "answer": "Charon",
+      "aliases": [
+        "charon"
+      ],
+      "explanation": "Charon is so large relative to Pluto that they orbit a common point outside Pluto."
+    },
+    {
+      "id": "TSPACE-0018",
+      "no": 18,
+      "concept": "space:eris-dwarf-planet",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dwarf-planets"
+      ],
+      "prompt": "Which dwarf planet is more massive than Pluto?",
+      "choices": [
+        "Ceres",
+        "Eris",
+        "Haumea",
+        "Makemake"
+      ],
+      "answer": "Eris",
+      "aliases": [
+        "eris"
+      ],
+      "explanation": "Eris is slightly more massive than Pluto, though a bit smaller in diameter."
+    },
+    {
+      "id": "TSPACE-0019",
+      "no": 19,
+      "concept": "space:kuiper-belt-location",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "solar-system"
+      ],
+      "prompt": "Where is the Kuiper Belt located?",
+      "choices": [
+        "Between Earth and Mars",
+        "Inside Mercury's orbit",
+        "Beyond Neptune's orbit",
+        "Between Jupiter and Saturn"
+      ],
+      "answer": "Beyond Neptune's orbit",
+      "aliases": [
+        "beyond neptune's orbit"
+      ],
+      "explanation": "The Kuiper Belt is a ring of icy bodies beyond Neptune."
+    },
+    {
+      "id": "TSPACE-0020",
+      "no": 20,
+      "concept": "space:oort-cloud-long-period-comets",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "solar-system",
+        "comets"
+      ],
+      "prompt": "Long-period comets are thought to come mainly from which region?",
+      "choices": [
+        "The asteroid belt",
+        "The Kuiper Belt's inner edge",
+        "Saturn's rings",
+        "The Oort Cloud"
+      ],
+      "answer": "The Oort Cloud",
+      "aliases": [
+        "the oort cloud"
+      ],
+      "explanation": "The distant spherical Oort Cloud supplies long-period comets."
+    },
+    {
+      "id": "TSPACE-0021",
+      "no": 21,
+      "concept": "space:ceres-asteroid-belt-dwarf",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dwarf-planets",
+        "asteroids"
+      ],
+      "prompt": "Ceres is a dwarf planet located in which region?",
+      "choices": [
+        "The main asteroid belt",
+        "The Kuiper Belt",
+        "The Oort Cloud",
+        "Earth's orbit"
+      ],
+      "answer": "The main asteroid belt",
+      "aliases": [
+        "the main asteroid belt"
+      ],
+      "explanation": "Ceres is the largest object in the main asteroid belt."
+    },
+    {
+      "id": "TSPACE-0022",
+      "no": 22,
+      "concept": "space:exoplanet-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "exoplanets"
+      ],
+      "prompt": "What is an exoplanet?",
+      "choices": [
+        "A planet with no atmosphere",
+        "A planet beyond our solar system",
+        "A moon that left its planet",
+        "A planet inside a nebula"
+      ],
+      "answer": "A planet beyond our solar system",
+      "aliases": [
+        "a planet beyond our solar system"
+      ],
+      "explanation": "Exoplanets are planets beyond our solar system."
+    },
+    {
+      "id": "TSPACE-0023",
+      "no": 23,
+      "concept": "space:hot-jupiter-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "exoplanets"
+      ],
+      "prompt": "What is a hot Jupiter?",
+      "choices": [
+        "A Jupiter-like planet that is on fire",
+        "A rocky planet hotter than Venus",
+        "A gas giant orbiting very close to its star",
+        "A young star near Jupiter"
+      ],
+      "answer": "A gas giant orbiting very close to its star",
+      "aliases": [
+        "a gas giant orbiting very close to its star"
+      ],
+      "explanation": "Hot Jupiters are gas giants in tight, hot orbits around their stars."
+    },
+    {
+      "id": "TSPACE-0024",
+      "no": 24,
+      "concept": "space:habitable-zone-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "exoplanets"
+      ],
+      "prompt": "What does a star's habitable zone mean?",
+      "choices": [
+        "Where no radiation can reach",
+        "Where planets cannot form",
+        "Where gravity is zero",
+        "Where liquid water could exist on a planet's surface"
+      ],
+      "answer": "Where liquid water could exist on a planet's surface",
+      "aliases": [
+        "where liquid water could exist on a planet's surface"
+      ],
+      "explanation": "In the habitable zone, temperatures may allow surface liquid water."
+    },
+    {
+      "id": "TSPACE-0025",
+      "no": 25,
+      "concept": "space:europa-subsurface-ocean",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "jupiter"
+      ],
+      "prompt": "Which moon of Jupiter is famous for a likely ocean beneath its icy crust?",
+      "choices": [
+        "Europa",
+        "Io",
+        "Amalthea",
+        "Himalia"
+      ],
+      "answer": "Europa",
+      "aliases": [
+        "europa"
+      ],
+      "explanation": "Europa's cracked ice shell likely hides a salty subsurface ocean."
+    },
+    {
+      "id": "TSPACE-0026",
+      "no": 26,
+      "concept": "space:ganymede-largest-moon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "moons",
+        "jupiter"
+      ],
+      "prompt": "What is the largest moon in the solar system?",
+      "choices": [
+        "Titan",
+        "Ganymede",
+        "Callisto",
+        "Earth's Moon"
+      ],
+      "answer": "Ganymede",
+      "aliases": [
+        "ganymede"
+      ],
+      "explanation": "Ganymede has a larger diameter than the planet Mercury."
+    },
+    {
+      "id": "TSPACE-0027",
+      "no": 27,
+      "concept": "space:janus-epimetheus-orbit-swap",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Which two moons of Saturn share almost the same orbit and periodically swap positions?",
+      "choices": [
+        "Prometheus and Pandora",
+        "Janus and Epimetheus",
+        "Atlas and Pan",
+        "Telesto and Calypso"
+      ],
+      "answer": "Janus and Epimetheus",
+      "aliases": [
+        "janus and epimetheus"
+      ],
+      "explanation": "Janus and Epimetheus are co-orbital moons whose orbital radii differ by only about 50 kilometres, so they swap places roughly every four years."
+    },
+    {
+      "id": "TSPACE-0028",
+      "no": 28,
+      "concept": "space:callisto-cratered-surface",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "jupiter"
+      ],
+      "prompt": "Which large moon of Jupiter has one of the most heavily cratered surfaces known?",
+      "choices": [
+        "Europa",
+        "Io",
+        "Metis",
+        "Callisto"
+      ],
+      "answer": "Callisto",
+      "aliases": [
+        "callisto"
+      ],
+      "explanation": "Callisto's ancient surface is saturated with impact craters."
+    },
+    {
+      "id": "TSPACE-0029",
+      "no": 29,
+      "concept": "space:enceladus-geysers",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Which moon of Saturn sprays icy geysers from its south pole?",
+      "choices": [
+        "Enceladus",
+        "Mimas",
+        "Rhea",
+        "Iapetus"
+      ],
+      "answer": "Enceladus",
+      "aliases": [
+        "enceladus"
+      ],
+      "explanation": "Enceladus vents plumes of ice grains and vapour into space."
+    },
+    {
+      "id": "TSPACE-0030",
+      "no": 30,
+      "concept": "space:titan-methane-lakes",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Titan's lakes and seas are filled mainly with liquid what?",
+      "choices": [
+        "Water",
+        "Methane and ethane",
+        "Sulfuric acid",
+        "Molten iron"
+      ],
+      "answer": "Methane and ethane",
+      "aliases": [
+        "methane and ethane"
+      ],
+      "explanation": "At Titan's frigid temperatures, methane and ethane form lakes."
+    },
+    {
+      "id": "TSPACE-0031",
+      "no": 31,
+      "concept": "space:triton-retrograde-orbit",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "neptune"
+      ],
+      "prompt": "What is unusual about Triton's orbit around Neptune?",
+      "choices": [
+        "It is highly elliptical",
+        "It never moves",
+        "It orbits backwards, opposite Neptune's rotation",
+        "It orbits inside Neptune's rings"
+      ],
+      "answer": "It orbits backwards, opposite Neptune's rotation",
+      "aliases": [
+        "it orbits backwards, opposite neptune's rotation"
+      ],
+      "explanation": "Triton's retrograde orbit suggests Neptune captured it long ago."
+    },
+    {
+      "id": "TSPACE-0032",
+      "no": 32,
+      "concept": "space:miranda-verona-rupes-cliff",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "moons",
+        "uranus"
+      ],
+      "prompt": "Verona Rupes, a cliff possibly about 20 km high, is on which moon?",
+      "choices": [
+        "Titania",
+        "Oberon",
+        "Ariel",
+        "Miranda"
+      ],
+      "answer": "Miranda",
+      "aliases": [
+        "miranda"
+      ],
+      "explanation": "Miranda's Verona Rupes may be the tallest cliff known in the solar system."
+    },
+    {
+      "id": "TSPACE-0033",
+      "no": 33,
+      "concept": "space:moon-far-side-luna-3-1959",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "history"
+      ],
+      "prompt": "Which spacecraft first photographed the far side of the Moon, in 1959?",
+      "choices": [
+        "Luna 3",
+        "Apollo 8",
+        "Surveyor 1",
+        "Ranger 7"
+      ],
+      "answer": "Luna 3",
+      "aliases": [
+        "luna 3"
+      ],
+      "explanation": "The Soviet Luna 3 sent back the first far-side images in 1959."
+    },
+    {
+      "id": "TSPACE-0034",
+      "no": 34,
+      "concept": "space:phobos-spiralling-toward-mars",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "mars"
+      ],
+      "prompt": "What is slowly happening to Mars's moon Phobos?",
+      "choices": [
+        "It is escaping Mars",
+        "It is spiralling closer to Mars",
+        "It is growing larger",
+        "It has stopped orbiting"
+      ],
+      "answer": "It is spiralling closer to Mars",
+      "aliases": [
+        "it is spiralling closer to mars"
+      ],
+      "explanation": "Phobos orbits lower over time and will one day break up or crash."
+    },
+    {
+      "id": "TSPACE-0035",
+      "no": 35,
+      "concept": "space:iapetus-two-tone-surface",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Which moon of Saturn has one hemisphere much darker than the other?",
+      "choices": [
+        "Dione",
+        "Tethys",
+        "Iapetus",
+        "Hyperion"
+      ],
+      "answer": "Iapetus",
+      "aliases": [
+        "iapetus"
+      ],
+      "explanation": "Iapetus looks two-toned, with a dark leading hemisphere."
+    },
+    {
+      "id": "TSPACE-0036",
+      "no": 36,
+      "concept": "space:mimas-herschel-crater",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "The huge Herschel crater dominates which small moon of Saturn?",
+      "choices": [
+        "Enceladus",
+        "Phoebe",
+        "Pan",
+        "Mimas"
+      ],
+      "answer": "Mimas",
+      "aliases": [
+        "mimas"
+      ],
+      "explanation": "Herschel crater gives Mimas a striking, Death Star-like look."
+    },
+    {
+      "id": "TSPACE-0037",
+      "no": 37,
+      "concept": "space:titania-largest-uranus-moon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "uranus"
+      ],
+      "prompt": "What is the largest moon of Uranus?",
+      "choices": [
+        "Titania",
+        "Oberon",
+        "Umbriel",
+        "Ariel"
+      ],
+      "answer": "Titania",
+      "aliases": [
+        "titania"
+      ],
+      "explanation": "Titania is the largest of Uranus's known moons."
+    },
+    {
+      "id": "TSPACE-0038",
+      "no": 38,
+      "concept": "space:proxima-centauri-nearest-star-to-sun",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "Which star is nearest to the Sun?",
+      "choices": [
+        "Sirius",
+        "Proxima Centauri",
+        "Barnard's Star",
+        "Vega"
+      ],
+      "answer": "Proxima Centauri",
+      "aliases": [
+        "proxima centauri"
+      ],
+      "explanation": "Proxima Centauri lies about 4.24 light-years from the Sun."
+    },
+    {
+      "id": "TSPACE-0039",
+      "no": 39,
+      "concept": "space:sirius-brightest-night-star",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "What is the brightest star in Earth's night sky?",
+      "choices": [
+        "Polaris",
+        "Betelgeuse",
+        "Sirius",
+        "Antares"
+      ],
+      "answer": "Sirius",
+      "aliases": [
+        "sirius"
+      ],
+      "explanation": "Sirius in Canis Major outshines every other night-sky star."
+    },
+    {
+      "id": "TSPACE-0040",
+      "no": 40,
+      "concept": "space:betelgeuse-red-supergiant-orion",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Betelgeuse, a red supergiant, marks the shoulder of which constellation?",
+      "choices": [
+        "Taurus",
+        "Lyra",
+        "Cygnus",
+        "Orion"
+      ],
+      "answer": "Orion",
+      "aliases": [
+        "orion"
+      ],
+      "explanation": "Betelgeuse is Orion's reddish shoulder star."
+    },
+    {
+      "id": "TSPACE-0041",
+      "no": 41,
+      "concept": "space:polaris-ursa-minor",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Polaris, the North Star, belongs to which constellation?",
+      "choices": [
+        "Ursa Minor",
+        "Ursa Major",
+        "Draco",
+        "Cepheus"
+      ],
+      "answer": "Ursa Minor",
+      "aliases": [
+        "ursa minor"
+      ],
+      "explanation": "Polaris sits near the end of Ursa Minor's handle."
+    },
+    {
+      "id": "TSPACE-0042",
+      "no": 42,
+      "concept": "space:vega-lyra-constellation",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Vega is the brightest star of which constellation?",
+      "choices": [
+        "Aquila",
+        "Lyra",
+        "Cygnus",
+        "Hercules"
+      ],
+      "answer": "Lyra",
+      "aliases": [
+        "lyra"
+      ],
+      "explanation": "Vega anchors the small constellation Lyra, the lyre."
+    },
+    {
+      "id": "TSPACE-0043",
+      "no": 43,
+      "concept": "space:antares-scorpius-heart",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Antares is often called the heart of which constellation?",
+      "choices": [
+        "Sagittarius",
+        "Leo",
+        "Scorpius",
+        "Virgo"
+      ],
+      "answer": "Scorpius",
+      "aliases": [
+        "scorpius"
+      ],
+      "explanation": "Antares glows red at the heart of the scorpion, Scorpius."
+    },
+    {
+      "id": "TSPACE-0044",
+      "no": 44,
+      "concept": "space:aldebaran-taurus-eye",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Aldebaran marks the eye of which constellation's bull?",
+      "choices": [
+        "Aries",
+        "Capricornus",
+        "Cetus",
+        "Taurus"
+      ],
+      "answer": "Taurus",
+      "aliases": [
+        "taurus"
+      ],
+      "explanation": "Aldebaran is the orange eye of Taurus the bull."
+    },
+    {
+      "id": "TSPACE-0045",
+      "no": 45,
+      "concept": "space:deneb-cygnus-tail",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Deneb marks the tail of which swan constellation?",
+      "choices": [
+        "Cygnus",
+        "Aquila",
+        "Pegasus",
+        "Lyra"
+      ],
+      "answer": "Cygnus",
+      "aliases": [
+        "cygnus"
+      ],
+      "explanation": "Deneb is the tail star of Cygnus and part of the Summer Triangle."
+    },
+    {
+      "id": "TSPACE-0046",
+      "no": 46,
+      "concept": "space:sun-spectral-type-g",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "sun"
+      ],
+      "prompt": "The Sun is classified as which type of star?",
+      "choices": [
+        "A red giant",
+        "A G-type main-sequence star",
+        "A white dwarf",
+        "A blue supergiant"
+      ],
+      "answer": "A G-type main-sequence star",
+      "aliases": [
+        "a g-type main-sequence star"
+      ],
+      "explanation": "The Sun is a G2 V main-sequence star fusing hydrogen in its core."
+    },
+    {
+      "id": "TSPACE-0047",
+      "no": 47,
+      "concept": "space:main-sequence-fusion",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "Main-sequence stars shine mainly by fusing what into helium?",
+      "choices": [
+        "Carbon",
+        "Iron",
+        "Hydrogen",
+        "Oxygen"
+      ],
+      "answer": "Hydrogen",
+      "aliases": [
+        "hydrogen"
+      ],
+      "explanation": "Hydrogen fusion powers main-sequence stars like the Sun."
+    },
+    {
+      "id": "TSPACE-0048",
+      "no": 48,
+      "concept": "space:white-dwarf-remnant",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "A white dwarf is the remnant left after what kind of star dies?",
+      "choices": [
+        "A massive supergiant",
+        "A neutron star",
+        "A brown dwarf",
+        "A low- or medium-mass star like the Sun"
+      ],
+      "answer": "A low- or medium-mass star like the Sun",
+      "aliases": [
+        "a low- or medium-mass star like the sun"
+      ],
+      "explanation": "Sun-like stars end as white dwarfs after shedding their outer layers."
+    },
+    {
+      "id": "TSPACE-0049",
+      "no": 49,
+      "concept": "space:pulsar-rotating-neutron-star",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "What is a pulsar?",
+      "choices": [
+        "A rotating neutron star beaming radiation",
+        "A planet that pulses with light",
+        "A galaxy that blinks",
+        "A comet with a tail of radio waves"
+      ],
+      "answer": "A rotating neutron star beaming radiation",
+      "aliases": [
+        "a rotating neutron star beaming radiation"
+      ],
+      "explanation": "Pulsars sweep beams of radiation past Earth like lighthouses."
+    },
+    {
+      "id": "TSPACE-0050",
+      "no": 50,
+      "concept": "space:cepheid-variable-distance",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "astronomy"
+      ],
+      "prompt": "Why are Cepheid variable stars useful to astronomers?",
+      "choices": [
+        "They never change",
+        "Their pulsation period reveals their true brightness, giving distances",
+        "They are the closest stars",
+        "They emit only X-rays"
+      ],
+      "answer": "Their pulsation period reveals their true brightness, giving distances",
+      "aliases": [
+        "their pulsation period reveals their true brightness, giving distances"
+      ],
+      "explanation": "The Cepheid period-luminosity relation is a key cosmic distance tool."
+    },
+    {
+      "id": "TSPACE-0051",
+      "no": 51,
+      "concept": "space:parallax-star-distance",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "Stellar parallax measures a nearby star's distance using what?",
+      "choices": [
+        "Its colour alone",
+        "Its rotation speed",
+        "Its apparent shift as Earth orbits the Sun",
+        "Its magnetic field"
+      ],
+      "answer": "Its apparent shift as Earth orbits the Sun",
+      "aliases": [
+        "its apparent shift as earth orbits the sun"
+      ],
+      "explanation": "Parallax uses Earth's orbit as a baseline for triangulation."
+    },
+    {
+      "id": "TSPACE-0052",
+      "no": 52,
+      "concept": "space:apparent-magnitude-scale",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronomy",
+        "stars"
+      ],
+      "prompt": "On the apparent magnitude scale, a brighter star has what kind of number?",
+      "choices": [
+        "A larger number",
+        "Always exactly zero",
+        "No number at all",
+        "A smaller or more negative number"
+      ],
+      "answer": "A smaller or more negative number",
+      "aliases": [
+        "a smaller or more negative number"
+      ],
+      "explanation": "Magnitude runs backwards: Sirius is about -1.46, far brighter than magnitude 6 stars."
+    },
+    {
+      "id": "TSPACE-0053",
+      "no": 53,
+      "concept": "space:light-year-distance-km",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "About how far is one light-year?",
+      "choices": [
+        "About 9.46 trillion kilometres",
+        "About 150 million kilometres",
+        "About 384,000 kilometres",
+        "About 1 billion kilometres"
+      ],
+      "answer": "About 9.46 trillion kilometres",
+      "aliases": [
+        "about 9.46 trillion kilometres"
+      ],
+      "explanation": "A light-year is the distance light travels in one year, about 9.46 trillion km."
+    },
+    {
+      "id": "TSPACE-0054",
+      "no": 54,
+      "concept": "space:astronomical-unit-distance",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "One astronomical unit (AU) is about the distance between what?",
+      "choices": [
+        "Earth and the Moon",
+        "Earth and the Sun",
+        "Mars and Jupiter",
+        "The Sun and Proxima Centauri"
+      ],
+      "answer": "Earth and the Sun",
+      "aliases": [
+        "earth and the sun"
+      ],
+      "explanation": "One AU is about 149.6 million kilometres."
+    },
+    {
+      "id": "TSPACE-0055",
+      "no": 55,
+      "concept": "space:parsec-light-years",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "One parsec is about how many light-years?",
+      "choices": [
+        "About 0.5",
+        "About 10",
+        "About 3.26",
+        "About 100"
+      ],
+      "answer": "About 3.26",
+      "aliases": [
+        "about 3.26"
+      ],
+      "explanation": "A parsec, based on parallax, equals about 3.26 light-years."
+    },
+    {
+      "id": "TSPACE-0056",
+      "no": 56,
+      "concept": "space:andromeda-approaching-milky-way",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "The Andromeda Galaxy is doing what relative to the Milky Way?",
+      "choices": [
+        "Moving directly away at light speed",
+        "Orbiting it every year",
+        "Shrinking into a star",
+        "Moving toward it"
+      ],
+      "answer": "Moving toward it",
+      "aliases": [
+        "moving toward it"
+      ],
+      "explanation": "Andromeda approaches us and may merge with the Milky Way in billions of years."
+    },
+    {
+      "id": "TSPACE-0057",
+      "no": 57,
+      "concept": "space:large-magellanic-cloud-satellite",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "The Large Magellanic Cloud is best described as what?",
+      "choices": [
+        "A satellite galaxy of the Milky Way",
+        "A nebula inside the Sun",
+        "A star cluster in Orion",
+        "A planet in another system"
+      ],
+      "answer": "A satellite galaxy of the Milky Way",
+      "aliases": [
+        "a satellite galaxy of the milky way"
+      ],
+      "explanation": "The Large Magellanic Cloud is a dwarf companion galaxy of the Milky Way."
+    },
+    {
+      "id": "TSPACE-0058",
+      "no": 58,
+      "concept": "space:milky-way-barred-spiral",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "What shape is the Milky Way galaxy?",
+      "choices": [
+        "Elliptical",
+        "A barred spiral",
+        "An irregular cloud only",
+        "A ring with no centre"
+      ],
+      "answer": "A barred spiral",
+      "aliases": [
+        "a barred spiral"
+      ],
+      "explanation": "The Milky Way is a barred spiral galaxy."
+    },
+    {
+      "id": "TSPACE-0059",
+      "no": 59,
+      "concept": "space:sagittarius-a-star-black-hole",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "galaxies",
+        "black-holes"
+      ],
+      "prompt": "What sits at the centre of the Milky Way?",
+      "choices": [
+        "A giant white dwarf",
+        "A young blue star",
+        "A supermassive black hole, Sagittarius A*",
+        "Empty space"
+      ],
+      "answer": "A supermassive black hole, Sagittarius A*",
+      "aliases": [
+        "a supermassive black hole, sagittarius a*"
+      ],
+      "explanation": "Sagittarius A* is the Milky Way's central supermassive black hole."
+    },
+    {
+      "id": "TSPACE-0060",
+      "no": 60,
+      "concept": "space:orion-nebula-star-forming",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nebulae"
+      ],
+      "prompt": "The Orion Nebula is famous as a region where what happens?",
+      "choices": [
+        "Planets are destroyed",
+        "Black holes evaporate",
+        "Comets are captured",
+        "New stars are forming"
+      ],
+      "answer": "New stars are forming",
+      "aliases": [
+        "new stars are forming"
+      ],
+      "explanation": "The Orion Nebula is a nearby stellar nursery."
+    },
+    {
+      "id": "TSPACE-0061",
+      "no": 61,
+      "concept": "space:crab-nebula-supernova-1054",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nebulae",
+        "history"
+      ],
+      "prompt": "The Crab Nebula is the remnant of a supernova recorded in which year?",
+      "choices": [
+        "1054",
+        "1604",
+        "1885",
+        "1987"
+      ],
+      "answer": "1054",
+      "aliases": [
+        "1054"
+      ],
+      "explanation": "Chinese astronomers recorded the Crab supernova in 1054."
+    },
+    {
+      "id": "TSPACE-0062",
+      "no": 62,
+      "concept": "space:pillars-of-creation-eagle",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nebulae"
+      ],
+      "prompt": "The Pillars of Creation are part of which nebula?",
+      "choices": [
+        "The Orion Nebula",
+        "The Eagle Nebula",
+        "The Ring Nebula",
+        "The Lagoon Nebula"
+      ],
+      "answer": "The Eagle Nebula",
+      "aliases": [
+        "the eagle nebula"
+      ],
+      "explanation": "Hubble and Webb imaged the Pillars of Creation in the Eagle Nebula."
+    },
+    {
+      "id": "TSPACE-0063",
+      "no": 63,
+      "concept": "space:ring-nebula-planetary-nebula",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nebulae"
+      ],
+      "prompt": "The Ring Nebula in Lyra is an example of what?",
+      "choices": [
+        "A supernova remnant",
+        "A globular cluster",
+        "A planetary nebula",
+        "A galaxy"
+      ],
+      "answer": "A planetary nebula",
+      "aliases": [
+        "a planetary nebula"
+      ],
+      "explanation": "A planetary nebula is gas shed by a dying Sun-like star; the name is historical."
+    },
+    {
+      "id": "TSPACE-0064",
+      "no": 64,
+      "concept": "space:pleiades-seven-sisters-taurus",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "The Pleiades star cluster, the Seven Sisters, lies in which constellation?",
+      "choices": [
+        "Gemini",
+        "Leo",
+        "Perseus",
+        "Taurus"
+      ],
+      "answer": "Taurus",
+      "aliases": [
+        "taurus"
+      ],
+      "explanation": "The young blue Pleiades shine in Taurus."
+    },
+    {
+      "id": "TSPACE-0065",
+      "no": 65,
+      "concept": "space:globular-cluster-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "galaxies"
+      ],
+      "prompt": "What is a globular cluster?",
+      "choices": [
+        "A dense spherical swarm of old stars",
+        "A cluster of galaxies",
+        "A ring of asteroids",
+        "A cloud of gas with no stars"
+      ],
+      "answer": "A dense spherical swarm of old stars",
+      "aliases": [
+        "a dense spherical swarm of old stars"
+      ],
+      "explanation": "Globular clusters pack hundreds of thousands of old stars into a sphere."
+    },
+    {
+      "id": "TSPACE-0066",
+      "no": 66,
+      "concept": "space:ecliptic-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "What is the ecliptic?",
+      "choices": [
+        "The Moon's shadow on Earth",
+        "The Sun's apparent yearly path across the sky",
+        "The edge of the Milky Way",
+        "Earth's equator extended into space"
+      ],
+      "answer": "The Sun's apparent yearly path across the sky",
+      "aliases": [
+        "the sun's apparent yearly path across the sky"
+      ],
+      "explanation": "The ecliptic is the plane of Earth's orbit projected on the sky."
+    },
+    {
+      "id": "TSPACE-0067",
+      "no": 67,
+      "concept": "space:lunar-eclipse-earth-shadow",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronomy",
+        "moon"
+      ],
+      "prompt": "During a total lunar eclipse, the Moon passes through what?",
+      "choices": [
+        "The Sun's corona",
+        "Mars's shadow",
+        "Earth's shadow",
+        "A comet's tail"
+      ],
+      "answer": "Earth's shadow",
+      "aliases": [
+        "earth's shadow"
+      ],
+      "explanation": "Earth's shadow falls on the Moon during a lunar eclipse."
+    },
+    {
+      "id": "TSPACE-0068",
+      "no": 68,
+      "concept": "space:tidal-locking-moon-same-face",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moon",
+        "astronomy"
+      ],
+      "prompt": "Why do we always see nearly the same face of the Moon?",
+      "choices": [
+        "It does not rotate at all",
+        "Earth's clouds hide the rest",
+        "The Sun lights only one side forever",
+        "It rotates once per orbit, tidally locked"
+      ],
+      "answer": "It rotates once per orbit, tidally locked",
+      "aliases": [
+        "it rotates once per orbit, tidally locked"
+      ],
+      "explanation": "Tidal locking makes the Moon's rotation period equal its orbital period."
+    },
+    {
+      "id": "TSPACE-0069",
+      "no": 69,
+      "concept": "space:quasar-active-galactic-nucleus",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "What powers a quasar's brilliant light?",
+      "choices": [
+        "Gas falling into a supermassive black hole",
+        "A giant star exploding daily",
+        "A cluster of white dwarfs",
+        "Reflected sunlight"
+      ],
+      "answer": "Gas falling into a supermassive black hole",
+      "aliases": [
+        "gas falling into a supermassive black hole"
+      ],
+      "explanation": "Quasars are active galactic nuclei fed by infalling gas."
+    },
+    {
+      "id": "TSPACE-0070",
+      "no": 70,
+      "concept": "space:redshift-expanding-universe",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cosmology"
+      ],
+      "prompt": "The redshift of distant galaxies is evidence that the universe is what?",
+      "choices": [
+        "Shrinking",
+        "Expanding",
+        "Perfectly still",
+        "Rotating around Earth"
+      ],
+      "answer": "Expanding",
+      "aliases": [
+        "expanding"
+      ],
+      "explanation": "Light from receding galaxies is stretched to longer, redder wavelengths."
+    },
+    {
+      "id": "TSPACE-0071",
+      "no": 71,
+      "concept": "space:cosmic-microwave-background",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "cosmology"
+      ],
+      "prompt": "The cosmic microwave background is best described as what?",
+      "choices": [
+        "Radio noise from Earth",
+        "Light from the nearest stars",
+        "Leftover heat radiation from the early universe",
+        "Heat from the Sun's surface"
+      ],
+      "answer": "Leftover heat radiation from the early universe",
+      "aliases": [
+        "leftover heat radiation from the early universe"
+      ],
+      "explanation": "The CMB is the cooled afterglow of the hot early universe."
+    },
+    {
+      "id": "TSPACE-0072",
+      "no": 72,
+      "concept": "space:dark-matter-evidence",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "cosmology"
+      ],
+      "prompt": "Which classic observation points to dark matter?",
+      "choices": [
+        "It glows brightly in telescopes",
+        "It blocks all sunlight",
+        "It was sampled by a probe",
+        "Galaxies rotate as if they contain far more mass than visible"
+      ],
+      "answer": "Galaxies rotate as if they contain far more mass than visible",
+      "aliases": [
+        "galaxies rotate as if they contain far more mass than visible"
+      ],
+      "explanation": "Galaxy rotation curves reveal unseen mass, called dark matter."
+    },
+    {
+      "id": "TSPACE-0073",
+      "no": 73,
+      "concept": "space:hubble-launched-1990",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "telescopes",
+        "missions"
+      ],
+      "prompt": "In which year was the Hubble Space Telescope launched?",
+      "choices": [
+        "1990",
+        "1981",
+        "2000",
+        "2011"
+      ],
+      "answer": "1990",
+      "aliases": [
+        "1990"
+      ],
+      "explanation": "Hubble was deployed from Space Shuttle Discovery in 1990."
+    },
+    {
+      "id": "TSPACE-0074",
+      "no": 74,
+      "concept": "space:webb-launched-2021",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "telescopes",
+        "missions"
+      ],
+      "prompt": "In which year was the James Webb Space Telescope launched?",
+      "choices": [
+        "2016",
+        "2021",
+        "2011",
+        "2024"
+      ],
+      "answer": "2021",
+      "aliases": [
+        "2021"
+      ],
+      "explanation": "Webb launched on Christmas Day 2021 aboard an Ariane 5."
+    },
+    {
+      "id": "TSPACE-0075",
+      "no": 75,
+      "concept": "space:webb-infrared-l2",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "The James Webb Space Telescope mainly observes which kind of light, from near the Sun-Earth L2 point?",
+      "choices": [
+        "Visible only",
+        "Radio",
+        "Infrared",
+        "Gamma rays"
+      ],
+      "answer": "Infrared",
+      "aliases": [
+        "infrared"
+      ],
+      "explanation": "Webb's cold infrared eye studies early galaxies and exoplanet atmospheres."
+    },
+    {
+      "id": "TSPACE-0076",
+      "no": 76,
+      "concept": "space:chandra-xray-observatory",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "NASA's Chandra observatory is designed to detect what?",
+      "choices": [
+        "Radio waves",
+        "Neutrinos",
+        "Gravitational waves",
+        "X-rays"
+      ],
+      "answer": "X-rays",
+      "aliases": [
+        "x-rays"
+      ],
+      "explanation": "Chandra is an X-ray telescope launched in 1999."
+    },
+    {
+      "id": "TSPACE-0077",
+      "no": 77,
+      "concept": "space:kepler-transit-exoplanets",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes",
+        "exoplanets"
+      ],
+      "prompt": "How did the Kepler space telescope find most of its exoplanets?",
+      "choices": [
+        "By watching stars dim as planets crossed them",
+        "By photographing planets directly",
+        "By listening for radio signals",
+        "By measuring planet shadows on the Moon"
+      ],
+      "answer": "By watching stars dim as planets crossed them",
+      "aliases": [
+        "by watching stars dim as planets crossed them"
+      ],
+      "explanation": "Kepler used the transit method on over 150,000 stars."
+    },
+    {
+      "id": "TSPACE-0078",
+      "no": 78,
+      "concept": "space:tess-exoplanet-survey",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes",
+        "exoplanets"
+      ],
+      "prompt": "What is the main job of NASA's TESS satellite, launched in 2018?",
+      "choices": [
+        "Mapping the Moon",
+        "Searching nearby bright stars for transiting exoplanets",
+        "Studying Saturn's rings",
+        "Measuring Earth's oceans"
+      ],
+      "answer": "Searching nearby bright stars for transiting exoplanets",
+      "aliases": [
+        "searching nearby bright stars for transiting exoplanets"
+      ],
+      "explanation": "TESS surveys almost the whole sky for exoplanet transits."
+    },
+    {
+      "id": "TSPACE-0079",
+      "no": 79,
+      "concept": "space:gaia-astrometry-esa",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes",
+        "agencies"
+      ],
+      "prompt": "ESA's Gaia mission is famous for precisely measuring what?",
+      "choices": [
+        "Ocean temperatures",
+        "Mars weather",
+        "Positions and motions of over a billion stars",
+        "Solar wind speed"
+      ],
+      "answer": "Positions and motions of over a billion stars",
+      "aliases": [
+        "positions and motions of over a billion stars"
+      ],
+      "explanation": "Gaia builds a 3D map of the Milky Way from stellar astrometry."
+    },
+    {
+      "id": "TSPACE-0080",
+      "no": 80,
+      "concept": "space:alma-atacama-radio",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "The ALMA observatory in Chile's Atacama Desert observes the sky using what?",
+      "choices": [
+        "A single giant mirror",
+        "Balloons",
+        "Underground detectors",
+        "An array of radio antennas"
+      ],
+      "answer": "An array of radio antennas",
+      "aliases": [
+        "an array of radio antennas"
+      ],
+      "explanation": "ALMA's 66 antennas work together as one millimetre-wave telescope."
+    },
+    {
+      "id": "TSPACE-0081",
+      "no": 81,
+      "concept": "space:keck-twin-telescopes-mauna-kea",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "The twin 10-metre Keck telescopes stand on which Hawaiian mountain?",
+      "choices": [
+        "Mauna Kea",
+        "Mauna Loa",
+        "Haleakala",
+        "Kilauea"
+      ],
+      "answer": "Mauna Kea",
+      "aliases": [
+        "mauna kea"
+      ],
+      "explanation": "Mauna Kea's summit hosts the Keck Observatory."
+    },
+    {
+      "id": "TSPACE-0082",
+      "no": 82,
+      "concept": "space:arecibo-collapse-2020",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes",
+        "history"
+      ],
+      "prompt": "The giant Arecibo radio telescope in Puerto Rico collapsed in which year?",
+      "choices": [
+        "2010",
+        "2020",
+        "2005",
+        "1999"
+      ],
+      "answer": "2020",
+      "aliases": [
+        "2020"
+      ],
+      "explanation": "Arecibo's receiver platform collapsed onto its 305-metre dish in December 2020 after cable failures."
+    },
+    {
+      "id": "TSPACE-0083",
+      "no": 83,
+      "concept": "space:fast-china-500-metre-dish",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "FAST, a 500-metre radio telescope dish, is located in which country?",
+      "choices": [
+        "India",
+        "Australia",
+        "China",
+        "South Africa"
+      ],
+      "answer": "China",
+      "aliases": [
+        "china"
+      ],
+      "explanation": "China's FAST is the world's largest filled-aperture radio telescope."
+    },
+    {
+      "id": "TSPACE-0084",
+      "no": 84,
+      "concept": "space:event-horizon-telescope-m87-2019",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes",
+        "black-holes"
+      ],
+      "prompt": "In 2019, the Event Horizon Telescope released the first image of what?",
+      "choices": [
+        "A planet outside the Milky Way",
+        "The surface of a neutron star",
+        "Dark matter",
+        "A black hole's shadow in galaxy M87"
+      ],
+      "answer": "A black hole's shadow in galaxy M87",
+      "aliases": [
+        "a black hole's shadow in galaxy m87"
+      ],
+      "explanation": "The orange ring image showed M87's supermassive black hole."
+    },
+    {
+      "id": "TSPACE-0085",
+      "no": 85,
+      "concept": "space:voyager-1-interstellar-2012",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Which probe entered interstellar space first, in 2012?",
+      "choices": [
+        "Voyager 1",
+        "Voyager 2",
+        "Pioneer 10",
+        "New Horizons"
+      ],
+      "answer": "Voyager 1",
+      "aliases": [
+        "voyager 1"
+      ],
+      "explanation": "Voyager 1 crossed the heliopause in 2012."
+    },
+    {
+      "id": "TSPACE-0086",
+      "no": 86,
+      "concept": "space:voyager-golden-record",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "What did both Voyager probes carry as a message from Earth?",
+      "choices": [
+        "A flag of the United Nations",
+        "A Golden Record of sounds and images",
+        "A bottle of seawater",
+        "A printed encyclopedia"
+      ],
+      "answer": "A Golden Record of sounds and images",
+      "aliases": [
+        "a golden record of sounds and images"
+      ],
+      "explanation": "The Golden Records carry greetings, music and images of Earth."
+    },
+    {
+      "id": "TSPACE-0087",
+      "no": 87,
+      "concept": "space:pioneer-10-jupiter-flyby-1973",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Which spacecraft first flew past Jupiter, in 1973?",
+      "choices": [
+        "Pioneer 11",
+        "Voyager 1",
+        "Pioneer 10",
+        "Galileo"
+      ],
+      "answer": "Pioneer 10",
+      "aliases": [
+        "pioneer 10"
+      ],
+      "explanation": "Pioneer 10 made the first Jupiter flyby in December 1973."
+    },
+    {
+      "id": "TSPACE-0088",
+      "no": 88,
+      "concept": "space:new-horizons-pluto-2015",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Which spacecraft flew past Pluto in 2015?",
+      "choices": [
+        "Cassini",
+        "Dawn",
+        "Rosetta",
+        "New Horizons"
+      ],
+      "answer": "New Horizons",
+      "aliases": [
+        "new horizons"
+      ],
+      "explanation": "New Horizons revealed Pluto's heart-shaped bright region in 2015."
+    },
+    {
+      "id": "TSPACE-0089",
+      "no": 89,
+      "concept": "space:cassini-huygens-titan-2005",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "ESA's Huygens probe landed on Titan in 2005 after travelling with which orbiter?",
+      "choices": [
+        "Cassini",
+        "Galileo",
+        "Juno",
+        "Magellan"
+      ],
+      "answer": "Cassini",
+      "aliases": [
+        "cassini"
+      ],
+      "explanation": "Cassini carried Huygens to the Saturn system."
+    },
+    {
+      "id": "TSPACE-0090",
+      "no": 90,
+      "concept": "space:juno-jupiter-polar-orbit-2016",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "NASA's Juno spacecraft, arriving in 2016, was sent to orbit which planet?",
+      "choices": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Venus"
+      ],
+      "answer": "Jupiter",
+      "aliases": [
+        "jupiter"
+      ],
+      "explanation": "Juno studied Jupiter's interior and magnetic field from a polar orbit."
+    },
+    {
+      "id": "TSPACE-0091",
+      "no": 91,
+      "concept": "space:galileo-jupiter-orbiter-1995",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Which spacecraft became the first to orbit Jupiter, in 1995?",
+      "choices": [
+        "Juno",
+        "Ulysses",
+        "Galileo",
+        "Cassini"
+      ],
+      "answer": "Galileo",
+      "aliases": [
+        "galileo"
+      ],
+      "explanation": "Galileo entered Jupiter orbit in December 1995."
+    },
+    {
+      "id": "TSPACE-0092",
+      "no": 92,
+      "concept": "space:magellan-venus-radar-mapping",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "NASA's Magellan spacecraft mapped which planet's surface with radar in the 1990s?",
+      "choices": [
+        "Mars",
+        "Mercury",
+        "Pluto",
+        "Venus"
+      ],
+      "answer": "Venus",
+      "aliases": [
+        "venus"
+      ],
+      "explanation": "Magellan's radar pierced Venus's thick clouds."
+    },
+    {
+      "id": "TSPACE-0093",
+      "no": 93,
+      "concept": "space:messenger-mercury-orbit-2011",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "MESSENGER became the first spacecraft to orbit which planet, in 2011?",
+      "choices": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Neptune"
+      ],
+      "answer": "Mercury",
+      "aliases": [
+        "mercury"
+      ],
+      "explanation": "MESSENGER orbited Mercury from 2011 to 2015."
+    },
+    {
+      "id": "TSPACE-0094",
+      "no": 94,
+      "concept": "space:parker-solar-probe-corona",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "sun"
+      ],
+      "prompt": "NASA's Parker Solar Probe, launched in 2018, is designed to fly through which part of the Sun's atmosphere?",
+      "choices": [
+        "The photosphere's surface",
+        "The corona",
+        "The core",
+        "The chromosphere only"
+      ],
+      "answer": "The corona",
+      "aliases": [
+        "the corona"
+      ],
+      "explanation": "Parker repeatedly dives through the Sun's corona."
+    },
+    {
+      "id": "TSPACE-0095",
+      "no": 95,
+      "concept": "space:curiosity-gale-crater-2012",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "NASA's Curiosity rover landed in which Martian crater in 2012?",
+      "choices": [
+        "Jezero Crater",
+        "Gusev Crater",
+        "Gale Crater",
+        "Endeavour Crater"
+      ],
+      "answer": "Gale Crater",
+      "aliases": [
+        "gale crater"
+      ],
+      "explanation": "Curiosity explores Gale Crater and its layered mountain."
+    },
+    {
+      "id": "TSPACE-0096",
+      "no": 96,
+      "concept": "space:perseverance-jezero-ingenuity-2021",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "Which helicopter made the first powered flight on another planet, in 2021?",
+      "choices": [
+        "Dragonfly",
+        "Sojourner",
+        "Opportunity",
+        "Ingenuity"
+      ],
+      "answer": "Ingenuity",
+      "aliases": [
+        "ingenuity"
+      ],
+      "explanation": "Ingenuity flew on Mars alongside the Perseverance rover."
+    },
+    {
+      "id": "TSPACE-0097",
+      "no": 97,
+      "concept": "space:pathfinder-sojourner-1997",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "What was the name of the small rover delivered to Mars by Pathfinder in 1997?",
+      "choices": [
+        "Sojourner",
+        "Spirit",
+        "Curiosity",
+        "Perseverance"
+      ],
+      "answer": "Sojourner",
+      "aliases": [
+        "sojourner"
+      ],
+      "explanation": "Sojourner was the first successful Mars rover."
+    },
+    {
+      "id": "TSPACE-0098",
+      "no": 98,
+      "concept": "space:viking-1-mars-landing-1976",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "Which NASA lander first successfully touched down on Mars, in 1976?",
+      "choices": [
+        "Mariner 9",
+        "Viking 1",
+        "Pathfinder",
+        "Phoenix"
+      ],
+      "answer": "Viking 1",
+      "aliases": [
+        "viking 1"
+      ],
+      "explanation": "Viking 1 landed on Mars in July 1976."
+    },
+    {
+      "id": "TSPACE-0099",
+      "no": 99,
+      "concept": "space:mariner-4-mars-flyby-1965",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Which spacecraft returned the first close-up photos of Mars, in 1965?",
+      "choices": [
+        "Mariner 2",
+        "Viking 1",
+        "Mariner 4",
+        "Mars Global Surveyor"
+      ],
+      "answer": "Mariner 4",
+      "aliases": [
+        "mariner 4"
+      ],
+      "explanation": "Mariner 4 photographed Mars's cratered surface in 1965."
+    },
+    {
+      "id": "TSPACE-0100",
+      "no": 100,
+      "concept": "space:luna-9-first-soft-moon-landing-1966",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "Which spacecraft made the first soft landing on the Moon, in 1966?",
+      "choices": [
+        "Surveyor 1",
+        "Apollo 11",
+        "Ranger 9",
+        "Luna 9"
+      ],
+      "answer": "Luna 9",
+      "aliases": [
+        "luna 9"
+      ],
+      "explanation": "The Soviet Luna 9 soft-landed on the Moon in February 1966."
+    },
+    {
+      "id": "TSPACE-0101",
+      "no": 101,
+      "concept": "space:chandrayaan-3-south-pole-2023",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "India's Chandrayaan-3 achieved what first in 2023?",
+      "choices": [
+        "The first successful landing near the Moon's south pole",
+        "The first Moon orbit",
+        "The first lunar sample return",
+        "The first crewed Moon landing"
+      ],
+      "answer": "The first successful landing near the Moon's south pole",
+      "aliases": [
+        "the first successful landing near the moon's south pole"
+      ],
+      "explanation": "Chandrayaan-3 landed in the Moon's south polar region in August 2023."
+    },
+    {
+      "id": "TSPACE-0102",
+      "no": 102,
+      "concept": "space:change-4-far-side-landing-2019",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "China's Chang'e 4 achieved what first in 2019?",
+      "choices": [
+        "A landing on Mars",
+        "The first landing on the Moon's far side",
+        "A sample return from an asteroid",
+        "A crewed space station"
+      ],
+      "answer": "The first landing on the Moon's far side",
+      "aliases": [
+        "the first landing on the moon's far side"
+      ],
+      "explanation": "Chang'e 4 landed in Von Karman crater on the far side in January 2019."
+    },
+    {
+      "id": "TSPACE-0103",
+      "no": 103,
+      "concept": "space:hayabusa2-ryugu-samples-2020",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "Japan's Hayabusa2 returned samples to Earth in 2020 from which asteroid?",
+      "choices": [
+        "Bennu",
+        "Itokawa",
+        "Ryugu",
+        "Eros"
+      ],
+      "answer": "Ryugu",
+      "aliases": [
+        "ryugu"
+      ],
+      "explanation": "Hayabusa2 sampled the carbon-rich asteroid Ryugu."
+    },
+    {
+      "id": "TSPACE-0104",
+      "no": 104,
+      "concept": "space:osiris-rex-bennu-sample-2023",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "NASA's OSIRIS-REx delivered a sample in 2023 from which asteroid?",
+      "choices": [
+        "Ryugu",
+        "Vesta",
+        "Ceres",
+        "Bennu"
+      ],
+      "answer": "Bennu",
+      "aliases": [
+        "bennu"
+      ],
+      "explanation": "OSIRIS-REx collected material from Bennu in 2020 and returned it in 2023."
+    },
+    {
+      "id": "TSPACE-0105",
+      "no": 105,
+      "concept": "space:rosetta-philae-comet-2014",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "comets"
+      ],
+      "prompt": "ESA's Philae lander touched down in 2014 on what kind of object?",
+      "choices": [
+        "A comet",
+        "A moon of Jupiter",
+        "An asteroid near Earth",
+        "Mars"
+      ],
+      "answer": "A comet",
+      "aliases": [
+        "a comet"
+      ],
+      "explanation": "Philae landed on comet 67P after riding with Rosetta."
+    },
+    {
+      "id": "TSPACE-0106",
+      "no": 106,
+      "concept": "space:dawn-ceres-vesta",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "NASA's Dawn spacecraft orbited which two worlds in the asteroid belt?",
+      "choices": [
+        "Eros and Itokawa",
+        "Vesta and Ceres",
+        "Pallas and Hygiea",
+        "Bennu and Ryugu"
+      ],
+      "answer": "Vesta and Ceres",
+      "aliases": [
+        "vesta and ceres"
+      ],
+      "explanation": "Dawn used ion propulsion to orbit Vesta, then Ceres."
+    },
+    {
+      "id": "TSPACE-0107",
+      "no": 107,
+      "concept": "space:dart-dimorphos-impact-2022",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "NASA's DART mission deliberately crashed into Dimorphos in 2022 to test what?",
+      "choices": [
+        "Mining an asteroid",
+        "Landing astronauts",
+        "Changing an asteroid's orbit",
+        "Melting ice"
+      ],
+      "answer": "Changing an asteroid's orbit",
+      "aliases": [
+        "changing an asteroid's orbit"
+      ],
+      "explanation": "DART shortened Dimorphos's orbit, proving kinetic impact deflection works."
+    },
+    {
+      "id": "TSPACE-0108",
+      "no": 108,
+      "concept": "space:artemis-1-orion-2022",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "Artemis I in 2022 sent which uncrewed capsule around the Moon?",
+      "choices": [
+        "Dragon",
+        "Starliner",
+        "Soyuz",
+        "Orion"
+      ],
+      "answer": "Orion",
+      "aliases": [
+        "orion"
+      ],
+      "explanation": "Orion flew uncrewed around the Moon on Artemis I."
+    },
+    {
+      "id": "TSPACE-0109",
+      "no": 109,
+      "concept": "space:apollo-8-moon-orbit-1968",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Apollo 8 in 1968 was the first crewed mission to do what?",
+      "choices": [
+        "Orbit the Moon",
+        "Land on the Moon",
+        "Dock in Earth orbit",
+        "Visit a space station"
+      ],
+      "answer": "Orbit the Moon",
+      "aliases": [
+        "orbit the moon"
+      ],
+      "explanation": "Apollo 8's crew orbited the Moon on Christmas Eve 1968."
+    },
+    {
+      "id": "TSPACE-0110",
+      "no": 110,
+      "concept": "space:apollo-13-return-1970",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Apollo 13 in 1970 is famous for what?",
+      "choices": [
+        "The first Moon landing",
+        "Returning its crew safely after an oxygen tank exploded",
+        "The first spacewalk",
+        "Deploying Hubble"
+      ],
+      "answer": "Returning its crew safely after an oxygen tank exploded",
+      "aliases": [
+        "returning its crew safely after an oxygen tank exploded"
+      ],
+      "explanation": "An explosion forced Apollo 13 to loop around the Moon and come home."
+    },
+    {
+      "id": "TSPACE-0111",
+      "no": 111,
+      "concept": "space:gagarin-vostok-1-1961",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who became the first human in space, in 1961?",
+      "choices": [
+        "Alan Shepard",
+        "John Glenn",
+        "Yuri Gagarin",
+        "Gherman Titov"
+      ],
+      "answer": "Yuri Gagarin",
+      "aliases": [
+        "yuri gagarin"
+      ],
+      "explanation": "Yuri Gagarin orbited Earth aboard Vostok 1 in April 1961."
+    },
+    {
+      "id": "TSPACE-0112",
+      "no": 112,
+      "concept": "space:tereshkova-first-woman-1963",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who was the first woman in space, in 1963?",
+      "choices": [
+        "Sally Ride",
+        "Mae Jemison",
+        "Yelena Serova",
+        "Valentina Tereshkova"
+      ],
+      "answer": "Valentina Tereshkova",
+      "aliases": [
+        "valentina tereshkova"
+      ],
+      "explanation": "Valentina Tereshkova flew aboard Vostok 6 in 1963."
+    },
+    {
+      "id": "TSPACE-0113",
+      "no": 113,
+      "concept": "space:guion-bluford-first-african-american-1983",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who became the first African American in space, aboard Challenger in 1983?",
+      "choices": [
+        "Frederick Gregory",
+        "Guion Bluford",
+        "Ronald McNair",
+        "Charles Bolden"
+      ],
+      "answer": "Guion Bluford",
+      "aliases": [
+        "guion bluford"
+      ],
+      "explanation": "Guion Bluford flew as a mission specialist on Challenger's STS-8 mission in August 1983."
+    },
+    {
+      "id": "TSPACE-0114",
+      "no": 114,
+      "concept": "space:alan-shepard-first-american-1961",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who was the first American in space, on a suborbital flight in 1961?",
+      "choices": [
+        "John Glenn",
+        "Alan Shepard",
+        "Gus Grissom",
+        "Scott Carpenter"
+      ],
+      "answer": "Alan Shepard",
+      "aliases": [
+        "alan shepard"
+      ],
+      "explanation": "Alan Shepard's Freedom 7 flight lasted about 15 minutes in May 1961."
+    },
+    {
+      "id": "TSPACE-0115",
+      "no": 115,
+      "concept": "space:john-glenn-orbit-1962",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who became the first American to orbit Earth, in 1962?",
+      "choices": [
+        "Alan Shepard",
+        "Wally Schirra",
+        "John Glenn",
+        "Gordon Cooper"
+      ],
+      "answer": "John Glenn",
+      "aliases": [
+        "john glenn"
+      ],
+      "explanation": "John Glenn circled Earth three times aboard Friendship 7 in 1962."
+    },
+    {
+      "id": "TSPACE-0116",
+      "no": 116,
+      "concept": "space:michael-collins-apollo-11-command",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "moon"
+      ],
+      "prompt": "Which Apollo 11 astronaut stayed in lunar orbit while the other two landed?",
+      "choices": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Jim Lovell",
+        "Michael Collins"
+      ],
+      "answer": "Michael Collins",
+      "aliases": [
+        "michael collins"
+      ],
+      "explanation": "Michael Collins piloted the command module Columbia alone around the Moon."
+    },
+    {
+      "id": "TSPACE-0117",
+      "no": 117,
+      "concept": "space:sally-ride-first-american-woman-1983",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who was the first American woman in space, in 1983?",
+      "choices": [
+        "Sally Ride",
+        "Judith Resnik",
+        "Kathryn Sullivan",
+        "Eileen Collins"
+      ],
+      "answer": "Sally Ride",
+      "aliases": [
+        "sally ride"
+      ],
+      "explanation": "Sally Ride flew aboard Challenger in June 1983."
+    },
+    {
+      "id": "TSPACE-0118",
+      "no": 118,
+      "concept": "space:mae-jemison-1992",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Mae Jemison became the first Black woman in space in which year?",
+      "choices": [
+        "1983",
+        "1992",
+        "1998",
+        "2006"
+      ],
+      "answer": "1992",
+      "aliases": [
+        "1992"
+      ],
+      "explanation": "Mae Jemison flew aboard Endeavour in 1992."
+    },
+    {
+      "id": "TSPACE-0119",
+      "no": 119,
+      "concept": "space:yang-liwei-china-2003",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who became China's first person in space, in 2003?",
+      "choices": [
+        "Nie Haisheng",
+        "Fei Junlong",
+        "Yang Liwei",
+        "Zhai Zhigang"
+      ],
+      "answer": "Yang Liwei",
+      "aliases": [
+        "yang liwei"
+      ],
+      "explanation": "Yang Liwei orbited Earth aboard Shenzhou 5 in 2003."
+    },
+    {
+      "id": "TSPACE-0120",
+      "no": 120,
+      "concept": "space:rakesh-sharma-india-1984",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Who was the first Indian citizen in space, in 1984?",
+      "choices": [
+        "Kalpana Chawla",
+        "Sunita Williams",
+        "Ravish Malhotra",
+        "Rakesh Sharma"
+      ],
+      "answer": "Rakesh Sharma",
+      "aliases": [
+        "rakesh sharma"
+      ],
+      "explanation": "Rakesh Sharma flew to Salyut 7 aboard a Soviet Soyuz in 1984."
+    },
+    {
+      "id": "TSPACE-0121",
+      "no": 121,
+      "concept": "space:iss-first-module-zarya-1998",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "What was the first module of the International Space Station, launched in 1998?",
+      "choices": [
+        "Zarya",
+        "Unity",
+        "Destiny",
+        "Harmony"
+      ],
+      "answer": "Zarya",
+      "aliases": [
+        "zarya"
+      ],
+      "explanation": "Russia's Zarya module began ISS assembly in November 1998."
+    },
+    {
+      "id": "TSPACE-0122",
+      "no": 122,
+      "concept": "space:mir-deorbited-2001",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "Russia's Mir space station was deliberately brought down to Earth in which year?",
+      "choices": [
+        "1991",
+        "2001",
+        "2011",
+        "1986"
+      ],
+      "answer": "2001",
+      "aliases": [
+        "2001"
+      ],
+      "explanation": "Mir re-entered over the Pacific in March 2001."
+    },
+    {
+      "id": "TSPACE-0123",
+      "no": 123,
+      "concept": "space:skylab-first-us-station-1973",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "What was the first US space station, launched in 1973?",
+      "choices": [
+        "Salyut 1",
+        "Mir",
+        "Skylab",
+        "Freedom"
+      ],
+      "answer": "Skylab",
+      "aliases": [
+        "skylab"
+      ],
+      "explanation": "Skylab hosted three crews in 1973 and 1974."
+    },
+    {
+      "id": "TSPACE-0124",
+      "no": 124,
+      "concept": "space:tiangong-china-station",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "Tiangong is the space station operated by which country?",
+      "choices": [
+        "Japan",
+        "India",
+        "South Korea",
+        "China"
+      ],
+      "answer": "China",
+      "aliases": [
+        "china"
+      ],
+      "explanation": "Initial construction of China's Tiangong station was completed in low Earth orbit in 2022."
+    },
+    {
+      "id": "TSPACE-0125",
+      "no": 125,
+      "concept": "space:shuttle-columbia-first-flight-1981",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "Which Space Shuttle made the program's first flight in 1981?",
+      "choices": [
+        "Columbia",
+        "Challenger",
+        "Discovery",
+        "Atlantis"
+      ],
+      "answer": "Columbia",
+      "aliases": [
+        "columbia"
+      ],
+      "explanation": "Columbia launched with John Young and Robert Crippen in April 1981."
+    },
+    {
+      "id": "TSPACE-0126",
+      "no": 126,
+      "concept": "space:sputnik-1-1957",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "What was Sputnik 1, launched in 1957?",
+      "choices": [
+        "The first crewed capsule",
+        "The first artificial satellite",
+        "The first Moon probe",
+        "The first space station"
+      ],
+      "answer": "The first artificial satellite",
+      "aliases": [
+        "the first artificial satellite"
+      ],
+      "explanation": "The Soviet Sputnik 1 beeped from orbit starting in October 1957."
+    },
+    {
+      "id": "TSPACE-0127",
+      "no": 127,
+      "concept": "space:explorer-1-van-allen-1958",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "The first US satellite, Explorer 1 in 1958, helped discover what?",
+      "choices": [
+        "The ozone hole",
+        "Saturn's rings",
+        "The Van Allen radiation belts",
+        "The Kuiper Belt"
+      ],
+      "answer": "The Van Allen radiation belts",
+      "aliases": [
+        "the van allen radiation belts"
+      ],
+      "explanation": "Explorer 1 detected charged particles trapped in Earth's magnetic field."
+    },
+    {
+      "id": "TSPACE-0128",
+      "no": 128,
+      "concept": "space:nasa-founded-1958",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "agencies",
+        "history"
+      ],
+      "prompt": "In which year was NASA founded?",
+      "choices": [
+        "1945",
+        "1961",
+        "1969",
+        "1958"
+      ],
+      "answer": "1958",
+      "aliases": [
+        "1958"
+      ],
+      "explanation": "NASA began operating in October 1958."
+    },
+    {
+      "id": "TSPACE-0129",
+      "no": 129,
+      "concept": "space:esa-founded-1975",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "agencies",
+        "history"
+      ],
+      "prompt": "The European Space Agency (ESA) was founded in which year?",
+      "choices": [
+        "1975",
+        "1958",
+        "1988",
+        "2000"
+      ],
+      "answer": "1975",
+      "aliases": [
+        "1975"
+      ],
+      "explanation": "ESA was created in 1975, headquartered in Paris."
+    },
+    {
+      "id": "TSPACE-0130",
+      "no": 130,
+      "concept": "space:jaxa-japan-agency",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "agencies"
+      ],
+      "prompt": "JAXA is the space agency of which country?",
+      "choices": [
+        "South Korea",
+        "Japan",
+        "China",
+        "India"
+      ],
+      "answer": "Japan",
+      "aliases": [
+        "japan"
+      ],
+      "explanation": "JAXA is the Japan Aerospace Exploration Agency."
+    },
+    {
+      "id": "TSPACE-0131",
+      "no": 131,
+      "concept": "space:isro-india-agency-1969",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "agencies",
+        "history"
+      ],
+      "prompt": "ISRO, founded in 1969, is the space agency of which country?",
+      "choices": [
+        "Indonesia",
+        "Iran",
+        "India",
+        "Israel"
+      ],
+      "answer": "India",
+      "aliases": [
+        "india"
+      ],
+      "explanation": "ISRO is the Indian Space Research Organisation."
+    },
+    {
+      "id": "TSPACE-0132",
+      "no": 132,
+      "concept": "space:baikonur-kazakhstan",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "launch-sites"
+      ],
+      "prompt": "The Baikonur Cosmodrome, used for Soyuz launches, is in which country?",
+      "choices": [
+        "Russia",
+        "Ukraine",
+        "Mongolia",
+        "Kazakhstan"
+      ],
+      "answer": "Kazakhstan",
+      "aliases": [
+        "kazakhstan"
+      ],
+      "explanation": "Baikonur sits in Kazakhstan and is leased by Russia from Kazakhstan."
+    },
+    {
+      "id": "TSPACE-0133",
+      "no": 133,
+      "concept": "space:kourou-french-guiana-esa",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "launch-sites"
+      ],
+      "prompt": "ESA's main launch site at Kourou is in which territory?",
+      "choices": [
+        "French Guiana",
+        "Brazil",
+        "Spain",
+        "Algeria"
+      ],
+      "answer": "French Guiana",
+      "aliases": [
+        "french guiana"
+      ],
+      "explanation": "Kourou's near-equatorial location suits Ariane launches."
+    },
+    {
+      "id": "TSPACE-0134",
+      "no": 134,
+      "concept": "space:tanegashima-japan-launch-site",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "launch-sites"
+      ],
+      "prompt": "Tanegashima Space Center is the main launch site of which country?",
+      "choices": [
+        "China",
+        "Japan",
+        "South Korea",
+        "Australia"
+      ],
+      "answer": "Japan",
+      "aliases": [
+        "japan"
+      ],
+      "explanation": "Japan launches H3 rockets from Tanegashima island."
+    },
+    {
+      "id": "TSPACE-0135",
+      "no": 135,
+      "concept": "space:karman-line-100-km",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight"
+      ],
+      "prompt": "The Kármán line, a common boundary of space, lies at about what altitude?",
+      "choices": [
+        "10 kilometres",
+        "400 kilometres",
+        "100 kilometres",
+        "1,000 kilometres"
+      ],
+      "answer": "100 kilometres",
+      "aliases": [
+        "100 kilometres"
+      ],
+      "explanation": "The Kármán line is set at 100 km above sea level."
+    },
+    {
+      "id": "TSPACE-0136",
+      "no": 136,
+      "concept": "space:earth-escape-velocity",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "physics"
+      ],
+      "prompt": "About what speed must an object at Earth's surface reach to escape Earth's gravity entirely?",
+      "choices": [
+        "7.9 kilometres per second",
+        "3 kilometres per second",
+        "42 kilometres per second",
+        "11.2 kilometres per second"
+      ],
+      "answer": "11.2 kilometres per second",
+      "aliases": [
+        "11.2 kilometres per second"
+      ],
+      "explanation": "Earth's escape velocity at the surface is about 11.2 km/s."
+    },
+    {
+      "id": "TSPACE-0137",
+      "no": 137,
+      "concept": "space:iss-altitude-400-km",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "About how high above Earth does the International Space Station orbit?",
+      "choices": [
+        "About 400 kilometres",
+        "About 100 kilometres",
+        "About 2,000 kilometres",
+        "About 36,000 kilometres"
+      ],
+      "answer": "About 400 kilometres",
+      "aliases": [
+        "about 400 kilometres"
+      ],
+      "explanation": "The ISS orbits at roughly 400 km altitude."
+    },
+    {
+      "id": "TSPACE-0138",
+      "no": 138,
+      "concept": "space:geostationary-altitude",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "satellites"
+      ],
+      "prompt": "Geostationary satellites orbit at about what altitude above the equator?",
+      "choices": [
+        "About 400 kilometres",
+        "About 35,786 kilometres",
+        "About 2,000 kilometres",
+        "About 100,000 kilometres"
+      ],
+      "answer": "About 35,786 kilometres",
+      "aliases": [
+        "about 35,786 kilometres"
+      ],
+      "explanation": "At 35,786 km, a satellite's period matches Earth's rotation."
+    },
+    {
+      "id": "TSPACE-0139",
+      "no": 139,
+      "concept": "space:tsiolkovsky-rocket-equation",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "The rocket equation linking mass, exhaust speed and velocity change is named after whom?",
+      "choices": [
+        "Robert Goddard",
+        "Wernher von Braun",
+        "Konstantin Tsiolkovsky",
+        "Sergei Korolev"
+      ],
+      "answer": "Konstantin Tsiolkovsky",
+      "aliases": [
+        "konstantin tsiolkovsky"
+      ],
+      "explanation": "Tsiolkovsky derived the rocket equation in 1903."
+    },
+    {
+      "id": "TSPACE-0140",
+      "no": 140,
+      "concept": "space:gravity-assist-maneuver",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight"
+      ],
+      "prompt": "What does a gravity assist manoeuvre do for a spacecraft?",
+      "choices": [
+        "Turns off gravity",
+        "Doubles its fuel",
+        "Stops it in deep space",
+        "Uses a planet's gravity to change speed and direction"
+      ],
+      "answer": "Uses a planet's gravity to change speed and direction",
+      "aliases": [
+        "uses a planet's gravity to change speed and direction"
+      ],
+      "explanation": "Gravity assists let probes gain or lose energy from a planet's motion."
+    },
+    {
+      "id": "TSPACE-0141",
+      "no": 141,
+      "concept": "space:lagrange-point-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronomy",
+        "spaceflight"
+      ],
+      "prompt": "A Lagrange point is a position where what is true?",
+      "choices": [
+        "Gravitational and orbital forces balance so a craft can remain in the same position relative to two bodies",
+        "Gravity is strongest",
+        "No sunlight ever reaches",
+        "Time stops"
+      ],
+      "answer": "Gravitational and orbital forces balance so a craft can remain in the same position relative to two bodies",
+      "aliases": [
+        "gravitational and orbital forces balance so a craft can remain in the same position relative to two bodies"
+      ],
+      "explanation": "Telescopes like Webb use the Sun-Earth L2 Lagrange point."
+    },
+    {
+      "id": "TSPACE-0142",
+      "no": 142,
+      "concept": "space:hohmann-transfer-orbit",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "spaceflight"
+      ],
+      "prompt": "What is a Hohmann transfer orbit used for?",
+      "choices": [
+        "Escaping the galaxy",
+        "Moving efficiently between two circular orbits",
+        "Landing without fuel",
+        "Matching the Sun's rotation"
+      ],
+      "answer": "Moving efficiently between two circular orbits",
+      "aliases": [
+        "moving efficiently between two circular orbits"
+      ],
+      "explanation": "A Hohmann transfer is the classic fuel-efficient two-burn orbit change."
+    },
+    {
+      "id": "TSPACE-0143",
+      "no": 143,
+      "concept": "space:sun-corona-temperature",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "sun"
+      ],
+      "prompt": "Compared with the Sun's visible surface, its corona is what?",
+      "choices": [
+        "Far colder",
+        "Exactly the same temperature",
+        "Far hotter, over a million degrees Celsius",
+        "Made of ice"
+      ],
+      "answer": "Far hotter, over a million degrees Celsius",
+      "aliases": [
+        "far hotter, over a million degrees celsius"
+      ],
+      "explanation": "The corona reaches millions of degrees while the surface is about 5,500 C."
+    },
+    {
+      "id": "TSPACE-0144",
+      "no": 144,
+      "concept": "space:sun-core-fusion-temp",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "sun"
+      ],
+      "prompt": "About how hot is the Sun's core?",
+      "choices": [
+        "About 5,500 degrees Celsius",
+        "About 100,000 degrees Celsius",
+        "About 1 billion degrees Celsius",
+        "About 15 million degrees Celsius"
+      ],
+      "answer": "About 15 million degrees Celsius",
+      "aliases": [
+        "about 15 million degrees celsius"
+      ],
+      "explanation": "Fusion in the Sun's 15-million-degree core powers its light."
+    },
+    {
+      "id": "TSPACE-0145",
+      "no": 145,
+      "concept": "space:solar-wind-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sun",
+        "space-weather"
+      ],
+      "prompt": "What is the solar wind?",
+      "choices": [
+        "A stream of charged particles flowing from the Sun",
+        "A wind caused by Earth's rotation",
+        "Hot air rising from deserts",
+        "Sound waves from the Sun"
+      ],
+      "answer": "A stream of charged particles flowing from the Sun",
+      "aliases": [
+        "a stream of charged particles flowing from the sun"
+      ],
+      "explanation": "The solar wind fills the heliosphere and drives auroras."
+    },
+    {
+      "id": "TSPACE-0146",
+      "no": 146,
+      "concept": "space:sunspot-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sun"
+      ],
+      "prompt": "What are sunspots?",
+      "choices": [
+        "Holes through the Sun",
+        "Cooler, darker patches on the Sun's surface",
+        "Planets crossing the Sun",
+        "Bright flares only"
+      ],
+      "answer": "Cooler, darker patches on the Sun's surface",
+      "aliases": [
+        "cooler, darker patches on the sun's surface"
+      ],
+      "explanation": "Sunspots are magnetically active, cooler regions of the photosphere."
+    },
+    {
+      "id": "TSPACE-0147",
+      "no": 147,
+      "concept": "space:bepicolombo-mercury-esa-jaxa",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "agencies"
+      ],
+      "prompt": "BepiColombo, a joint ESA and JAXA mission launched in 2018, was launched toward which planet?",
+      "choices": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "answer": "Mercury",
+      "aliases": [
+        "mercury"
+      ],
+      "explanation": "BepiColombo carries two orbiters to study Mercury."
+    },
+    {
+      "id": "TSPACE-0148",
+      "no": 148,
+      "concept": "space:europa-clipper-launched-2024",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moons"
+      ],
+      "prompt": "NASA's Europa Clipper, launched in 2024, will study which moon?",
+      "choices": [
+        "Titan",
+        "Triton",
+        "Charon",
+        "Europa"
+      ],
+      "answer": "Europa",
+      "aliases": [
+        "europa"
+      ],
+      "explanation": "Europa Clipper will fly by Europa dozens of times to probe its ocean."
+    },
+    {
+      "id": "TSPACE-0149",
+      "no": 149,
+      "concept": "space:dragonfly-titan-rotorcraft",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "moons"
+      ],
+      "prompt": "NASA's Dragonfly mission is designed to fly like a drone on which moon?",
+      "choices": [
+        "Titan",
+        "Europa",
+        "Enceladus",
+        "Io"
+      ],
+      "answer": "Titan",
+      "aliases": [
+        "titan"
+      ],
+      "explanation": "Dragonfly is a rotorcraft bound for Saturn's moon Titan."
+    },
+    {
+      "id": "TSPACE-0150",
+      "no": 150,
+      "concept": "space:lucy-trojan-asteroids",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "NASA's Lucy spacecraft, launched in 2021, is mainly touring which group of asteroids?",
+      "choices": [
+        "Near-Earth asteroids only",
+        "Jupiter's Trojan asteroids",
+        "Kuiper Belt objects",
+        "Saturn's ring particles"
+      ],
+      "answer": "Jupiter's Trojan asteroids",
+      "aliases": [
+        "jupiter's trojan asteroids"
+      ],
+      "explanation": "Lucy visits Trojans that share Jupiter's orbit around the Sun."
+    }
+  ]
+}

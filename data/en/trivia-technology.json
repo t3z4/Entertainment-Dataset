@@ -1,0 +1,4825 @@
+{
+  "locale": "en",
+  "category": "trivia-technology",
+  "version": "1.0.0",
+  "count": 200,
+  "items": [
+    {
+      "id": "TTECH-0001",
+      "no": 1,
+      "concept": "technology:ada-lovelace-analytical-engine-algorithm",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Who published notes in 1843 describing an algorithm for Charles Babbage's Analytical Engine?",
+      "choices": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Alan Turing",
+        "Charles Babbage"
+      ],
+      "answer": "Ada Lovelace",
+      "aliases": [
+        "ada lovelace"
+      ],
+      "explanation": "Ada Lovelace published notes describing an algorithm for the Analytical Engine."
+    },
+    {
+      "id": "TTECH-0002",
+      "no": 2,
+      "concept": "technology:babbage-analytical-engine-designer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Who designed the Analytical Engine, an early mechanical general-purpose computer design?",
+      "choices": [
+        "John von Neumann",
+        "Charles Babbage",
+        "Konrad Zuse",
+        "Howard Aiken"
+      ],
+      "answer": "Charles Babbage",
+      "aliases": [
+        "charles babbage"
+      ],
+      "explanation": "Charles Babbage designed the Analytical Engine in the 19th century."
+    },
+    {
+      "id": "TTECH-0003",
+      "no": 3,
+      "concept": "technology:eniac-electronic-computer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "ENIAC is best described as which kind of machine?",
+      "choices": [
+        "A desktop personal computer",
+        "A games console",
+        "An early general-purpose electronic digital computer",
+        "A mechanical calculator"
+      ],
+      "answer": "An early general-purpose electronic digital computer",
+      "aliases": [
+        "an early general-purpose electronic digital computer",
+        "komputer digital elektronik serbaguna awal"
+      ],
+      "explanation": "ENIAC was an early general-purpose electronic digital computer."
+    },
+    {
+      "id": "TTECH-0004",
+      "no": 4,
+      "concept": "technology:colossus-codebreaking-purpose",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "What was the British Colossus computer mainly used for during World War II?",
+      "choices": [
+        "Controlling aircraft",
+        "Printing newspapers",
+        "Forecasting weather",
+        "Breaking encrypted messages"
+      ],
+      "answer": "Breaking encrypted messages",
+      "aliases": [
+        "breaking encrypted messages",
+        "memecahkan pesan terenkripsi"
+      ],
+      "explanation": "Colossus helped British codebreakers read encrypted German messages."
+    },
+    {
+      "id": "TTECH-0005",
+      "no": 5,
+      "concept": "technology:steam-turbine-charles-parsons",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who patented the first modern steam turbine in 1884?",
+      "choices": [
+        "James Watt",
+        "Charles Parsons",
+        "Nikola Tesla",
+        "Thomas Edison"
+      ],
+      "answer": "Charles Parsons",
+      "aliases": [
+        "charles parsons"
+      ],
+      "explanation": "Charles Parsons patented his steam turbine in 1884."
+    },
+    {
+      "id": "TTECH-0006",
+      "no": 6,
+      "concept": "technology:kilby-integrated-circuit",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "people"
+      ],
+      "prompt": "Who demonstrated the first working integrated circuit in 1958?",
+      "choices": [
+        "Douglas Engelbart",
+        "Jack Kilby",
+        "Gordon Moore",
+        "Robert Metcalfe"
+      ],
+      "answer": "Jack Kilby",
+      "aliases": [
+        "jack kilby"
+      ],
+      "explanation": "Jack Kilby demonstrated a working integrated circuit in 1958."
+    },
+    {
+      "id": "TTECH-0007",
+      "no": 7,
+      "concept": "technology:intel-4004-first-commercial-microprocessor",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Which chip is widely regarded as the first commercial microprocessor?",
+      "choices": [
+        "MOS Technology 6502",
+        "Zilog Z80",
+        "Intel 4004",
+        "Intel Pentium"
+      ],
+      "answer": "Intel 4004",
+      "aliases": [
+        "intel 4004"
+      ],
+      "explanation": "The Intel 4004, released in 1971, was the first commercial microprocessor."
+    },
+    {
+      "id": "TTECH-0008",
+      "no": 8,
+      "concept": "technology:computer-mouse-engelbart",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "people"
+      ],
+      "prompt": "Who co-invented the computer mouse with Bill English?",
+      "choices": [
+        "Steve Jobs",
+        "Alan Kay",
+        "Tim Berners-Lee",
+        "Douglas Engelbart"
+      ],
+      "answer": "Douglas Engelbart",
+      "aliases": [
+        "douglas engelbart"
+      ],
+      "explanation": "Douglas Engelbart and Bill English developed the first computer mouse."
+    },
+    {
+      "id": "TTECH-0009",
+      "no": 9,
+      "concept": "technology:grace-hopper-first-compiler",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "people"
+      ],
+      "prompt": "Who developed the A-0 system, regarded as the first compiler?",
+      "choices": [
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Margaret Hamilton",
+        "Frances Allen"
+      ],
+      "answer": "Grace Hopper",
+      "aliases": [
+        "grace hopper"
+      ],
+      "explanation": "Grace Hopper developed the A-0 compiler system."
+    },
+    {
+      "id": "TTECH-0010",
+      "no": 10,
+      "concept": "technology:fortran-ibm-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "computing-history"
+      ],
+      "prompt": "At which company was the Fortran programming language developed?",
+      "choices": [
+        "Sun Microsystems",
+        "IBM",
+        "Bell Labs",
+        "Microsoft"
+      ],
+      "answer": "IBM",
+      "aliases": [
+        "ibm"
+      ],
+      "explanation": "Fortran was developed at IBM in the 1950s."
+    },
+    {
+      "id": "TTECH-0011",
+      "no": 11,
+      "concept": "technology:cobol-business-purpose",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "COBOL was designed mainly for which kind of computing?",
+      "choices": [
+        "Scientific simulations",
+        "Web design",
+        "Business data processing",
+        "Video games"
+      ],
+      "answer": "Business data processing",
+      "aliases": [
+        "business data processing",
+        "pemrosesan data bisnis"
+      ],
+      "explanation": "COBOL was created for business and administrative data processing."
+    },
+    {
+      "id": "TTECH-0012",
+      "no": 12,
+      "concept": "technology:basic-dartmouth-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "computing-history"
+      ],
+      "prompt": "At which college was the BASIC programming language created?",
+      "choices": [
+        "Harvard University",
+        "Stanford University",
+        "Oxford University",
+        "Dartmouth College"
+      ],
+      "answer": "Dartmouth College",
+      "aliases": [
+        "dartmouth college"
+      ],
+      "explanation": "BASIC was created at Dartmouth College in 1964."
+    },
+    {
+      "id": "TTECH-0013",
+      "no": 13,
+      "concept": "technology:unix-bell-labs-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "computing-history"
+      ],
+      "prompt": "Where was the Unix operating system first developed?",
+      "choices": [
+        "Bell Labs",
+        "IBM",
+        "Apple",
+        "Xerox PARC"
+      ],
+      "answer": "Bell Labs",
+      "aliases": [
+        "bell labs"
+      ],
+      "explanation": "Unix was developed at Bell Labs starting in 1969."
+    },
+    {
+      "id": "TTECH-0014",
+      "no": 14,
+      "concept": "technology:c-language-dennis-ritchie",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who created the C programming language?",
+      "choices": [
+        "James Gosling",
+        "Dennis Ritchie",
+        "Bjarne Stroustrup",
+        "Ken Thompson"
+      ],
+      "answer": "Dennis Ritchie",
+      "aliases": [
+        "dennis ritchie"
+      ],
+      "explanation": "Dennis Ritchie created C at Bell Labs."
+    },
+    {
+      "id": "TTECH-0015",
+      "no": 15,
+      "concept": "technology:ibm-pc-introduction-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "In which year was the original IBM Personal Computer introduced?",
+      "choices": [
+        "1984",
+        "1990",
+        "1981",
+        "1975"
+      ],
+      "answer": "1981",
+      "aliases": [
+        "1981"
+      ],
+      "explanation": "The original IBM PC was introduced in 1981."
+    },
+    {
+      "id": "TTECH-0016",
+      "no": 16,
+      "concept": "technology:zuse-z3-programmable-computer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Who built the Z3, an early programmable electromechanical computer completed in 1941?",
+      "choices": [
+        "Charles Babbage",
+        "Alan Turing",
+        "Howard Aiken",
+        "Konrad Zuse"
+      ],
+      "answer": "Konrad Zuse",
+      "aliases": [
+        "konrad zuse"
+      ],
+      "explanation": "Konrad Zuse built the Z3 in Germany."
+    },
+    {
+      "id": "TTECH-0017",
+      "no": 17,
+      "concept": "technology:vacuum-tubes-first-generation",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Which component was central to first-generation electronic computers?",
+      "choices": [
+        "Vacuum tubes",
+        "Transistors",
+        "Integrated circuits",
+        "Microprocessors"
+      ],
+      "answer": "Vacuum tubes",
+      "aliases": [
+        "tabung vakum",
+        "vacuum tubes"
+      ],
+      "explanation": "First-generation electronic computers relied on vacuum tubes."
+    },
+    {
+      "id": "TTECH-0018",
+      "no": 18,
+      "concept": "technology:punched-cards-input",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "computing-history"
+      ],
+      "prompt": "What were punched cards commonly used for in early computing?",
+      "choices": [
+        "Connecting to networks",
+        "Storing and entering data",
+        "Cooling processors",
+        "Displaying graphics"
+      ],
+      "answer": "Storing and entering data",
+      "aliases": [
+        "menyimpan dan memasukkan data",
+        "storing and entering data"
+      ],
+      "explanation": "Holes in punched cards encoded data and instructions."
+    },
+    {
+      "id": "TTECH-0019",
+      "no": 19,
+      "concept": "technology:magnetic-core-memory",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "What did magnetic core memory use to store bits?",
+      "choices": [
+        "Liquid crystals",
+        "Paper tape",
+        "Tiny magnetized rings",
+        "Laser beams"
+      ],
+      "answer": "Tiny magnetized rings",
+      "aliases": [
+        "cincin magnetik kecil",
+        "tiny magnetized rings"
+      ],
+      "explanation": "Each tiny magnetic ring stored one bit."
+    },
+    {
+      "id": "TTECH-0020",
+      "no": 20,
+      "concept": "technology:moores-law-observation",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "Moore's law describes a long-term trend in what?",
+      "choices": [
+        "Internet download speeds",
+        "Battery capacity",
+        "Screen sizes",
+        "The number of transistors on integrated circuits"
+      ],
+      "answer": "The number of transistors on integrated circuits",
+      "aliases": [
+        "jumlah transistor pada sirkuit terpadu",
+        "the number of transistors on integrated circuits"
+      ],
+      "explanation": "Gordon Moore observed transistor counts on chips doubling roughly every two years."
+    },
+    {
+      "id": "TTECH-0021",
+      "no": 21,
+      "concept": "technology:ibm-first-commercial-hard-disk",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "Which company introduced the first commercial hard disk drive, the RAMAC 305?",
+      "choices": [
+        "IBM",
+        "Seagate",
+        "Western Digital",
+        "Toshiba"
+      ],
+      "answer": "IBM",
+      "aliases": [
+        "ibm"
+      ],
+      "explanation": "IBM introduced the RAMAC 305 in 1956."
+    },
+    {
+      "id": "TTECH-0022",
+      "no": 22,
+      "concept": "technology:floppy-disk-ibm-development",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "computing-history"
+      ],
+      "prompt": "At which company was the floppy disk first developed?",
+      "choices": [
+        "Commodore",
+        "IBM",
+        "Sony",
+        "Apple"
+      ],
+      "answer": "IBM",
+      "aliases": [
+        "ibm"
+      ],
+      "explanation": "The floppy disk was developed at IBM."
+    },
+    {
+      "id": "TTECH-0023",
+      "no": 23,
+      "concept": "technology:compact-disc-philips-sony",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "Which two companies jointly developed the compact disc?",
+      "choices": [
+        "Samsung and LG",
+        "Panasonic and Toshiba",
+        "Philips and Sony",
+        "Apple and IBM"
+      ],
+      "answer": "Philips and Sony",
+      "aliases": [
+        "philips dan sony",
+        "philips and sony"
+      ],
+      "explanation": "Philips and Sony jointly developed the CD format."
+    },
+    {
+      "id": "TTECH-0024",
+      "no": 24,
+      "concept": "technology:barcode-woodland-silver",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who patented an early barcode design in 1952 with Bernard Silver?",
+      "choices": [
+        "Alan Turing",
+        "Jack Kilby",
+        "Vannevar Bush",
+        "Norman Joseph Woodland"
+      ],
+      "answer": "Norman Joseph Woodland",
+      "aliases": [
+        "norman joseph woodland"
+      ],
+      "explanation": "Norman Joseph Woodland and Bernard Silver patented an early barcode."
+    },
+    {
+      "id": "TTECH-0025",
+      "no": 25,
+      "concept": "technology:harvard-mark-i-aiken",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "computing-history",
+        "people"
+      ],
+      "prompt": "Who led the development of the Harvard Mark I computer?",
+      "choices": [
+        "Howard Aiken",
+        "Konrad Zuse",
+        "John von Neumann",
+        "Claude Shannon"
+      ],
+      "answer": "Howard Aiken",
+      "aliases": [
+        "howard aiken"
+      ],
+      "explanation": "Howard Aiken led the Harvard Mark I project with IBM."
+    },
+    {
+      "id": "TTECH-0026",
+      "no": 26,
+      "concept": "technology:arpanet-internet-precursor",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "computing-history"
+      ],
+      "prompt": "Which US Department of Defense packet-switching network, first connected in 1969, is regarded as a precursor of the internet?",
+      "choices": [
+        "BITNET",
+        "ARPANET",
+        "Ethernet",
+        "Usenet"
+      ],
+      "answer": "ARPANET",
+      "aliases": [
+        "arpanet"
+      ],
+      "explanation": "ARPANET was an early packet-switching network that preceded the internet."
+    },
+    {
+      "id": "TTECH-0027",
+      "no": 27,
+      "concept": "technology:tcp-ip-cerf-kahn",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Who designed the TCP/IP protocols with Robert Kahn?",
+      "choices": [
+        "Marc Andreessen",
+        "Paul Baran",
+        "Vint Cerf",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Vint Cerf",
+      "aliases": [
+        "vint cerf"
+      ],
+      "explanation": "Vint Cerf and Robert Kahn designed TCP/IP."
+    },
+    {
+      "id": "TTECH-0028",
+      "no": 28,
+      "concept": "technology:world-wide-web-berners-lee",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Who invented the World Wide Web?",
+      "choices": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Larry Page",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Tim Berners-Lee",
+      "aliases": [
+        "tim berners-lee"
+      ],
+      "explanation": "Tim Berners-Lee invented the World Wide Web at CERN."
+    },
+    {
+      "id": "TTECH-0029",
+      "no": 29,
+      "concept": "technology:http-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "What does HTTP stand for?",
+      "choices": [
+        "HyperText Transfer Protocol",
+        "High Throughput Transfer Process",
+        "Hyperlink Text Transmission Program",
+        "Host Transfer Text Protocol"
+      ],
+      "answer": "HyperText Transfer Protocol",
+      "aliases": [
+        "hypertext transfer protocol"
+      ],
+      "explanation": "HTTP is the HyperText Transfer Protocol."
+    },
+    {
+      "id": "TTECH-0030",
+      "no": 30,
+      "concept": "technology:url-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "What does URL stand for?",
+      "choices": [
+        "User Resource List",
+        "Uniform Resource Locator",
+        "Universal Reference Link",
+        "Unified Routing Language"
+      ],
+      "answer": "Uniform Resource Locator",
+      "aliases": [
+        "uniform resource locator"
+      ],
+      "explanation": "URL stands for Uniform Resource Locator."
+    },
+    {
+      "id": "TTECH-0031",
+      "no": 31,
+      "concept": "technology:dns-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "What does the Domain Name System (DNS) mainly do?",
+      "choices": [
+        "Stores website files",
+        "Blocks spam email",
+        "Translates domain names into IP addresses",
+        "Encrypts web pages"
+      ],
+      "answer": "Translates domain names into IP addresses",
+      "aliases": [
+        "menerjemahkan nama domain menjadi alamat ip",
+        "translates domain names into ip addresses"
+      ],
+      "explanation": "DNS maps human-readable domain names to IP addresses."
+    },
+    {
+      "id": "TTECH-0032",
+      "no": 32,
+      "concept": "technology:ip-address-purpose",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "What does an IP address identify on a network?",
+      "choices": [
+        "A website owner",
+        "A file type",
+        "A password",
+        "A device or network interface"
+      ],
+      "answer": "A device or network interface",
+      "aliases": [
+        "a device or network interface",
+        "perangkat atau antarmuka jaringan"
+      ],
+      "explanation": "An IP address identifies a device or interface for communication."
+    },
+    {
+      "id": "TTECH-0033",
+      "no": 33,
+      "concept": "technology:ipv4-address-length",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "How many bits long is an IPv4 address?",
+      "choices": [
+        "32 bits",
+        "64 bits",
+        "128 bits",
+        "256 bits"
+      ],
+      "answer": "32 bits",
+      "aliases": [
+        "32 bit",
+        "32 bits"
+      ],
+      "explanation": "IPv4 addresses are 32 bits long."
+    },
+    {
+      "id": "TTECH-0034",
+      "no": 34,
+      "concept": "technology:mac-address-network-interface",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "hardware"
+      ],
+      "prompt": "Which address identifies a network interface on a local network?",
+      "choices": [
+        "MAC address",
+        "Postal address",
+        "Domain name",
+        "Port number"
+      ],
+      "answer": "MAC address",
+      "aliases": [
+        "mac address"
+      ],
+      "explanation": "A MAC address identifies a network interface on a local network."
+    },
+    {
+      "id": "TTECH-0035",
+      "no": 35,
+      "concept": "technology:email-at-symbol-tomlinson",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Who chose the @ symbol to separate the user name from the host in email addresses?",
+      "choices": [
+        "Vint Cerf",
+        "Marc Andreessen",
+        "Ray Tomlinson",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Ray Tomlinson",
+      "aliases": [
+        "ray tomlinson"
+      ],
+      "explanation": "Ray Tomlinson chose @ for network email addresses in 1971."
+    },
+    {
+      "id": "TTECH-0036",
+      "no": 36,
+      "concept": "technology:html-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "programming"
+      ],
+      "prompt": "What does HTML stand for?",
+      "choices": [
+        "HighText Machine Language",
+        "Hyperlink Management Language",
+        "Home Tool Markup Language",
+        "HyperText Markup Language"
+      ],
+      "answer": "HyperText Markup Language",
+      "aliases": [
+        "hypertext markup language"
+      ],
+      "explanation": "HTML is the HyperText Markup Language."
+    },
+    {
+      "id": "TTECH-0037",
+      "no": 37,
+      "concept": "technology:css-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "programming"
+      ],
+      "prompt": "What does CSS stand for in web development?",
+      "choices": [
+        "Cascading Style Sheets",
+        "Computer Styled Sections",
+        "Creative Style System",
+        "Coded Style Sheets"
+      ],
+      "answer": "Cascading Style Sheets",
+      "aliases": [
+        "cascading style sheets"
+      ],
+      "explanation": "CSS stands for Cascading Style Sheets."
+    },
+    {
+      "id": "TTECH-0038",
+      "no": 38,
+      "concept": "technology:mosaic-browser-web",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "software"
+      ],
+      "prompt": "Which early web browser helped popularize the World Wide Web by displaying images inline with text?",
+      "choices": [
+        "Safari",
+        "Mosaic",
+        "Lynx",
+        "Internet Explorer"
+      ],
+      "answer": "Mosaic",
+      "aliases": [
+        "mosaic"
+      ],
+      "explanation": "Mosaic displayed inline images and helped popularize the web."
+    },
+    {
+      "id": "TTECH-0039",
+      "no": 39,
+      "concept": "technology:packet-switching-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "concepts"
+      ],
+      "prompt": "In packet switching, data is sent as what?",
+      "choices": [
+        "Printed pages",
+        "Radio broadcasts only",
+        "Small packets that can travel by different routes",
+        "One continuous dedicated circuit"
+      ],
+      "answer": "Small packets that can travel by different routes",
+      "aliases": [
+        "paket kecil yang dapat menempuh rute berbeda",
+        "small packets that can travel by different routes"
+      ],
+      "explanation": "Packet switching splits data into packets routed across a network."
+    },
+    {
+      "id": "TTECH-0040",
+      "no": 40,
+      "concept": "technology:router-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "hardware"
+      ],
+      "prompt": "What does a network router mainly do?",
+      "choices": [
+        "Prints documents",
+        "Stores passwords",
+        "Converts sound into text",
+        "Forwards data packets between networks"
+      ],
+      "answer": "Forwards data packets between networks",
+      "aliases": [
+        "forwards data packets between networks",
+        "meneruskan paket data antarjaringan"
+      ],
+      "explanation": "Routers forward packets between different networks."
+    },
+    {
+      "id": "TTECH-0041",
+      "no": 41,
+      "concept": "technology:modem-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "hardware"
+      ],
+      "prompt": "What does a modem do?",
+      "choices": [
+        "Modulates and demodulates signals for transmission",
+        "Stores files permanently",
+        "Displays web pages",
+        "Cools a computer"
+      ],
+      "answer": "Modulates and demodulates signals for transmission",
+      "aliases": [
+        "memodulasi dan mendemodulasi sinyal untuk transmisi",
+        "modulates and demodulates signals for transmission"
+      ],
+      "explanation": "A modem converts between digital data and transmission signals."
+    },
+    {
+      "id": "TTECH-0042",
+      "no": 42,
+      "concept": "technology:ethernet-metcalfe",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "internet",
+        "people"
+      ],
+      "prompt": "Who co-invented Ethernet at Xerox PARC?",
+      "choices": [
+        "Ray Tomlinson",
+        "Robert Metcalfe",
+        "Vint Cerf",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Robert Metcalfe",
+      "aliases": [
+        "robert metcalfe"
+      ],
+      "explanation": "Robert Metcalfe co-invented Ethernet with David Boggs."
+    },
+    {
+      "id": "TTECH-0043",
+      "no": 43,
+      "concept": "technology:wifi-ieee-80211",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "Wi-Fi technology is based on which family of standards?",
+      "choices": [
+        "Bluetooth SIG 5",
+        "USB 3",
+        "IEEE 802.11",
+        "IEEE 802.3"
+      ],
+      "answer": "IEEE 802.11",
+      "aliases": [
+        "ieee 802.11"
+      ],
+      "explanation": "Wi-Fi is based on the IEEE 802.11 wireless standards."
+    },
+    {
+      "id": "TTECH-0044",
+      "no": 44,
+      "concept": "technology:bluetooth-name-harald",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "inventions"
+      ],
+      "prompt": "Bluetooth is named after which historical king?",
+      "choices": [
+        "Alfred the Great",
+        "Charlemagne",
+        "William the Conqueror",
+        "Harald Bluetooth"
+      ],
+      "answer": "Harald Bluetooth",
+      "aliases": [
+        "harald bluetooth"
+      ],
+      "explanation": "Bluetooth takes its name from King Harald Bluetooth of Denmark."
+    },
+    {
+      "id": "TTECH-0045",
+      "no": 45,
+      "concept": "technology:https-tls-encryption",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "security"
+      ],
+      "prompt": "What does HTTPS add to HTTP?",
+      "choices": [
+        "Encryption using TLS",
+        "Faster typing",
+        "Larger images",
+        "Offline storage"
+      ],
+      "answer": "Encryption using TLS",
+      "aliases": [
+        "encryption using tls",
+        "enkripsi menggunakan tls"
+      ],
+      "explanation": "HTTPS encrypts HTTP traffic with TLS."
+    },
+    {
+      "id": "TTECH-0046",
+      "no": 46,
+      "concept": "technology:ftp-file-transfer",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "FTP is a protocol mainly used for what?",
+      "choices": [
+        "Translating languages",
+        "Transferring files",
+        "Sending email",
+        "Streaming music"
+      ],
+      "answer": "Transferring files",
+      "aliases": [
+        "memindahkan berkas",
+        "transferring files"
+      ],
+      "explanation": "FTP stands for File Transfer Protocol."
+    },
+    {
+      "id": "TTECH-0047",
+      "no": 47,
+      "concept": "technology:smtp-sending-email",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "SMTP is mainly used for what?",
+      "choices": [
+        "Sharing screens",
+        "Assigning IP addresses",
+        "Sending email",
+        "Loading web pages"
+      ],
+      "answer": "Sending email",
+      "aliases": [
+        "mengirim email",
+        "sending email"
+      ],
+      "explanation": "SMTP is the standard protocol for sending email."
+    },
+    {
+      "id": "TTECH-0048",
+      "no": 48,
+      "concept": "technology:imap-email-access",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "IMAP is mainly used for what?",
+      "choices": [
+        "Sending web requests",
+        "Compressing images",
+        "Managing printers",
+        "Accessing email stored on a server"
+      ],
+      "answer": "Accessing email stored on a server",
+      "aliases": [
+        "accessing email stored on a server",
+        "mengakses email yang tersimpan di server"
+      ],
+      "explanation": "IMAP lets clients access and manage mail on a server."
+    },
+    {
+      "id": "TTECH-0049",
+      "no": 49,
+      "concept": "technology:web-proposal-year-1989",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "internet",
+        "computing-history"
+      ],
+      "prompt": "In which year did Tim Berners-Lee propose the World Wide Web?",
+      "choices": [
+        "1989",
+        "1979",
+        "1995",
+        "2001"
+      ],
+      "answer": "1989",
+      "aliases": [
+        "1989"
+      ],
+      "explanation": "Berners-Lee proposed the web at CERN in 1989."
+    },
+    {
+      "id": "TTECH-0050",
+      "no": 50,
+      "concept": "technology:variable-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "In programming, what is a variable?",
+      "choices": [
+        "A web address",
+        "A named place that stores a value",
+        "A type of computer cable",
+        "A permanent error"
+      ],
+      "answer": "A named place that stores a value",
+      "aliases": [
+        "a named place that stores a value",
+        "tempat bernama yang menyimpan nilai"
+      ],
+      "explanation": "A variable stores a value under a name."
+    },
+    {
+      "id": "TTECH-0051",
+      "no": 51,
+      "concept": "technology:loop-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "What does a loop do in a program?",
+      "choices": [
+        "Connects to Wi-Fi",
+        "Draws a circle only",
+        "Repeats instructions",
+        "Deletes all files"
+      ],
+      "answer": "Repeats instructions",
+      "aliases": [
+        "mengulang instruksi",
+        "repeats instructions"
+      ],
+      "explanation": "A loop repeats a block of instructions."
+    },
+    {
+      "id": "TTECH-0052",
+      "no": 52,
+      "concept": "technology:function-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "In programming, a function is best described as what?",
+      "choices": [
+        "A hardware port",
+        "A type of monitor",
+        "A network address",
+        "A reusable block of code that performs a task"
+      ],
+      "answer": "A reusable block of code that performs a task",
+      "aliases": [
+        "a reusable block of code that performs a task",
+        "blok kode yang dapat digunakan ulang untuk melakukan tugas"
+      ],
+      "explanation": "Functions package reusable behavior."
+    },
+    {
+      "id": "TTECH-0053",
+      "no": 53,
+      "concept": "technology:array-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "What is an array in programming?",
+      "choices": [
+        "An ordered collection of elements accessed by index",
+        "A single true-or-false value",
+        "A computer fan",
+        "A file format for audio"
+      ],
+      "answer": "An ordered collection of elements accessed by index",
+      "aliases": [
+        "an ordered collection of elements accessed by index",
+        "kumpulan elemen berurutan yang diakses dengan indeks"
+      ],
+      "explanation": "Arrays store ordered elements by position."
+    },
+    {
+      "id": "TTECH-0054",
+      "no": 54,
+      "concept": "technology:boolean-values",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "Which pair of values can a Boolean hold?",
+      "choices": [
+        "On and loud",
+        "True and false",
+        "Yes and maybe",
+        "One and two only"
+      ],
+      "answer": "True and false",
+      "aliases": [
+        "benar dan salah",
+        "true and false"
+      ],
+      "explanation": "A Boolean is either true or false."
+    },
+    {
+      "id": "TTECH-0055",
+      "no": 55,
+      "concept": "technology:binary-base-two",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "concepts"
+      ],
+      "prompt": "Binary numbers are written in which base?",
+      "choices": [
+        "Base 10",
+        "Base 16",
+        "Base 2",
+        "Base 8"
+      ],
+      "answer": "Base 2",
+      "aliases": [
+        "base 2",
+        "basis 2"
+      ],
+      "explanation": "Binary uses only the digits 0 and 1."
+    },
+    {
+      "id": "TTECH-0056",
+      "no": 56,
+      "concept": "technology:bit-smallest-unit",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "What is the smallest unit of digital information?",
+      "choices": [
+        "Byte",
+        "Kilobyte",
+        "Pixel",
+        "Bit"
+      ],
+      "answer": "Bit",
+      "aliases": [
+        "bit"
+      ],
+      "explanation": "A bit holds a single binary value."
+    },
+    {
+      "id": "TTECH-0057",
+      "no": 57,
+      "concept": "technology:byte-eight-bits",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "How many bits are in a typical byte?",
+      "choices": [
+        "8",
+        "4",
+        "16",
+        "32"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "A byte is typically 8 bits."
+    },
+    {
+      "id": "TTECH-0058",
+      "no": 58,
+      "concept": "technology:algorithm-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "concepts"
+      ],
+      "prompt": "What is an algorithm?",
+      "choices": [
+        "A programming language",
+        "A step-by-step procedure for solving a problem",
+        "A type of computer virus",
+        "A hardware component"
+      ],
+      "answer": "A step-by-step procedure for solving a problem",
+      "aliases": [
+        "a step-by-step procedure for solving a problem",
+        "prosedur langkah demi langkah untuk menyelesaikan masalah"
+      ],
+      "explanation": "An algorithm is a defined sequence of steps."
+    },
+    {
+      "id": "TTECH-0059",
+      "no": 59,
+      "concept": "technology:compiler-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "software"
+      ],
+      "prompt": "What does a compiler do?",
+      "choices": [
+        "Repairs broken hardware",
+        "Stores photos",
+        "Translates source code into machine code or another lower-level form",
+        "Connects computers to the internet"
+      ],
+      "answer": "Translates source code into machine code or another lower-level form",
+      "aliases": [
+        "menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain",
+        "translates source code into machine code or another lower-level form"
+      ],
+      "explanation": "Compilers translate source code into machine code or another lower-level form."
+    },
+    {
+      "id": "TTECH-0060",
+      "no": 60,
+      "concept": "technology:interpreter-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "software"
+      ],
+      "prompt": "What does an interpreter do?",
+      "choices": [
+        "Translates documents between languages",
+        "Increases screen brightness",
+        "Backs up a database",
+        "Executes program instructions without first producing a standalone machine-code file"
+      ],
+      "answer": "Executes program instructions without first producing a standalone machine-code file",
+      "aliases": [
+        "executes program instructions without first producing a standalone machine-code file",
+        "menjalankan instruksi program tanpa terlebih dahulu membuat berkas kode mesin mandiri"
+      ],
+      "explanation": "Interpreters execute code instruction by instruction or through an intermediate form."
+    },
+    {
+      "id": "TTECH-0061",
+      "no": 61,
+      "concept": "technology:software-bug-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "In software, what is a bug?",
+      "choices": [
+        "An error or flaw in a program",
+        "A computer insect",
+        "A type of cable",
+        "A storage device"
+      ],
+      "answer": "An error or flaw in a program",
+      "aliases": [
+        "an error or flaw in a program",
+        "kesalahan atau cacat dalam program"
+      ],
+      "explanation": "A bug is a defect that can cause incorrect behavior."
+    },
+    {
+      "id": "TTECH-0062",
+      "no": 62,
+      "concept": "technology:debugging-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "What is debugging?",
+      "choices": [
+        "Formatting a disk",
+        "Finding and fixing errors in code",
+        "Deleting a program",
+        "Buying new hardware"
+      ],
+      "answer": "Finding and fixing errors in code",
+      "aliases": [
+        "finding and fixing errors in code",
+        "menemukan dan memperbaiki kesalahan dalam kode"
+      ],
+      "explanation": "Debugging is the process of locating and correcting defects."
+    },
+    {
+      "id": "TTECH-0063",
+      "no": 63,
+      "concept": "technology:recursion-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "What is recursion in programming?",
+      "choices": [
+        "A loop with no condition",
+        "Copying a file repeatedly",
+        "A function calling itself",
+        "A program restarting a computer"
+      ],
+      "answer": "A function calling itself",
+      "aliases": [
+        "a function calling itself",
+        "fungsi yang memanggil dirinya sendiri"
+      ],
+      "explanation": "Recursive functions solve problems by calling themselves on smaller inputs."
+    },
+    {
+      "id": "TTECH-0064",
+      "no": 64,
+      "concept": "technology:class-blueprint-oop",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "In object-oriented programming, a class is best described as what?",
+      "choices": [
+        "A running program",
+        "A database table",
+        "A network connection",
+        "A blueprint for creating objects"
+      ],
+      "answer": "A blueprint for creating objects",
+      "aliases": [
+        "a blueprint for creating objects",
+        "cetak biru untuk membuat objek"
+      ],
+      "explanation": "A class defines the structure and behavior of its objects."
+    },
+    {
+      "id": "TTECH-0065",
+      "no": 65,
+      "concept": "technology:python-guido-van-rossum",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who created the Python programming language?",
+      "choices": [
+        "Guido van Rossum",
+        "James Gosling",
+        "Brendan Eich",
+        "Yukihiro Matsumoto"
+      ],
+      "answer": "Guido van Rossum",
+      "aliases": [
+        "guido van rossum"
+      ],
+      "explanation": "Guido van Rossum created Python."
+    },
+    {
+      "id": "TTECH-0066",
+      "no": 66,
+      "concept": "technology:java-james-gosling",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who is credited as the creator of the Java programming language?",
+      "choices": [
+        "Rasmus Lerdorf",
+        "James Gosling",
+        "Dennis Ritchie",
+        "Bjarne Stroustrup"
+      ],
+      "answer": "James Gosling",
+      "aliases": [
+        "james gosling"
+      ],
+      "explanation": "James Gosling led the creation of Java at Sun Microsystems."
+    },
+    {
+      "id": "TTECH-0067",
+      "no": 67,
+      "concept": "technology:javascript-brendan-eich",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who created JavaScript?",
+      "choices": [
+        "Guido van Rossum",
+        "Linus Torvalds",
+        "Brendan Eich",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Brendan Eich",
+      "aliases": [
+        "brendan eich"
+      ],
+      "explanation": "Brendan Eich created JavaScript at Netscape in 1995."
+    },
+    {
+      "id": "TTECH-0068",
+      "no": 68,
+      "concept": "technology:cpp-bjarne-stroustrup",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who created C++?",
+      "choices": [
+        "Dennis Ritchie",
+        "Ken Thompson",
+        "Anders Hejlsberg",
+        "Bjarne Stroustrup"
+      ],
+      "answer": "Bjarne Stroustrup",
+      "aliases": [
+        "bjarne stroustrup"
+      ],
+      "explanation": "Bjarne Stroustrup created C++ as an extension of C."
+    },
+    {
+      "id": "TTECH-0069",
+      "no": 69,
+      "concept": "technology:rust-graydon-hoare",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who originally created the Rust programming language?",
+      "choices": [
+        "Graydon Hoare",
+        "Guido van Rossum",
+        "James Gosling",
+        "Brendan Eich"
+      ],
+      "answer": "Graydon Hoare",
+      "aliases": [
+        "graydon hoare"
+      ],
+      "explanation": "Graydon Hoare originally created Rust."
+    },
+    {
+      "id": "TTECH-0070",
+      "no": 70,
+      "concept": "technology:go-google-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming"
+      ],
+      "prompt": "At which company was the Go programming language developed?",
+      "choices": [
+        "Mozilla",
+        "Google",
+        "Microsoft",
+        "Apple"
+      ],
+      "answer": "Google",
+      "aliases": [
+        "google"
+      ],
+      "explanation": "Go was developed at Google."
+    },
+    {
+      "id": "TTECH-0071",
+      "no": 71,
+      "concept": "technology:php-rasmus-lerdorf",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who created PHP?",
+      "choices": [
+        "Brendan Eich",
+        "James Gosling",
+        "Rasmus Lerdorf",
+        "Yukihiro Matsumoto"
+      ],
+      "answer": "Rasmus Lerdorf",
+      "aliases": [
+        "rasmus lerdorf"
+      ],
+      "explanation": "Rasmus Lerdorf created the first version of PHP."
+    },
+    {
+      "id": "TTECH-0072",
+      "no": 72,
+      "concept": "technology:ruby-matsumoto",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "programming",
+        "people"
+      ],
+      "prompt": "Who created the Ruby programming language?",
+      "choices": [
+        "Guido van Rossum",
+        "Graydon Hoare",
+        "Dennis Ritchie",
+        "Yukihiro Matsumoto"
+      ],
+      "answer": "Yukihiro Matsumoto",
+      "aliases": [
+        "yukihiro matsumoto"
+      ],
+      "explanation": "Yukihiro Matsumoto created Ruby in Japan."
+    },
+    {
+      "id": "TTECH-0073",
+      "no": 73,
+      "concept": "technology:sql-relational-databases",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "programming",
+        "data"
+      ],
+      "prompt": "SQL is mainly used for what?",
+      "choices": [
+        "Querying and managing relational databases",
+        "Editing photos",
+        "Building websites' layouts",
+        "Controlling robots"
+      ],
+      "answer": "Querying and managing relational databases",
+      "aliases": [
+        "menanyakan dan mengelola basis data relasional",
+        "querying and managing relational databases"
+      ],
+      "explanation": "SQL is the standard language for relational databases."
+    },
+    {
+      "id": "TTECH-0074",
+      "no": 74,
+      "concept": "technology:git-linus-torvalds",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "people"
+      ],
+      "prompt": "Who created the Git version control system?",
+      "choices": [
+        "Guido van Rossum",
+        "Linus Torvalds",
+        "Richard Stallman",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Linus Torvalds",
+      "aliases": [
+        "linus torvalds"
+      ],
+      "explanation": "Linus Torvalds created Git in 2005."
+    },
+    {
+      "id": "TTECH-0075",
+      "no": 75,
+      "concept": "technology:cpu-executes-instructions",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What is the main job of a CPU?",
+      "choices": [
+        "Displaying images",
+        "Supplying electricity",
+        "Executing program instructions",
+        "Storing files permanently"
+      ],
+      "answer": "Executing program instructions",
+      "aliases": [
+        "executing program instructions",
+        "menjalankan instruksi program"
+      ],
+      "explanation": "The CPU executes instructions from programs."
+    },
+    {
+      "id": "TTECH-0076",
+      "no": 76,
+      "concept": "technology:ram-volatile-memory",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Typical RAM is described as volatile because it does what?",
+      "choices": [
+        "Keeps data forever without power",
+        "Changes color with heat",
+        "Stores only photos",
+        "Loses its contents when power is removed"
+      ],
+      "answer": "Loses its contents when power is removed",
+      "aliases": [
+        "kehilangan isinya saat daya dimatikan",
+        "loses its contents when power is removed"
+      ],
+      "explanation": "RAM needs power to retain its contents."
+    },
+    {
+      "id": "TTECH-0077",
+      "no": 77,
+      "concept": "technology:rom-nonvolatile-firmware",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "ROM is mainly used to store what?",
+      "choices": [
+        "Firmware that persists without power",
+        "Temporary program data",
+        "Internet downloads",
+        "User passwords only"
+      ],
+      "answer": "Firmware that persists without power",
+      "aliases": [
+        "firmware that persists without power",
+        "firmware yang tetap ada tanpa daya"
+      ],
+      "explanation": "ROM retains stored firmware when power is off."
+    },
+    {
+      "id": "TTECH-0078",
+      "no": 78,
+      "concept": "technology:gpu-parallel-graphics",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What is a GPU especially designed to do?",
+      "choices": [
+        "Produce sound only",
+        "Process graphics and parallel computations",
+        "Store documents",
+        "Connect printers"
+      ],
+      "answer": "Process graphics and parallel computations",
+      "aliases": [
+        "memproses grafis dan komputasi paralel",
+        "process graphics and parallel computations"
+      ],
+      "explanation": "GPUs handle many parallel calculations, especially for graphics."
+    },
+    {
+      "id": "TTECH-0079",
+      "no": 79,
+      "concept": "technology:motherboard-connects-components",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does a motherboard do?",
+      "choices": [
+        "Cools the processor by itself",
+        "Converts AC power to DC",
+        "Connects and allows communication between computer components",
+        "Stores all files permanently"
+      ],
+      "answer": "Connects and allows communication between computer components",
+      "aliases": [
+        "connects and allows communication between computer components",
+        "menghubungkan dan memungkinkan komunikasi antarkomponen komputer"
+      ],
+      "explanation": "The motherboard is the main circuit board linking components."
+    },
+    {
+      "id": "TTECH-0080",
+      "no": 80,
+      "concept": "technology:ssd-flash-no-moving-parts",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "An SSD stores data using what?",
+      "choices": [
+        "Spinning magnetic platters",
+        "Laser discs",
+        "Magnetic tape",
+        "Flash memory with no moving parts"
+      ],
+      "answer": "Flash memory with no moving parts",
+      "aliases": [
+        "flash memory with no moving parts",
+        "memori flash tanpa bagian bergerak"
+      ],
+      "explanation": "SSDs use flash memory and have no moving parts."
+    },
+    {
+      "id": "TTECH-0081",
+      "no": 81,
+      "concept": "technology:hdd-magnetic-platters",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "A traditional hard disk drive stores data on what?",
+      "choices": [
+        "Spinning magnetic platters",
+        "Flash memory chips",
+        "Optical discs",
+        "Paper cards"
+      ],
+      "answer": "Spinning magnetic platters",
+      "aliases": [
+        "piringan magnetik berputar",
+        "spinning magnetic platters"
+      ],
+      "explanation": "HDDs read and write data on magnetic platters."
+    },
+    {
+      "id": "TTECH-0082",
+      "no": 82,
+      "concept": "technology:power-supply-ac-dc",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does a computer power supply unit do?",
+      "choices": [
+        "Increases processor speed",
+        "Converts AC power into DC power for components",
+        "Stores backup files",
+        "Connects to Wi-Fi"
+      ],
+      "answer": "Converts AC power into DC power for components",
+      "aliases": [
+        "converts ac power into dc power for components",
+        "mengubah daya ac menjadi daya dc untuk komponen"
+      ],
+      "explanation": "The PSU converts mains AC into the DC voltages components need."
+    },
+    {
+      "id": "TTECH-0083",
+      "no": 83,
+      "concept": "technology:heatsink-dissipates-heat",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What is a heatsink used for?",
+      "choices": [
+        "Amplifying sound",
+        "Reading discs",
+        "Dissipating heat from components",
+        "Storing data"
+      ],
+      "answer": "Dissipating heat from components",
+      "aliases": [
+        "dissipating heat from components",
+        "membuang panas dari komponen"
+      ],
+      "explanation": "Heatsinks spread and dissipate heat."
+    },
+    {
+      "id": "TTECH-0084",
+      "no": 84,
+      "concept": "technology:transistor-switch-amplify",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "electronics"
+      ],
+      "prompt": "What can a transistor do in an electronic circuit?",
+      "choices": [
+        "Store files",
+        "Emit light only",
+        "Convert AC to DC by itself",
+        "Switch or amplify electrical signals"
+      ],
+      "answer": "Switch or amplify electrical signals",
+      "aliases": [
+        "mengalihkan atau memperkuat sinyal listrik",
+        "switch or amplify electrical signals"
+      ],
+      "explanation": "Transistors act as switches and amplifiers."
+    },
+    {
+      "id": "TTECH-0085",
+      "no": 85,
+      "concept": "technology:capacitor-stores-charge",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "What does a capacitor store?",
+      "choices": [
+        "Electric charge",
+        "Magnetic tape",
+        "Light",
+        "Sound waves"
+      ],
+      "answer": "Electric charge",
+      "aliases": [
+        "electric charge",
+        "muatan listrik"
+      ],
+      "explanation": "Capacitors store energy in an electric field."
+    },
+    {
+      "id": "TTECH-0086",
+      "no": 86,
+      "concept": "technology:resistor-limits-current",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "What does a resistor do in a circuit?",
+      "choices": [
+        "Measures temperature",
+        "Limits electric current",
+        "Stores programs",
+        "Generates light"
+      ],
+      "answer": "Limits electric current",
+      "aliases": [
+        "limits electric current",
+        "membatasi arus listrik"
+      ],
+      "explanation": "Resistors oppose and limit current flow."
+    },
+    {
+      "id": "TTECH-0087",
+      "no": 87,
+      "concept": "technology:diode-one-direction",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "What does a diode mainly allow?",
+      "choices": [
+        "Data storage",
+        "Wireless communication",
+        "Current flow in one direction",
+        "Current flow equally both ways"
+      ],
+      "answer": "Current flow in one direction",
+      "aliases": [
+        "arus mengalir ke satu arah",
+        "current flow in one direction"
+      ],
+      "explanation": "Diodes conduct mainly in one direction."
+    },
+    {
+      "id": "TTECH-0088",
+      "no": 88,
+      "concept": "technology:led-light-emitting-diode",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "electronics"
+      ],
+      "prompt": "What does LED stand for?",
+      "choices": [
+        "Low-energy display",
+        "Laser electric device",
+        "Light energy driver",
+        "Light-emitting diode"
+      ],
+      "answer": "Light-emitting diode",
+      "aliases": [
+        "light-emitting diode"
+      ],
+      "explanation": "LED stands for light-emitting diode."
+    },
+    {
+      "id": "TTECH-0089",
+      "no": 89,
+      "concept": "technology:keyboard-input-device",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "A keyboard is which type of device?",
+      "choices": [
+        "Input device",
+        "Output device",
+        "Storage device",
+        "Power device"
+      ],
+      "answer": "Input device",
+      "aliases": [
+        "input device",
+        "perangkat masukan"
+      ],
+      "explanation": "Keyboards send input to a computer."
+    },
+    {
+      "id": "TTECH-0090",
+      "no": 90,
+      "concept": "technology:monitor-output-device",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "A monitor is which type of device?",
+      "choices": [
+        "Network device",
+        "Output device",
+        "Input device",
+        "Storage device"
+      ],
+      "answer": "Output device",
+      "aliases": [
+        "output device",
+        "perangkat keluaran"
+      ],
+      "explanation": "Monitors display output from a computer."
+    },
+    {
+      "id": "TTECH-0091",
+      "no": 91,
+      "concept": "technology:scanner-digital-image",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does a document scanner do?",
+      "choices": [
+        "Stores electricity",
+        "Connects networks",
+        "Converts a physical document into a digital image",
+        "Prints digital files"
+      ],
+      "answer": "Converts a physical document into a digital image",
+      "aliases": [
+        "converts a physical document into a digital image",
+        "mengubah dokumen fisik menjadi gambar digital"
+      ],
+      "explanation": "Scanners digitize documents and photos."
+    },
+    {
+      "id": "TTECH-0092",
+      "no": 92,
+      "concept": "technology:microphone-sound-to-signal",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does a microphone convert sound into?",
+      "choices": [
+        "Light",
+        "Printed text",
+        "Magnetic tape",
+        "An electrical signal"
+      ],
+      "answer": "An electrical signal",
+      "aliases": [
+        "an electrical signal",
+        "sinyal listrik"
+      ],
+      "explanation": "Microphones convert sound waves into electrical signals."
+    },
+    {
+      "id": "TTECH-0093",
+      "no": 93,
+      "concept": "technology:speaker-signal-to-sound",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does a loudspeaker convert an electrical signal into?",
+      "choices": [
+        "Sound",
+        "Light",
+        "Heat only",
+        "Digital files"
+      ],
+      "answer": "Sound",
+      "aliases": [
+        "sound",
+        "suara"
+      ],
+      "explanation": "Speakers convert electrical signals into sound."
+    },
+    {
+      "id": "TTECH-0094",
+      "no": 94,
+      "concept": "technology:usb-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does USB stand for?",
+      "choices": [
+        "User Signal Bus",
+        "Universal Serial Bus",
+        "Unified System Bridge",
+        "Universal Storage Block"
+      ],
+      "answer": "Universal Serial Bus",
+      "aliases": [
+        "universal serial bus"
+      ],
+      "explanation": "USB stands for Universal Serial Bus."
+    },
+    {
+      "id": "TTECH-0095",
+      "no": 95,
+      "concept": "technology:hdmi-audio-video",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "HDMI cables are mainly used to carry what?",
+      "choices": [
+        "Internet packets only",
+        "Printed pages",
+        "Digital audio and video",
+        "Only electricity"
+      ],
+      "answer": "Digital audio and video",
+      "aliases": [
+        "audio dan video digital",
+        "digital audio and video"
+      ],
+      "explanation": "HDMI carries digital audio and video signals."
+    },
+    {
+      "id": "TTECH-0096",
+      "no": 96,
+      "concept": "technology:nfc-short-range",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "NFC technology is designed for communication over what distance?",
+      "choices": [
+        "Across continents",
+        "Between satellites",
+        "Through undersea cables",
+        "Very short range, such as a tap"
+      ],
+      "answer": "Very short range, such as a tap",
+      "aliases": [
+        "jarak sangat pendek, misalnya sentuhan",
+        "very short range, such as a tap"
+      ],
+      "explanation": "Near-field communication works over a few centimetres."
+    },
+    {
+      "id": "TTECH-0097",
+      "no": 97,
+      "concept": "technology:bios-uefi-firmware-role",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "software"
+      ],
+      "prompt": "What does BIOS or UEFI firmware do when a computer starts?",
+      "choices": [
+        "Initializes hardware and helps start the operating system",
+        "Edits documents",
+        "Connects to social media",
+        "Compresses files"
+      ],
+      "answer": "Initializes hardware and helps start the operating system",
+      "aliases": [
+        "initializes hardware and helps start the operating system",
+        "menginisialisasi perangkat keras dan membantu memulai sistem operasi"
+      ],
+      "explanation": "Firmware initializes hardware before the operating system loads."
+    },
+    {
+      "id": "TTECH-0098",
+      "no": 98,
+      "concept": "technology:turing-machine-abstract-model",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "computing-history",
+        "concepts"
+      ],
+      "prompt": "A Turing machine is best described as what?",
+      "choices": [
+        "A type of printer",
+        "An abstract model of computation",
+        "A mechanical typewriter",
+        "An early web browser"
+      ],
+      "answer": "An abstract model of computation",
+      "aliases": [
+        "an abstract model of computation",
+        "model abstrak komputasi"
+      ],
+      "explanation": "Alan Turing proposed the Turing machine as a model of computation."
+    },
+    {
+      "id": "TTECH-0099",
+      "no": 99,
+      "concept": "technology:printer-hard-copy-output",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does a printer produce?",
+      "choices": [
+        "Sound waves",
+        "Network packets",
+        "A hard copy on paper or similar material",
+        "Digital photographs"
+      ],
+      "answer": "A hard copy on paper or similar material",
+      "aliases": [
+        "a hard copy on paper or similar material",
+        "salinan fisik di kertas atau bahan serupa"
+      ],
+      "explanation": "Printers produce physical copies of digital content."
+    },
+    {
+      "id": "TTECH-0100",
+      "no": 100,
+      "concept": "technology:webcam-captures-video",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "What does a webcam capture?",
+      "choices": [
+        "Sound only",
+        "Printed pages",
+        "Temperature readings",
+        "Video images"
+      ],
+      "answer": "Video images",
+      "aliases": [
+        "gambar video",
+        "video images"
+      ],
+      "explanation": "A webcam captures video for a computer."
+    },
+    {
+      "id": "TTECH-0101",
+      "no": 101,
+      "concept": "technology:operating-system-manages-resources",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "What is the main role of an operating system?",
+      "choices": [
+        "Managing hardware resources and running applications",
+        "Editing photographs",
+        "Designing websites",
+        "Manufacturing chips"
+      ],
+      "answer": "Managing hardware resources and running applications",
+      "aliases": [
+        "managing hardware resources and running applications",
+        "mengelola sumber daya perangkat keras dan menjalankan aplikasi"
+      ],
+      "explanation": "An operating system manages resources and provides services to applications."
+    },
+    {
+      "id": "TTECH-0102",
+      "no": 102,
+      "concept": "technology:kernel-core-of-os",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software"
+      ],
+      "prompt": "What is the kernel of an operating system?",
+      "choices": [
+        "An external storage device",
+        "Its core component that manages system resources",
+        "Its desktop wallpaper",
+        "A type of web browser"
+      ],
+      "answer": "Its core component that manages system resources",
+      "aliases": [
+        "its core component that manages system resources",
+        "komponen intinya yang mengelola sumber daya sistem"
+      ],
+      "explanation": "The kernel is the core of an operating system."
+    },
+    {
+      "id": "TTECH-0103",
+      "no": 103,
+      "concept": "technology:linux-kernel-torvalds-1991",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software",
+        "people"
+      ],
+      "prompt": "Who released the first Linux kernel in 1991?",
+      "choices": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Linus Torvalds",
+        "Richard Stallman"
+      ],
+      "answer": "Linus Torvalds",
+      "aliases": [
+        "linus torvalds"
+      ],
+      "explanation": "Linus Torvalds released the Linux kernel in 1991."
+    },
+    {
+      "id": "TTECH-0104",
+      "no": 104,
+      "concept": "technology:android-linux-kernel-based",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software"
+      ],
+      "prompt": "The Android operating system is based on which kernel?",
+      "choices": [
+        "Windows NT kernel",
+        "Darwin kernel",
+        "MS-DOS kernel",
+        "Linux kernel"
+      ],
+      "answer": "Linux kernel",
+      "aliases": [
+        "kernel linux",
+        "linux kernel"
+      ],
+      "explanation": "Android uses a modified Linux kernel."
+    },
+    {
+      "id": "TTECH-0105",
+      "no": 105,
+      "concept": "technology:open-source-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Open-source software is software whose what is available under a license?",
+      "choices": [
+        "Source code",
+        "Hardware",
+        "User passwords",
+        "Advertising"
+      ],
+      "answer": "Source code",
+      "aliases": [
+        "kode sumber",
+        "source code"
+      ],
+      "explanation": "Open-source licenses allow access to source code."
+    },
+    {
+      "id": "TTECH-0106",
+      "no": 106,
+      "concept": "technology:proprietary-software-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software"
+      ],
+      "prompt": "Proprietary software is generally distributed under what condition?",
+      "choices": [
+        "It only runs offline",
+        "Its source code is not freely available for modification",
+        "Anyone may modify and redistribute it freely",
+        "It has no owner"
+      ],
+      "answer": "Its source code is not freely available for modification",
+      "aliases": [
+        "its source code is not freely available for modification",
+        "kode sumbernya tidak bebas tersedia untuk diubah"
+      ],
+      "explanation": "Proprietary software restricts access to and modification of its source code."
+    },
+    {
+      "id": "TTECH-0107",
+      "no": 107,
+      "concept": "technology:application-software-user-tasks",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "What is application software designed to do?",
+      "choices": [
+        "Manufacture processors",
+        "Connect undersea cables",
+        "Perform tasks for users",
+        "Control computer hardware directly"
+      ],
+      "answer": "Perform tasks for users",
+      "aliases": [
+        "melakukan tugas bagi pengguna",
+        "perform tasks for users"
+      ],
+      "explanation": "Applications help users perform specific tasks."
+    },
+    {
+      "id": "TTECH-0108",
+      "no": 108,
+      "concept": "technology:firmware-embedded-software",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "prompt": "What is firmware?",
+      "choices": [
+        "A type of computer case",
+        "A printed manual",
+        "A network cable",
+        "Software embedded in hardware to control it"
+      ],
+      "answer": "Software embedded in hardware to control it",
+      "aliases": [
+        "perangkat lunak yang tertanam dalam perangkat keras untuk mengendalikannya",
+        "software embedded in hardware to control it"
+      ],
+      "explanation": "Firmware is low-level software stored in a device."
+    },
+    {
+      "id": "TTECH-0109",
+      "no": 109,
+      "concept": "technology:database-organized-data",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "data",
+        "software"
+      ],
+      "prompt": "What is a database?",
+      "choices": [
+        "An organized collection of data",
+        "A computer monitor",
+        "A programming language",
+        "A type of virus"
+      ],
+      "answer": "An organized collection of data",
+      "aliases": [
+        "an organized collection of data",
+        "kumpulan data yang terorganisasi"
+      ],
+      "explanation": "Databases store data in an organized way."
+    },
+    {
+      "id": "TTECH-0110",
+      "no": 110,
+      "concept": "technology:relational-database-tables",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "data"
+      ],
+      "prompt": "A relational database organizes data mainly into what?",
+      "choices": [
+        "Web pages",
+        "Tables with rows and columns",
+        "Folders of photographs",
+        "Audio tracks"
+      ],
+      "answer": "Tables with rows and columns",
+      "aliases": [
+        "tabel dengan baris dan kolom",
+        "tables with rows and columns"
+      ],
+      "explanation": "Relational data is stored in tables."
+    },
+    {
+      "id": "TTECH-0111",
+      "no": 111,
+      "concept": "technology:primary-key-unique-row",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "data"
+      ],
+      "prompt": "What does a primary key do in a database table?",
+      "choices": [
+        "Deletes duplicate files",
+        "Sorts columns by color",
+        "Uniquely identifies each row",
+        "Encrypts the whole database"
+      ],
+      "answer": "Uniquely identifies each row",
+      "aliases": [
+        "mengidentifikasi setiap baris secara unik",
+        "uniquely identifies each row"
+      ],
+      "explanation": "A primary key gives each row a unique identity."
+    },
+    {
+      "id": "TTECH-0112",
+      "no": 112,
+      "concept": "technology:spreadsheet-cells-grid",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "In a spreadsheet, data is entered into what?",
+      "choices": [
+        "Slides",
+        "Web pages",
+        "Audio tracks",
+        "Cells arranged in rows and columns"
+      ],
+      "answer": "Cells arranged in rows and columns",
+      "aliases": [
+        "cells arranged in rows and columns",
+        "sel yang tersusun dalam baris dan kolom"
+      ],
+      "explanation": "Spreadsheets organize values in a grid of cells."
+    },
+    {
+      "id": "TTECH-0113",
+      "no": 113,
+      "concept": "technology:pdf-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "What does PDF stand for?",
+      "choices": [
+        "Portable Document Format",
+        "Printed Document File",
+        "Public Data Format",
+        "Portable Design File"
+      ],
+      "answer": "Portable Document Format",
+      "aliases": [
+        "portable document format"
+      ],
+      "explanation": "PDF stands for Portable Document Format."
+    },
+    {
+      "id": "TTECH-0114",
+      "no": 114,
+      "concept": "technology:jpeg-lossy-compression",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "media"
+      ],
+      "prompt": "JPEG image compression is described as lossy because it does what?",
+      "choices": [
+        "Increases file size",
+        "Discards some image data to reduce file size",
+        "Keeps every bit of the original",
+        "Only works for text"
+      ],
+      "answer": "Discards some image data to reduce file size",
+      "aliases": [
+        "discards some image data to reduce file size",
+        "membuang sebagian data gambar untuk mengurangi ukuran berkas"
+      ],
+      "explanation": "JPEG discards some detail that is hard to notice."
+    },
+    {
+      "id": "TTECH-0115",
+      "no": 115,
+      "concept": "technology:png-lossless-transparency",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "media"
+      ],
+      "prompt": "Which image format supports lossless compression and transparency?",
+      "choices": [
+        "MP3",
+        "WAV",
+        "PNG",
+        "JPEG"
+      ],
+      "answer": "PNG",
+      "aliases": [
+        "png"
+      ],
+      "explanation": "PNG uses lossless compression and supports transparency."
+    },
+    {
+      "id": "TTECH-0116",
+      "no": 116,
+      "concept": "technology:mp3-lossy-audio",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software",
+        "media"
+      ],
+      "prompt": "MP3 is a format mainly used for what?",
+      "choices": [
+        "Spreadsheet data",
+        "3D models",
+        "Executable programs",
+        "Compressed digital audio"
+      ],
+      "answer": "Compressed digital audio",
+      "aliases": [
+        "audio digital terkompresi",
+        "compressed digital audio"
+      ],
+      "explanation": "MP3 compresses digital audio with some data loss."
+    },
+    {
+      "id": "TTECH-0117",
+      "no": 117,
+      "concept": "technology:zip-archive-compression",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software"
+      ],
+      "prompt": "What is a ZIP file commonly used for?",
+      "choices": [
+        "Compressing and archiving files",
+        "Playing video",
+        "Storing passwords only",
+        "Running an operating system"
+      ],
+      "answer": "Compressing and archiving files",
+      "aliases": [
+        "compressing and archiving files",
+        "memampatkan dan mengarsipkan berkas"
+      ],
+      "explanation": "ZIP archives compress one or more files."
+    },
+    {
+      "id": "TTECH-0118",
+      "no": 118,
+      "concept": "technology:encryption-plaintext-ciphertext",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Encryption converts readable plaintext into what?",
+      "choices": [
+        "A backup",
+        "Ciphertext",
+        "A spreadsheet",
+        "An image"
+      ],
+      "answer": "Ciphertext",
+      "aliases": [
+        "ciphertext"
+      ],
+      "explanation": "Encryption transforms plaintext into ciphertext."
+    },
+    {
+      "id": "TTECH-0119",
+      "no": 119,
+      "concept": "technology:dhcp-automatic-ip-assignment",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "What does DHCP do on a network?",
+      "choices": [
+        "Encrypts email",
+        "Assigns IP addresses automatically",
+        "Compresses images",
+        "Stores passwords"
+      ],
+      "answer": "Assigns IP addresses automatically",
+      "aliases": [
+        "assigns ip addresses automatically"
+      ],
+      "explanation": "DHCP automatically gives devices their IP address configuration."
+    },
+    {
+      "id": "TTECH-0120",
+      "no": 120,
+      "concept": "technology:two-factor-authentication",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Two-factor authentication requires what?",
+      "choices": [
+        "Two passwords that are identical",
+        "Two computers",
+        "Two email addresses only",
+        "Two different forms of verification"
+      ],
+      "answer": "Two different forms of verification",
+      "aliases": [
+        "dua bentuk verifikasi yang berbeda",
+        "two different forms of verification"
+      ],
+      "explanation": "It combines two different verification factors."
+    },
+    {
+      "id": "TTECH-0121",
+      "no": 121,
+      "concept": "technology:firewall-traffic-rules",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "What does a firewall do?",
+      "choices": [
+        "Filters network traffic according to security rules",
+        "Cools a processor",
+        "Stores backup copies",
+        "Translates web pages"
+      ],
+      "answer": "Filters network traffic according to security rules",
+      "aliases": [
+        "filters network traffic according to security rules",
+        "menyaring lalu lintas jaringan menurut aturan keamanan"
+      ],
+      "explanation": "Firewalls allow or block traffic based on rules."
+    },
+    {
+      "id": "TTECH-0122",
+      "no": 122,
+      "concept": "technology:malware-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "What is malware?",
+      "choices": [
+        "A backup method",
+        "Software designed to harm or exploit a system",
+        "A type of hardware",
+        "A programming language"
+      ],
+      "answer": "Software designed to harm or exploit a system",
+      "aliases": [
+        "perangkat lunak yang dirancang untuk merusak atau mengeksploitasi sistem",
+        "software designed to harm or exploit a system"
+      ],
+      "explanation": "Malware is malicious software."
+    },
+    {
+      "id": "TTECH-0123",
+      "no": 123,
+      "concept": "technology:antivirus-malware-protection",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security",
+        "software"
+      ],
+      "prompt": "Antivirus software is mainly designed to do what?",
+      "choices": [
+        "Edit videos",
+        "Design logos",
+        "Detect and remove or block malware",
+        "Speed up typing"
+      ],
+      "answer": "Detect and remove or block malware",
+      "aliases": [
+        "detect and remove or block malware",
+        "mendeteksi dan menghapus atau memblokir malware"
+      ],
+      "explanation": "Antivirus tools protect against malicious software."
+    },
+    {
+      "id": "TTECH-0124",
+      "no": 124,
+      "concept": "technology:cloud-computing-definition",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts",
+        "internet"
+      ],
+      "prompt": "Cloud computing means obtaining computing services how?",
+      "choices": [
+        "Only from a local disk",
+        "By printing documents",
+        "Through radio broadcasts",
+        "On demand over a network such as the internet"
+      ],
+      "answer": "On demand over a network such as the internet",
+      "aliases": [
+        "on demand over a network such as the internet",
+        "sesuai permintaan melalui jaringan seperti internet"
+      ],
+      "explanation": "Cloud services are delivered on demand over a network."
+    },
+    {
+      "id": "TTECH-0125",
+      "no": 125,
+      "concept": "technology:virtualization-virtual-machines",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "software",
+        "concepts"
+      ],
+      "prompt": "Virtualization allows one physical computer to do what?",
+      "choices": [
+        "Run multiple virtual machines",
+        "Print in color",
+        "Connect without electricity",
+        "Store unlimited data"
+      ],
+      "answer": "Run multiple virtual machines",
+      "aliases": [
+        "menjalankan beberapa mesin virtual",
+        "run multiple virtual machines"
+      ],
+      "explanation": "Virtualization creates virtual computers on physical hardware."
+    },
+    {
+      "id": "TTECH-0126",
+      "no": 126,
+      "concept": "technology:microsoft-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Microsoft founded?",
+      "choices": [
+        "1995",
+        "1975",
+        "1985",
+        "1965"
+      ],
+      "answer": "1975",
+      "aliases": [
+        "1975"
+      ],
+      "explanation": "Microsoft was founded in 1975."
+    },
+    {
+      "id": "TTECH-0127",
+      "no": 127,
+      "concept": "technology:microsoft-founders-gates-allen",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Microsoft with Paul Allen?",
+      "choices": [
+        "Larry Page",
+        "Jeff Bezos",
+        "Bill Gates",
+        "Steve Jobs"
+      ],
+      "answer": "Bill Gates",
+      "aliases": [
+        "bill gates"
+      ],
+      "explanation": "Bill Gates and Paul Allen founded Microsoft."
+    },
+    {
+      "id": "TTECH-0128",
+      "no": 128,
+      "concept": "technology:apple-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Apple founded?",
+      "choices": [
+        "1984",
+        "1968",
+        "1998",
+        "1976"
+      ],
+      "answer": "1976",
+      "aliases": [
+        "1976"
+      ],
+      "explanation": "Apple was founded in 1976."
+    },
+    {
+      "id": "TTECH-0129",
+      "no": 129,
+      "concept": "technology:apple-founders-jobs-wozniak-wayne",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Which trio founded Apple?",
+      "choices": [
+        "Steve Jobs, Steve Wozniak, and Ronald Wayne",
+        "Bill Gates, Paul Allen, and Steve Ballmer",
+        "Larry Page, Sergey Brin, and Eric Schmidt",
+        "Jeff Bezos, Andy Jassy, and MacKenzie Scott"
+      ],
+      "answer": "Steve Jobs, Steve Wozniak, and Ronald Wayne",
+      "aliases": [
+        "steve jobs, steve wozniak, dan ronald wayne",
+        "steve jobs, steve wozniak, and ronald wayne"
+      ],
+      "explanation": "Jobs, Wozniak, and Wayne founded Apple in 1976."
+    },
+    {
+      "id": "TTECH-0130",
+      "no": 130,
+      "concept": "technology:google-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Google founded?",
+      "choices": [
+        "1988",
+        "1998",
+        "1990",
+        "2004"
+      ],
+      "answer": "1998",
+      "aliases": [
+        "1998"
+      ],
+      "explanation": "Google was founded in 1998."
+    },
+    {
+      "id": "TTECH-0131",
+      "no": 131,
+      "concept": "technology:google-founders-page-brin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Google with Sergey Brin?",
+      "choices": [
+        "Elon Musk",
+        "Jack Dorsey",
+        "Larry Page",
+        "Mark Zuckerberg"
+      ],
+      "answer": "Larry Page",
+      "aliases": [
+        "larry page"
+      ],
+      "explanation": "Larry Page and Sergey Brin founded Google."
+    },
+    {
+      "id": "TTECH-0132",
+      "no": 132,
+      "concept": "technology:amazon-founder-bezos",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Amazon?",
+      "choices": [
+        "Bill Gates",
+        "Larry Ellison",
+        "Reed Hastings",
+        "Jeff Bezos"
+      ],
+      "answer": "Jeff Bezos",
+      "aliases": [
+        "jeff bezos"
+      ],
+      "explanation": "Jeff Bezos founded Amazon."
+    },
+    {
+      "id": "TTECH-0133",
+      "no": 133,
+      "concept": "technology:amazon-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Amazon founded?",
+      "choices": [
+        "1994",
+        "1984",
+        "2004",
+        "1999"
+      ],
+      "answer": "1994",
+      "aliases": [
+        "1994"
+      ],
+      "explanation": "Amazon was founded in 1994."
+    },
+    {
+      "id": "TTECH-0134",
+      "no": 134,
+      "concept": "technology:facebook-launch-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Facebook launched?",
+      "choices": [
+        "2000",
+        "2004",
+        "1998",
+        "2010"
+      ],
+      "answer": "2004",
+      "aliases": [
+        "2004"
+      ],
+      "explanation": "Facebook launched in 2004."
+    },
+    {
+      "id": "TTECH-0135",
+      "no": 135,
+      "concept": "technology:netflix-founders-hastings-randolph",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Netflix with Marc Randolph?",
+      "choices": [
+        "Ted Sarandos",
+        "Brian Chesky",
+        "Reed Hastings",
+        "Jeff Bezos"
+      ],
+      "answer": "Reed Hastings",
+      "aliases": [
+        "reed hastings"
+      ],
+      "explanation": "Reed Hastings and Marc Randolph founded Netflix in 1997."
+    },
+    {
+      "id": "TTECH-0136",
+      "no": 136,
+      "concept": "technology:intel-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Intel founded?",
+      "choices": [
+        "1978",
+        "1958",
+        "1988",
+        "1968"
+      ],
+      "answer": "1968",
+      "aliases": [
+        "1968"
+      ],
+      "explanation": "Intel was founded in 1968."
+    },
+    {
+      "id": "TTECH-0137",
+      "no": 137,
+      "concept": "technology:intel-founders-noyce-moore",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Intel with Gordon Moore?",
+      "choices": [
+        "Robert Noyce",
+        "Jack Kilby",
+        "Frederick Terman",
+        "William Shockley"
+      ],
+      "answer": "Robert Noyce",
+      "aliases": [
+        "robert noyce"
+      ],
+      "explanation": "Robert Noyce and Gordon Moore founded Intel."
+    },
+    {
+      "id": "TTECH-0138",
+      "no": 138,
+      "concept": "technology:ibm-original-name-ctr",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "IBM was founded in 1911 under which name?",
+      "choices": [
+        "Computing Technology Research",
+        "Computing-Tabulating-Recording Company",
+        "International Business Machines",
+        "Integrated Business Methods"
+      ],
+      "answer": "Computing-Tabulating-Recording Company",
+      "aliases": [
+        "computing-tabulating-recording company"
+      ],
+      "explanation": "IBM began as the Computing-Tabulating-Recording Company."
+    },
+    {
+      "id": "TTECH-0139",
+      "no": 139,
+      "concept": "technology:samsung-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Samsung founded?",
+      "choices": [
+        "1958",
+        "1988",
+        "1938",
+        "1969"
+      ],
+      "answer": "1938",
+      "aliases": [
+        "1938"
+      ],
+      "explanation": "Samsung was founded in 1938."
+    },
+    {
+      "id": "TTECH-0140",
+      "no": 140,
+      "concept": "technology:sony-founders-ibuka-morita",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Sony with Akio Morita?",
+      "choices": [
+        "Konosuke Matsushita",
+        "Soichiro Honda",
+        "Tadashi Yanai",
+        "Masaru Ibuka"
+      ],
+      "answer": "Masaru Ibuka",
+      "aliases": [
+        "masaru ibuka"
+      ],
+      "explanation": "Masaru Ibuka and Akio Morita founded the company that became Sony."
+    },
+    {
+      "id": "TTECH-0141",
+      "no": 141,
+      "concept": "technology:nintendo-original-playing-cards",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "What did Nintendo originally produce when it was founded in 1889?",
+      "choices": [
+        "Handmade playing cards",
+        "Video game consoles",
+        "Televisions",
+        "Automobiles"
+      ],
+      "answer": "Handmade playing cards",
+      "aliases": [
+        "handmade playing cards",
+        "kartu permainan buatan tangan"
+      ],
+      "explanation": "Nintendo began by making hanafuda playing cards."
+    },
+    {
+      "id": "TTECH-0142",
+      "no": 142,
+      "concept": "technology:nokia-original-paper-industry",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "Nokia began in 1865 in which industry?",
+      "choices": [
+        "Aviation",
+        "Pulp and paper",
+        "Mobile phones",
+        "Automobiles"
+      ],
+      "answer": "Pulp and paper",
+      "aliases": [
+        "pulp and paper",
+        "pulp dan kertas"
+      ],
+      "explanation": "Nokia started as a pulp mill."
+    },
+    {
+      "id": "TTECH-0143",
+      "no": 143,
+      "concept": "technology:hp-founders-hewlett-packard",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Hewlett-Packard with David Packard?",
+      "choices": [
+        "Gordon Moore",
+        "Michael Dell",
+        "William Hewlett",
+        "Steve Wozniak"
+      ],
+      "answer": "William Hewlett",
+      "aliases": [
+        "william hewlett"
+      ],
+      "explanation": "William Hewlett and David Packard founded HP in 1939."
+    },
+    {
+      "id": "TTECH-0144",
+      "no": 144,
+      "concept": "technology:dell-founder-michael-dell",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Dell Technologies' predecessor company, PC's Limited?",
+      "choices": [
+        "Bill Gates",
+        "Larry Ellison",
+        "John Chambers",
+        "Michael Dell"
+      ],
+      "answer": "Michael Dell",
+      "aliases": [
+        "michael dell"
+      ],
+      "explanation": "Michael Dell founded PC's Limited in 1984."
+    },
+    {
+      "id": "TTECH-0145",
+      "no": 145,
+      "concept": "technology:adobe-founders-warnock-geschke",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded Adobe with Charles Geschke?",
+      "choices": [
+        "John Warnock",
+        "Steve Jobs",
+        "Marc Andreessen",
+        "James Gosling"
+      ],
+      "answer": "John Warnock",
+      "aliases": [
+        "john warnock"
+      ],
+      "explanation": "John Warnock and Charles Geschke founded Adobe in 1982."
+    },
+    {
+      "id": "TTECH-0146",
+      "no": 146,
+      "concept": "technology:ebay-founder-omidyar",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who founded eBay, originally called AuctionWeb?",
+      "choices": [
+        "Brian Chesky",
+        "Pierre Omidyar",
+        "Jeff Bezos",
+        "Jack Ma"
+      ],
+      "answer": "Pierre Omidyar",
+      "aliases": [
+        "pierre omidyar"
+      ],
+      "explanation": "Pierre Omidyar founded AuctionWeb in 1995."
+    },
+    {
+      "id": "TTECH-0147",
+      "no": 147,
+      "concept": "technology:alibaba-founder-jack-ma",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who led the group that founded Alibaba in 1999?",
+      "choices": [
+        "Pony Ma",
+        "Lei Jun",
+        "Jack Ma",
+        "Robin Li"
+      ],
+      "answer": "Jack Ma",
+      "aliases": [
+        "jack ma"
+      ],
+      "explanation": "Jack Ma led Alibaba's founding group."
+    },
+    {
+      "id": "TTECH-0148",
+      "no": 148,
+      "concept": "technology:tencent-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was Tencent founded?",
+      "choices": [
+        "1988",
+        "2008",
+        "1993",
+        "1998"
+      ],
+      "answer": "1998",
+      "aliases": [
+        "1998"
+      ],
+      "explanation": "Tencent was founded in 1998."
+    },
+    {
+      "id": "TTECH-0149",
+      "no": 149,
+      "concept": "technology:spacex-founding-year",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "companies"
+      ],
+      "prompt": "In which year was SpaceX founded?",
+      "choices": [
+        "2002",
+        "1998",
+        "2010",
+        "1995"
+      ],
+      "answer": "2002",
+      "aliases": [
+        "2002"
+      ],
+      "explanation": "SpaceX was founded in 2002."
+    },
+    {
+      "id": "TTECH-0150",
+      "no": 150,
+      "concept": "technology:tesla-founders-eberhard-tarpenning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "companies",
+        "people"
+      ],
+      "prompt": "Who incorporated Tesla with Marc Tarpenning in 2003?",
+      "choices": [
+        "Ian Wright",
+        "Martin Eberhard",
+        "Elon Musk",
+        "JB Straubel"
+      ],
+      "answer": "Martin Eberhard",
+      "aliases": [
+        "martin eberhard"
+      ],
+      "explanation": "Martin Eberhard and Marc Tarpenning founded Tesla in 2003."
+    },
+    {
+      "id": "TTECH-0151",
+      "no": 151,
+      "concept": "technology:nylon-wallace-carothers",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Which chemist led the development of nylon at DuPont?",
+      "choices": [
+        "Wallace Carothers",
+        "Leo Baekeland",
+        "Charles Goodyear",
+        "Roy Plunkett"
+      ],
+      "answer": "Wallace Carothers",
+      "aliases": [
+        "wallace carothers"
+      ],
+      "explanation": "Wallace Carothers led the DuPont team that developed nylon."
+    },
+    {
+      "id": "TTECH-0152",
+      "no": 152,
+      "concept": "technology:phonograph-edison",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who invented the phonograph?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Nikola Tesla",
+        "John Logie Baird",
+        "Thomas Edison"
+      ],
+      "answer": "Thomas Edison",
+      "aliases": [
+        "thomas edison"
+      ],
+      "explanation": "Thomas Edison invented the phonograph in 1877."
+    },
+    {
+      "id": "TTECH-0153",
+      "no": 153,
+      "concept": "technology:cinematograph-lumiere-brothers",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Which brothers developed the Cinématographe motion-picture camera and projector?",
+      "choices": [
+        "The Lumière brothers",
+        "The Wright brothers",
+        "The Warner brothers",
+        "The Grimm brothers"
+      ],
+      "answer": "The Lumière brothers",
+      "aliases": [
+        "saudara lumière",
+        "the lumière brothers"
+      ],
+      "explanation": "Auguste and Louis Lumière developed the Cinématographe."
+    },
+    {
+      "id": "TTECH-0154",
+      "no": 154,
+      "concept": "technology:marconi-wireless-telegraphy",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Guglielmo Marconi is best known for developing what?",
+      "choices": [
+        "The steam engine",
+        "Long-distance wireless telegraphy",
+        "The telephone",
+        "The phonograph"
+      ],
+      "answer": "Long-distance wireless telegraphy",
+      "aliases": [
+        "long-distance wireless telegraphy",
+        "telegrafi nirkabel jarak jauh"
+      ],
+      "explanation": "Marconi pioneered long-distance radio transmission."
+    },
+    {
+      "id": "TTECH-0155",
+      "no": 155,
+      "concept": "technology:farnsworth-electronic-television",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who developed the first fully electronic television system?",
+      "choices": [
+        "Thomas Edison",
+        "Karl Braun",
+        "Philo Farnsworth",
+        "John Logie Baird"
+      ],
+      "answer": "Philo Farnsworth",
+      "aliases": [
+        "philo farnsworth"
+      ],
+      "explanation": "Philo Farnsworth developed an all-electronic television system."
+    },
+    {
+      "id": "TTECH-0156",
+      "no": 156,
+      "concept": "technology:teflon-roy-plunkett",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who accidentally discovered Teflon in 1938?",
+      "choices": [
+        "Roy Plunkett",
+        "Wallace Carothers",
+        "Leo Baekeland",
+        "Charles Parsons"
+      ],
+      "answer": "Roy Plunkett",
+      "aliases": [
+        "roy plunkett"
+      ],
+      "explanation": "Roy Plunkett discovered the polymer later known as Teflon in 1938."
+    },
+    {
+      "id": "TTECH-0157",
+      "no": 157,
+      "concept": "technology:vulcanized-rubber-goodyear",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who developed the vulcanization of rubber using sulfur and heat in 1839?",
+      "choices": [
+        "Thomas Hancock",
+        "Charles Goodyear",
+        "John Dunlop",
+        "André Michelin"
+      ],
+      "answer": "Charles Goodyear",
+      "aliases": [
+        "charles goodyear"
+      ],
+      "explanation": "Charles Goodyear developed rubber vulcanization in 1839."
+    },
+    {
+      "id": "TTECH-0158",
+      "no": 158,
+      "concept": "technology:diesel-engine-rudolf-diesel",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "The diesel engine is named after whom?",
+      "choices": [
+        "Nikolaus Otto",
+        "Rudolf Diesel",
+        "Karl Benz",
+        "James Watt"
+      ],
+      "answer": "Rudolf Diesel",
+      "aliases": [
+        "rudolf diesel"
+      ],
+      "explanation": "Rudolf Diesel invented the diesel engine."
+    },
+    {
+      "id": "TTECH-0159",
+      "no": 159,
+      "concept": "technology:watt-improved-steam-engine",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "James Watt is best known for doing what to the steam engine?",
+      "choices": [
+        "Using it in airplanes",
+        "Replacing it with electricity",
+        "Greatly improving its efficiency",
+        "Inventing the first steam engine from nothing"
+      ],
+      "answer": "Greatly improving its efficiency",
+      "aliases": [
+        "greatly improving its efficiency",
+        "meningkatkan efisiensinya secara besar"
+      ],
+      "explanation": "Watt's improvements made steam engines far more efficient."
+    },
+    {
+      "id": "TTECH-0160",
+      "no": 160,
+      "concept": "technology:niepce-earliest-surviving-photograph",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who made the earliest surviving photograph?",
+      "choices": [
+        "Louis Daguerre",
+        "George Eastman",
+        "William Henry Fox Talbot",
+        "Nicéphore Niépce"
+      ],
+      "answer": "Nicéphore Niépce",
+      "aliases": [
+        "nicéphore niépce"
+      ],
+      "explanation": "Nicéphore Niépce made the earliest surviving photograph in the 1820s."
+    },
+    {
+      "id": "TTECH-0161",
+      "no": 161,
+      "concept": "technology:pacemaker-wilson-greatbatch",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who built the first practical implantable pacemaker?",
+      "choices": [
+        "Wilson Greatbatch",
+        "Willem Einthoven",
+        "Christiaan Barnard",
+        "Jonas Salk"
+      ],
+      "answer": "Wilson Greatbatch",
+      "aliases": [
+        "wilson greatbatch"
+      ],
+      "explanation": "Wilson Greatbatch built a practical implantable pacemaker in the late 1950s."
+    },
+    {
+      "id": "TTECH-0162",
+      "no": 162,
+      "concept": "technology:fleming-penicillin-discovery",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who discovered the antibacterial properties of penicillin?",
+      "choices": [
+        "Edward Jenner",
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Joseph Lister"
+      ],
+      "answer": "Alexander Fleming",
+      "aliases": [
+        "alexander fleming"
+      ],
+      "explanation": "Alexander Fleming observed penicillin's effect in 1928."
+    },
+    {
+      "id": "TTECH-0163",
+      "no": 163,
+      "concept": "technology:jenner-smallpox-vaccine",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who developed the first successful smallpox vaccine?",
+      "choices": [
+        "Jonas Salk",
+        "Alexander Fleming",
+        "Edward Jenner",
+        "Louis Pasteur"
+      ],
+      "answer": "Edward Jenner",
+      "aliases": [
+        "edward jenner"
+      ],
+      "explanation": "Edward Jenner developed smallpox vaccination in 1796."
+    },
+    {
+      "id": "TTECH-0164",
+      "no": 164,
+      "concept": "technology:percy-spencer-microwave-oven",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Whose work on radar equipment led to the microwave oven?",
+      "choices": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "John Logie Baird",
+        "Percy Spencer"
+      ],
+      "answer": "Percy Spencer",
+      "aliases": [
+        "percy spencer"
+      ],
+      "explanation": "Percy Spencer noticed microwave heating while working on radar."
+    },
+    {
+      "id": "TTECH-0165",
+      "no": 165,
+      "concept": "technology:laser-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "What does the word laser stand for?",
+      "choices": [
+        "Light Amplification by Stimulated Emission of Radiation",
+        "Light And Sound Energy Ray",
+        "Laser Assisted Signal Emission Receiver",
+        "Light Amplification by Solar Energy Reflection"
+      ],
+      "answer": "Light Amplification by Stimulated Emission of Radiation",
+      "aliases": [
+        "light amplification by stimulated emission of radiation"
+      ],
+      "explanation": "Laser is an acronym for light amplification by stimulated emission of radiation."
+    },
+    {
+      "id": "TTECH-0166",
+      "no": 166,
+      "concept": "technology:qr-code-denso-wave",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "companies"
+      ],
+      "prompt": "Which company developed the QR code?",
+      "choices": [
+        "IBM",
+        "Denso Wave",
+        "Sony",
+        "Samsung"
+      ],
+      "answer": "Denso Wave",
+      "aliases": [
+        "denso wave"
+      ],
+      "explanation": "Denso Wave developed the QR code in 1994."
+    },
+    {
+      "id": "TTECH-0167",
+      "no": 167,
+      "concept": "technology:charles-kao-fiber-optics",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who proposed using low-loss optical fibers for communication, helping enable fiber-optic networks?",
+      "choices": [
+        "Vint Cerf",
+        "Robert Metcalfe",
+        "Charles Kao",
+        "Tim Berners-Lee"
+      ],
+      "answer": "Charles Kao",
+      "aliases": [
+        "charles kao"
+      ],
+      "explanation": "Charles Kao proposed low-loss optical fibers for communication."
+    },
+    {
+      "id": "TTECH-0168",
+      "no": 168,
+      "concept": "technology:holonyak-visible-led",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who developed the first practical visible-spectrum LED in 1962?",
+      "choices": [
+        "Jack Kilby",
+        "Shuji Nakamura",
+        "Gordon Moore",
+        "Nick Holonyak Jr."
+      ],
+      "answer": "Nick Holonyak Jr.",
+      "aliases": [
+        "nick holonyak jr."
+      ],
+      "explanation": "Nick Holonyak Jr. developed the first practical visible LED."
+    },
+    {
+      "id": "TTECH-0169",
+      "no": 169,
+      "concept": "technology:gps-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "What does GPS stand for?",
+      "choices": [
+        "Global Positioning System",
+        "General Positioning Satellite",
+        "Global Phone Signal",
+        "Geographic Placement Service"
+      ],
+      "answer": "Global Positioning System",
+      "aliases": [
+        "global positioning system"
+      ],
+      "explanation": "GPS stands for Global Positioning System."
+    },
+    {
+      "id": "TTECH-0170",
+      "no": 170,
+      "concept": "technology:volta-voltaic-pile",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who invented the voltaic pile, an early electric battery?",
+      "choices": [
+        "Georg Ohm",
+        "Alessandro Volta",
+        "Michael Faraday",
+        "Thomas Edison"
+      ],
+      "answer": "Alessandro Volta",
+      "aliases": [
+        "alessandro volta"
+      ],
+      "explanation": "Alessandro Volta invented the voltaic pile around 1800."
+    },
+    {
+      "id": "TTECH-0171",
+      "no": 171,
+      "concept": "technology:faraday-electromagnetic-induction",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who discovered electromagnetic induction?",
+      "choices": [
+        "James Clerk Maxwell",
+        "André-Marie Ampère",
+        "Michael Faraday",
+        "Alessandro Volta"
+      ],
+      "answer": "Michael Faraday",
+      "aliases": [
+        "michael faraday"
+      ],
+      "explanation": "Michael Faraday discovered electromagnetic induction in 1831."
+    },
+    {
+      "id": "TTECH-0172",
+      "no": 172,
+      "concept": "technology:morse-electric-telegraph",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Samuel Morse is associated with the development of which communication system?",
+      "choices": [
+        "The telephone",
+        "Radio broadcasting",
+        "The World Wide Web",
+        "The electric telegraph"
+      ],
+      "answer": "The electric telegraph",
+      "aliases": [
+        "telegraf listrik",
+        "the electric telegraph"
+      ],
+      "explanation": "Morse helped develop the electric telegraph and Morse code."
+    },
+    {
+      "id": "TTECH-0173",
+      "no": 173,
+      "concept": "technology:braille-louis-braille",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Who developed the Braille reading system for blind people?",
+      "choices": [
+        "Louis Braille",
+        "Helen Keller",
+        "Alexander Graham Bell",
+        "Charles Barbier"
+      ],
+      "answer": "Louis Braille",
+      "aliases": [
+        "louis braille"
+      ],
+      "explanation": "Louis Braille developed the system as a teenager."
+    },
+    {
+      "id": "TTECH-0174",
+      "no": 174,
+      "concept": "technology:qwerty-name-origin",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "inventions"
+      ],
+      "prompt": "The QWERTY keyboard layout is named after what?",
+      "choices": [
+        "The order of the alphabet",
+        "The first six letters on its top letter row",
+        "Its inventor's initials",
+        "A typewriter company"
+      ],
+      "answer": "The first six letters on its top letter row",
+      "aliases": [
+        "enam huruf pertama pada baris huruf atasnya",
+        "the first six letters on its top letter row"
+      ],
+      "explanation": "Q, W, E, R, T, and Y begin the top letter row."
+    },
+    {
+      "id": "TTECH-0175",
+      "no": 175,
+      "concept": "technology:otis-safety-elevator-brake",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "inventions",
+        "people"
+      ],
+      "prompt": "Elisha Otis is famous for inventing what?",
+      "choices": [
+        "The light bulb",
+        "The automobile",
+        "A safety brake for elevators",
+        "The telephone"
+      ],
+      "answer": "A safety brake for elevators",
+      "aliases": [
+        "a safety brake for elevators",
+        "rem pengaman untuk lift"
+      ],
+      "explanation": "Otis's safety brake made elevators much safer."
+    },
+    {
+      "id": "TTECH-0176",
+      "no": 176,
+      "concept": "technology:machine-learning-patterns",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts",
+        "ai"
+      ],
+      "prompt": "Machine learning is a method in which computers do what?",
+      "choices": [
+        "Only follow printed manuals",
+        "Store data on paper",
+        "Connect cables automatically",
+        "Learn patterns from data"
+      ],
+      "answer": "Learn patterns from data",
+      "aliases": [
+        "learn patterns from data",
+        "mempelajari pola dari data"
+      ],
+      "explanation": "Machine learning systems improve using data."
+    },
+    {
+      "id": "TTECH-0177",
+      "no": 177,
+      "concept": "technology:neural-network-neurons",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts",
+        "ai"
+      ],
+      "prompt": "Artificial neural networks are loosely inspired by what?",
+      "choices": [
+        "Networks of neurons in the brain",
+        "Spider webs",
+        "Road networks",
+        "Electrical power grids"
+      ],
+      "answer": "Networks of neurons in the brain",
+      "aliases": [
+        "jaringan neuron di otak",
+        "networks of neurons in the brain"
+      ],
+      "explanation": "Neural networks use connected units inspired by neurons."
+    },
+    {
+      "id": "TTECH-0178",
+      "no": 178,
+      "concept": "technology:iot-connected-devices",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "The Internet of Things refers to what?",
+      "choices": [
+        "Printed books online",
+        "Physical devices connected to networks and exchanging data",
+        "A single website",
+        "Offline computers"
+      ],
+      "answer": "Physical devices connected to networks and exchanging data",
+      "aliases": [
+        "perangkat fisik yang terhubung ke jaringan dan bertukar data",
+        "physical devices connected to networks and exchanging data"
+      ],
+      "explanation": "IoT connects everyday physical devices to networks."
+    },
+    {
+      "id": "TTECH-0179",
+      "no": 179,
+      "concept": "technology:software-container-dependencies",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "software",
+        "concepts"
+      ],
+      "prompt": "A software container packages an application together with what?",
+      "choices": [
+        "User passwords",
+        "A physical box",
+        "Its dependencies",
+        "A computer monitor"
+      ],
+      "answer": "Its dependencies",
+      "aliases": [
+        "dependensinya",
+        "its dependencies"
+      ],
+      "explanation": "Containers bundle code with the libraries and settings it needs."
+    },
+    {
+      "id": "TTECH-0180",
+      "no": 180,
+      "concept": "technology:api-software-interface",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "software",
+        "concepts"
+      ],
+      "prompt": "What is an API?",
+      "choices": [
+        "A type of computer screen",
+        "A hardware cable",
+        "A file compression format",
+        "An interface that lets software components communicate"
+      ],
+      "answer": "An interface that lets software components communicate",
+      "aliases": [
+        "an interface that lets software components communicate",
+        "antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi"
+      ],
+      "explanation": "An application programming interface defines how software interacts."
+    },
+    {
+      "id": "TTECH-0181",
+      "no": 181,
+      "concept": "technology:blockchain-distributed-ledger",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "A blockchain is best described as what?",
+      "choices": [
+        "A distributed ledger of linked records",
+        "A single central spreadsheet",
+        "A type of computer virus",
+        "A physical chain of servers"
+      ],
+      "answer": "A distributed ledger of linked records",
+      "aliases": [
+        "a distributed ledger of linked records",
+        "buku besar terdistribusi berisi catatan yang saling terhubung"
+      ],
+      "explanation": "Blockchains link records in blocks across a distributed ledger."
+    },
+    {
+      "id": "TTECH-0182",
+      "no": 182,
+      "concept": "technology:virtual-reality-immersive",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Virtual reality creates what kind of experience?",
+      "choices": [
+        "A telephone call",
+        "An immersive simulated environment",
+        "A printed document",
+        "A radio broadcast"
+      ],
+      "answer": "An immersive simulated environment",
+      "aliases": [
+        "an immersive simulated environment",
+        "lingkungan simulasi yang imersif"
+      ],
+      "explanation": "VR places users inside a simulated environment."
+    },
+    {
+      "id": "TTECH-0183",
+      "no": 183,
+      "concept": "technology:augmented-reality-overlay",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "Augmented reality does what?",
+      "choices": [
+        "Prints digital images",
+        "Stores data offline",
+        "Overlays digital content on the real world",
+        "Replaces the real world entirely"
+      ],
+      "answer": "Overlays digital content on the real world",
+      "aliases": [
+        "menumpangkan konten digital pada dunia nyata",
+        "overlays digital content on the real world"
+      ],
+      "explanation": "AR adds digital elements to a view of the real world."
+    },
+    {
+      "id": "TTECH-0184",
+      "no": 184,
+      "concept": "technology:3d-printing-additive",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts",
+        "inventions"
+      ],
+      "prompt": "3D printing is also called additive manufacturing because it does what?",
+      "choices": [
+        "Cuts objects from solid blocks only",
+        "Prints text on paper",
+        "Melts metal into molds",
+        "Builds objects layer by layer"
+      ],
+      "answer": "Builds objects layer by layer",
+      "aliases": [
+        "builds objects layer by layer",
+        "membangun objek lapis demi lapis"
+      ],
+      "explanation": "3D printers add material layer by layer."
+    },
+    {
+      "id": "TTECH-0185",
+      "no": 185,
+      "concept": "technology:drone-uav-meaning",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "A drone aircraft is also called a UAV, which stands for what?",
+      "choices": [
+        "Unmanned aerial vehicle",
+        "Universal air vehicle",
+        "Unmanned automatic vessel",
+        "Urban aerial viewer"
+      ],
+      "answer": "Unmanned aerial vehicle",
+      "aliases": [
+        "unmanned aerial vehicle"
+      ],
+      "explanation": "UAV stands for unmanned aerial vehicle."
+    },
+    {
+      "id": "TTECH-0186",
+      "no": 186,
+      "concept": "technology:sensor-detects-property",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "What does a sensor do?",
+      "choices": [
+        "Displays images",
+        "Detects or measures a physical property",
+        "Produces motion",
+        "Stores programs"
+      ],
+      "answer": "Detects or measures a physical property",
+      "aliases": [
+        "detects or measures a physical property",
+        "mendeteksi atau mengukur sifat fisik"
+      ],
+      "explanation": "Sensors convert physical properties into signals."
+    },
+    {
+      "id": "TTECH-0187",
+      "no": 187,
+      "concept": "technology:actuator-produces-action",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "concepts"
+      ],
+      "prompt": "What does an actuator do?",
+      "choices": [
+        "Stores data",
+        "Amplifies sound only",
+        "Converts a signal into motion or action",
+        "Measures temperature"
+      ],
+      "answer": "Converts a signal into motion or action",
+      "aliases": [
+        "converts a signal into motion or action",
+        "mengubah sinyal menjadi gerakan atau tindakan"
+      ],
+      "explanation": "Actuators produce physical action from control signals."
+    },
+    {
+      "id": "TTECH-0188",
+      "no": 188,
+      "concept": "technology:embedded-system-dedicated-function",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts",
+        "hardware"
+      ],
+      "prompt": "An embedded system is a computer system designed to do what?",
+      "choices": [
+        "Run any desktop program",
+        "Replace the internet",
+        "Print large posters",
+        "Perform a dedicated function within a larger device"
+      ],
+      "answer": "Perform a dedicated function within a larger device",
+      "aliases": [
+        "melakukan fungsi khusus di dalam perangkat yang lebih besar",
+        "perform a dedicated function within a larger device"
+      ],
+      "explanation": "Embedded systems control specific functions in devices."
+    },
+    {
+      "id": "TTECH-0189",
+      "no": 189,
+      "concept": "technology:microcontroller-integrated-chip",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "A microcontroller typically integrates a processor with what on one chip?",
+      "choices": [
+        "Memory and input/output interfaces",
+        "A monitor and keyboard",
+        "A hard disk and printer",
+        "A battery and speaker"
+      ],
+      "answer": "Memory and input/output interfaces",
+      "aliases": [
+        "memori dan antarmuka masukan/keluaran",
+        "memory and input/output interfaces"
+      ],
+      "explanation": "Microcontrollers combine CPU, memory, and I/O."
+    },
+    {
+      "id": "TTECH-0190",
+      "no": 190,
+      "concept": "technology:semiconductor-conductivity",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "electronics"
+      ],
+      "prompt": "A semiconductor has electrical conductivity that is what?",
+      "choices": [
+        "Only present in liquids",
+        "Between that of a conductor and an insulator",
+        "Higher than all metals",
+        "Zero in all conditions"
+      ],
+      "answer": "Between that of a conductor and an insulator",
+      "aliases": [
+        "antara konduktor dan isolator",
+        "between that of a conductor and an insulator"
+      ],
+      "explanation": "Semiconductors conduct under controlled conditions."
+    },
+    {
+      "id": "TTECH-0191",
+      "no": 191,
+      "concept": "technology:silicon-chip-material",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hardware"
+      ],
+      "prompt": "Which element is most commonly used to make computer chips?",
+      "choices": [
+        "Copper",
+        "Aluminium",
+        "Silicon",
+        "Iron"
+      ],
+      "answer": "Silicon",
+      "aliases": [
+        "silicon",
+        "silikon"
+      ],
+      "explanation": "Silicon is the main material for integrated circuits."
+    },
+    {
+      "id": "TTECH-0192",
+      "no": 192,
+      "concept": "technology:qubit-quantum-unit",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts"
+      ],
+      "prompt": "What is a qubit?",
+      "choices": [
+        "A type of computer cable",
+        "A unit of screen brightness",
+        "A database record",
+        "The basic unit of quantum information"
+      ],
+      "answer": "The basic unit of quantum information",
+      "aliases": [
+        "satuan dasar informasi kuantum",
+        "the basic unit of quantum information"
+      ],
+      "explanation": "Qubits are the quantum counterpart of bits."
+    },
+    {
+      "id": "TTECH-0193",
+      "no": 193,
+      "concept": "technology:phishing-fraudulent-messages",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "What is phishing?",
+      "choices": [
+        "Fraudulent messages that try to steal information",
+        "A method of backing up files",
+        "A type of computer hardware",
+        "A way to speed up networks"
+      ],
+      "answer": "Fraudulent messages that try to steal information",
+      "aliases": [
+        "fraudulent messages that try to steal information",
+        "pesan penipuan yang mencoba mencuri informasi"
+      ],
+      "explanation": "Phishing tricks people into revealing sensitive information."
+    },
+    {
+      "id": "TTECH-0194",
+      "no": 194,
+      "concept": "technology:ransomware-encrypts-demands",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "Ransomware typically does what to a victim's files?",
+      "choices": [
+        "Prints them automatically",
+        "Encrypts them and demands payment",
+        "Deletes the operating system only",
+        "Compresses them for free"
+      ],
+      "answer": "Encrypts them and demands payment",
+      "aliases": [
+        "encrypts them and demands payment",
+        "mengenkripsinya dan menuntut pembayaran"
+      ],
+      "explanation": "Ransomware holds files hostage by encrypting them."
+    },
+    {
+      "id": "TTECH-0195",
+      "no": 195,
+      "concept": "technology:spyware-secret-monitoring",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "security"
+      ],
+      "prompt": "What does spyware do?",
+      "choices": [
+        "Repairs damaged files",
+        "Blocks all advertisements",
+        "Secretly monitors user activity",
+        "Speeds up a computer"
+      ],
+      "answer": "Secretly monitors user activity",
+      "aliases": [
+        "memantau aktivitas pengguna secara diam-diam",
+        "secretly monitors user activity"
+      ],
+      "explanation": "Spyware collects information without proper consent."
+    },
+    {
+      "id": "TTECH-0196",
+      "no": 196,
+      "concept": "technology:spam-unsolicited-messages",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "security"
+      ],
+      "prompt": "What is spam in email?",
+      "choices": [
+        "Encrypted messages",
+        "Messages from contacts only",
+        "Automatic backups",
+        "Unsolicited bulk messages"
+      ],
+      "answer": "Unsolicited bulk messages",
+      "aliases": [
+        "pesan massal yang tidak diminta",
+        "unsolicited bulk messages"
+      ],
+      "explanation": "Spam is unwanted bulk messaging."
+    },
+    {
+      "id": "TTECH-0197",
+      "no": 197,
+      "concept": "technology:browser-cookie-stored-data",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet"
+      ],
+      "prompt": "What is a browser cookie?",
+      "choices": [
+        "Small data stored by a website in the browser",
+        "A type of computer virus",
+        "A hardware component",
+        "A password manager"
+      ],
+      "answer": "Small data stored by a website in the browser",
+      "aliases": [
+        "data kecil yang disimpan situs web di peramban",
+        "small data stored by a website in the browser"
+      ],
+      "explanation": "Cookies store small pieces of website data."
+    },
+    {
+      "id": "TTECH-0198",
+      "no": 198,
+      "concept": "technology:cache-fast-temporary-storage",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "concepts",
+        "hardware"
+      ],
+      "prompt": "What is a cache used for in computing?",
+      "choices": [
+        "Cooling hardware",
+        "Storing data temporarily for faster access",
+        "Permanent backup only",
+        "Printing documents"
+      ],
+      "answer": "Storing data temporarily for faster access",
+      "aliases": [
+        "menyimpan data sementara untuk akses lebih cepat",
+        "storing data temporarily for faster access"
+      ],
+      "explanation": "Caches keep frequently used data close at hand."
+    },
+    {
+      "id": "TTECH-0199",
+      "no": 199,
+      "concept": "technology:bandwidth-data-capacity",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "concepts"
+      ],
+      "prompt": "In networking, bandwidth refers to what?",
+      "choices": [
+        "The delay before data arrives",
+        "The size of a screen",
+        "The maximum rate of data transfer",
+        "The physical width of a cable"
+      ],
+      "answer": "The maximum rate of data transfer",
+      "aliases": [
+        "laju maksimum pemindahan data",
+        "the maximum rate of data transfer"
+      ],
+      "explanation": "Bandwidth measures data transfer capacity per unit time."
+    },
+    {
+      "id": "TTECH-0200",
+      "no": 200,
+      "concept": "technology:latency-network-delay",
+      "category": "trivia-technology",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "internet",
+        "concepts"
+      ],
+      "prompt": "In networking, latency is what?",
+      "choices": [
+        "The maximum transfer rate",
+        "The amount of storage",
+        "The number of connected devices",
+        "The delay before data begins to arrive"
+      ],
+      "answer": "The delay before data begins to arrive",
+      "aliases": [
+        "penundaan sebelum data mulai tiba",
+        "the delay before data begins to arrive"
+      ],
+      "explanation": "Latency is the time delay in communication."
+    }
+  ]
+}

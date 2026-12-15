@@ -1,0 +1,6928 @@
+{
+  "locale": "id",
+  "category": "trivia-culture",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TRIV-0001",
+      "no": 1,
+      "concept": "culture:batik-wax-resist",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "crafts",
+        "indonesia"
+      ],
+      "prompt": "Dalam membatik, bahan apa yang dioleskan pada kain untuk menahan pewarna agar pola tetap terlihat?",
+      "choices": [
+        "Lilin malam",
+        "Lem kertas",
+        "Minyak kelapa",
+        "Tepung beras"
+      ],
+      "answer": "Lilin malam",
+      "aliases": [
+        "lilin malam"
+      ],
+      "explanation": "Lilin malam menahan pewarna pada bagian kain yang membentuk pola batik."
+    },
+    {
+      "id": "TRIV-0002",
+      "no": 2,
+      "concept": "culture:bunraku-puppet-theatre",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Bunraku adalah bentuk teater tradisional Jepang yang menampilkan apa?",
+      "choices": [
+        "Penari bertopeng tanpa dialog",
+        "Boneka yang digerakkan dalang yang terlihat di panggung",
+        "Bayangan di balik layar",
+        "Aktor yang bernyanyi dalam opera"
+      ],
+      "answer": "Boneka yang digerakkan dalang yang terlihat di panggung",
+      "aliases": [
+        "boneka yang digerakkan dalang yang terlihat di panggung"
+      ],
+      "explanation": "Dalam bunraku, dalang yang terlihat menggerakkan boneka besar."
+    },
+    {
+      "id": "TRIV-0003",
+      "no": 3,
+      "concept": "culture:calligraphy-beautiful-writing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "art",
+        "language"
+      ],
+      "prompt": "Kaligrafi adalah seni apa?",
+      "choices": [
+        "Mengukir batu",
+        "Menenun kain",
+        "Menulis indah",
+        "Meniup kaca"
+      ],
+      "answer": "Menulis indah",
+      "aliases": [
+        "menulis indah"
+      ],
+      "explanation": "Kaligrafi adalah tulisan tangan atau huruf yang dekoratif dan terampil."
+    },
+    {
+      "id": "TRIV-0004",
+      "no": 4,
+      "concept": "culture:wrote-romeo-juliet-william-shakespeare",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "literature"
+      ],
+      "prompt": "Siapa penulis Romeo and Juliet?",
+      "choices": [
+        "Charles Dickens",
+        "Jane Austen",
+        "Mark Twain",
+        "William Shakespeare"
+      ],
+      "answer": "William Shakespeare",
+      "aliases": [
+        "william shakespeare"
+      ],
+      "explanation": "Romeo and Juliet ditulis oleh William Shakespeare."
+    },
+    {
+      "id": "TRIV-0005",
+      "no": 5,
+      "concept": "culture:perspective-vanishing-point",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Dalam gambar perspektif satu titik, garis-garis sejajar yang menjauh tampak bertemu di mana?",
+      "choices": [
+        "Di tengah kanvas selalu",
+        "Di titik hilang",
+        "Di tepi bawah gambar",
+        "Di belakang penonton"
+      ],
+      "answer": "Di titik hilang",
+      "aliases": [
+        "di titik hilang"
+      ],
+      "explanation": "Garis kedalaman yang menjauh dalam perspektif satu titik tampak menyatu menuju titik hilang."
+    },
+    {
+      "id": "TRIV-0006",
+      "no": 6,
+      "concept": "culture:giant-pandas-mainly-eat-bamboo",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Panda raksasa terutama makan apa?",
+      "choices": [
+        "Daun eukaliptus",
+        "Serangga",
+        "Bambu",
+        "Ikan"
+      ],
+      "answer": "Bambu",
+      "aliases": [
+        "bambu"
+      ],
+      "explanation": "Panda raksasa terutama makan bambu."
+    },
+    {
+      "id": "TRIV-0007",
+      "no": 7,
+      "concept": "culture:painted-mona-lisa-leonardo-da-vinci",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "art"
+      ],
+      "prompt": "Siapa pelukis Mona Lisa?",
+      "choices": [
+        "Pablo Picasso",
+        "Vincent van Gogh",
+        "Leonardo da Vinci",
+        "Claude Monet"
+      ],
+      "answer": "Leonardo da Vinci",
+      "aliases": [
+        "leonardo da vinci"
+      ],
+      "explanation": "Mona Lisa dilukis oleh Leonardo da Vinci."
+    },
+    {
+      "id": "TRIV-0008",
+      "no": 8,
+      "concept": "culture:many-legs-spider-eight",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Berapa jumlah kaki laba-laba?",
+      "choices": [
+        "Delapan",
+        "Enam",
+        "Sepuluh",
+        "Empat"
+      ],
+      "answer": "Delapan",
+      "aliases": [
+        "delapan"
+      ],
+      "explanation": "Laba-laba memiliki delapan kaki."
+    },
+    {
+      "id": "TRIV-0009",
+      "no": 9,
+      "concept": "culture:instrument-usually-88-keys-piano",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Alat musik apa yang umumnya memiliki 88 tuts?",
+      "choices": [
+        "Piano",
+        "Organ",
+        "Harpsichord",
+        "Akordion"
+      ],
+      "answer": "Piano",
+      "aliases": [
+        "piano"
+      ],
+      "explanation": "Piano modern umumnya memiliki 88 tuts."
+    },
+    {
+      "id": "TRIV-0010",
+      "no": 10,
+      "concept": "culture:color-made-mixing-blue-yellow-paint-green",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "art"
+      ],
+      "prompt": "Warna apa yang dihasilkan dari campuran cat biru dan kuning?",
+      "choices": [
+        "Ungu",
+        "Hijau",
+        "Oranye",
+        "Cokelat"
+      ],
+      "answer": "Hijau",
+      "aliases": [
+        "hijau"
+      ],
+      "explanation": "Campuran cat biru dan kuning menghasilkan hijau."
+    },
+    {
+      "id": "TRIV-0011",
+      "no": 11,
+      "concept": "culture:angklung-shaken-bamboo",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "music",
+        "indonesia"
+      ],
+      "prompt": "Bagaimana cara memainkan angklung?",
+      "choices": [
+        "Ditiup seperti seruling",
+        "Dipetik seperti gitar",
+        "Digesek seperti biola",
+        "Digoyangkan agar tabung bambunya berbunyi"
+      ],
+      "answer": "Digoyangkan agar tabung bambunya berbunyi",
+      "aliases": [
+        "digoyangkan agar tabung bambunya berbunyi"
+      ],
+      "explanation": "Angklung digoyangkan sehingga tabung bambunya beradu dengan rangka dan berbunyi."
+    },
+    {
+      "id": "TRIV-0012",
+      "no": 12,
+      "concept": "culture:haiku-five-seven-five",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "poetry",
+        "language"
+      ],
+      "prompt": "Pola satuan bunyi tradisional haiku Jepang dalam tiga frasa adalah apa?",
+      "choices": [
+        "5-7-5",
+        "3-5-3",
+        "7-7-7",
+        "4-6-4"
+      ],
+      "answer": "5-7-5",
+      "aliases": [
+        "5-7-5"
+      ],
+      "explanation": "Haiku Jepang tradisional berpola 5, 7, lalu 5 satuan bunyi (mora); haiku berbahasa Inggris sering memakai pola suku kata yang sama."
+    },
+    {
+      "id": "TRIV-0013",
+      "no": 13,
+      "concept": "culture:official-language-brazil-portuguese",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa resmi Brasil adalah apa?",
+      "choices": [
+        "Portugis",
+        "Spanyol",
+        "Prancis",
+        "Italia"
+      ],
+      "answer": "Portugis",
+      "aliases": [
+        "portugis"
+      ],
+      "explanation": "Bahasa resmi Brasil adalah Portugis."
+    },
+    {
+      "id": "TRIV-0014",
+      "no": 14,
+      "concept": "culture:pantheon-oculus-opening",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Lubang lingkaran di puncak kubah Pantheon di Roma disebut apa?",
+      "choices": [
+        "Minaret",
+        "Apse",
+        "Oculus",
+        "Kubah bawang"
+      ],
+      "answer": "Oculus",
+      "aliases": [
+        "oculus"
+      ],
+      "explanation": "Oculus adalah lubang lingkaran di puncak kubah Pantheon."
+    },
+    {
+      "id": "TRIV-0015",
+      "no": 15,
+      "concept": "culture:largest-mammal-world-blue-whale",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Mamalia terbesar di dunia adalah apa?",
+      "choices": [
+        "Gajah Afrika",
+        "Jerapah",
+        "Paus biru",
+        "Kuda nil"
+      ],
+      "answer": "Paus biru",
+      "aliases": [
+        "paus biru"
+      ],
+      "explanation": "Paus biru adalah mamalia terbesar di dunia."
+    },
+    {
+      "id": "TRIV-0016",
+      "no": 16,
+      "concept": "culture:alliteration-repeated-initial-sounds",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "poetry"
+      ],
+      "prompt": "Aliterasi adalah pengulangan apa dalam rangkaian kata?",
+      "choices": [
+        "Bunyi awal yang sama",
+        "Huruf terakhir yang sama",
+        "Jumlah suku kata yang sama",
+        "Makna yang berlawanan"
+      ],
+      "answer": "Bunyi awal yang sama",
+      "aliases": [
+        "bunyi awal yang sama"
+      ],
+      "explanation": "Aliterasi mengulang bunyi awal yang sama pada kata-kata berdekatan."
+    },
+    {
+      "id": "TRIV-0017",
+      "no": 17,
+      "concept": "culture:many-sides-hexagon-six",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "math"
+      ],
+      "prompt": "Berapa jumlah sisi segi enam?",
+      "choices": [
+        "Enam",
+        "Lima",
+        "Tujuh",
+        "Delapan"
+      ],
+      "answer": "Enam",
+      "aliases": [
+        "enam"
+      ],
+      "explanation": "Segi enam memiliki enam sisi."
+    },
+    {
+      "id": "TRIV-0018",
+      "no": 18,
+      "concept": "culture:braille-raised-dots",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "accessibility"
+      ],
+      "prompt": "Huruf Braille dibaca terutama dengan merasakan apa?",
+      "choices": [
+        "Warna tinta",
+        "Titik-titik timbul",
+        "Getaran suara",
+        "Bentuk bayangan"
+      ],
+      "answer": "Titik-titik timbul",
+      "aliases": [
+        "titik-titik timbul"
+      ],
+      "explanation": "Braille memakai pola titik timbul yang diraba dengan ujung jari."
+    },
+    {
+      "id": "TRIV-0019",
+      "no": 19,
+      "concept": "culture:town-william-shakespeare-born-stratford-upon-avon",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "literature"
+      ],
+      "prompt": "William Shakespeare lahir di kota apa?",
+      "choices": [
+        "London",
+        "Oxford",
+        "Stratford-upon-Avon",
+        "Cambridge"
+      ],
+      "answer": "Stratford-upon-Avon",
+      "aliases": [
+        "stratford-upon-avon"
+      ],
+      "explanation": "Shakespeare lahir di Stratford-upon-Avon."
+    },
+    {
+      "id": "TRIV-0020",
+      "no": 20,
+      "concept": "culture:sport-wimbledon-tournament-tennis",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Turnamen Wimbledon adalah turnamen olahraga apa?",
+      "choices": [
+        "Golf",
+        "Bulu tangkis",
+        "Tenis meja",
+        "Tenis"
+      ],
+      "answer": "Tenis",
+      "aliases": [
+        "tenis"
+      ],
+      "explanation": "Wimbledon adalah turnamen tenis."
+    },
+    {
+      "id": "TRIV-0021",
+      "no": 21,
+      "concept": "culture:country-pyramids-giza-located-egypt",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Piramida Giza terletak di negara apa?",
+      "choices": [
+        "Mesir",
+        "Sudan",
+        "Maroko",
+        "Tunisia"
+      ],
+      "answer": "Mesir",
+      "aliases": [
+        "mesir"
+      ],
+      "explanation": "Piramida Giza terletak di Mesir."
+    },
+    {
+      "id": "TRIV-0022",
+      "no": 22,
+      "concept": "culture:sonnet-fourteen-lines",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "poetry",
+        "language"
+      ],
+      "prompt": "Sebuah soneta biasanya terdiri atas berapa baris?",
+      "choices": [
+        "Sepuluh baris",
+        "Empat belas baris",
+        "Delapan belas baris",
+        "Dua puluh baris"
+      ],
+      "answer": "Empat belas baris",
+      "aliases": [
+        "empat belas baris"
+      ],
+      "explanation": "Soneta adalah puisi empat belas baris."
+    },
+    {
+      "id": "TRIV-0023",
+      "no": 23,
+      "concept": "culture:chasen-matcha-whisk",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "customs"
+      ],
+      "prompt": "Dalam upacara teh Jepang, chasen digunakan untuk apa?",
+      "choices": [
+        "Menuang air panas",
+        "Menggiling daun teh",
+        "Mengocok matcha",
+        "Menghangatkan mangkuk"
+      ],
+      "answer": "Mengocok matcha",
+      "aliases": [
+        "mengocok matcha"
+      ],
+      "explanation": "Chasen adalah pengocok bambu untuk membuat matcha berbusa."
+    },
+    {
+      "id": "TRIV-0024",
+      "no": 24,
+      "concept": "culture:main-ingredient-guacamole-avocado",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Apa bahan utama guacamole?",
+      "choices": [
+        "Tomat",
+        "Bawang",
+        "Paprika",
+        "Alpukat"
+      ],
+      "answer": "Alpukat",
+      "aliases": [
+        "alpukat"
+      ],
+      "explanation": "Bahan utama guacamole adalah alpukat."
+    },
+    {
+      "id": "TRIV-0025",
+      "no": 25,
+      "concept": "culture:minaret-mosque-tower",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Menara tinggi yang secara tradisional digunakan untuk mengumandangkan azan disebut apa?",
+      "choices": [
+        "Menara masjid",
+        "Pagoda",
+        "Stupa",
+        "Kubah"
+      ],
+      "answer": "Menara masjid",
+      "aliases": [
+        "menara masjid"
+      ],
+      "explanation": "Menara masjid secara tradisional digunakan untuk mengumandangkan azan."
+    },
+    {
+      "id": "TRIV-0026",
+      "no": 26,
+      "concept": "culture:smallest-continent-land-area-australia",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Benua terkecil berdasarkan luas daratan adalah apa?",
+      "choices": [
+        "Eropa",
+        "Australia",
+        "Antartika",
+        "Amerika Selatan"
+      ],
+      "answer": "Australia",
+      "aliases": [
+        "australia"
+      ],
+      "explanation": "Australia adalah benua terkecil berdasarkan luas daratan."
+    },
+    {
+      "id": "TRIV-0027",
+      "no": 27,
+      "concept": "culture:painted-starry-night-vincent-van-gogh",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "art"
+      ],
+      "prompt": "Siapa pelukis The Starry Night?",
+      "choices": [
+        "Claude Monet",
+        "Pablo Picasso",
+        "Vincent van Gogh",
+        "Salvador Dali"
+      ],
+      "answer": "Vincent van Gogh",
+      "aliases": [
+        "vincent van gogh"
+      ],
+      "explanation": "The Starry Night dilukis oleh Vincent van Gogh."
+    },
+    {
+      "id": "TRIV-0028",
+      "no": 28,
+      "concept": "culture:totem-pole-pacific-northwest",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Tiang totem yang diukir tinggi diasosiasikan terutama dengan masyarakat adat di wilayah mana?",
+      "choices": [
+        "Gurun Sahara",
+        "Pegunungan Andes",
+        "Stepa Asia Tengah",
+        "Pesisir barat laut Pasifik Amerika Utara"
+      ],
+      "answer": "Pesisir barat laut Pasifik Amerika Utara",
+      "aliases": [
+        "pesisir barat laut pasifik amerika utara"
+      ],
+      "explanation": "Tiang totem diasosiasikan dengan masyarakat adat Pesisir Barat Laut Pasifik."
+    },
+    {
+      "id": "TRIV-0029",
+      "no": 29,
+      "concept": "culture:oktoberfest-munich-festival",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "customs",
+        "festivals"
+      ],
+      "prompt": "Festival Oktoberfest yang terkenal terutama diadakan di kota mana?",
+      "choices": [
+        "Wina",
+        "Munich",
+        "Praha",
+        "Zurich"
+      ],
+      "answer": "Munich",
+      "aliases": [
+        "munich"
+      ],
+      "explanation": "Oktoberfest adalah festival rakyat besar yang diadakan setiap tahun di Munich, Jerman."
+    },
+    {
+      "id": "TRIV-0030",
+      "no": 30,
+      "concept": "culture:gamelan-gongs-metallophones",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "music",
+        "indonesia"
+      ],
+      "prompt": "Ansambel gamelan terutama dikenal karena bunyi alat musik apa?",
+      "choices": [
+        "Biola dan cello",
+        "Terompet dan trombon",
+        "Gong dan bilah logam",
+        "Gitar dan drum kit"
+      ],
+      "answer": "Gong dan bilah logam",
+      "aliases": [
+        "gong dan bilah logam"
+      ],
+      "explanation": "Gamelan didominasi gong serta instrumen bilah logam yang dipukul."
+    },
+    {
+      "id": "TRIV-0031",
+      "no": 31,
+      "concept": "culture:ocean-lies-between-europe-north-america-atlantic",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Samudra apa yang terletak di antara Eropa dan Amerika Utara?",
+      "choices": [
+        "Pasifik",
+        "Hindia",
+        "Atlantik",
+        "Arktik"
+      ],
+      "answer": "Atlantik",
+      "aliases": [
+        "atlantik"
+      ],
+      "explanation": "Samudra Atlantik terletak di antara Eropa dan Amerika Utara."
+    },
+    {
+      "id": "TRIV-0032",
+      "no": 32,
+      "concept": "culture:metaphor-direct-comparison",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "literature"
+      ],
+      "prompt": "Metafora membandingkan dua hal dengan cara apa?",
+      "choices": [
+        "Selalu memakai kata seperti",
+        "Mengulang bunyi awal kata",
+        "Menyatakan satu hal sebagai hal lain",
+        "Menulisnya dalam huruf kapital"
+      ],
+      "answer": "Menyatakan satu hal sebagai hal lain",
+      "aliases": [
+        "menyatakan satu hal sebagai hal lain"
+      ],
+      "explanation": "Metafora menyatakan satu hal sebagai hal lain untuk menunjukkan kemiripannya."
+    },
+    {
+      "id": "TRIV-0033",
+      "no": 33,
+      "concept": "culture:official-language-egypt-arabic",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa resmi Mesir adalah apa?",
+      "choices": [
+        "Arab",
+        "Prancis",
+        "Inggris",
+        "Turki"
+      ],
+      "answer": "Arab",
+      "aliases": [
+        "arab"
+      ],
+      "explanation": "Bahasa resmi Mesir adalah Arab."
+    },
+    {
+      "id": "TRIV-0034",
+      "no": 34,
+      "concept": "culture:sport-fifa-world-cup-football",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Piala Dunia FIFA adalah turnamen olahraga apa?",
+      "choices": [
+        "Basket",
+        "Sepak bola",
+        "Rugby",
+        "Voli"
+      ],
+      "answer": "Sepak bola",
+      "aliases": [
+        "sepak bola"
+      ],
+      "explanation": "Piala Dunia FIFA adalah turnamen sepak bola."
+    },
+    {
+      "id": "TRIV-0035",
+      "no": 35,
+      "concept": "culture:bees-produce-honey",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Apa yang dihasilkan lebah?",
+      "choices": [
+        "Madu",
+        "Susu",
+        "Sutra",
+        "Lilin saja"
+      ],
+      "answer": "Madu",
+      "aliases": [
+        "madu"
+      ],
+      "explanation": "Lebah menghasilkan madu."
+    },
+    {
+      "id": "TRIV-0036",
+      "no": 36,
+      "concept": "culture:kilt-scottish-garment",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Pakaian tradisional Skotlandia berupa kain lipit yang sering bermotif tartan disebut apa?",
+      "choices": [
+        "Kilt",
+        "Sarung",
+        "Hanbok",
+        "Kimono"
+      ],
+      "answer": "Kilt",
+      "aliases": [
+        "kilt"
+      ],
+      "explanation": "Kilt adalah pakaian tradisional Skotlandia yang sering bermotif tartan."
+    },
+    {
+      "id": "TRIV-0037",
+      "no": 37,
+      "concept": "culture:kimono-japanese-robe",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "clothing",
+        "customs"
+      ],
+      "prompt": "Kimono adalah pakaian tradisional berbentuk jubah berlengan lebar dari negara mana?",
+      "choices": [
+        "Korea",
+        "Thailand",
+        "Jepang",
+        "Vietnam"
+      ],
+      "answer": "Jepang",
+      "aliases": [
+        "jepang"
+      ],
+      "explanation": "Kimono adalah pakaian tradisional Jepang berbentuk jubah yang diikat dengan sabuk obi."
+    },
+    {
+      "id": "TRIV-0038",
+      "no": 38,
+      "concept": "culture:pagoda-tiered-tower",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Menara bertingkat yang umum dalam arsitektur keagamaan Asia Timur disebut apa?",
+      "choices": [
+        "Yurt",
+        "Iglo",
+        "Menara masjid",
+        "Pagoda"
+      ],
+      "answer": "Pagoda",
+      "aliases": [
+        "pagoda"
+      ],
+      "explanation": "Pagoda adalah menara bertingkat dalam arsitektur Asia Timur."
+    },
+    {
+      "id": "TRIV-0039",
+      "no": 39,
+      "concept": "culture:country-eiffel-tower-located-france",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Menara Eiffel terletak di negara apa?",
+      "choices": [
+        "Belgia",
+        "Italia",
+        "Prancis",
+        "Swiss"
+      ],
+      "answer": "Prancis",
+      "aliases": [
+        "prancis"
+      ],
+      "explanation": "Menara Eiffel terletak di Paris, Prancis."
+    },
+    {
+      "id": "TRIV-0040",
+      "no": 40,
+      "concept": "culture:many-minutes-two-half-hours-150",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "math"
+      ],
+      "prompt": "Berapa menit dalam dua setengah jam?",
+      "choices": [
+        "120",
+        "140",
+        "160",
+        "150"
+      ],
+      "answer": "150",
+      "aliases": [
+        "150"
+      ],
+      "explanation": "Dua setengah jam sama dengan 150 menit."
+    },
+    {
+      "id": "TRIV-0041",
+      "no": 41,
+      "concept": "culture:composed-moonlight-sonata-ludwig-van-beethoven",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Siapa komponis Moonlight Sonata?",
+      "choices": [
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Ludwig van Beethoven",
+        "Frederic Chopin"
+      ],
+      "answer": "Ludwig van Beethoven",
+      "aliases": [
+        "ludwig van beethoven"
+      ],
+      "explanation": "Moonlight Sonata digubah oleh Ludwig van Beethoven."
+    },
+    {
+      "id": "TRIV-0042",
+      "no": 42,
+      "concept": "culture:painted-scream-edvard-munch",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "art"
+      ],
+      "prompt": "Siapa pelukis The Scream?",
+      "choices": [
+        "Gustav Klimt",
+        "Edvard Munch",
+        "Paul Cezanne",
+        "Henri Matisse"
+      ],
+      "answer": "Edvard Munch",
+      "aliases": [
+        "edvard munch"
+      ],
+      "explanation": "The Scream dilukis oleh Edvard Munch."
+    },
+    {
+      "id": "TRIV-0043",
+      "no": 43,
+      "concept": "culture:stained-glass-colored-pieces",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts",
+        "architecture"
+      ],
+      "prompt": "Kaca patri dibuat terutama dari apa?",
+      "choices": [
+        "Cermin besar tanpa warna",
+        "Plastik bening dicetak",
+        "Batu permata utuh",
+        "Potongan kaca berwarna yang disusun"
+      ],
+      "answer": "Potongan kaca berwarna yang disusun",
+      "aliases": [
+        "potongan kaca berwarna yang disusun"
+      ],
+      "explanation": "Kaca patri tersusun dari potongan kaca berwarna yang dirangkai menjadi gambar atau pola."
+    },
+    {
+      "id": "TRIV-0044",
+      "no": 44,
+      "concept": "culture:country-mount-fuji-located-japan",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Gunung Fuji terletak di negara apa?",
+      "choices": [
+        "Tiongkok",
+        "Korea Selatan",
+        "Taiwan",
+        "Jepang"
+      ],
+      "answer": "Jepang",
+      "aliases": [
+        "jepang"
+      ],
+      "explanation": "Gunung Fuji terletak di Jepang."
+    },
+    {
+      "id": "TRIV-0045",
+      "no": 45,
+      "concept": "culture:language-most-widely-spoken-mexico-serves-spanish",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa yang paling luas dipakai di Meksiko dan berfungsi sebagai bahasa de facto negara itu?",
+      "choices": [
+        "Spanyol",
+        "Portugis",
+        "Prancis",
+        "Inggris"
+      ],
+      "answer": "Spanyol",
+      "aliases": [
+        "spanyol"
+      ],
+      "explanation": "Spanyol adalah bahasa yang paling luas dipakai di Meksiko dan berfungsi sebagai bahasa de facto, walaupun Meksiko tidak menetapkan satu bahasa resmi secara hukum."
+    },
+    {
+      "id": "TRIV-0046",
+      "no": 46,
+      "concept": "culture:country-longest-coastline-world-canada",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Negara apa yang memiliki garis pantai terpanjang di dunia?",
+      "choices": [
+        "Rusia",
+        "Australia",
+        "Indonesia",
+        "Kanada"
+      ],
+      "answer": "Kanada",
+      "aliases": [
+        "kanada"
+      ],
+      "explanation": "Kanada memiliki garis pantai terpanjang di dunia."
+    },
+    {
+      "id": "TRIV-0047",
+      "no": 47,
+      "concept": "culture:dreamcatcher-ojibwe-origin",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Penangkap mimpi atau dreamcatcher berasal dari budaya masyarakat adat mana?",
+      "choices": [
+        "Ojibwe",
+        "Maori",
+        "Inuit",
+        "Sami"
+      ],
+      "answer": "Ojibwe",
+      "aliases": [
+        "ojibwe"
+      ],
+      "explanation": "Dreamcatcher berasal dari budaya Ojibwe."
+    },
+    {
+      "id": "TRIV-0048",
+      "no": 48,
+      "concept": "culture:yurt-portable-dwelling",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Tempat tinggal bundar portabel berlapis kain kempa dari stepa Asia Tengah disebut apa?",
+      "choices": [
+        "Rumah adobe",
+        "Yurt",
+        "Pagoda",
+        "Iglo"
+      ],
+      "answer": "Yurt",
+      "aliases": [
+        "yurt"
+      ],
+      "explanation": "Yurt adalah tempat tinggal portabel bundar dari Asia Tengah."
+    },
+    {
+      "id": "TRIV-0049",
+      "no": 49,
+      "concept": "culture:sari-draped-garment",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "clothing",
+        "customs"
+      ],
+      "prompt": "Sari dikenakan dengan cara apa?",
+      "choices": [
+        "Dijahit menjadi celana panjang",
+        "Dipakai sebagai topi lebar",
+        "Diikat hanya di leher",
+        "Dililitkan dan disampirkan pada tubuh"
+      ],
+      "answer": "Dililitkan dan disampirkan pada tubuh",
+      "aliases": [
+        "dililitkan dan disampirkan pada tubuh"
+      ],
+      "explanation": "Sari adalah kain panjang yang dililitkan dan disampirkan pada tubuh pemakainya."
+    },
+    {
+      "id": "TRIV-0050",
+      "no": 50,
+      "concept": "culture:instrument-brass-instrument-trumpet",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Alat musik mana yang termasuk alat musik tiup logam?",
+      "choices": [
+        "Klarinet",
+        "Trompet",
+        "Seruling",
+        "Biola"
+      ],
+      "answer": "Trompet",
+      "aliases": [
+        "trompet"
+      ],
+      "explanation": "Trompet adalah alat musik tiup logam."
+    },
+    {
+      "id": "TRIV-0051",
+      "no": 51,
+      "concept": "culture:many-colors-commonly-counted-rainbow-seven",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Berapa warna pelangi yang umum dihitung?",
+      "choices": [
+        "Lima",
+        "Tujuh",
+        "Enam",
+        "Delapan"
+      ],
+      "answer": "Tujuh",
+      "aliases": [
+        "tujuh"
+      ],
+      "explanation": "Pelangi umumnya dihitung memiliki tujuh warna."
+    },
+    {
+      "id": "TRIV-0052",
+      "no": 52,
+      "concept": "culture:country-taj-mahal-located-india",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Taj Mahal terletak di negara apa?",
+      "choices": [
+        "Pakistan",
+        "Bangladesh",
+        "Nepal",
+        "India"
+      ],
+      "answer": "India",
+      "aliases": [
+        "india"
+      ],
+      "explanation": "Taj Mahal terletak di India."
+    },
+    {
+      "id": "TRIV-0053",
+      "no": 53,
+      "concept": "culture:largest-moon-saturn-titan",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Bulan terbesar Saturnus adalah apa?",
+      "choices": [
+        "Titan",
+        "Europa",
+        "Enceladus",
+        "Io"
+      ],
+      "answer": "Titan",
+      "aliases": [
+        "titan"
+      ],
+      "explanation": "Titan adalah bulan terbesar Saturnus."
+    },
+    {
+      "id": "TRIV-0054",
+      "no": 54,
+      "concept": "culture:nowruz-spring-new-year",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "customs",
+        "festivals"
+      ],
+      "prompt": "Nowruz, yang dirayakan di Iran dan beberapa negara lain, menandai apa?",
+      "choices": [
+        "Awal tahun baru pada musim semi",
+        "Akhir musim panen gandum",
+        "Hari pertama musim dingin",
+        "Tahun baru pada tengah musim panas"
+      ],
+      "answer": "Awal tahun baru pada musim semi",
+      "aliases": [
+        "awal tahun baru pada musim semi"
+      ],
+      "explanation": "Nowruz adalah perayaan tahun baru yang bertepatan dengan awal musim semi."
+    },
+    {
+      "id": "TRIV-0055",
+      "no": 55,
+      "concept": "culture:hanbok-korean-clothing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Pakaian tradisional Korea disebut apa?",
+      "choices": [
+        "Ao dai",
+        "Kebaya",
+        "Cheongsam",
+        "Hanbok"
+      ],
+      "answer": "Hanbok",
+      "aliases": [
+        "hanbok"
+      ],
+      "explanation": "Hanbok adalah pakaian tradisional Korea."
+    },
+    {
+      "id": "TRIV-0056",
+      "no": 56,
+      "concept": "culture:wayang-kulit-shadow-puppets",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "performing-arts",
+        "indonesia"
+      ],
+      "prompt": "Wayang kulit menampilkan cerita terutama melalui apa?",
+      "choices": [
+        "Lukisan di dinding",
+        "Bayangan boneka kulit pada layar",
+        "Tarian tanpa musik",
+        "Patung yang diputar"
+      ],
+      "answer": "Bayangan boneka kulit pada layar",
+      "aliases": [
+        "bayangan boneka kulit pada layar"
+      ],
+      "explanation": "Dalang menggerakkan boneka kulit di antara lampu dan layar sehingga bayangannya terpantul pada layar."
+    },
+    {
+      "id": "TRIV-0057",
+      "no": 57,
+      "concept": "culture:portmanteau-blended-word",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Kata seperti brunch, yang menggabungkan bunyi dan makna dua kata, disebut apa?",
+      "choices": [
+        "Akronim",
+        "Palindrom",
+        "Portmanteau",
+        "Homofon"
+      ],
+      "answer": "Portmanteau",
+      "aliases": [
+        "portmanteau"
+      ],
+      "explanation": "Portmanteau menggabungkan bagian dari dua kata, seperti breakfast dan lunch menjadi brunch."
+    },
+    {
+      "id": "TRIV-0058",
+      "no": 58,
+      "concept": "culture:many-players-one-basketball-team-court-five",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Berapa pemain dari satu tim basket yang berada di lapangan pada satu waktu?",
+      "choices": [
+        "Empat",
+        "Lima",
+        "Enam",
+        "Tujuh"
+      ],
+      "answer": "Lima",
+      "aliases": [
+        "lima"
+      ],
+      "explanation": "Satu tim basket memiliki lima pemain di lapangan."
+    },
+    {
+      "id": "TRIV-0059",
+      "no": 59,
+      "concept": "culture:country-colosseum-located-italy",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Colosseum terletak di negara apa?",
+      "choices": [
+        "Yunani",
+        "Spanyol",
+        "Italia",
+        "Prancis"
+      ],
+      "answer": "Italia",
+      "aliases": [
+        "italia"
+      ],
+      "explanation": "Colosseum terletak di Roma, Italia."
+    },
+    {
+      "id": "TRIV-0060",
+      "no": 60,
+      "concept": "culture:many-days-leap-year-366",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "math"
+      ],
+      "prompt": "Berapa hari dalam satu tahun kabisat?",
+      "choices": [
+        "364",
+        "365",
+        "367",
+        "366"
+      ],
+      "answer": "366",
+      "aliases": [
+        "366"
+      ],
+      "explanation": "Tahun kabisat memiliki 366 hari."
+    },
+    {
+      "id": "TRIV-0061",
+      "no": 61,
+      "concept": "culture:smallest-prime-number-two",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "math"
+      ],
+      "prompt": "Berapa bilangan prima terkecil?",
+      "choices": [
+        "Nol",
+        "Satu",
+        "Dua",
+        "Tiga"
+      ],
+      "answer": "Dua",
+      "aliases": [
+        "dua"
+      ],
+      "explanation": "Dua adalah bilangan prima terkecil."
+    },
+    {
+      "id": "TRIV-0062",
+      "no": 62,
+      "concept": "culture:painted-girl-pearl-earring-johannes-vermeer",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "art"
+      ],
+      "prompt": "Siapa pelukis Girl with a Pearl Earring?",
+      "choices": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Peter Paul Rubens",
+        "Frans Hals"
+      ],
+      "answer": "Johannes Vermeer",
+      "aliases": [
+        "johannes vermeer"
+      ],
+      "explanation": "Girl with a Pearl Earring dilukis oleh Johannes Vermeer."
+    },
+    {
+      "id": "TRIV-0063",
+      "no": 63,
+      "concept": "culture:official-language-iran-persian",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa resmi Iran adalah apa?",
+      "choices": [
+        "Arab",
+        "Turki",
+        "Persia",
+        "Urdu"
+      ],
+      "answer": "Persia",
+      "aliases": [
+        "persia"
+      ],
+      "explanation": "Bahasa resmi Iran adalah Persia, juga disebut Farsi."
+    },
+    {
+      "id": "TRIV-0064",
+      "no": 64,
+      "concept": "culture:instrument-used-measure-earthquakes-seismometer",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Alat apa yang digunakan untuk mengukur gempa bumi?",
+      "choices": [
+        "Barometer",
+        "Termometer",
+        "Altimeter",
+        "Seismometer"
+      ],
+      "answer": "Seismometer",
+      "aliases": [
+        "seismometer"
+      ],
+      "explanation": "Seismometer digunakan untuk mengukur gempa bumi."
+    },
+    {
+      "id": "TRIV-0065",
+      "no": 65,
+      "concept": "culture:ao-dai-vietnamese-clothing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Ao dai adalah pakaian tradisional dari negara mana?",
+      "choices": [
+        "Thailand",
+        "Vietnam",
+        "Korea Selatan",
+        "Indonesia"
+      ],
+      "answer": "Vietnam",
+      "aliases": [
+        "vietnam"
+      ],
+      "explanation": "Ao dai adalah pakaian tradisional Vietnam."
+    },
+    {
+      "id": "TRIV-0066",
+      "no": 66,
+      "concept": "culture:oxymoron-contradictory-terms",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Frasa seperti kesunyian yang memekakkan, yang memadukan istilah bertentangan, disebut apa?",
+      "choices": [
+        "Oksimoron",
+        "Metafora",
+        "Hiperbola",
+        "Aliterasi"
+      ],
+      "answer": "Oksimoron",
+      "aliases": [
+        "oksimoron"
+      ],
+      "explanation": "Oksimoron memadukan istilah yang tampak bertentangan."
+    },
+    {
+      "id": "TRIV-0067",
+      "no": 67,
+      "concept": "culture:many-pieces-one-chess-player-start-16",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Berapa bidak yang dimiliki satu pemain catur pada awal permainan?",
+      "choices": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "answer": "16",
+      "aliases": [
+        "16"
+      ],
+      "explanation": "Setiap pemain catur mulai dengan 16 bidak."
+    },
+    {
+      "id": "TRIV-0068",
+      "no": 68,
+      "concept": "culture:country-machu-picchu-located-peru",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Machu Picchu terletak di negara apa?",
+      "choices": [
+        "Bolivia",
+        "Ekuador",
+        "Chili",
+        "Peru"
+      ],
+      "answer": "Peru",
+      "aliases": [
+        "peru"
+      ],
+      "explanation": "Machu Picchu terletak di Peru."
+    },
+    {
+      "id": "TRIV-0069",
+      "no": 69,
+      "concept": "culture:morse-code-dots-dashes",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "communication"
+      ],
+      "prompt": "Kode Morse mewakili huruf dan angka dengan kombinasi apa?",
+      "choices": [
+        "Warna bendera",
+        "Gerakan tangan",
+        "Titik dan garis",
+        "Simbol matematika"
+      ],
+      "answer": "Titik dan garis",
+      "aliases": [
+        "titik dan garis"
+      ],
+      "explanation": "Kode Morse memakai sinyal pendek dan panjang, yaitu titik dan garis."
+    },
+    {
+      "id": "TRIV-0070",
+      "no": 70,
+      "concept": "culture:computing-cpu-stand-central-processing-unit",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "technology"
+      ],
+      "prompt": "Dalam komputasi, CPU adalah singkatan dari apa?",
+      "choices": [
+        "Central Program Utility",
+        "Central Processing Unit",
+        "Computer Personal Unit",
+        "Central Processor Utility"
+      ],
+      "answer": "Central Processing Unit",
+      "aliases": [
+        "central processing unit"
+      ],
+      "explanation": "CPU adalah singkatan dari Central Processing Unit."
+    },
+    {
+      "id": "TRIV-0071",
+      "no": 71,
+      "concept": "culture:instrument-family-cello-belong-strings",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Selo termasuk keluarga alat musik apa?",
+      "choices": [
+        "Tiup kayu",
+        "Tiup logam",
+        "Senar",
+        "Perkusi"
+      ],
+      "answer": "Senar",
+      "aliases": [
+        "senar"
+      ],
+      "explanation": "Selo adalah alat musik senar."
+    },
+    {
+      "id": "TRIV-0072",
+      "no": 72,
+      "concept": "culture:wai-thai-greeting",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "customs"
+      ],
+      "prompt": "Salam wai di Thailand dilakukan dengan cara apa?",
+      "choices": [
+        "Melambaikan satu tangan",
+        "Berjabat tangan dengan dua tangan",
+        "Menepuk bahu lawan bicara",
+        "Menempelkan telapak tangan sambil menunduk"
+      ],
+      "answer": "Menempelkan telapak tangan sambil menunduk",
+      "aliases": [
+        "menempelkan telapak tangan sambil menunduk"
+      ],
+      "explanation": "Wai dilakukan dengan menempelkan telapak tangan dan menundukkan kepala."
+    },
+    {
+      "id": "TRIV-0073",
+      "no": 73,
+      "concept": "culture:cuneiform-wedge-writing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Sistem tulisan kuno Mesopotamia yang dibuat dengan tanda berbentuk baji disebut apa?",
+      "choices": [
+        "Hieroglif",
+        "Rune",
+        "Hangul",
+        "Aksara paku"
+      ],
+      "answer": "Aksara paku",
+      "aliases": [
+        "aksara paku"
+      ],
+      "explanation": "Aksara paku atau kuneiform menggunakan tanda berbentuk baji."
+    },
+    {
+      "id": "TRIV-0074",
+      "no": 74,
+      "concept": "culture:silhouette-dark-outline",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Siluet seseorang terutama menunjukkan apa?",
+      "choices": [
+        "Garis luar gelap tubuhnya",
+        "Warna matanya",
+        "Detail pakaiannya",
+        "Tekstur kulitnya"
+      ],
+      "answer": "Garis luar gelap tubuhnya",
+      "aliases": [
+        "garis luar gelap tubuhnya"
+      ],
+      "explanation": "Siluet adalah bentuk gelap yang menonjolkan garis luar suatu objek atau sosok."
+    },
+    {
+      "id": "TRIV-0075",
+      "no": 75,
+      "concept": "culture:country-angkor-wat-located-cambodia",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Angkor Wat terletak di negara apa?",
+      "choices": [
+        "Thailand",
+        "Laos",
+        "Kamboja",
+        "Myanmar"
+      ],
+      "answer": "Kamboja",
+      "aliases": [
+        "kamboja"
+      ],
+      "explanation": "Angkor Wat terletak di Kamboja."
+    },
+    {
+      "id": "TRIV-0076",
+      "no": 76,
+      "concept": "culture:badminton-object-players-hit-called-shuttlecock",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Dalam bulu tangkis, bola yang dipukul disebut apa?",
+      "choices": [
+        "Puck",
+        "Birdie ball",
+        "Rally ball",
+        "Shuttlecock"
+      ],
+      "answer": "Shuttlecock",
+      "aliases": [
+        "shuttlecock"
+      ],
+      "explanation": "Bola dalam bulu tangkis disebut shuttlecock."
+    },
+    {
+      "id": "TRIV-0077",
+      "no": 77,
+      "concept": "culture:onomatopoeia-sound-words",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Kata seperti dengung, desis, dan gedebuk adalah contoh apa?",
+      "choices": [
+        "Sinonim",
+        "Antonim",
+        "Akronim",
+        "Onomatope"
+      ],
+      "answer": "Onomatope",
+      "aliases": [
+        "onomatope"
+      ],
+      "explanation": "Onomatope adalah kata yang meniru bunyi yang digambarkannya."
+    },
+    {
+      "id": "TRIV-0078",
+      "no": 78,
+      "concept": "culture:element-atomic-number-1-hydrogen",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Unsur apa yang memiliki nomor atom 1?",
+      "choices": [
+        "Helium",
+        "Oksigen",
+        "Hidrogen",
+        "Karbon"
+      ],
+      "answer": "Hidrogen",
+      "aliases": [
+        "hidrogen"
+      ],
+      "explanation": "Hidrogen memiliki nomor atom 1."
+    },
+    {
+      "id": "TRIV-0079",
+      "no": 79,
+      "concept": "culture:kebaya-blouse-sarong",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Pakaian tradisional berupa blus pas badan yang sering dipadukan dengan kain atau sarung disebut apa?",
+      "choices": [
+        "Hanbok",
+        "Kilt",
+        "Kebaya",
+        "Sari"
+      ],
+      "answer": "Kebaya",
+      "aliases": [
+        "kebaya"
+      ],
+      "explanation": "Kebaya adalah blus tradisional yang sering dipadukan dengan kain atau sarung."
+    },
+    {
+      "id": "TRIV-0080",
+      "no": 80,
+      "concept": "culture:developed-theory-general-relativity-albert-einstein",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Siapa yang mengembangkan teori relativitas umum?",
+      "choices": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Galileo Galilei",
+        "Albert Einstein"
+      ],
+      "answer": "Albert Einstein",
+      "aliases": [
+        "albert einstein"
+      ],
+      "explanation": "Albert Einstein mengembangkan teori relativitas umum."
+    },
+    {
+      "id": "TRIV-0081",
+      "no": 81,
+      "concept": "culture:wrote-odyssey-homer",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "literature"
+      ],
+      "prompt": "Siapa penulis puisi epik Yunani kuno The Odyssey?",
+      "choices": [
+        "Homer",
+        "Virgil",
+        "Sophocles",
+        "Plato"
+      ],
+      "answer": "Homer",
+      "aliases": [
+        "homer"
+      ],
+      "explanation": "Homer dikreditkan menulis Iliad dan Odyssey."
+    },
+    {
+      "id": "TRIV-0082",
+      "no": 82,
+      "concept": "culture:painted-persistence-memory-dali",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "art"
+      ],
+      "prompt": "Siapa pelukis The Persistence of Memory yang terkenal dengan jam melelehnya?",
+      "choices": [
+        "Pablo Picasso",
+        "Salvador Dali",
+        "Rene Magritte",
+        "Joan Miro"
+      ],
+      "answer": "Salvador Dali",
+      "aliases": [
+        "salvador dali"
+      ],
+      "explanation": "Salvador Dali melukisnya pada 1931."
+    },
+    {
+      "id": "TRIV-0083",
+      "no": 83,
+      "concept": "culture:composed-four-seasons-vivaldi",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Siapa komposer The Four Seasons?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Antonio Vivaldi",
+        "Franz Schubert"
+      ],
+      "answer": "Antonio Vivaldi",
+      "aliases": [
+        "antonio vivaldi"
+      ],
+      "explanation": "Antonio Vivaldi menggubah empat konserto biola itu."
+    },
+    {
+      "id": "TRIV-0084",
+      "no": 84,
+      "concept": "culture:concert-harp-strings-47",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "music",
+        "instrument"
+      ],
+      "prompt": "Berapa senar yang dimiliki harpa konser pada umumnya?",
+      "choices": [
+        "36",
+        "40",
+        "43",
+        "47"
+      ],
+      "answer": "47",
+      "aliases": [
+        "47"
+      ],
+      "explanation": "Harpa konser standar memiliki 47 senar."
+    },
+    {
+      "id": "TRIV-0085",
+      "no": 85,
+      "concept": "culture:main-ingredient-hummus-chickpeas",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Apa bahan utama hummus?",
+      "choices": [
+        "Kacang arab",
+        "Lentil",
+        "Kacang hitam",
+        "Kacang polong"
+      ],
+      "answer": "Kacang arab",
+      "aliases": [
+        "kacang arab"
+      ],
+      "explanation": "Hummus terutama dibuat dari kacang arab dan tahini."
+    },
+    {
+      "id": "TRIV-0086",
+      "no": 86,
+      "concept": "culture:hangul-korean-alphabet",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Alfabet yang digunakan untuk menulis bahasa Korea disebut apa?",
+      "choices": [
+        "Kana",
+        "Hangul",
+        "Kiril",
+        "Devanagari"
+      ],
+      "answer": "Hangul",
+      "aliases": [
+        "hangul"
+      ],
+      "explanation": "Hangul adalah alfabet bahasa Korea."
+    },
+    {
+      "id": "TRIV-0087",
+      "no": 87,
+      "concept": "culture:ojigi-japanese-bow",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "customs"
+      ],
+      "prompt": "Ojigi adalah cara memberi salam di Jepang dengan melakukan apa?",
+      "choices": [
+        "Membungkuk",
+        "Berjabat tangan",
+        "Menempelkan kedua telapak tangan",
+        "Mencium pipi"
+      ],
+      "answer": "Membungkuk",
+      "aliases": [
+        "membungkuk"
+      ],
+      "explanation": "Ojigi berarti membungkuk sebagai salam atau tanda hormat."
+    },
+    {
+      "id": "TRIV-0088",
+      "no": 88,
+      "concept": "culture:directed-jaws-spielberg",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "film"
+      ],
+      "prompt": "Siapa sutradara film Jaws?",
+      "choices": [
+        "Martin Scorsese",
+        "Ridley Scott",
+        "James Cameron",
+        "Steven Spielberg"
+      ],
+      "answer": "Steven Spielberg",
+      "aliases": [
+        "steven spielberg"
+      ],
+      "explanation": "Steven Spielberg menyutradarai Jaws pada 1975."
+    },
+    {
+      "id": "TRIV-0089",
+      "no": 89,
+      "concept": "culture:sides-octagon-eight",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "shapes"
+      ],
+      "prompt": "Berapa sisi yang dimiliki segi delapan?",
+      "choices": [
+        "Delapan",
+        "Enam",
+        "Tujuh",
+        "Sembilan"
+      ],
+      "answer": "Delapan",
+      "aliases": [
+        "delapan"
+      ],
+      "explanation": "Segi delapan memiliki delapan sisi."
+    },
+    {
+      "id": "TRIV-0090",
+      "no": 90,
+      "concept": "culture:mixing-red-white-paint-pink",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "color"
+      ],
+      "prompt": "Warna apa yang dihasilkan dari campuran cat merah dan putih?",
+      "choices": [
+        "Oranye",
+        "Merah muda",
+        "Ungu",
+        "Cokelat"
+      ],
+      "answer": "Merah muda",
+      "aliases": [
+        "merah muda"
+      ],
+      "explanation": "Merah dicampur putih menghasilkan merah muda."
+    },
+    {
+      "id": "TRIV-0091",
+      "no": 91,
+      "concept": "culture:pinata-sweets-container",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Dalam perayaan yang diasosiasikan dengan Meksiko, pinata biasanya diisi apa lalu dipecahkan?",
+      "choices": [
+        "Air berwarna",
+        "Permen dan hadiah kecil",
+        "Bunga kering",
+        "Koin emas"
+      ],
+      "answer": "Permen dan hadiah kecil",
+      "aliases": [
+        "permen dan hadiah kecil"
+      ],
+      "explanation": "Pinata biasanya berisi permen dan hadiah kecil."
+    },
+    {
+      "id": "TRIV-0092",
+      "no": 92,
+      "concept": "culture:musical-term-allegro-fast",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Dalam musik, apa arti istilah allegro pada umumnya?",
+      "choices": [
+        "Sangat lambat",
+        "Dengan lembut",
+        "Dengan sedih",
+        "Cepat dan hidup"
+      ],
+      "answer": "Cepat dan hidup",
+      "aliases": [
+        "cepat dan hidup"
+      ],
+      "explanation": "Allegro menunjukkan tempo yang cepat dan hidup."
+    },
+    {
+      "id": "TRIV-0093",
+      "no": 93,
+      "concept": "culture:ikebana-flower-arranging",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "customs"
+      ],
+      "prompt": "Ikebana adalah seni tradisional Jepang dalam hal apa?",
+      "choices": [
+        "Melipat kertas",
+        "Merangkai bunga",
+        "Memangkas pohon mini",
+        "Menulis kaligrafi"
+      ],
+      "answer": "Merangkai bunga",
+      "aliases": [
+        "merangkai bunga"
+      ],
+      "explanation": "Ikebana adalah seni merangkai bunga dari Jepang."
+    },
+    {
+      "id": "TRIV-0094",
+      "no": 94,
+      "concept": "culture:matryoshka-nested-dolls",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Boneka kayu Rusia yang berisi boneka-boneka lebih kecil di dalamnya disebut apa?",
+      "choices": [
+        "Bunraku",
+        "Kokeshi",
+        "Matryoshka",
+        "Daruma"
+      ],
+      "answer": "Matryoshka",
+      "aliases": [
+        "matryoshka"
+      ],
+      "explanation": "Matryoshka adalah boneka bersarang dari Rusia."
+    },
+    {
+      "id": "TRIV-0095",
+      "no": 95,
+      "concept": "culture:main-herb-pesto-basil",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Herba apa yang menjadi bahan utama pesto tradisional?",
+      "choices": [
+        "Peterseli",
+        "Mint",
+        "Kemangi basil",
+        "Daun ketumbar"
+      ],
+      "answer": "Kemangi basil",
+      "aliases": [
+        "kemangi basil"
+      ],
+      "explanation": "Pesto tradisional berbahan dasar daun basil."
+    },
+    {
+      "id": "TRIV-0096",
+      "no": 96,
+      "concept": "culture:kintsugi-gold-repair-pottery",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "customs"
+      ],
+      "prompt": "Kintsugi adalah teknik tradisional Jepang untuk memperbaiki tembikar pecah dengan cara apa?",
+      "choices": [
+        "Menyambung pecahannya dengan pernis berlapis emas",
+        "Membakar ulang tembikar sampai menyatu",
+        "Menjahit pecahannya dengan benang sutra",
+        "Menutupi retakannya dengan kain berwarna"
+      ],
+      "answer": "Menyambung pecahannya dengan pernis berlapis emas",
+      "aliases": [
+        "pernis berlapis emas",
+        "menyambung dengan emas"
+      ],
+      "explanation": "Kintsugi menyambung pecahan tembikar dengan pernis yang dicampur bubuk emas, sehingga bekas retakannya tetap terlihat."
+    },
+    {
+      "id": "TRIV-0097",
+      "no": 97,
+      "concept": "culture:painted-water-lilies-monet",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "art"
+      ],
+      "prompt": "Siapa pelukis seri Water Lilies?",
+      "choices": [
+        "Claude Monet",
+        "Pierre-Auguste Renoir",
+        "Edgar Degas",
+        "Paul Cezanne"
+      ],
+      "answer": "Claude Monet",
+      "aliases": [
+        "claude monet"
+      ],
+      "explanation": "Claude Monet melukis banyak kanvas Water Lilies."
+    },
+    {
+      "id": "TRIV-0098",
+      "no": 98,
+      "concept": "culture:instrument-sets-tempo-metronome",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "music",
+        "instrument"
+      ],
+      "prompt": "Alat apa yang digunakan untuk menandai tempo musik yang stabil?",
+      "choices": [
+        "Tuner",
+        "Metronom",
+        "Amplifier",
+        "Equalizer"
+      ],
+      "answer": "Metronom",
+      "aliases": [
+        "metronom"
+      ],
+      "explanation": "Metronom berbunyi pada jumlah ketukan per menit yang diatur."
+    },
+    {
+      "id": "TRIV-0099",
+      "no": 99,
+      "concept": "culture:call-me-ishmael-moby-dick",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "literature"
+      ],
+      "prompt": "Novel apa yang diawali kalimat 'Call me Ishmael'?",
+      "choices": [
+        "The Scarlet Letter",
+        "Heart of Darkness",
+        "Moby-Dick",
+        "Treasure Island"
+      ],
+      "answer": "Moby-Dick",
+      "aliases": [
+        "moby-dick"
+      ],
+      "explanation": "Moby-Dick karya Herman Melville dibuka dengan kalimat itu."
+    },
+    {
+      "id": "TRIV-0100",
+      "no": 100,
+      "concept": "culture:official-language-austria-german",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Apa bahasa resmi nasional Austria?",
+      "choices": [
+        "Hungaria",
+        "Ceko",
+        "Slowakia",
+        "Jerman"
+      ],
+      "answer": "Jerman",
+      "aliases": [
+        "jerman"
+      ],
+      "explanation": "Bahasa Jerman adalah bahasa resmi nasional Austria."
+    },
+    {
+      "id": "TRIV-0101",
+      "no": 101,
+      "concept": "culture:tempera-egg-yolk-binder",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Pada lukisan tempera tradisional, pigmen biasanya dicampur dengan pengikat apa?",
+      "choices": [
+        "Kuning telur",
+        "Minyak biji rami",
+        "Lilin lebah",
+        "Getah arab"
+      ],
+      "answer": "Kuning telur",
+      "aliases": [
+        "kuning telur"
+      ],
+      "explanation": "Tempera tradisional memakai kuning telur sebagai pengikat pigmen."
+    },
+    {
+      "id": "TRIV-0102",
+      "no": 102,
+      "concept": "culture:impasto-thick-paint",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Apa arti impasto dalam seni lukis?",
+      "choices": [
+        "Cat diencerkan sampai benar-benar transparan",
+        "Cat dioles tebal sehingga sapuan kuas tampak menonjol",
+        "Sketsa yang hanya digambar dengan arang",
+        "Warna yang dihapus dengan pelarut"
+      ],
+      "answer": "Cat dioles tebal sehingga sapuan kuas tampak menonjol",
+      "aliases": [
+        "cat dioles tebal sehingga sapuan kuas tampak menonjol"
+      ],
+      "explanation": "Impasto membentuk tekstur yang terlihat dari cat tebal."
+    },
+    {
+      "id": "TRIV-0103",
+      "no": 103,
+      "concept": "culture:chiaroscuro-light-dark",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Chiaroscuro adalah teknik seni yang terutama berdasarkan kontras apa?",
+      "choices": [
+        "Hanya warna hangat dan sejuk",
+        "Kertas halus dan kasar",
+        "Cahaya dan bayangan",
+        "Kanvas besar dan kecil"
+      ],
+      "answer": "Cahaya dan bayangan",
+      "aliases": [
+        "cahaya dan bayangan"
+      ],
+      "explanation": "Chiaroscuro membentuk volume melalui cahaya dan bayangan yang kuat."
+    },
+    {
+      "id": "TRIV-0104",
+      "no": 104,
+      "concept": "culture:pointillism-dots",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Pointillism membentuk gambar terutama dari apa?",
+      "choices": [
+        "Potongan panjang kertas sobek",
+        "Balok kayu ukiran",
+        "Benang yang ditenun di alat tenun",
+        "Banyak titik kecil berwarna"
+      ],
+      "answer": "Banyak titik kecil berwarna",
+      "aliases": [
+        "banyak titik kecil berwarna"
+      ],
+      "explanation": "Lukisan pointillism tersusun dari titik-titik warna terpisah."
+    },
+    {
+      "id": "TRIV-0105",
+      "no": 105,
+      "concept": "culture:collage-glued-materials",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Kolase adalah karya seni yang dibuat dengan cara apa?",
+      "choices": [
+        "Menempel berbagai bahan pada suatu permukaan",
+        "Menuang logam cair ke cetakan",
+        "Membakar tanah liat di tungku",
+        "Menenun benang menjadi kain"
+      ],
+      "answer": "Menempel berbagai bahan pada suatu permukaan",
+      "aliases": [
+        "menempel berbagai bahan pada suatu permukaan"
+      ],
+      "explanation": "Kolase menyusun bahan tempelan seperti kertas dan foto."
+    },
+    {
+      "id": "TRIV-0106",
+      "no": 106,
+      "concept": "culture:lithography-flat-surface",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Litografi adalah metode cetak yang secara tradisional berdasarkan gambar pada apa?",
+      "choices": [
+        "Relief kayu yang menonjol",
+        "Batu datar atau pelat logam",
+        "Saringan berjaring halus",
+        "Balok es"
+      ],
+      "answer": "Batu datar atau pelat logam",
+      "aliases": [
+        "batu datar atau pelat logam"
+      ],
+      "explanation": "Litografi memakai batu atau pelat datar serta sifat minyak dan air yang saling menolak."
+    },
+    {
+      "id": "TRIV-0107",
+      "no": 107,
+      "concept": "culture:etching-acid-metal",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Dalam etsa, apa yang mengikis garis pada pelat logam?",
+      "choices": [
+        "Amplas",
+        "Hanya jarum panas",
+        "Asam",
+        "Uap air garam"
+      ],
+      "answer": "Asam",
+      "aliases": [
+        "asam"
+      ],
+      "explanation": "Asam mengikis garis yang terbuka pada pelat logam."
+    },
+    {
+      "id": "TRIV-0108",
+      "no": 108,
+      "concept": "culture:relief-sculpture",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Patung relief paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Figur yang digantung dengan kawat",
+        "Hanya patung yang diukir utuh dari segala sisi",
+        "Pola yang dilukis di kaca",
+        "Bentuk yang menonjol dari latar datar"
+      ],
+      "answer": "Bentuk yang menonjol dari latar datar",
+      "aliases": [
+        "bentuk yang menonjol dari latar datar"
+      ],
+      "explanation": "Bentuk relief menonjol dari permukaan latar."
+    },
+    {
+      "id": "TRIV-0109",
+      "no": 109,
+      "concept": "culture:bust-head-shoulders",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Dalam seni patung, bust biasanya menampilkan bagian tubuh apa?",
+      "choices": [
+        "Kepala dan bahu",
+        "Seluruh tubuh yang bergerak",
+        "Hanya tangan",
+        "Kaki dan telapak kaki"
+      ],
+      "answer": "Kepala dan bahu",
+      "aliases": [
+        "kepala dan bahu"
+      ],
+      "explanation": "Bust menampilkan kepala, leher, dan sebagian bahu atau dada."
+    },
+    {
+      "id": "TRIV-0110",
+      "no": 110,
+      "concept": "culture:triptych-three-panels",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Berapa panel yang membentuk triptych?",
+      "choices": [
+        "Dua",
+        "Tiga",
+        "Empat",
+        "Lima"
+      ],
+      "answer": "Tiga",
+      "aliases": [
+        "tiga"
+      ],
+      "explanation": "Triptych adalah karya dalam tiga panel."
+    },
+    {
+      "id": "TRIV-0111",
+      "no": 111,
+      "concept": "culture:still-life-objects",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Lukisan still life biasanya menggambarkan apa?",
+      "choices": [
+        "Adegan pertempuran",
+        "Kerumunan yang bergerak",
+        "Benda mati",
+        "Pemandangan bawah air"
+      ],
+      "answer": "Benda mati",
+      "aliases": [
+        "benda mati"
+      ],
+      "explanation": "Still life berfokus pada benda mati yang ditata."
+    },
+    {
+      "id": "TRIV-0112",
+      "no": 112,
+      "concept": "culture:self-portrait-artist",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Apa itu potret diri?",
+      "choices": [
+        "Hanya potret yang disalin dari foto",
+        "Pemandangan tanpa manusia",
+        "Patung orang yang tidak dikenal",
+        "Karya seni tempat seniman menggambarkan dirinya sendiri"
+      ],
+      "answer": "Karya seni tempat seniman menggambarkan dirinya sendiri",
+      "aliases": [
+        "karya seni tempat seniman menggambarkan dirinya sendiri"
+      ],
+      "explanation": "Dalam potret diri, seniman juga menjadi subjeknya."
+    },
+    {
+      "id": "TRIV-0113",
+      "no": 113,
+      "concept": "culture:palette-mixing-board",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Untuk apa pelukis memakai palet?",
+      "choices": [
+        "Menampung dan mencampur cat",
+        "Meregangkan kanvas pada rangka",
+        "Mengukur garis perspektif",
+        "Mengeringkan lukisan jadi"
+      ],
+      "answer": "Menampung dan mencampur cat",
+      "aliases": [
+        "menampung dan mencampur cat"
+      ],
+      "explanation": "Palet menampung cat untuk dicampur."
+    },
+    {
+      "id": "TRIV-0114",
+      "no": 114,
+      "concept": "culture:easel-canvas-support",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Untuk apa easel digunakan?",
+      "choices": [
+        "Mencampur pigmen dengan minyak",
+        "Menyangga kanvas atau papan saat melukis",
+        "Membingkai cetakan jadi",
+        "Menyimpan kuas dalam air"
+      ],
+      "answer": "Menyangga kanvas atau papan saat melukis",
+      "aliases": [
+        "menyangga kanvas atau papan saat melukis"
+      ],
+      "explanation": "Easel menyangga karya pada sudut yang nyaman."
+    },
+    {
+      "id": "TRIV-0115",
+      "no": 115,
+      "concept": "culture:gesso-primer",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Dalam seni lukis, gesso terutama digunakan sebagai apa?",
+      "choices": [
+        "Hanya pernis akhir yang mengilap",
+        "Pelarut untuk menghapus cat",
+        "Primer yang menyiapkan permukaan",
+        "Pigmen yang terbuat dari emas"
+      ],
+      "answer": "Primer yang menyiapkan permukaan",
+      "aliases": [
+        "primer yang menyiapkan permukaan"
+      ],
+      "explanation": "Gesso melapisi kanvas atau panel sebelum dilukis."
+    },
+    {
+      "id": "TRIV-0116",
+      "no": 116,
+      "concept": "culture:watercolor-transparent",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Cat air secara khas bersifat apa?",
+      "choices": [
+        "Buram dan dicampur lilin",
+        "Metalik dan dioles dalam keadaan cair panas",
+        "Tebal seperti tanah liat patung",
+        "Transparan dan diencerkan dengan air"
+      ],
+      "answer": "Transparan dan diencerkan dengan air",
+      "aliases": [
+        "transparan dan diencerkan dengan air"
+      ],
+      "explanation": "Cat air memakai pigmen dalam air dan biasanya transparan."
+    },
+    {
+      "id": "TRIV-0117",
+      "no": 117,
+      "concept": "culture:gouache-opaque",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Gouache berbeda dari cat air biasa terutama karena sifatnya apa?",
+      "choices": [
+        "Lebih buram atau tidak tembus cahaya",
+        "Selalu metalik",
+        "Hanya dipakai pada batu",
+        "Tidak bisa dicampur air"
+      ],
+      "answer": "Lebih buram atau tidak tembus cahaya",
+      "aliases": [
+        "lebih buram atau tidak tembus cahaya"
+      ],
+      "explanation": "Gouache adalah cat berbasis air yang buram."
+    },
+    {
+      "id": "TRIV-0118",
+      "no": 118,
+      "concept": "culture:mural-wall-painting",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Mural adalah lukisan yang dibuat langsung pada apa?",
+      "choices": [
+        "Selembar kertas kalkir",
+        "Dinding atau langit-langit",
+        "Cangkir keramik",
+        "Permadani tenun"
+      ],
+      "answer": "Dinding atau langit-langit",
+      "aliases": [
+        "dinding atau langit-langit"
+      ],
+      "explanation": "Mural dilukis pada dinding atau langit-langit."
+    },
+    {
+      "id": "TRIV-0119",
+      "no": 119,
+      "concept": "culture:mosaic-tesserae",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Gambar mosaik dibentuk dari apa?",
+      "choices": [
+        "Sapuan tinta tunggal",
+        "Lapisan lilin leleh",
+        "Potongan kecil yang disebut tesserae",
+        "Papan kayu ukiran"
+      ],
+      "answer": "Potongan kecil yang disebut tesserae",
+      "aliases": [
+        "potongan kecil yang disebut tesserae"
+      ],
+      "explanation": "Mosaik menyusun potongan kecil batu, kaca, atau ubin."
+    },
+    {
+      "id": "TRIV-0120",
+      "no": 120,
+      "concept": "culture:cubism-geometric-forms",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "visual-arts"
+      ],
+      "prompt": "Kubisme dikenal menggambarkan subjek melalui apa?",
+      "choices": [
+        "Detail fotografis yang sempurna",
+        "Hanya arsiran pastel lembut",
+        "Pola bunga berulang",
+        "Bentuk geometris yang terpecah-pecah"
+      ],
+      "answer": "Bentuk geometris yang terpecah-pecah",
+      "aliases": [
+        "bentuk geometris yang terpecah-pecah"
+      ],
+      "explanation": "Kubisme memecah subjek menjadi bidang-bidang geometris."
+    },
+    {
+      "id": "TRIV-0121",
+      "no": 121,
+      "concept": "culture:proscenium-arch",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Dalam teater, lengkung proscenium berfungsi apa?",
+      "choices": [
+        "Membingkai bukaan panggung",
+        "Hanya menyangga atap gedung teater",
+        "Menyembunyikan lubang orkestra",
+        "Menandai ruang ganti aktor"
+      ],
+      "answer": "Membingkai bukaan panggung",
+      "aliases": [
+        "membingkai bukaan panggung"
+      ],
+      "explanation": "Lengkung proscenium membingkai panggung bagi penonton."
+    },
+    {
+      "id": "TRIV-0122",
+      "no": 122,
+      "concept": "culture:soliloquy-alone-speech",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Solilokui adalah ucapan ketika seorang tokoh melakukan apa?",
+      "choices": [
+        "Beradu argumen dengan tokoh lain",
+        "Mengucapkan pikirannya keras-keras saat sendirian",
+        "Bernyanyi bersama seluruh pemain",
+        "Membacakan petunjuk panggung kepada penonton"
+      ],
+      "answer": "Mengucapkan pikirannya keras-keras saat sendirian",
+      "aliases": [
+        "mengucapkan pikirannya keras-keras saat sendirian"
+      ],
+      "explanation": "Solilokui mengungkapkan pikiran tokoh yang sendirian."
+    },
+    {
+      "id": "TRIV-0123",
+      "no": 123,
+      "concept": "culture:aside-audience-remark",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Dalam teater, aside adalah ucapan yang dimaksudkan terdengar oleh siapa?",
+      "choices": [
+        "Hanya sutradara",
+        "Semua tokoh di panggung",
+        "Penonton, bukan tokoh lain",
+        "Pemusik di lubang orkestra"
+      ],
+      "answer": "Penonton, bukan tokoh lain",
+      "aliases": [
+        "penonton, bukan tokoh lain"
+      ],
+      "explanation": "Aside ditujukan kepada penonton."
+    },
+    {
+      "id": "TRIV-0124",
+      "no": 124,
+      "concept": "culture:understudy-replacement",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Apa itu understudy dalam teater?",
+      "choices": [
+        "Orang yang menjual tiket",
+        "Petugas panggung yang memindahkan dekor",
+        "Penulis naskah",
+        "Pemain yang mempelajari peran untuk menggantikan aktor utama bila perlu"
+      ],
+      "answer": "Pemain yang mempelajari peran untuk menggantikan aktor utama bila perlu",
+      "aliases": [
+        "pemain yang mempelajari peran untuk menggantikan aktor utama bila perlu"
+      ],
+      "explanation": "Understudy siap menggantikan suatu peran."
+    },
+    {
+      "id": "TRIV-0125",
+      "no": 125,
+      "concept": "culture:blocking-stage-movement",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Dalam latihan, blocking mengacu pada apa?",
+      "choices": [
+        "Gerakan dan posisi aktor di panggung yang direncanakan",
+        "Menghafal dialog tanpa naskah",
+        "Membangun dekor dari kayu",
+        "Memilih kostum untuk tiap adegan"
+      ],
+      "answer": "Gerakan dan posisi aktor di panggung yang direncanakan",
+      "aliases": [
+        "gerakan dan posisi aktor di panggung yang direncanakan"
+      ],
+      "explanation": "Blocking mengatur ke mana aktor bergerak dan berdiri."
+    },
+    {
+      "id": "TRIV-0126",
+      "no": 126,
+      "concept": "culture:wings-offstage-sides",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Wings pada panggung teater adalah apa?",
+      "choices": [
+        "Barisan kursi terdekat dari panggung",
+        "Area di sisi panggung yang tidak terlihat penonton",
+        "Lampu yang digantung di atas penonton",
+        "Tirai di belakang aula"
+      ],
+      "answer": "Area di sisi panggung yang tidak terlihat penonton",
+      "aliases": [
+        "area di sisi panggung yang tidak terlihat penonton"
+      ],
+      "explanation": "Aktor menunggu dan masuk dari wings."
+    },
+    {
+      "id": "TRIV-0127",
+      "no": 127,
+      "concept": "culture:apron-stage-front",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Apron panggung adalah bagian yang mana?",
+      "choices": [
+        "Dinding belakang di belakang dekor",
+        "Langit-langit di atas lampu",
+        "Area depan yang menjorok ke arah penonton",
+        "Koridor menuju ruang ganti"
+      ],
+      "answer": "Area depan yang menjorok ke arah penonton",
+      "aliases": [
+        "area depan yang menjorok ke arah penonton"
+      ],
+      "explanation": "Apron adalah bagian depan panggung yang paling dekat dengan penonton."
+    },
+    {
+      "id": "TRIV-0128",
+      "no": 128,
+      "concept": "culture:matinee-afternoon",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Pertunjukan matinee biasanya berlangsung kapan?",
+      "choices": [
+        "Tengah malam",
+        "Sebelum matahari terbit",
+        "Hanya pada hari libur",
+        "Pada siang atau sore hari"
+      ],
+      "answer": "Pada siang atau sore hari",
+      "aliases": [
+        "pada siang atau sore hari"
+      ],
+      "explanation": "Matinee adalah pertunjukan siang, biasanya sore hari."
+    },
+    {
+      "id": "TRIV-0129",
+      "no": 129,
+      "concept": "culture:curtain-call-bow",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Apa yang terjadi saat curtain call?",
+      "choices": [
+        "Para pemain kembali ke panggung untuk membungkuk memberi hormat",
+        "Penonton pergi sebelum akhir",
+        "Petugas panggung membangun ulang dekor",
+        "Aktor mengulang adegan pertama"
+      ],
+      "answer": "Para pemain kembali ke panggung untuk membungkuk memberi hormat",
+      "aliases": [
+        "para pemain kembali ke panggung untuk membungkuk memberi hormat"
+      ],
+      "explanation": "Para pemain menyambut tepuk tangan saat curtain call."
+    },
+    {
+      "id": "TRIV-0130",
+      "no": 130,
+      "concept": "culture:mime-gesture-story",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Pertunjukan mime menyampaikan cerita terutama melalui apa?",
+      "choices": [
+        "Teks tertulis di layar",
+        "Gerak isyarat dan gerakan tanpa ucapan",
+        "Hanya narasi rekaman",
+        "Dekor lukisan"
+      ],
+      "answer": "Gerak isyarat dan gerakan tanpa ucapan",
+      "aliases": [
+        "gerak isyarat dan gerakan tanpa ucapan"
+      ],
+      "explanation": "Mime memakai tubuh dan ekspresi wajah, bukan kata-kata."
+    },
+    {
+      "id": "TRIV-0131",
+      "no": 131,
+      "concept": "culture:improvisation-unscripted",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Improvisasi dalam teater berarti pemain melakukan apa?",
+      "choices": [
+        "Membaca semua dialog dari buku",
+        "Mengulang adegan yang sama dalam diam",
+        "Menciptakan dialog dan aksi tanpa naskah tetap",
+        "Mengikuti tongkat konduktor"
+      ],
+      "answer": "Menciptakan dialog dan aksi tanpa naskah tetap",
+      "aliases": [
+        "menciptakan dialog dan aksi tanpa naskah tetap"
+      ],
+      "explanation": "Adegan improvisasi diciptakan pada saat itu juga."
+    },
+    {
+      "id": "TRIV-0132",
+      "no": 132,
+      "concept": "culture:props-stage-objects",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "theatre"
+      ],
+      "prompt": "Dalam teater, properti atau props adalah apa?",
+      "choices": [
+        "Tiket yang diperiksa di pintu",
+        "Kursi yang dipesan untuk kritikus",
+        "Tirai yang menutup antarbabak",
+        "Benda yang dipakai aktor di panggung"
+      ],
+      "answer": "Benda yang dipakai aktor di panggung",
+      "aliases": [
+        "benda yang dipakai aktor di panggung"
+      ],
+      "explanation": "Props adalah benda bergerak yang dipakai dalam pertunjukan."
+    },
+    {
+      "id": "TRIV-0133",
+      "no": 133,
+      "concept": "culture:plie-bend-knees",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Dalam balet, plié adalah gerakan ketika penari melakukan apa?",
+      "choices": [
+        "Menekuk lutut",
+        "Melompat dengan kaki terbelah",
+        "Berputar dengan satu kaki",
+        "Mengangkat pasangan ke atas kepala"
+      ],
+      "answer": "Menekuk lutut",
+      "aliases": [
+        "menekuk lutut"
+      ],
+      "explanation": "Plié adalah gerakan menekuk lutut."
+    },
+    {
+      "id": "TRIV-0134",
+      "no": 134,
+      "concept": "culture:pas-de-deux-dance-for-two",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Dalam balet, pas de deux adalah tarian untuk berapa penari?",
+      "choices": [
+        "Satu",
+        "Dua",
+        "Tiga",
+        "Empat"
+      ],
+      "answer": "Dua",
+      "aliases": [
+        "dua"
+      ],
+      "explanation": "Pas de deux berarti tarian untuk dua penari."
+    },
+    {
+      "id": "TRIV-0135",
+      "no": 135,
+      "concept": "culture:arabesque-leg-behind",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Dalam arabesque, penari balet meluruskan satu kaki ke mana?",
+      "choices": [
+        "Lurus ke depan setinggi bahu",
+        "Menyilang di atas lutut kaki tumpu",
+        "Ke belakang tubuh",
+        "Tertekuk di bawah tubuh"
+      ],
+      "answer": "Ke belakang tubuh",
+      "aliases": [
+        "ke belakang tubuh"
+      ],
+      "explanation": "Arabesque meluruskan satu kaki ke belakang tubuh."
+    },
+    {
+      "id": "TRIV-0136",
+      "no": 136,
+      "concept": "culture:tutu-ballet-skirt",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Tutu klasik adalah pakaian tari apa?",
+      "choices": [
+        "Sepasang sepatu tap",
+        "Jaket pemanasan",
+        "Hiasan kepala berbulu",
+        "Rok balet pendek yang kaku"
+      ],
+      "answer": "Rok balet pendek yang kaku",
+      "aliases": [
+        "rok balet pendek yang kaku"
+      ],
+      "explanation": "Tutu klasik adalah rok balet pendek dan kaku; tutu romantis lebih panjang dan lembut."
+    },
+    {
+      "id": "TRIV-0137",
+      "no": 137,
+      "concept": "culture:barre-hand-rail",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Penari balet memakai barre terutama untuk apa?",
+      "choices": [
+        "Tumpuan selama latihan pemanasan",
+        "Menandai tengah panggung",
+        "Menggantung kostum di belakang panggung",
+        "Menjaga tempo kelas"
+      ],
+      "answer": "Tumpuan selama latihan pemanasan",
+      "aliases": [
+        "tumpuan selama latihan pemanasan"
+      ],
+      "explanation": "Barre menjadi tumpuan penari selama latihan."
+    },
+    {
+      "id": "TRIV-0138",
+      "no": 138,
+      "concept": "culture:choreography-movements",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Koreografi adalah seni melakukan apa?",
+      "choices": [
+        "Menjahit kostum tari",
+        "Merancang rangkaian gerakan tari",
+        "Hanya menyusun pencahayaan panggung",
+        "Menjual tiket resital"
+      ],
+      "answer": "Merancang rangkaian gerakan tari",
+      "aliases": [
+        "merancang rangkaian gerakan tari"
+      ],
+      "explanation": "Koreografi menyusun gerakan tari."
+    },
+    {
+      "id": "TRIV-0139",
+      "no": 139,
+      "concept": "culture:pointe-shoes-toes",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Sepatu pointe memungkinkan penari balet menari bagaimana?",
+      "choices": [
+        "Hanya dengan tumit",
+        "Sambil meluncur di lantai",
+        "Di ujung jari kaki",
+        "Tanpa menyentuh tanah"
+      ],
+      "answer": "Di ujung jari kaki",
+      "aliases": [
+        "di ujung jari kaki"
+      ],
+      "explanation": "Sepatu pointe memiliki kotak ujung yang diperkuat untuk menari di ujung jari."
+    },
+    {
+      "id": "TRIV-0140",
+      "no": 140,
+      "concept": "culture:tap-dance-metal-plates",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Penari tap membuat bunyi berirama dengan apa?",
+      "choices": [
+        "Tongkat kayu di kedua tangan",
+        "Lonceng yang dijahit pada rok",
+        "Drum yang diikat di pinggang",
+        "Pelat logam pada sepatunya"
+      ],
+      "answer": "Pelat logam pada sepatunya",
+      "aliases": [
+        "pelat logam pada sepatunya"
+      ],
+      "explanation": "Sepatu tap menghentak lantai dengan pelat logam."
+    },
+    {
+      "id": "TRIV-0141",
+      "no": 141,
+      "concept": "culture:flamenco-palmas",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Dalam flamenco, palmas mengacu pada apa?",
+      "choices": [
+        "Tepukan tangan berirama",
+        "Rok panjang berumbai",
+        "Putaran dengan satu tumit",
+        "Jenis gitar"
+      ],
+      "answer": "Tepukan tangan berirama",
+      "aliases": [
+        "tepukan tangan berirama"
+      ],
+      "explanation": "Palmas adalah tepukan tangan berirama dalam flamenco."
+    },
+    {
+      "id": "TRIV-0142",
+      "no": 142,
+      "concept": "culture:tango-close-embrace",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Tango adalah tari berpasangan yang dikenal dengan pegangan apa?",
+      "choices": [
+        "Pasangan tidak pernah bersentuhan",
+        "Pelukan erat",
+        "Penari saling membelakangi",
+        "Satu pasangan duduk sepanjang tarian"
+      ],
+      "answer": "Pelukan erat",
+      "aliases": [
+        "pelukan erat"
+      ],
+      "explanation": "Pasangan tango menari dalam pelukan erat."
+    },
+    {
+      "id": "TRIV-0143",
+      "no": 143,
+      "concept": "culture:waltz-three-beats",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Tari waltz bergerak dalam pola berapa ketukan per birama?",
+      "choices": [
+        "Dua",
+        "Empat",
+        "Tiga",
+        "Enam"
+      ],
+      "answer": "Tiga",
+      "aliases": [
+        "tiga"
+      ],
+      "explanation": "Waltz berada dalam birama tiga ketukan."
+    },
+    {
+      "id": "TRIV-0144",
+      "no": 144,
+      "concept": "culture:breakdance-freeze",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dance"
+      ],
+      "prompt": "Dalam breakdance, freeze adalah apa?",
+      "choices": [
+        "Jalan perlahan membentuk lingkaran",
+        "Lompatan melewati pasangan",
+        "Ganti kostum di belakang panggung",
+        "Pose yang ditahan diam, sering bertumpu pada tangan"
+      ],
+      "answer": "Pose yang ditahan diam, sering bertumpu pada tangan",
+      "aliases": [
+        "pose yang ditahan diam, sering bertumpu pada tangan"
+      ],
+      "explanation": "Freeze adalah pose seimbang yang ditahan."
+    },
+    {
+      "id": "TRIV-0145",
+      "no": 145,
+      "concept": "culture:arch-spans-opening",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Dalam arsitektur, lengkung adalah struktur melengkung yang melakukan apa?",
+      "choices": [
+        "Membentangi bukaan dan menyalurkan beban ke sisinya",
+        "Menutup lantai dengan ubin",
+        "Mengalirkan air hujan dari atap",
+        "Membagi ruangan dengan tirai"
+      ],
+      "answer": "Membentangi bukaan dan menyalurkan beban ke sisinya",
+      "aliases": [
+        "membentangi bukaan dan menyalurkan beban ke sisinya"
+      ],
+      "explanation": "Lengkung membentangi bukaan dan menyalurkan beban ke samping."
+    },
+    {
+      "id": "TRIV-0146",
+      "no": 146,
+      "concept": "culture:dome-hemispherical-roof",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Kubah adalah atap yang bentuknya paling mirip apa?",
+      "choices": [
+        "Pelat datar",
+        "Setengah bola",
+        "Piramida curam",
+        "Terowongan panjang"
+      ],
+      "answer": "Setengah bola",
+      "aliases": [
+        "setengah bola"
+      ],
+      "explanation": "Kubah menyerupai setengah bola."
+    },
+    {
+      "id": "TRIV-0147",
+      "no": 147,
+      "concept": "culture:column-vertical-support",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Kolom pada bangunan terutama berfungsi sebagai apa?",
+      "choices": [
+        "Hanya balok horizontal",
+        "Jendela hias",
+        "Penopang vertikal",
+        "Pipa pembuangan"
+      ],
+      "answer": "Penopang vertikal",
+      "aliases": [
+        "penopang vertikal"
+      ],
+      "explanation": "Kolom menyalurkan beban secara vertikal."
+    },
+    {
+      "id": "TRIV-0148",
+      "no": 148,
+      "concept": "culture:capital-column-top",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Kapital kolom adalah bagian yang mana?",
+      "choices": [
+        "Dasarnya di lantai",
+        "Alur tengah batangnya",
+        "Ruang di antara dua kolom",
+        "Bagian atasnya, sering berhias"
+      ],
+      "answer": "Bagian atasnya, sering berhias",
+      "aliases": [
+        "bagian atasnya, sering berhias"
+      ],
+      "explanation": "Kapital berada di puncak kolom."
+    },
+    {
+      "id": "TRIV-0149",
+      "no": 149,
+      "concept": "culture:facade-building-front",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Fasad bangunan adalah apa?",
+      "choices": [
+        "Wajah depan bagian luarnya",
+        "Fondasi bawah tanahnya",
+        "Sistem drainase atapnya",
+        "Tangga dalamnya"
+      ],
+      "answer": "Wajah depan bagian luarnya",
+      "aliases": [
+        "wajah depan bagian luarnya"
+      ],
+      "explanation": "Fasad adalah bagian depan luar bangunan."
+    },
+    {
+      "id": "TRIV-0150",
+      "no": 150,
+      "concept": "culture:flying-buttress",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Penopang melayang atau flying buttress menyangga dinding dengan apa?",
+      "choices": [
+        "Kabel baja tersembunyi",
+        "Penopang melengkung di luar bangunan",
+        "Rangka jendela yang lebih tebal",
+        "Genteng atap miring"
+      ],
+      "answer": "Penopang melengkung di luar bangunan",
+      "aliases": [
+        "penopang melengkung di luar bangunan"
+      ],
+      "explanation": "Flying buttress menyalurkan gaya dorong melalui lengkung luar."
+    },
+    {
+      "id": "TRIV-0151",
+      "no": 151,
+      "concept": "culture:vault-arched-ceiling",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Dalam arsitektur, vault adalah apa?",
+      "choices": [
+        "Hanya ruang penyimpanan terkunci",
+        "Celah jendela sempit",
+        "Struktur langit-langit atau atap melengkung",
+        "Pegangan tangga"
+      ],
+      "answer": "Struktur langit-langit atau atap melengkung",
+      "aliases": [
+        "struktur langit-langit atau atap melengkung"
+      ],
+      "explanation": "Vault adalah struktur langit-langit melengkung."
+    },
+    {
+      "id": "TRIV-0152",
+      "no": 152,
+      "concept": "culture:atrium-central-space",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Atrium pada bangunan modern biasanya adalah apa?",
+      "choices": [
+        "Lantai parkir bawah tanah",
+        "Koridor layanan sempit",
+        "Tangki air di atap",
+        "Ruang terbuka besar di tengah, sering dengan skylight"
+      ],
+      "answer": "Ruang terbuka besar di tengah, sering dengan skylight",
+      "aliases": [
+        "ruang terbuka besar di tengah, sering dengan skylight"
+      ],
+      "explanation": "Atrium membawa cahaya ke ruang tengah bangunan."
+    },
+    {
+      "id": "TRIV-0153",
+      "no": 153,
+      "concept": "culture:cornice-projecting-molding",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Cornice adalah unsur arsitektur apa?",
+      "choices": [
+        "List menonjol di dekat puncak dinding atau bangunan",
+        "Lantai yang lebih rendah",
+        "Gagang pintu berbentuk cincin",
+        "Jendela yang membuka ke luar"
+      ],
+      "answer": "List menonjol di dekat puncak dinding atau bangunan",
+      "aliases": [
+        "list menonjol di dekat puncak dinding atau bangunan"
+      ],
+      "explanation": "Cornice menonjol di puncak dinding."
+    },
+    {
+      "id": "TRIV-0154",
+      "no": 154,
+      "concept": "culture:portico-columned-entrance",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Portico paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Ruang menara melingkar",
+        "Pintu masuk beratap yang disangga kolom",
+        "Lorong bawah tanah",
+        "Balkon tanpa pagar"
+      ],
+      "answer": "Pintu masuk beratap yang disangga kolom",
+      "aliases": [
+        "pintu masuk beratap yang disangga kolom"
+      ],
+      "explanation": "Portico adalah serambi berkolom di pintu masuk."
+    },
+    {
+      "id": "TRIV-0155",
+      "no": 155,
+      "concept": "culture:rotunda-circular-room",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Rotunda adalah bangunan atau ruangan berbentuk apa?",
+      "choices": [
+        "Panjang sempit seperti koridor",
+        "Segitiga dengan tiga menara",
+        "Melingkar, sering beratap kubah",
+        "Persegi tanpa jendela"
+      ],
+      "answer": "Melingkar, sering beratap kubah",
+      "aliases": [
+        "melingkar, sering beratap kubah"
+      ],
+      "explanation": "Rotunda berbentuk melingkar."
+    },
+    {
+      "id": "TRIV-0156",
+      "no": 156,
+      "concept": "culture:mezzanine-intermediate-floor",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Mezzanine adalah lantai jenis apa?",
+      "choices": [
+        "Lantai basement terendah",
+        "Lantai yang hanya terbuat dari kaca",
+        "Teras atap",
+        "Lantai antara di antara lantai utama"
+      ],
+      "answer": "Lantai antara di antara lantai utama",
+      "aliases": [
+        "lantai antara di antara lantai utama"
+      ],
+      "explanation": "Mezzanine berada di antara dua lantai utama."
+    },
+    {
+      "id": "TRIV-0157",
+      "no": 157,
+      "concept": "culture:pergola-open-framework",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Pergola adalah struktur luar ruang yang terdiri dari apa?",
+      "choices": [
+        "Rangka terbuka, sering untuk tanaman merambat",
+        "Kubah batu padat",
+        "Dinding kaca di semua sisi",
+        "Kolam yang diturunkan"
+      ],
+      "answer": "Rangka terbuka, sering untuk tanaman merambat",
+      "aliases": [
+        "rangka terbuka, sering untuk tanaman merambat"
+      ],
+      "explanation": "Pergola memberi naungan sebagian dengan rangka terbuka."
+    },
+    {
+      "id": "TRIV-0158",
+      "no": 158,
+      "concept": "culture:gothic-pointed-arch",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "architecture"
+      ],
+      "prompt": "Ciri apa yang khas pada arsitektur Gotik?",
+      "choices": [
+        "Atap datar tanpa jendela",
+        "Lengkung runcing",
+        "Kabel gantung baja",
+        "Kubah bundar di setiap menara"
+      ],
+      "answer": "Lengkung runcing",
+      "aliases": [
+        "lengkung runcing"
+      ],
+      "explanation": "Lengkung runcing adalah ciri khas desain Gotik."
+    },
+    {
+      "id": "TRIV-0159",
+      "no": 159,
+      "concept": "culture:typography-arranging-type",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Tipografi adalah seni dan teknik melakukan apa?",
+      "choices": [
+        "Mencetak foto pada logam",
+        "Merancang fasad bangunan",
+        "Menata huruf agar teks mudah dibaca dan menarik",
+        "Mencampur pigmen cat"
+      ],
+      "answer": "Menata huruf agar teks mudah dibaca dan menarik",
+      "aliases": [
+        "menata huruf agar teks mudah dibaca dan menarik"
+      ],
+      "explanation": "Tipografi menata bentuk huruf dan teks."
+    },
+    {
+      "id": "TRIV-0160",
+      "no": 160,
+      "concept": "culture:kerning-letter-pair-spacing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Dalam tipografi, kerning menyesuaikan apa?",
+      "choices": [
+        "Jarak antara baris teks",
+        "Lebar margin halaman",
+        "Ukuran semua huruf sekaligus",
+        "Jarak antara pasangan huruf tertentu"
+      ],
+      "answer": "Jarak antara pasangan huruf tertentu",
+      "aliases": [
+        "jarak antara pasangan huruf tertentu"
+      ],
+      "explanation": "Kerning menyetel jarak antara pasangan huruf."
+    },
+    {
+      "id": "TRIV-0161",
+      "no": 161,
+      "concept": "culture:leading-line-spacing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Dalam tipografi, leading mengacu pada apa?",
+      "choices": [
+        "Jarak vertikal antara baris teks",
+        "Jarak setelah titik",
+        "Ketebalan goresan huruf",
+        "Perataan judul"
+      ],
+      "answer": "Jarak vertikal antara baris teks",
+      "aliases": [
+        "jarak vertikal antara baris teks"
+      ],
+      "explanation": "Leading adalah jarak antarbaris."
+    },
+    {
+      "id": "TRIV-0162",
+      "no": 162,
+      "concept": "culture:serif-letter-strokes",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Jenis huruf serif memiliki ciri apa?",
+      "choices": [
+        "Tidak ada huruf kapital",
+        "Goresan kecil di ujung huruf",
+        "Huruf yang hanya terbuat dari lingkaran",
+        "Teks yang dibaca dari bawah ke atas"
+      ],
+      "answer": "Goresan kecil di ujung huruf",
+      "aliases": [
+        "goresan kecil di ujung huruf"
+      ],
+      "explanation": "Serif adalah goresan kecil di ujung huruf."
+    },
+    {
+      "id": "TRIV-0163",
+      "no": 163,
+      "concept": "culture:sans-serif-no-serifs",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Istilah sans-serif menggambarkan bentuk huruf yang tidak memiliki apa?",
+      "choices": [
+        "Huruf vokal",
+        "Garis lurus",
+        "Serif, goresan kecil di ujung huruf",
+        "Bentuk huruf kapital"
+      ],
+      "answer": "Serif, goresan kecil di ujung huruf",
+      "aliases": [
+        "serif, goresan kecil di ujung huruf"
+      ],
+      "explanation": "Sans-serif berarti tanpa serif."
+    },
+    {
+      "id": "TRIV-0164",
+      "no": 164,
+      "concept": "culture:logo-brand-symbol",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Logo adalah desain yang terutama digunakan untuk apa?",
+      "choices": [
+        "Menghias nomor halaman buku",
+        "Menunjukkan denah bangunan",
+        "Hanya menggantikan tanda tangan tertulis pada kontrak",
+        "Mengidentifikasi merek atau organisasi"
+      ],
+      "answer": "Mengidentifikasi merek atau organisasi",
+      "aliases": [
+        "mengidentifikasi merek atau organisasi"
+      ],
+      "explanation": "Logo mengidentifikasi merek atau organisasi secara visual."
+    },
+    {
+      "id": "TRIV-0165",
+      "no": 165,
+      "concept": "culture:grid-layout-structure",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Dalam desain grafis, grid digunakan untuk apa?",
+      "choices": [
+        "Mengatur dan meratakan elemen dalam tata letak",
+        "Mencetak warna dalam urutan tetap",
+        "Memotong foto menjadi lingkaran",
+        "Menjilid halaman menjadi buku"
+      ],
+      "answer": "Mengatur dan meratakan elemen dalam tata letak",
+      "aliases": [
+        "mengatur dan meratakan elemen dalam tata letak"
+      ],
+      "explanation": "Grid memberi struktur dan perataan pada tata letak."
+    },
+    {
+      "id": "TRIV-0166",
+      "no": 166,
+      "concept": "culture:negative-space-design",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Ruang negatif dalam desain adalah apa?",
+      "choices": [
+        "Warna yang tidak bisa dicetak",
+        "Area kosong di sekitar dan di antara subjek",
+        "Teks yang diletakkan di bawah gambar",
+        "Bayangan tergelap dalam foto"
+      ],
+      "answer": "Area kosong di sekitar dan di antara subjek",
+      "aliases": [
+        "area kosong di sekitar dan di antara subjek"
+      ],
+      "explanation": "Ruang negatif adalah area kosong yang membentuk komposisi."
+    },
+    {
+      "id": "TRIV-0167",
+      "no": 167,
+      "concept": "culture:contrast-design-difference",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Dalam desain, kontras diciptakan oleh apa?",
+      "choices": [
+        "Membuat semua elemen sama besar",
+        "Menghilangkan semua warna",
+        "Perbedaan yang jelas, seperti terang melawan gelap",
+        "Mengulang satu bentuk tanpa perubahan"
+      ],
+      "answer": "Perbedaan yang jelas, seperti terang melawan gelap",
+      "aliases": [
+        "perbedaan yang jelas, seperti terang melawan gelap"
+      ],
+      "explanation": "Kontras menonjolkan perbedaan antarelemen."
+    },
+    {
+      "id": "TRIV-0168",
+      "no": 168,
+      "concept": "culture:prototype-early-model",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "design"
+      ],
+      "prompt": "Prototipe adalah apa dalam proses desain?",
+      "choices": [
+        "Produk akhir yang dijual ke pelanggan",
+        "Hanya daftar tertulis bahan",
+        "Logo yang didaftarkan sebagai merek dagang",
+        "Model awal yang dibuat untuk menguji ide"
+      ],
+      "answer": "Model awal yang dibuat untuk menguji ide",
+      "aliases": [
+        "model awal yang dibuat untuk menguji ide"
+      ],
+      "explanation": "Prototipe memungkinkan desainer menguji ide sebelum produksi."
+    },
+    {
+      "id": "TRIV-0169",
+      "no": 169,
+      "concept": "culture:kiln-firing-clay",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Tungku kiln digunakan dalam tembikar untuk apa?",
+      "choices": [
+        "Membakar tanah liat pada suhu tinggi",
+        "Membekukan glasir pot jadi",
+        "Menggiling pigmen menjadi bubuk",
+        "Meregangkan tanah liat basah menjadi lembaran"
+      ],
+      "answer": "Membakar tanah liat pada suhu tinggi",
+      "aliases": [
+        "membakar tanah liat pada suhu tinggi"
+      ],
+      "explanation": "Kiln mengeraskan tanah liat melalui pembakaran suhu tinggi."
+    },
+    {
+      "id": "TRIV-0170",
+      "no": 170,
+      "concept": "culture:glaze-ceramic-coating",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Glasir pada keramik adalah apa?",
+      "choices": [
+        "Hanya lapisan lumpur tanah liat yang belum dibakar",
+        "Lapisan seperti kaca yang menyatu pada permukaan saat pembakaran",
+        "Cat yang dioles setelah bertahun-tahun dipakai",
+        "Pembungkus kain untuk penyimpanan"
+      ],
+      "answer": "Lapisan seperti kaca yang menyatu pada permukaan saat pembakaran",
+      "aliases": [
+        "lapisan seperti kaca yang menyatu pada permukaan saat pembakaran"
+      ],
+      "explanation": "Glasir meleleh menjadi permukaan seperti kaca di dalam kiln."
+    },
+    {
+      "id": "TRIV-0171",
+      "no": 171,
+      "concept": "culture:loom-weaving-cloth",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Alat tenun adalah perangkat yang digunakan untuk apa?",
+      "choices": [
+        "Mengukir kayu menjadi mangkuk",
+        "Melelehkan kaca untuk manik-manik",
+        "Menenun benang menjadi kain",
+        "Mengepres kertas menjadi lembaran"
+      ],
+      "answer": "Menenun benang menjadi kain",
+      "aliases": [
+        "menenun benang menjadi kain"
+      ],
+      "explanation": "Alat tenun menyilangkan benang lungsin dan pakan."
+    },
+    {
+      "id": "TRIV-0172",
+      "no": 172,
+      "concept": "culture:warp-lengthwise-threads",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Dalam menenun, benang lungsin atau warp berjalan ke arah mana pada alat tenun?",
+      "choices": [
+        "Hanya menyilang di bagian atas",
+        "Diagonal membentuk spiral",
+        "Mengelilingi tangan penenun",
+        "Memanjang dan direntangkan tegang"
+      ],
+      "answer": "Memanjang dan direntangkan tegang",
+      "aliases": [
+        "memanjang dan direntangkan tegang"
+      ],
+      "explanation": "Benang lungsin adalah benang memanjang yang direntangkan."
+    },
+    {
+      "id": "TRIV-0173",
+      "no": 173,
+      "concept": "culture:weft-crosswise-threads",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Dalam menenun, benang pakan atau weft adalah benang yang melakukan apa?",
+      "choices": [
+        "Melintas menyilang melalui benang lungsin",
+        "Tetap terentang sepanjang alat tenun",
+        "Mengikat kain jadi menjadi bundel",
+        "Mewarnai benang sebelum ditenun"
+      ],
+      "answer": "Melintas menyilang melalui benang lungsin",
+      "aliases": [
+        "melintas menyilang melalui benang lungsin"
+      ],
+      "explanation": "Benang pakan melintas di atas dan di bawah lungsin."
+    },
+    {
+      "id": "TRIV-0174",
+      "no": 174,
+      "concept": "culture:origami-paper-folding",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Origami adalah seni melakukan apa?",
+      "choices": [
+        "Memotong kaca menjadi mosaik",
+        "Melipat kertas menjadi bentuk-bentuk",
+        "Mengikat tali menjadi jaring",
+        "Menuang patung perunggu"
+      ],
+      "answer": "Melipat kertas menjadi bentuk-bentuk",
+      "aliases": [
+        "melipat kertas menjadi bentuk-bentuk"
+      ],
+      "explanation": "Origami melipat kertas menjadi bentuk; praktik modern umumnya menghindari potongan dan lem."
+    },
+    {
+      "id": "TRIV-0175",
+      "no": 175,
+      "concept": "culture:knitting-loops-needles",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Merajut atau knitting membuat kain dengan melakukan apa pada benang?",
+      "choices": [
+        "Mengikat satu simpul berulang kali",
+        "Hanya menenun pada alat tenun besar",
+        "Membentuk lengkungan yang saling mengait, biasanya dengan dua jarum",
+        "Menempel untaian berdampingan"
+      ],
+      "answer": "Membentuk lengkungan yang saling mengait, biasanya dengan dua jarum",
+      "aliases": [
+        "membentuk lengkungan yang saling mengait, biasanya dengan dua jarum"
+      ],
+      "explanation": "Knitting membentuk kain dari lengkungan yang saling mengait."
+    },
+    {
+      "id": "TRIV-0176",
+      "no": 176,
+      "concept": "culture:crochet-single-hook",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Crochet atau merenda berbeda dari knitting terutama karena memakai apa?",
+      "choices": [
+        "Dua jarum runcing",
+        "Alat tenun kayu",
+        "Mesin jahit",
+        "Satu kait atau hakpen"
+      ],
+      "answer": "Satu kait atau hakpen",
+      "aliases": [
+        "satu kait atau hakpen"
+      ],
+      "explanation": "Crochet menarik lengkungan melalui lengkungan dengan satu hakpen."
+    },
+    {
+      "id": "TRIV-0177",
+      "no": 177,
+      "concept": "culture:embroidery-stitching-fabric",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Sulaman menghias kain dengan cara apa?",
+      "choices": [
+        "Menjahit pola dengan benang",
+        "Mencetak tinta dengan stempel karet",
+        "Melelehkan lilin pada kain",
+        "Memotong lubang di sepanjang tepi"
+      ],
+      "answer": "Menjahit pola dengan benang",
+      "aliases": [
+        "menjahit pola dengan benang"
+      ],
+      "explanation": "Sulaman menambahkan hiasan jahitan pada kain."
+    },
+    {
+      "id": "TRIV-0178",
+      "no": 178,
+      "concept": "culture:blacksmith-forging-iron",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "crafts"
+      ],
+      "prompt": "Pandai besi terutama bekerja dengan cara apa?",
+      "choices": [
+        "Meniup kaca cair",
+        "Menempa besi atau baja dengan panas dan pukulan palu",
+        "Mengukir patung marmer",
+        "Menjilid buku dengan tangan"
+      ],
+      "answer": "Menempa besi atau baja dengan panas dan pukulan palu",
+      "aliases": [
+        "menempa besi atau baja dengan panas dan pukulan palu"
+      ],
+      "explanation": "Pandai besi membentuk besi dan baja yang dipanaskan."
+    },
+    {
+      "id": "TRIV-0179",
+      "no": 179,
+      "concept": "culture:synonym-similar-meaning",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Sinonim adalah kata yang memiliki hubungan apa dengan kata lain?",
+      "choices": [
+        "Makna yang berlawanan",
+        "Ejaan sama tetapi bunyi berbeda",
+        "Makna yang mirip",
+        "Tidak bermakna sama sekali"
+      ],
+      "answer": "Makna yang mirip",
+      "aliases": [
+        "makna yang mirip"
+      ],
+      "explanation": "Sinonim memiliki makna yang mirip."
+    },
+    {
+      "id": "TRIV-0180",
+      "no": 180,
+      "concept": "culture:antonym-opposite-meaning",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Antonim adalah kata dengan makna seperti apa?",
+      "choices": [
+        "Bunyi yang persis sama",
+        "Makna kedua yang tersembunyi",
+        "Hanya makna pinjaman dari bahasa lain",
+        "Makna yang berlawanan"
+      ],
+      "answer": "Makna yang berlawanan",
+      "aliases": [
+        "makna yang berlawanan"
+      ],
+      "explanation": "Antonim menyatakan makna berlawanan."
+    },
+    {
+      "id": "TRIV-0181",
+      "no": 181,
+      "concept": "culture:homophone-same-sound",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Homofon adalah kata-kata yang memiliki kesamaan apa?",
+      "choices": [
+        "Pelafalan sama tetapi makna berbeda",
+        "Ejaan dan makna sama",
+        "Hanya huruf pertama sama",
+        "Makna berlawanan"
+      ],
+      "answer": "Pelafalan sama tetapi makna berbeda",
+      "aliases": [
+        "pelafalan sama tetapi makna berbeda"
+      ],
+      "explanation": "Homofon berbunyi sama tetapi maknanya berbeda."
+    },
+    {
+      "id": "TRIV-0182",
+      "no": 182,
+      "concept": "culture:palindrome-reads-backward",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Palindrom adalah kata atau frasa yang bagaimana?",
+      "choices": [
+        "Mengandung setiap vokal dua kali",
+        "Dibaca sama dari belakang maupun depan",
+        "Berima dengan dirinya sendiri",
+        "Berubah makna saat ditulis kapital"
+      ],
+      "answer": "Dibaca sama dari belakang maupun depan",
+      "aliases": [
+        "dibaca sama dari belakang maupun depan"
+      ],
+      "explanation": "Palindrom dibaca sama secara terbalik."
+    },
+    {
+      "id": "TRIV-0183",
+      "no": 183,
+      "concept": "culture:anagram-rearranged-letters",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Anagram dibentuk dengan melakukan apa pada huruf suatu kata?",
+      "choices": [
+        "Menghilangkan semua vokal",
+        "Menggandakan setiap huruf",
+        "Menyusun ulang hurufnya menjadi kata lain",
+        "Menerjemahkannya ke alfabet lain"
+      ],
+      "answer": "Menyusun ulang hurufnya menjadi kata lain",
+      "aliases": [
+        "menyusun ulang hurufnya menjadi kata lain"
+      ],
+      "explanation": "Anagram memakai huruf yang sama dalam urutan baru."
+    },
+    {
+      "id": "TRIV-0184",
+      "no": 184,
+      "concept": "culture:acronym-initial-letters",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Akronim adalah kata yang dibentuk dari apa?",
+      "choices": [
+        "Huruf terakhir suatu kalimat",
+        "Huruf yang dipilih acak",
+        "Kata yang dibaca terbalik",
+        "Huruf awal suatu frasa"
+      ],
+      "answer": "Huruf awal suatu frasa",
+      "aliases": [
+        "huruf awal suatu frasa"
+      ],
+      "explanation": "Akronim berasal dari huruf awal kata-kata dalam frasa."
+    },
+    {
+      "id": "TRIV-0185",
+      "no": 185,
+      "concept": "culture:prefix-word-beginning",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Awalan atau prefiks ditambahkan pada bagian kata yang mana?",
+      "choices": [
+        "Awal kata",
+        "Akhir kata",
+        "Hanya tengah kata",
+        "Setelah setiap suku kata"
+      ],
+      "answer": "Awal kata",
+      "aliases": [
+        "awal kata"
+      ],
+      "explanation": "Prefiks melekat di awal kata."
+    },
+    {
+      "id": "TRIV-0186",
+      "no": 186,
+      "concept": "culture:suffix-word-ending",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Akhiran atau sufiks ditambahkan pada bagian kata yang mana?",
+      "choices": [
+        "Awal kata",
+        "Akhir kata",
+        "Sebelum huruf pertama",
+        "Hanya di antara vokal"
+      ],
+      "answer": "Akhir kata",
+      "aliases": [
+        "akhir kata"
+      ],
+      "explanation": "Sufiks melekat di akhir kata."
+    },
+    {
+      "id": "TRIV-0187",
+      "no": 187,
+      "concept": "culture:noun-person-place-thing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Dalam tata bahasa, kata benda biasanya menamai apa?",
+      "choices": [
+        "Hanya tindakan",
+        "Keterangan tentang kata kerja",
+        "Orang, tempat, benda, atau gagasan",
+        "Hubungan antarklausa"
+      ],
+      "answer": "Orang, tempat, benda, atau gagasan",
+      "aliases": [
+        "orang, tempat, benda, atau gagasan"
+      ],
+      "explanation": "Kata benda menamai orang, tempat, benda, atau gagasan."
+    },
+    {
+      "id": "TRIV-0188",
+      "no": 188,
+      "concept": "culture:verb-action-state",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Dalam tata bahasa, kata kerja biasanya menyatakan apa?",
+      "choices": [
+        "Orang atau tempat",
+        "Sifat kata benda",
+        "Tanda baca di akhir kalimat",
+        "Tindakan atau keadaan"
+      ],
+      "answer": "Tindakan atau keadaan",
+      "aliases": [
+        "tindakan atau keadaan"
+      ],
+      "explanation": "Kata kerja menyatakan tindakan atau keadaan."
+    },
+    {
+      "id": "TRIV-0189",
+      "no": 189,
+      "concept": "culture:adjective-describes-noun",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Kata sifat adalah kata yang melakukan apa?",
+      "choices": [
+        "Menjelaskan atau menerangkan kata benda atau kata ganti",
+        "Menggantikan kata kerja",
+        "Menghubungkan dua kalimat",
+        "Hanya menunjukkan kepemilikan"
+      ],
+      "answer": "Menjelaskan atau menerangkan kata benda atau kata ganti",
+      "aliases": [
+        "menjelaskan atau menerangkan kata benda atau kata ganti"
+      ],
+      "explanation": "Kata sifat menerangkan kata benda atau kata ganti."
+    },
+    {
+      "id": "TRIV-0190",
+      "no": 190,
+      "concept": "culture:apostrophe-contraction-possession",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Dalam bahasa Inggris, apostrof umumnya digunakan untuk menunjukkan apa?",
+      "choices": [
+        "Jeda yang lebih lama dari koma",
+        "Penyingkatan atau kepemilikan",
+        "Awal kutipan",
+        "Pertanyaan"
+      ],
+      "answer": "Penyingkatan atau kepemilikan",
+      "aliases": [
+        "penyingkatan atau kepemilikan"
+      ],
+      "explanation": "Dalam bahasa Inggris, apostrof menandai penyingkatan dan kepemilikan."
+    },
+    {
+      "id": "TRIV-0191",
+      "no": 191,
+      "concept": "culture:dove-peace-symbol",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "symbols"
+      ],
+      "prompt": "Merpati putih banyak digunakan sebagai simbol apa?",
+      "choices": [
+        "Perang",
+        "Kekayaan",
+        "Perdamaian",
+        "Musim dingin"
+      ],
+      "answer": "Perdamaian",
+      "aliases": [
+        "perdamaian"
+      ],
+      "explanation": "Merpati adalah simbol perdamaian yang sudah lama dikenal."
+    },
+    {
+      "id": "TRIV-0192",
+      "no": 192,
+      "concept": "culture:olive-branch-peace",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "symbols"
+      ],
+      "prompt": "Menawarkan ranting zaitun adalah isyarat yang melambangkan apa?",
+      "choices": [
+        "Tantangan untuk bersaing",
+        "Hanya keberuntungan dalam bisnis",
+        "Perpisahan selamanya",
+        "Perdamaian atau rekonsiliasi"
+      ],
+      "answer": "Perdamaian atau rekonsiliasi",
+      "aliases": [
+        "perdamaian atau rekonsiliasi"
+      ],
+      "explanation": "Ranting zaitun melambangkan perdamaian dan rekonsiliasi."
+    },
+    {
+      "id": "TRIV-0193",
+      "no": 193,
+      "concept": "culture:diwali-festival-lights",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "festivals"
+      ],
+      "prompt": "Diwali dikenal luas sebagai festival apa?",
+      "choices": [
+        "Cahaya",
+        "Layang-layang panen",
+        "Patung es",
+        "Topeng"
+      ],
+      "answer": "Cahaya",
+      "aliases": [
+        "cahaya"
+      ],
+      "explanation": "Diwali adalah festival cahaya."
+    },
+    {
+      "id": "TRIV-0194",
+      "no": 194,
+      "concept": "culture:menorah-hanukkah-candles",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "festivals"
+      ],
+      "prompt": "Selama Hanukkah, lilin dinyalakan pada benda apa?",
+      "choices": [
+        "Lentera berbentuk labu",
+        "Menorah",
+        "Kue ulang tahun",
+        "Bintang kertas"
+      ],
+      "answer": "Menorah",
+      "aliases": [
+        "menorah"
+      ],
+      "explanation": "Lilin Hanukkah dinyalakan pada menorah."
+    },
+    {
+      "id": "TRIV-0195",
+      "no": 195,
+      "concept": "culture:carnival-before-lent",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "festivals"
+      ],
+      "prompt": "Perayaan Karnaval secara tradisional berlangsung tepat sebelum masa apa?",
+      "choices": [
+        "Titik balik matahari musim panas",
+        "Bulan panen",
+        "Prapaskah atau Lent",
+        "Hanya malam Tahun Baru"
+      ],
+      "answer": "Prapaskah atau Lent",
+      "aliases": [
+        "prapaskah atau lent"
+      ],
+      "explanation": "Karnaval mendahului masa Prapaskah."
+    },
+    {
+      "id": "TRIV-0196",
+      "no": 196,
+      "concept": "culture:halloween-october-31",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "festivals"
+      ],
+      "prompt": "Halloween dirayakan pada tanggal berapa?",
+      "choices": [
+        "1 November",
+        "31 Desember",
+        "14 Februari",
+        "31 Oktober"
+      ],
+      "answer": "31 Oktober",
+      "aliases": [
+        "31 oktober"
+      ],
+      "explanation": "Halloween jatuh pada 31 Oktober."
+    },
+    {
+      "id": "TRIV-0197",
+      "no": 197,
+      "concept": "culture:four-leaf-clover-luck",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "symbols"
+      ],
+      "prompt": "Semanggi berdaun empat populer dianggap simbol apa?",
+      "choices": [
+        "Keberuntungan",
+        "Cuaca buruk",
+        "Keheningan",
+        "Kemenangan dalam pertempuran"
+      ],
+      "answer": "Keberuntungan",
+      "aliases": [
+        "keberuntungan"
+      ],
+      "explanation": "Semanggi berdaun empat dikaitkan dengan keberuntungan."
+    },
+    {
+      "id": "TRIV-0198",
+      "no": 198,
+      "concept": "culture:handshake-greeting",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "customs"
+      ],
+      "prompt": "Jabat tangan adalah isyarat adat yang digunakan untuk apa?",
+      "choices": [
+        "Menandakan bahaya",
+        "Menyapa atau menyepakati sesuatu",
+        "Menghitung sampai sepuluh",
+        "Meminta keheningan"
+      ],
+      "answer": "Menyapa atau menyepakati sesuatu",
+      "aliases": [
+        "menyapa atau menyepakati sesuatu"
+      ],
+      "explanation": "Jabat tangan menyapa orang dan mengesahkan kesepakatan."
+    },
+    {
+      "id": "TRIV-0199",
+      "no": 199,
+      "concept": "culture:bow-respect-greeting",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "customs"
+      ],
+      "prompt": "Membungkuk kepada seseorang umumnya adalah isyarat apa?",
+      "choices": [
+        "Penolakan",
+        "Kebingungan",
+        "Hormat atau sapaan",
+        "Perayaan gol"
+      ],
+      "answer": "Hormat atau sapaan",
+      "aliases": [
+        "hormat atau sapaan"
+      ],
+      "explanation": "Membungkuk menyatakan hormat atau sapaan dalam banyak budaya."
+    },
+    {
+      "id": "TRIV-0200",
+      "no": 200,
+      "concept": "culture:red-envelope-lunar-new-year",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "customs"
+      ],
+      "prompt": "Amplop merah yang diberikan saat Tahun Baru Imlek secara tradisional melambangkan apa?",
+      "choices": [
+        "Duka cita",
+        "Undangan pernikahan",
+        "Akhir olahraga musim dingin",
+        "Keberuntungan dan kemakmuran"
+      ],
+      "answer": "Keberuntungan dan kemakmuran",
+      "aliases": [
+        "keberuntungan dan kemakmuran"
+      ],
+      "explanation": "Amplop merah menyampaikan harapan keberuntungan dan kemakmuran."
+    },
+    {
+      "id": "TRIV-0201",
+      "no": 201,
+      "concept": "culture:colander-drains-pasta",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kitchen"
+      ],
+      "prompt": "Mangkuk dapur berlubang apa yang dipakai meniriskan air dari pasta matang?",
+      "choices": [
+        "Saringan pasta",
+        "Sendok sayur",
+        "Penggilas adonan",
+        "Parutan"
+      ],
+      "answer": "Saringan pasta",
+      "aliases": [
+        "saringan pasta"
+      ],
+      "explanation": "Saringan pasta berlubang sehingga air mengalir keluar sementara makanannya tertahan."
+    },
+    {
+      "id": "TRIV-0202",
+      "no": 202,
+      "concept": "culture:whisk-beats-eggs",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kitchen"
+      ],
+      "prompt": "Alat dapur berkawat melengkung apa yang dipakai mengocok telur atau mencampur adonan?",
+      "choices": [
+        "Spatula",
+        "Pengocok telur",
+        "Pengupas",
+        "Pembuka botol anggur"
+      ],
+      "answer": "Pengocok telur",
+      "aliases": [
+        "pengocok telur"
+      ],
+      "explanation": "Kawat melengkung pengocok telur membantu mengocok dan mencampur bahan dengan cepat."
+    },
+    {
+      "id": "TRIV-0203",
+      "no": 203,
+      "concept": "culture:oven-mitt-hot-pan",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kitchen"
+      ],
+      "prompt": "Sarung tangan tebal apa yang melindungi tangan saat mengambil loyang panas dari oven?",
+      "choices": [
+        "Celemek",
+        "Rak lap piring",
+        "Sarung tangan oven",
+        "Taplak meja"
+      ],
+      "answer": "Sarung tangan oven",
+      "aliases": [
+        "sarung tangan oven"
+      ],
+      "explanation": "Sarung tangan oven melindungi tangan dari panas loyang."
+    },
+    {
+      "id": "TRIV-0204",
+      "no": 204,
+      "concept": "culture:rolling-pin-flattens-dough",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kitchen"
+      ],
+      "prompt": "Alat berbentuk silinder apa yang digelindingkan di atas adonan untuk memipihkannya?",
+      "choices": [
+        "Pengocok telur",
+        "Corong",
+        "Ayak",
+        "Penggilas adonan"
+      ],
+      "answer": "Penggilas adonan",
+      "aliases": [
+        "penggilas adonan"
+      ],
+      "explanation": "Penggilas adonan memipihkan adonan menjadi lembaran yang rata."
+    },
+    {
+      "id": "TRIV-0205",
+      "no": 205,
+      "concept": "culture:tea-towel-dries-dishes",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Kain dapur apa yang dipakai untuk mengeringkan piring dan gelas setelah dicuci?",
+      "choices": [
+        "Lap dapur",
+        "Taplak meja",
+        "Handuk mandi",
+        "Sapu tangan"
+      ],
+      "answer": "Lap dapur",
+      "aliases": [
+        "lap dapur"
+      ],
+      "explanation": "Lap dapur dipakai untuk mengeringkan peralatan makan yang sudah dicuci."
+    },
+    {
+      "id": "TRIV-0206",
+      "no": 206,
+      "concept": "culture:aglet-shoelace-tip",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Apa nama ujung kecil di akhir tali sepatu?",
+      "choices": [
+        "Gesper",
+        "Aglet",
+        "Manset",
+        "Keliman"
+      ],
+      "answer": "Aglet",
+      "aliases": [
+        "aglet"
+      ],
+      "explanation": "Aglet adalah ujung keras yang membantu tali sepatu melewati lubang sepatu."
+    },
+    {
+      "id": "TRIV-0207",
+      "no": 207,
+      "concept": "culture:zipper-slider",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Bagian ritsleting apa yang bergerak di sepanjang giginya untuk membuka atau menutupnya?",
+      "choices": [
+        "Kerah",
+        "Saku",
+        "Kepala ritsleting",
+        "Lubang kancing"
+      ],
+      "answer": "Kepala ritsleting",
+      "aliases": [
+        "kepala ritsleting"
+      ],
+      "explanation": "Menarik tarikan kepala ritsleting menggerakkan kepala itu untuk menyatukan atau memisahkan gigi ritsleting."
+    },
+    {
+      "id": "TRIV-0208",
+      "no": 208,
+      "concept": "culture:clothes-hanger",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Benda apa yang menjaga bentuk kemeja saat digantung di lemari?",
+      "choices": [
+        "Jepit jemuran",
+        "Papan setrika",
+        "Keranjang cucian",
+        "Gantungan baju"
+      ],
+      "answer": "Gantungan baju",
+      "aliases": [
+        "gantungan baju"
+      ],
+      "explanation": "Gantungan baju menopang kemeja pada bagian bahunya di lemari."
+    },
+    {
+      "id": "TRIV-0209",
+      "no": 209,
+      "concept": "culture:broom-bristles-sweep",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Bagian sapu apa yang menyentuh lantai untuk menyapu debu?",
+      "choices": [
+        "Bulu sapu",
+        "Pegangan gagang",
+        "Pengait",
+        "Label"
+      ],
+      "answer": "Bulu sapu",
+      "aliases": [
+        "bulu sapu"
+      ],
+      "explanation": "Bulu sapu menyikat debu dan kotoran di lantai."
+    },
+    {
+      "id": "TRIV-0210",
+      "no": 210,
+      "concept": "culture:dustpan-collects-dirt",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Ke wadah datar apa kotoran disapu agar bisa dibuang?",
+      "choices": [
+        "Ember",
+        "Pengki",
+        "Gembor",
+        "Kotak perkakas"
+      ],
+      "answer": "Pengki",
+      "aliases": [
+        "pengki"
+      ],
+      "explanation": "Kotoran disapu ke pengki lalu dituang ke tempat sampah."
+    },
+    {
+      "id": "TRIV-0211",
+      "no": 211,
+      "concept": "culture:hammer-claw-removes-nails",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tools"
+      ],
+      "prompt": "Bagian palu cakar apa yang dipakai mencabut paku dari kayu?",
+      "choices": [
+        "Permukaan datar",
+        "Gagang",
+        "Cakar palu",
+        "Pegangan"
+      ],
+      "answer": "Cakar palu",
+      "aliases": [
+        "cakar palu"
+      ],
+      "explanation": "Cakar melengkung mencengkeram kepala paku agar bisa dicabut dengan tuas."
+    },
+    {
+      "id": "TRIV-0212",
+      "no": 212,
+      "concept": "culture:phillips-screwdriver-cross-tip",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tools"
+      ],
+      "prompt": "Ujung obeng Phillips berbentuk seperti apa?",
+      "choices": [
+        "Garis datar",
+        "Segi enam",
+        "Bintang lima sudut",
+        "Salib"
+      ],
+      "answer": "Salib",
+      "aliases": [
+        "salib"
+      ],
+      "explanation": "Ujung obeng Phillips pas dengan lekukan berbentuk salib pada sekrup Phillips."
+    },
+    {
+      "id": "TRIV-0213",
+      "no": 213,
+      "concept": "culture:wrench-turns-nuts",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tools"
+      ],
+      "prompt": "Alat apa yang mencengkeram dan memutar mur serta baut?",
+      "choices": [
+        "Kunci pas",
+        "Gergaji",
+        "Mata bor",
+        "Pahat"
+      ],
+      "answer": "Kunci pas",
+      "aliases": [
+        "kunci pas"
+      ],
+      "explanation": "Kunci pas mencengkeram mur atau baut agar bisa dikencangkan atau dilonggarkan."
+    },
+    {
+      "id": "TRIV-0214",
+      "no": 214,
+      "concept": "culture:tape-measure-length",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tools"
+      ],
+      "prompt": "Pita lentur bertanda apa yang dipakai mengukur panjang meja?",
+      "choices": [
+        "Waterpas",
+        "Meteran pita",
+        "Tang",
+        "Rol cat"
+      ],
+      "answer": "Meteran pita",
+      "aliases": [
+        "meteran pita"
+      ],
+      "explanation": "Meteran pita direntangkan sepanjang benda untuk menunjukkan panjangnya."
+    },
+    {
+      "id": "TRIV-0215",
+      "no": 215,
+      "concept": "culture:spirit-level-horizontal",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "tools"
+      ],
+      "prompt": "Alat bergelembung dalam cairan apa yang memeriksa apakah rak sudah horizontal?",
+      "choices": [
+        "Meteran pita",
+        "Palu",
+        "Waterpas",
+        "Obeng"
+      ],
+      "answer": "Waterpas",
+      "aliases": [
+        "waterpas"
+      ],
+      "explanation": "Saat gelembung berada di antara tanda, permukaannya rata."
+    },
+    {
+      "id": "TRIV-0216",
+      "no": 216,
+      "concept": "culture:ladder-rungs",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Apa nama pijakan horizontal pada tangga sandar?",
+      "choices": [
+        "Rel samping",
+        "Engsel",
+        "Roda kecil",
+        "Anak tangga"
+      ],
+      "answer": "Anak tangga",
+      "aliases": [
+        "anak tangga"
+      ],
+      "explanation": "Kita menaiki tangga dengan menginjak anak tangganya."
+    },
+    {
+      "id": "TRIV-0217",
+      "no": 217,
+      "concept": "culture:chopsticks-pair",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Sumpit biasanya dipakai sebagai sepasang yang terdiri dari berapa batang?",
+      "choices": [
+        "Dua",
+        "Satu",
+        "Tiga",
+        "Empat"
+      ],
+      "answer": "Dua",
+      "aliases": [
+        "dua"
+      ],
+      "explanation": "Sumpit adalah sepasang dua batang yang dipegang dengan satu tangan."
+    },
+    {
+      "id": "TRIV-0218",
+      "no": 218,
+      "concept": "culture:restaurant-menu",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Di restoran, daftar apa yang menunjukkan hidangan yang tersedia beserta harganya?",
+      "choices": [
+        "Struk",
+        "Menu",
+        "Buku reservasi",
+        "Daftar tamu"
+      ],
+      "answer": "Menu",
+      "aliases": [
+        "menu"
+      ],
+      "explanation": "Menu memuat makanan dan minuman yang ditawarkan restoran, biasanya beserta harga."
+    },
+    {
+      "id": "TRIV-0219",
+      "no": 219,
+      "concept": "culture:buffet-self-service",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Pada jenis makan apa tamu mengambil sendiri hidangan yang disajikan di meja panjang?",
+      "choices": [
+        "Hidangan cicip bertahap",
+        "Layanan kamar",
+        "Prasmanan",
+        "Bekal makan"
+      ],
+      "answer": "Prasmanan",
+      "aliases": [
+        "prasmanan"
+      ],
+      "explanation": "Pada prasmanan, tamu memilih dan mengambil makanan sendiri dari meja sajian."
+    },
+    {
+      "id": "TRIV-0220",
+      "no": 220,
+      "concept": "culture:brunch-late-morning",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Makan apa yang menggabungkan sarapan dan makan siang serta disantap menjelang siang?",
+      "choices": [
+        "Makan malam ringan",
+        "Camilan tengah malam",
+        "Teh sore",
+        "Brunch"
+      ],
+      "answer": "Brunch",
+      "aliases": [
+        "brunch"
+      ],
+      "explanation": "Brunch adalah makan menjelang siang yang menggabungkan sarapan dan makan siang."
+    },
+    {
+      "id": "TRIV-0221",
+      "no": 221,
+      "concept": "culture:picnic-outdoor-meal",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Apa sebutan makan di luar ruangan, sering di atas tikar di taman?",
+      "choices": [
+        "Piknik",
+        "Perjamuan resmi",
+        "Prasmanan",
+        "Lubang pemanggangan"
+      ],
+      "answer": "Piknik",
+      "aliases": [
+        "piknik"
+      ],
+      "explanation": "Piknik adalah makan santai di luar ruangan, sering di atas tikar."
+    },
+    {
+      "id": "TRIV-0222",
+      "no": 222,
+      "concept": "culture:make-a-toast-drink",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Saat orang mengangkat gelas dan menyampaikan harapan baik sebelum minum, apa yang mereka lakukan?",
+      "choices": [
+        "Reservasi",
+        "Bersulang",
+        "Memberi tip",
+        "Memesan"
+      ],
+      "answer": "Bersulang",
+      "aliases": [
+        "bersulang"
+      ],
+      "explanation": "Mengangkat gelas sambil menyampaikan harapan baik disebut bersulang."
+    },
+    {
+      "id": "TRIV-0223",
+      "no": 223,
+      "concept": "culture:appetizer-before-main",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Apa sebutan hidangan kecil yang disajikan sebelum hidangan utama?",
+      "choices": [
+        "Hidangan penutup",
+        "Saus salad pendamping",
+        "Hidangan pembuka",
+        "Nampan hiasan"
+      ],
+      "answer": "Hidangan pembuka",
+      "aliases": [
+        "hidangan pembuka"
+      ],
+      "explanation": "Hidangan pembuka disajikan sebelum hidangan utama."
+    },
+    {
+      "id": "TRIV-0224",
+      "no": 224,
+      "concept": "culture:dessert-after-main",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Hidangan apa yang biasanya manis dan disajikan di akhir makan?",
+      "choices": [
+        "Hidangan pembuka",
+        "Hidangan utama",
+        "Hidangan sup",
+        "Hidangan penutup"
+      ],
+      "answer": "Hidangan penutup",
+      "aliases": [
+        "hidangan penutup"
+      ],
+      "explanation": "Hidangan penutup adalah hidangan manis yang mengakhiri makan."
+    },
+    {
+      "id": "TRIV-0225",
+      "no": 225,
+      "concept": "culture:takeaway-food-elsewhere",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Makanan yang dibeli dari restoran untuk dimakan di tempat lain disebut apa?",
+      "choices": [
+        "Makanan bawa pulang",
+        "Makan di tempat",
+        "Layanan kamar",
+        "Prasmanan"
+      ],
+      "answer": "Makanan bawa pulang",
+      "aliases": [
+        "makanan bawa pulang"
+      ],
+      "explanation": "Makanan bawa pulang dibeli untuk dimakan di luar restoran."
+    },
+    {
+      "id": "TRIV-0226",
+      "no": 226,
+      "concept": "culture:table-reservation",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Apa yang dibuat saat memesan meja restoran lebih dulu?",
+      "choices": [
+        "Resep",
+        "Reservasi",
+        "Keluhan",
+        "Menu"
+      ],
+      "answer": "Reservasi",
+      "aliases": [
+        "reservasi"
+      ],
+      "explanation": "Memesan meja lebih dulu disebut membuat reservasi."
+    },
+    {
+      "id": "TRIV-0227",
+      "no": 227,
+      "concept": "culture:cutlery-set",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Dalam bahasa Inggris Britania, pisau, garpu, dan sendok secara bersama disebut apa?",
+      "choices": [
+        "Crockery",
+        "Glassware",
+        "Cutlery",
+        "Table linen"
+      ],
+      "answer": "Cutlery",
+      "aliases": [
+        "cutlery"
+      ],
+      "explanation": "Cutlery adalah kata kolektif untuk pisau, garpu, dan sendok."
+    },
+    {
+      "id": "TRIV-0228",
+      "no": 228,
+      "concept": "culture:corkscrew-wine-cork",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "food-culture"
+      ],
+      "prompt": "Alat apa yang menarik gabus keluar dari botol anggur?",
+      "choices": [
+        "Pembuka kaleng",
+        "Corong",
+        "Dekanter",
+        "Pembuka gabus botol"
+      ],
+      "answer": "Pembuka gabus botol",
+      "aliases": [
+        "pembuka gabus botol"
+      ],
+      "explanation": "Spiral pembuka gabus diputar masuk ke gabus untuk menariknya keluar."
+    },
+    {
+      "id": "TRIV-0229",
+      "no": 229,
+      "concept": "culture:rsvp-please-reply",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "etiquette"
+      ],
+      "prompt": "Pada undangan, apa yang diminta RSVP kepada tamu?",
+      "choices": [
+        "Membalas untuk memberi tahu bisa datang atau tidak",
+        "Membawa hadiah",
+        "Datang lebih awal",
+        "Berpakaian resmi"
+      ],
+      "answer": "Membalas untuk memberi tahu bisa datang atau tidak",
+      "aliases": [
+        "membalas untuk memberi tahu bisa datang atau tidak"
+      ],
+      "explanation": "RSVP berasal dari bahasa Prancis yang berarti 'mohon balas', meminta tamu memberi jawaban."
+    },
+    {
+      "id": "TRIV-0230",
+      "no": 230,
+      "concept": "culture:queue-wait-turn",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "etiquette"
+      ],
+      "prompt": "Apa yang dibentuk orang saat menunggu giliran dalam barisan?",
+      "choices": [
+        "Lingkaran",
+        "Antrean",
+        "Pembatas kerumunan",
+        "Parade"
+      ],
+      "answer": "Antrean",
+      "aliases": [
+        "antrean"
+      ],
+      "explanation": "Menunggu giliran secara berurutan dalam barisan disebut mengantre."
+    },
+    {
+      "id": "TRIV-0231",
+      "no": 231,
+      "concept": "culture:napkin-on-lap",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "etiquette"
+      ],
+      "prompt": "Dalam etiket makan formal, serbet biasanya diletakkan di mana saat makan?",
+      "choices": [
+        "Di atas piring",
+        "Di sandaran kursi",
+        "Di pangkuan",
+        "Di bawah gelas"
+      ],
+      "answer": "Di pangkuan",
+      "aliases": [
+        "di pangkuan"
+      ],
+      "explanation": "Serbet diletakkan di pangkuan untuk melindungi pakaian selama makan."
+    },
+    {
+      "id": "TRIV-0232",
+      "no": 232,
+      "concept": "culture:bow-greeting",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "etiquette"
+      ],
+      "prompt": "Sapaan sopan apa yang dilakukan dengan membungkukkan badan bagian atas ke depan?",
+      "choices": [
+        "Jabat tangan",
+        "Pelukan",
+        "Tos tangan",
+        "Membungkuk"
+      ],
+      "answer": "Membungkuk",
+      "aliases": [
+        "membungkuk"
+      ],
+      "explanation": "Membungkukkan badan bagian atas ke depan adalah tanda hormat."
+    },
+    {
+      "id": "TRIV-0233",
+      "no": 233,
+      "concept": "culture:birthday-candles-wish",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Dalam tradisi ulang tahun yang umum, apa yang ditiup orang yang berulang tahun, sering sambil membuat harapan?",
+      "choices": [
+        "Lilin di atas kue",
+        "Balon",
+        "Pesta confetti tembak",
+        "Kembang api di topi"
+      ],
+      "answer": "Lilin di atas kue",
+      "aliases": [
+        "lilin di atas kue"
+      ],
+      "explanation": "Lilin ulang tahun di atas kue ditiup, sering sambil membuat harapan."
+    },
+    {
+      "id": "TRIV-0234",
+      "no": 234,
+      "concept": "culture:anniversary-yearly-date",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Perayaan apa yang menandai tanggal yang sama setiap tahun, misalnya tanggal pernikahan?",
+      "choices": [
+        "Syukuran rumah baru",
+        "Hari jadi",
+        "Makan malam reuni",
+        "Acara menyambut bayi"
+      ],
+      "answer": "Hari jadi",
+      "aliases": [
+        "hari jadi"
+      ],
+      "explanation": "Hari jadi kembali pada tanggal yang sama setiap tahun."
+    },
+    {
+      "id": "TRIV-0235",
+      "no": 235,
+      "concept": "culture:housewarming-new-home",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Pesta apa yang merayakan seseorang pindah ke rumah baru?",
+      "choices": [
+        "Wisuda",
+        "Pesta perpisahan",
+        "Syukuran rumah baru",
+        "Acara menyambut bayi"
+      ],
+      "answer": "Syukuran rumah baru",
+      "aliases": [
+        "syukuran rumah baru"
+      ],
+      "explanation": "Syukuran rumah baru merayakan kepindahan ke rumah baru."
+    },
+    {
+      "id": "TRIV-0236",
+      "no": 236,
+      "concept": "culture:baby-shower-expectant-parents",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Di pesta apa teman memberi hadiah kepada calon orang tua sebelum bayi lahir?",
+      "choices": [
+        "Syukuran rumah baru",
+        "Pesta wisuda",
+        "Resepsi pernikahan",
+        "Acara menyambut bayi"
+      ],
+      "answer": "Acara menyambut bayi",
+      "aliases": [
+        "acara menyambut bayi"
+      ],
+      "explanation": "Acara menyambut bayi diadakan untuk calon orang tua, biasanya dengan hadiah untuk bayi."
+    },
+    {
+      "id": "TRIV-0237",
+      "no": 237,
+      "concept": "culture:graduation-ceremony",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Upacara apa yang merayakan siswa menyelesaikan studinya?",
+      "choices": [
+        "Upacara kelulusan",
+        "Orientasi",
+        "Pendaftaran",
+        "Rumah terbuka"
+      ],
+      "answer": "Upacara kelulusan",
+      "aliases": [
+        "upacara kelulusan"
+      ],
+      "explanation": "Upacara kelulusan menandai selesainya suatu jenjang studi."
+    },
+    {
+      "id": "TRIV-0238",
+      "no": 238,
+      "concept": "culture:thank-you-note-gift",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "etiquette"
+      ],
+      "prompt": "Pesan singkat apa yang sopan dikirim setelah menerima hadiah?",
+      "choices": [
+        "Faktur",
+        "Ucapan terima kasih",
+        "Pengingat",
+        "Keluhan"
+      ],
+      "answer": "Ucapan terima kasih",
+      "aliases": [
+        "ucapan terima kasih"
+      ],
+      "explanation": "Ucapan terima kasih menyampaikan rasa syukur atas hadiah."
+    },
+    {
+      "id": "TRIV-0239",
+      "no": 239,
+      "concept": "culture:confetti-thrown-celebration",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Apa sebutan potongan kecil kertas berwarna yang dilempar saat perayaan?",
+      "choices": [
+        "Pita hias gantung",
+        "Bendera hias segitiga",
+        "Confetti",
+        "Kertas kado"
+      ],
+      "answer": "Confetti",
+      "aliases": [
+        "confetti"
+      ],
+      "explanation": "Confetti adalah potongan kecil kertas yang dilempar saat perayaan."
+    },
+    {
+      "id": "TRIV-0240",
+      "no": 240,
+      "concept": "culture:gift-wrapping-paper",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celebrations"
+      ],
+      "prompt": "Kertas hias apa yang dipakai membungkus hadiah sebelum diberikan?",
+      "choices": [
+        "Tisu pembersih",
+        "Amplas",
+        "Kertas kalkir",
+        "Kertas kado"
+      ],
+      "answer": "Kertas kado",
+      "aliases": [
+        "kertas kado"
+      ],
+      "explanation": "Kertas kado membungkus dan menghias hadiah."
+    },
+    {
+      "id": "TRIV-0241",
+      "no": 241,
+      "concept": "culture:polka-dots-pattern",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "patterns"
+      ],
+      "prompt": "Pola bintik bulat yang tersebar merata disebut apa?",
+      "choices": [
+        "Polkadot",
+        "Garis-garis",
+        "Kotak-kotak tartan",
+        "Zigzag"
+      ],
+      "answer": "Polkadot",
+      "aliases": [
+        "polkadot"
+      ],
+      "explanation": "Polkadot adalah bintik bulat yang berulang di permukaan."
+    },
+    {
+      "id": "TRIV-0242",
+      "no": 242,
+      "concept": "culture:stripes-parallel-lines",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "patterns"
+      ],
+      "prompt": "Pola yang terdiri dari garis atau pita panjang sejajar disebut apa?",
+      "choices": [
+        "Polkadot",
+        "Garis-garis",
+        "Kotak-kotak",
+        "Pusaran"
+      ],
+      "answer": "Garis-garis",
+      "aliases": [
+        "garis-garis"
+      ],
+      "explanation": "Garis-garis adalah garis atau pita warna yang sejajar."
+    },
+    {
+      "id": "TRIV-0243",
+      "no": 243,
+      "concept": "culture:plaid-crisscross-bands",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "patterns"
+      ],
+      "prompt": "Pola apa yang memiliki pita warna horizontal dan vertikal yang saling bersilangan?",
+      "choices": [
+        "Polkadot",
+        "Garis-garis",
+        "Tartan",
+        "Gradasi ombre"
+      ],
+      "answer": "Tartan",
+      "aliases": [
+        "tartan"
+      ],
+      "explanation": "Tartan terbentuk dari pita horizontal dan vertikal yang bersilangan."
+    },
+    {
+      "id": "TRIV-0244",
+      "no": 244,
+      "concept": "culture:zigzag-sharp-turns",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "patterns"
+      ],
+      "prompt": "Pola apa yang berupa garis berbelok tajam bolak-balik?",
+      "choices": [
+        "Spiral",
+        "Garis lurus",
+        "Kotak-kotak",
+        "Zigzag"
+      ],
+      "answer": "Zigzag",
+      "aliases": [
+        "zigzag"
+      ],
+      "explanation": "Zigzag berubah arah dengan tajam berulang kali."
+    },
+    {
+      "id": "TRIV-0245",
+      "no": 245,
+      "concept": "culture:complementary-colors-opposite",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "colors"
+      ],
+      "prompt": "Pada roda warna, warna yang berhadapan langsung disebut apa?",
+      "choices": [
+        "Warna komplementer",
+        "Warna pastel",
+        "Warna netral",
+        "Warna primer"
+      ],
+      "answer": "Warna komplementer",
+      "aliases": [
+        "warna komplementer"
+      ],
+      "explanation": "Warna komplementer berada berhadapan pada roda warna."
+    },
+    {
+      "id": "TRIV-0246",
+      "no": 246,
+      "concept": "culture:pastel-pale-soft-colors",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "colors"
+      ],
+      "prompt": "Kata apa yang menggambarkan warna pucat dan lembut seperti merah muda bayi dan mint?",
+      "choices": [
+        "Neon",
+        "Pastel",
+        "Metalik",
+        "Gelap tanah"
+      ],
+      "answer": "Pastel",
+      "aliases": [
+        "pastel"
+      ],
+      "explanation": "Warna pastel berona pucat dan lembut."
+    },
+    {
+      "id": "TRIV-0247",
+      "no": 247,
+      "concept": "culture:monochrome-one-hue-shades",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "colors"
+      ],
+      "prompt": "Skema warna yang memakai nuansa terang dan gelap dari satu warna dasar disebut apa?",
+      "choices": [
+        "Pelangi",
+        "Komplementer",
+        "Monokrom",
+        "Triadik"
+      ],
+      "answer": "Monokrom",
+      "aliases": [
+        "monokrom"
+      ],
+      "explanation": "Desain monokrom memvariasikan satu warna dasar dalam terang dan gelap."
+    },
+    {
+      "id": "TRIV-0248",
+      "no": 248,
+      "concept": "culture:oval-egg-like-shape",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "shapes"
+      ],
+      "prompt": "Bentuk apa yang seperti lingkaran memanjang, mirip garis luar telur?",
+      "choices": [
+        "Persegi",
+        "Segitiga",
+        "Segi enam",
+        "Oval"
+      ],
+      "answer": "Oval",
+      "aliases": [
+        "oval"
+      ],
+      "explanation": "Oval adalah kurva tertutup memanjang seperti telur."
+    },
+    {
+      "id": "TRIV-0249",
+      "no": 249,
+      "concept": "culture:spiral-winding-curve",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "shapes"
+      ],
+      "prompt": "Bentuk apa yang melingkar mengelilingi titik pusat dan makin menjauh tiap putaran?",
+      "choices": [
+        "Spiral",
+        "Zigzag",
+        "Persegi panjang",
+        "Salib"
+      ],
+      "answer": "Spiral",
+      "aliases": [
+        "spiral"
+      ],
+      "explanation": "Spiral melengkung mengelilingi pusat sambil bergerak keluar."
+    },
+    {
+      "id": "TRIV-0250",
+      "no": 250,
+      "concept": "culture:camouflage-pattern-blend",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "patterns"
+      ],
+      "prompt": "Pola apa yang membantu pakaian menyatu dengan lingkungan alam?",
+      "choices": [
+        "Polkadot",
+        "Kamuflase",
+        "Garis tipis",
+        "Kotak gingham"
+      ],
+      "answer": "Kamuflase",
+      "aliases": [
+        "kamuflase"
+      ],
+      "explanation": "Kamuflase memakai bercak tidak beraturan untuk menyatu dengan lingkungan."
+    },
+    {
+      "id": "TRIV-0251",
+      "no": 251,
+      "concept": "culture:baker-bread-pastries",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang membuat roti dan kue kering sebagai pekerjaan?",
+      "choices": [
+        "Tukang daging",
+        "Barista",
+        "Pembuat roti",
+        "Penjahit"
+      ],
+      "answer": "Pembuat roti",
+      "aliases": [
+        "pembuat roti"
+      ],
+      "explanation": "Pembuat roti menyiapkan dan memanggang roti serta kue kering."
+    },
+    {
+      "id": "TRIV-0252",
+      "no": 252,
+      "concept": "culture:barista-coffee-drinks",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang menyiapkan dan menyajikan minuman kopi di kafe?",
+      "choices": [
+        "Ahli anggur",
+        "Kasir",
+        "Perangkai bunga",
+        "Barista"
+      ],
+      "answer": "Barista",
+      "aliases": [
+        "barista"
+      ],
+      "explanation": "Barista membuat minuman kopi seperti minuman berbasis espresso."
+    },
+    {
+      "id": "TRIV-0253",
+      "no": 253,
+      "concept": "culture:cashier-checkout-payments",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang menerima pembayaran dari pelanggan di kasir toko?",
+      "choices": [
+        "Kasir",
+        "Petugas stok saja",
+        "Satpam",
+        "Pengantar barang"
+      ],
+      "answer": "Kasir",
+      "aliases": [
+        "kasir"
+      ],
+      "explanation": "Kasir menangani pembayaran di tempat pembayaran."
+    },
+    {
+      "id": "TRIV-0254",
+      "no": 254,
+      "concept": "culture:plumber-pipes-leaks",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang memperbaiki pipa bocor dan saluran tersumbat di rumah?",
+      "choices": [
+        "Tukang listrik",
+        "Tukang ledeng",
+        "Tukang kayu",
+        "Tukang cat"
+      ],
+      "answer": "Tukang ledeng",
+      "aliases": [
+        "tukang ledeng"
+      ],
+      "explanation": "Tukang ledeng memasang dan memperbaiki pipa air serta saluran pembuangan."
+    },
+    {
+      "id": "TRIV-0255",
+      "no": 255,
+      "concept": "culture:carpenter-wooden-furniture",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang membuat dan memperbaiki furnitur serta struktur kayu?",
+      "choices": [
+        "Tukang ledeng",
+        "Penjahit",
+        "Tukang kayu",
+        "Perangkai bunga"
+      ],
+      "answer": "Tukang kayu",
+      "aliases": [
+        "tukang kayu"
+      ],
+      "explanation": "Tukang kayu bekerja dengan kayu untuk membuat dan memperbaiki benda."
+    },
+    {
+      "id": "TRIV-0256",
+      "no": 256,
+      "concept": "culture:tailor-fitted-clothing",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang membuat atau mengubah pakaian agar pas di badan seseorang?",
+      "choices": [
+        "Pembuat roti",
+        "Tukang cukur",
+        "Pembuat perhiasan",
+        "Penjahit"
+      ],
+      "answer": "Penjahit",
+      "aliases": [
+        "penjahit"
+      ],
+      "explanation": "Penjahit menyesuaikan, mengubah, dan membuat pakaian."
+    },
+    {
+      "id": "TRIV-0257",
+      "no": 257,
+      "concept": "culture:florist-arranges-flowers",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang merangkai dan menjual bunga serta buket?",
+      "choices": [
+        "Perangkai bunga",
+        "Tukang kebun saja",
+        "Pembuat roti",
+        "Apoteker"
+      ],
+      "answer": "Perangkai bunga",
+      "aliases": [
+        "perangkai bunga"
+      ],
+      "explanation": "Perangkai bunga menyusun bunga menjadi buket untuk dijual."
+    },
+    {
+      "id": "TRIV-0258",
+      "no": 258,
+      "concept": "culture:receptionist-front-desk",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang menyambut tamu dan menjawab telepon di meja depan kantor?",
+      "choices": [
+        "Petugas kebersihan",
+        "Resepsionis",
+        "Penjaga pantai",
+        "Kasir"
+      ],
+      "answer": "Resepsionis",
+      "aliases": [
+        "resepsionis"
+      ],
+      "explanation": "Resepsionis adalah kontak pertama di meja depan."
+    },
+    {
+      "id": "TRIV-0259",
+      "no": 259,
+      "concept": "culture:lifeguard-swimmer-safety",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang mengawasi perenang di kolam atau pantai agar tetap aman?",
+      "choices": [
+        "Wasit",
+        "Pelatih saja",
+        "Penjaga keselamatan renang",
+        "Pemeriksa tiket"
+      ],
+      "answer": "Penjaga keselamatan renang",
+      "aliases": [
+        "penjaga keselamatan renang"
+      ],
+      "explanation": "Penjaga keselamatan renang mengawasi perenang dan menolong orang yang kesulitan."
+    },
+    {
+      "id": "TRIV-0260",
+      "no": 260,
+      "concept": "culture:library-card-borrow-books",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "everyday"
+      ],
+      "prompt": "Kartu apa yang biasanya diperlukan untuk meminjam buku dari perpustakaan umum?",
+      "choices": [
+        "Kartu anggota perpustakaan",
+        "Kartu kredit",
+        "Kartu nama",
+        "Kartu pos"
+      ],
+      "answer": "Kartu anggota perpustakaan",
+      "aliases": [
+        "kartu anggota perpustakaan"
+      ],
+      "explanation": "Kartu anggota perpustakaan mencatat peminjaman buku."
+    },
+    {
+      "id": "TRIV-0261",
+      "no": 261,
+      "concept": "culture:veterinarian-treats-animals",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Dokter yang merawat hewan disebut apa?",
+      "choices": [
+        "Dokter hewan",
+        "Apoteker",
+        "Ahli biologi saja",
+        "Petani"
+      ],
+      "answer": "Dokter hewan",
+      "aliases": [
+        "dokter hewan"
+      ],
+      "explanation": "Dokter hewan adalah dokter untuk hewan."
+    },
+    {
+      "id": "TRIV-0262",
+      "no": 262,
+      "concept": "culture:mail-carrier-delivers-post",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "professions"
+      ],
+      "prompt": "Siapa yang mengantar surat dan paket ke rumah?",
+      "choices": [
+        "Kasir",
+        "Pengantar pos",
+        "Resepsionis",
+        "Penjaga keselamatan renang"
+      ],
+      "answer": "Pengantar pos",
+      "aliases": [
+        "pengantar pos"
+      ],
+      "explanation": "Pengantar pos mengantar kiriman ke rumah dan tempat usaha."
+    },
+    {
+      "id": "TRIV-0263",
+      "no": 263,
+      "concept": "culture:station-platform-board-train",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Di stasiun kereta, di mana penumpang menunggu untuk naik kereta?",
+      "choices": [
+        "Di landasan pacu",
+        "Di dermaga",
+        "Di peron",
+        "Di parkir terminal"
+      ],
+      "answer": "Di peron",
+      "aliases": [
+        "di peron"
+      ],
+      "explanation": "Penumpang menunggu di peron di samping rel."
+    },
+    {
+      "id": "TRIV-0264",
+      "no": 264,
+      "concept": "culture:ticket-inspector-checks",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Siapa yang memeriksa tiket penumpang di kereta atau bus?",
+      "choices": [
+        "Penyiar stasiun",
+        "Petugas bagasi",
+        "Petugas penyeberangan",
+        "Pemeriksa tiket"
+      ],
+      "answer": "Pemeriksa tiket",
+      "aliases": [
+        "pemeriksa tiket"
+      ],
+      "explanation": "Pemeriksa tiket memastikan penumpang memegang tiket yang sah."
+    },
+    {
+      "id": "TRIV-0265",
+      "no": 265,
+      "concept": "culture:pedestrian-crossing-road",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Tempat bertanda apa di jalan yang diperuntukkan bagi orang menyeberang dengan aman?",
+      "choices": [
+        "Penyeberangan pejalan kaki",
+        "Polisi tidur",
+        "Jalur bus",
+        "Petak parkir"
+      ],
+      "answer": "Penyeberangan pejalan kaki",
+      "aliases": [
+        "penyeberangan pejalan kaki"
+      ],
+      "explanation": "Penyeberangan pejalan kaki menandai tempat orang menyeberang jalan."
+    },
+    {
+      "id": "TRIV-0266",
+      "no": 266,
+      "concept": "culture:roundabout-circular-junction",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Persimpangan jalan melingkar apa yang mengarahkan lalu lintas mengelilingi pulau tengah?",
+      "choices": [
+        "Perempatan berlampu saja",
+        "Bundaran",
+        "Gerbang tol",
+        "Jalan buntu"
+      ],
+      "answer": "Bundaran",
+      "aliases": [
+        "bundaran"
+      ],
+      "explanation": "Di bundaran, lalu lintas bergerak mengelilingi pulau tengah."
+    },
+    {
+      "id": "TRIV-0267",
+      "no": 267,
+      "concept": "culture:bus-stop-waiting-place",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Apa sebutan tempat khusus penumpang menunggu bus?",
+      "choices": [
+        "Depo bus",
+        "Pangkalan taksi",
+        "Halte bus",
+        "Terminal feri"
+      ],
+      "answer": "Halte bus",
+      "aliases": [
+        "halte bus"
+      ],
+      "explanation": "Penumpang menunggu dan naik di halte bus."
+    },
+    {
+      "id": "TRIV-0268",
+      "no": 268,
+      "concept": "culture:baggage-carousel-airport",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Di bandara, di sabuk bergerak apa koper yang tiba muncul?",
+      "choices": [
+        "Garbarata",
+        "Konter check-in",
+        "Nampan keamanan",
+        "Ban berjalan bagasi"
+      ],
+      "answer": "Ban berjalan bagasi",
+      "aliases": [
+        "ban berjalan bagasi"
+      ],
+      "explanation": "Bagasi tercatat diserahkan melalui ban berjalan bagasi."
+    },
+    {
+      "id": "TRIV-0269",
+      "no": 269,
+      "concept": "culture:boarding-pass-plane",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Dokumen atau tiket di ponsel apa yang mengizinkan penumpang naik pesawat?",
+      "choices": [
+        "Kartu naik pesawat",
+        "Label bagasi saja",
+        "Voucher hotel",
+        "Karcis parkir"
+      ],
+      "answer": "Kartu naik pesawat",
+      "aliases": [
+        "kartu naik pesawat"
+      ],
+      "explanation": "Kartu naik pesawat menunjukkan detail penerbangan, dan nomor kursi bila sudah ditetapkan, serta mengizinkan naik."
+    },
+    {
+      "id": "TRIV-0270",
+      "no": 270,
+      "concept": "culture:seat-belt-passenger-safety",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Tali apa yang menahan penumpang mobil di kursinya saat berhenti mendadak?",
+      "choices": [
+        "Tali bagasi",
+        "Sabuk pengaman",
+        "Tali tas bahu",
+        "Tali derek"
+      ],
+      "answer": "Sabuk pengaman",
+      "aliases": [
+        "sabuk pengaman"
+      ],
+      "explanation": "Sabuk pengaman menahan penumpang untuk mengurangi cedera saat kecelakaan."
+    },
+    {
+      "id": "TRIV-0271",
+      "no": 271,
+      "concept": "culture:helmet-protects-head-cycling",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Penutup kepala keras apa yang melindungi kepala pesepeda saat jatuh?",
+      "choices": [
+        "Topi",
+        "Tudung",
+        "Helm",
+        "Ikat kepala"
+      ],
+      "answer": "Helm",
+      "aliases": [
+        "helm"
+      ],
+      "explanation": "Helm sepeda memberi bantalan dan melindungi kepala."
+    },
+    {
+      "id": "TRIV-0272",
+      "no": 272,
+      "concept": "culture:fare-journey-price",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "transport"
+      ],
+      "prompt": "Harga yang dibayar untuk perjalanan bus atau kereta disebut apa?",
+      "choices": [
+        "Uang jaminan",
+        "Denda",
+        "Biaya gerbang tol saja",
+        "Tarif perjalanan"
+      ],
+      "answer": "Tarif perjalanan",
+      "aliases": [
+        "tarif perjalanan"
+      ],
+      "explanation": "Tarif perjalanan adalah yang dibayar penumpang untuk bepergian."
+    },
+    {
+      "id": "TRIV-0273",
+      "no": 273,
+      "concept": "culture:receipt-proof-purchase",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Catatan kertas atau digital apa yang membuktikan barang yang dibeli dan dibayar di toko?",
+      "choices": [
+        "Struk belanja",
+        "Label harga",
+        "Daftar belanja",
+        "Kartu hadiah"
+      ],
+      "answer": "Struk belanja",
+      "aliases": [
+        "struk belanja"
+      ],
+      "explanation": "Struk belanja mencatat barang yang dibeli dan jumlah yang dibayar."
+    },
+    {
+      "id": "TRIV-0274",
+      "no": 274,
+      "concept": "culture:change-money-returned",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Saat membayar lebih dari harga, uang apa yang dikembalikan kasir?",
+      "choices": [
+        "Diskon",
+        "Kembalian",
+        "Formulir pengembalian",
+        "Tip"
+      ],
+      "answer": "Kembalian",
+      "aliases": [
+        "kembalian"
+      ],
+      "explanation": "Kembalian adalah uang yang dikembalikan saat pembayaran melebihi harga."
+    },
+    {
+      "id": "TRIV-0275",
+      "no": 275,
+      "concept": "culture:discount-price-reduction",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Pengurangan dari harga biasa suatu barang disebut apa?",
+      "choices": [
+        "Biaya tambahan",
+        "Uang jaminan",
+        "Diskon",
+        "Gaji"
+      ],
+      "answer": "Diskon",
+      "aliases": [
+        "diskon"
+      ],
+      "explanation": "Diskon menurunkan harga yang dibayar pembeli."
+    },
+    {
+      "id": "TRIV-0276",
+      "no": 276,
+      "concept": "culture:budget-income-spending-plan",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Rencana apa yang membantu seseorang menyesuaikan pengeluaran dengan penghasilan?",
+      "choices": [
+        "Struk",
+        "Daftar harga",
+        "Formulir pinjaman",
+        "Anggaran"
+      ],
+      "answer": "Anggaran",
+      "aliases": [
+        "anggaran"
+      ],
+      "explanation": "Anggaran merencanakan bagaimana penghasilan dibelanjakan dan ditabung."
+    },
+    {
+      "id": "TRIV-0277",
+      "no": 277,
+      "concept": "culture:rent-payment-home-use",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Pembayaran berkala apa yang dilakukan untuk tinggal di rumah milik orang lain?",
+      "choices": [
+        "Sewa",
+        "Cicilan kredit rumah",
+        "Uang jaminan utilitas saja",
+        "Biaya layanan saja"
+      ],
+      "answer": "Sewa",
+      "aliases": [
+        "sewa"
+      ],
+      "explanation": "Sewa dibayar berkala untuk memakai properti milik orang lain."
+    },
+    {
+      "id": "TRIV-0278",
+      "no": 278,
+      "concept": "culture:salary-regular-employee-pay",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Pembayaran tetap berkala apa yang diterima karyawan atas pekerjaannya?",
+      "choices": [
+        "Tip",
+        "Gaji",
+        "Diskon",
+        "Pengembalian dana"
+      ],
+      "answer": "Gaji",
+      "aliases": [
+        "gaji"
+      ],
+      "explanation": "Gaji adalah bayaran berkala untuk pekerjaan, sering bulanan."
+    },
+    {
+      "id": "TRIV-0279",
+      "no": 279,
+      "concept": "culture:savings-money-set-aside",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Uang yang disisihkan untuk kebutuhan masa depan, bukan dibelanjakan, disebut apa?",
+      "choices": [
+        "Utang",
+        "Kembalian",
+        "Tabungan",
+        "Sewa"
+      ],
+      "answer": "Tabungan",
+      "aliases": [
+        "tabungan"
+      ],
+      "explanation": "Tabungan adalah uang yang disisihkan untuk masa depan."
+    },
+    {
+      "id": "TRIV-0280",
+      "no": 280,
+      "concept": "culture:price-tag-item-cost",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Label kecil apa pada barang di toko yang menunjukkan harganya?",
+      "choices": [
+        "Pemindai kode batang",
+        "Struk",
+        "Keranjang belanja",
+        "Label harga"
+      ],
+      "answer": "Label harga",
+      "aliases": [
+        "label harga"
+      ],
+      "explanation": "Label harga menampilkan harga barang."
+    },
+    {
+      "id": "TRIV-0281",
+      "no": 281,
+      "concept": "culture:fortnight-two-weeks",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Istilah Inggris 'fortnight' berarti jangka waktu berapa lama?",
+      "choices": [
+        "Dua minggu",
+        "Dua hari",
+        "Dua bulan",
+        "Empat malam"
+      ],
+      "answer": "Dua minggu",
+      "aliases": [
+        "dua minggu"
+      ],
+      "explanation": "Fortnight adalah jangka waktu dua minggu."
+    },
+    {
+      "id": "TRIV-0282",
+      "no": 282,
+      "concept": "culture:quarter-past-fifteen-minutes",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Jika jam menunjukkan pukul tiga lewat seperempat, berapa menit lewat dari pukul tiga?",
+      "choices": [
+        "5 menit",
+        "15 menit",
+        "25 menit",
+        "45 menit"
+      ],
+      "answer": "15 menit",
+      "aliases": [
+        "15 menit"
+      ],
+      "explanation": "Seperempat jam adalah 15 menit."
+    },
+    {
+      "id": "TRIV-0283",
+      "no": 283,
+      "concept": "culture:half-past-thirty-minutes",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Pukul enam lewat setengah berarti berapa menit lewat dari pukul enam?",
+      "choices": [
+        "15 menit lewat pukul enam",
+        "45 menit lewat pukul enam",
+        "30 menit lewat pukul enam",
+        "6 menit lewat pukul enam"
+      ],
+      "answer": "30 menit lewat pukul enam",
+      "aliases": [
+        "30 menit lewat pukul enam"
+      ],
+      "explanation": "Setengah jam adalah 30 menit."
+    },
+    {
+      "id": "TRIV-0284",
+      "no": 284,
+      "concept": "culture:noon-midday",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Kata apa yang berarti pukul dua belas siang?",
+      "choices": [
+        "Tengah malam",
+        "Fajar",
+        "Senja",
+        "Tengah hari"
+      ],
+      "answer": "Tengah hari",
+      "aliases": [
+        "tengah hari"
+      ],
+      "explanation": "Tengah hari adalah pukul dua belas siang."
+    },
+    {
+      "id": "TRIV-0285",
+      "no": 285,
+      "concept": "culture:leap-day-february-29",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Tanggal berapa yang hanya muncul pada tahun kabisat?",
+      "choices": [
+        "29 Februari",
+        "31 April",
+        "30 Februari",
+        "1 Januari"
+      ],
+      "answer": "29 Februari",
+      "aliases": [
+        "29 februari"
+      ],
+      "explanation": "Tahun kabisat menambahkan tanggal 29 Februari."
+    },
+    {
+      "id": "TRIV-0286",
+      "no": 286,
+      "concept": "culture:decade-ten-years",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Berapa tahun dalam satu dekade?",
+      "choices": [
+        "5 tahun",
+        "10 tahun",
+        "20 tahun",
+        "100 tahun"
+      ],
+      "answer": "10 tahun",
+      "aliases": [
+        "10 tahun"
+      ],
+      "explanation": "Satu dekade adalah jangka waktu sepuluh tahun."
+    },
+    {
+      "id": "TRIV-0287",
+      "no": 287,
+      "concept": "culture:weekend-saturday-sunday",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Dua hari apa yang biasanya membentuk akhir pekan?",
+      "choices": [
+        "Jumat dan Sabtu",
+        "Minggu dan Senin",
+        "Sabtu dan Minggu",
+        "Kamis dan Jumat"
+      ],
+      "answer": "Sabtu dan Minggu",
+      "aliases": [
+        "sabtu dan minggu"
+      ],
+      "explanation": "Akhir pekan biasanya Sabtu dan Minggu."
+    },
+    {
+      "id": "TRIV-0288",
+      "no": 288,
+      "concept": "culture:september-thirty-days",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Berapa hari dalam bulan September?",
+      "choices": [
+        "28 hari",
+        "29 hari",
+        "31 hari",
+        "30 hari"
+      ],
+      "answer": "30 hari",
+      "aliases": [
+        "30 hari"
+      ],
+      "explanation": "September adalah salah satu bulan dengan tiga puluh hari."
+    },
+    {
+      "id": "TRIV-0289",
+      "no": 289,
+      "concept": "culture:idiom-break-the-ice",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Apa arti idiom Inggris 'break the ice' di sebuah pesta?",
+      "choices": [
+        "Memulai obrolan dan mencairkan kecanggungan",
+        "Menyajikan minuman dingin",
+        "Mengakhiri pesta lebih awal",
+        "Menari melingkar"
+      ],
+      "answer": "Memulai obrolan dan mencairkan kecanggungan",
+      "aliases": [
+        "memulai obrolan dan mencairkan kecanggungan"
+      ],
+      "explanation": "Break the ice berarti membuat orang mulai mengobrol dengan nyaman."
+    },
+    {
+      "id": "TRIV-0290",
+      "no": 290,
+      "concept": "culture:idiom-piece-of-cake",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Jika suatu tugas disebut 'a piece of cake', bagaimana tugas itu?",
+      "choices": [
+        "Sangat manis",
+        "Sangat mudah",
+        "Sangat berantakan",
+        "Sangat mahal"
+      ],
+      "answer": "Sangat mudah",
+      "aliases": [
+        "sangat mudah"
+      ],
+      "explanation": "A piece of cake berarti sesuatu yang sangat mudah dilakukan."
+    },
+    {
+      "id": "TRIV-0291",
+      "no": 291,
+      "concept": "culture:idiom-under-the-weather",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Apa arti 'feeling under the weather'?",
+      "choices": [
+        "Merasa kedinginan di luar",
+        "Merasa mengantuk siang hari",
+        "Merasa agak sakit",
+        "Merasa tersesat saat hujan"
+      ],
+      "answer": "Merasa agak sakit",
+      "aliases": [
+        "merasa agak sakit"
+      ],
+      "explanation": "Under the weather berarti merasa tidak enak badan."
+    },
+    {
+      "id": "TRIV-0292",
+      "no": 292,
+      "concept": "culture:idiom-hit-the-books",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Apa yang dilakukan siswa saat 'hit the books'?",
+      "choices": [
+        "Membuang buku",
+        "Membeli buku baru",
+        "Menutup perpustakaan",
+        "Mulai belajar"
+      ],
+      "answer": "Mulai belajar",
+      "aliases": [
+        "mulai belajar"
+      ],
+      "explanation": "Hit the books berarti mulai belajar dengan serius."
+    },
+    {
+      "id": "TRIV-0293",
+      "no": 293,
+      "concept": "culture:idiom-cost-arm-and-leg",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Jika sesuatu 'costs an arm and a leg', bagaimana harganya?",
+      "choices": [
+        "Sangat mahal",
+        "Sangat murah",
+        "Gratis untuk anggota",
+        "Hanya dibayar cicilan"
+      ],
+      "answer": "Sangat mahal",
+      "aliases": [
+        "sangat mahal"
+      ],
+      "explanation": "Costs an arm and a leg berarti sangat mahal."
+    },
+    {
+      "id": "TRIV-0294",
+      "no": 294,
+      "concept": "culture:idiom-once-in-blue-moon",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Sesuatu yang terjadi 'once in a blue moon' terjadi seberapa sering?",
+      "choices": [
+        "Setiap malam",
+        "Sangat jarang",
+        "Seminggu sekali",
+        "Hanya di musim dingin"
+      ],
+      "answer": "Sangat jarang",
+      "aliases": [
+        "sangat jarang"
+      ],
+      "explanation": "Once in a blue moon berarti sangat jarang."
+    },
+    {
+      "id": "TRIV-0295",
+      "no": 295,
+      "concept": "culture:idiom-spill-the-beans",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Apa arti 'spill the beans'?",
+      "choices": [
+        "Memasak makan malam",
+        "Membuat dapur berantakan",
+        "Membocorkan rahasia",
+        "Menceritakan lelucon"
+      ],
+      "answer": "Membocorkan rahasia",
+      "aliases": [
+        "membocorkan rahasia"
+      ],
+      "explanation": "Spill the beans berarti membocorkan informasi rahasia."
+    },
+    {
+      "id": "TRIV-0296",
+      "no": 296,
+      "concept": "culture:idiom-raining-cats-and-dogs",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "idioms"
+      ],
+      "prompt": "Jika 'raining cats and dogs', bagaimana cuacanya?",
+      "choices": [
+        "Gerimis ringan",
+        "Salju turun lembut",
+        "Berangin tapi kering",
+        "Hujan sangat deras"
+      ],
+      "answer": "Hujan sangat deras",
+      "aliases": [
+        "hujan sangat deras"
+      ],
+      "explanation": "Raining cats and dogs berarti hujan sangat deras."
+    },
+    {
+      "id": "TRIV-0297",
+      "no": 297,
+      "concept": "culture:synonym-rapid-fast",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-meanings"
+      ],
+      "prompt": "Kata Inggris apa yang paling dekat artinya dengan 'rapid'?",
+      "choices": [
+        "Fast",
+        "Slow",
+        "Quiet",
+        "Heavy"
+      ],
+      "answer": "Fast",
+      "aliases": [
+        "fast"
+      ],
+      "explanation": "Rapid dan fast sama-sama menggambarkan kecepatan tinggi."
+    },
+    {
+      "id": "TRIV-0298",
+      "no": 298,
+      "concept": "culture:antonym-generous-stingy",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-meanings"
+      ],
+      "prompt": "Kata Inggris apa yang berlawanan arti dengan 'generous' (dermawan)?",
+      "choices": [
+        "Kind",
+        "Stingy",
+        "Helpful",
+        "Cheerful"
+      ],
+      "answer": "Stingy",
+      "aliases": [
+        "stingy"
+      ],
+      "explanation": "Stingy, enggan memberi, berlawanan dengan generous yang dermawan."
+    },
+    {
+      "id": "TRIV-0299",
+      "no": 299,
+      "concept": "culture:prefix-un-means-not",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-meanings"
+      ],
+      "prompt": "Pada kata seperti 'unhappy' dan 'unfair', apa arti awalan 'un-'?",
+      "choices": [
+        "Lagi",
+        "Sebelum",
+        "Tidak",
+        "Sangat"
+      ],
+      "answer": "Tidak",
+      "aliases": [
+        "tidak"
+      ],
+      "explanation": "Awalan un- sering berarti tidak, seperti pada unhappy."
+    },
+    {
+      "id": "TRIV-0300",
+      "no": 300,
+      "concept": "culture:homophones-flour-flower",
+      "category": "trivia-culture",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-meanings"
+      ],
+      "prompt": "Pasangan kata Inggris apa yang bunyinya sama tetapi artinya berbeda?",
+      "choices": [
+        "Table dan chair",
+        "Happy dan sad",
+        "Book dan books",
+        "Flour dan flower"
+      ],
+      "answer": "Flour dan flower",
+      "aliases": [
+        "flour dan flower"
+      ],
+      "explanation": "Flour dan flower adalah homofon: bunyi sama, arti berbeda."
+    }
+  ]
+}

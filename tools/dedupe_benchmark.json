@@ -1,0 +1,266 @@
+[
+  {
+    "expect": "duplicate",
+    "note": "octopus paraphrase",
+    "candidate": {
+      "category": "fun-facts",
+      "concept": "fact:sea-animal-three-hearts",
+      "prompt": "The sea animal called an octopus possesses three hearts.",
+      "answer": "",
+      "aliases": [],
+      "tags": [
+        "animal"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "octopus paraphrase in Indonesian",
+    "candidate": {
+      "category": "fun-facts",
+      "concept": "fact:gurita-tiga-jantung",
+      "prompt": "An octopus has three hearts.",
+      "answer": "",
+      "aliases": [],
+      "tags": [
+        "animal"
+      ],
+      "id": {
+        "prompt": "Gurita memiliki tiga jantung yang memompa darah ke seluruh tubuhnya.",
+        "answer": ""
+      }
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "rendang guess again",
+    "candidate": {
+      "category": "guess-food",
+      "concept": "food:rendang-again",
+      "prompt": "Which Indonesian beef dish is slow-cooked in coconut milk and spices until dry?",
+      "answer": "Rendang",
+      "aliases": [
+        "rendang"
+      ],
+      "tags": [
+        "indonesia"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "hottest planet again",
+    "candidate": {
+      "category": "trivia-science",
+      "concept": "science:venus-hottest",
+      "prompt": "Which planet is the hottest in the solar system?",
+      "answer": "Venus",
+      "aliases": [
+        "venus"
+      ],
+      "tags": [
+        "space"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "largest ocean again",
+    "candidate": {
+      "category": "trivia-geography",
+      "concept": "geography:biggest-ocean",
+      "prompt": "What is the largest ocean on Earth?",
+      "answer": "Pacific Ocean",
+      "aliases": [
+        "pacific"
+      ],
+      "tags": [
+        "ocean"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "capital of Indonesia again",
+    "candidate": {
+      "category": "guess-capital",
+      "concept": "capital:jakarta-city",
+      "prompt": "What is the capital city of Indonesia?",
+      "answer": "Jakarta",
+      "aliases": [
+        "jakarta"
+      ],
+      "tags": [
+        "asia"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "skin largest organ again",
+    "candidate": {
+      "category": "fun-facts",
+      "concept": "fact:skin-biggest-organ",
+      "prompt": "Human skin is the largest organ of the body.",
+      "answer": "",
+      "aliases": [],
+      "tags": [
+        "body"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "206 bones again",
+    "candidate": {
+      "category": "true-or-false",
+      "concept": "statement:adult-bones-206",
+      "prompt": "An adult human body usually has 206 bones.",
+      "answer": "True",
+      "aliases": [
+        "true"
+      ],
+      "tags": [
+        "body"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "Sahara largest hot desert again",
+    "candidate": {
+      "category": "fun-facts",
+      "concept": "fact:sahara-biggest-hot-desert",
+      "prompt": "The Sahara is the largest hot desert in the world.",
+      "answer": "",
+      "aliases": [],
+      "tags": [
+        "geography"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "water boils 100 again",
+    "candidate": {
+      "category": "trivia-science",
+      "concept": "science:water-boiling-point",
+      "prompt": "At sea level, at what temperature does water boil in degrees Celsius?",
+      "answer": "100 degrees Celsius",
+      "aliases": [
+        "100"
+      ],
+      "tags": [
+        "physics"
+      ]
+    }
+  },
+  {
+    "expect": "duplicate",
+    "note": "elephant largest land animal style",
+    "candidate": {
+      "category": "guess-animal",
+      "concept": "animal:elephant-again",
+      "prompt": "Which huge land animal has a long trunk, big ears, and tusks?",
+      "answer": "Elephant",
+      "aliases": [
+        "elephant"
+      ],
+      "tags": [
+        "mammal"
+      ]
+    }
+  },
+  {
+    "expect": "new",
+    "note": "pearlfish shelter",
+    "candidate": {
+      "category": "fun-facts",
+      "concept": "fact:pearl-fish-lives-in-sea-cucumber",
+      "prompt": "A small fish called a pearlfish sometimes lives inside a sea cucumber for shelter.",
+      "answer": "",
+      "aliases": [],
+      "tags": [
+        "animal"
+      ]
+    }
+  },
+  {
+    "expect": "new",
+    "note": "glass harmonica instrument",
+    "candidate": {
+      "category": "guess-instrument",
+      "concept": "instrument:glass-harmonica",
+      "prompt": "Which instrument invented by Benjamin Franklin makes sound from spinning glass bowls touched with wet fingers?",
+      "answer": "Glass harmonica",
+      "aliases": [
+        "glass harmonica"
+      ],
+      "tags": [
+        "music"
+      ]
+    }
+  },
+  {
+    "expect": "new",
+    "note": "khachapuri food",
+    "candidate": {
+      "category": "guess-food",
+      "concept": "food:khachapuri",
+      "prompt": "Which Georgian cheese-filled bread is often shaped like a boat with an egg yolk in the middle?",
+      "answer": "Khachapuri",
+      "aliases": [
+        "khachapuri"
+      ],
+      "tags": [
+        "georgia"
+      ]
+    }
+  },
+  {
+    "expect": "new",
+    "note": "vaquita porpoise",
+    "candidate": {
+      "category": "trivia-animals",
+      "concept": "animals:vaquita-smallest-porpoise-gulf-california",
+      "prompt": "Which tiny porpoise found only in the northern Gulf of California is among the rarest marine mammals?",
+      "answer": "Vaquita",
+      "aliases": [
+        "vaquita"
+      ],
+      "tags": [
+        "ocean"
+      ]
+    }
+  },
+  {
+    "expect": "new",
+    "note": "nyckelharpa instrument",
+    "candidate": {
+      "category": "guess-instrument",
+      "concept": "instrument:nyckelharpa",
+      "prompt": "Which Swedish folk instrument is played with a bow while keys press strings from the side?",
+      "answer": "Nyckelharpa",
+      "aliases": [
+        "nyckelharpa"
+      ],
+      "tags": [
+        "music"
+      ]
+    }
+  },
+  {
+    "expect": "new",
+    "note": "saola forest antelope",
+    "candidate": {
+      "category": "fun-facts",
+      "concept": "fact:saola-rare-forest-antelope-vietnam-laos",
+      "prompt": "The saola is a rare forest antelope found only in the mountains of Vietnam and Laos.",
+      "answer": "",
+      "aliases": [],
+      "tags": [
+        "animal"
+      ]
+    }
+  }
+]

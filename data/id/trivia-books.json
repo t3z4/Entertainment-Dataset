@@ -1,0 +1,3608 @@
+{
+  "locale": "id",
+  "category": "trivia-books",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "TBOOK-0001",
+      "no": 1,
+      "concept": "books:harry-potter-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Siapa penulis seri Harry Potter?",
+      "choices": [
+        "J.R.R. Tolkien",
+        "C.S. Lewis",
+        "Roald Dahl",
+        "J.K. Rowling"
+      ],
+      "answer": "J.K. Rowling",
+      "aliases": [
+        "j.k. rowling"
+      ],
+      "explanation": "J.K. Rowling adalah penulis seri Harry Potter."
+    },
+    {
+      "id": "TBOOK-0002",
+      "no": 2,
+      "concept": "books:the-hobbit-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Siapa penulis novel The Hobbit?",
+      "choices": [
+        "George R.R. Martin",
+        "J.R.R. Tolkien",
+        "Terry Pratchett",
+        "J.K. Rowling"
+      ],
+      "answer": "J.R.R. Tolkien",
+      "aliases": [
+        "j.r.r. tolkien"
+      ],
+      "explanation": "The Hobbit ditulis oleh J.R.R. Tolkien."
+    },
+    {
+      "id": "TBOOK-0003",
+      "no": 3,
+      "concept": "books:pride-and-prejudice-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Pride and Prejudice?",
+      "choices": [
+        "Mary Shelley",
+        "Jane Austen",
+        "Charlotte Bronte",
+        "Emily Bronte"
+      ],
+      "answer": "Jane Austen",
+      "aliases": [
+        "jane austen"
+      ],
+      "explanation": "Pride and Prejudice adalah karya Jane Austen."
+    },
+    {
+      "id": "TBOOK-0004",
+      "no": 4,
+      "concept": "books:nineteen-eighty-four-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "dystopia"
+      ],
+      "prompt": "Siapa penulis novel 1984?",
+      "choices": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "George Orwell",
+        "Franz Kafka"
+      ],
+      "answer": "George Orwell",
+      "aliases": [
+        "george orwell"
+      ],
+      "explanation": "Novel 1984 ditulis oleh George Orwell."
+    },
+    {
+      "id": "TBOOK-0005",
+      "no": 5,
+      "concept": "books:sherlock-holmes-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Siapa pencipta tokoh Sherlock Holmes?",
+      "choices": [
+        "Edgar Allan Poe",
+        "G.K. Chesterton",
+        "Agatha Christie",
+        "Arthur Conan Doyle"
+      ],
+      "answer": "Arthur Conan Doyle",
+      "aliases": [
+        "arthur conan doyle"
+      ],
+      "explanation": "Sherlock Holmes diciptakan oleh Arthur Conan Doyle."
+    },
+    {
+      "id": "TBOOK-0006",
+      "no": 6,
+      "concept": "books:alice-wonderland-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis Alice's Adventures in Wonderland?",
+      "choices": [
+        "L. Frank Baum",
+        "Lewis Carroll",
+        "J.M. Barrie",
+        "A.A. Milne"
+      ],
+      "answer": "Lewis Carroll",
+      "aliases": [
+        "lewis carroll"
+      ],
+      "explanation": "Buku itu ditulis oleh Lewis Carroll."
+    },
+    {
+      "id": "TBOOK-0007",
+      "no": 7,
+      "concept": "books:moby-dick-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Moby-Dick?",
+      "choices": [
+        "Nathaniel Hawthorne",
+        "Mark Twain",
+        "Herman Melville",
+        "Ernest Hemingway"
+      ],
+      "answer": "Herman Melville",
+      "aliases": [
+        "herman melville"
+      ],
+      "explanation": "Moby-Dick adalah karya Herman Melville."
+    },
+    {
+      "id": "TBOOK-0008",
+      "no": 8,
+      "concept": "books:great-gatsby-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis The Great Gatsby?",
+      "choices": [
+        "William Faulkner",
+        "John Steinbeck",
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald"
+      ],
+      "answer": "F. Scott Fitzgerald",
+      "aliases": [
+        "f. scott fitzgerald"
+      ],
+      "explanation": "The Great Gatsby ditulis oleh F. Scott Fitzgerald."
+    },
+    {
+      "id": "TBOOK-0009",
+      "no": 9,
+      "concept": "books:to-kill-a-mockingbird-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis To Kill a Mockingbird?",
+      "choices": [
+        "Harper Lee",
+        "Carson McCullers",
+        "Truman Capote",
+        "Flannery O'Connor"
+      ],
+      "answer": "Harper Lee",
+      "aliases": [
+        "harper lee"
+      ],
+      "explanation": "Novel itu adalah karya Harper Lee."
+    },
+    {
+      "id": "TBOOK-0010",
+      "no": 10,
+      "concept": "books:jane-eyre-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Jane Eyre?",
+      "choices": [
+        "Emily Bronte",
+        "Anne Bronte",
+        "Charlotte Bronte",
+        "Jane Austen"
+      ],
+      "answer": "Charlotte Bronte",
+      "aliases": [
+        "charlotte bronte"
+      ],
+      "explanation": "Jane Eyre ditulis oleh Charlotte Bronte."
+    },
+    {
+      "id": "TBOOK-0011",
+      "no": 11,
+      "concept": "books:wuthering-heights-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Wuthering Heights?",
+      "choices": [
+        "Anne Bronte",
+        "Emily Bronte",
+        "Elizabeth Gaskell",
+        "Charlotte Bronte"
+      ],
+      "answer": "Emily Bronte",
+      "aliases": [
+        "emily bronte"
+      ],
+      "explanation": "Wuthering Heights adalah karya Emily Bronte."
+    },
+    {
+      "id": "TBOOK-0012",
+      "no": 12,
+      "concept": "books:frankenstein-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Frankenstein?",
+      "choices": [
+        "H.G. Wells",
+        "Mary Shelley",
+        "Bram Stoker",
+        "Robert Louis Stevenson"
+      ],
+      "answer": "Mary Shelley",
+      "aliases": [
+        "mary shelley"
+      ],
+      "explanation": "Frankenstein ditulis oleh Mary Shelley."
+    },
+    {
+      "id": "TBOOK-0013",
+      "no": 13,
+      "concept": "books:dracula-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "horror"
+      ],
+      "prompt": "Siapa penulis Dracula?",
+      "choices": [
+        "Bram Stoker",
+        "Mary Shelley",
+        "Edgar Allan Poe",
+        "Oscar Wilde"
+      ],
+      "answer": "Bram Stoker",
+      "aliases": [
+        "bram stoker"
+      ],
+      "explanation": "Dracula adalah karya Bram Stoker."
+    },
+    {
+      "id": "TBOOK-0014",
+      "no": 14,
+      "concept": "books:les-miserables-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Les Miserables?",
+      "choices": [
+        "Honore de Balzac",
+        "Victor Hugo",
+        "Gustave Flaubert",
+        "Alexandre Dumas"
+      ],
+      "answer": "Victor Hugo",
+      "aliases": [
+        "victor hugo"
+      ],
+      "explanation": "Les Miserables ditulis oleh Victor Hugo."
+    },
+    {
+      "id": "TBOOK-0015",
+      "no": 15,
+      "concept": "books:crime-and-punishment-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Crime and Punishment?",
+      "choices": [
+        "Ivan Turgenev",
+        "Leo Tolstoy",
+        "Anton Chekhov",
+        "Fyodor Dostoevsky"
+      ],
+      "answer": "Fyodor Dostoevsky",
+      "aliases": [
+        "fyodor dostoevsky"
+      ],
+      "explanation": "Novel itu karya Fyodor Dostoevsky."
+    },
+    {
+      "id": "TBOOK-0016",
+      "no": 16,
+      "concept": "books:war-and-peace-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis War and Peace?",
+      "choices": [
+        "Leo Tolstoy",
+        "Fyodor Dostoevsky",
+        "Nikolai Gogol",
+        "Maxim Gorky"
+      ],
+      "answer": "Leo Tolstoy",
+      "aliases": [
+        "leo tolstoy"
+      ],
+      "explanation": "War and Peace ditulis oleh Leo Tolstoy."
+    },
+    {
+      "id": "TBOOK-0017",
+      "no": 17,
+      "concept": "books:don-quixote-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Don Quixote?",
+      "choices": [
+        "Gabriel Garcia Marquez",
+        "Jorge Luis Borges",
+        "Lope de Vega",
+        "Miguel de Cervantes"
+      ],
+      "answer": "Miguel de Cervantes",
+      "aliases": [
+        "miguel de cervantes"
+      ],
+      "explanation": "Don Quixote adalah karya Miguel de Cervantes."
+    },
+    {
+      "id": "TBOOK-0018",
+      "no": 18,
+      "concept": "books:one-hundred-years-solitude-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "magical-realism"
+      ],
+      "prompt": "Siapa penulis One Hundred Years of Solitude?",
+      "choices": [
+        "Mario Vargas Llosa",
+        "Jorge Luis Borges",
+        "Gabriel Garcia Marquez",
+        "Isabel Allende"
+      ],
+      "answer": "Gabriel Garcia Marquez",
+      "aliases": [
+        "gabriel garcia marquez"
+      ],
+      "explanation": "Novel itu ditulis Gabriel Garcia Marquez."
+    },
+    {
+      "id": "TBOOK-0019",
+      "no": 19,
+      "concept": "books:little-prince-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis The Little Prince?",
+      "choices": [
+        "Jules Verne",
+        "Victor Hugo",
+        "Albert Camus",
+        "Antoine de Saint-Exupery"
+      ],
+      "answer": "Antoine de Saint-Exupery",
+      "aliases": [
+        "antoine de saint-exupery"
+      ],
+      "explanation": "The Little Prince karya Antoine de Saint-Exupery."
+    },
+    {
+      "id": "TBOOK-0020",
+      "no": 20,
+      "concept": "books:charlottes-web-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis Charlotte's Web?",
+      "choices": [
+        "Dr. Seuss",
+        "Maurice Sendak",
+        "E.B. White",
+        "Roald Dahl"
+      ],
+      "answer": "E.B. White",
+      "aliases": [
+        "e.b. white"
+      ],
+      "explanation": "Charlotte's Web ditulis oleh E.B. White."
+    },
+    {
+      "id": "TBOOK-0021",
+      "no": 21,
+      "concept": "books:matilda-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis Matilda?",
+      "choices": [
+        "Jacqueline Wilson",
+        "Enid Blyton",
+        "David Walliams",
+        "Roald Dahl"
+      ],
+      "answer": "Roald Dahl",
+      "aliases": [
+        "roald dahl"
+      ],
+      "explanation": "Matilda adalah karya Roald Dahl."
+    },
+    {
+      "id": "TBOOK-0022",
+      "no": 22,
+      "concept": "books:narnia-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Siapa penulis seri The Chronicles of Narnia?",
+      "choices": [
+        "C.S. Lewis",
+        "J.R.R. Tolkien",
+        "Philip Pullman",
+        "Ursula K. Le Guin"
+      ],
+      "answer": "C.S. Lewis",
+      "aliases": [
+        "c.s. lewis"
+      ],
+      "explanation": "Seri Narnia ditulis oleh C.S. Lewis."
+    },
+    {
+      "id": "TBOOK-0023",
+      "no": 23,
+      "concept": "books:hunger-games-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "young-adult"
+      ],
+      "prompt": "Siapa penulis seri The Hunger Games?",
+      "choices": [
+        "Suzanne Collins",
+        "Stephenie Meyer",
+        "Cassandra Clare",
+        "Veronica Roth"
+      ],
+      "answer": "Suzanne Collins",
+      "aliases": [
+        "suzanne collins"
+      ],
+      "explanation": "The Hunger Games karya Suzanne Collins."
+    },
+    {
+      "id": "TBOOK-0024",
+      "no": 24,
+      "concept": "books:percy-jackson-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "young-adult"
+      ],
+      "prompt": "Siapa penulis seri Percy Jackson?",
+      "choices": [
+        "Brandon Sanderson",
+        "Eoin Colfer",
+        "Christopher Paolini",
+        "Rick Riordan"
+      ],
+      "answer": "Rick Riordan",
+      "aliases": [
+        "rick riordan"
+      ],
+      "explanation": "Percy Jackson ditulis oleh Rick Riordan."
+    },
+    {
+      "id": "TBOOK-0025",
+      "no": 25,
+      "concept": "books:game-of-thrones-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Siapa penulis A Game of Thrones?",
+      "choices": [
+        "George R.R. Martin",
+        "Robert Jordan",
+        "Brandon Sanderson",
+        "Patrick Rothfuss"
+      ],
+      "answer": "George R.R. Martin",
+      "aliases": [
+        "george r.r. martin"
+      ],
+      "explanation": "A Game of Thrones karya George R.R. Martin."
+    },
+    {
+      "id": "TBOOK-0026",
+      "no": 26,
+      "concept": "books:harry-potter-owl",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "Siapa nama burung hantu Harry Potter?",
+      "choices": [
+        "Hedwig",
+        "Pigwidgeon",
+        "Crookshanks",
+        "Errol"
+      ],
+      "answer": "Hedwig",
+      "aliases": [
+        "hedwig"
+      ],
+      "explanation": "Burung hantu Harry bernama Hedwig."
+    },
+    {
+      "id": "TBOOK-0027",
+      "no": 27,
+      "concept": "books:hobbit-protagonist",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "Siapa tokoh utama The Hobbit?",
+      "choices": [
+        "Gandalf",
+        "Frodo Baggins",
+        "Samwise Gamgee",
+        "Bilbo Baggins"
+      ],
+      "answer": "Bilbo Baggins",
+      "aliases": [
+        "bilbo baggins"
+      ],
+      "explanation": "Tokoh utamanya adalah Bilbo Baggins."
+    },
+    {
+      "id": "TBOOK-0028",
+      "no": 28,
+      "concept": "books:lord-of-the-rings-ring-bearer",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "Siapa yang membawa Cincin ke Mordor dalam The Lord of the Rings?",
+      "choices": [
+        "Bilbo Baggins",
+        "Frodo Baggins",
+        "Aragorn",
+        "Legolas"
+      ],
+      "answer": "Frodo Baggins",
+      "aliases": [
+        "frodo baggins"
+      ],
+      "explanation": "Frodo Baggins membawa Cincin itu ke Mordor."
+    },
+    {
+      "id": "TBOOK-0029",
+      "no": 29,
+      "concept": "books:sherlock-holmes-partner",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "mystery"
+      ],
+      "prompt": "Siapa rekan dan narator banyak kisah Sherlock Holmes?",
+      "choices": [
+        "Mycroft Holmes",
+        "Professor Moriarty",
+        "Inspector Lestrade",
+        "Dr. John Watson"
+      ],
+      "answer": "Dr. John Watson",
+      "aliases": [
+        "dr. john watson"
+      ],
+      "explanation": "Rekannya adalah Dr. John Watson."
+    },
+    {
+      "id": "TBOOK-0030",
+      "no": 30,
+      "concept": "books:poirot-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Siapa pencipta detektif Hercule Poirot?",
+      "choices": [
+        "Agatha Christie",
+        "Raymond Chandler",
+        "Arthur Conan Doyle",
+        "Dorothy L. Sayers"
+      ],
+      "answer": "Agatha Christie",
+      "aliases": [
+        "agatha christie"
+      ],
+      "explanation": "Poirot diciptakan Agatha Christie."
+    },
+    {
+      "id": "TBOOK-0031",
+      "no": 31,
+      "concept": "books:miss-marple-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Siapa pencipta Miss Marple?",
+      "choices": [
+        "Agatha Christie",
+        "P.D. James",
+        "Ruth Rendell",
+        "Patricia Highsmith"
+      ],
+      "answer": "Agatha Christie",
+      "aliases": [
+        "agatha christie"
+      ],
+      "explanation": "Miss Marple adalah tokoh Agatha Christie."
+    },
+    {
+      "id": "TBOOK-0032",
+      "no": 32,
+      "concept": "books:elizabeth-bennet-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Elizabeth Bennet adalah tokoh utama novel apa?",
+      "choices": [
+        "Emma",
+        "Persuasion",
+        "Sense and Sensibility",
+        "Pride and Prejudice"
+      ],
+      "answer": "Pride and Prejudice",
+      "aliases": [
+        "pride and prejudice"
+      ],
+      "explanation": "Elizabeth Bennet tokoh Pride and Prejudice."
+    },
+    {
+      "id": "TBOOK-0033",
+      "no": 33,
+      "concept": "books:atticus-finch-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Atticus Finch adalah tokoh dalam novel apa?",
+      "choices": [
+        "East of Eden",
+        "The Great Gatsby",
+        "To Kill a Mockingbird",
+        "Of Mice and Men"
+      ],
+      "answer": "To Kill a Mockingbird",
+      "aliases": [
+        "to kill a mockingbird"
+      ],
+      "explanation": "Atticus Finch ada di To Kill a Mockingbird."
+    },
+    {
+      "id": "TBOOK-0034",
+      "no": 34,
+      "concept": "books:jay-gatsby-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Jay Gatsby adalah tokoh judul novel apa?",
+      "choices": [
+        "Tender Is the Night",
+        "This Side of Paradise",
+        "The Great Gatsby",
+        "The Sun Also Rises"
+      ],
+      "answer": "The Great Gatsby",
+      "aliases": [
+        "the great gatsby"
+      ],
+      "explanation": "Ia tokoh The Great Gatsby."
+    },
+    {
+      "id": "TBOOK-0035",
+      "no": 35,
+      "concept": "books:captain-ahab-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Kapten Ahab memburu paus dalam novel apa?",
+      "choices": [
+        "Heart of Darkness",
+        "Moby-Dick",
+        "The Old Man and the Sea",
+        "Treasure Island"
+      ],
+      "answer": "Moby-Dick",
+      "aliases": [
+        "moby-dick"
+      ],
+      "explanation": "Kapten Ahab ada di Moby-Dick."
+    },
+    {
+      "id": "TBOOK-0036",
+      "no": 36,
+      "concept": "books:jean-valjean-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Jean Valjean adalah tokoh utama novel apa?",
+      "choices": [
+        "Germinal",
+        "The Count of Monte Cristo",
+        "Les Miserables",
+        "Madame Bovary"
+      ],
+      "answer": "Les Miserables",
+      "aliases": [
+        "les miserables"
+      ],
+      "explanation": "Jean Valjean tokoh Les Miserables."
+    },
+    {
+      "id": "TBOOK-0037",
+      "no": 37,
+      "concept": "books:raskolnikov-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Raskolnikov adalah tokoh utama novel apa?",
+      "choices": [
+        "The Brothers Karamazov",
+        "The Idiot",
+        "Crime and Punishment",
+        "Demons"
+      ],
+      "answer": "Crime and Punishment",
+      "aliases": [
+        "crime and punishment"
+      ],
+      "explanation": "Raskolnikov tokoh Crime and Punishment."
+    },
+    {
+      "id": "TBOOK-0038",
+      "no": 38,
+      "concept": "books:sancho-panza-companion",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Sancho Panza adalah pengiring tokoh sastra apa?",
+      "choices": [
+        "Cyrano de Bergerac",
+        "Baron Munchausen",
+        "Don Quixote",
+        "Don Juan"
+      ],
+      "answer": "Don Quixote",
+      "aliases": [
+        "don quixote"
+      ],
+      "explanation": "Sancho mengiringi Don Quixote."
+    },
+    {
+      "id": "TBOOK-0039",
+      "no": 39,
+      "concept": "books:winnie-the-pooh-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa pencipta Winnie-the-Pooh?",
+      "choices": [
+        "A.A. Milne",
+        "E.B. White",
+        "Beatrix Potter",
+        "Kenneth Grahame"
+      ],
+      "answer": "A.A. Milne",
+      "aliases": [
+        "a.a. milne"
+      ],
+      "explanation": "Winnie-the-Pooh diciptakan A.A. Milne."
+    },
+    {
+      "id": "TBOOK-0040",
+      "no": 40,
+      "concept": "books:peter-pan-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa pencipta Peter Pan?",
+      "choices": [
+        "Lewis Carroll",
+        "Robert Louis Stevenson",
+        "J.M. Barrie",
+        "J.R.R. Tolkien"
+      ],
+      "answer": "J.M. Barrie",
+      "aliases": [
+        "j.m. barrie"
+      ],
+      "explanation": "Peter Pan diciptakan J.M. Barrie."
+    },
+    {
+      "id": "TBOOK-0041",
+      "no": 41,
+      "concept": "books:pippi-longstocking-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis Pippi Longstocking?",
+      "choices": [
+        "Roald Dahl",
+        "Astrid Lindgren",
+        "Enid Blyton",
+        "Tove Jansson"
+      ],
+      "answer": "Astrid Lindgren",
+      "aliases": [
+        "astrid lindgren"
+      ],
+      "explanation": "Pippi Longstocking karya Astrid Lindgren."
+    },
+    {
+      "id": "TBOOK-0042",
+      "no": 42,
+      "concept": "books:moomin-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa pencipta Moomin?",
+      "choices": [
+        "Selma Lagerlof",
+        "Tove Jansson",
+        "Astrid Lindgren",
+        "Hans Christian Andersen"
+      ],
+      "answer": "Tove Jansson",
+      "aliases": [
+        "tove jansson"
+      ],
+      "explanation": "Moomin diciptakan Tove Jansson."
+    },
+    {
+      "id": "TBOOK-0043",
+      "no": 43,
+      "concept": "books:charlie-chocolate-factory-owner",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "children"
+      ],
+      "prompt": "Siapa pemilik pabrik cokelat pada awal Charlie and the Chocolate Factory?",
+      "choices": [
+        "Charlie Bucket",
+        "Augustus Gloop",
+        "Veruca Salt",
+        "Willy Wonka"
+      ],
+      "answer": "Willy Wonka",
+      "aliases": [
+        "willy wonka"
+      ],
+      "explanation": "Pemiliknya Willy Wonka."
+    },
+    {
+      "id": "TBOOK-0044",
+      "no": 44,
+      "concept": "books:aslan-series",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fantasy"
+      ],
+      "prompt": "Aslan adalah singa dalam seri buku apa?",
+      "choices": [
+        "The Chronicles of Narnia",
+        "The Dark Is Rising",
+        "Earthsea",
+        "His Dark Materials"
+      ],
+      "answer": "The Chronicles of Narnia",
+      "aliases": [
+        "the chronicles of narnia"
+      ],
+      "explanation": "Aslan ada di Narnia."
+    },
+    {
+      "id": "TBOOK-0045",
+      "no": 45,
+      "concept": "books:katniss-everdeen-series",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "young-adult"
+      ],
+      "prompt": "Katniss Everdeen adalah tokoh utama seri apa?",
+      "choices": [
+        "The Hunger Games",
+        "Twilight",
+        "Divergent",
+        "The Maze Runner"
+      ],
+      "answer": "The Hunger Games",
+      "aliases": [
+        "the hunger games"
+      ],
+      "explanation": "Katniss tokoh The Hunger Games."
+    },
+    {
+      "id": "TBOOK-0046",
+      "no": 46,
+      "concept": "books:percy-jackson-father",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "mythology"
+      ],
+      "prompt": "Dalam seri Percy Jackson, Percy adalah putra dewa apa?",
+      "choices": [
+        "Poseidon",
+        "Zeus",
+        "Hades",
+        "Apollo"
+      ],
+      "answer": "Poseidon",
+      "aliases": [
+        "poseidon"
+      ],
+      "explanation": "Percy putra Poseidon."
+    },
+    {
+      "id": "TBOOK-0047",
+      "no": 47,
+      "concept": "books:harry-potter-school",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "setting",
+        "fantasy"
+      ],
+      "prompt": "Di sekolah apa Harry Potter belajar sihir?",
+      "choices": [
+        "Durmstrang",
+        "Hogwarts",
+        "Ilvermorny",
+        "Beauxbatons"
+      ],
+      "answer": "Hogwarts",
+      "aliases": [
+        "hogwarts"
+      ],
+      "explanation": "Harry belajar di Hogwarts."
+    },
+    {
+      "id": "TBOOK-0048",
+      "no": 48,
+      "concept": "books:middle-earth-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "setting",
+        "fantasy"
+      ],
+      "prompt": "Siapa pencipta dunia Middle-earth?",
+      "choices": [
+        "Ursula K. Le Guin",
+        "J.R.R. Tolkien",
+        "C.S. Lewis",
+        "George R.R. Martin"
+      ],
+      "answer": "J.R.R. Tolkien",
+      "aliases": [
+        "j.r.r. tolkien"
+      ],
+      "explanation": "Middle-earth diciptakan Tolkien."
+    },
+    {
+      "id": "TBOOK-0049",
+      "no": 49,
+      "concept": "books:big-brother-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plot",
+        "dystopia"
+      ],
+      "prompt": "Big Brother mengawasi masyarakat dalam novel apa?",
+      "choices": [
+        "Brave New World",
+        "Fahrenheit 451",
+        "1984",
+        "Animal Farm"
+      ],
+      "answer": "1984",
+      "aliases": [
+        "1984"
+      ],
+      "explanation": "Big Brother ada di 1984."
+    },
+    {
+      "id": "TBOOK-0050",
+      "no": 50,
+      "concept": "books:animal-farm-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Animal Farm?",
+      "choices": [
+        "George Orwell",
+        "William Golding",
+        "John Steinbeck",
+        "Aldous Huxley"
+      ],
+      "answer": "George Orwell",
+      "aliases": [
+        "george orwell"
+      ],
+      "explanation": "Animal Farm karya George Orwell."
+    },
+    {
+      "id": "TBOOK-0051",
+      "no": 51,
+      "concept": "books:laskar-pelangi-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis novel Laskar Pelangi?",
+      "choices": [
+        "Ahmad Fuadi",
+        "Tere Liye",
+        "Andrea Hirata",
+        "Pramoedya Ananta Toer"
+      ],
+      "answer": "Andrea Hirata",
+      "aliases": [
+        "andrea hirata"
+      ],
+      "explanation": "Laskar Pelangi karya Andrea Hirata."
+    },
+    {
+      "id": "TBOOK-0052",
+      "no": 52,
+      "concept": "books:bumi-manusia-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Bumi Manusia?",
+      "choices": [
+        "Pramoedya Ananta Toer",
+        "Mochtar Lubis",
+        "Armijn Pane",
+        "Sutan Takdir Alisjahbana"
+      ],
+      "answer": "Pramoedya Ananta Toer",
+      "aliases": [
+        "pramoedya ananta toer"
+      ],
+      "explanation": "Bumi Manusia karya Pramoedya Ananta Toer."
+    },
+    {
+      "id": "TBOOK-0053",
+      "no": 53,
+      "concept": "books:negeri-5-menara-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Negeri 5 Menara?",
+      "choices": [
+        "Ahmad Fuadi",
+        "Habiburrahman El Shirazy",
+        "Tere Liye",
+        "Andrea Hirata"
+      ],
+      "answer": "Ahmad Fuadi",
+      "aliases": [
+        "ahmad fuadi"
+      ],
+      "explanation": "Negeri 5 Menara karya Ahmad Fuadi."
+    },
+    {
+      "id": "TBOOK-0054",
+      "no": 54,
+      "concept": "books:ayat-ayat-cinta-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Ayat-Ayat Cinta?",
+      "choices": [
+        "Habiburrahman El Shirazy",
+        "Tere Liye",
+        "Asma Nadia",
+        "Helvy Tiana Rosa"
+      ],
+      "answer": "Habiburrahman El Shirazy",
+      "aliases": [
+        "habiburrahman el shirazy"
+      ],
+      "explanation": "Ayat-Ayat Cinta karya Habiburrahman El Shirazy."
+    },
+    {
+      "id": "TBOOK-0055",
+      "no": 55,
+      "concept": "books:sitti-nurbaya-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Sitti Nurbaya?",
+      "choices": [
+        "Abdul Muis",
+        "Merari Siregar",
+        "Hamka",
+        "Marah Rusli"
+      ],
+      "answer": "Marah Rusli",
+      "aliases": [
+        "marah rusli"
+      ],
+      "explanation": "Sitti Nurbaya karya Marah Rusli."
+    },
+    {
+      "id": "TBOOK-0056",
+      "no": 56,
+      "concept": "books:salah-asuhan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Salah Asuhan?",
+      "choices": [
+        "Abdul Muis",
+        "Armijn Pane",
+        "Sanusi Pane",
+        "Marah Rusli"
+      ],
+      "answer": "Abdul Muis",
+      "aliases": [
+        "abdul muis"
+      ],
+      "explanation": "Salah Asuhan karya Abdul Muis."
+    },
+    {
+      "id": "TBOOK-0057",
+      "no": 57,
+      "concept": "books:tenggelamnya-kapal-van-der-wijck-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Tenggelamnya Kapal Van der Wijck?",
+      "choices": [
+        "Mochtar Lubis",
+        "Hamka",
+        "Marah Rusli",
+        "Abdul Muis"
+      ],
+      "answer": "Hamka",
+      "aliases": [
+        "hamka"
+      ],
+      "explanation": "Novel itu karya Hamka."
+    },
+    {
+      "id": "TBOOK-0058",
+      "no": 58,
+      "concept": "books:cantik-itu-luka-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Cantik Itu Luka?",
+      "choices": [
+        "Ayu Utami",
+        "Eka Kurniawan",
+        "Dee Lestari",
+        "Leila S. Chudori"
+      ],
+      "answer": "Eka Kurniawan",
+      "aliases": [
+        "eka kurniawan"
+      ],
+      "explanation": "Cantik Itu Luka karya Eka Kurniawan."
+    },
+    {
+      "id": "TBOOK-0059",
+      "no": 59,
+      "concept": "books:saman-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis novel Saman?",
+      "choices": [
+        "Oka Rusmini",
+        "Ayu Utami",
+        "Intan Paramaditha",
+        "Djenar Maesa Ayu"
+      ],
+      "answer": "Ayu Utami",
+      "aliases": [
+        "ayu utami"
+      ],
+      "explanation": "Saman karya Ayu Utami."
+    },
+    {
+      "id": "TBOOK-0060",
+      "no": 60,
+      "concept": "books:supernova-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis seri Supernova?",
+      "choices": [
+        "Tere Liye",
+        "Ayu Utami",
+        "Asma Nadia",
+        "Dee Lestari"
+      ],
+      "answer": "Dee Lestari",
+      "aliases": [
+        "dee lestari"
+      ],
+      "explanation": "Supernova karya Dee Lestari."
+    },
+    {
+      "id": "TBOOK-0061",
+      "no": 61,
+      "concept": "books:pulang-leila-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis novel Pulang tentang eksil politik Indonesia?",
+      "choices": [
+        "Eka Kurniawan",
+        "Ahmad Tohari",
+        "Leila S. Chudori",
+        "Putu Wijaya"
+      ],
+      "answer": "Leila S. Chudori",
+      "aliases": [
+        "leila s. chudori"
+      ],
+      "explanation": "Pulang karya Leila S. Chudori."
+    },
+    {
+      "id": "TBOOK-0062",
+      "no": 62,
+      "concept": "books:ronggeng-dukuh-paruk-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Ronggeng Dukuh Paruk?",
+      "choices": [
+        "Ahmad Tohari",
+        "Y.B. Mangunwijaya",
+        "Mochtar Lubis",
+        "Pramoedya Ananta Toer"
+      ],
+      "answer": "Ahmad Tohari",
+      "aliases": [
+        "ahmad tohari"
+      ],
+      "explanation": "Ronggeng Dukuh Paruk karya Ahmad Tohari."
+    },
+    {
+      "id": "TBOOK-0063",
+      "no": 63,
+      "concept": "books:burung-burung-manyar-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Burung-Burung Manyar?",
+      "choices": [
+        "Iwan Simatupang",
+        "Ahmad Tohari",
+        "Y.B. Mangunwijaya",
+        "Putu Wijaya"
+      ],
+      "answer": "Y.B. Mangunwijaya",
+      "aliases": [
+        "y.b. mangunwijaya"
+      ],
+      "explanation": "Novel itu karya Y.B. Mangunwijaya."
+    },
+    {
+      "id": "TBOOK-0064",
+      "no": 64,
+      "concept": "books:ziarah-iwan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis novel Ziarah?",
+      "choices": [
+        "Putu Wijaya",
+        "Danarto",
+        "Iwan Simatupang",
+        "Budi Darma"
+      ],
+      "answer": "Iwan Simatupang",
+      "aliases": [
+        "iwan simatupang"
+      ],
+      "explanation": "Ziarah karya Iwan Simatupang."
+    },
+    {
+      "id": "TBOOK-0065",
+      "no": 65,
+      "concept": "books:chairil-anwar-poet",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "poetry",
+        "indonesian"
+      ],
+      "prompt": "Siapa penyair Indonesia penulis puisi Aku?",
+      "choices": [
+        "Sapardi Djoko Damono",
+        "Chairil Anwar",
+        "Taufiq Ismail",
+        "W.S. Rendra"
+      ],
+      "answer": "Chairil Anwar",
+      "aliases": [
+        "chairil anwar"
+      ],
+      "explanation": "Puisi Aku karya Chairil Anwar."
+    },
+    {
+      "id": "TBOOK-0066",
+      "no": 66,
+      "concept": "books:hujan-bulan-juni-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "poetry",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis puisi Hujan Bulan Juni?",
+      "choices": [
+        "Sutardji Calzoum Bachri",
+        "Sapardi Djoko Damono",
+        "Chairil Anwar",
+        "Goenawan Mohamad"
+      ],
+      "answer": "Sapardi Djoko Damono",
+      "aliases": [
+        "sapardi djoko damono"
+      ],
+      "explanation": "Hujan Bulan Juni karya Sapardi Djoko Damono."
+    },
+    {
+      "id": "TBOOK-0067",
+      "no": 67,
+      "concept": "books:minke-novel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "indonesian"
+      ],
+      "prompt": "Minke adalah tokoh utama novel pertama Tetralogi Buru, yang berjudul apa?",
+      "choices": [
+        "Anak Semua Bangsa",
+        "Jejak Langkah",
+        "Bumi Manusia",
+        "Rumah Kaca"
+      ],
+      "answer": "Bumi Manusia",
+      "aliases": [
+        "bumi manusia"
+      ],
+      "explanation": "Minke adalah tokoh utama Bumi Manusia, novel pembuka tetralogi itu."
+    },
+    {
+      "id": "TBOOK-0068",
+      "no": 68,
+      "concept": "books:ikal-laskar-pelangi",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "indonesian"
+      ],
+      "prompt": "Ikal adalah narator novel pertama tetralogi Laskar Pelangi, yang berjudul apa?",
+      "choices": [
+        "Edensor",
+        "Maryamah Karpov",
+        "Laskar Pelangi",
+        "Sang Pemimpi"
+      ],
+      "answer": "Laskar Pelangi",
+      "aliases": [
+        "laskar pelangi"
+      ],
+      "explanation": "Ikal menarasikan Laskar Pelangi."
+    },
+    {
+      "id": "TBOOK-0069",
+      "no": 69,
+      "concept": "books:alif-negeri-5-menara",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "indonesian"
+      ],
+      "prompt": "Alif Fikri adalah tokoh utama novel pertama trilogi Negeri 5 Menara, yang berjudul apa?",
+      "choices": [
+        "Laskar Pelangi",
+        "Ranah 3 Warna",
+        "Rantau 1 Muara",
+        "Negeri 5 Menara"
+      ],
+      "answer": "Negeri 5 Menara",
+      "aliases": [
+        "negeri 5 menara"
+      ],
+      "explanation": "Alif tokoh Negeri 5 Menara."
+    },
+    {
+      "id": "TBOOK-0070",
+      "no": 70,
+      "concept": "books:tere-liye-bumi-series",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis novel Bumi dalam seri Bumi?",
+      "choices": [
+        "Andrea Hirata",
+        "Dee Lestari",
+        "Tere Liye",
+        "Ahmad Fuadi"
+      ],
+      "answer": "Tere Liye",
+      "aliases": [
+        "tere liye"
+      ],
+      "explanation": "Bumi karya Tere Liye."
+    },
+    {
+      "id": "TBOOK-0071",
+      "no": 71,
+      "concept": "books:dilan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Dilan: Dia adalah Dilanku Tahun 1990?",
+      "choices": [
+        "Raditya Dika",
+        "Boy Candra",
+        "Tere Liye",
+        "Pidi Baiq"
+      ],
+      "answer": "Pidi Baiq",
+      "aliases": [
+        "pidi baiq"
+      ],
+      "explanation": "Dilan karya Pidi Baiq."
+    },
+    {
+      "id": "TBOOK-0072",
+      "no": 72,
+      "concept": "books:kambing-jantan-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Kambing Jantan?",
+      "choices": [
+        "Fiersa Besari",
+        "Pidi Baiq",
+        "Raditya Dika",
+        "Ernest Prakasa"
+      ],
+      "answer": "Raditya Dika",
+      "aliases": [
+        "raditya dika"
+      ],
+      "explanation": "Kambing Jantan karya Raditya Dika."
+    },
+    {
+      "id": "TBOOK-0073",
+      "no": 73,
+      "concept": "books:laut-bercerita-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Laut Bercerita?",
+      "choices": [
+        "Ayu Utami",
+        "Leila S. Chudori",
+        "Eka Kurniawan",
+        "Dee Lestari"
+      ],
+      "answer": "Leila S. Chudori",
+      "aliases": [
+        "leila s. chudori"
+      ],
+      "explanation": "Laut Bercerita karya Leila S. Chudori."
+    },
+    {
+      "id": "TBOOK-0074",
+      "no": 74,
+      "concept": "books:gadis-kretek-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis Gadis Kretek?",
+      "choices": [
+        "Ayu Utami",
+        "Ratih Kumala",
+        "Oka Rusmini",
+        "Leila S. Chudori"
+      ],
+      "answer": "Ratih Kumala",
+      "aliases": [
+        "ratih kumala"
+      ],
+      "explanation": "Gadis Kretek karya Ratih Kumala."
+    },
+    {
+      "id": "TBOOK-0075",
+      "no": 75,
+      "concept": "books:aroma-karsa-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "indonesian"
+      ],
+      "prompt": "Siapa penulis novel Aroma Karsa?",
+      "choices": [
+        "Ayu Utami",
+        "Ratih Kumala",
+        "Dee Lestari",
+        "Intan Paramaditha"
+      ],
+      "answer": "Dee Lestari",
+      "aliases": [
+        "dee lestari"
+      ],
+      "explanation": "Aroma Karsa karya Dee Lestari."
+    },
+    {
+      "id": "TBOOK-0076",
+      "no": 76,
+      "concept": "books:brave-new-world-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "dystopia"
+      ],
+      "prompt": "Siapa penulis Brave New World?",
+      "choices": [
+        "George Orwell",
+        "H.G. Wells",
+        "Arthur Koestler",
+        "Aldous Huxley"
+      ],
+      "answer": "Aldous Huxley",
+      "aliases": [
+        "aldous huxley"
+      ],
+      "explanation": "Brave New World karya Aldous Huxley."
+    },
+    {
+      "id": "TBOOK-0077",
+      "no": 77,
+      "concept": "books:fahrenheit-451-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "dystopia"
+      ],
+      "prompt": "Siapa penulis Fahrenheit 451?",
+      "choices": [
+        "Arthur C. Clarke",
+        "Philip K. Dick",
+        "Isaac Asimov",
+        "Ray Bradbury"
+      ],
+      "answer": "Ray Bradbury",
+      "aliases": [
+        "ray bradbury"
+      ],
+      "explanation": "Fahrenheit 451 karya Ray Bradbury."
+    },
+    {
+      "id": "TBOOK-0078",
+      "no": 78,
+      "concept": "books:dune-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Siapa penulis Dune?",
+      "choices": [
+        "Arthur C. Clarke",
+        "Isaac Asimov",
+        "Robert A. Heinlein",
+        "Frank Herbert"
+      ],
+      "answer": "Frank Herbert",
+      "aliases": [
+        "frank herbert"
+      ],
+      "explanation": "Dune karya Frank Herbert."
+    },
+    {
+      "id": "TBOOK-0079",
+      "no": 79,
+      "concept": "books:foundation-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Siapa penulis seri Foundation?",
+      "choices": [
+        "Isaac Asimov",
+        "Frank Herbert",
+        "Arthur C. Clarke",
+        "Robert A. Heinlein"
+      ],
+      "answer": "Isaac Asimov",
+      "aliases": [
+        "isaac asimov"
+      ],
+      "explanation": "Foundation karya Isaac Asimov."
+    },
+    {
+      "id": "TBOOK-0080",
+      "no": 80,
+      "concept": "books:neuromancer-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Siapa penulis Neuromancer?",
+      "choices": [
+        "Philip K. Dick",
+        "Bruce Sterling",
+        "William Gibson",
+        "Neal Stephenson"
+      ],
+      "answer": "William Gibson",
+      "aliases": [
+        "william gibson"
+      ],
+      "explanation": "Neuromancer karya William Gibson."
+    },
+    {
+      "id": "TBOOK-0081",
+      "no": 81,
+      "concept": "books:hitchhikers-guide-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "science-fiction"
+      ],
+      "prompt": "Siapa penulis The Hitchhiker's Guide to the Galaxy?",
+      "choices": [
+        "Kurt Vonnegut",
+        "Terry Pratchett",
+        "Douglas Adams",
+        "Neil Gaiman"
+      ],
+      "answer": "Douglas Adams",
+      "aliases": [
+        "douglas adams"
+      ],
+      "explanation": "Buku itu karya Douglas Adams."
+    },
+    {
+      "id": "TBOOK-0082",
+      "no": 82,
+      "concept": "books:american-gods-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Siapa penulis American Gods?",
+      "choices": [
+        "Neil Gaiman",
+        "Terry Pratchett",
+        "Stephen King",
+        "Clive Barker"
+      ],
+      "answer": "Neil Gaiman",
+      "aliases": [
+        "neil gaiman"
+      ],
+      "explanation": "American Gods karya Neil Gaiman."
+    },
+    {
+      "id": "TBOOK-0083",
+      "no": 83,
+      "concept": "books:discworld-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fantasy"
+      ],
+      "prompt": "Siapa pencipta seri Discworld?",
+      "choices": [
+        "Terry Pratchett",
+        "Douglas Adams",
+        "Robert Jordan",
+        "Neil Gaiman"
+      ],
+      "answer": "Terry Pratchett",
+      "aliases": [
+        "terry pratchett"
+      ],
+      "explanation": "Discworld diciptakan Terry Pratchett."
+    },
+    {
+      "id": "TBOOK-0084",
+      "no": 84,
+      "concept": "books:it-stephen-king",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "horror"
+      ],
+      "prompt": "Siapa penulis novel It tentang badut Pennywise?",
+      "choices": [
+        "Stephen King",
+        "Clive Barker",
+        "Dean Koontz",
+        "Peter Straub"
+      ],
+      "answer": "Stephen King",
+      "aliases": [
+        "stephen king"
+      ],
+      "explanation": "It karya Stephen King."
+    },
+    {
+      "id": "TBOOK-0085",
+      "no": 85,
+      "concept": "books:the-shining-hotel",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "setting",
+        "horror"
+      ],
+      "prompt": "Hotel fiktif apa yang menjadi latar The Shining?",
+      "choices": [
+        "Bates Motel",
+        "Hotel Cortez",
+        "Stanley Hotel",
+        "Overlook Hotel"
+      ],
+      "answer": "Overlook Hotel",
+      "aliases": [
+        "overlook hotel"
+      ],
+      "explanation": "Latarnya Overlook Hotel."
+    },
+    {
+      "id": "TBOOK-0086",
+      "no": 86,
+      "concept": "books:da-vinci-code-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Siapa penulis The Da Vinci Code?",
+      "choices": [
+        "John Grisham",
+        "Ken Follett",
+        "Michael Crichton",
+        "Dan Brown"
+      ],
+      "answer": "Dan Brown",
+      "aliases": [
+        "dan brown"
+      ],
+      "explanation": "The Da Vinci Code karya Dan Brown."
+    },
+    {
+      "id": "TBOOK-0087",
+      "no": 87,
+      "concept": "books:gone-girl-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Siapa penulis Gone Girl?",
+      "choices": [
+        "Ruth Ware",
+        "Gillian Flynn",
+        "Paula Hawkins",
+        "Tana French"
+      ],
+      "answer": "Gillian Flynn",
+      "aliases": [
+        "gillian flynn"
+      ],
+      "explanation": "Gone Girl karya Gillian Flynn."
+    },
+    {
+      "id": "TBOOK-0088",
+      "no": 88,
+      "concept": "books:girl-with-dragon-tattoo-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Siapa penulis The Girl with the Dragon Tattoo?",
+      "choices": [
+        "Jo Nesbo",
+        "Stieg Larsson",
+        "Henning Mankell",
+        "Camilla Lackberg"
+      ],
+      "answer": "Stieg Larsson",
+      "aliases": [
+        "stieg larsson"
+      ],
+      "explanation": "Novel itu karya Stieg Larsson."
+    },
+    {
+      "id": "TBOOK-0089",
+      "no": 89,
+      "concept": "books:murder-orient-express-detective",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "mystery"
+      ],
+      "prompt": "Detektif apa yang memecahkan kasus dalam Murder on the Orient Express?",
+      "choices": [
+        "Hercule Poirot",
+        "Sherlock Holmes",
+        "Philip Marlowe",
+        "Miss Marple"
+      ],
+      "answer": "Hercule Poirot",
+      "aliases": [
+        "hercule poirot"
+      ],
+      "explanation": "Detektifnya Hercule Poirot."
+    },
+    {
+      "id": "TBOOK-0090",
+      "no": 90,
+      "concept": "books:and-then-there-were-none-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Siapa penulis And Then There Were None?",
+      "choices": [
+        "Ellery Queen",
+        "Agatha Christie",
+        "Dorothy L. Sayers",
+        "Ngaio Marsh"
+      ],
+      "answer": "Agatha Christie",
+      "aliases": [
+        "agatha christie"
+      ],
+      "explanation": "Novel itu karya Agatha Christie."
+    },
+    {
+      "id": "TBOOK-0091",
+      "no": 91,
+      "concept": "books:treasure-island-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Siapa penulis Treasure Island?",
+      "choices": [
+        "Daniel Defoe",
+        "Jules Verne",
+        "Robert Louis Stevenson",
+        "H. Rider Haggard"
+      ],
+      "answer": "Robert Louis Stevenson",
+      "aliases": [
+        "robert louis stevenson"
+      ],
+      "explanation": "Treasure Island karya Robert Louis Stevenson."
+    },
+    {
+      "id": "TBOOK-0092",
+      "no": 92,
+      "concept": "books:robinson-crusoe-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Robinson Crusoe?",
+      "choices": [
+        "Henry Fielding",
+        "Samuel Richardson",
+        "Daniel Defoe",
+        "Jonathan Swift"
+      ],
+      "answer": "Daniel Defoe",
+      "aliases": [
+        "daniel defoe"
+      ],
+      "explanation": "Robinson Crusoe karya Daniel Defoe."
+    },
+    {
+      "id": "TBOOK-0093",
+      "no": 93,
+      "concept": "books:gullivers-travels-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Gulliver's Travels?",
+      "choices": [
+        "Jonathan Swift",
+        "Laurence Sterne",
+        "Daniel Defoe",
+        "Voltaire"
+      ],
+      "answer": "Jonathan Swift",
+      "aliases": [
+        "jonathan swift"
+      ],
+      "explanation": "Gulliver's Travels karya Jonathan Swift."
+    },
+    {
+      "id": "TBOOK-0094",
+      "no": 94,
+      "concept": "books:around-the-world-80-days-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Siapa penulis Around the World in Eighty Days?",
+      "choices": [
+        "Alexandre Dumas",
+        "Jules Verne",
+        "H.G. Wells",
+        "Mark Twain"
+      ],
+      "answer": "Jules Verne",
+      "aliases": [
+        "jules verne"
+      ],
+      "explanation": "Novel itu karya Jules Verne."
+    },
+    {
+      "id": "TBOOK-0095",
+      "no": 95,
+      "concept": "books:twenty-thousand-leagues-captain",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "adventure"
+      ],
+      "prompt": "Siapa kapten kapal selam Nautilus dalam Twenty Thousand Leagues Under the Seas?",
+      "choices": [
+        "Captain Flint",
+        "Captain Hook",
+        "Captain Nemo",
+        "Captain Ahab"
+      ],
+      "answer": "Captain Nemo",
+      "aliases": [
+        "captain nemo"
+      ],
+      "explanation": "Kaptennya adalah Kapten Nemo."
+    },
+    {
+      "id": "TBOOK-0096",
+      "no": 96,
+      "concept": "books:three-musketeers-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Siapa penulis The Three Musketeers?",
+      "choices": [
+        "Edmond Rostand",
+        "Victor Hugo",
+        "Jules Verne",
+        "Alexandre Dumas"
+      ],
+      "answer": "Alexandre Dumas",
+      "aliases": [
+        "alexandre dumas"
+      ],
+      "explanation": "The Three Musketeers karya Alexandre Dumas."
+    },
+    {
+      "id": "TBOOK-0097",
+      "no": 97,
+      "concept": "books:count-of-monte-cristo-hero",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Siapa tokoh utama The Count of Monte Cristo?",
+      "choices": [
+        "Edmond Dantes",
+        "Jean Valjean",
+        "D'Artagnan",
+        "Athos"
+      ],
+      "answer": "Edmond Dantes",
+      "aliases": [
+        "edmond dantes"
+      ],
+      "explanation": "Tokoh utamanya Edmond Dantes."
+    },
+    {
+      "id": "TBOOK-0098",
+      "no": 98,
+      "concept": "books:oliver-twist-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Oliver Twist?",
+      "choices": [
+        "George Eliot",
+        "Charles Dickens",
+        "Thomas Hardy",
+        "William Makepeace Thackeray"
+      ],
+      "answer": "Charles Dickens",
+      "aliases": [
+        "charles dickens"
+      ],
+      "explanation": "Oliver Twist karya Charles Dickens."
+    },
+    {
+      "id": "TBOOK-0099",
+      "no": 99,
+      "concept": "books:a-christmas-carol-ghost-count",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plot",
+        "classic"
+      ],
+      "prompt": "Berapa hantu yang mengunjungi Ebenezer Scrooge dalam A Christmas Carol?",
+      "choices": [
+        "Lima",
+        "Tiga",
+        "Dua",
+        "Empat"
+      ],
+      "answer": "Empat",
+      "aliases": [
+        "empat"
+      ],
+      "explanation": "Empat hantu mengunjunginya, termasuk Marley."
+    },
+    {
+      "id": "TBOOK-0100",
+      "no": 100,
+      "concept": "books:great-expectations-hero",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Siapa narator dan tokoh utama Great Expectations?",
+      "choices": [
+        "Oliver Twist",
+        "David Copperfield",
+        "Pip",
+        "Nicholas Nickleby"
+      ],
+      "answer": "Pip",
+      "aliases": [
+        "pip"
+      ],
+      "explanation": "Tokoh utamanya Pip."
+    },
+    {
+      "id": "TBOOK-0101",
+      "no": 101,
+      "concept": "books:hamlet-playwright",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "drama"
+      ],
+      "prompt": "Siapa penulis drama Hamlet?",
+      "choices": [
+        "Ben Jonson",
+        "William Shakespeare",
+        "John Webster",
+        "Christopher Marlowe"
+      ],
+      "answer": "William Shakespeare",
+      "aliases": [
+        "william shakespeare"
+      ],
+      "explanation": "Hamlet karya William Shakespeare."
+    },
+    {
+      "id": "TBOOK-0102",
+      "no": 102,
+      "concept": "books:romeo-juliet-families",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plot",
+        "drama"
+      ],
+      "prompt": "Dua keluarga yang bermusuhan dalam Romeo and Juliet adalah Montague dan apa?",
+      "choices": [
+        "Paris",
+        "Verona",
+        "Escalus",
+        "Capulet"
+      ],
+      "answer": "Capulet",
+      "aliases": [
+        "capulet"
+      ],
+      "explanation": "Keluarga lainnya adalah Capulet."
+    },
+    {
+      "id": "TBOOK-0103",
+      "no": 103,
+      "concept": "books:macbeth-witches",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "plot",
+        "drama"
+      ],
+      "prompt": "Berapa penyihir yang ditemui Macbeth di awal drama Macbeth?",
+      "choices": [
+        "Tiga",
+        "Dua",
+        "Empat",
+        "Satu"
+      ],
+      "answer": "Tiga",
+      "aliases": [
+        "tiga"
+      ],
+      "explanation": "Macbeth menemui tiga penyihir."
+    },
+    {
+      "id": "TBOOK-0104",
+      "no": 104,
+      "concept": "books:odyssey-hero",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Siapa pahlawan utama The Odyssey?",
+      "choices": [
+        "Hector",
+        "Aeneas",
+        "Odysseus",
+        "Achilles"
+      ],
+      "answer": "Odysseus",
+      "aliases": [
+        "odysseus"
+      ],
+      "explanation": "Pahlawannya Odysseus."
+    },
+    {
+      "id": "TBOOK-0105",
+      "no": 105,
+      "concept": "books:iliad-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa yang secara tradisional dianggap penulis Iliad?",
+      "choices": [
+        "Sophocles",
+        "Homer",
+        "Virgil",
+        "Hesiod"
+      ],
+      "answer": "Homer",
+      "aliases": [
+        "homer"
+      ],
+      "explanation": "Iliad dikaitkan dengan Homer."
+    },
+    {
+      "id": "TBOOK-0106",
+      "no": 106,
+      "concept": "books:aeneid-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Aeneid?",
+      "choices": [
+        "Homer",
+        "Virgil",
+        "Ovid",
+        "Horace"
+      ],
+      "answer": "Virgil",
+      "aliases": [
+        "virgil"
+      ],
+      "explanation": "Aeneid karya Virgil."
+    },
+    {
+      "id": "TBOOK-0107",
+      "no": 107,
+      "concept": "books:divine-comedy-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "poetry"
+      ],
+      "prompt": "Siapa penulis Divine Comedy?",
+      "choices": [
+        "Giovanni Boccaccio",
+        "Dante Alighieri",
+        "Geoffrey Chaucer",
+        "Petrarch"
+      ],
+      "answer": "Dante Alighieri",
+      "aliases": [
+        "dante alighieri"
+      ],
+      "explanation": "Divine Comedy karya Dante Alighieri."
+    },
+    {
+      "id": "TBOOK-0108",
+      "no": 108,
+      "concept": "books:canterbury-tales-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis The Canterbury Tales?",
+      "choices": [
+        "Thomas Malory",
+        "Geoffrey Chaucer",
+        "William Langland",
+        "John Gower"
+      ],
+      "answer": "Geoffrey Chaucer",
+      "aliases": [
+        "geoffrey chaucer"
+      ],
+      "explanation": "The Canterbury Tales karya Geoffrey Chaucer."
+    },
+    {
+      "id": "TBOOK-0109",
+      "no": 109,
+      "concept": "books:paradise-lost-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "poetry"
+      ],
+      "prompt": "Siapa penulis Paradise Lost?",
+      "choices": [
+        "John Dryden",
+        "John Milton",
+        "Alexander Pope",
+        "Edmund Spenser"
+      ],
+      "answer": "John Milton",
+      "aliases": [
+        "john milton"
+      ],
+      "explanation": "Paradise Lost karya John Milton."
+    },
+    {
+      "id": "TBOOK-0110",
+      "no": 110,
+      "concept": "books:sense-and-sensibility-sisters",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Siapa dua saudari Dashwood tertua dalam Sense and Sensibility?",
+      "choices": [
+        "Elinor dan Marianne",
+        "Emma dan Harriet",
+        "Anne dan Mary",
+        "Elizabeth dan Jane"
+      ],
+      "answer": "Elinor dan Marianne",
+      "aliases": [
+        "elinor dan marianne"
+      ],
+      "explanation": "Dua yang tertua adalah Elinor dan Marianne."
+    },
+    {
+      "id": "TBOOK-0111",
+      "no": 111,
+      "concept": "books:emma-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis novel Emma?",
+      "choices": [
+        "Jane Austen",
+        "Elizabeth Gaskell",
+        "Charlotte Bronte",
+        "George Eliot"
+      ],
+      "answer": "Jane Austen",
+      "aliases": [
+        "jane austen"
+      ],
+      "explanation": "Emma karya Jane Austen."
+    },
+    {
+      "id": "TBOOK-0112",
+      "no": 112,
+      "concept": "books:middlemarch-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Middlemarch?",
+      "choices": [
+        "Charles Dickens",
+        "George Eliot",
+        "Thomas Hardy",
+        "Anthony Trollope"
+      ],
+      "answer": "George Eliot",
+      "aliases": [
+        "george eliot"
+      ],
+      "explanation": "Middlemarch karya George Eliot."
+    },
+    {
+      "id": "TBOOK-0113",
+      "no": 113,
+      "concept": "books:tess-of-the-durbervilles-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Tess of the d'Urbervilles?",
+      "choices": [
+        "Thomas Hardy",
+        "D.H. Lawrence",
+        "Joseph Conrad",
+        "George Eliot"
+      ],
+      "answer": "Thomas Hardy",
+      "aliases": [
+        "thomas hardy"
+      ],
+      "explanation": "Novel itu karya Thomas Hardy."
+    },
+    {
+      "id": "TBOOK-0114",
+      "no": 114,
+      "concept": "books:heart-of-darkness-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Heart of Darkness?",
+      "choices": [
+        "Joseph Conrad",
+        "Robert Louis Stevenson",
+        "Rudyard Kipling",
+        "H.G. Wells"
+      ],
+      "answer": "Joseph Conrad",
+      "aliases": [
+        "joseph conrad"
+      ],
+      "explanation": "Heart of Darkness karya Joseph Conrad."
+    },
+    {
+      "id": "TBOOK-0115",
+      "no": 115,
+      "concept": "books:jungle-book-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis The Jungle Book?",
+      "choices": [
+        "Edgar Rice Burroughs",
+        "H. Rider Haggard",
+        "Jack London",
+        "Rudyard Kipling"
+      ],
+      "answer": "Rudyard Kipling",
+      "aliases": [
+        "rudyard kipling"
+      ],
+      "explanation": "The Jungle Book karya Rudyard Kipling."
+    },
+    {
+      "id": "TBOOK-0116",
+      "no": 116,
+      "concept": "books:tarzan-creator",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Siapa pencipta Tarzan?",
+      "choices": [
+        "Arthur Conan Doyle",
+        "Edgar Rice Burroughs",
+        "H. Rider Haggard",
+        "Rudyard Kipling"
+      ],
+      "answer": "Edgar Rice Burroughs",
+      "aliases": [
+        "edgar rice burroughs"
+      ],
+      "explanation": "Tarzan diciptakan Edgar Rice Burroughs."
+    },
+    {
+      "id": "TBOOK-0117",
+      "no": 117,
+      "concept": "books:call-of-the-wild-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "adventure"
+      ],
+      "prompt": "Siapa penulis The Call of the Wild?",
+      "choices": [
+        "Stephen Crane",
+        "Jack London",
+        "Mark Twain",
+        "Theodore Dreiser"
+      ],
+      "answer": "Jack London",
+      "aliases": [
+        "jack london"
+      ],
+      "explanation": "Novel itu karya Jack London."
+    },
+    {
+      "id": "TBOOK-0118",
+      "no": 118,
+      "concept": "books:adventures-of-tom-sawyer-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis The Adventures of Tom Sawyer?",
+      "choices": [
+        "Louisa May Alcott",
+        "Harriet Beecher Stowe",
+        "Mark Twain",
+        "Bret Harte"
+      ],
+      "answer": "Mark Twain",
+      "aliases": [
+        "mark twain"
+      ],
+      "explanation": "Novel itu karya Mark Twain."
+    },
+    {
+      "id": "TBOOK-0119",
+      "no": 119,
+      "concept": "books:huckleberry-finn-raft-companion",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "character",
+        "classic"
+      ],
+      "prompt": "Siapa budak buronan yang menemani Huckleberry Finn berakit di sungai?",
+      "choices": [
+        "Pap Finn",
+        "The Duke",
+        "Tom Sawyer",
+        "Jim"
+      ],
+      "answer": "Jim",
+      "aliases": [
+        "jim"
+      ],
+      "explanation": "Temannya adalah Jim."
+    },
+    {
+      "id": "TBOOK-0120",
+      "no": 120,
+      "concept": "books:little-women-sisters-count",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plot",
+        "classic"
+      ],
+      "prompt": "Berapa bersaudara March dalam Little Women?",
+      "choices": [
+        "Dua",
+        "Tiga",
+        "Lima",
+        "Empat"
+      ],
+      "answer": "Empat",
+      "aliases": [
+        "empat"
+      ],
+      "explanation": "Ada empat bersaudara March."
+    },
+    {
+      "id": "TBOOK-0121",
+      "no": 121,
+      "concept": "books:little-women-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "classic"
+      ],
+      "prompt": "Siapa penulis Little Women?",
+      "choices": [
+        "Louisa May Alcott",
+        "Charlotte Bronte",
+        "Harriet Beecher Stowe",
+        "Frances Hodgson Burnett"
+      ],
+      "answer": "Louisa May Alcott",
+      "aliases": [
+        "louisa may alcott"
+      ],
+      "explanation": "Little Women karya Louisa May Alcott."
+    },
+    {
+      "id": "TBOOK-0122",
+      "no": 122,
+      "concept": "books:secret-garden-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis The Secret Garden?",
+      "choices": [
+        "Eleanor H. Porter",
+        "Johanna Spyri",
+        "L.M. Montgomery",
+        "Frances Hodgson Burnett"
+      ],
+      "answer": "Frances Hodgson Burnett",
+      "aliases": [
+        "frances hodgson burnett"
+      ],
+      "explanation": "The Secret Garden karya Frances Hodgson Burnett."
+    },
+    {
+      "id": "TBOOK-0123",
+      "no": 123,
+      "concept": "books:anne-of-green-gables-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis Anne of Green Gables?",
+      "choices": [
+        "Kate Douglas Wiggin",
+        "Frances Hodgson Burnett",
+        "L.M. Montgomery",
+        "Louisa May Alcott"
+      ],
+      "answer": "L.M. Montgomery",
+      "aliases": [
+        "l.m. montgomery"
+      ],
+      "explanation": "Novel itu karya L.M. Montgomery."
+    },
+    {
+      "id": "TBOOK-0124",
+      "no": 124,
+      "concept": "books:heidi-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis Heidi?",
+      "choices": [
+        "Astrid Lindgren",
+        "Johanna Spyri",
+        "Eleanor H. Porter",
+        "L.M. Montgomery"
+      ],
+      "answer": "Johanna Spyri",
+      "aliases": [
+        "johanna spyri"
+      ],
+      "explanation": "Heidi karya Johanna Spyri."
+    },
+    {
+      "id": "TBOOK-0125",
+      "no": 125,
+      "concept": "books:black-beauty-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "children"
+      ],
+      "prompt": "Siapa penulis Black Beauty?",
+      "choices": [
+        "Anna Sewell",
+        "Mary O'Hara",
+        "Enid Bagnold",
+        "Margaret Mitchell"
+      ],
+      "answer": "Anna Sewell",
+      "aliases": [
+        "anna sewell"
+      ],
+      "explanation": "Black Beauty karya Anna Sewell."
+    },
+    {
+      "id": "TBOOK-0126",
+      "no": 126,
+      "concept": "books:the-alchemist-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis The Alchemist?",
+      "choices": [
+        "Isabel Allende",
+        "Jorge Luis Borges",
+        "Gabriel Garcia Marquez",
+        "Paulo Coelho"
+      ],
+      "answer": "Paulo Coelho",
+      "aliases": [
+        "paulo coelho"
+      ],
+      "explanation": "The Alchemist karya Paulo Coelho."
+    },
+    {
+      "id": "TBOOK-0127",
+      "no": 127,
+      "concept": "books:kite-runner-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis The Kite Runner?",
+      "choices": [
+        "Jhumpa Lahiri",
+        "Khaled Hosseini",
+        "Chimamanda Ngozi Adichie",
+        "Haruki Murakami"
+      ],
+      "answer": "Khaled Hosseini",
+      "aliases": [
+        "khaled hosseini"
+      ],
+      "explanation": "The Kite Runner karya Khaled Hosseini."
+    },
+    {
+      "id": "TBOOK-0128",
+      "no": 128,
+      "concept": "books:norwegian-wood-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis Norwegian Wood?",
+      "choices": [
+        "Kazuo Ishiguro",
+        "Haruki Murakami",
+        "Banana Yoshimoto",
+        "Yukio Mishima"
+      ],
+      "answer": "Haruki Murakami",
+      "aliases": [
+        "haruki murakami"
+      ],
+      "explanation": "Norwegian Wood karya Haruki Murakami."
+    },
+    {
+      "id": "TBOOK-0129",
+      "no": 129,
+      "concept": "books:never-let-me-go-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis Never Let Me Go?",
+      "choices": [
+        "Julian Barnes",
+        "Haruki Murakami",
+        "Ian McEwan",
+        "Kazuo Ishiguro"
+      ],
+      "answer": "Kazuo Ishiguro",
+      "aliases": [
+        "kazuo ishiguro"
+      ],
+      "explanation": "Never Let Me Go karya Kazuo Ishiguro."
+    },
+    {
+      "id": "TBOOK-0130",
+      "no": 130,
+      "concept": "books:life-of-pi-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis Life of Pi?",
+      "choices": [
+        "Salman Rushdie",
+        "Arundhati Roy",
+        "Yann Martel",
+        "Michael Ondaatje"
+      ],
+      "answer": "Yann Martel",
+      "aliases": [
+        "yann martel"
+      ],
+      "explanation": "Life of Pi karya Yann Martel."
+    },
+    {
+      "id": "TBOOK-0131",
+      "no": 131,
+      "concept": "books:life-of-pi-tiger",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "character",
+        "fiction"
+      ],
+      "prompt": "Siapa nama harimau dalam Life of Pi?",
+      "choices": [
+        "Richard Parker",
+        "Tigger",
+        "Aslan",
+        "Shere Khan"
+      ],
+      "answer": "Richard Parker",
+      "aliases": [
+        "richard parker"
+      ],
+      "explanation": "Harimaunya bernama Richard Parker."
+    },
+    {
+      "id": "TBOOK-0132",
+      "no": 132,
+      "concept": "books:god-of-small-things-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis The God of Small Things?",
+      "choices": [
+        "Salman Rushdie",
+        "Jhumpa Lahiri",
+        "Kiran Desai",
+        "Arundhati Roy"
+      ],
+      "answer": "Arundhati Roy",
+      "aliases": [
+        "arundhati roy"
+      ],
+      "explanation": "Novel itu karya Arundhati Roy."
+    },
+    {
+      "id": "TBOOK-0133",
+      "no": 133,
+      "concept": "books:midnights-children-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis Midnight's Children?",
+      "choices": [
+        "V.S. Naipaul",
+        "Amitav Ghosh",
+        "Salman Rushdie",
+        "Rohinton Mistry"
+      ],
+      "answer": "Salman Rushdie",
+      "aliases": [
+        "salman rushdie"
+      ],
+      "explanation": "Midnight's Children karya Salman Rushdie."
+    },
+    {
+      "id": "TBOOK-0134",
+      "no": 134,
+      "concept": "books:things-fall-apart-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis Things Fall Apart?",
+      "choices": [
+        "Chinua Achebe",
+        "Ngugi wa Thiong'o",
+        "Chimamanda Ngozi Adichie",
+        "Wole Soyinka"
+      ],
+      "answer": "Chinua Achebe",
+      "aliases": [
+        "chinua achebe"
+      ],
+      "explanation": "Things Fall Apart karya Chinua Achebe."
+    },
+    {
+      "id": "TBOOK-0135",
+      "no": 135,
+      "concept": "books:half-of-a-yellow-sun-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis Half of a Yellow Sun?",
+      "choices": [
+        "Sefi Atta",
+        "Chimamanda Ngozi Adichie",
+        "Chinua Achebe",
+        "Buchi Emecheta"
+      ],
+      "answer": "Chimamanda Ngozi Adichie",
+      "aliases": [
+        "chimamanda ngozi adichie"
+      ],
+      "explanation": "Novel itu karya Chimamanda Ngozi Adichie."
+    },
+    {
+      "id": "TBOOK-0136",
+      "no": 136,
+      "concept": "books:the-name-of-the-rose-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "mystery"
+      ],
+      "prompt": "Siapa penulis The Name of the Rose?",
+      "choices": [
+        "Italo Calvino",
+        "Jorge Luis Borges",
+        "Arturo Perez-Reverte",
+        "Umberto Eco"
+      ],
+      "answer": "Umberto Eco",
+      "aliases": [
+        "umberto eco"
+      ],
+      "explanation": "The Name of the Rose karya Umberto Eco."
+    },
+    {
+      "id": "TBOOK-0137",
+      "no": 137,
+      "concept": "books:shadow-of-the-wind-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis The Shadow of the Wind?",
+      "choices": [
+        "Javier Marias",
+        "Ildefonso Falcones",
+        "Arturo Perez-Reverte",
+        "Carlos Ruiz Zafon"
+      ],
+      "answer": "Carlos Ruiz Zafon",
+      "aliases": [
+        "carlos ruiz zafon"
+      ],
+      "explanation": "Novel itu karya Carlos Ruiz Zafon."
+    },
+    {
+      "id": "TBOOK-0138",
+      "no": 138,
+      "concept": "books:girl-on-the-train-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Siapa penulis The Girl on the Train?",
+      "choices": [
+        "Shari Lapena",
+        "Gillian Flynn",
+        "Ruth Ware",
+        "Paula Hawkins"
+      ],
+      "answer": "Paula Hawkins",
+      "aliases": [
+        "paula hawkins"
+      ],
+      "explanation": "Novel itu karya Paula Hawkins."
+    },
+    {
+      "id": "TBOOK-0139",
+      "no": 139,
+      "concept": "books:the-silent-patient-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "thriller"
+      ],
+      "prompt": "Siapa penulis The Silent Patient?",
+      "choices": [
+        "A.J. Finn",
+        "Lucy Foley",
+        "Ruth Ware",
+        "Alex Michaelides"
+      ],
+      "answer": "Alex Michaelides",
+      "aliases": [
+        "alex michaelides"
+      ],
+      "explanation": "The Silent Patient karya Alex Michaelides."
+    },
+    {
+      "id": "TBOOK-0140",
+      "no": 140,
+      "concept": "books:where-the-crawdads-sing-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "fiction"
+      ],
+      "prompt": "Siapa penulis Where the Crawdads Sing?",
+      "choices": [
+        "Delia Owens",
+        "Celeste Ng",
+        "Taylor Jenkins Reid",
+        "Kristin Hannah"
+      ],
+      "answer": "Delia Owens",
+      "aliases": [
+        "delia owens"
+      ],
+      "explanation": "Novel itu karya Delia Owens."
+    },
+    {
+      "id": "TBOOK-0141",
+      "no": 141,
+      "concept": "books:educated-memoir-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "memoir"
+      ],
+      "prompt": "Siapa penulis memoar Educated?",
+      "choices": [
+        "Tara Westover",
+        "Cheryl Strayed",
+        "Michelle Obama",
+        "Jeannette Walls"
+      ],
+      "answer": "Tara Westover",
+      "aliases": [
+        "tara westover"
+      ],
+      "explanation": "Educated karya Tara Westover."
+    },
+    {
+      "id": "TBOOK-0142",
+      "no": 142,
+      "concept": "books:becoming-memoir-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "memoir"
+      ],
+      "prompt": "Siapa penulis memoar Becoming?",
+      "choices": [
+        "Barack Obama",
+        "Kamala Harris",
+        "Michelle Obama",
+        "Hillary Clinton"
+      ],
+      "answer": "Michelle Obama",
+      "aliases": [
+        "michelle obama"
+      ],
+      "explanation": "Becoming karya Michelle Obama."
+    },
+    {
+      "id": "TBOOK-0143",
+      "no": 143,
+      "concept": "books:sapiens-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Siapa penulis Sapiens: A Brief History of Humankind?",
+      "choices": [
+        "Steven Pinker",
+        "Daniel Kahneman",
+        "Jared Diamond",
+        "Yuval Noah Harari"
+      ],
+      "answer": "Yuval Noah Harari",
+      "aliases": [
+        "yuval noah harari"
+      ],
+      "explanation": "Sapiens karya Yuval Noah Harari."
+    },
+    {
+      "id": "TBOOK-0144",
+      "no": 144,
+      "concept": "books:thinking-fast-and-slow-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Siapa penulis Thinking, Fast and Slow?",
+      "choices": [
+        "Richard Thaler",
+        "Malcolm Gladwell",
+        "Daniel Kahneman",
+        "Steven Pinker"
+      ],
+      "answer": "Daniel Kahneman",
+      "aliases": [
+        "daniel kahneman"
+      ],
+      "explanation": "Buku itu karya Daniel Kahneman."
+    },
+    {
+      "id": "TBOOK-0145",
+      "no": 145,
+      "concept": "books:atomic-habits-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Siapa penulis Atomic Habits?",
+      "choices": [
+        "Charles Duhigg",
+        "Cal Newport",
+        "Mark Manson",
+        "James Clear"
+      ],
+      "answer": "James Clear",
+      "aliases": [
+        "james clear"
+      ],
+      "explanation": "Atomic Habits karya James Clear."
+    },
+    {
+      "id": "TBOOK-0146",
+      "no": 146,
+      "concept": "books:the-subtle-art-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "nonfiction"
+      ],
+      "prompt": "Siapa penulis The Subtle Art of Not Giving a F*ck?",
+      "choices": [
+        "Ryan Holiday",
+        "Mark Manson",
+        "Cal Newport",
+        "James Clear"
+      ],
+      "answer": "Mark Manson",
+      "aliases": [
+        "mark manson"
+      ],
+      "explanation": "Buku itu karya Mark Manson."
+    },
+    {
+      "id": "TBOOK-0147",
+      "no": 147,
+      "concept": "books:harry-potter-first-book",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "series",
+        "fantasy"
+      ],
+      "prompt": "Apa judul buku pertama seri Harry Potter?",
+      "choices": [
+        "Harry Potter and the Half-Blood Prince",
+        "Harry Potter and the Chamber of Secrets",
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Goblet of Fire"
+      ],
+      "answer": "Harry Potter and the Philosopher's Stone",
+      "aliases": [
+        "harry potter and the philosopher's stone"
+      ],
+      "explanation": "Buku pertamanya Harry Potter and the Philosopher's Stone."
+    },
+    {
+      "id": "TBOOK-0148",
+      "no": 148,
+      "concept": "books:lord-of-the-rings-first-volume",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "series",
+        "fantasy"
+      ],
+      "prompt": "Apa judul volume pertama The Lord of the Rings?",
+      "choices": [
+        "The Two Towers",
+        "The Return of the King",
+        "The Fellowship of the Ring",
+        "The Silmarillion"
+      ],
+      "answer": "The Fellowship of the Ring",
+      "aliases": [
+        "the fellowship of the ring"
+      ],
+      "explanation": "Volume pertamanya The Fellowship of the Ring."
+    },
+    {
+      "id": "TBOOK-0149",
+      "no": 149,
+      "concept": "books:narnia-first-published",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "series",
+        "fantasy"
+      ],
+      "prompt": "Buku Narnia apa yang pertama kali diterbitkan?",
+      "choices": [
+        "Prince Caspian",
+        "The Silver Chair",
+        "The Lion, the Witch and the Wardrobe",
+        "The Magician's Nephew"
+      ],
+      "answer": "The Lion, the Witch and the Wardrobe",
+      "aliases": [
+        "the lion, the witch and the wardrobe"
+      ],
+      "explanation": "Yang pertama terbit The Lion, the Witch and the Wardrobe."
+    },
+    {
+      "id": "TBOOK-0150",
+      "no": 150,
+      "concept": "books:twilight-author",
+      "category": "trivia-books",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "author",
+        "young-adult"
+      ],
+      "prompt": "Siapa penulis seri Twilight?",
+      "choices": [
+        "Stephenie Meyer",
+        "Veronica Roth",
+        "Suzanne Collins",
+        "Cassandra Clare"
+      ],
+      "answer": "Stephenie Meyer",
+      "aliases": [
+        "stephenie meyer"
+      ],
+      "explanation": "Twilight karya Stephenie Meyer."
+    }
+  ]
+}

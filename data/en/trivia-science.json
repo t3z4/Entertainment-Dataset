@@ -1,0 +1,7020 @@
+{
+  "locale": "en",
+  "category": "trivia-science",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TSC-0001",
+      "no": 1,
+      "concept": "science:torque-rotational-force",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What quantity describes the tendency of a force to rotate an object?",
+      "choices": [
+        "Momentum",
+        "Torque",
+        "Pressure",
+        "Power"
+      ],
+      "answer": "Torque",
+      "aliases": [
+        "torque"
+      ],
+      "explanation": "Torque is the rotational effect of a force."
+    },
+    {
+      "id": "TSC-0002",
+      "no": 2,
+      "concept": "science:force-pulls-objects-toward-earth-gravity",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What force pulls objects toward Earth?",
+      "choices": [
+        "Magnetism",
+        "Gravity",
+        "Friction",
+        "Static electricity"
+      ],
+      "answer": "Gravity",
+      "aliases": [
+        "gravity"
+      ],
+      "explanation": "Gravity pulls objects toward Earth."
+    },
+    {
+      "id": "TSC-0003",
+      "no": 3,
+      "concept": "science:planet-known-red-planet-mars",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Which planet is known as the Red Planet?",
+      "choices": [
+        "Venus",
+        "Jupiter",
+        "Mars",
+        "Mercury"
+      ],
+      "answer": "Mars",
+      "aliases": [
+        "mars"
+      ],
+      "explanation": "Mars is known as the Red Planet."
+    },
+    {
+      "id": "TSC-0004",
+      "no": 4,
+      "concept": "science:gas-plants-absorb-air-photosynthesis-carbon-dioxide",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which gas do plants absorb from the air for photosynthesis?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen",
+        "Carbon dioxide"
+      ],
+      "answer": "Carbon dioxide",
+      "aliases": [
+        "carbon dioxide"
+      ],
+      "explanation": "Plants absorb carbon dioxide for photosynthesis."
+    },
+    {
+      "id": "TSC-0005",
+      "no": 5,
+      "concept": "science:part-cell-known-main-energy-producer-mitochondria",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which part of the cell is known as its main energy producer?",
+      "choices": [
+        "Mitochondria",
+        "Nucleus",
+        "Ribosome",
+        "Vacuole"
+      ],
+      "answer": "Mitochondria",
+      "aliases": [
+        "mitochondria"
+      ],
+      "explanation": "Mitochondria produce most of the cell energy."
+    },
+    {
+      "id": "TSC-0006",
+      "no": 6,
+      "concept": "science:sea-level-pressure-temperature-water-boil-100-degrees-celsius",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "At sea level pressure, at what temperature does water boil?",
+      "choices": [
+        "90 degrees Celsius",
+        "100 degrees Celsius",
+        "95 degrees Celsius",
+        "110 degrees Celsius"
+      ],
+      "answer": "100 degrees Celsius",
+      "aliases": [
+        "100 degrees celsius"
+      ],
+      "explanation": "Water boils at 100 degrees Celsius at sea level."
+    },
+    {
+      "id": "TSC-0007",
+      "no": 7,
+      "concept": "science:shape-dna-molecule-double-helix",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What is the shape of a DNA molecule?",
+      "choices": [
+        "Single helix",
+        "Flat ring",
+        "Double helix",
+        "Straight chain"
+      ],
+      "answer": "Double helix",
+      "aliases": [
+        "double helix"
+      ],
+      "explanation": "DNA has a double helix shape."
+    },
+    {
+      "id": "TSC-0008",
+      "no": 8,
+      "concept": "science:si-unit-force-newton",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of force?",
+      "choices": [
+        "Joule",
+        "Watt",
+        "Pascal",
+        "Newton"
+      ],
+      "answer": "Newton",
+      "aliases": [
+        "newton"
+      ],
+      "explanation": "The SI unit of force is the newton."
+    },
+    {
+      "id": "TSC-0009",
+      "no": 9,
+      "concept": "science:organ-pumps-blood-around-body-heart",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which organ pumps blood around the body?",
+      "choices": [
+        "Heart",
+        "Lungs",
+        "Liver",
+        "Kidneys"
+      ],
+      "answer": "Heart",
+      "aliases": [
+        "heart"
+      ],
+      "explanation": "The heart pumps blood around the body."
+    },
+    {
+      "id": "TSC-0010",
+      "no": 10,
+      "concept": "science:about-fast-light-travel-vacuum-300000-kilometers-per-second",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "About how fast does light travel in a vacuum?",
+      "choices": [
+        "300 kilometers per second",
+        "300000 kilometers per second",
+        "3000 kilometers per second",
+        "3000000 kilometers per second"
+      ],
+      "answer": "300000 kilometers per second",
+      "aliases": [
+        "300000 kilometers per second"
+      ],
+      "explanation": "Light travels at about 300000 kilometers per second in a vacuum."
+    },
+    {
+      "id": "TSC-0011",
+      "no": 11,
+      "concept": "science:ph-value-acidic-solution-less-than-7",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "What pH value does an acidic solution have?",
+      "choices": [
+        "Equal to 7",
+        "Greater than 7",
+        "Less than 7",
+        "Always 14"
+      ],
+      "answer": "Less than 7",
+      "aliases": [
+        "less than 7"
+      ],
+      "explanation": "An acidic solution has a pH below 7."
+    },
+    {
+      "id": "TSC-0012",
+      "no": 12,
+      "concept": "science:animal-mammal-dolphin",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which animal is a mammal?",
+      "choices": [
+        "Shark",
+        "Octopus",
+        "Penguin",
+        "Dolphin"
+      ],
+      "answer": "Dolphin",
+      "aliases": [
+        "dolphin"
+      ],
+      "explanation": "A dolphin is a mammal."
+    },
+    {
+      "id": "TSC-0013",
+      "no": 13,
+      "concept": "science:process-plants-make-food-using-sunlight-photosynthesis",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What is the process by which plants make food using sunlight called?",
+      "choices": [
+        "Photosynthesis",
+        "Respiration",
+        "Fermentation",
+        "Transpiration"
+      ],
+      "answer": "Photosynthesis",
+      "aliases": [
+        "photosynthesis"
+      ],
+      "explanation": "That process is called photosynthesis."
+    },
+    {
+      "id": "TSC-0014",
+      "no": 14,
+      "concept": "science:diffraction-wave-spreading",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "The spreading of waves as they pass through an opening or around an obstacle is called what?",
+      "choices": [
+        "Refraction",
+        "Conduction",
+        "Diffraction",
+        "Polarization"
+      ],
+      "answer": "Diffraction",
+      "aliases": [
+        "diffraction"
+      ],
+      "explanation": "Diffraction is the spreading of waves through an opening or around an obstacle."
+    },
+    {
+      "id": "TSC-0015",
+      "no": 15,
+      "concept": "science:closest-star-earth-the-sun",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "What is the closest star to Earth?",
+      "choices": [
+        "Proxima Centauri",
+        "Sirius",
+        "The Sun",
+        "Polaris"
+      ],
+      "answer": "The Sun",
+      "aliases": [
+        "the sun"
+      ],
+      "explanation": "The Sun is the closest star to Earth."
+    },
+    {
+      "id": "TSC-0016",
+      "no": 16,
+      "concept": "science:blood-cells-carry-oxygen-red-blood-cells",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which blood cells carry oxygen?",
+      "choices": [
+        "White blood cells",
+        "Platelets",
+        "Plasma cells",
+        "Red blood cells"
+      ],
+      "answer": "Red blood cells",
+      "aliases": [
+        "red blood cells"
+      ],
+      "explanation": "Red blood cells carry oxygen."
+    },
+    {
+      "id": "TSC-0017",
+      "no": 17,
+      "concept": "science:state-matter-water-vapor-gas",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What state of matter is water vapor?",
+      "choices": [
+        "Gas",
+        "Solid",
+        "Liquid",
+        "Plasma"
+      ],
+      "answer": "Gas",
+      "aliases": [
+        "gas"
+      ],
+      "explanation": "Water vapor is water in gas form."
+    },
+    {
+      "id": "TSC-0018",
+      "no": 18,
+      "concept": "science:si-unit-electric-current-ampere",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of electric current?",
+      "choices": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "answer": "Ampere",
+      "aliases": [
+        "ampere"
+      ],
+      "explanation": "The SI unit of electric current is the ampere."
+    },
+    {
+      "id": "TSC-0019",
+      "no": 19,
+      "concept": "science:largest-organ-human-body-skin",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What is the largest organ of the human body?",
+      "choices": [
+        "Liver",
+        "Brain",
+        "Skin",
+        "Lungs"
+      ],
+      "answer": "Skin",
+      "aliases": [
+        "skin"
+      ],
+      "explanation": "The skin is the largest organ of the human body."
+    },
+    {
+      "id": "TSC-0020",
+      "no": 20,
+      "concept": "science:earth-natural-satellite-the-moon",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "What is Earth natural satellite?",
+      "choices": [
+        "Titan",
+        "Europa",
+        "Phobos",
+        "The Moon"
+      ],
+      "answer": "The Moon",
+      "aliases": [
+        "the moon"
+      ],
+      "explanation": "The Moon is Earth natural satellite."
+    },
+    {
+      "id": "TSC-0021",
+      "no": 21,
+      "concept": "science:gas-humans-need-breathe-oxygen",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which gas do humans need to breathe?",
+      "choices": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Helium"
+      ],
+      "answer": "Oxygen",
+      "aliases": [
+        "oxygen"
+      ],
+      "explanation": "Humans need oxygen to breathe."
+    },
+    {
+      "id": "TSC-0022",
+      "no": 22,
+      "concept": "science:temperature-water-freeze-standard-pressure-0-degrees-celsius",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "At what temperature does water freeze at standard pressure?",
+      "choices": [
+        "5 degrees Celsius",
+        "0 degrees Celsius",
+        "10 degrees Celsius",
+        "Minus 10 degrees Celsius"
+      ],
+      "answer": "0 degrees Celsius",
+      "aliases": [
+        "0 degrees celsius"
+      ],
+      "explanation": "Water freezes at 0 degrees Celsius."
+    },
+    {
+      "id": "TSC-0023",
+      "no": 23,
+      "concept": "science:atomic-particle-negative-charge-electron",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Which atomic particle has a negative charge?",
+      "choices": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Nucleus"
+      ],
+      "answer": "Electron",
+      "aliases": [
+        "electron"
+      ],
+      "explanation": "The electron has a negative charge."
+    },
+    {
+      "id": "TSC-0024",
+      "no": 24,
+      "concept": "science:vitamin-body-make-skin-exposed-sunlight-vitamin-d",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which vitamin does the body make when skin is exposed to sunlight?",
+      "choices": [
+        "Vitamin A",
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "answer": "Vitamin D",
+      "aliases": [
+        "vitamin d"
+      ],
+      "explanation": "The skin makes vitamin D when exposed to sunlight."
+    },
+    {
+      "id": "TSC-0025",
+      "no": 25,
+      "concept": "science:force-opposes-motion-objects-contact-friction",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What force opposes the motion of objects in contact?",
+      "choices": [
+        "Friction",
+        "Gravity",
+        "Magnetism",
+        "Buoyancy"
+      ],
+      "answer": "Friction",
+      "aliases": [
+        "friction"
+      ],
+      "explanation": "Friction opposes the motion of objects in contact."
+    },
+    {
+      "id": "TSC-0026",
+      "no": 26,
+      "concept": "science:planet-famous-large-rings-saturn",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Which planet is famous for its large rings?",
+      "choices": [
+        "Mars",
+        "Saturn",
+        "Venus",
+        "Mercury"
+      ],
+      "answer": "Saturn",
+      "aliases": [
+        "saturn"
+      ],
+      "explanation": "Saturn is famous for its large rings."
+    },
+    {
+      "id": "TSC-0027",
+      "no": 27,
+      "concept": "science:organs-filter-blood-make-urine-kidneys",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which organs filter blood and make urine?",
+      "choices": [
+        "Liver",
+        "Spleen",
+        "Kidneys",
+        "Pancreas"
+      ],
+      "answer": "Kidneys",
+      "aliases": [
+        "kidneys"
+      ],
+      "explanation": "The kidneys filter blood and make urine."
+    },
+    {
+      "id": "TSC-0028",
+      "no": 28,
+      "concept": "science:resonance-natural-frequency",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "When a periodic force drives a system at its natural frequency and its amplitude grows, what is the phenomenon called?",
+      "choices": [
+        "Resonance",
+        "Diffusion",
+        "Inertia",
+        "Sublimation"
+      ],
+      "answer": "Resonance",
+      "aliases": [
+        "resonance"
+      ],
+      "explanation": "Resonance occurs when periodic driving matches a system's natural frequency."
+    },
+    {
+      "id": "TSC-0029",
+      "no": 29,
+      "concept": "science:change-liquid-into-gas-surface-called-evaporation",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the change of a liquid into a gas at its surface called?",
+      "choices": [
+        "Evaporation",
+        "Condensation",
+        "Freezing",
+        "Deposition"
+      ],
+      "answer": "Evaporation",
+      "aliases": [
+        "evaporation"
+      ],
+      "explanation": "That change is called evaporation."
+    },
+    {
+      "id": "TSC-0030",
+      "no": 30,
+      "concept": "science:herbivores-eat-plants",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What do herbivores eat?",
+      "choices": [
+        "Meat",
+        "Plants",
+        "Only insects",
+        "Carrion"
+      ],
+      "answer": "Plants",
+      "aliases": [
+        "plants"
+      ],
+      "explanation": "Herbivores eat plants."
+    },
+    {
+      "id": "TSC-0031",
+      "no": 31,
+      "concept": "science:si-unit-energy-joule",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of energy?",
+      "choices": [
+        "Newton",
+        "Watt",
+        "Joule",
+        "Hertz"
+      ],
+      "answer": "Joule",
+      "aliases": [
+        "joule"
+      ],
+      "explanation": "The SI unit of energy is the joule."
+    },
+    {
+      "id": "TSC-0032",
+      "no": 32,
+      "concept": "science:many-bones-adult-human-body-usually-206",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "How many bones does an adult human body usually have?",
+      "choices": [
+        "186",
+        "196",
+        "216",
+        "206"
+      ],
+      "answer": "206",
+      "aliases": [
+        "206"
+      ],
+      "explanation": "An adult human body usually has 206 bones."
+    },
+    {
+      "id": "TSC-0033",
+      "no": 33,
+      "concept": "science:outermost-layer-earth-called-crust",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "What is the outermost layer of Earth called?",
+      "choices": [
+        "Crust",
+        "Mantle",
+        "Outer core",
+        "Inner core"
+      ],
+      "answer": "Crust",
+      "aliases": [
+        "crust"
+      ],
+      "explanation": "The outermost layer of Earth is the crust."
+    },
+    {
+      "id": "TSC-0034",
+      "no": 34,
+      "concept": "science:gas-most-abundant-earth-atmosphere-nitrogen",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Which gas is most abundant in Earth atmosphere?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "answer": "Nitrogen",
+      "aliases": [
+        "nitrogen"
+      ],
+      "explanation": "Nitrogen is the most abundant gas in Earth atmosphere."
+    },
+    {
+      "id": "TSC-0035",
+      "no": 35,
+      "concept": "science:instrument-used-measure-temperature-thermometer",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Which instrument is used to measure temperature?",
+      "choices": [
+        "Barometer",
+        "Altimeter",
+        "Thermometer",
+        "Hygrometer"
+      ],
+      "answer": "Thermometer",
+      "aliases": [
+        "thermometer"
+      ],
+      "explanation": "A thermometer is used to measure temperature."
+    },
+    {
+      "id": "TSC-0036",
+      "no": 36,
+      "concept": "science:animal-lays-eggs-penguin",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which animal lays eggs?",
+      "choices": [
+        "Bat",
+        "Whale",
+        "Dog",
+        "Penguin"
+      ],
+      "answer": "Penguin",
+      "aliases": [
+        "penguin"
+      ],
+      "explanation": "Penguins lay eggs."
+    },
+    {
+      "id": "TSC-0037",
+      "no": 37,
+      "concept": "science:about-long-earth-take-rotate-once-24-hours",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "About how long does Earth take to rotate once on its axis?",
+      "choices": [
+        "24 hours",
+        "12 hours",
+        "30 days",
+        "365 days"
+      ],
+      "answer": "24 hours",
+      "aliases": [
+        "24 hours"
+      ],
+      "explanation": "Earth rotates once in about 24 hours."
+    },
+    {
+      "id": "TSC-0038",
+      "no": 38,
+      "concept": "science:pulley-grooved-wheel",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What simple machine consists of a grooved wheel with a rope or cable running over it?",
+      "choices": [
+        "Lever",
+        "Wedge",
+        "Inclined plane",
+        "Pulley"
+      ],
+      "answer": "Pulley",
+      "aliases": [
+        "pulley"
+      ],
+      "explanation": "A pulley is a grooved wheel with a rope or cable over it."
+    },
+    {
+      "id": "TSC-0039",
+      "no": 39,
+      "concept": "science:blood-vessels-carry-blood-away-heart-arteries",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which blood vessels carry blood away from the heart?",
+      "choices": [
+        "Veins",
+        "Capillaries",
+        "Arteries",
+        "Lymphatics"
+      ],
+      "answer": "Arteries",
+      "aliases": [
+        "arteries"
+      ],
+      "explanation": "Arteries carry blood away from the heart."
+    },
+    {
+      "id": "TSC-0040",
+      "no": 40,
+      "concept": "science:metal-liquid-room-temperature-mercury",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Which metal is liquid at room temperature?",
+      "choices": [
+        "Lead",
+        "Aluminum",
+        "Copper",
+        "Mercury"
+      ],
+      "answer": "Mercury",
+      "aliases": [
+        "mercury"
+      ],
+      "explanation": "Mercury is a metal that is liquid at room temperature."
+    },
+    {
+      "id": "TSC-0041",
+      "no": 41,
+      "concept": "science:organ-controls-thought-body-movement-brain",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which organ controls thought and body movement?",
+      "choices": [
+        "Brain",
+        "Heart",
+        "Liver",
+        "Lungs"
+      ],
+      "answer": "Brain",
+      "aliases": [
+        "brain"
+      ],
+      "explanation": "The brain controls thought and body movement."
+    },
+    {
+      "id": "TSC-0042",
+      "no": 42,
+      "concept": "science:body-cell-division-growth-called-mitosis",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What is body cell division for growth called?",
+      "choices": [
+        "Meiosis",
+        "Mitosis",
+        "Photosynthesis",
+        "Osmosis"
+      ],
+      "answer": "Mitosis",
+      "aliases": [
+        "mitosis"
+      ],
+      "explanation": "Body cell division for growth is called mitosis."
+    },
+    {
+      "id": "TSC-0043",
+      "no": 43,
+      "concept": "science:si-unit-frequency-hertz",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of frequency?",
+      "choices": [
+        "Joule",
+        "Newton",
+        "Hertz",
+        "Volt"
+      ],
+      "answer": "Hertz",
+      "aliases": [
+        "hertz"
+      ],
+      "explanation": "The SI unit of frequency is the hertz."
+    },
+    {
+      "id": "TSC-0044",
+      "no": 44,
+      "concept": "science:hottest-planet-solar-system-venus",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "What is the hottest planet in the solar system?",
+      "choices": [
+        "Mercury",
+        "Mars",
+        "Jupiter",
+        "Venus"
+      ],
+      "answer": "Venus",
+      "aliases": [
+        "venus"
+      ],
+      "explanation": "Venus is the hottest planet in the solar system."
+    },
+    {
+      "id": "TSC-0045",
+      "no": 45,
+      "concept": "science:approximate-ph-pure-water-room-temperature-7",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "What is the approximate pH of pure water at room temperature?",
+      "choices": [
+        "7",
+        "0",
+        "14",
+        "3"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Pure water has a pH of about 7."
+    },
+    {
+      "id": "TSC-0046",
+      "no": 46,
+      "concept": "science:part-plant-absorbs-water-soil-root",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which part of a plant absorbs water from the soil?",
+      "choices": [
+        "Leaf",
+        "Root",
+        "Flower",
+        "Stem"
+      ],
+      "answer": "Root",
+      "aliases": [
+        "root"
+      ],
+      "explanation": "Roots absorb water from the soil."
+    },
+    {
+      "id": "TSC-0047",
+      "no": 47,
+      "concept": "science:gas-greenhouse-gas-carbon-dioxide",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Which gas is a greenhouse gas?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "answer": "Carbon dioxide",
+      "aliases": [
+        "carbon dioxide"
+      ],
+      "explanation": "Carbon dioxide is a greenhouse gas."
+    },
+    {
+      "id": "TSC-0048",
+      "no": 48,
+      "concept": "science:litmus-red-acid",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Blue litmus paper turns what color in an acidic solution?",
+      "choices": [
+        "Dark blue",
+        "Red",
+        "Green",
+        "Purple"
+      ],
+      "answer": "Red",
+      "aliases": [
+        "red"
+      ],
+      "explanation": "Acid turns blue litmus red."
+    },
+    {
+      "id": "TSC-0049",
+      "no": 49,
+      "concept": "science:organ-produces-insulin-pancreas",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which organ produces insulin?",
+      "choices": [
+        "Pancreas",
+        "Liver",
+        "Spleen",
+        "Gallbladder"
+      ],
+      "answer": "Pancreas",
+      "aliases": [
+        "pancreas"
+      ],
+      "explanation": "The pancreas produces insulin."
+    },
+    {
+      "id": "TSC-0050",
+      "no": 50,
+      "concept": "science:about-fast-sound-travel-air-room-343-meters-per-second",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "About how fast does sound travel in air at room temperature?",
+      "choices": [
+        "123 meters per second",
+        "343 meters per second",
+        "1000 meters per second",
+        "3000 meters per second"
+      ],
+      "answer": "343 meters per second",
+      "aliases": [
+        "343 meters per second"
+      ],
+      "explanation": "Sound travels at about 343 meters per second in air."
+    },
+    {
+      "id": "TSC-0051",
+      "no": 51,
+      "concept": "science:animal-cold-blooded-ectothermic-frog",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which animal is cold blooded, or ectothermic?",
+      "choices": [
+        "Dog",
+        "Eagle",
+        "Frog",
+        "Whale"
+      ],
+      "answer": "Frog",
+      "aliases": [
+        "frog"
+      ],
+      "explanation": "A frog is an ectothermic animal."
+    },
+    {
+      "id": "TSC-0052",
+      "no": 52,
+      "concept": "science:layer-earth-directly-below-crust-called-mantle",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "What is the layer of Earth directly below the crust called?",
+      "choices": [
+        "Inner core",
+        "Atmosphere",
+        "Air lithosphere",
+        "Mantle"
+      ],
+      "answer": "Mantle",
+      "aliases": [
+        "mantle"
+      ],
+      "explanation": "The layer below the crust is the mantle."
+    },
+    {
+      "id": "TSC-0053",
+      "no": 53,
+      "concept": "science:si-unit-power-watt",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of power?",
+      "choices": [
+        "Watt",
+        "Joule",
+        "Newton",
+        "Ampere"
+      ],
+      "answer": "Watt",
+      "aliases": [
+        "watt"
+      ],
+      "explanation": "The SI unit of power is the watt."
+    },
+    {
+      "id": "TSC-0054",
+      "no": 54,
+      "concept": "science:metallic-bond-delocalized-electrons",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "In metallic bonding, positive ions are held together mainly by what?",
+      "choices": [
+        "Fixed shared electron pairs",
+        "Gravitational forces between atoms",
+        "A sea of delocalized electrons",
+        "Hydrogen bonds"
+      ],
+      "answer": "A sea of delocalized electrons",
+      "aliases": [
+        "a sea of delocalized electrons"
+      ],
+      "explanation": "Metallic bonding involves delocalized valence electrons among positive ions."
+    },
+    {
+      "id": "TSC-0055",
+      "no": 55,
+      "concept": "science:organs-oxygen-carbon-dioxide-exchange-happen-lungs",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "In which organs does oxygen and carbon dioxide exchange happen?",
+      "choices": [
+        "Liver",
+        "Kidneys",
+        "Lungs",
+        "Intestines"
+      ],
+      "answer": "Lungs",
+      "aliases": [
+        "lungs"
+      ],
+      "explanation": "Gas exchange happens in the lungs."
+    },
+    {
+      "id": "TSC-0056",
+      "no": 56,
+      "concept": "science:change-water-vapor-into-water-droplets-condensation",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "What is the change of water vapor into water droplets called?",
+      "choices": [
+        "Evaporation",
+        "Precipitation",
+        "Infiltration",
+        "Condensation"
+      ],
+      "answer": "Condensation",
+      "aliases": [
+        "condensation"
+      ],
+      "explanation": "That change is called condensation."
+    },
+    {
+      "id": "TSC-0057",
+      "no": 57,
+      "concept": "science:object-dwarf-planet-pluto",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Which object is a dwarf planet?",
+      "choices": [
+        "Pluto",
+        "Mars",
+        "The Moon",
+        "Titan"
+      ],
+      "answer": "Pluto",
+      "aliases": [
+        "pluto"
+      ],
+      "explanation": "Pluto is a dwarf planet."
+    },
+    {
+      "id": "TSC-0058",
+      "no": 58,
+      "concept": "science:dna-adenine-pairs-base-thymine",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "In DNA, adenine pairs with which base?",
+      "choices": [
+        "Cytosine",
+        "Thymine",
+        "Guanine",
+        "Uracil"
+      ],
+      "answer": "Thymine",
+      "aliases": [
+        "thymine"
+      ],
+      "explanation": "In DNA, adenine pairs with thymine."
+    },
+    {
+      "id": "TSC-0059",
+      "no": 59,
+      "concept": "science:si-unit-electrical-resistance-ohm",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of electrical resistance?",
+      "choices": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Farad"
+      ],
+      "answer": "Ohm",
+      "aliases": [
+        "ohm"
+      ],
+      "explanation": "The SI unit of electrical resistance is the ohm."
+    },
+    {
+      "id": "TSC-0060",
+      "no": 60,
+      "concept": "science:animal-no-backbone-octopus",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which animal has no backbone?",
+      "choices": [
+        "Snake",
+        "Frog",
+        "Bird",
+        "Octopus"
+      ],
+      "answer": "Octopus",
+      "aliases": [
+        "octopus"
+      ],
+      "explanation": "An octopus has no backbone."
+    },
+    {
+      "id": "TSC-0061",
+      "no": 61,
+      "concept": "science:gas-plants-release-during-photosynthesis-oxygen",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which gas do plants release during photosynthesis?",
+      "choices": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Methane"
+      ],
+      "answer": "Oxygen",
+      "aliases": [
+        "oxygen"
+      ],
+      "explanation": "Plants release oxygen during photosynthesis."
+    },
+    {
+      "id": "TSC-0062",
+      "no": 62,
+      "concept": "science:dew-point-air-saturation-temperature",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "atmosphere"
+      ],
+      "prompt": "The dew point is the temperature at which air, when cooled at constant pressure, becomes what?",
+      "choices": [
+        "Saturated with water vapor",
+        "Boiling",
+        "Frozen solid",
+        "Hottest for the day"
+      ],
+      "answer": "Saturated with water vapor",
+      "aliases": [
+        "saturated with water vapor"
+      ],
+      "explanation": "At the dew point, air becomes saturated with water vapor, so condensation can begin."
+    },
+    {
+      "id": "TSC-0063",
+      "no": 63,
+      "concept": "science:many-pairs-chromosomes-humans-usually-23-pairs",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "How many pairs of chromosomes do humans usually have?",
+      "choices": [
+        "21 pairs",
+        "22 pairs",
+        "23 pairs",
+        "24 pairs"
+      ],
+      "answer": "23 pairs",
+      "aliases": [
+        "23 pairs"
+      ],
+      "explanation": "Humans usually have 23 pairs of chromosomes."
+    },
+    {
+      "id": "TSC-0064",
+      "no": 64,
+      "concept": "science:opposite-magnetic-poles-attract",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What do opposite magnetic poles do?",
+      "choices": [
+        "Repel",
+        "Have no effect",
+        "Change color",
+        "Attract"
+      ],
+      "answer": "Attract",
+      "aliases": [
+        "attract"
+      ],
+      "explanation": "Opposite magnetic poles attract."
+    },
+    {
+      "id": "TSC-0065",
+      "no": 65,
+      "concept": "science:organ-produces-bile-liver",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which organ produces bile?",
+      "choices": [
+        "Liver",
+        "Pancreas",
+        "Spleen",
+        "Kidneys"
+      ],
+      "answer": "Liver",
+      "aliases": [
+        "liver"
+      ],
+      "explanation": "The liver produces bile."
+    },
+    {
+      "id": "TSC-0066",
+      "no": 66,
+      "concept": "science:phases-moon-happen-changing-relative-positions-of-the-sun-earth-and-moon",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Why do the phases of the Moon happen?",
+      "choices": [
+        "Earth shadow every night",
+        "Changing relative positions of the Sun, Earth, and Moon",
+        "The Moon changes shape",
+        "Clouds cover the Moon"
+      ],
+      "answer": "Changing relative positions of the Sun, Earth, and Moon",
+      "aliases": [
+        "changing relative positions of the sun, earth, and moon"
+      ],
+      "explanation": "Moon phases are caused by the changing relative positions of the Sun, Earth, and Moon."
+    },
+    {
+      "id": "TSC-0067",
+      "no": 67,
+      "concept": "science:si-unit-pressure-pascal",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of pressure?",
+      "choices": [
+        "Joule",
+        "Watt",
+        "Pascal",
+        "Newton"
+      ],
+      "answer": "Pascal",
+      "aliases": [
+        "pascal"
+      ],
+      "explanation": "The SI unit of pressure is the pascal."
+    },
+    {
+      "id": "TSC-0068",
+      "no": 68,
+      "concept": "science:cytoplasm-cell-material",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "The contents inside a cell membrane, including jellylike material and many organelles, are called what?",
+      "choices": [
+        "Nucleus",
+        "Chlorophyll",
+        "Cell wall",
+        "Cytoplasm"
+      ],
+      "answer": "Cytoplasm",
+      "aliases": [
+        "cytoplasm"
+      ],
+      "explanation": "Cytoplasm includes the jellylike cytosol and organelles inside the cell membrane."
+    },
+    {
+      "id": "TSC-0069",
+      "no": 69,
+      "concept": "science:plant-cell-wall-mainly-made-cellulose",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What is the plant cell wall mainly made of?",
+      "choices": [
+        "Cellulose",
+        "Chitin",
+        "Keratin",
+        "Collagen"
+      ],
+      "answer": "Cellulose",
+      "aliases": [
+        "cellulose"
+      ],
+      "explanation": "The plant cell wall is mainly made of cellulose."
+    },
+    {
+      "id": "TSC-0070",
+      "no": 70,
+      "concept": "science:animal-mainly-active-night-owl",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which animal is mainly active at night?",
+      "choices": [
+        "Chicken",
+        "Owl",
+        "Butterfly",
+        "Cow"
+      ],
+      "answer": "Owl",
+      "aliases": [
+        "owl"
+      ],
+      "explanation": "Owls are mainly active at night."
+    },
+    {
+      "id": "TSC-0071",
+      "no": 71,
+      "concept": "science:gas-noble-gas-helium",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Which gas is a noble gas?",
+      "choices": [
+        "Oxygen",
+        "Hydrogen",
+        "Helium",
+        "Chlorine"
+      ],
+      "answer": "Helium",
+      "aliases": [
+        "helium"
+      ],
+      "explanation": "Helium is a noble gas."
+    },
+    {
+      "id": "TSC-0072",
+      "no": 72,
+      "concept": "science:part-ear-helps-balance-inner-ear",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which part of the ear helps with balance?",
+      "choices": [
+        "Eardrum",
+        "Outer ear flap",
+        "Ear canal",
+        "Inner ear"
+      ],
+      "answer": "Inner ear",
+      "aliases": [
+        "inner ear"
+      ],
+      "explanation": "The inner ear helps with balance."
+    },
+    {
+      "id": "TSC-0073",
+      "no": 73,
+      "concept": "science:about-much-earth-axis-tilted-23-5-degrees",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "About how much is Earth axis tilted?",
+      "choices": [
+        "23.5 degrees",
+        "5 degrees",
+        "15 degrees",
+        "45 degrees"
+      ],
+      "answer": "23.5 degrees",
+      "aliases": [
+        "23.5 degrees"
+      ],
+      "explanation": "Earth axis is tilted by about 23.5 degrees."
+    },
+    {
+      "id": "TSC-0074",
+      "no": 74,
+      "concept": "science:tsunami-undersea-earthquake",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Tsunamis are most often triggered by what?",
+      "choices": [
+        "Strong wind at the sea surface",
+        "An undersea earthquake displacing water",
+        "Daily tides",
+        "Heavy rain on the coast"
+      ],
+      "answer": "An undersea earthquake displacing water",
+      "aliases": [
+        "an undersea earthquake displacing water"
+      ],
+      "explanation": "An undersea earthquake can displace a column of water and trigger a tsunami."
+    },
+    {
+      "id": "TSC-0075",
+      "no": 75,
+      "concept": "science:study-heredity-called-genetics",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What is the study of heredity called?",
+      "choices": [
+        "Ecology",
+        "Botany",
+        "Genetics",
+        "Zoology"
+      ],
+      "answer": "Genetics",
+      "aliases": [
+        "genetics"
+      ],
+      "explanation": "Genetics is the study of heredity."
+    },
+    {
+      "id": "TSC-0076",
+      "no": 76,
+      "concept": "science:si-unit-volume-cubic-meter",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of volume?",
+      "choices": [
+        "Liter",
+        "Gallon",
+        "Centimeter",
+        "Cubic meter"
+      ],
+      "answer": "Cubic meter",
+      "aliases": [
+        "cubic meter"
+      ],
+      "explanation": "The SI unit of volume is the cubic meter."
+    },
+    {
+      "id": "TSC-0077",
+      "no": 77,
+      "concept": "science:between-planets-main-asteroid-belt-located-mars-and-jupiter",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Between which planets is the main asteroid belt located?",
+      "choices": [
+        "Mars and Jupiter",
+        "Earth and Mars",
+        "Jupiter and Saturn",
+        "Venus and Earth"
+      ],
+      "answer": "Mars and Jupiter",
+      "aliases": [
+        "mars and jupiter"
+      ],
+      "explanation": "The main asteroid belt is located between Mars and Jupiter."
+    },
+    {
+      "id": "TSC-0078",
+      "no": 78,
+      "concept": "science:blood-cell-fragments-help-blood-clot-platelets",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which blood cell fragments help blood clot?",
+      "choices": [
+        "Red blood cells",
+        "Platelets",
+        "White blood cells",
+        "Muscle cells"
+      ],
+      "answer": "Platelets",
+      "aliases": [
+        "platelets"
+      ],
+      "explanation": "Platelets are cell fragments that help blood clot."
+    },
+    {
+      "id": "TSC-0079",
+      "no": 79,
+      "concept": "science:metal-best-electrical-conductor-among-choices-silver",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Which metal is the best electrical conductor among these choices?",
+      "choices": [
+        "Copper",
+        "Gold",
+        "Silver",
+        "Aluminum"
+      ],
+      "answer": "Silver",
+      "aliases": [
+        "silver"
+      ],
+      "explanation": "Silver is the best electrical conductor among those choices."
+    },
+    {
+      "id": "TSC-0080",
+      "no": 80,
+      "concept": "science:largest-internal-organ-human-body-liver",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What is the largest internal organ in the human body?",
+      "choices": [
+        "Heart",
+        "Spleen",
+        "Pancreas",
+        "Liver"
+      ],
+      "answer": "Liver",
+      "aliases": [
+        "liver"
+      ],
+      "explanation": "The liver is the largest internal organ in humans."
+    },
+    {
+      "id": "TSC-0081",
+      "no": 81,
+      "concept": "science:ribosome-makes-proteins",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which cell structure builds proteins?",
+      "choices": [
+        "Ribosome",
+        "Golgi apparatus",
+        "Vacuole",
+        "Lysosome"
+      ],
+      "answer": "Ribosome",
+      "aliases": [
+        "ribosome"
+      ],
+      "explanation": "Ribosomes assemble proteins from amino acids."
+    },
+    {
+      "id": "TSC-0082",
+      "no": 82,
+      "concept": "science:solstice-sun-declination",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "A solstice occurs when the Sun reaches what in its annual motion?",
+      "choices": [
+        "Its closest distance to Earth",
+        "A point directly over the equator",
+        "Its farthest northern or southern declination",
+        "A total eclipse phase"
+      ],
+      "answer": "Its farthest northern or southern declination",
+      "aliases": [
+        "its farthest northern or southern declination"
+      ],
+      "explanation": "At a solstice, the Sun's declination reaches its northernmost or southernmost point."
+    },
+    {
+      "id": "TSC-0083",
+      "no": 83,
+      "concept": "science:uranus-axial-tilt-sideways",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Which planet rotates almost on its side, with an axial tilt of about 98 degrees?",
+      "choices": [
+        "Neptune",
+        "Saturn",
+        "Uranus",
+        "Jupiter"
+      ],
+      "answer": "Uranus",
+      "aliases": [
+        "uranus"
+      ],
+      "explanation": "Uranus has an axial tilt of about 98 degrees."
+    },
+    {
+      "id": "TSC-0084",
+      "no": 84,
+      "concept": "science:si-unit-electric-charge-coulomb",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the SI unit of electric charge?",
+      "choices": [
+        "Volt",
+        "Watt",
+        "Tesla",
+        "Coulomb"
+      ],
+      "answer": "Coulomb",
+      "aliases": [
+        "coulomb"
+      ],
+      "explanation": "Electric charge is measured in coulombs."
+    },
+    {
+      "id": "TSC-0085",
+      "no": 85,
+      "concept": "science:thyroid-hormones-metabolism",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which gland produces hormones that mainly regulate metabolism?",
+      "choices": [
+        "Thyroid gland",
+        "Adrenal gland",
+        "Pituitary gland",
+        "Pineal gland"
+      ],
+      "answer": "Thyroid gland",
+      "aliases": [
+        "thyroid gland"
+      ],
+      "explanation": "Thyroid hormones help regulate metabolic rate."
+    },
+    {
+      "id": "TSC-0086",
+      "no": 86,
+      "concept": "science:carbon-monoxide-incomplete-combustion",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Which poisonous gas is produced by incomplete combustion of fuels?",
+      "choices": [
+        "Carbon dioxide",
+        "Carbon monoxide",
+        "Methane",
+        "Hydrogen sulfide"
+      ],
+      "answer": "Carbon monoxide",
+      "aliases": [
+        "carbon monoxide"
+      ],
+      "explanation": "Incomplete combustion can produce carbon monoxide."
+    },
+    {
+      "id": "TSC-0087",
+      "no": 87,
+      "concept": "science:solid-to-gas-sublimation",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "What is the change from a solid directly into a gas called?",
+      "choices": [
+        "Deposition",
+        "Condensation",
+        "Sublimation",
+        "Evaporation"
+      ],
+      "answer": "Sublimation",
+      "aliases": [
+        "sublimation"
+      ],
+      "explanation": "Sublimation skips the liquid phase."
+    },
+    {
+      "id": "TSC-0088",
+      "no": 88,
+      "concept": "science:neutron-no-charge",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Which atomic particle has no electric charge?",
+      "choices": [
+        "Proton",
+        "Electron",
+        "Positron",
+        "Neutron"
+      ],
+      "answer": "Neutron",
+      "aliases": [
+        "neutron"
+      ],
+      "explanation": "Neutrons are electrically neutral."
+    },
+    {
+      "id": "TSC-0089",
+      "no": 89,
+      "concept": "science:veins-carry-blood-heart",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which blood vessels carry blood toward the heart?",
+      "choices": [
+        "Veins",
+        "Arteries",
+        "Capillaries",
+        "Alveoli"
+      ],
+      "answer": "Veins",
+      "aliases": [
+        "veins"
+      ],
+      "explanation": "Veins return blood toward the heart."
+    },
+    {
+      "id": "TSC-0090",
+      "no": 90,
+      "concept": "science:vitamin-c-deficiency-scurvy",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "A severe deficiency of vitamin C causes which disease?",
+      "choices": [
+        "Rickets",
+        "Scurvy",
+        "Beriberi",
+        "Pellagra"
+      ],
+      "answer": "Scurvy",
+      "aliases": [
+        "scurvy"
+      ],
+      "explanation": "Scurvy results from severe vitamin C deficiency."
+    },
+    {
+      "id": "TSC-0091",
+      "no": 91,
+      "concept": "science:anther-produces-pollen",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which part of a flower produces pollen?",
+      "choices": [
+        "Stigma",
+        "Ovary",
+        "Anther",
+        "Sepal"
+      ],
+      "answer": "Anther",
+      "aliases": [
+        "anther"
+      ],
+      "explanation": "Pollen is produced in the anther."
+    },
+    {
+      "id": "TSC-0092",
+      "no": 92,
+      "concept": "science:inertia-resists-change-motion",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the tendency of an object to resist changes in its motion called?",
+      "choices": [
+        "Momentum",
+        "Velocity",
+        "Acceleration",
+        "Inertia"
+      ],
+      "answer": "Inertia",
+      "aliases": [
+        "inertia"
+      ],
+      "explanation": "Inertia resists changes in motion."
+    },
+    {
+      "id": "TSC-0093",
+      "no": 93,
+      "concept": "science:bauxite-ore-aluminium",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Bauxite is the main ore of which metal?",
+      "choices": [
+        "Aluminium",
+        "Copper",
+        "Tin",
+        "Zinc"
+      ],
+      "answer": "Aluminium",
+      "aliases": [
+        "aluminium"
+      ],
+      "explanation": "Aluminium is extracted mainly from bauxite."
+    },
+    {
+      "id": "TSC-0094",
+      "no": 94,
+      "concept": "science:chemical-formula-methane-ch4",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "What is the chemical formula of methane?",
+      "choices": [
+        "C2H6",
+        "CH4",
+        "CO2",
+        "CH3OH"
+      ],
+      "answer": "CH4",
+      "aliases": [
+        "ch4"
+      ],
+      "explanation": "Methane has one carbon and four hydrogen atoms."
+    },
+    {
+      "id": "TSC-0095",
+      "no": 95,
+      "concept": "science:troposphere-weather-layer",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "In which atmospheric layer does most weather occur?",
+      "choices": [
+        "Stratosphere",
+        "Mesosphere",
+        "Troposphere",
+        "Thermosphere"
+      ],
+      "answer": "Troposphere",
+      "aliases": [
+        "troposphere"
+      ],
+      "explanation": "Most weather occurs in the troposphere."
+    },
+    {
+      "id": "TSC-0096",
+      "no": 96,
+      "concept": "science:platypus-mammal-lays-eggs",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which mammal lays eggs?",
+      "choices": [
+        "Kangaroo",
+        "Bat",
+        "Otter",
+        "Platypus"
+      ],
+      "answer": "Platypus",
+      "aliases": [
+        "platypus"
+      ],
+      "explanation": "The platypus is an egg-laying mammal."
+    },
+    {
+      "id": "TSC-0097",
+      "no": 97,
+      "concept": "science:decibel-sound-intensity",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Which unit is commonly used to measure sound intensity level?",
+      "choices": [
+        "Decibel",
+        "Hertz",
+        "Lux",
+        "Newton"
+      ],
+      "answer": "Decibel",
+      "aliases": [
+        "decibel"
+      ],
+      "explanation": "Sound intensity level is measured in decibels."
+    },
+    {
+      "id": "TSC-0098",
+      "no": 98,
+      "concept": "science:cytosine-pairs-guanine",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "In DNA, cytosine pairs with which base?",
+      "choices": [
+        "Adenine",
+        "Guanine",
+        "Thymine",
+        "Uracil"
+      ],
+      "answer": "Guanine",
+      "aliases": [
+        "guanine"
+      ],
+      "explanation": "Cytosine pairs with guanine."
+    },
+    {
+      "id": "TSC-0099",
+      "no": 99,
+      "concept": "science:nucleus-controls-cell",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "Which organelle contains most of a cell's DNA and controls its activities?",
+      "choices": [
+        "Ribosome",
+        "Chloroplast",
+        "Nucleus",
+        "Cell wall"
+      ],
+      "answer": "Nucleus",
+      "aliases": [
+        "nucleus"
+      ],
+      "explanation": "The nucleus stores most cellular DNA."
+    },
+    {
+      "id": "TSC-0100",
+      "no": 100,
+      "concept": "science:conduction-heat-direct-contact",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Heat transfer through direct contact between materials is called what?",
+      "choices": [
+        "Radiation",
+        "Convection",
+        "Reflection",
+        "Conduction"
+      ],
+      "answer": "Conduction",
+      "aliases": [
+        "conduction"
+      ],
+      "explanation": "Conduction transfers heat through direct contact."
+    },
+    {
+      "id": "TSC-0101",
+      "no": 101,
+      "concept": "science:acceleration-rate-of-velocity-change",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What does acceleration measure?",
+      "choices": [
+        "The rate of change of velocity",
+        "The distance traveled per unit of mass",
+        "The total force on an object",
+        "The rate of change of temperature"
+      ],
+      "answer": "The rate of change of velocity",
+      "aliases": [
+        "the rate of change of velocity"
+      ],
+      "explanation": "Acceleration is the rate at which velocity changes."
+    },
+    {
+      "id": "TSC-0102",
+      "no": 102,
+      "concept": "science:momentum-mass-times-velocity",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "How is the momentum of a moving object calculated?",
+      "choices": [
+        "Mass divided by velocity",
+        "Mass multiplied by velocity",
+        "Force multiplied by distance",
+        "Velocity divided by time"
+      ],
+      "answer": "Mass multiplied by velocity",
+      "aliases": [
+        "mass multiplied by velocity"
+      ],
+      "explanation": "Momentum equals mass multiplied by velocity."
+    },
+    {
+      "id": "TSC-0103",
+      "no": 103,
+      "concept": "science:kinetic-energy-formula",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Which formula gives an object's kinetic energy?",
+      "choices": [
+        "Mass times velocity",
+        "Mass times height",
+        "One half times mass times velocity squared",
+        "Force times velocity"
+      ],
+      "answer": "One half times mass times velocity squared",
+      "aliases": [
+        "one half times mass times velocity squared"
+      ],
+      "explanation": "Kinetic energy is one half of mass times velocity squared."
+    },
+    {
+      "id": "TSC-0104",
+      "no": 104,
+      "concept": "science:newtons-second-law-force-mass-acceleration",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "According to Newton's second law, net force equals what?",
+      "choices": [
+        "Mass times velocity",
+        "Acceleration divided by mass",
+        "Mass divided by distance",
+        "Mass times acceleration"
+      ],
+      "answer": "Mass times acceleration",
+      "aliases": [
+        "mass times acceleration"
+      ],
+      "explanation": "Newton's second law states that net force equals mass times acceleration."
+    },
+    {
+      "id": "TSC-0105",
+      "no": 105,
+      "concept": "science:action-reaction-force-pairs",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "When you push on a wall, what does the wall do according to Newton's third law?",
+      "choices": [
+        "It pushes back on you with an equal opposite force",
+        "It absorbs the force completely",
+        "It pushes back with twice the force",
+        "It creates a magnetic force"
+      ],
+      "answer": "It pushes back on you with an equal opposite force",
+      "aliases": [
+        "it pushes back on you with an equal opposite force"
+      ],
+      "explanation": "Forces occur in equal and opposite pairs."
+    },
+    {
+      "id": "TSC-0106",
+      "no": 106,
+      "concept": "science:lever-fulcrum-pivot-point",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the fixed pivot point of a lever called?",
+      "choices": [
+        "Load",
+        "Fulcrum",
+        "Effort arm",
+        "Counterweight"
+      ],
+      "answer": "Fulcrum",
+      "aliases": [
+        "fulcrum"
+      ],
+      "explanation": "A lever rotates around its fulcrum."
+    },
+    {
+      "id": "TSC-0107",
+      "no": 107,
+      "concept": "science:density-mass-per-volume",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Density is defined as what?",
+      "choices": [
+        "Force per unit area",
+        "Energy per unit time",
+        "Mass per unit volume",
+        "Distance per unit time"
+      ],
+      "answer": "Mass per unit volume",
+      "aliases": [
+        "mass per unit volume"
+      ],
+      "explanation": "Density is mass divided by volume."
+    },
+    {
+      "id": "TSC-0108",
+      "no": 108,
+      "concept": "science:floating-average-density-fluid",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "An object floats in a fluid when its average density is what?",
+      "choices": [
+        "Greater than the fluid's density",
+        "Equal to the fluid's density",
+        "Independent of the fluid",
+        "Less than the fluid's density"
+      ],
+      "answer": "Less than the fluid's density",
+      "aliases": [
+        "less than the fluid's density"
+      ],
+      "explanation": "Floating occurs when average density is lower than the fluid's density."
+    },
+    {
+      "id": "TSC-0109",
+      "no": 109,
+      "concept": "science:liquid-pressure-increases-with-depth",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "How does pressure change as you go deeper in a liquid?",
+      "choices": [
+        "It increases",
+        "It decreases",
+        "It stays exactly the same",
+        "It becomes zero"
+      ],
+      "answer": "It increases",
+      "aliases": [
+        "it increases"
+      ],
+      "explanation": "Liquid pressure increases with depth because more liquid weighs down from above."
+    },
+    {
+      "id": "TSC-0110",
+      "no": 110,
+      "concept": "science:centripetal-force-toward-center",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "In uniform circular motion, the centripetal force points in which direction?",
+      "choices": [
+        "Away from the center",
+        "Toward the center of the circle",
+        "Along the tangent",
+        "Vertically upward"
+      ],
+      "answer": "Toward the center of the circle",
+      "aliases": [
+        "toward the center of the circle"
+      ],
+      "explanation": "Centripetal force is directed toward the center of the circular path."
+    },
+    {
+      "id": "TSC-0111",
+      "no": 111,
+      "concept": "science:pendulum-length-and-period",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "For a simple pendulum, making the string longer does what to its period?",
+      "choices": [
+        "Decreases it",
+        "Leaves it unchanged",
+        "Increases it",
+        "Makes it zero"
+      ],
+      "answer": "Increases it",
+      "aliases": [
+        "increases it"
+      ],
+      "explanation": "A longer pendulum swings with a longer period."
+    },
+    {
+      "id": "TSC-0112",
+      "no": 112,
+      "concept": "science:wave-amplitude-maximum-displacement",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What is the amplitude of a wave?",
+      "choices": [
+        "The distance between two crests",
+        "The number of waves per second",
+        "Its speed through a medium",
+        "Its maximum displacement from rest position"
+      ],
+      "answer": "Its maximum displacement from rest position",
+      "aliases": [
+        "its maximum displacement from rest position"
+      ],
+      "explanation": "Amplitude measures the maximum displacement from equilibrium."
+    },
+    {
+      "id": "TSC-0113",
+      "no": 113,
+      "concept": "science:wavelength-crest-to-crest",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Wavelength is measured between which two points?",
+      "choices": [
+        "Two consecutive crests",
+        "A crest and the next trough only",
+        "The start and end of a wave train",
+        "Two consecutive nodes in a standing wave"
+      ],
+      "answer": "Two consecutive crests",
+      "aliases": [
+        "two consecutive crests"
+      ],
+      "explanation": "Wavelength is the distance between consecutive crests."
+    },
+    {
+      "id": "TSC-0114",
+      "no": 114,
+      "concept": "science:transverse-wave-particle-motion",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "In a transverse wave, particles of the medium move in which direction relative to the wave?",
+      "choices": [
+        "Parallel to the wave's travel",
+        "Perpendicular to the wave's travel",
+        "In circles only",
+        "They do not move at all"
+      ],
+      "answer": "Perpendicular to the wave's travel",
+      "aliases": [
+        "perpendicular to the wave's travel"
+      ],
+      "explanation": "Transverse wave motion is perpendicular to propagation."
+    },
+    {
+      "id": "TSC-0115",
+      "no": 115,
+      "concept": "science:longitudinal-wave-compressions",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "A longitudinal wave travels through a medium as a series of what?",
+      "choices": [
+        "Crests and troughs",
+        "Poles and equators",
+        "Compressions and rarefactions",
+        "Charges and currents"
+      ],
+      "answer": "Compressions and rarefactions",
+      "aliases": [
+        "compressions and rarefactions"
+      ],
+      "explanation": "Longitudinal waves consist of compressions and rarefactions."
+    },
+    {
+      "id": "TSC-0116",
+      "no": 116,
+      "concept": "science:torque-turning-effect-of-force",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "What does torque measure?",
+      "choices": [
+        "The rate of change of temperature",
+        "The turning effect of a force",
+        "The amount of electric charge",
+        "The pressure in a liquid"
+      ],
+      "answer": "The turning effect of a force",
+      "aliases": [
+        "the turning effect of a force"
+      ],
+      "explanation": "Torque measures how strongly a force makes an object rotate."
+    },
+    {
+      "id": "TSC-0117",
+      "no": 117,
+      "concept": "science:refraction-speed-change-bending",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "light"
+      ],
+      "prompt": "Refraction happens because light does what when entering a new medium?",
+      "choices": [
+        "Changes speed",
+        "Stops completely",
+        "Changes color permanently",
+        "Gains mass"
+      ],
+      "answer": "Changes speed",
+      "aliases": [
+        "changes speed"
+      ],
+      "explanation": "Light bends in refraction because its speed changes between media."
+    },
+    {
+      "id": "TSC-0118",
+      "no": 118,
+      "concept": "science:convex-lens-converges-light",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "light"
+      ],
+      "prompt": "What does a convex lens do to parallel rays of light?",
+      "choices": [
+        "Spreads them apart",
+        "Converges them toward a focal point",
+        "Reflects them backward",
+        "Absorbs them completely"
+      ],
+      "answer": "Converges them toward a focal point",
+      "aliases": [
+        "converges them toward a focal point"
+      ],
+      "explanation": "A convex lens converges parallel rays to a focal point."
+    },
+    {
+      "id": "TSC-0119",
+      "no": 119,
+      "concept": "science:photovoltaic-light-to-electricity",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "energy"
+      ],
+      "prompt": "A photovoltaic solar cell converts what into electricity?",
+      "choices": [
+        "Heat from burning fuel",
+        "Moving water",
+        "Light",
+        "Sound"
+      ],
+      "answer": "Light",
+      "aliases": [
+        "light"
+      ],
+      "explanation": "Photovoltaic cells convert light directly into electricity."
+    },
+    {
+      "id": "TSC-0120",
+      "no": 120,
+      "concept": "science:sound-pitch-determined-by-frequency",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sound"
+      ],
+      "prompt": "The pitch of a sound is determined mainly by its what?",
+      "choices": [
+        "Amplitude",
+        "Speed",
+        "Duration",
+        "Frequency"
+      ],
+      "answer": "Frequency",
+      "aliases": [
+        "frequency"
+      ],
+      "explanation": "Higher frequency produces a higher pitch."
+    },
+    {
+      "id": "TSC-0121",
+      "no": 121,
+      "concept": "science:sound-loudness-and-amplitude",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sound"
+      ],
+      "prompt": "A louder sound generally has a larger what?",
+      "choices": [
+        "Amplitude",
+        "Wavelength only",
+        "Period only",
+        "Pitch in every case"
+      ],
+      "answer": "Amplitude",
+      "aliases": [
+        "amplitude"
+      ],
+      "explanation": "Loudness increases with the amplitude of the sound wave."
+    },
+    {
+      "id": "TSC-0122",
+      "no": 122,
+      "concept": "science:doppler-effect-approaching-source",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sound"
+      ],
+      "prompt": "Compared with its emitted pitch, how does an approaching ambulance siren sound?",
+      "choices": [
+        "It sounds lower",
+        "It sounds higher",
+        "It stays exactly the same",
+        "It disappears"
+      ],
+      "answer": "It sounds higher",
+      "aliases": [
+        "it sounds higher"
+      ],
+      "explanation": "An approaching sound source is heard at a higher pitch due to the Doppler effect."
+    },
+    {
+      "id": "TSC-0123",
+      "no": 123,
+      "concept": "science:ultrasound-above-human-hearing",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sound"
+      ],
+      "prompt": "Ultrasound is sound with a frequency that is what?",
+      "choices": [
+        "Below the range of human hearing",
+        "Exactly zero",
+        "Above the range of human hearing",
+        "Within the range of human hearing"
+      ],
+      "answer": "Above the range of human hearing",
+      "aliases": [
+        "above the range of human hearing"
+      ],
+      "explanation": "Ultrasound lies above the upper limit of human hearing."
+    },
+    {
+      "id": "TSC-0124",
+      "no": 124,
+      "concept": "science:radio-waves-longest-electromagnetic",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "light"
+      ],
+      "prompt": "Which electromagnetic waves have the longest wavelengths?",
+      "choices": [
+        "Gamma rays",
+        "X-rays",
+        "Ultraviolet waves",
+        "Radio waves"
+      ],
+      "answer": "Radio waves",
+      "aliases": [
+        "radio waves"
+      ],
+      "explanation": "Radio waves have the longest wavelengths in the electromagnetic spectrum."
+    },
+    {
+      "id": "TSC-0125",
+      "no": 125,
+      "concept": "science:gamma-rays-shortest-electromagnetic",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "light"
+      ],
+      "prompt": "Which electromagnetic radiation has the shortest wavelengths?",
+      "choices": [
+        "Gamma rays",
+        "Radio waves",
+        "Microwaves",
+        "Infrared radiation"
+      ],
+      "answer": "Gamma rays",
+      "aliases": [
+        "gamma rays"
+      ],
+      "explanation": "Gamma rays have the shortest wavelengths and highest frequencies."
+    },
+    {
+      "id": "TSC-0126",
+      "no": 126,
+      "concept": "science:red-longest-visible-wavelength",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "light"
+      ],
+      "prompt": "Which visible color has the longest wavelength?",
+      "choices": [
+        "Violet",
+        "Red",
+        "Blue",
+        "Green"
+      ],
+      "answer": "Red",
+      "aliases": [
+        "red"
+      ],
+      "explanation": "Red light has the longest wavelength in the visible spectrum."
+    },
+    {
+      "id": "TSC-0127",
+      "no": 127,
+      "concept": "science:ohms-law-voltage-current-resistance",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "Ohm's law relates voltage, current, and resistance as what?",
+      "choices": [
+        "Voltage equals current divided by resistance",
+        "Current equals voltage times resistance",
+        "Voltage equals current times resistance",
+        "Resistance equals voltage times current"
+      ],
+      "answer": "Voltage equals current times resistance",
+      "aliases": [
+        "voltage equals current times resistance"
+      ],
+      "explanation": "Ohm's law is voltage equals current multiplied by resistance."
+    },
+    {
+      "id": "TSC-0128",
+      "no": 128,
+      "concept": "science:series-circuit-same-current",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "In a series circuit, what is always the same through every component?",
+      "choices": [
+        "Voltage",
+        "Resistance",
+        "Power",
+        "Current"
+      ],
+      "answer": "Current",
+      "aliases": [
+        "current"
+      ],
+      "explanation": "The same current flows through all components in series."
+    },
+    {
+      "id": "TSC-0129",
+      "no": 129,
+      "concept": "science:parallel-circuit-same-voltage",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "In a parallel circuit, what is always the same across each branch?",
+      "choices": [
+        "Voltage",
+        "Current",
+        "Resistance",
+        "Charge"
+      ],
+      "answer": "Voltage",
+      "aliases": [
+        "voltage"
+      ],
+      "explanation": "Each parallel branch has the same voltage across it."
+    },
+    {
+      "id": "TSC-0130",
+      "no": 130,
+      "concept": "science:capacitor-stores-electric-charge",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "What does a capacitor primarily store?",
+      "choices": [
+        "Chemical fuel",
+        "Electric charge and energy in an electric field",
+        "Magnetic poles",
+        "Sound waves"
+      ],
+      "answer": "Electric charge and energy in an electric field",
+      "aliases": [
+        "electric charge and energy in an electric field"
+      ],
+      "explanation": "A capacitor stores separated charge on its plates and energy in its electric field."
+    },
+    {
+      "id": "TSC-0131",
+      "no": 131,
+      "concept": "science:transformer-changes-ac-voltage",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "A transformer is used to do what?",
+      "choices": [
+        "Convert sound into light",
+        "Store direct current permanently",
+        "Raise or lower alternating-current voltage",
+        "Measure temperature"
+      ],
+      "answer": "Raise or lower alternating-current voltage",
+      "aliases": [
+        "raise or lower alternating-current voltage"
+      ],
+      "explanation": "Transformers change the voltage of alternating current."
+    },
+    {
+      "id": "TSC-0132",
+      "no": 132,
+      "concept": "science:diode-one-direction-current",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "What does a diode do in an electric circuit?",
+      "choices": [
+        "Amplifies sound",
+        "Generates light from heat only",
+        "Stores water pressure",
+        "Allows current mainly in one direction"
+      ],
+      "answer": "Allows current mainly in one direction",
+      "aliases": [
+        "allows current mainly in one direction"
+      ],
+      "explanation": "A diode conducts current primarily in one direction."
+    },
+    {
+      "id": "TSC-0133",
+      "no": 133,
+      "concept": "science:prism-splits-white-light",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "light"
+      ],
+      "prompt": "What does a glass prism do to white light passing through it?",
+      "choices": [
+        "Splits it into rainbow colors",
+        "Turns it into sound",
+        "Stops it completely",
+        "Turns it into a magnet"
+      ],
+      "answer": "Splits it into rainbow colors",
+      "aliases": [
+        "splits it into rainbow colors"
+      ],
+      "explanation": "A prism refracts white light and splits it into a spectrum of colors."
+    },
+    {
+      "id": "TSC-0134",
+      "no": 134,
+      "concept": "science:motor-electrical-to-mechanical",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "energy"
+      ],
+      "prompt": "An electric motor converts electrical energy into what?",
+      "choices": [
+        "Chemical energy only",
+        "Mechanical energy",
+        "Nuclear energy",
+        "Gravitational energy only"
+      ],
+      "answer": "Mechanical energy",
+      "aliases": [
+        "mechanical energy"
+      ],
+      "explanation": "A motor converts electrical energy into mechanical energy."
+    },
+    {
+      "id": "TSC-0135",
+      "no": 135,
+      "concept": "science:nuclear-fission-splitting-nucleus",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "energy"
+      ],
+      "prompt": "Nuclear fission releases energy by doing what?",
+      "choices": [
+        "Joining two light nuclei",
+        "Burning carbon",
+        "Splitting a heavy atomic nucleus",
+        "Evaporating water"
+      ],
+      "answer": "Splitting a heavy atomic nucleus",
+      "aliases": [
+        "splitting a heavy atomic nucleus"
+      ],
+      "explanation": "Fission splits a heavy nucleus into lighter nuclei."
+    },
+    {
+      "id": "TSC-0136",
+      "no": 136,
+      "concept": "science:electromagnet-strength-coils-current",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "How can an electromagnet be made stronger?",
+      "choices": [
+        "Remove its iron core and coils",
+        "Reduce the number of coil turns",
+        "Paint it a darker color",
+        "Add more coil turns or increase the current"
+      ],
+      "answer": "Add more coil turns or increase the current",
+      "aliases": [
+        "add more coil turns or increase the current"
+      ],
+      "explanation": "More turns or more current strengthens an electromagnet."
+    },
+    {
+      "id": "TSC-0137",
+      "no": 137,
+      "concept": "science:fuse-melts-excess-current",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "electricity"
+      ],
+      "prompt": "What happens to an electric fuse when the current flowing through it is too large?",
+      "choices": [
+        "The fuse becomes stronger",
+        "The fuse stores the current",
+        "The fuse wire melts and breaks the circuit",
+        "The fuse turns the current into light"
+      ],
+      "answer": "The fuse wire melts and breaks the circuit",
+      "aliases": [
+        "the fuse wire melts and breaks the circuit"
+      ],
+      "explanation": "The fuse wire melts under excess current, breaking the circuit and protecting the device."
+    },
+    {
+      "id": "TSC-0138",
+      "no": 138,
+      "concept": "science:superconductor-zero-resistance",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "Below its critical temperature, a superconductor carries electric current with what resistance?",
+      "choices": [
+        "Very high resistance",
+        "Zero resistance",
+        "Resistance equal to rubber",
+        "Resistance that grows with time"
+      ],
+      "answer": "Zero resistance",
+      "aliases": [
+        "zero resistance"
+      ],
+      "explanation": "Superconductors have zero electrical resistance."
+    },
+    {
+      "id": "TSC-0139",
+      "no": 139,
+      "concept": "science:absolute-zero-celsius-value",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "measurement"
+      ],
+      "prompt": "Absolute zero is equal to what temperature in Celsius?",
+      "choices": [
+        "Minus 100 degrees Celsius",
+        "0 degrees Celsius",
+        "Minus 273.15 degrees Celsius",
+        "Minus 459.67 degrees Celsius"
+      ],
+      "answer": "Minus 273.15 degrees Celsius",
+      "aliases": [
+        "minus 273.15 degrees celsius"
+      ],
+      "explanation": "Absolute zero is minus 273.15 degrees Celsius."
+    },
+    {
+      "id": "TSC-0140",
+      "no": 140,
+      "concept": "science:convection-heat-fluid-currents",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Heat transfer by convection occurs mainly through what?",
+      "choices": [
+        "Direct contact between solids only",
+        "Electromagnetic waves only",
+        "Chemical reactions",
+        "Movement of a fluid"
+      ],
+      "answer": "Movement of a fluid",
+      "aliases": [
+        "movement of a fluid"
+      ],
+      "explanation": "Convection transfers heat through moving fluids."
+    },
+    {
+      "id": "TSC-0141",
+      "no": 141,
+      "concept": "science:thermal-radiation-no-medium",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Which form of heat transfer can travel through empty space?",
+      "choices": [
+        "Radiation",
+        "Conduction",
+        "Convection",
+        "Diffusion"
+      ],
+      "answer": "Radiation",
+      "aliases": [
+        "radiation"
+      ],
+      "explanation": "Thermal radiation needs no material medium."
+    },
+    {
+      "id": "TSC-0142",
+      "no": 142,
+      "concept": "science:latent-heat-phase-change-constant-temperature",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "During melting or boiling at constant pressure, added heat mainly does what?",
+      "choices": [
+        "Raises temperature rapidly",
+        "Changes the state without raising temperature",
+        "Lowers the mass",
+        "Stops molecular motion"
+      ],
+      "answer": "Changes the state without raising temperature",
+      "aliases": [
+        "changes the state without raising temperature"
+      ],
+      "explanation": "Latent heat changes state while temperature stays constant."
+    },
+    {
+      "id": "TSC-0143",
+      "no": 143,
+      "concept": "science:titration-determines-concentration",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "In chemistry, titration is mainly used to determine what?",
+      "choices": [
+        "The colour of a flame",
+        "The mass of a gas",
+        "The concentration of a solution",
+        "The speed of a reaction"
+      ],
+      "answer": "The concentration of a solution",
+      "aliases": [
+        "the concentration of a solution"
+      ],
+      "explanation": "Titration adds a known solution until the reaction endpoint to find an unknown concentration."
+    },
+    {
+      "id": "TSC-0144",
+      "no": 144,
+      "concept": "science:candela-unit-luminous-intensity",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics",
+        "units"
+      ],
+      "prompt": "The candela is the SI unit of what?",
+      "choices": [
+        "Temperature",
+        "Amount of substance",
+        "Electric current",
+        "Luminous intensity"
+      ],
+      "answer": "Luminous intensity",
+      "aliases": [
+        "luminous intensity"
+      ],
+      "explanation": "Candelas measure how bright a source appears in a given direction."
+    },
+    {
+      "id": "TSC-0145",
+      "no": 145,
+      "concept": "science:lumen-unit-luminous-flux",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics",
+        "units"
+      ],
+      "prompt": "The lumen is the SI unit of what?",
+      "choices": [
+        "Luminous flux",
+        "Electric charge",
+        "Magnetic field",
+        "Sound pressure"
+      ],
+      "answer": "Luminous flux",
+      "aliases": [
+        "luminous flux"
+      ],
+      "explanation": "Lumens measure the total visible light emitted by a source."
+    },
+    {
+      "id": "TSC-0146",
+      "no": 146,
+      "concept": "science:mole-unit-amount-of-substance",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "measurement"
+      ],
+      "prompt": "The mole is the SI unit for what quantity?",
+      "choices": [
+        "Electric current",
+        "Amount of substance",
+        "Luminous intensity",
+        "Temperature"
+      ],
+      "answer": "Amount of substance",
+      "aliases": [
+        "amount of substance"
+      ],
+      "explanation": "The mole measures amount of substance."
+    },
+    {
+      "id": "TSC-0147",
+      "no": 147,
+      "concept": "science:kilo-prefix-thousand",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "measurement"
+      ],
+      "prompt": "The prefix kilo- means how many times the base unit?",
+      "choices": [
+        "One hundred times",
+        "Ten times",
+        "One thousand times",
+        "One million times"
+      ],
+      "answer": "One thousand times",
+      "aliases": [
+        "one thousand times"
+      ],
+      "explanation": "Kilo- means one thousand times the base unit."
+    },
+    {
+      "id": "TSC-0148",
+      "no": 148,
+      "concept": "science:energy-efficiency-useful-output",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "energy"
+      ],
+      "prompt": "Energy efficiency is calculated as what?",
+      "choices": [
+        "Total energy input divided by useful output",
+        "Energy output multiplied by time",
+        "Energy lost divided by mass",
+        "Useful energy output divided by total energy input"
+      ],
+      "answer": "Useful energy output divided by total energy input",
+      "aliases": [
+        "useful energy output divided by total energy input"
+      ],
+      "explanation": "Efficiency compares useful output with total input."
+    },
+    {
+      "id": "TSC-0149",
+      "no": 149,
+      "concept": "science:proton-positive-charge",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "What electric charge does a proton have?",
+      "choices": [
+        "Positive",
+        "Negative",
+        "No charge",
+        "It changes every second"
+      ],
+      "answer": "Positive",
+      "aliases": [
+        "positive"
+      ],
+      "explanation": "A proton carries a positive charge."
+    },
+    {
+      "id": "TSC-0150",
+      "no": 150,
+      "concept": "science:valence-electrons-outermost-shell",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "In the simple shell model, valence electrons are found where in an atom?",
+      "choices": [
+        "In the nucleus",
+        "In the outermost electron shell",
+        "Only in neutrons",
+        "Outside the atom permanently"
+      ],
+      "answer": "In the outermost electron shell",
+      "aliases": [
+        "in the outermost electron shell"
+      ],
+      "explanation": "Valence electrons occupy the outermost shell."
+    },
+    {
+      "id": "TSC-0151",
+      "no": 151,
+      "concept": "science:isotope-different-neutrons",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Isotopes of an element have the same number of protons but different numbers of what?",
+      "choices": [
+        "Electrons in every case",
+        "Protons",
+        "Neutrons",
+        "Shells in every case"
+      ],
+      "answer": "Neutrons",
+      "aliases": [
+        "neutrons"
+      ],
+      "explanation": "Isotopes differ in their number of neutrons."
+    },
+    {
+      "id": "TSC-0152",
+      "no": 152,
+      "concept": "science:cation-positive-ion",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "A positively charged ion is called what?",
+      "choices": [
+        "Anion",
+        "Isotope",
+        "Molecule",
+        "Cation"
+      ],
+      "answer": "Cation",
+      "aliases": [
+        "cation"
+      ],
+      "explanation": "A cation is a positively charged ion."
+    },
+    {
+      "id": "TSC-0153",
+      "no": 153,
+      "concept": "science:periodic-table-groups-columns",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "In the periodic table, vertical columns are called what?",
+      "choices": [
+        "Groups",
+        "Periods",
+        "Shells",
+        "Blocks"
+      ],
+      "answer": "Groups",
+      "aliases": [
+        "groups"
+      ],
+      "explanation": "Vertical columns in the periodic table are groups."
+    },
+    {
+      "id": "TSC-0154",
+      "no": 154,
+      "concept": "science:chlorine-halogen-example",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Which element is a halogen?",
+      "choices": [
+        "Sodium",
+        "Chlorine",
+        "Calcium",
+        "Iron"
+      ],
+      "answer": "Chlorine",
+      "aliases": [
+        "chlorine"
+      ],
+      "explanation": "Chlorine is a halogen in group 17."
+    },
+    {
+      "id": "TSC-0155",
+      "no": 155,
+      "concept": "science:covalent-bond-sharing-electrons",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "A covalent bond forms when atoms do what?",
+      "choices": [
+        "Transfer protons",
+        "Share neutrons",
+        "Share electrons",
+        "Exchange nuclei"
+      ],
+      "answer": "Share electrons",
+      "aliases": [
+        "share electrons"
+      ],
+      "explanation": "Covalent bonds involve shared electron pairs."
+    },
+    {
+      "id": "TSC-0156",
+      "no": 156,
+      "concept": "science:ionic-bond-electron-transfer",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "An ionic bond forms mainly through what?",
+      "choices": [
+        "Sharing of neutrons",
+        "Fusion of nuclei",
+        "Evaporation of electrons",
+        "Transfer of electrons between atoms"
+      ],
+      "answer": "Transfer of electrons between atoms",
+      "aliases": [
+        "transfer of electrons between atoms"
+      ],
+      "explanation": "Ionic bonding involves electron transfer and attraction between ions."
+    },
+    {
+      "id": "TSC-0157",
+      "no": 157,
+      "concept": "science:water-chemical-formula-h2o",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "What is the chemical formula of water?",
+      "choices": [
+        "H2O",
+        "CO2",
+        "O2",
+        "H2O2"
+      ],
+      "answer": "H2O",
+      "aliases": [
+        "h2o"
+      ],
+      "explanation": "Water is H2O, two hydrogen atoms and one oxygen atom."
+    },
+    {
+      "id": "TSC-0158",
+      "no": 158,
+      "concept": "science:table-salt-formula-nacl",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "What is the chemical formula of common table salt?",
+      "choices": [
+        "KCl",
+        "NaCl",
+        "NaOH",
+        "CaCO3"
+      ],
+      "answer": "NaCl",
+      "aliases": [
+        "nacl"
+      ],
+      "explanation": "Table salt is sodium chloride, NaCl."
+    },
+    {
+      "id": "TSC-0159",
+      "no": 159,
+      "concept": "science:element-cannot-break-down-chemically",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "A chemical element is a substance that cannot be broken down into simpler substances by what?",
+      "choices": [
+        "Physical sorting only",
+        "Heating in every case",
+        "Chemical means",
+        "Dissolving in water"
+      ],
+      "answer": "Chemical means",
+      "aliases": [
+        "chemical means"
+      ],
+      "explanation": "Elements cannot be broken down by chemical reactions."
+    },
+    {
+      "id": "TSC-0160",
+      "no": 160,
+      "concept": "science:neutralization-acid-base-products",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "When an acid neutralizes a base, the products are generally what?",
+      "choices": [
+        "A metal and oxygen",
+        "Two acids",
+        "Hydrogen and chlorine only",
+        "A salt and water"
+      ],
+      "answer": "A salt and water",
+      "aliases": [
+        "a salt and water"
+      ],
+      "explanation": "Neutralization produces a salt and water."
+    },
+    {
+      "id": "TSC-0161",
+      "no": 161,
+      "concept": "science:acid-reacts-metal-hydrogen",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Many acids react with reactive metals to produce which gas?",
+      "choices": [
+        "Hydrogen",
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "answer": "Hydrogen",
+      "aliases": [
+        "hydrogen"
+      ],
+      "explanation": "Acid and reactive metal reactions release hydrogen gas."
+    },
+    {
+      "id": "TSC-0162",
+      "no": 162,
+      "concept": "science:limewater-test-carbon-dioxide",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Which gas turns clear limewater cloudy when bubbled through it?",
+      "choices": [
+        "Oxygen",
+        "Hydrogen",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "answer": "Carbon dioxide",
+      "aliases": [
+        "carbon dioxide"
+      ],
+      "explanation": "Carbon dioxide reacts with limewater and turns it cloudy, making this a standard test for the gas."
+    },
+    {
+      "id": "TSC-0163",
+      "no": 163,
+      "concept": "science:endothermic-absorbs-heat",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "An endothermic reaction does what with heat?",
+      "choices": [
+        "Releases heat to its surroundings",
+        "Creates heat from nothing",
+        "Absorbs heat from its surroundings",
+        "Reflects all heat"
+      ],
+      "answer": "Absorbs heat from its surroundings",
+      "aliases": [
+        "absorbs heat from its surroundings"
+      ],
+      "explanation": "Endothermic reactions absorb heat."
+    },
+    {
+      "id": "TSC-0164",
+      "no": 164,
+      "concept": "science:saturated-solution-no-more-dissolves",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "A saturated solution is one that, at a given temperature,...",
+      "choices": [
+        "cannot dissolve any more solute",
+        "is always colorless",
+        "contains more solute than solvent",
+        "contains no solute at all"
+      ],
+      "answer": "cannot dissolve any more solute",
+      "aliases": [
+        "cannot dissolve any more solute"
+      ],
+      "explanation": "In a saturated solution, additional solute will no longer dissolve at that temperature."
+    },
+    {
+      "id": "TSC-0165",
+      "no": 165,
+      "concept": "science:solute-dissolved-substance",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "In a solution, the substance that dissolves is called what?",
+      "choices": [
+        "Solute",
+        "Solvent",
+        "Sediment",
+        "Catalyst"
+      ],
+      "answer": "Solute",
+      "aliases": [
+        "solute"
+      ],
+      "explanation": "The solute is the substance that dissolves."
+    },
+    {
+      "id": "TSC-0166",
+      "no": 166,
+      "concept": "science:nuclear-fusion-joining-nuclei",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "energy"
+      ],
+      "prompt": "Nuclear fusion releases energy by doing what?",
+      "choices": [
+        "Splitting a heavy nucleus",
+        "Joining light atomic nuclei",
+        "Burning coal",
+        "Splitting water molecules"
+      ],
+      "answer": "Joining light atomic nuclei",
+      "aliases": [
+        "joining light atomic nuclei"
+      ],
+      "explanation": "Fusion joins light nuclei into a heavier nucleus."
+    },
+    {
+      "id": "TSC-0167",
+      "no": 167,
+      "concept": "science:distillation-boiling-points-separation",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Distillation separates liquid mixtures mainly by differences in what?",
+      "choices": [
+        "Color",
+        "Magnetic strength",
+        "Boiling point",
+        "Particle charge"
+      ],
+      "answer": "Boiling point",
+      "aliases": [
+        "boiling point"
+      ],
+      "explanation": "Distillation uses different boiling points to separate liquids."
+    },
+    {
+      "id": "TSC-0168",
+      "no": 168,
+      "concept": "science:filtration-insoluble-solid",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Filtration is best used to separate what from a liquid?",
+      "choices": [
+        "A dissolved gas only",
+        "Two miscible liquids",
+        "A dissolved salt",
+        "An insoluble solid"
+      ],
+      "answer": "An insoluble solid",
+      "aliases": [
+        "an insoluble solid"
+      ],
+      "explanation": "Filtration removes insoluble solids from liquids."
+    },
+    {
+      "id": "TSC-0169",
+      "no": 169,
+      "concept": "science:chromatography-separates-mixture-components",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Chromatography separates components of a mixture based mainly on what?",
+      "choices": [
+        "How differently components move between the mobile and stationary phases",
+        "Their electric charge only",
+        "Their boiling points only",
+        "Their hardness"
+      ],
+      "answer": "How differently components move between the mobile and stationary phases",
+      "aliases": [
+        "how differently components move between the mobile and stationary phases"
+      ],
+      "explanation": "Chromatography separates components because they move at different rates between the mobile and stationary phases."
+    },
+    {
+      "id": "TSC-0170",
+      "no": 170,
+      "concept": "science:bronze-copper-tin-alloy",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "Bronze is an alloy made mainly of copper and what?",
+      "choices": [
+        "Zinc",
+        "Tin",
+        "Nickel",
+        "Lead"
+      ],
+      "answer": "Tin",
+      "aliases": [
+        "tin"
+      ],
+      "explanation": "Bronze is mainly copper alloyed with tin."
+    },
+    {
+      "id": "TSC-0171",
+      "no": 171,
+      "concept": "science:steel-iron-carbon-alloy",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "Steel is made mainly by alloying iron with what?",
+      "choices": [
+        "Aluminium",
+        "Copper",
+        "Carbon",
+        "Silicon only"
+      ],
+      "answer": "Carbon",
+      "aliases": [
+        "carbon"
+      ],
+      "explanation": "Steel is iron alloyed with a small amount of carbon."
+    },
+    {
+      "id": "TSC-0172",
+      "no": 172,
+      "concept": "science:galvanizing-zinc-coating-steel",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "Galvanizing protects steel by coating it with which metal?",
+      "choices": [
+        "Gold",
+        "Silver",
+        "Tin only",
+        "Zinc"
+      ],
+      "answer": "Zinc",
+      "aliases": [
+        "zinc"
+      ],
+      "explanation": "Galvanized steel is coated with zinc."
+    },
+    {
+      "id": "TSC-0173",
+      "no": 173,
+      "concept": "science:polymer-made-of-monomers",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "A polymer is a large molecule made of repeating units called what?",
+      "choices": [
+        "Monomers",
+        "Isotopes",
+        "Ions",
+        "Crystals"
+      ],
+      "answer": "Monomers",
+      "aliases": [
+        "monomers"
+      ],
+      "explanation": "Polymers are chains of monomer units."
+    },
+    {
+      "id": "TSC-0174",
+      "no": 174,
+      "concept": "science:glass-mainly-silica",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "Ordinary glass is made mainly from which substance?",
+      "choices": [
+        "Calcium carbonate",
+        "Silica from sand",
+        "Iron oxide",
+        "Cellulose"
+      ],
+      "answer": "Silica from sand",
+      "aliases": [
+        "silica from sand"
+      ],
+      "explanation": "Glass is made mainly by melting silica sand."
+    },
+    {
+      "id": "TSC-0175",
+      "no": 175,
+      "concept": "science:mohs-scale-mineral-hardness",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "The Mohs scale is used to measure what property of minerals?",
+      "choices": [
+        "Density",
+        "Magnetism",
+        "Hardness",
+        "Radioactivity"
+      ],
+      "answer": "Hardness",
+      "aliases": [
+        "hardness"
+      ],
+      "explanation": "The Mohs scale ranks mineral hardness."
+    },
+    {
+      "id": "TSC-0176",
+      "no": 176,
+      "concept": "science:ceramic-fired-clay",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "materials"
+      ],
+      "prompt": "Ceramics are typically made by shaping and firing what material?",
+      "choices": [
+        "Plastic",
+        "Rubber",
+        "Glass wool",
+        "Clay"
+      ],
+      "answer": "Clay",
+      "aliases": [
+        "clay"
+      ],
+      "explanation": "Ceramics are made from fired clay."
+    },
+    {
+      "id": "TSC-0177",
+      "no": 177,
+      "concept": "science:limestone-calcium-carbonate",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Limestone is composed mainly of which compound?",
+      "choices": [
+        "Calcium carbonate",
+        "Silicon dioxide",
+        "Iron oxide",
+        "Sodium chloride"
+      ],
+      "answer": "Calcium carbonate",
+      "aliases": [
+        "calcium carbonate"
+      ],
+      "explanation": "Limestone is mainly calcium carbonate."
+    },
+    {
+      "id": "TSC-0178",
+      "no": 178,
+      "concept": "science:longshore-drift-moves-sediment-along-coast",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Longshore drift mainly moves what?",
+      "choices": [
+        "Seawater down to the ocean floor",
+        "Sand and sediment along the coastline",
+        "Clouds from sea to land",
+        "Ice from the poles to the equator"
+      ],
+      "answer": "Sand and sediment along the coastline",
+      "aliases": [
+        "sand and sediment along the coastline"
+      ],
+      "explanation": "Waves arriving at an angle move sand and sediment gradually along the shore."
+    },
+    {
+      "id": "TSC-0179",
+      "no": 179,
+      "concept": "science:divergent-boundary-plates-apart",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "At a divergent plate boundary, tectonic plates do what?",
+      "choices": [
+        "Collide head-on",
+        "Slide past each other only",
+        "Move away from each other",
+        "Stop moving forever"
+      ],
+      "answer": "Move away from each other",
+      "aliases": [
+        "move away from each other"
+      ],
+      "explanation": "Divergent boundaries form where plates move apart."
+    },
+    {
+      "id": "TSC-0180",
+      "no": 180,
+      "concept": "science:subduction-one-plate-under-another",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Subduction occurs when what happens at a plate boundary?",
+      "choices": [
+        "Two plates move apart",
+        "Plates fuse into one continent instantly",
+        "Magma turns into ice",
+        "One plate sinks beneath another"
+      ],
+      "answer": "One plate sinks beneath another",
+      "aliases": [
+        "one plate sinks beneath another"
+      ],
+      "explanation": "In subduction, one tectonic plate sinks beneath another."
+    },
+    {
+      "id": "TSC-0181",
+      "no": 181,
+      "concept": "science:seismograph-records-ground-shaking",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science",
+        "measurement"
+      ],
+      "prompt": "Which instrument records ground shaking during an earthquake?",
+      "choices": [
+        "Barometer",
+        "Anemometer",
+        "Seismograph",
+        "Hygrometer"
+      ],
+      "answer": "Seismograph",
+      "aliases": [
+        "seismograph"
+      ],
+      "explanation": "A seismograph records ground motion and produces a record called a seismogram."
+    },
+    {
+      "id": "TSC-0182",
+      "no": 182,
+      "concept": "science:transform-boundary-plates-slide",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "At a transform plate boundary, plates mainly do what?",
+      "choices": [
+        "Move directly apart",
+        "Slide horizontally past each other",
+        "Sink into the core",
+        "Rise into the atmosphere"
+      ],
+      "answer": "Slide horizontally past each other",
+      "aliases": [
+        "slide horizontally past each other"
+      ],
+      "explanation": "Transform boundaries involve plates sliding past each other."
+    },
+    {
+      "id": "TSC-0183",
+      "no": 183,
+      "concept": "science:feldspar-most-abundant-crust-mineral",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Which mineral group is the most abundant in Earth's crust?",
+      "choices": [
+        "Quartz",
+        "Mica",
+        "Calcite",
+        "Feldspar"
+      ],
+      "answer": "Feldspar",
+      "aliases": [
+        "feldspar"
+      ],
+      "explanation": "Feldspars are the most abundant mineral group in Earth's crust."
+    },
+    {
+      "id": "TSC-0184",
+      "no": 184,
+      "concept": "science:p-waves-fastest-seismic",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Which seismic waves travel fastest and arrive first?",
+      "choices": [
+        "S-waves",
+        "Surface waves",
+        "Tidal waves",
+        "P-waves"
+      ],
+      "answer": "P-waves",
+      "aliases": [
+        "p-waves"
+      ],
+      "explanation": "P-waves are the fastest seismic waves."
+    },
+    {
+      "id": "TSC-0185",
+      "no": 185,
+      "concept": "science:s-waves-cannot-travel-liquid",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "S-waves cannot travel through which material?",
+      "choices": [
+        "Liquid",
+        "Solid rock",
+        "Ice",
+        "Metal"
+      ],
+      "answer": "Liquid",
+      "aliases": [
+        "liquid"
+      ],
+      "explanation": "S-waves need a solid medium and cannot pass through liquids."
+    },
+    {
+      "id": "TSC-0186",
+      "no": 186,
+      "concept": "science:lightning-rod-safe-path-ground",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics",
+        "electricity"
+      ],
+      "prompt": "What is the main purpose of a lightning rod on a building?",
+      "choices": [
+        "To attract clouds",
+        "To give lightning a safe path to the ground",
+        "To store rainwater",
+        "To measure wind"
+      ],
+      "answer": "To give lightning a safe path to the ground",
+      "aliases": [
+        "to give lightning a safe path to the ground"
+      ],
+      "explanation": "A lightning rod conducts a strike safely down to the ground."
+    },
+    {
+      "id": "TSC-0187",
+      "no": 187,
+      "concept": "science:shield-volcano-broad-gentle-slopes",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "A shield volcano is known for what shape?",
+      "choices": [
+        "Tall and narrow like a cone only",
+        "Flat-topped with vertical walls",
+        "Broad with gentle slopes",
+        "A deep circular crater only"
+      ],
+      "answer": "Broad with gentle slopes",
+      "aliases": [
+        "broad with gentle slopes"
+      ],
+      "explanation": "Shield volcanoes are broad with gentle slopes."
+    },
+    {
+      "id": "TSC-0188",
+      "no": 188,
+      "concept": "science:caldera-collapsed-volcano-top",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "A caldera forms when what happens to a volcano?",
+      "choices": [
+        "Its lava freezes into glass",
+        "Its crater fills with snow only",
+        "Its slopes erode into a delta",
+        "Its top collapses after magma drains"
+      ],
+      "answer": "Its top collapses after magma drains",
+      "aliases": [
+        "its top collapses after magma drains"
+      ],
+      "explanation": "A caldera is a large depression formed by collapse of a volcano's top."
+    },
+    {
+      "id": "TSC-0189",
+      "no": 189,
+      "concept": "science:talc-softest-mineral-mohs",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "materials",
+        "earth-science"
+      ],
+      "prompt": "Which mineral is the softest on the Mohs scale?",
+      "choices": [
+        "Talc",
+        "Quartz",
+        "Diamond",
+        "Topaz"
+      ],
+      "answer": "Talc",
+      "aliases": [
+        "talc"
+      ],
+      "explanation": "Talc is number 1 on the Mohs scale, making it the softest mineral on that scale."
+    },
+    {
+      "id": "TSC-0190",
+      "no": 190,
+      "concept": "science:hydrocarbon-carbon-hydrogen-only",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "A hydrocarbon compound is made only of which elements?",
+      "choices": [
+        "Carbon and oxygen",
+        "Carbon and hydrogen",
+        "Hydrogen and oxygen",
+        "Carbon and nitrogen"
+      ],
+      "answer": "Carbon and hydrogen",
+      "aliases": [
+        "carbon and hydrogen"
+      ],
+      "explanation": "Hydrocarbons are compounds containing only carbon and hydrogen atoms."
+    },
+    {
+      "id": "TSC-0191",
+      "no": 191,
+      "concept": "science:weathering-rock-breakdown-in-place",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Weathering is the process that does what to rock?",
+      "choices": [
+        "Carries it to the sea",
+        "Melts it into magma",
+        "Breaks it down in place",
+        "Turns it into metal"
+      ],
+      "answer": "Breaks it down in place",
+      "aliases": [
+        "breaks it down in place"
+      ],
+      "explanation": "Weathering breaks rock down where it sits."
+    },
+    {
+      "id": "TSC-0192",
+      "no": 192,
+      "concept": "science:glacier-u-shaped-valley",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Valleys carved by glaciers typically have which shape?",
+      "choices": [
+        "V-shaped",
+        "Perfectly square",
+        "Circular",
+        "U-shaped"
+      ],
+      "answer": "U-shaped",
+      "aliases": [
+        "u-shaped"
+      ],
+      "explanation": "Glaciers carve broad U-shaped valleys."
+    },
+    {
+      "id": "TSC-0193",
+      "no": 193,
+      "concept": "science:river-delta-sediment-deposit",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "A river delta forms where a river does what?",
+      "choices": [
+        "Deposits sediment at its mouth",
+        "Flows underground",
+        "Freezes completely",
+        "Cuts through a mountain"
+      ],
+      "answer": "Deposits sediment at its mouth",
+      "aliases": [
+        "deposits sediment at its mouth"
+      ],
+      "explanation": "Deltas build from sediment deposited at a river mouth."
+    },
+    {
+      "id": "TSC-0194",
+      "no": 194,
+      "concept": "science:mass-number-protons-plus-neutrons",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "The mass number of an atom equals the total number of what?",
+      "choices": [
+        "Protons and electrons",
+        "Electrons and neutrons",
+        "Protons and neutrons",
+        "Electrons only"
+      ],
+      "answer": "Protons and neutrons",
+      "aliases": [
+        "protons and neutrons"
+      ],
+      "explanation": "The mass number is the total number of protons and neutrons in the nucleus."
+    },
+    {
+      "id": "TSC-0195",
+      "no": 195,
+      "concept": "science:stalactite-hangs-cave-ceiling",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "A stalactite in a cave does what?",
+      "choices": [
+        "Rises up from the floor",
+        "Floats on underground water",
+        "Hangs down from the ceiling",
+        "Forms only at the entrance"
+      ],
+      "answer": "Hangs down from the ceiling",
+      "aliases": [
+        "hangs down from the ceiling"
+      ],
+      "explanation": "Stalactites hang from cave ceilings."
+    },
+    {
+      "id": "TSC-0196",
+      "no": 196,
+      "concept": "science:ozone-absorbs-ultraviolet",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "The ozone layer protects Earth mainly by absorbing what?",
+      "choices": [
+        "Visible light",
+        "Radio waves",
+        "Sound waves",
+        "Ultraviolet radiation"
+      ],
+      "answer": "Ultraviolet radiation",
+      "aliases": [
+        "ultraviolet radiation"
+      ],
+      "explanation": "Ozone absorbs much of the Sun's ultraviolet radiation."
+    },
+    {
+      "id": "TSC-0197",
+      "no": 197,
+      "concept": "science:jet-stream-fast-high-altitude-wind",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "A jet stream is best described as what?",
+      "choices": [
+        "A fast narrow current of air high in the atmosphere",
+        "A river of lava underground",
+        "A warm ocean surface current",
+        "A rotating column of dust"
+      ],
+      "answer": "A fast narrow current of air high in the atmosphere",
+      "aliases": [
+        "a fast narrow current of air high in the atmosphere"
+      ],
+      "explanation": "Jet streams are fast, narrow high-altitude air currents."
+    },
+    {
+      "id": "TSC-0198",
+      "no": 198,
+      "concept": "science:diffraction-waves-spread-through-gap",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Diffraction happens when waves...",
+      "choices": [
+        "stop when they hit a barrier",
+        "turn into particles",
+        "bounce straight back to their source",
+        "spread out after passing through a narrow gap or past an edge"
+      ],
+      "answer": "spread out after passing through a narrow gap or past an edge",
+      "aliases": [
+        "spread out after passing through a narrow gap or past an edge"
+      ],
+      "explanation": "Waves spread into the region behind a gap or edge, and this spreading is called diffraction."
+    },
+    {
+      "id": "TSC-0199",
+      "no": 199,
+      "concept": "science:cumulonimbus-thunderstorm-cloud",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Which cloud type is associated with thunderstorms?",
+      "choices": [
+        "Cirrus",
+        "Stratus",
+        "Cumulonimbus",
+        "Altostratus"
+      ],
+      "answer": "Cumulonimbus",
+      "aliases": [
+        "cumulonimbus"
+      ],
+      "explanation": "Cumulonimbus clouds produce thunderstorms."
+    },
+    {
+      "id": "TSC-0200",
+      "no": 200,
+      "concept": "science:cirrus-high-wispy-ice-cloud",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Cirrus clouds are best described as what?",
+      "choices": [
+        "Low gray layers bringing drizzle",
+        "Dark storm clouds near the ground",
+        "Fog banks over oceans",
+        "High, thin, wispy clouds of ice crystals"
+      ],
+      "answer": "High, thin, wispy clouds of ice crystals",
+      "aliases": [
+        "high, thin, wispy clouds of ice crystals"
+      ],
+      "explanation": "Cirrus clouds are high, wispy ice-crystal clouds."
+    },
+    {
+      "id": "TSC-0201",
+      "no": 201,
+      "concept": "science:chloroplast-photosynthesis-site",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "prompt": "In which organelle does photosynthesis take place in plant cells?",
+      "choices": [
+        "Chloroplast",
+        "Mitochondrion",
+        "Vacuole",
+        "Nucleus"
+      ],
+      "answer": "Chloroplast",
+      "aliases": [
+        "chloroplast"
+      ],
+      "explanation": "Photosynthesis takes place in chloroplasts."
+    },
+    {
+      "id": "TSC-0202",
+      "no": 202,
+      "concept": "science:dominant-allele-one-copy-shows",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "A dominant allele is one whose trait shows when...",
+      "choices": [
+        "even one copy of it is present",
+        "no copy of it is present at all",
+        "three copies of it are required",
+        "it is paired only with an identical allele"
+      ],
+      "answer": "even one copy of it is present",
+      "aliases": [
+        "even one copy of it is present"
+      ],
+      "explanation": "The trait of a dominant allele shows even when only one copy is present."
+    },
+    {
+      "id": "TSC-0203",
+      "no": 203,
+      "concept": "science:large-central-vacuole-plant",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "cells",
+        "plants"
+      ],
+      "prompt": "What does the large central vacuole in many plant cells mainly store?",
+      "choices": [
+        "DNA",
+        "Pollen",
+        "Water and dissolved substances",
+        "Chlorophyll"
+      ],
+      "answer": "Water and dissolved substances",
+      "aliases": [
+        "water and dissolved substances"
+      ],
+      "explanation": "The central vacuole stores water and helps maintain cell pressure."
+    },
+    {
+      "id": "TSC-0204",
+      "no": 204,
+      "concept": "science:punnett-square-predicts-offspring-alleles",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "What is a Punnett square used for in genetics?",
+      "choices": [
+        "Measuring the size of a cell",
+        "Predicting the possible allele combinations in offspring",
+        "Counting the number of chromosomes",
+        "Measuring blood type from a blood sample"
+      ],
+      "answer": "Predicting the possible allele combinations in offspring",
+      "aliases": [
+        "predicting the possible allele combinations in offspring"
+      ],
+      "explanation": "A Punnett square arranges the allele combinations from both parents to predict possible offspring."
+    },
+    {
+      "id": "TSC-0205",
+      "no": 205,
+      "concept": "science:golgi-packages-proteins",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "prompt": "Which organelle modifies, sorts, and packages proteins for delivery?",
+      "choices": [
+        "Golgi apparatus",
+        "Lysosome",
+        "Vacuole",
+        "Cytoskeleton"
+      ],
+      "answer": "Golgi apparatus",
+      "aliases": [
+        "golgi apparatus"
+      ],
+      "explanation": "The Golgi apparatus processes and packages proteins."
+    },
+    {
+      "id": "TSC-0206",
+      "no": 206,
+      "concept": "science:cytoskeleton-internal-framework",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "prompt": "What is the internal framework of protein fibers that helps a cell keep its shape called?",
+      "choices": [
+        "Cell wall",
+        "Cytoskeleton",
+        "Cytoplasm",
+        "Capsule"
+      ],
+      "answer": "Cytoskeleton",
+      "aliases": [
+        "cytoskeleton"
+      ],
+      "explanation": "The cytoskeleton supports cell shape and internal movement."
+    },
+    {
+      "id": "TSC-0207",
+      "no": 207,
+      "concept": "science:diffusion-high-to-low",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "prompt": "Diffusion is the net movement of particles from an area of high concentration to an area of what?",
+      "choices": [
+        "Always higher pressure",
+        "An area always without water",
+        "Low concentration",
+        "Always higher temperature"
+      ],
+      "answer": "Low concentration",
+      "aliases": [
+        "low concentration"
+      ],
+      "explanation": "Diffusion spreads particles from high to low concentration."
+    },
+    {
+      "id": "TSC-0208",
+      "no": 208,
+      "concept": "science:osmosis-water-semipermeable",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "prompt": "Osmosis is specifically the diffusion of which substance across a semipermeable membrane?",
+      "choices": [
+        "Oxygen",
+        "Glucose",
+        "Protein",
+        "Water"
+      ],
+      "answer": "Water",
+      "aliases": [
+        "water"
+      ],
+      "explanation": "Osmosis is water movement across a semipermeable membrane."
+    },
+    {
+      "id": "TSC-0209",
+      "no": 209,
+      "concept": "science:prokaryote-no-membrane-nucleus",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "cells",
+        "microbes"
+      ],
+      "prompt": "What do prokaryotic cells lack that eukaryotic cells have?",
+      "choices": [
+        "A membrane-bound nucleus",
+        "DNA",
+        "A cell membrane",
+        "Cytoplasm"
+      ],
+      "answer": "A membrane-bound nucleus",
+      "aliases": [
+        "a membrane-bound nucleus"
+      ],
+      "explanation": "Prokaryotes have DNA but no membrane-bound nucleus."
+    },
+    {
+      "id": "TSC-0210",
+      "no": 210,
+      "concept": "science:gene-dna-segment-trait",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "What is a gene?",
+      "choices": [
+        "A whole chromosome",
+        "A segment of DNA that codes for a trait or product",
+        "A type of cell",
+        "A protein in the blood"
+      ],
+      "answer": "A segment of DNA that codes for a trait or product",
+      "aliases": [
+        "a segment of dna that codes for a trait or product"
+      ],
+      "explanation": "A gene is a DNA segment with instructions for a product."
+    },
+    {
+      "id": "TSC-0211",
+      "no": 211,
+      "concept": "science:allele-variant-of-gene",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "What is an allele?",
+      "choices": [
+        "A pair of chromosomes",
+        "A sex cell",
+        "A variant form of a gene",
+        "A change in the environment"
+      ],
+      "answer": "A variant form of a gene",
+      "aliases": [
+        "a variant form of a gene"
+      ],
+      "explanation": "Alleles are different versions of the same gene."
+    },
+    {
+      "id": "TSC-0212",
+      "no": 212,
+      "concept": "science:genotype-allele-makeup",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "What does an organism's genotype describe?",
+      "choices": [
+        "Its outward appearance only",
+        "Its habitat",
+        "Its number of cells",
+        "Its combination of alleles"
+      ],
+      "answer": "Its combination of alleles",
+      "aliases": [
+        "its combination of alleles"
+      ],
+      "explanation": "Genotype is the allele combination an organism carries."
+    },
+    {
+      "id": "TSC-0213",
+      "no": 213,
+      "concept": "science:phenotype-observable-traits",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "What does phenotype refer to?",
+      "choices": [
+        "Observable traits of an organism",
+        "Alleles that are hidden only",
+        "The order of DNA bases",
+        "The size of a population"
+      ],
+      "answer": "Observable traits of an organism",
+      "aliases": [
+        "observable traits of an organism"
+      ],
+      "explanation": "Phenotype is the observable characteristics of an organism."
+    },
+    {
+      "id": "TSC-0214",
+      "no": 214,
+      "concept": "science:homozygous-same-alleles",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "An organism with two identical alleles for a gene is described as what?",
+      "choices": [
+        "Heterozygous",
+        "Homozygous",
+        "Haploid",
+        "Mutant"
+      ],
+      "answer": "Homozygous",
+      "aliases": [
+        "homozygous"
+      ],
+      "explanation": "Homozygous means the two alleles are the same."
+    },
+    {
+      "id": "TSC-0215",
+      "no": 215,
+      "concept": "science:sex-chromosomes-xx-female",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "In humans, which sex chromosome combination usually results in a female?",
+      "choices": [
+        "XY",
+        "YY",
+        "XX",
+        "XYY"
+      ],
+      "answer": "XX",
+      "aliases": [
+        "xx"
+      ],
+      "explanation": "Females usually have two X chromosomes, while males usually have one X and one Y."
+    },
+    {
+      "id": "TSC-0216",
+      "no": 216,
+      "concept": "science:mutation-dna-sequence-change",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "What is a mutation?",
+      "choices": [
+        "A copy of a whole organism",
+        "A type of cell division",
+        "A movement of animals",
+        "A change in a DNA sequence"
+      ],
+      "answer": "A change in a DNA sequence",
+      "aliases": [
+        "a change in a dna sequence"
+      ],
+      "explanation": "A mutation is a change in the DNA sequence."
+    },
+    {
+      "id": "TSC-0217",
+      "no": 217,
+      "concept": "science:meiosis-makes-gametes",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "Which type of cell division produces gametes with half the usual chromosome number?",
+      "choices": [
+        "Meiosis",
+        "Mitosis",
+        "Binary fission",
+        "Budding"
+      ],
+      "answer": "Meiosis",
+      "aliases": [
+        "meiosis"
+      ],
+      "explanation": "Meiosis halves the chromosome number in gametes."
+    },
+    {
+      "id": "TSC-0218",
+      "no": 218,
+      "concept": "science:rna-uracil-not-thymine",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "Which base is found in RNA instead of thymine?",
+      "choices": [
+        "Adenine",
+        "Uracil",
+        "Guanine",
+        "Cytosine"
+      ],
+      "answer": "Uracil",
+      "aliases": [
+        "uracil"
+      ],
+      "explanation": "RNA uses uracil in place of thymine."
+    },
+    {
+      "id": "TSC-0219",
+      "no": 219,
+      "concept": "science:transcription-dna-to-rna",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "Transcription is the process of making what from a DNA template?",
+      "choices": [
+        "Protein directly",
+        "A new cell",
+        "RNA",
+        "Glucose"
+      ],
+      "answer": "RNA",
+      "aliases": [
+        "rna"
+      ],
+      "explanation": "Transcription copies a DNA segment into RNA."
+    },
+    {
+      "id": "TSC-0220",
+      "no": 220,
+      "concept": "science:natural-selection-survival-reproduction",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "evolution"
+      ],
+      "prompt": "In natural selection, which individuals are most likely to pass on their traits?",
+      "choices": [
+        "The largest individuals in every case",
+        "Those that change their DNA on purpose",
+        "Those that live the longest without reproducing",
+        "Those better suited to survive and reproduce in their environment"
+      ],
+      "answer": "Those better suited to survive and reproduce in their environment",
+      "aliases": [
+        "those better suited to survive and reproduce in their environment"
+      ],
+      "explanation": "Traits that aid survival and reproduction become more common."
+    },
+    {
+      "id": "TSC-0221",
+      "no": 221,
+      "concept": "science:adaptation-inherited-trait",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "evolution"
+      ],
+      "prompt": "In biology, an adaptation is best described as what?",
+      "choices": [
+        "An inherited trait that improves survival or reproduction",
+        "A learned habit in one lifetime",
+        "A sudden change in weather",
+        "A disease passed between species"
+      ],
+      "answer": "An inherited trait that improves survival or reproduction",
+      "aliases": [
+        "an inherited trait that improves survival or reproduction"
+      ],
+      "explanation": "Adaptations are inherited traits shaped by selection."
+    },
+    {
+      "id": "TSC-0222",
+      "no": 222,
+      "concept": "science:homologous-structures-common-origin",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "biology",
+        "evolution"
+      ],
+      "prompt": "A human arm and a bat wing are homologous structures because they share what?",
+      "choices": [
+        "Exactly the same function",
+        "A common evolutionary origin",
+        "The same number of feathers",
+        "No bones in common"
+      ],
+      "answer": "A common evolutionary origin",
+      "aliases": [
+        "a common evolutionary origin"
+      ],
+      "explanation": "Homologous structures come from a common ancestor."
+    },
+    {
+      "id": "TSC-0223",
+      "no": 223,
+      "concept": "science:speciation-new-species-forms",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "evolution"
+      ],
+      "prompt": "What is speciation?",
+      "choices": [
+        "The extinction of a species",
+        "The movement of a population",
+        "The formation of a new species",
+        "The growth of an individual"
+      ],
+      "answer": "The formation of a new species",
+      "aliases": [
+        "the formation of a new species"
+      ],
+      "explanation": "Speciation is how new species form."
+    },
+    {
+      "id": "TSC-0224",
+      "no": 224,
+      "concept": "science:genetic-drift-random-change",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "biology",
+        "evolution",
+        "genetics"
+      ],
+      "prompt": "Genetic drift is a change in allele frequencies caused mainly by what?",
+      "choices": [
+        "Deliberate choice by organisms",
+        "Only migration",
+        "Only natural selection",
+        "Random chance, especially in small populations"
+      ],
+      "answer": "Random chance, especially in small populations",
+      "aliases": [
+        "random chance, especially in small populations"
+      ],
+      "explanation": "Genetic drift is random change in allele frequencies."
+    },
+    {
+      "id": "TSC-0225",
+      "no": 225,
+      "concept": "science:hinge-joint-elbow-one-plane",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "The hinge joint at the elbow allows the arm to move how?",
+      "choices": [
+        "Rotate in every direction",
+        "Slide sideways only",
+        "Not move at all",
+        "Bend and straighten in one plane"
+      ],
+      "answer": "Bend and straighten in one plane",
+      "aliases": [
+        "bend and straighten in one plane"
+      ],
+      "explanation": "Hinge joints such as the elbow and knee mainly allow bending and straightening."
+    },
+    {
+      "id": "TSC-0226",
+      "no": 226,
+      "concept": "science:trachea-windpipe-to-bronchi",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "What is the tube that carries air from the throat toward the bronchi called?",
+      "choices": [
+        "Esophagus",
+        "Trachea",
+        "Ureter",
+        "Aorta"
+      ],
+      "answer": "Trachea",
+      "aliases": [
+        "trachea"
+      ],
+      "explanation": "The trachea, or windpipe, carries air toward the lungs."
+    },
+    {
+      "id": "TSC-0227",
+      "no": 227,
+      "concept": "science:small-intestine-absorbs-nutrients",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Where are most nutrients absorbed by the body during digestion?",
+      "choices": [
+        "Stomach",
+        "Large intestine",
+        "Small intestine",
+        "Mouth"
+      ],
+      "answer": "Small intestine",
+      "aliases": [
+        "small intestine"
+      ],
+      "explanation": "Most nutrient absorption happens in the small intestine."
+    },
+    {
+      "id": "TSC-0228",
+      "no": 228,
+      "concept": "science:large-intestine-absorbs-water",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "What does the large intestine mainly absorb from digested material?",
+      "choices": [
+        "Oxygen",
+        "Insulin",
+        "Bile",
+        "Water"
+      ],
+      "answer": "Water",
+      "aliases": [
+        "water"
+      ],
+      "explanation": "The large intestine absorbs water and salts."
+    },
+    {
+      "id": "TSC-0229",
+      "no": 229,
+      "concept": "science:villi-increase-surface-area",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "What is the main role of villi in the small intestine?",
+      "choices": [
+        "To increase surface area for absorption",
+        "To produce bile",
+        "To store urine",
+        "To pump blood"
+      ],
+      "answer": "To increase surface area for absorption",
+      "aliases": [
+        "to increase surface area for absorption"
+      ],
+      "explanation": "Villi greatly increase the absorptive surface area."
+    },
+    {
+      "id": "TSC-0230",
+      "no": 230,
+      "concept": "science:amylase-breaks-down-starch",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which enzyme in saliva begins breaking down starch?",
+      "choices": [
+        "Lipase",
+        "Amylase",
+        "Pepsin",
+        "Lactase"
+      ],
+      "answer": "Amylase",
+      "aliases": [
+        "amylase"
+      ],
+      "explanation": "Salivary amylase starts starch digestion."
+    },
+    {
+      "id": "TSC-0231",
+      "no": 231,
+      "concept": "science:gallbladder-stores-bile",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which small organ stores bile until it is released into the small intestine?",
+      "choices": [
+        "Spleen",
+        "Appendix",
+        "Gallbladder",
+        "Pancreas"
+      ],
+      "answer": "Gallbladder",
+      "aliases": [
+        "gallbladder"
+      ],
+      "explanation": "The gallbladder stores and concentrates bile."
+    },
+    {
+      "id": "TSC-0232",
+      "no": 232,
+      "concept": "science:hormone-chemical-messenger",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "What is an endocrine hormone?",
+      "choices": [
+        "An electrical signal in a nerve",
+        "A type of bone cell",
+        "An enzyme in saliva only",
+        "A chemical messenger carried in the blood"
+      ],
+      "answer": "A chemical messenger carried in the blood",
+      "aliases": [
+        "a chemical messenger carried in the blood"
+      ],
+      "explanation": "Hormones travel in blood to target cells."
+    },
+    {
+      "id": "TSC-0233",
+      "no": 233,
+      "concept": "science:adrenaline-adrenal-glands",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Adrenaline, involved in the fight-or-flight response, is released mainly by which glands?",
+      "choices": [
+        "Adrenal glands",
+        "Salivary glands",
+        "Sweat glands",
+        "Thyroid gland"
+      ],
+      "answer": "Adrenal glands",
+      "aliases": [
+        "adrenal glands"
+      ],
+      "explanation": "The adrenal glands release adrenaline during stress."
+    },
+    {
+      "id": "TSC-0234",
+      "no": 234,
+      "concept": "science:dendrite-receives-signals",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which part of a neuron mainly receives signals from other neurons?",
+      "choices": [
+        "Axon",
+        "Dendrite",
+        "Myelin sheath",
+        "Synaptic terminal"
+      ],
+      "answer": "Dendrite",
+      "aliases": [
+        "dendrite"
+      ],
+      "explanation": "Dendrites receive incoming signals."
+    },
+    {
+      "id": "TSC-0235",
+      "no": 235,
+      "concept": "science:kirchhoff-current-law-junction",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics",
+        "electricity"
+      ],
+      "prompt": "Kirchhoff's current law says the current entering a junction equals what?",
+      "choices": [
+        "Zero",
+        "The voltage",
+        "The current leaving it",
+        "The resistance"
+      ],
+      "answer": "The current leaving it",
+      "aliases": [
+        "the current leaving it"
+      ],
+      "explanation": "Charge is conserved, so current in equals current out at a junction."
+    },
+    {
+      "id": "TSC-0236",
+      "no": 236,
+      "concept": "science:retina-light-sensitive-layer",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which layer at the back of the eye contains light-sensitive cells?",
+      "choices": [
+        "Cornea",
+        "Iris",
+        "Lens",
+        "Retina"
+      ],
+      "answer": "Retina",
+      "aliases": [
+        "retina"
+      ],
+      "explanation": "The retina converts light into nerve signals."
+    },
+    {
+      "id": "TSC-0237",
+      "no": 237,
+      "concept": "science:lens-focuses-light-eye",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which part of the eye changes shape to focus light for near and far vision?",
+      "choices": [
+        "Lens",
+        "Pupil",
+        "Retina",
+        "Optic nerve"
+      ],
+      "answer": "Lens",
+      "aliases": [
+        "lens"
+      ],
+      "explanation": "The lens changes shape to adjust focus."
+    },
+    {
+      "id": "TSC-0238",
+      "no": 238,
+      "concept": "science:semicircular-canals-head-rotation",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "The semicircular canals in the inner ear mainly detect what?",
+      "choices": [
+        "Rotation of the head",
+        "The color of light",
+        "The taste of food",
+        "Skin temperature"
+      ],
+      "answer": "Rotation of the head",
+      "aliases": [
+        "rotation of the head"
+      ],
+      "explanation": "The semicircular canals detect head rotation and help maintain balance."
+    },
+    {
+      "id": "TSC-0239",
+      "no": 239,
+      "concept": "science:cerebellum-coordination-balance",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which part of the brain is best known for fine-tuning movement coordination and balance?",
+      "choices": [
+        "Cerebrum",
+        "Brain stem",
+        "Cerebellum",
+        "Hypothalamus"
+      ],
+      "answer": "Cerebellum",
+      "aliases": [
+        "cerebellum"
+      ],
+      "explanation": "The cerebellum fine-tunes movement and balance."
+    },
+    {
+      "id": "TSC-0240",
+      "no": 240,
+      "concept": "science:red-bone-marrow-blood-cells",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Where are most blood cells produced in adults?",
+      "choices": [
+        "Yellow fat tissue",
+        "Cartilage",
+        "Lymph nodes",
+        "Red bone marrow"
+      ],
+      "answer": "Red bone marrow",
+      "aliases": [
+        "red bone marrow"
+      ],
+      "explanation": "Red bone marrow produces blood cells."
+    },
+    {
+      "id": "TSC-0241",
+      "no": 241,
+      "concept": "science:taproot-main-root-grows-downward",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "plants"
+      ],
+      "prompt": "A taproot is a main root that grows...",
+      "choices": [
+        "spread thinly across the soil surface",
+        "straight downward into the soil",
+        "above ground like a stem",
+        "only on leaves"
+      ],
+      "answer": "straight downward into the soil",
+      "aliases": [
+        "straight downward into the soil"
+      ],
+      "explanation": "A taproot grows straight down and becomes the main root, as in a carrot."
+    },
+    {
+      "id": "TSC-0242",
+      "no": 242,
+      "concept": "science:smooth-muscle-intestine-walls",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which muscle type is found in the walls of the intestines and works involuntarily?",
+      "choices": [
+        "Skeletal muscle",
+        "Smooth muscle",
+        "Cardiac muscle",
+        "Voluntary muscle"
+      ],
+      "answer": "Smooth muscle",
+      "aliases": [
+        "smooth muscle"
+      ],
+      "explanation": "Smooth muscle moves material through the gut."
+    },
+    {
+      "id": "TSC-0243",
+      "no": 243,
+      "concept": "science:mycelium-network-of-hyphae",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "microbes"
+      ],
+      "prompt": "The mycelium of a fungus is what?",
+      "choices": [
+        "The part of the fungus that makes light",
+        "A hard shell outside the fungus",
+        "A network of fine threads called hyphae",
+        "A seed produced by the fungus"
+      ],
+      "answer": "A network of fine threads called hyphae",
+      "aliases": [
+        "a network of fine threads called hyphae"
+      ],
+      "explanation": "Mycelium is a network of hyphae, the fine threads that absorb food for the fungus."
+    },
+    {
+      "id": "TSC-0244",
+      "no": 244,
+      "concept": "science:binary-fission-bacteria-divide",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology",
+        "microbes"
+      ],
+      "prompt": "How do most bacteria reproduce?",
+      "choices": [
+        "By laying eggs",
+        "By dividing into two cells",
+        "By flowering",
+        "By making seeds"
+      ],
+      "answer": "By dividing into two cells",
+      "aliases": [
+        "by dividing into two cells"
+      ],
+      "explanation": "Most bacteria reproduce by dividing into two cells, called binary fission."
+    },
+    {
+      "id": "TSC-0245",
+      "no": 245,
+      "concept": "science:antibody-binds-antigen",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body",
+        "health"
+      ],
+      "prompt": "Antibodies help the immune system mainly by doing what?",
+      "choices": [
+        "Binding to specific antigens on pathogens",
+        "Carrying oxygen to tissues",
+        "Breaking down starch",
+        "Producing hormones"
+      ],
+      "answer": "Binding to specific antigens on pathogens",
+      "aliases": [
+        "binding to specific antigens on pathogens"
+      ],
+      "explanation": "Antibodies bind specific antigens and mark pathogens."
+    },
+    {
+      "id": "TSC-0246",
+      "no": 246,
+      "concept": "science:plasmid-small-circular-bacterial-dna",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "microbes",
+        "genetics"
+      ],
+      "prompt": "A plasmid in a bacterium is generally what?",
+      "choices": [
+        "A hard cell wall",
+        "A tail-like part for moving",
+        "A food storage space",
+        "A small circular piece of DNA separate from the main chromosome"
+      ],
+      "answer": "A small circular piece of DNA separate from the main chromosome",
+      "aliases": [
+        "a small circular piece of dna separate from the main chromosome"
+      ],
+      "explanation": "A plasmid is a small circular piece of DNA separate from the bacterium's main chromosome."
+    },
+    {
+      "id": "TSC-0247",
+      "no": 247,
+      "concept": "science:melanin-skin-pigment",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Which pigment gives skin much of its color and helps protect it from ultraviolet light?",
+      "choices": [
+        "Chlorophyll",
+        "Hemoglobin",
+        "Melanin",
+        "Keratin"
+      ],
+      "answer": "Melanin",
+      "aliases": [
+        "melanin"
+      ],
+      "explanation": "Melanin is the main pigment in skin."
+    },
+    {
+      "id": "TSC-0248",
+      "no": 248,
+      "concept": "science:plasma-ionized-gas-fourth-state",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Plasma is often called the fourth state of matter because it is what?",
+      "choices": [
+        "A frozen liquid",
+        "A dense solid",
+        "A neutral liquid",
+        "An ionized gas"
+      ],
+      "answer": "An ionized gas",
+      "aliases": [
+        "an ionized gas"
+      ],
+      "explanation": "In plasma, atoms are ionized into charged particles."
+    },
+    {
+      "id": "TSC-0249",
+      "no": 249,
+      "concept": "science:homeostasis-stable-internal-conditions",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "human-body"
+      ],
+      "prompt": "Homeostasis is the body's process of maintaining what?",
+      "choices": [
+        "Stable internal conditions",
+        "A constant body weight",
+        "No change in cells",
+        "The same heart rate at all times"
+      ],
+      "answer": "Stable internal conditions",
+      "aliases": [
+        "stable internal conditions"
+      ],
+      "explanation": "Homeostasis keeps internal conditions within a range."
+    },
+    {
+      "id": "TSC-0250",
+      "no": 250,
+      "concept": "science:circadian-rhythm-daily-cycle",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "human-body",
+        "health"
+      ],
+      "prompt": "A circadian rhythm is an internal cycle that repeats about every what period?",
+      "choices": [
+        "7 days",
+        "24 hours",
+        "30 days",
+        "1 hour"
+      ],
+      "answer": "24 hours",
+      "aliases": [
+        "24 hours"
+      ],
+      "explanation": "Circadian rhythms follow roughly a day-long cycle."
+    },
+    {
+      "id": "TSC-0251",
+      "no": 251,
+      "concept": "science:enzyme-active-site-substrate-binds",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "In an enzyme, the substrate binds to the part called what?",
+      "choices": [
+        "The active site",
+        "The cell wall",
+        "The outer membrane",
+        "The enzyme nucleus"
+      ],
+      "answer": "The active site",
+      "aliases": [
+        "the active site"
+      ],
+      "explanation": "The substrate binds to the enzyme's active site, where the reaction takes place."
+    },
+    {
+      "id": "TSC-0252",
+      "no": 252,
+      "concept": "science:phloem-transports-sugars",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "plants"
+      ],
+      "prompt": "Which plant tissue transports sugars made in leaves to other parts?",
+      "choices": [
+        "Xylem",
+        "Root hair",
+        "Stomata",
+        "Phloem"
+      ],
+      "answer": "Phloem",
+      "aliases": [
+        "phloem"
+      ],
+      "explanation": "Phloem distributes sugars around the plant."
+    },
+    {
+      "id": "TSC-0253",
+      "no": 253,
+      "concept": "science:enzyme-denaturation-heat-shape-loss",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology"
+      ],
+      "prompt": "What happens to many enzymes when they are heated too much?",
+      "choices": [
+        "They become faster forever",
+        "Their shape changes so they can no longer work",
+        "They turn into new cells",
+        "They freeze into ice"
+      ],
+      "answer": "Their shape changes so they can no longer work",
+      "aliases": [
+        "their shape changes so they can no longer work"
+      ],
+      "explanation": "Excess heat changes an enzyme's shape, called denaturation, so it can no longer work."
+    },
+    {
+      "id": "TSC-0254",
+      "no": 254,
+      "concept": "science:guard-cells-open-stomata",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "plants"
+      ],
+      "prompt": "Which cells open and close stomata?",
+      "choices": [
+        "Root cells",
+        "Guard cells",
+        "Pollen cells",
+        "Seed cells"
+      ],
+      "answer": "Guard cells",
+      "aliases": [
+        "guard cells"
+      ],
+      "explanation": "Guard cells change shape to open or close stomata."
+    },
+    {
+      "id": "TSC-0255",
+      "no": 255,
+      "concept": "science:transpiration-water-loss-leaves",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "plants"
+      ],
+      "prompt": "Transpiration is the loss of what from plant leaves?",
+      "choices": [
+        "Pollen",
+        "Seeds",
+        "Water vapor",
+        "Oxygen only"
+      ],
+      "answer": "Water vapor",
+      "aliases": [
+        "water vapor"
+      ],
+      "explanation": "Transpiration releases water vapor from leaves."
+    },
+    {
+      "id": "TSC-0256",
+      "no": 256,
+      "concept": "science:beeswax-honeycomb-material",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "A honeybee's honeycomb is mainly made of what material?",
+      "choices": [
+        "Silk",
+        "Clay",
+        "Beeswax",
+        "Tree sap"
+      ],
+      "answer": "Beeswax",
+      "aliases": [
+        "beeswax"
+      ],
+      "explanation": "Bees build their honeycomb from beeswax produced by their own bodies."
+    },
+    {
+      "id": "TSC-0257",
+      "no": 257,
+      "concept": "science:germination-seed-starts-growing",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology",
+        "plants"
+      ],
+      "prompt": "What is germination?",
+      "choices": [
+        "The process by which a seed begins to grow",
+        "The fall of leaves in autumn",
+        "The making of pollen",
+        "The ripening of fruit"
+      ],
+      "answer": "The process by which a seed begins to grow",
+      "aliases": [
+        "the process by which a seed begins to grow"
+      ],
+      "explanation": "Germination is the start of seed growth."
+    },
+    {
+      "id": "TSC-0258",
+      "no": 258,
+      "concept": "science:pioneer-species-first-colonizers",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "Pioneer species are species that...",
+      "choices": [
+        "live only on the ocean floor",
+        "are always the top predators",
+        "never reproduce",
+        "are the first to colonize bare or newly formed land"
+      ],
+      "answer": "are the first to colonize bare or newly formed land",
+      "aliases": [
+        "are the first to colonize bare or newly formed land"
+      ],
+      "explanation": "Pioneer species are the first to colonize bare land, such as lichens on new rock."
+    },
+    {
+      "id": "TSC-0259",
+      "no": 259,
+      "concept": "science:ovule-becomes-seed",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "plants"
+      ],
+      "prompt": "After fertilization in a flowering plant, the ovule develops into what?",
+      "choices": [
+        "A petal",
+        "A root",
+        "A seed",
+        "A leaf"
+      ],
+      "answer": "A seed",
+      "aliases": [
+        "a seed"
+      ],
+      "explanation": "The fertilized ovule becomes the seed."
+    },
+    {
+      "id": "TSC-0260",
+      "no": 260,
+      "concept": "science:root-hairs-absorption-surface",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "plants"
+      ],
+      "prompt": "What is the main benefit of root hairs?",
+      "choices": [
+        "They make pollen",
+        "They store seeds",
+        "They produce flowers",
+        "They increase surface area for absorbing water and minerals"
+      ],
+      "answer": "They increase surface area for absorbing water and minerals",
+      "aliases": [
+        "they increase surface area for absorbing water and minerals"
+      ],
+      "explanation": "Root hairs increase absorptive surface area."
+    },
+    {
+      "id": "TSC-0261",
+      "no": 261,
+      "concept": "science:simple-harmonic-motion-restoring-force",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "In simple harmonic motion, the restoring force is proportional to what?",
+      "choices": [
+        "Displacement from equilibrium",
+        "Speed of light",
+        "Mass of Earth",
+        "Air pressure"
+      ],
+      "answer": "Displacement from equilibrium",
+      "aliases": [
+        "displacement from equilibrium"
+      ],
+      "explanation": "The further the object is displaced, the stronger the force pulling it back."
+    },
+    {
+      "id": "TSC-0262",
+      "no": 262,
+      "concept": "science:bose-einstein-condensate-near-absolute-zero",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "A Bose-Einstein condensate forms when a gas is cooled to what condition?",
+      "choices": [
+        "Room temperature",
+        "Near absolute zero",
+        "Boiling point",
+        "Plasma temperature"
+      ],
+      "answer": "Near absolute zero",
+      "aliases": [
+        "near absolute zero"
+      ],
+      "explanation": "Near absolute zero, atoms fall into the same lowest quantum state."
+    },
+    {
+      "id": "TSC-0263",
+      "no": 263,
+      "concept": "science:radiometric-dating-radioactive-decay-rate",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "earth-science"
+      ],
+      "prompt": "Radiometric dating estimates the age of rocks based on what?",
+      "choices": [
+        "The known decay rate of radioactive isotopes",
+        "The color of the rock",
+        "The size of the rock's crystals alone",
+        "The number of fossils in the rock"
+      ],
+      "answer": "The known decay rate of radioactive isotopes",
+      "aliases": [
+        "the known decay rate of radioactive isotopes"
+      ],
+      "explanation": "Radioactive isotopes decay at a constant rate, so their ratios reveal the rock's age."
+    },
+    {
+      "id": "TSC-0264",
+      "no": 264,
+      "concept": "science:cnidocyte-stinging-cell-jellyfish",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "The stinging cells of a jellyfish are called what?",
+      "choices": [
+        "Neurons",
+        "Cnidocytes",
+        "Red blood cells",
+        "Muscle cells"
+      ],
+      "answer": "Cnidocytes",
+      "aliases": [
+        "cnidocytes"
+      ],
+      "explanation": "Cnidocytes are the stinging cells jellyfish use to catch prey and defend themselves."
+    },
+    {
+      "id": "TSC-0265",
+      "no": 265,
+      "concept": "science:complete-metamorphosis-butterfly-stages",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "Which sequence shows complete metamorphosis in a butterfly?",
+      "choices": [
+        "Egg, larva, pupa, adult",
+        "Egg, nymph, adult",
+        "Larva, egg, adult",
+        "Pupa, egg, larva, adult"
+      ],
+      "answer": "Egg, larva, pupa, adult",
+      "aliases": [
+        "egg, larva, pupa, adult"
+      ],
+      "explanation": "Complete metamorphosis has a pupa stage."
+    },
+    {
+      "id": "TSC-0266",
+      "no": 266,
+      "concept": "science:exoskeleton-external-support-arthropod",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "An exoskeleton is a support structure located where?",
+      "choices": [
+        "Inside the bones",
+        "Outside the body",
+        "In the blood",
+        "Around the brain only"
+      ],
+      "answer": "Outside the body",
+      "aliases": [
+        "outside the body"
+      ],
+      "explanation": "Arthropods have an external exoskeleton."
+    },
+    {
+      "id": "TSC-0267",
+      "no": 267,
+      "concept": "science:molting-shed-exoskeleton-grow",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "Why do many arthropods molt?",
+      "choices": [
+        "To change species",
+        "To make eggs",
+        "To shed the old exoskeleton so they can grow",
+        "To breathe underwater"
+      ],
+      "answer": "To shed the old exoskeleton so they can grow",
+      "aliases": [
+        "to shed the old exoskeleton so they can grow"
+      ],
+      "explanation": "Molting allows growth beyond the old shell."
+    },
+    {
+      "id": "TSC-0268",
+      "no": 268,
+      "concept": "science:gills-dissolved-oxygen-water",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "What do fish gills extract from water?",
+      "choices": [
+        "Salt only",
+        "Carbon dioxide",
+        "Sunlight",
+        "Dissolved oxygen"
+      ],
+      "answer": "Dissolved oxygen",
+      "aliases": [
+        "dissolved oxygen"
+      ],
+      "explanation": "Gills absorb dissolved oxygen from water."
+    },
+    {
+      "id": "TSC-0269",
+      "no": 269,
+      "concept": "science:swim-bladder-buoyancy-fish",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "What does a swim bladder help many bony fish control?",
+      "choices": [
+        "Buoyancy",
+        "Body color",
+        "Egg laying",
+        "Hearing only"
+      ],
+      "answer": "Buoyancy",
+      "aliases": [
+        "buoyancy"
+      ],
+      "explanation": "The swim bladder adjusts buoyancy."
+    },
+    {
+      "id": "TSC-0270",
+      "no": 270,
+      "concept": "science:lateral-line-vibrations-fish",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "The lateral line system in fish mainly detects what?",
+      "choices": [
+        "Colors",
+        "Vibrations and movement in water",
+        "Smells in air",
+        "Magnetic north only"
+      ],
+      "answer": "Vibrations and movement in water",
+      "aliases": [
+        "vibrations and movement in water"
+      ],
+      "explanation": "The lateral line senses water movement."
+    },
+    {
+      "id": "TSC-0271",
+      "no": 271,
+      "concept": "science:echolocation-sound-echoes-locate",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "Echolocation allows an animal to locate objects by using what?",
+      "choices": [
+        "Heat from the Sun",
+        "Smell only",
+        "Echoes of sounds it makes",
+        "Electric fields only"
+      ],
+      "answer": "Echoes of sounds it makes",
+      "aliases": [
+        "echoes of sounds it makes"
+      ],
+      "explanation": "Echolocation uses returning sound echoes."
+    },
+    {
+      "id": "TSC-0272",
+      "no": 272,
+      "concept": "science:hibernation-lowered-metabolism-winter",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "Hibernation is a state of lowered metabolism that helps some animals survive what?",
+      "choices": [
+        "Summer heat only",
+        "Life underwater",
+        "Migration",
+        "Winter conditions with scarce food"
+      ],
+      "answer": "Winter conditions with scarce food",
+      "aliases": [
+        "winter conditions with scarce food"
+      ],
+      "explanation": "Hibernation conserves energy through winter."
+    },
+    {
+      "id": "TSC-0273",
+      "no": 273,
+      "concept": "science:migration-seasonal-movement",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "Animal migration is best described as what?",
+      "choices": [
+        "Seasonal movement between areas",
+        "Sleeping through winter",
+        "Changing color",
+        "Shedding skin"
+      ],
+      "answer": "Seasonal movement between areas",
+      "aliases": [
+        "seasonal movement between areas"
+      ],
+      "explanation": "Migration is regular seasonal movement."
+    },
+    {
+      "id": "TSC-0274",
+      "no": 274,
+      "concept": "science:mimicry-resemble-harmful-species",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "animals",
+        "ecology"
+      ],
+      "prompt": "In mimicry, a harmless species gains protection by doing what?",
+      "choices": [
+        "Sleeping all day",
+        "Resembling a harmful or unpalatable species",
+        "Living underground",
+        "Making its own light"
+      ],
+      "answer": "Resembling a harmful or unpalatable species",
+      "aliases": [
+        "resembling a harmful or unpalatable species"
+      ],
+      "explanation": "Mimics copy warning signals of other species."
+    },
+    {
+      "id": "TSC-0275",
+      "no": 275,
+      "concept": "science:aposematism-warning-coloration",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "biology",
+        "animals",
+        "ecology"
+      ],
+      "prompt": "Bright warning coloration that signals an animal is poisonous or unpalatable is called what?",
+      "choices": [
+        "Camouflage",
+        "Hibernation",
+        "Aposematism",
+        "Metamorphosis"
+      ],
+      "answer": "Aposematism",
+      "aliases": [
+        "aposematism"
+      ],
+      "explanation": "Aposematism advertises defenses to predators."
+    },
+    {
+      "id": "TSC-0276",
+      "no": 276,
+      "concept": "science:detritivore-eats-dead-matter",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "animals",
+        "ecology"
+      ],
+      "prompt": "A detritivore feeds mainly on what?",
+      "choices": [
+        "Living prey only",
+        "Nectar only",
+        "Sunlight",
+        "Dead organic matter"
+      ],
+      "answer": "Dead organic matter",
+      "aliases": [
+        "dead organic matter"
+      ],
+      "explanation": "Detritivores eat dead plant and animal matter."
+    },
+    {
+      "id": "TSC-0277",
+      "no": 277,
+      "concept": "science:endotherm-internal-body-heat",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "An endotherm maintains its body temperature mainly by what?",
+      "choices": [
+        "Producing heat inside its body",
+        "Basking in the Sun only",
+        "Living in warm water",
+        "Changing color"
+      ],
+      "answer": "Producing heat inside its body",
+      "aliases": [
+        "producing heat inside its body"
+      ],
+      "explanation": "Endotherms generate internal heat."
+    },
+    {
+      "id": "TSC-0278",
+      "no": 278,
+      "concept": "science:arthropod-jointed-legs",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "animals"
+      ],
+      "prompt": "Arthropods are invertebrates characterized by segmented bodies and what?",
+      "choices": [
+        "Feathers",
+        "Jointed appendages",
+        "A backbone",
+        "Scales and fins"
+      ],
+      "answer": "Jointed appendages",
+      "aliases": [
+        "jointed appendages"
+      ],
+      "explanation": "Jointed appendages define arthropods."
+    },
+    {
+      "id": "TSC-0279",
+      "no": 279,
+      "concept": "science:primary-consumer-eats-producers",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "In a food chain, a primary consumer eats what?",
+      "choices": [
+        "Only apex predators",
+        "Decomposers only",
+        "Producers such as plants",
+        "Nothing"
+      ],
+      "answer": "Producers such as plants",
+      "aliases": [
+        "producers such as plants"
+      ],
+      "explanation": "Primary consumers are herbivores eating producers."
+    },
+    {
+      "id": "TSC-0280",
+      "no": 280,
+      "concept": "science:inductor-stores-energy-magnetic-field",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "physics",
+        "electricity"
+      ],
+      "prompt": "Which component stores energy in a magnetic field when current flows through it?",
+      "choices": [
+        "Resistor",
+        "Capacitor",
+        "Diode",
+        "Inductor"
+      ],
+      "answer": "Inductor",
+      "aliases": [
+        "inductor"
+      ],
+      "explanation": "An inductor stores energy in the magnetic field around its coil."
+    },
+    {
+      "id": "TSC-0281",
+      "no": 281,
+      "concept": "science:hookes-law-spring-extension",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Hooke's law says a spring's restoring force is proportional to what?",
+      "choices": [
+        "Its extension",
+        "Its colour",
+        "Its mass",
+        "Its temperature"
+      ],
+      "answer": "Its extension",
+      "aliases": [
+        "its extension"
+      ],
+      "explanation": "Within its elastic limit, stretching a spring further needs proportionally more force."
+    },
+    {
+      "id": "TSC-0282",
+      "no": 282,
+      "concept": "science:niche-role-and-conditions",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "An ecological niche includes a species' role and what else?",
+      "choices": [
+        "Only its color",
+        "The conditions and resources it needs",
+        "Its fossil record",
+        "The size of its DNA"
+      ],
+      "answer": "The conditions and resources it needs",
+      "aliases": [
+        "the conditions and resources it needs"
+      ],
+      "explanation": "A niche covers role, conditions, and resources."
+    },
+    {
+      "id": "TSC-0283",
+      "no": 283,
+      "concept": "science:abiotic-nonliving-factors",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "Which of these is an abiotic factor in an ecosystem?",
+      "choices": [
+        "A predator",
+        "A plant",
+        "Sunlight",
+        "Bacteria"
+      ],
+      "answer": "Sunlight",
+      "aliases": [
+        "sunlight"
+      ],
+      "explanation": "Abiotic factors are nonliving, such as light and water."
+    },
+    {
+      "id": "TSC-0284",
+      "no": 284,
+      "concept": "science:carrying-capacity-max-population",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "Carrying capacity is the maximum population size that what can sustain?",
+      "choices": [
+        "A single organism",
+        "A fossil bed",
+        "A laboratory only",
+        "An environment with its available resources"
+      ],
+      "answer": "An environment with its available resources",
+      "aliases": [
+        "an environment with its available resources"
+      ],
+      "explanation": "Carrying capacity depends on resources and conditions."
+    },
+    {
+      "id": "TSC-0285",
+      "no": 285,
+      "concept": "science:mutualism-both-benefit",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "In mutualism, how do the two species affect each other?",
+      "choices": [
+        "Both benefit",
+        "Both are harmed",
+        "One benefits and the other is harmed",
+        "Neither is affected"
+      ],
+      "answer": "Both benefit",
+      "aliases": [
+        "both benefit"
+      ],
+      "explanation": "Mutualism benefits both partners."
+    },
+    {
+      "id": "TSC-0286",
+      "no": 286,
+      "concept": "science:parasitism-one-benefits-other-harmed",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "In parasitism, one organism benefits while the host is what?",
+      "choices": [
+        "Helped equally",
+        "Harmed",
+        "Unaffected",
+        "Turned into a producer"
+      ],
+      "answer": "Harmed",
+      "aliases": [
+        "harmed"
+      ],
+      "explanation": "Parasites benefit at the host's expense."
+    },
+    {
+      "id": "TSC-0287",
+      "no": 287,
+      "concept": "science:population-density-individuals-per-area",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "Population density is the number of individuals...",
+      "choices": [
+        "in the whole world",
+        "born each year",
+        "per unit of area or volume",
+        "in one family"
+      ],
+      "answer": "per unit of area or volume",
+      "aliases": [
+        "per unit of area or volume"
+      ],
+      "explanation": "Population density measures how many individuals live in a given area or volume."
+    },
+    {
+      "id": "TSC-0288",
+      "no": 288,
+      "concept": "science:endemic-only-one-place",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "ecology"
+      ],
+      "prompt": "A species that naturally occurs only in one particular place is described as what?",
+      "choices": [
+        "Invasive",
+        "Extinct",
+        "Cosmopolitan",
+        "Endemic"
+      ],
+      "answer": "Endemic",
+      "aliases": [
+        "endemic"
+      ],
+      "explanation": "Endemic species are restricted to one area."
+    },
+    {
+      "id": "TSC-0289",
+      "no": 289,
+      "concept": "science:eutrophication-excess-nutrients-algae",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "biology",
+        "ecology",
+        "environment"
+      ],
+      "prompt": "Eutrophication in a lake is mainly caused by excess what?",
+      "choices": [
+        "Nutrients such as nitrogen and phosphorus",
+        "Oxygen",
+        "Fish",
+        "Sand"
+      ],
+      "answer": "Nutrients such as nitrogen and phosphorus",
+      "aliases": [
+        "nutrients such as nitrogen and phosphorus"
+      ],
+      "explanation": "Excess nutrients fuel algal blooms that can lower oxygen."
+    },
+    {
+      "id": "TSC-0290",
+      "no": 290,
+      "concept": "science:biomagnification-toxins-trophic-levels",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "biology",
+        "ecology",
+        "environment"
+      ],
+      "prompt": "Biomagnification is the increase in toxin concentration as it moves where?",
+      "choices": [
+        "Down into groundwater only",
+        "Up through trophic levels in a food chain",
+        "From leaves to roots",
+        "Between generations of plants only"
+      ],
+      "answer": "Up through trophic levels in a food chain",
+      "aliases": [
+        "up through trophic levels in a food chain"
+      ],
+      "explanation": "Toxins become more concentrated in top consumers."
+    },
+    {
+      "id": "TSC-0291",
+      "no": 291,
+      "concept": "science:virus-needs-host-cell",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "microbes",
+        "health"
+      ],
+      "prompt": "Why must a virus infect a host cell to replicate?",
+      "choices": [
+        "It has too many ribosomes",
+        "It makes its own food",
+        "It lacks its own cellular machinery for reproduction",
+        "It is larger than bacteria"
+      ],
+      "answer": "It lacks its own cellular machinery for reproduction",
+      "aliases": [
+        "it lacks its own cellular machinery for reproduction"
+      ],
+      "explanation": "Viruses use host cell machinery to copy themselves."
+    },
+    {
+      "id": "TSC-0292",
+      "no": 292,
+      "concept": "science:yeast-single-celled-fungus",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "microbes"
+      ],
+      "prompt": "Yeast, used to make bread rise, is what kind of organism?",
+      "choices": [
+        "A bacterium",
+        "A virus",
+        "A plant",
+        "A single-celled fungus"
+      ],
+      "answer": "A single-celled fungus",
+      "aliases": [
+        "a single-celled fungus"
+      ],
+      "explanation": "Yeast is a single-celled fungus."
+    },
+    {
+      "id": "TSC-0293",
+      "no": 293,
+      "concept": "science:fermentation-yeast-carbon-dioxide-dough",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "microbes"
+      ],
+      "prompt": "When yeast ferments sugar in bread dough, which gas makes the dough rise?",
+      "choices": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": "Carbon dioxide",
+      "aliases": [
+        "carbon dioxide"
+      ],
+      "explanation": "Fermentation by yeast releases carbon dioxide bubbles."
+    },
+    {
+      "id": "TSC-0294",
+      "no": 294,
+      "concept": "science:antibiotic-bacterial-not-viral",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "health",
+        "microbes"
+      ],
+      "prompt": "Antibacterial antibiotics act against which type of infection?",
+      "choices": [
+        "Viral infections only",
+        "Bacterial infections, not viral infections",
+        "All infections equally",
+        "Fungal infections only"
+      ],
+      "answer": "Bacterial infections, not viral infections",
+      "aliases": [
+        "bacterial infections, not viral infections"
+      ],
+      "explanation": "Antibiotics target bacteria, not viruses."
+    },
+    {
+      "id": "TSC-0295",
+      "no": 295,
+      "concept": "science:vaccine-trains-immune-system",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "health"
+      ],
+      "prompt": "A vaccine mainly works by doing what?",
+      "choices": [
+        "Directly killing all bacteria in the body",
+        "Replacing antibodies forever",
+        "Training the immune system to recognize a pathogen",
+        "Lowering body temperature"
+      ],
+      "answer": "Training the immune system to recognize a pathogen",
+      "aliases": [
+        "training the immune system to recognize a pathogen"
+      ],
+      "explanation": "Vaccines prepare immune memory before exposure."
+    },
+    {
+      "id": "TSC-0296",
+      "no": 296,
+      "concept": "science:immune-memory-faster-response",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "health"
+      ],
+      "prompt": "Immune memory allows the body to respond to a previously seen pathogen how?",
+      "choices": [
+        "More slowly",
+        "Not at all",
+        "Only with fever",
+        "Faster and more strongly"
+      ],
+      "answer": "Faster and more strongly",
+      "aliases": [
+        "faster and more strongly"
+      ],
+      "explanation": "Memory cells enable a faster secondary response."
+    },
+    {
+      "id": "TSC-0297",
+      "no": 297,
+      "concept": "science:allergen-triggers-allergic-response",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "health"
+      ],
+      "prompt": "What is an allergen?",
+      "choices": [
+        "A substance that triggers an allergic immune response",
+        "A type of white blood cell",
+        "A hormone for growth",
+        "A nutrient in food"
+      ],
+      "answer": "A substance that triggers an allergic immune response",
+      "aliases": [
+        "a substance that triggers an allergic immune response"
+      ],
+      "explanation": "Allergens provoke allergic reactions in sensitive people."
+    },
+    {
+      "id": "TSC-0298",
+      "no": 298,
+      "concept": "science:atp-energy-currency-cell",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "prompt": "Which molecule is the main energy currency used by cells?",
+      "choices": [
+        "DNA",
+        "ATP",
+        "Glucose",
+        "RNA"
+      ],
+      "answer": "ATP",
+      "aliases": [
+        "atp"
+      ],
+      "explanation": "Cells spend ATP to power many processes."
+    },
+    {
+      "id": "TSC-0299",
+      "no": 299,
+      "concept": "science:cellular-respiration-releases-energy-glucose",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "prompt": "Cellular respiration mainly releases energy from which molecule?",
+      "choices": [
+        "Cellulose",
+        "DNA",
+        "Glucose",
+        "Water"
+      ],
+      "answer": "Glucose",
+      "aliases": [
+        "glucose"
+      ],
+      "explanation": "Respiration breaks down glucose to release energy."
+    },
+    {
+      "id": "TSC-0300",
+      "no": 300,
+      "concept": "science:amino-acids-build-proteins",
+      "category": "trivia-science",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "biology",
+        "genetics"
+      ],
+      "prompt": "Proteins are built from chains of which smaller units?",
+      "choices": [
+        "Nucleotides",
+        "Fatty acids only",
+        "Sugars only",
+        "Amino acids"
+      ],
+      "answer": "Amino acids",
+      "aliases": [
+        "amino acids"
+      ],
+      "explanation": "Amino acids link together to form proteins."
+    }
+  ]
+}

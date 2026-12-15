@@ -1,0 +1,3308 @@
+{
+  "locale": "en",
+  "category": "guess-profession",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "GPROF-0001",
+      "no": 1,
+      "concept": "profession:doctor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession diagnoses illnesses and decides treatment for patients?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧑‍⚕️"
+      },
+      "answer": "Doctor",
+      "aliases": [
+        "doctor"
+      ],
+      "hint": "Works in a hospital or clinic.",
+      "explanation": "The answer is Doctor, because the main job diagnoses illnesses and decides treatment for patients."
+    },
+    {
+      "id": "GPROF-0002",
+      "no": 2,
+      "concept": "profession:nurse",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession stays with patients, gives scheduled medicine, and monitors their condition on the ward?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🩺"
+      },
+      "answer": "Nurse",
+      "aliases": [
+        "nurse"
+      ],
+      "hint": "Often works rotating day and night shifts.",
+      "explanation": "The answer is Nurse, because the main job stays with patients, gives scheduled medicine, and monitors their condition on the ward."
+    },
+    {
+      "id": "GPROF-0003",
+      "no": 3,
+      "concept": "profession:teacher",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession delivers lessons and guides students in class?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🏫"
+      },
+      "answer": "Teacher",
+      "aliases": [
+        "teacher"
+      ],
+      "hint": "The workplace is full of boards and books.",
+      "explanation": "The answer is Teacher, because the main job delivers lessons and guides students in class."
+    },
+    {
+      "id": "GPROF-0004",
+      "no": 4,
+      "concept": "profession:police-officer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession keeps public order, directs traffic, and enforces the law?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👮"
+      },
+      "answer": "Police officer",
+      "aliases": [
+        "police officer"
+      ],
+      "hint": "Often seen in uniform on the street.",
+      "explanation": "The answer is Police officer, because the main job keeps public order, directs traffic, and enforces the law."
+    },
+    {
+      "id": "GPROF-0005",
+      "no": 5,
+      "concept": "profession:firefighter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession controls dangerous flames and rescues people from buildings?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🚒"
+      },
+      "answer": "Firefighter",
+      "aliases": [
+        "firefighter"
+      ],
+      "hint": "Arrives with a red truck and large water hoses.",
+      "explanation": "The answer is Firefighter, because the main job controls dangerous flames and rescues people from buildings."
+    },
+    {
+      "id": "GPROF-0006",
+      "no": 6,
+      "concept": "profession:farmer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession grows rice and vegetables and harvests them for sale?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🌾"
+      },
+      "answer": "Farmer",
+      "aliases": [
+        "farmer"
+      ],
+      "hint": "Works with the seasons on open land.",
+      "explanation": "The answer is Farmer, because the main job grows rice and vegetables and harvests them for sale."
+    },
+    {
+      "id": "GPROF-0007",
+      "no": 7,
+      "concept": "profession:chef",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession cooks professional dishes in a restaurant kitchen and decides their flavour?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🍳"
+      },
+      "answer": "Chef",
+      "aliases": [
+        "chef"
+      ],
+      "hint": "Wears a tall white hat.",
+      "explanation": "The answer is Chef, because the main job cooks professional dishes in a restaurant kitchen and decides their flavour."
+    },
+    {
+      "id": "GPROF-0008",
+      "no": 8,
+      "concept": "profession:pilot",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession flies an aircraft and is responsible for passenger safety during the journey?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍✈️"
+      },
+      "answer": "Pilot",
+      "aliases": [
+        "pilot"
+      ],
+      "hint": "Sits in the cockpit at the front.",
+      "explanation": "The answer is Pilot, because the main job flies an aircraft and is responsible for passenger safety during the journey."
+    },
+    {
+      "id": "GPROF-0009",
+      "no": 9,
+      "concept": "profession:astronaut",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession travels into space to do research and live on an orbiting station?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍🚀"
+      },
+      "answer": "Astronaut",
+      "aliases": [
+        "astronaut"
+      ],
+      "hint": "Wears a special pressurised suit.",
+      "explanation": "The answer is Astronaut, because the main job travels into space to do research and live on an orbiting station."
+    },
+    {
+      "id": "GPROF-0010",
+      "no": 10,
+      "concept": "profession:engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs technical solutions and makes sure machines or structures work safely?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛠️"
+      },
+      "answer": "Engineer",
+      "aliases": [
+        "engineer"
+      ],
+      "hint": "Works a lot with calculations and technical drawings.",
+      "explanation": "The answer is Engineer, because the main job designs technical solutions and makes sure machines or structures work safely."
+    },
+    {
+      "id": "GPROF-0011",
+      "no": 11,
+      "concept": "profession:lawyer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession defends clients and builds legal arguments in court?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚖️"
+      },
+      "answer": "Lawyer",
+      "aliases": [
+        "lawyer"
+      ],
+      "hint": "Works with case files and legal articles.",
+      "explanation": "The answer is Lawyer, because the main job defends clients and builds legal arguments in court."
+    },
+    {
+      "id": "GPROF-0012",
+      "no": 12,
+      "concept": "profession:judge",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession leads court hearings and decides cases based on evidence?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👩‍⚖️"
+      },
+      "answer": "Judge",
+      "aliases": [
+        "judge"
+      ],
+      "hint": "Sits in the highest seat in the courtroom.",
+      "explanation": "The answer is Judge, because the main job leads court hearings and decides cases based on evidence."
+    },
+    {
+      "id": "GPROF-0013",
+      "no": 13,
+      "concept": "profession:dentist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession examines mouths, fills cavities, and treats patients' gums and jaws?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦷"
+      },
+      "answer": "Dentist",
+      "aliases": [
+        "dentist"
+      ],
+      "hint": "Patients sit in a special chair with their mouths wide open.",
+      "explanation": "The answer is Dentist, because the main job examines mouths, fills cavities, and treats patients' gums and jaws."
+    },
+    {
+      "id": "GPROF-0014",
+      "no": 14,
+      "concept": "profession:pharmacist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession prepares medicine from prescriptions and explains how to use it?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💊"
+      },
+      "answer": "Pharmacist",
+      "aliases": [
+        "pharmacist"
+      ],
+      "hint": "Works behind a counter full of bottles and strips.",
+      "explanation": "The answer is Pharmacist, because the main job prepares medicine from prescriptions and explains how to use it."
+    },
+    {
+      "id": "GPROF-0015",
+      "no": 15,
+      "concept": "profession:veterinarian",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession examines and treats sick dogs, cats, and livestock?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐾"
+      },
+      "answer": "Veterinarian",
+      "aliases": [
+        "veterinarian"
+      ],
+      "hint": "The patients cannot talk.",
+      "explanation": "The answer is Veterinarian, because the main job examines and treats sick dogs, cats, and livestock."
+    },
+    {
+      "id": "GPROF-0016",
+      "no": 16,
+      "concept": "profession:architect",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs the shape and layout of buildings before they are built?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📐"
+      },
+      "answer": "Architect",
+      "aliases": [
+        "architect"
+      ],
+      "hint": "The work produces floor plans and models.",
+      "explanation": "The answer is Architect, because the main job designs the shape and layout of buildings before they are built."
+    },
+    {
+      "id": "GPROF-0017",
+      "no": 17,
+      "concept": "profession:plumber",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession installs and repairs water pipes and drains?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔧"
+      },
+      "answer": "Plumber",
+      "aliases": [
+        "plumber"
+      ],
+      "hint": "Called when a tap leaks.",
+      "explanation": "The answer is Plumber, because the main job installs and repairs water pipes and drains."
+    },
+    {
+      "id": "GPROF-0018",
+      "no": 18,
+      "concept": "profession:electrician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession installs wiring and repairs power installations in homes or buildings?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚡"
+      },
+      "answer": "Electrician",
+      "aliases": [
+        "electrician"
+      ],
+      "hint": "Works with a test screwdriver and fuse panels.",
+      "explanation": "The answer is Electrician, because the main job installs wiring and repairs power installations in homes or buildings."
+    },
+    {
+      "id": "GPROF-0019",
+      "no": 19,
+      "concept": "profession:carpenter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession makes door frames, roof frames, and cupboards from boards?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪚"
+      },
+      "answer": "Carpenter",
+      "aliases": [
+        "carpenter"
+      ],
+      "hint": "Trusty tools include a saw and a hammer.",
+      "explanation": "The answer is Carpenter, because the main job makes door frames, roof frames, and cupboards from boards."
+    },
+    {
+      "id": "GPROF-0020",
+      "no": 20,
+      "concept": "profession:mechanic",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession checks and repairs broken vehicle engines?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔩"
+      },
+      "answer": "Mechanic",
+      "aliases": [
+        "mechanic"
+      ],
+      "hint": "The workshop is the workplace.",
+      "explanation": "The answer is Mechanic, because the main job checks and repairs broken vehicle engines."
+    },
+    {
+      "id": "GPROF-0021",
+      "no": 21,
+      "concept": "profession:painter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession creates pictures on canvas with a brush and colours?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎨"
+      },
+      "answer": "Painter",
+      "aliases": [
+        "painter"
+      ],
+      "hint": "The work is displayed in galleries.",
+      "explanation": "The answer is Painter, because the main job creates pictures on canvas with a brush and colours."
+    },
+    {
+      "id": "GPROF-0022",
+      "no": 22,
+      "concept": "profession:singer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession performs songs with the voice on stage or in a studio?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎤"
+      },
+      "answer": "Singer",
+      "aliases": [
+        "singer"
+      ],
+      "hint": "A microphone is always in hand.",
+      "explanation": "The answer is Singer, because the main job performs songs with the voice on stage or in a studio."
+    },
+    {
+      "id": "GPROF-0023",
+      "no": 23,
+      "concept": "profession:actor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession plays characters in films, dramas, or stage shows?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Actor",
+      "aliases": [
+        "actor"
+      ],
+      "hint": "Must memorise dialogue.",
+      "explanation": "The answer is Actor, because the main job plays characters in films, dramas, or stage shows."
+    },
+    {
+      "id": "GPROF-0024",
+      "no": 24,
+      "concept": "profession:writer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession creates all kinds of writing, from stories and novels to essays, for people to read?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✍️"
+      },
+      "answer": "Writer",
+      "aliases": [
+        "writer"
+      ],
+      "hint": "Works word by word.",
+      "explanation": "The answer is Writer, because the main job creates all kinds of writing, from stories and novels to essays, for people to read."
+    },
+    {
+      "id": "GPROF-0025",
+      "no": 25,
+      "concept": "profession:journalist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession gathers facts about events and reports them as news?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📰"
+      },
+      "answer": "Journalist",
+      "aliases": [
+        "journalist"
+      ],
+      "hint": "Always chasing a publication deadline.",
+      "explanation": "The answer is Journalist, because the main job gathers facts about events and reports them as news."
+    },
+    {
+      "id": "GPROF-0026",
+      "no": 26,
+      "concept": "profession:photographer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession takes pictures of people and scenery with a camera?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📸"
+      },
+      "answer": "Photographer",
+      "aliases": [
+        "photographer"
+      ],
+      "hint": "Controls light and viewpoint.",
+      "explanation": "The answer is Photographer, because the main job takes pictures of people and scenery with a camera."
+    },
+    {
+      "id": "GPROF-0027",
+      "no": 27,
+      "concept": "profession:barber",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession cuts and tidies men's hair and trims beards with a razor?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💈"
+      },
+      "answer": "Barber",
+      "aliases": [
+        "barber"
+      ],
+      "hint": "The shop is marked by a striped spinning pole.",
+      "explanation": "The answer is Barber, because the main job cuts and tidies men's hair and trims beards with a razor."
+    },
+    {
+      "id": "GPROF-0028",
+      "no": 28,
+      "concept": "profession:hairdresser",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession shapes styles on clients' heads, colours, and curls them?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💇"
+      },
+      "answer": "Hairdresser",
+      "aliases": [
+        "hairdresser"
+      ],
+      "hint": "Works in a salon with large mirrors.",
+      "explanation": "The answer is Hairdresser, because the main job shapes styles on clients' heads, colours, and curls them."
+    },
+    {
+      "id": "GPROF-0029",
+      "no": 29,
+      "concept": "profession:baker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession ferments yeasted dough from early morning and bakes it into staple loaves for sale?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥖"
+      },
+      "answer": "Baker",
+      "aliases": [
+        "baker"
+      ],
+      "hint": "A warm aroma comes from the oven.",
+      "explanation": "The answer is Baker, because the main job ferments yeasted dough from early morning and bakes it into staple loaves for sale."
+    },
+    {
+      "id": "GPROF-0030",
+      "no": 30,
+      "concept": "profession:butcher",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession cuts carcasses into ready-to-cook pieces for buyers?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥩"
+      },
+      "answer": "Butcher",
+      "aliases": [
+        "butcher"
+      ],
+      "hint": "Works with a large knife and chopping board.",
+      "explanation": "The answer is Butcher, because the main job cuts carcasses into ready-to-cook pieces for buyers."
+    },
+    {
+      "id": "GPROF-0031",
+      "no": 31,
+      "concept": "profession:fisherman",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession catches fish in rivers or the sea to sell?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎣"
+      },
+      "answer": "Fisherman",
+      "aliases": [
+        "fisherman"
+      ],
+      "hint": "Sets out with a boat and nets.",
+      "explanation": "The answer is Fisherman, because the main job catches fish in rivers or the sea to sell."
+    },
+    {
+      "id": "GPROF-0032",
+      "no": 32,
+      "concept": "profession:soldier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession guards national sovereignty and trains against armed threats?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪖"
+      },
+      "answer": "Soldier",
+      "aliases": [
+        "soldier"
+      ],
+      "hint": "Wears a camouflage uniform.",
+      "explanation": "The answer is Soldier, because the main job guards national sovereignty and trains against armed threats."
+    },
+    {
+      "id": "GPROF-0033",
+      "no": 33,
+      "concept": "profession:sailor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession works on a ship, handling ropes, the deck, and long voyages?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚓"
+      },
+      "answer": "Sailor",
+      "aliases": [
+        "sailor"
+      ],
+      "hint": "Lives for months far from land.",
+      "explanation": "The answer is Sailor, because the main job works on a ship, handling ropes, the deck, and long voyages."
+    },
+    {
+      "id": "GPROF-0034",
+      "no": 34,
+      "concept": "profession:driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession operates a vehicle to take people or goods somewhere?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚗"
+      },
+      "answer": "Driver",
+      "aliases": [
+        "driver"
+      ],
+      "hint": "Hands are always on the steering wheel.",
+      "explanation": "The answer is Driver, because the main job operates a vehicle to take people or goods somewhere."
+    },
+    {
+      "id": "GPROF-0035",
+      "no": 35,
+      "concept": "profession:taxi-driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession takes passengers who pay a fare based on distance travelled?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚕"
+      },
+      "answer": "Taxi driver",
+      "aliases": [
+        "taxi driver"
+      ],
+      "hint": "The vehicle has a fare meter.",
+      "explanation": "The answer is Taxi driver, because the main job takes passengers who pay a fare based on distance travelled."
+    },
+    {
+      "id": "GPROF-0036",
+      "no": 36,
+      "concept": "profession:bus-driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession operates a large scheduled vehicle that stops at many stops?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚌"
+      },
+      "answer": "Bus driver",
+      "aliases": [
+        "bus driver"
+      ],
+      "hint": "Carries dozens of passengers at once.",
+      "explanation": "The answer is Bus driver, because the main job operates a large scheduled vehicle that stops at many stops."
+    },
+    {
+      "id": "GPROF-0037",
+      "no": 37,
+      "concept": "profession:train-conductor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession checks passenger tickets and announces stops during a rail journey?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚆"
+      },
+      "answer": "Train conductor",
+      "aliases": [
+        "train conductor"
+      ],
+      "hint": "Walks through the carriages.",
+      "explanation": "The answer is Train conductor, because the main job checks passenger tickets and announces stops during a rail journey."
+    },
+    {
+      "id": "GPROF-0038",
+      "no": 38,
+      "concept": "profession:flight-attendant",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession serves passengers, provides meals, and keeps everyone safe during a flight?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✈️"
+      },
+      "answer": "Flight attendant",
+      "aliases": [
+        "flight attendant"
+      ],
+      "hint": "Stands greeting people at the aircraft door.",
+      "explanation": "The answer is Flight attendant, because the main job serves passengers, provides meals, and keeps everyone safe during a flight."
+    },
+    {
+      "id": "GPROF-0039",
+      "no": 39,
+      "concept": "profession:air-traffic-controller",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession guides planes to take off and land safely from a control tower?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗼"
+      },
+      "answer": "Air traffic controller",
+      "aliases": [
+        "air traffic controller"
+      ],
+      "hint": "Talks by radio with many flight crews.",
+      "explanation": "The answer is Air traffic controller, because the main job guides planes to take off and land safely from a control tower."
+    },
+    {
+      "id": "GPROF-0040",
+      "no": 40,
+      "concept": "profession:scientist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession runs experiments to understand how nature works?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔬"
+      },
+      "answer": "Scientist",
+      "aliases": [
+        "scientist"
+      ],
+      "hint": "Works in a laboratory.",
+      "explanation": "The answer is Scientist, because the main job runs experiments to understand how nature works."
+    },
+    {
+      "id": "GPROF-0041",
+      "no": 41,
+      "concept": "profession:biologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession studies living things, cells, and ecosystems?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧬"
+      },
+      "answer": "Biologist",
+      "aliases": [
+        "biologist"
+      ],
+      "hint": "Often observes through a microscope.",
+      "explanation": "The answer is Biologist, because the main job studies living things, cells, and ecosystems."
+    },
+    {
+      "id": "GPROF-0042",
+      "no": 42,
+      "concept": "profession:chemist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession studies substances, mixtures, and how substances transform into others?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧪"
+      },
+      "answer": "Chemist",
+      "aliases": [
+        "chemist"
+      ],
+      "hint": "Test tubes are the signature tool.",
+      "explanation": "The answer is Chemist, because the main job studies substances, mixtures, and how substances transform into others."
+    },
+    {
+      "id": "GPROF-0043",
+      "no": 43,
+      "concept": "profession:physicist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession studies force, energy, motion, and the structure of matter?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚛️"
+      },
+      "answer": "Physicist",
+      "aliases": [
+        "physicist"
+      ],
+      "hint": "Long formulas fill the board.",
+      "explanation": "The answer is Physicist, because the main job studies force, energy, motion, and the structure of matter."
+    },
+    {
+      "id": "GPROF-0044",
+      "no": 44,
+      "concept": "profession:mathematician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession solves problems of numbers, patterns, and logical proof?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "➗"
+      },
+      "answer": "Mathematician",
+      "aliases": [
+        "mathematician"
+      ],
+      "hint": "Works with symbols and theorems.",
+      "explanation": "The answer is Mathematician, because the main job solves problems of numbers, patterns, and logical proof."
+    },
+    {
+      "id": "GPROF-0045",
+      "no": 45,
+      "concept": "profession:astronomer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession observes stars, planets, and galaxies from an observatory?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔭"
+      },
+      "answer": "Astronomer",
+      "aliases": [
+        "astronomer"
+      ],
+      "hint": "Busiest on clear nights.",
+      "explanation": "The answer is Astronomer, because the main job observes stars, planets, and galaxies from an observatory."
+    },
+    {
+      "id": "GPROF-0046",
+      "no": 46,
+      "concept": "profession:geologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession studies rocks, layers of the earth, and how they formed?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪨"
+      },
+      "answer": "Geologist",
+      "aliases": [
+        "geologist"
+      ],
+      "hint": "Carries a small hammer into the field.",
+      "explanation": "The answer is Geologist, because the main job studies rocks, layers of the earth, and how they formed."
+    },
+    {
+      "id": "GPROF-0047",
+      "no": 47,
+      "concept": "profession:meteorologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession forecasts rain, wind, and temperature for the coming days?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌦️"
+      },
+      "answer": "Meteorologist",
+      "aliases": [
+        "meteorologist"
+      ],
+      "hint": "Cloud maps are the working material.",
+      "explanation": "The answer is Meteorologist, because the main job forecasts rain, wind, and temperature for the coming days."
+    },
+    {
+      "id": "GPROF-0048",
+      "no": 48,
+      "concept": "profession:archaeologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession excavates remains of ancient civilisations to understand past life?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏺"
+      },
+      "answer": "Archaeologist",
+      "aliases": [
+        "archaeologist"
+      ],
+      "hint": "Works carefully with a small brush at a dig site.",
+      "explanation": "The answer is Archaeologist, because the main job excavates remains of ancient civilisations to understand past life."
+    },
+    {
+      "id": "GPROF-0049",
+      "no": 49,
+      "concept": "profession:historian",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession studies past events from archives and written sources?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📜"
+      },
+      "answer": "Historian",
+      "aliases": [
+        "historian"
+      ],
+      "hint": "Deals with old documents.",
+      "explanation": "The answer is Historian, because the main job studies past events from archives and written sources."
+    },
+    {
+      "id": "GPROF-0050",
+      "no": 50,
+      "concept": "profession:librarian",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession manages a book collection and helps visitors find reading material?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📚"
+      },
+      "answer": "Librarian",
+      "aliases": [
+        "librarian"
+      ],
+      "hint": "Knows shelf locations without checking the catalogue.",
+      "explanation": "The answer is Librarian, because the main job manages a book collection and helps visitors find reading material."
+    },
+    {
+      "id": "GPROF-0051",
+      "no": 51,
+      "concept": "profession:translator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession converts written text from one language into another?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌐"
+      },
+      "answer": "Translator",
+      "aliases": [
+        "translator"
+      ],
+      "hint": "Works with dictionaries and documents.",
+      "explanation": "The answer is Translator, because the main job converts written text from one language into another."
+    },
+    {
+      "id": "GPROF-0052",
+      "no": 52,
+      "concept": "profession:interpreter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession conveys spoken words between speakers live during meetings?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗣️"
+      },
+      "answer": "Interpreter",
+      "aliases": [
+        "interpreter"
+      ],
+      "hint": "Must be fast and accurate within seconds.",
+      "explanation": "The answer is Interpreter, because the main job conveys spoken words between speakers live during meetings."
+    },
+    {
+      "id": "GPROF-0053",
+      "no": 53,
+      "concept": "profession:accountant",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession records, checks, and prepares company financial reports?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧮"
+      },
+      "answer": "Accountant",
+      "aliases": [
+        "accountant"
+      ],
+      "hint": "Deals with balance sheets and journals.",
+      "explanation": "The answer is Accountant, because the main job records, checks, and prepares company financial reports."
+    },
+    {
+      "id": "GPROF-0054",
+      "no": 54,
+      "concept": "profession:banker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession manages a financial institution's funds and decides on large loans and customer investments?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏦"
+      },
+      "answer": "Banker",
+      "aliases": [
+        "banker"
+      ],
+      "hint": "Works at a large financial institution.",
+      "explanation": "The answer is Banker, because the main job manages a financial institution's funds and decides on large loans and customer investments."
+    },
+    {
+      "id": "GPROF-0055",
+      "no": 55,
+      "concept": "profession:cashier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession takes payments and gives change in a shop?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛒"
+      },
+      "answer": "Cashier",
+      "aliases": [
+        "cashier"
+      ],
+      "hint": "Stands near the payment machine.",
+      "explanation": "The answer is Cashier, because the main job takes payments and gives change in a shop."
+    },
+    {
+      "id": "GPROF-0056",
+      "no": 56,
+      "concept": "profession:salesperson",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession helps customers choose goods and explains products in a shop?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛍️"
+      },
+      "answer": "Salesperson",
+      "aliases": [
+        "salesperson"
+      ],
+      "hint": "Greets every visitor warmly.",
+      "explanation": "The answer is Salesperson, because the main job helps customers choose goods and explains products in a shop."
+    },
+    {
+      "id": "GPROF-0057",
+      "no": 57,
+      "concept": "profession:real-estate-agent",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession helps people buy, sell, and rent homes?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏠"
+      },
+      "answer": "Real estate agent",
+      "aliases": [
+        "real estate agent"
+      ],
+      "hint": "Often takes prospective buyers on tours.",
+      "explanation": "The answer is Real estate agent, because the main job helps people buy, sell, and rent homes."
+    },
+    {
+      "id": "GPROF-0058",
+      "no": 58,
+      "concept": "profession:insurance-agent",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession offers financial protection against illness or accident risks?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "☂️"
+      },
+      "answer": "Insurance agent",
+      "aliases": [
+        "insurance agent"
+      ],
+      "hint": "Explains policies and premiums.",
+      "explanation": "The answer is Insurance agent, because the main job offers financial protection against illness or accident risks."
+    },
+    {
+      "id": "GPROF-0059",
+      "no": 59,
+      "concept": "profession:marketing-specialist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession researches the market and plans promotion strategy so buyers know and want a product?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📣"
+      },
+      "answer": "Marketing specialist",
+      "aliases": [
+        "marketing specialist"
+      ],
+      "hint": "Works with advertising and social media.",
+      "explanation": "The answer is Marketing specialist, because the main job researches the market and plans promotion strategy so buyers know and want a product."
+    },
+    {
+      "id": "GPROF-0060",
+      "no": 60,
+      "concept": "profession:graphic-designer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession creates visuals for logos, posters, and product packaging?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🖌️"
+      },
+      "answer": "Graphic designer",
+      "aliases": [
+        "graphic designer"
+      ],
+      "hint": "Works with colour and typography.",
+      "explanation": "The answer is Graphic designer, because the main job creates visuals for logos, posters, and product packaging."
+    },
+    {
+      "id": "GPROF-0061",
+      "no": 61,
+      "concept": "profession:web-developer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession builds sites and applications opened through a browser?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💻"
+      },
+      "answer": "Web developer",
+      "aliases": [
+        "web developer"
+      ],
+      "hint": "Writes interface and server code.",
+      "explanation": "The answer is Web developer, because the main job builds sites and applications opened through a browser."
+    },
+    {
+      "id": "GPROF-0062",
+      "no": 62,
+      "concept": "profession:software-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs the architecture of, builds, and maintains reliable computer program systems over the long term?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👨‍💻"
+      },
+      "answer": "Software engineer",
+      "aliases": [
+        "software engineer"
+      ],
+      "hint": "Works with code and testing.",
+      "explanation": "The answer is Software engineer, because the main job designs the architecture of, builds, and maintains reliable computer program systems over the long term."
+    },
+    {
+      "id": "GPROF-0063",
+      "no": 63,
+      "concept": "profession:data-analyst",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession processes numbers and records to find patterns for business decisions?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📊"
+      },
+      "answer": "Data analyst",
+      "aliases": [
+        "data analyst"
+      ],
+      "hint": "The work produces charts and dashboards.",
+      "explanation": "The answer is Data analyst, because the main job processes numbers and records to find patterns for business decisions."
+    },
+    {
+      "id": "GPROF-0064",
+      "no": 64,
+      "concept": "profession:cybersecurity-analyst",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession protects computer systems from hacker attacks?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛡️"
+      },
+      "answer": "Cybersecurity analyst",
+      "aliases": [
+        "cybersecurity analyst"
+      ],
+      "hint": "Monitors digital threats every day.",
+      "explanation": "The answer is Cybersecurity analyst, because the main job protects computer systems from hacker attacks."
+    },
+    {
+      "id": "GPROF-0065",
+      "no": 65,
+      "concept": "profession:network-administrator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession manages connections between computer devices in an office?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌐"
+      },
+      "answer": "Network administrator",
+      "aliases": [
+        "network administrator"
+      ],
+      "hint": "Handles routers and connecting cables.",
+      "explanation": "The answer is Network administrator, because the main job manages connections between computer devices in an office."
+    },
+    {
+      "id": "GPROF-0066",
+      "no": 66,
+      "concept": "profession:database-administrator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession manages digital record storage so it stays safe and quick to search?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗄️"
+      },
+      "answer": "Database administrator",
+      "aliases": [
+        "database administrator"
+      ],
+      "hint": "Guards backups and access rights.",
+      "explanation": "The answer is Database administrator, because the main job manages digital record storage so it stays safe and quick to search."
+    },
+    {
+      "id": "GPROF-0067",
+      "no": 67,
+      "concept": "profession:game-developer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession creates interactive video entertainment from concept to release?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎮"
+      },
+      "answer": "Game developer",
+      "aliases": [
+        "game developer"
+      ],
+      "hint": "Combines code, images, and sound.",
+      "explanation": "The answer is Game developer, because the main job creates interactive video entertainment from concept to release."
+    },
+    {
+      "id": "GPROF-0068",
+      "no": 68,
+      "concept": "profession:animator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession moves character images frame by frame into living scenes?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎞️"
+      },
+      "answer": "Animator",
+      "aliases": [
+        "animator"
+      ],
+      "hint": "Patience is the main asset.",
+      "explanation": "The answer is Animator, because the main job moves character images frame by frame into living scenes."
+    },
+    {
+      "id": "GPROF-0069",
+      "no": 69,
+      "concept": "profession:video-editor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession cuts and arranges recordings into a final programme?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Video editor",
+      "aliases": [
+        "video editor"
+      ],
+      "hint": "Works with a timeline on screen.",
+      "explanation": "The answer is Video editor, because the main job cuts and arranges recordings into a final programme."
+    },
+    {
+      "id": "GPROF-0070",
+      "no": 70,
+      "concept": "profession:sound-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession controls the quality of recorded and live concert audio?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎚️"
+      },
+      "answer": "Sound engineer",
+      "aliases": [
+        "sound engineer"
+      ],
+      "hint": "Sits in front of a mixing board.",
+      "explanation": "The answer is Sound engineer, because the main job controls the quality of recorded and live concert audio."
+    },
+    {
+      "id": "GPROF-0071",
+      "no": 71,
+      "concept": "profession:musician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession plays an instrument or composes music for listeners?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Musician",
+      "aliases": [
+        "musician"
+      ],
+      "hint": "Practises for years before performing.",
+      "explanation": "The answer is Musician, because the main job plays an instrument or composes music for listeners."
+    },
+    {
+      "id": "GPROF-0072",
+      "no": 72,
+      "concept": "profession:dancer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession moves to rhythm on stage to entertain an audience?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💃"
+      },
+      "answer": "Dancer",
+      "aliases": [
+        "dancer"
+      ],
+      "hint": "The body is the instrument of expression.",
+      "explanation": "The answer is Dancer, because the main job moves to rhythm on stage to entertain an audience."
+    },
+    {
+      "id": "GPROF-0073",
+      "no": 73,
+      "concept": "profession:choreographer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession arranges movements for dance performances and trains the performers?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🩰"
+      },
+      "answer": "Choreographer",
+      "aliases": [
+        "choreographer"
+      ],
+      "hint": "Counts beats while giving cues.",
+      "explanation": "The answer is Choreographer, because the main job arranges movements for dance performances and trains the performers."
+    },
+    {
+      "id": "GPROF-0074",
+      "no": 74,
+      "concept": "profession:director",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession leads film production and guides the cast on set?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎥"
+      },
+      "answer": "Director",
+      "aliases": [
+        "director"
+      ],
+      "hint": "The word action starts a scene.",
+      "explanation": "The answer is Director, because the main job leads film production and guides the cast on set."
+    },
+    {
+      "id": "GPROF-0075",
+      "no": 75,
+      "concept": "profession:producer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession manages funding and the progress of a film or show?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Producer",
+      "aliases": [
+        "producer"
+      ],
+      "hint": "Manages schedules and budgets.",
+      "explanation": "The answer is Producer, because the main job manages funding and the progress of a film or show."
+    },
+    {
+      "id": "GPROF-0076",
+      "no": 76,
+      "concept": "profession:model",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession shows clothing and products in front of cameras or on a runway?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👗"
+      },
+      "answer": "Model",
+      "aliases": [
+        "model"
+      ],
+      "hint": "Posing is the skill.",
+      "explanation": "The answer is Model, because the main job shows clothing and products in front of cameras or on a runway."
+    },
+    {
+      "id": "GPROF-0077",
+      "no": 77,
+      "concept": "profession:fashion-designer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession creates new clothing styles for the next season?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👠"
+      },
+      "answer": "Fashion designer",
+      "aliases": [
+        "fashion designer"
+      ],
+      "hint": "Starts from sketches on paper.",
+      "explanation": "The answer is Fashion designer, because the main job creates new clothing styles for the next season."
+    },
+    {
+      "id": "GPROF-0078",
+      "no": 78,
+      "concept": "profession:tailor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession makes and repairs clothing to fit a customer's body?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧵"
+      },
+      "answer": "Tailor",
+      "aliases": [
+        "tailor"
+      ],
+      "hint": "Measures with a cloth tape.",
+      "explanation": "The answer is Tailor, because the main job makes and repairs clothing to fit a customer's body."
+    },
+    {
+      "id": "GPROF-0079",
+      "no": 79,
+      "concept": "profession:shoemaker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession assembles footwear from leather and soles to order?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👞"
+      },
+      "answer": "Shoemaker",
+      "aliases": [
+        "shoemaker"
+      ],
+      "hint": "The workshop smells of leather.",
+      "explanation": "The answer is Shoemaker, because the main job assembles footwear from leather and soles to order."
+    },
+    {
+      "id": "GPROF-0080",
+      "no": 80,
+      "concept": "profession:jeweler",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession makes rings and necklaces from precious metal and gemstones?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💎"
+      },
+      "answer": "Jeweler",
+      "aliases": [
+        "jeweler"
+      ],
+      "hint": "Works with a magnifying glass.",
+      "explanation": "The answer is Jeweler, because the main job makes rings and necklaces from precious metal and gemstones."
+    },
+    {
+      "id": "GPROF-0081",
+      "no": 81,
+      "concept": "profession:blacksmith",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession forges hot metal into tools and implements?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔨"
+      },
+      "answer": "Blacksmith",
+      "aliases": [
+        "blacksmith"
+      ],
+      "hint": "Fire and an anvil mark the workplace.",
+      "explanation": "The answer is Blacksmith, because the main job forges hot metal into tools and implements."
+    },
+    {
+      "id": "GPROF-0082",
+      "no": 82,
+      "concept": "profession:welder",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession joins metal with high heat and sparks?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔥"
+      },
+      "answer": "Welder",
+      "aliases": [
+        "welder"
+      ],
+      "hint": "Wears a dark protective mask.",
+      "explanation": "The answer is Welder, because the main job joins metal with high heat and sparks."
+    },
+    {
+      "id": "GPROF-0083",
+      "no": 83,
+      "concept": "profession:bricklayer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession stacks bricks with cement into a sturdy wall?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧱"
+      },
+      "answer": "Bricklayer",
+      "aliases": [
+        "bricklayer"
+      ],
+      "hint": "Works layer by layer.",
+      "explanation": "The answer is Bricklayer, because the main job stacks bricks with cement into a sturdy wall."
+    },
+    {
+      "id": "GPROF-0084",
+      "no": 84,
+      "concept": "profession:roofer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession installs and repairs the top covering of houses so they do not leak?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏚️"
+      },
+      "answer": "Roofer",
+      "aliases": [
+        "roofer"
+      ],
+      "hint": "Works carefully at height.",
+      "explanation": "The answer is Roofer, because the main job installs and repairs the top covering of houses so they do not leak."
+    },
+    {
+      "id": "GPROF-0085",
+      "no": 85,
+      "concept": "profession:house-painter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession gives colour to home walls with brushes and rollers?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🖼️"
+      },
+      "answer": "House painter",
+      "aliases": [
+        "house painter"
+      ],
+      "hint": "The result makes a room feel new.",
+      "explanation": "The answer is House painter, because the main job gives colour to home walls with brushes and rollers."
+    },
+    {
+      "id": "GPROF-0086",
+      "no": 86,
+      "concept": "profession:gardener",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession tends plants, trims shrubs, and keeps yards tidy?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌱"
+      },
+      "answer": "Gardener",
+      "aliases": [
+        "gardener"
+      ],
+      "hint": "Hands are often muddy.",
+      "explanation": "The answer is Gardener, because the main job tends plants, trims shrubs, and keeps yards tidy."
+    },
+    {
+      "id": "GPROF-0087",
+      "no": 87,
+      "concept": "profession:florist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession arranges bouquets for gifts, weddings, and events?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💐"
+      },
+      "answer": "Florist",
+      "aliases": [
+        "florist"
+      ],
+      "hint": "The shop is fragrant and colourful.",
+      "explanation": "The answer is Florist, because the main job arranges bouquets for gifts, weddings, and events."
+    },
+    {
+      "id": "GPROF-0088",
+      "no": 88,
+      "concept": "profession:zookeeper",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession feeds and cares for lions, elephants, and other animals at an animal park?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦁"
+      },
+      "answer": "Zookeeper",
+      "aliases": [
+        "zookeeper"
+      ],
+      "hint": "Knows the name of every animal in care.",
+      "explanation": "The answer is Zookeeper, because the main job feeds and cares for lions, elephants, and other animals at an animal park."
+    },
+    {
+      "id": "GPROF-0089",
+      "no": 89,
+      "concept": "profession:animal-trainer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession teaches dogs, horses, and performing animals to follow commands and tricks?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐕"
+      },
+      "answer": "Animal trainer",
+      "aliases": [
+        "animal trainer"
+      ],
+      "hint": "Food rewards help the process.",
+      "explanation": "The answer is Animal trainer, because the main job teaches dogs, horses, and performing animals to follow commands and tricks."
+    },
+    {
+      "id": "GPROF-0090",
+      "no": 90,
+      "concept": "profession:lifeguard",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession watches swimmers and rescues those drowning at the seaside?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏖️"
+      },
+      "answer": "Lifeguard",
+      "aliases": [
+        "lifeguard"
+      ],
+      "hint": "Sits in a tall tower facing the water.",
+      "explanation": "The answer is Lifeguard, because the main job watches swimmers and rescues those drowning at the seaside."
+    },
+    {
+      "id": "GPROF-0091",
+      "no": 91,
+      "concept": "profession:paramedic",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession gives first aid and transports patients by ambulance?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚑"
+      },
+      "answer": "Paramedic",
+      "aliases": [
+        "paramedic"
+      ],
+      "hint": "Works in an ambulance and at emergency scenes.",
+      "explanation": "The answer is Paramedic, because the main job gives first aid and transports patients by ambulance."
+    },
+    {
+      "id": "GPROF-0092",
+      "no": 92,
+      "concept": "profession:surgeon",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession performs operations to treat illness inside the body?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥼"
+      },
+      "answer": "Surgeon",
+      "aliases": [
+        "surgeon"
+      ],
+      "hint": "Works in a sterile room.",
+      "explanation": "The answer is Surgeon, because the main job performs operations to treat illness inside the body."
+    },
+    {
+      "id": "GPROF-0093",
+      "no": 93,
+      "concept": "profession:pediatrician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession cares for the health of babies, toddlers, and teenagers?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧒"
+      },
+      "answer": "Pediatrician",
+      "aliases": [
+        "pediatrician"
+      ],
+      "hint": "The practice room is full of toys.",
+      "explanation": "The answer is Pediatrician, because the main job cares for the health of babies, toddlers, and teenagers."
+    },
+    {
+      "id": "GPROF-0094",
+      "no": 94,
+      "concept": "profession:psychologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession uses assessments and therapy to help people understand thoughts and behaviour?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧠"
+      },
+      "answer": "Psychologist",
+      "aliases": [
+        "psychologist"
+      ],
+      "hint": "The talking sessions are confidential.",
+      "explanation": "The answer is Psychologist, because the main job uses assessments and therapy to help people understand thoughts and behaviour."
+    },
+    {
+      "id": "GPROF-0095",
+      "no": 95,
+      "concept": "profession:psychiatrist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession treats mental disorders and can prescribe medicine?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛋️"
+      },
+      "answer": "Psychiatrist",
+      "aliases": [
+        "psychiatrist"
+      ],
+      "hint": "Combines talking therapy and prescriptions.",
+      "explanation": "The answer is Psychiatrist, because the main job treats mental disorders and can prescribe medicine."
+    },
+    {
+      "id": "GPROF-0096",
+      "no": 96,
+      "concept": "profession:physical-therapist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession helps patients restore movement after injury through exercise?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏃"
+      },
+      "answer": "Physical therapist",
+      "aliases": [
+        "physical therapist"
+      ],
+      "hint": "Guides the first steps after an operation.",
+      "explanation": "The answer is Physical therapist, because the main job helps patients restore movement after injury through exercise."
+    },
+    {
+      "id": "GPROF-0097",
+      "no": 97,
+      "concept": "profession:nutritionist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession plans healthy eating patterns suited to a person's body needs?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥗"
+      },
+      "answer": "Nutritionist",
+      "aliases": [
+        "nutritionist"
+      ],
+      "hint": "Counts calories and protein.",
+      "explanation": "The answer is Nutritionist, because the main job plans healthy eating patterns suited to a person's body needs."
+    },
+    {
+      "id": "GPROF-0098",
+      "no": 98,
+      "concept": "profession:optometrist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession examines vision and determines glasses prescriptions?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👓"
+      },
+      "answer": "Optometrist",
+      "aliases": [
+        "optometrist"
+      ],
+      "hint": "Uses an instrument with many lenses.",
+      "explanation": "The answer is Optometrist, because the main job examines vision and determines glasses prescriptions."
+    },
+    {
+      "id": "GPROF-0099",
+      "no": 99,
+      "concept": "profession:audiologist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession tests hearing ability and fits hearing aids?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👂"
+      },
+      "answer": "Audiologist",
+      "aliases": [
+        "audiologist"
+      ],
+      "hint": "Works in a soundproof room.",
+      "explanation": "The answer is Audiologist, because the main job tests hearing ability and fits hearing aids."
+    },
+    {
+      "id": "GPROF-0100",
+      "no": 100,
+      "concept": "profession:speech-therapist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession helps people speak clearly after speech or language difficulties?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗨️"
+      },
+      "answer": "Speech therapist",
+      "aliases": [
+        "speech therapist"
+      ],
+      "hint": "Exercises involve sounds and words.",
+      "explanation": "The answer is Speech therapist, because the main job helps people speak clearly after speech or language difficulties."
+    },
+    {
+      "id": "GPROF-0101",
+      "no": 101,
+      "concept": "profession:midwife",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession supports healthy pregnant mothers and helps with normal births without surgery?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🤱"
+      },
+      "answer": "Midwife",
+      "aliases": [
+        "midwife"
+      ],
+      "hint": "Often called in the middle of the night.",
+      "explanation": "The answer is Midwife, because the main job supports healthy pregnant mothers and helps with normal births without surgery."
+    },
+    {
+      "id": "GPROF-0102",
+      "no": 102,
+      "concept": "profession:radiographer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession operates X-ray and CT scanning equipment to produce images of the inside of the body?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🩻"
+      },
+      "answer": "Radiographer",
+      "aliases": [
+        "radiographer"
+      ],
+      "hint": "Wears lead protection.",
+      "explanation": "The answer is Radiographer, because the main job operates X-ray and CT scanning equipment to produce images of the inside of the body."
+    },
+    {
+      "id": "GPROF-0103",
+      "no": 103,
+      "concept": "profession:lab-technician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession examines blood samples and prepares test materials?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧫"
+      },
+      "answer": "Laboratory technician",
+      "aliases": [
+        "laboratory technician"
+      ],
+      "hint": "Works with tubes and a microscope.",
+      "explanation": "The answer is Laboratory technician, because the main job examines blood samples and prepares test materials."
+    },
+    {
+      "id": "GPROF-0104",
+      "no": 104,
+      "concept": "profession:professor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession holds the highest academic rank, teaches at a university, and leads research in the field?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎓"
+      },
+      "answer": "Professor",
+      "aliases": [
+        "professor"
+      ],
+      "hint": "Addressed by an honorary title on campus.",
+      "explanation": "The answer is Professor, because the main job holds the highest academic rank, teaches at a university, and leads research in the field."
+    },
+    {
+      "id": "GPROF-0105",
+      "no": 105,
+      "concept": "profession:school-principal",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession leads all teachers, students, and activities at an educational institution?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏫"
+      },
+      "answer": "School principal",
+      "aliases": [
+        "school principal"
+      ],
+      "hint": "The office is near the staff room.",
+      "explanation": "The answer is School principal, because the main job leads all teachers, students, and activities at an educational institution."
+    },
+    {
+      "id": "GPROF-0106",
+      "no": 106,
+      "concept": "profession:tutor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession guides one or a few students outside class hours?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📖"
+      },
+      "answer": "Tutor",
+      "aliases": [
+        "tutor"
+      ],
+      "hint": "Visits students at home or teaches online.",
+      "explanation": "The answer is Tutor, because the main job guides one or a few students outside class hours."
+    },
+    {
+      "id": "GPROF-0107",
+      "no": 107,
+      "concept": "profession:coach",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession trains athletes and plans match strategy?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏅"
+      },
+      "answer": "Coach",
+      "aliases": [
+        "coach"
+      ],
+      "hint": "Shouts instructions from the sideline.",
+      "explanation": "The answer is Coach, because the main job trains athletes and plans match strategy."
+    },
+    {
+      "id": "GPROF-0108",
+      "no": 108,
+      "concept": "profession:referee",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession officiates matches and enforces the rules of the game?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏁"
+      },
+      "answer": "Referee",
+      "aliases": [
+        "referee"
+      ],
+      "hint": "The whistle stops play.",
+      "explanation": "The answer is Referee, because the main job officiates matches and enforces the rules of the game."
+    },
+    {
+      "id": "GPROF-0109",
+      "no": 109,
+      "concept": "profession:athlete",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession trains and competes in sporting events to win medals?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏃‍♂️"
+      },
+      "answer": "Athlete",
+      "aliases": [
+        "athlete"
+      ],
+      "hint": "The training schedule is very strict.",
+      "explanation": "The answer is Athlete, because the main job trains and competes in sporting events to win medals."
+    },
+    {
+      "id": "GPROF-0110",
+      "no": 110,
+      "concept": "profession:boxer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession competes in a ring with punches and self-defence?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥊"
+      },
+      "answer": "Boxer",
+      "aliases": [
+        "boxer"
+      ],
+      "hint": "Wears large gloves.",
+      "explanation": "The answer is Boxer, because the main job competes in a ring with punches and self-defence."
+    },
+    {
+      "id": "GPROF-0111",
+      "no": 111,
+      "concept": "profession:swimmer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession races across a pool using freestyle or butterfly?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏊"
+      },
+      "answer": "Swimmer",
+      "aliases": [
+        "swimmer"
+      ],
+      "hint": "Wears special goggles in the water.",
+      "explanation": "The answer is Swimmer, because the main job races across a pool using freestyle or butterfly."
+    },
+    {
+      "id": "GPROF-0112",
+      "no": 112,
+      "concept": "profession:mountain-guide",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession leads climbers to reach a summit safely?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏔️"
+      },
+      "answer": "Mountain guide",
+      "aliases": [
+        "mountain guide"
+      ],
+      "hint": "Knows routes and weather at altitude.",
+      "explanation": "The answer is Mountain guide, because the main job leads climbers to reach a summit safely."
+    },
+    {
+      "id": "GPROF-0113",
+      "no": 113,
+      "concept": "profession:tour-guide",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession takes groups to interesting places while telling stories?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🗺️"
+      },
+      "answer": "Tour guide",
+      "aliases": [
+        "tour guide"
+      ],
+      "hint": "Carries a small flag so the group can follow.",
+      "explanation": "The answer is Tour guide, because the main job takes groups to interesting places while telling stories."
+    },
+    {
+      "id": "GPROF-0114",
+      "no": 114,
+      "concept": "profession:travel-agent",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession arranges tickets, hotels, and holiday plans for customers?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧳"
+      },
+      "answer": "Travel agent",
+      "aliases": [
+        "travel agent"
+      ],
+      "hint": "Has many destination brochures.",
+      "explanation": "The answer is Travel agent, because the main job arranges tickets, hotels, and holiday plans for customers."
+    },
+    {
+      "id": "GPROF-0115",
+      "no": 115,
+      "concept": "profession:hotel-receptionist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession welcomes guests, handles check-in, and hands over room keys?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛎️"
+      },
+      "answer": "Hotel receptionist",
+      "aliases": [
+        "hotel receptionist"
+      ],
+      "hint": "Stands at the front desk in the lobby.",
+      "explanation": "The answer is Hotel receptionist, because the main job welcomes guests, handles check-in, and hands over room keys."
+    },
+    {
+      "id": "GPROF-0116",
+      "no": 116,
+      "concept": "profession:housekeeper",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession cleans and tidies guest rooms every day?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛏️"
+      },
+      "answer": "Housekeeper",
+      "aliases": [
+        "housekeeper"
+      ],
+      "hint": "Pushes a trolley of clean towels.",
+      "explanation": "The answer is Housekeeper, because the main job cleans and tidies guest rooms every day."
+    },
+    {
+      "id": "GPROF-0117",
+      "no": 117,
+      "concept": "profession:waiter",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession takes orders and brings dishes to guests' tables?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍽️"
+      },
+      "answer": "Waiter",
+      "aliases": [
+        "waiter"
+      ],
+      "hint": "Carries a tray with one hand.",
+      "explanation": "The answer is Waiter, because the main job takes orders and brings dishes to guests' tables."
+    },
+    {
+      "id": "GPROF-0118",
+      "no": 118,
+      "concept": "profession:bartender",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession mixes drinks and serves guests behind a counter?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍸"
+      },
+      "answer": "Bartender",
+      "aliases": [
+        "bartender"
+      ],
+      "hint": "Shakes a metal container with flair.",
+      "explanation": "The answer is Bartender, because the main job mixes drinks and serves guests behind a counter."
+    },
+    {
+      "id": "GPROF-0119",
+      "no": 119,
+      "concept": "profession:barista",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession brews coffee and makes pictures on milk foam?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "☕"
+      },
+      "answer": "Barista",
+      "aliases": [
+        "barista"
+      ],
+      "hint": "The aroma of roasted beans fills the place.",
+      "explanation": "The answer is Barista, because the main job brews coffee and makes pictures on milk foam."
+    },
+    {
+      "id": "GPROF-0120",
+      "no": 120,
+      "concept": "profession:sommelier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession selects and serves wine that pairs with dishes?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍷"
+      },
+      "answer": "Sommelier",
+      "aliases": [
+        "sommelier"
+      ],
+      "hint": "Smells and tastes before pouring.",
+      "explanation": "The answer is Sommelier, because the main job selects and serves wine that pairs with dishes."
+    },
+    {
+      "id": "GPROF-0121",
+      "no": 121,
+      "concept": "profession:cleaner",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession sweeps, mops, and tidies rooms to keep them hygienic?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧽"
+      },
+      "answer": "Cleaner",
+      "aliases": [
+        "cleaner"
+      ],
+      "hint": "Works after office hours end.",
+      "explanation": "The answer is Cleaner, because the main job sweeps, mops, and tidies rooms to keep them hygienic."
+    },
+    {
+      "id": "GPROF-0122",
+      "no": 122,
+      "concept": "profession:janitor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession looks after building facilities and fixes minor damage?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧹"
+      },
+      "answer": "Janitor",
+      "aliases": [
+        "janitor"
+      ],
+      "hint": "Holds many room keys.",
+      "explanation": "The answer is Janitor, because the main job looks after building facilities and fixes minor damage."
+    },
+    {
+      "id": "GPROF-0123",
+      "no": 123,
+      "concept": "profession:security-guard",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession watches an area, checks visitors, and prevents trouble?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💂"
+      },
+      "answer": "Security guard",
+      "aliases": [
+        "security guard"
+      ],
+      "hint": "Patrols especially at night.",
+      "explanation": "The answer is Security guard, because the main job watches an area, checks visitors, and prevents trouble."
+    },
+    {
+      "id": "GPROF-0124",
+      "no": 124,
+      "concept": "profession:detective",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession investigates crimes and gathers clues to find the culprit?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔍"
+      },
+      "answer": "Detective",
+      "aliases": [
+        "detective"
+      ],
+      "hint": "Examines crime scenes carefully.",
+      "explanation": "The answer is Detective, because the main job investigates crimes and gathers clues to find the culprit."
+    },
+    {
+      "id": "GPROF-0125",
+      "no": 125,
+      "concept": "profession:prison-guard",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession supervises inmates and keeps order in a correctional facility?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔐"
+      },
+      "answer": "Prison guard",
+      "aliases": [
+        "prison guard"
+      ],
+      "hint": "Works behind barred gates.",
+      "explanation": "The answer is Prison guard, because the main job supervises inmates and keeps order in a correctional facility."
+    },
+    {
+      "id": "GPROF-0126",
+      "no": 126,
+      "concept": "profession:customs-officer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession inspects goods carried across borders and collects import charges?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛃"
+      },
+      "answer": "Customs officer",
+      "aliases": [
+        "customs officer"
+      ],
+      "hint": "Serves at airports and ports.",
+      "explanation": "The answer is Customs officer, because the main job inspects goods carried across borders and collects import charges."
+    },
+    {
+      "id": "GPROF-0127",
+      "no": 127,
+      "concept": "profession:immigration-officer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession checks passports and entry permits of people from other countries?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛂"
+      },
+      "answer": "Immigration officer",
+      "aliases": [
+        "immigration officer"
+      ],
+      "hint": "Sits at a border counter.",
+      "explanation": "The answer is Immigration officer, because the main job checks passports and entry permits of people from other countries."
+    },
+    {
+      "id": "GPROF-0128",
+      "no": 128,
+      "concept": "profession:politician",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession campaigns, makes policy, and represents people in government?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏛️"
+      },
+      "answer": "Politician",
+      "aliases": [
+        "politician"
+      ],
+      "hint": "Often appears in public debates.",
+      "explanation": "The answer is Politician, because the main job campaigns, makes policy, and represents people in government."
+    },
+    {
+      "id": "GPROF-0129",
+      "no": 129,
+      "concept": "profession:mayor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession leads the government of a city and its public services?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏙️"
+      },
+      "answer": "Mayor",
+      "aliases": [
+        "mayor"
+      ],
+      "hint": "The office is at city hall.",
+      "explanation": "The answer is Mayor, because the main job leads the government of a city and its public services."
+    },
+    {
+      "id": "GPROF-0130",
+      "no": 130,
+      "concept": "profession:diplomat",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession represents a country at various ranks in relations and negotiations with other countries?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🤝"
+      },
+      "answer": "Diplomat",
+      "aliases": [
+        "diplomat"
+      ],
+      "hint": "Works at an embassy.",
+      "explanation": "The answer is Diplomat, because the main job represents a country at various ranks in relations and negotiations with other countries."
+    },
+    {
+      "id": "GPROF-0131",
+      "no": 131,
+      "concept": "profession:ambassador",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession serves as the highest representative of a country in a friendly nation?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌍"
+      },
+      "answer": "Ambassador",
+      "aliases": [
+        "ambassador"
+      ],
+      "hint": "Presents credentials to a head of state.",
+      "explanation": "The answer is Ambassador, because the main job serves as the highest representative of a country in a friendly nation."
+    },
+    {
+      "id": "GPROF-0132",
+      "no": 132,
+      "concept": "profession:postal-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession delivers letters and parcels through the national mail service to recipients' addresses?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📮"
+      },
+      "answer": "Postal worker",
+      "aliases": [
+        "postal worker"
+      ],
+      "hint": "Rides around the neighbourhood every day.",
+      "explanation": "The answer is Postal worker, because the main job delivers letters and parcels through the national mail service to recipients' addresses."
+    },
+    {
+      "id": "GPROF-0133",
+      "no": 133,
+      "concept": "profession:courier",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession delivers parcels from sender to recipient quickly?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📦"
+      },
+      "answer": "Courier",
+      "aliases": [
+        "courier"
+      ],
+      "hint": "Tracks shipments through an app.",
+      "explanation": "The answer is Courier, because the main job delivers parcels from sender to recipient quickly."
+    },
+    {
+      "id": "GPROF-0134",
+      "no": 134,
+      "concept": "profession:warehouse-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession stores, counts, and prepares goods for shipping?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏭"
+      },
+      "answer": "Warehouse worker",
+      "aliases": [
+        "warehouse worker"
+      ],
+      "hint": "Works among tall shelves.",
+      "explanation": "The answer is Warehouse worker, because the main job stores, counts, and prepares goods for shipping."
+    },
+    {
+      "id": "GPROF-0135",
+      "no": 135,
+      "concept": "profession:forklift-operator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession drives a lifting vehicle to move heavy pallets?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📦⬆️"
+      },
+      "answer": "Forklift operator",
+      "aliases": [
+        "forklift operator"
+      ],
+      "hint": "Metal forks slide under the load.",
+      "explanation": "The answer is Forklift operator, because the main job drives a lifting vehicle to move heavy pallets."
+    },
+    {
+      "id": "GPROF-0136",
+      "no": 136,
+      "concept": "profession:crane-operator",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession controls a giant lifting machine at a construction site?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏗️"
+      },
+      "answer": "Crane operator",
+      "aliases": [
+        "crane operator"
+      ],
+      "hint": "Sits high in a narrow cabin.",
+      "explanation": "The answer is Crane operator, because the main job controls a giant lifting machine at a construction site."
+    },
+    {
+      "id": "GPROF-0137",
+      "no": 137,
+      "concept": "profession:truck-driver",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession operates a large vehicle carrying loads over long distances?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚚"
+      },
+      "answer": "Truck driver",
+      "aliases": [
+        "truck driver"
+      ],
+      "hint": "Often spends nights on the road.",
+      "explanation": "The answer is Truck driver, because the main job operates a large vehicle carrying loads over long distances."
+    },
+    {
+      "id": "GPROF-0138",
+      "no": 138,
+      "concept": "profession:delivery-rider",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession brings meal orders from eateries to customers' homes?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛵"
+      },
+      "answer": "Food delivery rider",
+      "aliases": [
+        "food delivery rider"
+      ],
+      "hint": "Carries a large box on the back of a motorbike.",
+      "explanation": "The answer is Food delivery rider, because the main job brings meal orders from eateries to customers' homes."
+    },
+    {
+      "id": "GPROF-0139",
+      "no": 139,
+      "concept": "profession:garbage-collector",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession gathers household waste from neighbourhoods to a disposal site?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚛"
+      },
+      "answer": "Garbage collector",
+      "aliases": [
+        "garbage collector"
+      ],
+      "hint": "Works from dawn.",
+      "explanation": "The answer is Garbage collector, because the main job gathers household waste from neighbourhoods to a disposal site."
+    },
+    {
+      "id": "GPROF-0140",
+      "no": 140,
+      "concept": "profession:recycling-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession sorts used plastic, paper, and metal for reprocessing?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "♻️"
+      },
+      "answer": "Recycling worker",
+      "aliases": [
+        "recycling worker"
+      ],
+      "hint": "Turns waste into new materials.",
+      "explanation": "The answer is Recycling worker, because the main job sorts used plastic, paper, and metal for reprocessing."
+    },
+    {
+      "id": "GPROF-0141",
+      "no": 141,
+      "concept": "profession:miner",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession digs coal or ores from inside the earth?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⛏️"
+      },
+      "answer": "Miner",
+      "aliases": [
+        "miner"
+      ],
+      "hint": "Wears a helmet with a lamp.",
+      "explanation": "The answer is Miner, because the main job digs coal or ores from inside the earth."
+    },
+    {
+      "id": "GPROF-0142",
+      "no": 142,
+      "concept": "profession:oil-rig-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession works on an offshore platform to extract crude oil from beneath the seabed?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛢️"
+      },
+      "answer": "Oil rig worker",
+      "aliases": [
+        "oil rig worker"
+      ],
+      "hint": "Lives for weeks in the middle of the ocean.",
+      "explanation": "The answer is Oil rig worker, because the main job works on an offshore platform to extract crude oil from beneath the seabed."
+    },
+    {
+      "id": "GPROF-0143",
+      "no": 143,
+      "concept": "profession:construction-worker",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession builds buildings and roads with heavy equipment and materials?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👷"
+      },
+      "answer": "Construction worker",
+      "aliases": [
+        "construction worker"
+      ],
+      "hint": "Wears a yellow safety helmet.",
+      "explanation": "The answer is Construction worker, because the main job builds buildings and roads with heavy equipment and materials."
+    },
+    {
+      "id": "GPROF-0144",
+      "no": 144,
+      "concept": "profession:surveyor",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession measures land boundaries and surface heights for maps?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📏"
+      },
+      "answer": "Surveyor",
+      "aliases": [
+        "surveyor"
+      ],
+      "hint": "Uses a sighting instrument on a tripod.",
+      "explanation": "The answer is Surveyor, because the main job measures land boundaries and surface heights for maps."
+    },
+    {
+      "id": "GPROF-0145",
+      "no": 145,
+      "concept": "profession:urban-planner",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs the spatial layout of an urban area, including its transport and residential districts?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌆"
+      },
+      "answer": "Urban planner",
+      "aliases": [
+        "urban planner"
+      ],
+      "hint": "Thinks about the future of a city.",
+      "explanation": "The answer is Urban planner, because the main job designs the spatial layout of an urban area, including its transport and residential districts."
+    },
+    {
+      "id": "GPROF-0146",
+      "no": 146,
+      "concept": "profession:civil-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs safe bridges, roads, and dams?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌉"
+      },
+      "answer": "Civil engineer",
+      "aliases": [
+        "civil engineer"
+      ],
+      "hint": "Calculations determine structural strength.",
+      "explanation": "The answer is Civil engineer, because the main job designs safe bridges, roads, and dams."
+    },
+    {
+      "id": "GPROF-0147",
+      "no": 147,
+      "concept": "profession:mechanical-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs turbines, pumps, and moving equipment?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⚙️"
+      },
+      "answer": "Mechanical engineer",
+      "aliases": [
+        "mechanical engineer"
+      ],
+      "hint": "Deals with gears and shafts.",
+      "explanation": "The answer is Mechanical engineer, because the main job designs turbines, pumps, and moving equipment."
+    },
+    {
+      "id": "GPROF-0148",
+      "no": 148,
+      "concept": "profession:electrical-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs power circuits and electrical control systems?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔌"
+      },
+      "answer": "Electrical engineer",
+      "aliases": [
+        "electrical engineer"
+      ],
+      "hint": "Works with voltage and current.",
+      "explanation": "The answer is Electrical engineer, because the main job designs power circuits and electrical control systems."
+    },
+    {
+      "id": "GPROF-0149",
+      "no": 149,
+      "concept": "profession:chemical-engineer",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession designs factory processes that turn raw materials into products?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧪"
+      },
+      "answer": "Chemical engineer",
+      "aliases": [
+        "chemical engineer"
+      ],
+      "hint": "Oversees reactors and process pipes.",
+      "explanation": "The answer is Chemical engineer, because the main job designs factory processes that turn raw materials into products."
+    },
+    {
+      "id": "GPROF-0150",
+      "no": 150,
+      "concept": "profession:environmental-scientist",
+      "category": "guess-profession",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Which profession studies pollution and the quality of water, air, and soil to keep nature sustainable?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌿"
+      },
+      "answer": "Environmental scientist",
+      "aliases": [
+        "environmental scientist"
+      ],
+      "hint": "Takes water and air samples.",
+      "explanation": "The answer is Environmental scientist, because the main job studies pollution and the quality of water, air, and soil to keep nature sustainable."
+    }
+  ]
+}

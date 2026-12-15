@@ -1,0 +1,5561 @@
+{
+  "locale": "id",
+  "category": "riddles",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "RIDDLE-0001",
+      "no": 1,
+      "concept": "riddle:shadow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "light",
+        "body"
+      ],
+      "prompt": "Aku mengikuti tubuhmu saat ada cahaya, tetapi hilang dalam gelap total. Apakah aku?",
+      "answer": "Bayangan",
+      "aliases": [
+        "bayangan"
+      ],
+      "hint": "Aku terbentuk di permukaan.",
+      "explanation": "Bayangan terbentuk ketika tubuh menghalangi cahaya."
+    },
+    {
+      "id": "RIDDLE-0002",
+      "no": 2,
+      "concept": "riddle:echo",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "sound"
+      ],
+      "prompt": "Aku mengulang suaramu dari dinding atau tebing, tetapi aku tidak punya mulut. Apakah aku?",
+      "answer": "Gema",
+      "aliases": [
+        "gema",
+        "pantulan suara"
+      ],
+      "hint": "Aku adalah suara yang kembali.",
+      "explanation": "Gema adalah pantulan suara yang terdengar kembali."
+    },
+    {
+      "id": "RIDDLE-0003",
+      "no": 3,
+      "concept": "riddle:mirror",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "glass"
+      ],
+      "prompt": "Aku menunjukkan wajahmu, tetapi aku bukan kamera dan tidak menyimpan gambar. Apakah aku?",
+      "answer": "Cermin",
+      "aliases": [
+        "cermin",
+        "kaca cermin"
+      ],
+      "hint": "Aku memantulkan cahaya.",
+      "explanation": "Cermin memantulkan bayangan benda di depannya."
+    },
+    {
+      "id": "RIDDLE-0004",
+      "no": 4,
+      "concept": "riddle:clock",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "time",
+        "home"
+      ],
+      "prompt": "Aku memiliki jarum, tetapi tidak bisa menjahit. Aku menunjukkan waktu sepanjang hari. Apakah aku?",
+      "answer": "Jam",
+      "aliases": [
+        "jam",
+        "jam dinding"
+      ],
+      "hint": "Aku sering tergantung di dinding.",
+      "explanation": "Jam memiliki jarum penunjuk dan menunjukkan waktu."
+    },
+    {
+      "id": "RIDDLE-0005",
+      "no": 5,
+      "concept": "riddle:candle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "light",
+        "wax"
+      ],
+      "prompt": "Aku makin pendek ketika memberi cahaya, dan tubuhku terbuat dari bahan padat yang mudah meleleh. Apakah aku?",
+      "answer": "Lilin",
+      "aliases": [
+        "lilin"
+      ],
+      "hint": "Sumbu di tengahku dinyalakan dengan api.",
+      "explanation": "Lilin meleleh dan memendek saat menyala."
+    },
+    {
+      "id": "RIDDLE-0006",
+      "no": 6,
+      "concept": "riddle:sponge",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "kitchen",
+        "cleaning"
+      ],
+      "prompt": "Aku penuh lubang kecil, tetapi aku pandai menahan air. Apakah aku?",
+      "answer": "Spons",
+      "aliases": [
+        "spons",
+        "busa cuci"
+      ],
+      "hint": "Aku sering dipakai mencuci piring.",
+      "explanation": "Spons menyerap dan menahan air di pori-porinya."
+    },
+    {
+      "id": "RIDDLE-0007",
+      "no": 7,
+      "concept": "riddle:towel",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "bathroom",
+        "cloth"
+      ],
+      "prompt": "Aku menjadi basah karena mengeringkan tubuhmu sesudah mandi. Apakah aku?",
+      "answer": "Handuk",
+      "aliases": [
+        "handuk"
+      ],
+      "hint": "Aku terbuat dari kain.",
+      "explanation": "Handuk menyerap air dari tubuh."
+    },
+    {
+      "id": "RIDDLE-0008",
+      "no": 8,
+      "concept": "riddle:map",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "travel",
+        "paper"
+      ],
+      "prompt": "Aku menunjukkan jalan, kota, dan sungai, tetapi aku tidak pernah bepergian. Apakah aku?",
+      "answer": "Peta",
+      "aliases": [
+        "peta"
+      ],
+      "hint": "Aku membantu orang mencari arah.",
+      "explanation": "Peta adalah gambar wilayah dan tempat di dalamnya."
+    },
+    {
+      "id": "RIDDLE-0009",
+      "no": 9,
+      "concept": "riddle:key",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "door",
+        "metal"
+      ],
+      "prompt": "Aku kecil, terbuat dari logam, dan dapat membuka gembok pintu. Apakah aku?",
+      "answer": "Kunci",
+      "aliases": [
+        "kunci",
+        "anak kunci"
+      ],
+      "hint": "Aku diputar di lubangnya.",
+      "explanation": "Kunci membuka dan mengunci pintu."
+    },
+    {
+      "id": "RIDDLE-0010",
+      "no": 10,
+      "concept": "riddle:book",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "reading",
+        "paper"
+      ],
+      "prompt": "Aku berjilid tebal, terbagi menjadi bab-bab, dan tidak terbit berkala seperti majalah. Apakah aku?",
+      "answer": "Buku",
+      "aliases": [
+        "buku"
+      ],
+      "hint": "Aku dibaca bab demi bab.",
+      "explanation": "Buku terdiri dari halaman-halaman dan sampul."
+    },
+    {
+      "id": "RIDDLE-0011",
+      "no": 11,
+      "concept": "riddle:egg",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "animal"
+      ],
+      "prompt": "Kulitku tipis dan rapuh. Di dalamku ada putih dan kuning sebelum aku menetas atau dimasak. Apakah aku?",
+      "answer": "Telur",
+      "aliases": [
+        "telur"
+      ],
+      "hint": "Ayam menghasilkanku.",
+      "explanation": "Telur memiliki cangkang, putih telur, dan kuning telur."
+    },
+    {
+      "id": "RIDDLE-0012",
+      "no": 12,
+      "concept": "riddle:ice",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "water",
+        "cold"
+      ],
+      "prompt": "Aku adalah air yang membeku dan akan mencair ketika dipanaskan. Apakah aku?",
+      "answer": "Es",
+      "aliases": [
+        "es",
+        "es batu"
+      ],
+      "hint": "Aku terasa sangat dingin.",
+      "explanation": "Es adalah air dalam bentuk padat."
+    },
+    {
+      "id": "RIDDLE-0013",
+      "no": 13,
+      "concept": "riddle:fire",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "heat",
+        "light"
+      ],
+      "prompt": "Aku memberi panas dan cahaya, tetapi menyentuhku dapat membakar kulit. Apakah aku?",
+      "answer": "Api",
+      "aliases": [
+        "api"
+      ],
+      "hint": "Aku membutuhkan bahan bakar dan oksigen.",
+      "explanation": "Api menghasilkan panas dan cahaya serta dapat membakar."
+    },
+    {
+      "id": "RIDDLE-0014",
+      "no": 14,
+      "concept": "riddle:wind",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "air",
+        "weather"
+      ],
+      "prompt": "Kamu tidak dapat melihatku, tetapi kamu dapat merasakan tiupanku dan melihat daun bergerak karenaku. Apakah aku?",
+      "answer": "Angin",
+      "aliases": [
+        "angin"
+      ],
+      "hint": "Aku adalah udara yang bergerak.",
+      "explanation": "Angin adalah udara yang bergerak dan dapat menggerakkan daun."
+    },
+    {
+      "id": "RIDDLE-0015",
+      "no": 15,
+      "concept": "riddle:cloud",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "sky",
+        "water"
+      ],
+      "prompt": "Aku berkumpul di langit dan dapat menurunkan hujan. Apakah aku?",
+      "answer": "Awan",
+      "aliases": [
+        "awan"
+      ],
+      "hint": "Aku tersusun dari tetes air atau kristal es kecil.",
+      "explanation": "Awan dapat menghasilkan hujan ketika tetes airnya cukup besar."
+    },
+    {
+      "id": "RIDDLE-0016",
+      "no": 16,
+      "concept": "riddle:moon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "sky",
+        "night"
+      ],
+      "prompt": "Aku bersinar di malam hari dengan memantulkan cahaya Matahari dan bentukku tampak berubah. Apakah aku?",
+      "answer": "Bulan",
+      "aliases": [
+        "bulan"
+      ],
+      "hint": "Aku mengorbit Bumi.",
+      "explanation": "Bulan memantulkan cahaya Matahari dan fase tampaknya berubah."
+    },
+    {
+      "id": "RIDDLE-0017",
+      "no": 17,
+      "concept": "riddle:sun",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "sky",
+        "star"
+      ],
+      "prompt": "Aku adalah bintang terdekat dengan Bumi dan memberi cahaya pada siang hari. Apakah aku?",
+      "answer": "Matahari",
+      "aliases": [
+        "matahari"
+      ],
+      "hint": "Aku berada di pusat tata surya.",
+      "explanation": "Matahari adalah bintang terdekat dengan Bumi."
+    },
+    {
+      "id": "RIDDLE-0018",
+      "no": 18,
+      "concept": "riddle:star",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "sky",
+        "night"
+      ],
+      "prompt": "Aku tampak seperti titik cahaya kecil di langit malam, tetapi sebenarnya aku adalah bola gas panas yang sangat jauh. Apakah aku?",
+      "answer": "Bintang",
+      "aliases": [
+        "bintang"
+      ],
+      "hint": "Matahari adalah salah satu dariku.",
+      "explanation": "Bintang adalah bola gas panas yang tampak kecil karena sangat jauh."
+    },
+    {
+      "id": "RIDDLE-0019",
+      "no": 19,
+      "concept": "riddle:river",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "water",
+        "land"
+      ],
+      "prompt": "Aku mengalir dari tempat tinggi menuju danau atau laut, dan ikan dapat hidup di dalamku. Apakah aku?",
+      "answer": "Sungai",
+      "aliases": [
+        "sungai"
+      ],
+      "hint": "Aku memiliki arus.",
+      "explanation": "Sungai mengalir menuju danau atau laut dan menjadi habitat ikan."
+    },
+    {
+      "id": "RIDDLE-0020",
+      "no": 20,
+      "concept": "riddle:mountain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "land",
+        "high"
+      ],
+      "prompt": "Aku jauh lebih tinggi daripada bukit dan puncaku dapat tertutup salju. Apakah aku?",
+      "answer": "Gunung",
+      "aliases": [
+        "gunung"
+      ],
+      "hint": "Pendaki berusaha mencapai puncaku.",
+      "explanation": "Gunung adalah daratan yang menjulang tinggi dan puncaknya dapat bersalju."
+    },
+    {
+      "id": "RIDDLE-0021",
+      "no": 21,
+      "concept": "riddle:tree",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "plant",
+        "wood"
+      ],
+      "prompt": "Aku memiliki batang, cabang, dan daun, serta memberi keteduhan. Apakah aku?",
+      "answer": "Pohon",
+      "aliases": [
+        "pohon"
+      ],
+      "hint": "Burung dapat bersarang padaku.",
+      "explanation": "Pohon memiliki batang, cabang, dan daun."
+    },
+    {
+      "id": "RIDDLE-0022",
+      "no": 22,
+      "concept": "riddle:seed",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "plant",
+        "growth"
+      ],
+      "prompt": "Aku kecil dan tertidur di dalam tanah, tetapi dengan air dan cahaya aku dapat tumbuh menjadi tanaman. Apakah aku?",
+      "answer": "Biji",
+      "aliases": [
+        "biji",
+        "benih"
+      ],
+      "hint": "Aku berasal dari tanaman.",
+      "explanation": "Biji dapat berkecambah dan tumbuh menjadi tanaman."
+    },
+    {
+      "id": "RIDDLE-0023",
+      "no": 23,
+      "concept": "riddle:flower",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "plant",
+        "color"
+      ],
+      "prompt": "Aku berwarna indah, berbau harum pada banyak jenis, dan menarik lebah. Apakah aku?",
+      "answer": "Bunga",
+      "aliases": [
+        "bunga"
+      ],
+      "hint": "Aku tumbuh pada tanaman.",
+      "explanation": "Bunga yang berwarna dan harum menarik penyerbuk seperti lebah."
+    },
+    {
+      "id": "RIDDLE-0024",
+      "no": 24,
+      "concept": "riddle:bee",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "insect"
+      ],
+      "prompt": "Aku bersayap, membuat madu, dan dapat menyengat. Apakah aku?",
+      "answer": "Lebah",
+      "aliases": [
+        "lebah",
+        "lebah madu"
+      ],
+      "hint": "Aku mengunjungi bunga.",
+      "explanation": "Lebah membuat madu dan dapat menyengat."
+    },
+    {
+      "id": "RIDDLE-0025",
+      "no": 25,
+      "concept": "riddle:spider",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "web"
+      ],
+      "prompt": "Aku berkaki delapan dan membuat jaring untuk menangkap mangsa. Apakah aku?",
+      "answer": "Laba-laba",
+      "aliases": [
+        "laba-laba",
+        "laba laba"
+      ],
+      "hint": "Aku bukan serangga.",
+      "explanation": "Laba-laba berkaki delapan dan banyak jenisnya membuat jaring."
+    },
+    {
+      "id": "RIDDLE-0026",
+      "no": 26,
+      "concept": "riddle:fish",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "water"
+      ],
+      "prompt": "Aku hidup di air, bernapas dengan insang, dan berenang dengan sirip. Apakah aku?",
+      "answer": "Ikan",
+      "aliases": [
+        "ikan"
+      ],
+      "hint": "Tubuhku sering bersisik.",
+      "explanation": "Ikan bernapas dengan insang dan berenang dengan sirip."
+    },
+    {
+      "id": "RIDDLE-0027",
+      "no": 27,
+      "concept": "riddle:bird",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "wings"
+      ],
+      "prompt": "Aku berbulu, memiliki paruh dan sayap, dan banyak jenisku dapat terbang. Apakah aku?",
+      "answer": "Burung",
+      "aliases": [
+        "burung"
+      ],
+      "hint": "Aku bertelur.",
+      "explanation": "Burung berbulu, berparuh, dan bersayap."
+    },
+    {
+      "id": "RIDDLE-0028",
+      "no": 28,
+      "concept": "riddle:snail",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "shell"
+      ],
+      "prompt": "Aku berjalan sangat lambat dan membawa rumah cangkang di punggungku. Apakah aku?",
+      "answer": "Siput",
+      "aliases": [
+        "siput"
+      ],
+      "hint": "Tubuhku lunak dan berlendir.",
+      "explanation": "Siput bergerak lambat dan memiliki cangkang di punggungnya."
+    },
+    {
+      "id": "RIDDLE-0029",
+      "no": 29,
+      "concept": "riddle:turtle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "shell"
+      ],
+      "prompt": "Aku memiliki tempurung keras, bergerak lambat di darat, dan dapat berenang pada beberapa jenis. Apakah aku?",
+      "answer": "Kura-kura",
+      "aliases": [
+        "kura-kura",
+        "kura kura"
+      ],
+      "hint": "Aku adalah reptil.",
+      "explanation": "Kura-kura memiliki tempurung keras."
+    },
+    {
+      "id": "RIDDLE-0030",
+      "no": 30,
+      "concept": "riddle:butterfly",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "insect"
+      ],
+      "prompt": "Aku dulu ulat, lalu berubah dan terbang dengan sayap berwarna indah. Apakah aku?",
+      "answer": "Kupu-kupu",
+      "aliases": [
+        "kupu-kupu",
+        "kupu kupu"
+      ],
+      "hint": "Aku mengalami metamorfosis.",
+      "explanation": "Kupu-kupu berubah dari ulat melalui metamorfosis."
+    },
+    {
+      "id": "RIDDLE-0031",
+      "no": 31,
+      "concept": "riddle:chair",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "furniture"
+      ],
+      "prompt": "Aku memiliki sandaran dan tempat duduk, dan kamu memakaiku untuk duduk. Apakah aku?",
+      "answer": "Kursi",
+      "aliases": [
+        "kursi"
+      ],
+      "hint": "Aku sering berada dekat meja.",
+      "explanation": "Kursi dipakai untuk duduk dan umumnya memiliki sandaran."
+    },
+    {
+      "id": "RIDDLE-0032",
+      "no": 32,
+      "concept": "riddle:bed",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "sleep"
+      ],
+      "prompt": "Kamu berbaring di atasku pada malam hari untuk tidur. Apakah aku?",
+      "answer": "Tempat tidur",
+      "aliases": [
+        "tempat tidur",
+        "ranjang",
+        "kasur"
+      ],
+      "hint": "Aku biasanya memiliki bantal dan selimut.",
+      "explanation": "Tempat tidur dipakai untuk berbaring dan tidur."
+    },
+    {
+      "id": "RIDDLE-0033",
+      "no": 33,
+      "concept": "riddle:door",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "entrance"
+      ],
+      "prompt": "Aku dapat dibuka dan ditutup agar orang masuk atau keluar ruangan. Apakah aku?",
+      "answer": "Pintu",
+      "aliases": [
+        "pintu"
+      ],
+      "hint": "Aku memiliki gagang.",
+      "explanation": "Pintu membuka jalan masuk dan keluar ruangan."
+    },
+    {
+      "id": "RIDDLE-0034",
+      "no": 34,
+      "concept": "riddle:window",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "glass"
+      ],
+      "prompt": "Aku terbuat dari kaca pada dinding dan membiarkan cahaya serta udara masuk. Apakah aku?",
+      "answer": "Jendela",
+      "aliases": [
+        "jendela"
+      ],
+      "hint": "Kamu dapat melihat keluar melaluiku.",
+      "explanation": "Jendela membiarkan cahaya dan udara masuk ke ruangan."
+    },
+    {
+      "id": "RIDDLE-0035",
+      "no": 35,
+      "concept": "riddle:stairs",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "home",
+        "steps"
+      ],
+      "prompt": "Aku terdiri dari undakan-undakan yang membawamu naik atau turun. Apakah aku?",
+      "answer": "Tangga",
+      "aliases": [
+        "tangga"
+      ],
+      "hint": "Aku menghubungkan dua lantai.",
+      "explanation": "Tangga terdiri dari anak tangga untuk naik dan turun."
+    },
+    {
+      "id": "RIDDLE-0036",
+      "no": 36,
+      "concept": "riddle:bridge",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "travel",
+        "river"
+      ],
+      "prompt": "Aku membentang di atas sungai atau jurang agar orang dan kendaraan dapat menyeberang. Apakah aku?",
+      "answer": "Jembatan",
+      "aliases": [
+        "jembatan"
+      ],
+      "hint": "Aku menghubungkan dua sisi.",
+      "explanation": "Jembatan membantu menyeberangi sungai atau jurang."
+    },
+    {
+      "id": "RIDDLE-0037",
+      "no": 37,
+      "concept": "riddle:road",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "land"
+      ],
+      "prompt": "Kendaraan berjalan di atasku untuk pergi dari satu tempat ke tempat lain. Apakah aku?",
+      "answer": "Jalan",
+      "aliases": [
+        "jalan",
+        "jalan raya"
+      ],
+      "hint": "Aku dapat terbuat dari aspal.",
+      "explanation": "Jalan adalah jalur untuk kendaraan dan pejalan kaki."
+    },
+    {
+      "id": "RIDDLE-0038",
+      "no": 38,
+      "concept": "riddle:train",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "rail"
+      ],
+      "prompt": "Aku berjalan di atas rel dan menarik gerbong panjang. Apakah aku?",
+      "answer": "Kereta api",
+      "aliases": [
+        "kereta api",
+        "kereta"
+      ],
+      "hint": "Aku berhenti di stasiun.",
+      "explanation": "Kereta api berjalan di rel dan menarik gerbong."
+    },
+    {
+      "id": "RIDDLE-0039",
+      "no": 39,
+      "concept": "riddle:bicycle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "wheels"
+      ],
+      "prompt": "Aku memiliki dua roda dan bergerak ketika pengendaranya mengayuh pedal. Apakah aku?",
+      "answer": "Sepeda",
+      "aliases": [
+        "sepeda"
+      ],
+      "hint": "Aku memiliki setang dan sadel.",
+      "explanation": "Sepeda bergerak dengan kayuhan pedal pada dua rodanya."
+    },
+    {
+      "id": "RIDDLE-0040",
+      "no": 40,
+      "concept": "riddle:boat",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "water"
+      ],
+      "prompt": "Aku mengapung di air dan membawa orang menyeberangi danau atau laut. Apakah aku?",
+      "answer": "Perahu",
+      "aliases": [
+        "perahu",
+        "kapal kecil"
+      ],
+      "hint": "Aku dapat digerakkan dayung, layar, atau mesin.",
+      "explanation": "Perahu mengapung dan membawa orang di atas air."
+    },
+    {
+      "id": "RIDDLE-0041",
+      "no": 41,
+      "concept": "riddle:airplane",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "air"
+      ],
+      "prompt": "Aku memiliki sayap dan mesin, lalu membawa penumpang terbang di langit. Apakah aku?",
+      "answer": "Pesawat",
+      "aliases": [
+        "pesawat",
+        "pesawat terbang"
+      ],
+      "hint": "Aku lepas landas dari bandara.",
+      "explanation": "Pesawat terbang membawa penumpang melalui udara."
+    },
+    {
+      "id": "RIDDLE-0042",
+      "no": 42,
+      "concept": "riddle:umbrella",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "rain",
+        "object"
+      ],
+      "prompt": "Aku terbuka di atas kepalamu untuk melindungimu dari hujan. Apakah aku?",
+      "answer": "Payung",
+      "aliases": [
+        "payung"
+      ],
+      "hint": "Aku dapat dilipat.",
+      "explanation": "Payung melindungi pemakainya dari hujan."
+    },
+    {
+      "id": "RIDDLE-0043",
+      "no": 43,
+      "concept": "riddle:shoes",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing",
+        "feet"
+      ],
+      "prompt": "Kamu memakaiku di kaki; aku menutup jari dan tumitmu dan sering diikat dengan tali. Apakah aku?",
+      "answer": "Sepatu",
+      "aliases": [
+        "sepatu"
+      ],
+      "hint": "Aku biasanya sepasang dan dipakai dengan kaus kaki.",
+      "explanation": "Sepatu dipakai di kaki untuk berjalan."
+    },
+    {
+      "id": "RIDDLE-0044",
+      "no": 44,
+      "concept": "riddle:hat",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing",
+        "head"
+      ],
+      "prompt": "Aku dipakai di kepala untuk melindungi dari matahari atau melengkapi pakaian. Apakah aku?",
+      "answer": "Topi",
+      "aliases": [
+        "topi"
+      ],
+      "hint": "Aku dapat memiliki pinggiran lebar.",
+      "explanation": "Topi dipakai di kepala."
+    },
+    {
+      "id": "RIDDLE-0045",
+      "no": 45,
+      "concept": "riddle:gloves",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "clothing",
+        "hands"
+      ],
+      "prompt": "Aku memiliki tempat untuk setiap jari dan menghangatkan tangan. Apakah aku?",
+      "answer": "Sarung tangan",
+      "aliases": [
+        "sarung tangan"
+      ],
+      "hint": "Aku biasanya sepasang.",
+      "explanation": "Sarung tangan menutupi tangan dan jari."
+    },
+    {
+      "id": "RIDDLE-0046",
+      "no": 46,
+      "concept": "riddle:glasses",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "eyes",
+        "glass"
+      ],
+      "prompt": "Aku bertengger di hidung dan membantu mata melihat lebih jelas. Apakah aku?",
+      "answer": "Kacamata",
+      "aliases": [
+        "kacamata"
+      ],
+      "hint": "Aku memiliki dua lensa.",
+      "explanation": "Kacamata membantu penglihatan dengan lensanya."
+    },
+    {
+      "id": "RIDDLE-0047",
+      "no": 47,
+      "concept": "riddle:scissors",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool",
+        "cutting"
+      ],
+      "prompt": "Aku memiliki dua bilah tajam yang membuka dan menutup untuk memotong kertas. Apakah aku?",
+      "answer": "Gunting",
+      "aliases": [
+        "gunting"
+      ],
+      "hint": "Aku memiliki dua lubang pegangan.",
+      "explanation": "Gunting memotong dengan dua bilah tajam."
+    },
+    {
+      "id": "RIDDLE-0048",
+      "no": 48,
+      "concept": "riddle:pencil",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "school",
+        "writing"
+      ],
+      "prompt": "Aku terbuat dari kayu dan grafit, dan kamu memakaiku untuk menulis atau menggambar. Apakah aku?",
+      "answer": "Pensil",
+      "aliases": [
+        "pensil"
+      ],
+      "hint": "Ujungku perlu diraut.",
+      "explanation": "Pensil menulis dengan ujung grafitnya."
+    },
+    {
+      "id": "RIDDLE-0049",
+      "no": 49,
+      "concept": "riddle:paper",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "school",
+        "material"
+      ],
+      "prompt": "Aku tipis dan rata, dan kata atau gambar dapat ditulis di permukaanku. Apakah aku?",
+      "answer": "Kertas",
+      "aliases": [
+        "kertas"
+      ],
+      "hint": "Aku dibuat dari serat tumbuhan.",
+      "explanation": "Kertas adalah lembaran tipis untuk menulis dan menggambar."
+    },
+    {
+      "id": "RIDDLE-0050",
+      "no": 50,
+      "concept": "riddle:envelope",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "mail",
+        "paper"
+      ],
+      "prompt": "Surat dimasukkan ke dalamku sebelum dikirim, lalu aku disegel. Apakah aku?",
+      "answer": "Amplop",
+      "aliases": [
+        "amplop"
+      ],
+      "hint": "Alamat ditulis di bagian depanku.",
+      "explanation": "Amplop membungkus surat yang akan dikirim."
+    },
+    {
+      "id": "RIDDLE-0051",
+      "no": 51,
+      "concept": "riddle:bottle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "container"
+      ],
+      "prompt": "Aku memiliki leher sempit dan tutup, dan aku menyimpan air atau minuman. Apakah aku?",
+      "answer": "Botol",
+      "aliases": [
+        "botol"
+      ],
+      "hint": "Aku dapat terbuat dari kaca atau plastik.",
+      "explanation": "Botol menyimpan cairan dan memiliki tutup."
+    },
+    {
+      "id": "RIDDLE-0052",
+      "no": 52,
+      "concept": "riddle:teapot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "kitchen",
+        "tea"
+      ],
+      "prompt": "Aku memiliki cerat dan pegangan, dan aku dipakai menyeduh serta menuang teh. Apakah aku?",
+      "answer": "Teko",
+      "aliases": [
+        "teko",
+        "teko teh"
+      ],
+      "hint": "Aku sering berada di meja makan.",
+      "explanation": "Teko dipakai menyeduh dan menuang teh."
+    },
+    {
+      "id": "RIDDLE-0053",
+      "no": 53,
+      "concept": "riddle:spoon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "eating"
+      ],
+      "prompt": "Aku memiliki cekungan kecil di ujung dan dipakai mengambil sup atau nasi. Apakah aku?",
+      "answer": "Sendok",
+      "aliases": [
+        "sendok"
+      ],
+      "hint": "Aku pasangan garpu di meja makan.",
+      "explanation": "Sendok dipakai mengambil makanan cair atau lunak."
+    },
+    {
+      "id": "RIDDLE-0054",
+      "no": 54,
+      "concept": "riddle:fork",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "eating"
+      ],
+      "prompt": "Aku memiliki gigi-gigi kecil di ujung dan dipakai menusuk makanan. Apakah aku?",
+      "answer": "Garpu",
+      "aliases": [
+        "garpu"
+      ],
+      "hint": "Aku pasangan sendok.",
+      "explanation": "Garpu menusuk makanan dengan gigi kecilnya."
+    },
+    {
+      "id": "RIDDLE-0055",
+      "no": 55,
+      "concept": "riddle:broom",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "cleaning"
+      ],
+      "prompt": "Aku memiliki gagang panjang dan serat di ujung untuk menyapu lantai. Apakah aku?",
+      "answer": "Sapu",
+      "aliases": [
+        "sapu"
+      ],
+      "hint": "Aku mengumpulkan debu dan kotoran.",
+      "explanation": "Sapu dipakai membersihkan lantai."
+    },
+    {
+      "id": "RIDDLE-0056",
+      "no": 56,
+      "concept": "riddle:soap",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "bathroom",
+        "cleaning"
+      ],
+      "prompt": "Aku berbusa ketika terkena air dan membantu membersihkan kulit dari kotoran. Apakah aku?",
+      "answer": "Sabun",
+      "aliases": [
+        "sabun"
+      ],
+      "hint": "Aku dipakai saat mandi atau mencuci tangan.",
+      "explanation": "Sabun berbusa dan membantu membersihkan kulit."
+    },
+    {
+      "id": "RIDDLE-0057",
+      "no": 57,
+      "concept": "riddle:toothbrush",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "bathroom",
+        "teeth"
+      ],
+      "prompt": "Aku memiliki bulu sikat kecil dan dipakai membersihkan gigi. Apakah aku?",
+      "answer": "Sikat gigi",
+      "aliases": [
+        "sikat gigi"
+      ],
+      "hint": "Aku dipakai bersama pasta gigi.",
+      "explanation": "Sikat gigi membersihkan gigi dengan bulu sikatnya."
+    },
+    {
+      "id": "RIDDLE-0058",
+      "no": 58,
+      "concept": "riddle:comb",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "hair",
+        "grooming"
+      ],
+      "prompt": "Aku memiliki gigi-gigi rapat untuk merapikan rambut. Apakah aku?",
+      "answer": "Sisir",
+      "aliases": [
+        "sisir"
+      ],
+      "hint": "Aku dipakai sesudah mandi atau sebelum pergi.",
+      "explanation": "Sisir merapikan rambut dengan gigi-giginya."
+    },
+    {
+      "id": "RIDDLE-0059",
+      "no": 59,
+      "concept": "riddle:pillow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sleep",
+        "soft"
+      ],
+      "prompt": "Aku lembut dan menopang kepalamu ketika tidur. Apakah aku?",
+      "answer": "Bantal",
+      "aliases": [
+        "bantal"
+      ],
+      "hint": "Aku berada di tempat tidur.",
+      "explanation": "Bantal menopang kepala saat tidur."
+    },
+    {
+      "id": "RIDDLE-0060",
+      "no": 60,
+      "concept": "riddle:blanket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sleep",
+        "warm"
+      ],
+      "prompt": "Aku menutupi tubuhmu di tempat tidur agar tetap hangat. Apakah aku?",
+      "answer": "Selimut",
+      "aliases": [
+        "selimut"
+      ],
+      "hint": "Aku terbuat dari kain tebal atau lembut.",
+      "explanation": "Selimut menjaga tubuh tetap hangat saat tidur."
+    },
+    {
+      "id": "RIDDLE-0061",
+      "no": 61,
+      "concept": "riddle:mobile-phone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "communication"
+      ],
+      "prompt": "Aku memiliki layar dan dapat dipakai menelepon, mengirim pesan, dan membuka internet. Apakah aku?",
+      "answer": "Telepon genggam",
+      "aliases": [
+        "telepon genggam",
+        "ponsel",
+        "hp",
+        "handphone",
+        "smartphone"
+      ],
+      "hint": "Aku dibawa di saku.",
+      "explanation": "Telepon genggam dipakai berkomunikasi dan membuka internet."
+    },
+    {
+      "id": "RIDDLE-0062",
+      "no": 62,
+      "concept": "riddle:camera",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "photo"
+      ],
+      "prompt": "Aku menangkap cahaya untuk membuat foto. Apakah aku?",
+      "answer": "Kamera",
+      "aliases": [
+        "kamera"
+      ],
+      "hint": "Aku memiliki lensa.",
+      "explanation": "Kamera membuat foto dengan menangkap cahaya."
+    },
+    {
+      "id": "RIDDLE-0063",
+      "no": 63,
+      "concept": "riddle:television",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "screen"
+      ],
+      "prompt": "Aku memiliki layar besar dan menampilkan acara, film, serta berita di rumah. Apakah aku?",
+      "answer": "Televisi",
+      "aliases": [
+        "televisi",
+        "tv"
+      ],
+      "hint": "Aku dikendalikan dengan remote.",
+      "explanation": "Televisi menampilkan acara dan film pada layarnya."
+    },
+    {
+      "id": "RIDDLE-0064",
+      "no": 64,
+      "concept": "riddle:keyboard",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "technology",
+        "computer"
+      ],
+      "prompt": "Aku memiliki banyak tombol huruf dan angka untuk mengetik ke komputer. Apakah aku?",
+      "answer": "Papan ketik",
+      "aliases": [
+        "papan ketik",
+        "keyboard"
+      ],
+      "hint": "Aku berada di depan monitor.",
+      "explanation": "Papan ketik dipakai memasukkan huruf dan angka ke komputer."
+    },
+    {
+      "id": "RIDDLE-0065",
+      "no": 65,
+      "concept": "riddle:battery",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "technology",
+        "energy"
+      ],
+      "prompt": "Aku menyimpan energi listrik dan memberi daya pada senter atau remote. Apakah aku?",
+      "answer": "Baterai",
+      "aliases": [
+        "baterai",
+        "batre"
+      ],
+      "hint": "Aku dapat habis dan perlu diganti atau diisi ulang.",
+      "explanation": "Baterai menyimpan energi listrik untuk perangkat."
+    },
+    {
+      "id": "RIDDLE-0066",
+      "no": 66,
+      "concept": "riddle:lamp",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "light"
+      ],
+      "prompt": "Aku menyala ketika listrik mengalir dan menerangi ruangan pada malam hari. Apakah aku?",
+      "answer": "Lampu",
+      "aliases": [
+        "lampu",
+        "bola lampu"
+      ],
+      "hint": "Aku sering dipasang di langit-langit.",
+      "explanation": "Lampu menghasilkan cahaya untuk menerangi ruangan."
+    },
+    {
+      "id": "RIDDLE-0067",
+      "no": 67,
+      "concept": "riddle:fan",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "air"
+      ],
+      "prompt": "Baling-balingku berputar untuk meniupkan udara dan membuat ruangan terasa sejuk. Apakah aku?",
+      "answer": "Kipas angin",
+      "aliases": [
+        "kipas angin",
+        "kipas"
+      ],
+      "hint": "Aku dapat berdiri di lantai atau tergantung di langit-langit.",
+      "explanation": "Kipas angin meniupkan udara dengan baling-balingnya."
+    },
+    {
+      "id": "RIDDLE-0068",
+      "no": 68,
+      "concept": "riddle:refrigerator",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "kitchen",
+        "cold"
+      ],
+      "prompt": "Aku menjaga makanan tetap dingin agar tidak cepat rusak. Apakah aku?",
+      "answer": "Kulkas",
+      "aliases": [
+        "kulkas",
+        "lemari es"
+      ],
+      "hint": "Aku memiliki pintu dan rak di dalam.",
+      "explanation": "Kulkas mendinginkan makanan agar lebih awet."
+    },
+    {
+      "id": "RIDDLE-0069",
+      "no": 69,
+      "concept": "riddle:oven",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "kitchen",
+        "heat"
+      ],
+      "prompt": "Aku adalah ruang tertutup yang dipanaskan untuk memanggang roti atau kue. Apakah aku?",
+      "answer": "Oven",
+      "aliases": [
+        "oven"
+      ],
+      "hint": "Aku sering menjadi bagian dari kompor.",
+      "explanation": "Oven memanggang makanan dengan panas di ruang tertutup."
+    },
+    {
+      "id": "RIDDLE-0070",
+      "no": 70,
+      "concept": "riddle:guitar",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "music",
+        "strings"
+      ],
+      "prompt": "Aku memiliki enam senar dan badan kayu yang lebih besar daripada alat petik kecil dari Hawaii, dan dimainkan dengan memetik senarku. Apakah aku?",
+      "answer": "Gitar",
+      "aliases": [
+        "gitar"
+      ],
+      "hint": "Aku sering mengiringi lagu dan senarku ada enam.",
+      "explanation": "Gitar dimainkan dengan memetik atau menggenjreng senarnya."
+    },
+    {
+      "id": "RIDDLE-0071",
+      "no": 71,
+      "concept": "riddle:drum",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "music",
+        "percussion"
+      ],
+      "prompt": "Aku berbunyi ketika kulit atau permukaanku dipukul dengan tangan atau stik. Apakah aku?",
+      "answer": "Drum",
+      "aliases": [
+        "drum",
+        "gendang"
+      ],
+      "hint": "Aku memberi irama dalam musik.",
+      "explanation": "Drum berbunyi ketika dipukul."
+    },
+    {
+      "id": "RIDDLE-0072",
+      "no": 72,
+      "concept": "riddle:piano",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "music",
+        "keys"
+      ],
+      "prompt": "Aku memiliki tuts hitam dan putih yang ditekan untuk menghasilkan nada. Apakah aku?",
+      "answer": "Piano",
+      "aliases": [
+        "piano"
+      ],
+      "hint": "Aku adalah alat musik besar.",
+      "explanation": "Piano menghasilkan nada ketika tutsnya ditekan."
+    },
+    {
+      "id": "RIDDLE-0073",
+      "no": 73,
+      "concept": "riddle:ball",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sport",
+        "round"
+      ],
+      "prompt": "Aku bundar dan dapat ditendang, dilempar, atau dipantulkan dalam permainan. Apakah aku?",
+      "answer": "Bola",
+      "aliases": [
+        "bola"
+      ],
+      "hint": "Aku dipakai di lapangan dan di ring basket.",
+      "explanation": "Bola berbentuk bundar dan dipakai dalam banyak permainan."
+    },
+    {
+      "id": "RIDDLE-0074",
+      "no": 74,
+      "concept": "riddle:kite",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "toy",
+        "wind"
+      ],
+      "prompt": "Aku terbuat dari rangka ringan berlapis kertas atau plastik dan terbang ketika ditarik benang melawan angin. Apakah aku?",
+      "answer": "Layang-layang",
+      "aliases": [
+        "layang-layang",
+        "layangan"
+      ],
+      "hint": "Aku dimainkan di lapangan terbuka.",
+      "explanation": "Layang-layang terbang karena angin dan kendali benangnya."
+    },
+    {
+      "id": "RIDDLE-0075",
+      "no": 75,
+      "concept": "riddle:balloon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "toy",
+        "air"
+      ],
+      "prompt": "Aku mengembang ketika ditiup, dapat melayang, dan meletus jika ditusuk jarum. Apakah aku?",
+      "answer": "Balon",
+      "aliases": [
+        "balon"
+      ],
+      "hint": "Aku sering ada di pesta ulang tahun.",
+      "explanation": "Balon mengembang oleh udara dan dapat meletus jika ditusuk."
+    },
+    {
+      "id": "RIDDLE-0076",
+      "no": 76,
+      "concept": "riddle:snow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "cold"
+      ],
+      "prompt": "Aku jatuh dari langit sebagai kristal es putih dan menutupi tanah pada musim dingin. Apakah aku?",
+      "answer": "Salju",
+      "aliases": [
+        "salju"
+      ],
+      "hint": "Aku terasa dingin dan dapat dibentuk menjadi boneka putih.",
+      "explanation": "Salju adalah kristal es yang jatuh dari langit."
+    },
+    {
+      "id": "RIDDLE-0077",
+      "no": 77,
+      "concept": "riddle:rainbow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 3,
+      "tags": [
+        "sky",
+        "color"
+      ],
+      "prompt": "Aku muncul sebagai lengkungan warna ketika cahaya Matahari melewati tetes air hujan. Apakah aku?",
+      "answer": "Pelangi",
+      "aliases": [
+        "pelangi"
+      ],
+      "hint": "Aku terlihat sesudah atau saat hujan ringan.",
+      "explanation": "Pelangi terbentuk dari cahaya Matahari di dalam tetes air."
+    },
+    {
+      "id": "RIDDLE-0078",
+      "no": 78,
+      "concept": "riddle:lightning",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 4,
+      "tags": [
+        "weather",
+        "electric"
+      ],
+      "prompt": "Aku adalah kilatan cahaya terang di langit saat badai dan diikuti suara guntur. Apakah aku?",
+      "answer": "Petir",
+      "aliases": [
+        "petir",
+        "kilat"
+      ],
+      "hint": "Aku adalah pelepasan listrik di atmosfer.",
+      "explanation": "Petir adalah kilatan listrik di langit yang diikuti guntur."
+    },
+    {
+      "id": "RIDDLE-0079",
+      "no": 79,
+      "concept": "riddle:silence",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 5,
+      "tags": [
+        "sound",
+        "abstract"
+      ],
+      "prompt": "Aku ada ketika tidak ada suara, tetapi menyebut namaku dapat memecahkanku. Apakah aku?",
+      "answer": "Keheningan",
+      "aliases": [
+        "keheningan",
+        "kesunyian",
+        "diam"
+      ],
+      "hint": "Aku adalah keadaan tanpa bunyi.",
+      "explanation": "Keheningan adalah ketiadaan suara, dan berbicara memecahkannya."
+    },
+    {
+      "id": "RIDDLE-0080",
+      "no": 80,
+      "concept": "riddle:tomorrow",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 5,
+      "tags": [
+        "time",
+        "abstract"
+      ],
+      "prompt": "Aku selalu datang sesudah hari ini, tetapi ketika aku tiba namaku berubah menjadi hari ini. Apakah aku?",
+      "answer": "Besok",
+      "aliases": [
+        "besok",
+        "hari esok"
+      ],
+      "hint": "Aku adalah hari berikutnya.",
+      "explanation": "Besok menjadi hari ini ketika hari itu tiba."
+    },
+    {
+      "id": "RIDDLE-0081",
+      "no": 81,
+      "concept": "riddle:needle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku punya lubang seperti mata tetapi tidak bisa melihat, dan aku menarik benang menembus kain. Apakah aku?",
+      "answer": "Jarum",
+      "aliases": [
+        "jarum"
+      ],
+      "hint": "Aku tipis dan tajam, dengan lubang kecil di satu ujung.",
+      "explanation": "Aku dipakai untuk menjahit."
+    },
+    {
+      "id": "RIDDLE-0082",
+      "no": 82,
+      "concept": "riddle:anchor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sea"
+      ],
+      "prompt": "Aku diturunkan dari kapal untuk menahannya di tempat, lalu diangkat saat kapal berlayar. Apakah aku?",
+      "answer": "Jangkar",
+      "aliases": [
+        "jangkar"
+      ],
+      "hint": "Aku berat dan sering berbentuk dengan lengan melengkung.",
+      "explanation": "Aku beristirahat di dasar laut."
+    },
+    {
+      "id": "RIDDLE-0083",
+      "no": 83,
+      "concept": "riddle:hammer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Aku diayunkan untuk menancapkan paku ke kayu, tetapi aku tidak pernah membangun apa pun sendiri. Apakah aku?",
+      "answer": "Palu",
+      "aliases": [
+        "palu"
+      ],
+      "hint": "Salah satu ujungku rata dan berat.",
+      "explanation": "Tukang kayu memegang gagangku."
+    },
+    {
+      "id": "RIDDLE-0084",
+      "no": 84,
+      "concept": "riddle:coin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Aku bulat, terbuat dari logam, dan orang menukarku untuk barang kecil. Apakah aku?",
+      "answer": "Koin",
+      "aliases": [
+        "koin"
+      ],
+      "hint": "Aku bisa dilempar untuk membuat pilihan.",
+      "explanation": "Aku sering memiliki angka di satu sisi."
+    },
+    {
+      "id": "RIDDLE-0085",
+      "no": 85,
+      "concept": "riddle:footprint",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku muncul setelah seseorang berjalan di pasir basah, tetapi aku tidak pernah melangkah. Apakah aku?",
+      "answer": "Jejak kaki",
+      "aliases": [
+        "jejak kaki"
+      ],
+      "hint": "Aku menunjukkan bentuk telapak dan jari.",
+      "explanation": "Aku hilang saat ombak menyapuku."
+    },
+    {
+      "id": "RIDDLE-0086",
+      "no": 86,
+      "concept": "riddle:dream",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "mind"
+      ],
+      "prompt": "Aku datang saat kamu tidur dan hilang saat kamu bangun. Apakah aku?",
+      "answer": "Mimpi",
+      "aliases": [
+        "mimpi"
+      ],
+      "hint": "Orang kadang mencoba mengingatku pada pagi hari.",
+      "explanation": "Aku bisa terasa nyata tetapi terjadi dalam pikiranmu."
+    },
+    {
+      "id": "RIDDLE-0087",
+      "no": 87,
+      "concept": "riddle:name",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "word"
+      ],
+      "prompt": "Semua orang memilikiku, orang menyebutku dengan suara keras, tetapi aku bukan manusia. Apakah aku?",
+      "answer": "Nama",
+      "aliases": [
+        "nama"
+      ],
+      "hint": "Aku bisa diberikan sejak lahir.",
+      "explanation": "Aku ditulis di buku sekolahmu."
+    },
+    {
+      "id": "RIDDLE-0088",
+      "no": 88,
+      "concept": "riddle:alphabet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Aku memiliki huruf dari pertama sampai terakhir, dan setiap kata meminjam bagian dariku. Apakah aku?",
+      "answer": "Alfabet",
+      "aliases": [
+        "alfabet",
+        "abjad"
+      ],
+      "hint": "Dalam bahasa Inggris aku memiliki dua puluh enam anggota.",
+      "explanation": "Anak-anak menyanyikanku secara berurutan."
+    },
+    {
+      "id": "RIDDLE-0089",
+      "no": 89,
+      "concept": "riddle:dictionary",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "book"
+      ],
+      "prompt": "Aku menjelaskan kata dengan kata lain, disusun dari A sampai Z. Apakah aku?",
+      "answer": "Kamus",
+      "aliases": [
+        "kamus"
+      ],
+      "hint": "Halamanku penuh dengan definisi.",
+      "explanation": "Buka aku saat ada kata yang tidak dikenal."
+    },
+    {
+      "id": "RIDDLE-0090",
+      "no": 90,
+      "concept": "riddle:thermometer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Aku naik saat panas dan turun saat dingin, tetapi kakiku tidak pernah bergerak. Apakah aku?",
+      "answer": "Termometer",
+      "aliases": [
+        "termometer"
+      ],
+      "hint": "Dokter dan stasiun cuaca sama-sama memakaiku.",
+      "explanation": "Aku memiliki angka dan skala."
+    },
+    {
+      "id": "RIDDLE-0091",
+      "no": 91,
+      "concept": "riddle:magnet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Aku menarik besi ke arahku tanpa tangan atau tali. Apakah aku?",
+      "answer": "Magnet",
+      "aliases": [
+        "magnet"
+      ],
+      "hint": "Klip kertas menempel padaku.",
+      "explanation": "Aku memiliki dua kutub."
+    },
+    {
+      "id": "RIDDLE-0092",
+      "no": 92,
+      "concept": "riddle:rocket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Aku melesat ke atas dengan api di bawahku dan membawa manusia atau satelit ke luar angkasa. Apakah aku?",
+      "answer": "Roket",
+      "aliases": [
+        "roket"
+      ],
+      "hint": "Aku bisa meninggalkan atmosfer Bumi.",
+      "explanation": "Aku diluncurkan dari landasan."
+    },
+    {
+      "id": "RIDDLE-0093",
+      "no": 93,
+      "concept": "riddle:submarine",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "sea"
+      ],
+      "prompt": "Aku berjalan di bawah ombak dengan manusia di dalamku, lalu naik ke permukaan. Apakah aku?",
+      "answer": "Kapal selam",
+      "aliases": [
+        "kapal selam"
+      ],
+      "hint": "Aku bisa tinggal di bawah air untuk waktu lama.",
+      "explanation": "Aku memiliki periskop dalam cerita lama."
+    },
+    {
+      "id": "RIDDLE-0094",
+      "no": 94,
+      "concept": "riddle:elevator",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "building"
+      ],
+      "prompt": "Aku membawa orang naik dan turun di dalam gedung tinggi tanpa tangga. Apakah aku?",
+      "answer": "Lift",
+      "aliases": [
+        "lift",
+        "elevator"
+      ],
+      "hint": "Pintuku bergeser terbuka di setiap lantai.",
+      "explanation": "Kamu menekan tombol untuk memanggilku."
+    },
+    {
+      "id": "RIDDLE-0095",
+      "no": 95,
+      "concept": "riddle:wheel",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku bulat, aku menggelinding, dan gerobak serta mobil bergantung padaku. Apakah aku?",
+      "answer": "Roda",
+      "aliases": [
+        "roda"
+      ],
+      "hint": "Sepeda memiliki dua dariku.",
+      "explanation": "Aku berputar mengelilingi poros."
+    },
+    {
+      "id": "RIDDLE-0096",
+      "no": 96,
+      "concept": "riddle:zipper",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Gigiku saling mengunci saat penarik kecil menutupku. Apakah aku?",
+      "answer": "Ritsleting",
+      "aliases": [
+        "ritsleting",
+        "resleting"
+      ],
+      "hint": "Tarik aku ke bawah untuk membuka, ke atas untuk menutup.",
+      "explanation": "Aku menutup jaket dan tas."
+    },
+    {
+      "id": "RIDDLE-0097",
+      "no": 97,
+      "concept": "riddle:button",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 1,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku kecil dan bulat, dan aku masuk melalui lubang untuk menahan kemeja tetap tertutup. Apakah aku?",
+      "answer": "Kancing",
+      "aliases": [
+        "kancing"
+      ],
+      "hint": "Aku juga bisa ditekan pada mesin, tetapi petunjuk ini tentang pakaian.",
+      "explanation": "Aku dijahit pada kain."
+    },
+    {
+      "id": "RIDDLE-0098",
+      "no": 98,
+      "concept": "riddle:tongue",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku membantumu merasakan makanan dan membentuk kata, tetapi aku tidak pernah meninggalkan mulutmu lama-lama. Apakah aku?",
+      "answer": "Lidah",
+      "aliases": [
+        "lidah"
+      ],
+      "hint": "Rasa manis dan asin diketahui dengan bantuanku.",
+      "explanation": "Aku adalah otot."
+    },
+    {
+      "id": "RIDDLE-0099",
+      "no": 99,
+      "concept": "riddle:breath",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Kamu menghirupku dan mengeluarkanku sepanjang hari, tetapi kamu jarang menyadariku. Apakah aku?",
+      "answer": "Napas",
+      "aliases": [
+        "napas",
+        "nafas"
+      ],
+      "hint": "Menahanku sulit dilakukan lebih dari waktu singkat.",
+      "explanation": "Aku bisa membuat cermin dingin berembun."
+    },
+    {
+      "id": "RIDDLE-0100",
+      "no": 100,
+      "concept": "riddle:calendar",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "time"
+      ],
+      "prompt": "Aku menunjukkan hari, minggu, dan bulan, dan aku berubah setiap tahun. Apakah aku?",
+      "answer": "Kalender",
+      "aliases": [
+        "kalender"
+      ],
+      "hint": "Aku tergantung di dinding atau tinggal di ponsel.",
+      "explanation": "Orang menandai ulang tahun padaku."
+    },
+    {
+      "id": "RIDDLE-0101",
+      "no": 101,
+      "concept": "riddle:table",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Permukaanku datar dan berkaki, dan hidangan disajikan di atasku. Apakah aku?",
+      "answer": "Meja",
+      "aliases": [
+        "meja"
+      ],
+      "hint": "Beberapa kursi ditarik mengelilingiku untuk makan bersama.",
+      "explanation": "Permukaan datar berkaki dipakai untuk makan dan bekerja."
+    },
+    {
+      "id": "RIDDLE-0102",
+      "no": 102,
+      "concept": "riddle:sofa",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku tempat duduk panjang berbusa di ruang keluarga, cukup untuk beberapa orang sekaligus. Apakah aku?",
+      "answer": "Sofa",
+      "aliases": [
+        "sofa"
+      ],
+      "hint": "Aku sering menghadap televisi.",
+      "explanation": "Sofa adalah tempat duduk panjang berlapis busa untuk beberapa orang."
+    },
+    {
+      "id": "RIDDLE-0103",
+      "no": 103,
+      "concept": "riddle:wardrobe",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku perabot tinggi berpintu, dan kemeja serta gaun digantung di dalamku. Apakah aku?",
+      "answer": "Lemari pakaian",
+      "aliases": [
+        "lemari pakaian",
+        "lemari"
+      ],
+      "hint": "Batang di dalamku menahan deretan gantungan berjajar.",
+      "explanation": "Lemari pakaian menyimpan baju yang digantung di balik pintu."
+    },
+    {
+      "id": "RIDDLE-0104",
+      "no": 104,
+      "concept": "riddle:bookshelf",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Deretan jilid bacaan berdiri tegak di tingkat-tingkatku di ruang belajar atau perpustakaan. Apakah aku?",
+      "answer": "Rak buku",
+      "aliases": [
+        "rak buku"
+      ],
+      "hint": "Punggung jilid-jilid berjajar menghadap keluar di tingkatku.",
+      "explanation": "Rak buku memiliki tingkat untuk menyimpan buku."
+    },
+    {
+      "id": "RIDDLE-0105",
+      "no": 105,
+      "concept": "riddle:curtain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku kain yang tergantung di sisi jendela, ditutup untuk privasi dan keteduhan. Apakah aku?",
+      "answer": "Gorden",
+      "aliases": [
+        "gorden",
+        "tirai"
+      ],
+      "hint": "Aku bergeser di sepanjang batang.",
+      "explanation": "Gorden menutupi jendela untuk privasi dan mengatur cahaya."
+    },
+    {
+      "id": "RIDDLE-0106",
+      "no": 106,
+      "concept": "riddle:carpet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku penutup tebal dan lembut yang dibentangkan di lantai, hangat di telapak kaki. Apakah aku?",
+      "answer": "Karpet",
+      "aliases": [
+        "karpet",
+        "permadani"
+      ],
+      "hint": "Aku bisa menutupi sebagian besar ruangan.",
+      "explanation": "Karpet adalah penutup lantai tekstil yang tebal."
+    },
+    {
+      "id": "RIDDLE-0107",
+      "no": 107,
+      "concept": "riddle:bathtub",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku wadah besar yang diisi air agar seluruh tubuh bisa berendam di dalamku. Apakah aku?",
+      "answer": "Bak mandi",
+      "aliases": [
+        "bak mandi"
+      ],
+      "hint": "Aku terpasang tetap di ruang bilas.",
+      "explanation": "Bak mandi menampung air untuk merendam seluruh tubuh."
+    },
+    {
+      "id": "RIDDLE-0108",
+      "no": 108,
+      "concept": "riddle:shower",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Air menyembur turun dari atas saat kamu berdiri dan membersihkan badan. Apakah aku?",
+      "answer": "Pancuran",
+      "aliases": [
+        "pancuran",
+        "shower",
+        "kepala pancuran"
+      ],
+      "hint": "Wajah bundarku dipenuhi banyak lubang kecil.",
+      "explanation": "Pancuran menyemprotkan air ke orang yang berdiri."
+    },
+    {
+      "id": "RIDDLE-0109",
+      "no": 109,
+      "concept": "riddle:toilet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku punya dudukan dan mangkuk berisi air, dan aku membilas kotoran lewat pipa. Apakah aku?",
+      "answer": "Kloset",
+      "aliases": [
+        "kloset",
+        "toilet"
+      ],
+      "hint": "Tangki di belakangku terisi lagi sesudah bilasan.",
+      "explanation": "Kloset membilas kotoran manusia ke saluran pipa."
+    },
+    {
+      "id": "RIDDLE-0110",
+      "no": 110,
+      "concept": "riddle:sink",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku cekungan tetap berlubang pembuangan di bawah keran, tempat membilas tangan dan piring. Apakah aku?",
+      "answer": "Wastafel",
+      "aliases": [
+        "wastafel"
+      ],
+      "hint": "Air mengalir ke dalamku dari keran.",
+      "explanation": "Wastafel adalah cekungan berbuangan untuk mencuci."
+    },
+    {
+      "id": "RIDDLE-0111",
+      "no": 111,
+      "concept": "riddle:faucet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Kamu memutar peganganku dan air mulai atau berhenti mengalir ke cekungan. Apakah aku?",
+      "answer": "Keran",
+      "aliases": [
+        "keran"
+      ],
+      "hint": "Mulutku mengarah ke bawah menuju cekungan.",
+      "explanation": "Keran mengatur aliran air dari pipa."
+    },
+    {
+      "id": "RIDDLE-0112",
+      "no": 112,
+      "concept": "riddle:bucket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku wadah terbuka berpegangan, dipakai membawa air atau pasir. Apakah aku?",
+      "answer": "Ember",
+      "aliases": [
+        "ember",
+        "timba"
+      ],
+      "hint": "Pegangan melengkungku terangkat di atas bibirku saat dibawa.",
+      "explanation": "Ember adalah wadah berpegangan untuk membawa cairan atau bahan lepas."
+    },
+    {
+      "id": "RIDDLE-0113",
+      "no": 113,
+      "concept": "riddle:mop",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Helai atau kepala kainku dibasahi agar aku bisa mencuci lantai yang kotor. Apakah aku?",
+      "answer": "Pel",
+      "aliases": [
+        "pel",
+        "alat pel"
+      ],
+      "hint": "Aku bekerja bersama wadah air sabun.",
+      "explanation": "Pel mencuci lantai dengan kepala penyerap yang basah."
+    },
+    {
+      "id": "RIDDLE-0114",
+      "no": 114,
+      "concept": "riddle:vacuum-cleaner",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku berdengung keras dan mengisap kotoran halus serta remah dari lantai ke dalam tubuhku. Apakah aku?",
+      "answer": "Penyedot debu",
+      "aliases": [
+        "penyedot debu"
+      ],
+      "hint": "Selangku menjangkau sudut ruangan.",
+      "explanation": "Penyedot debu memakai isapan untuk mengangkat debu dan kotoran."
+    },
+    {
+      "id": "RIDDLE-0115",
+      "no": 115,
+      "concept": "riddle:washing-machine",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku terisi air dan deterjen, memutar pakaianmu, lalu memerasnya hingga hampir kering. Apakah aku?",
+      "answer": "Mesin cuci",
+      "aliases": [
+        "mesin cuci"
+      ],
+      "hint": "Aku bergetar saat memeras pakaian di akhir siklus.",
+      "explanation": "Mesin cuci mencuci pakaian dengan air, deterjen, dan putaran peras."
+    },
+    {
+      "id": "RIDDLE-0116",
+      "no": 116,
+      "concept": "riddle:iron",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Alasku yang datar dan panas meluncur di atas kain untuk menghilangkan kusut. Apakah aku?",
+      "answer": "Setrika",
+      "aliases": [
+        "setrika"
+      ],
+      "hint": "Uap bisa naik dariku.",
+      "explanation": "Setrika melicinkan pakaian dengan pelat datar yang panas."
+    },
+    {
+      "id": "RIDDLE-0117",
+      "no": 117,
+      "concept": "riddle:clothes-hanger",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Kaitku menahanku di batang sementara bahuku yang miring menopang kemeja. Apakah aku?",
+      "answer": "Gantungan baju",
+      "aliases": [
+        "gantungan baju"
+      ],
+      "hint": "Aku menjaga pakaian tidak kusut saat disimpan.",
+      "explanation": "Gantungan baju menggantung pakaian pada bagian bahunya."
+    },
+    {
+      "id": "RIDDLE-0118",
+      "no": 118,
+      "concept": "riddle:trash-can",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku berdiri di sudut dengan penutup, menampung bungkus, kulit buah, dan sisa buangan lain. Apakah aku?",
+      "answer": "Tempat sampah",
+      "aliases": [
+        "tempat sampah"
+      ],
+      "hint": "Kantong di dalamku diganti saat aku penuh.",
+      "explanation": "Tempat sampah adalah wadah untuk buangan."
+    },
+    {
+      "id": "RIDDLE-0119",
+      "no": 119,
+      "concept": "riddle:ladder",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Aku bisa dipindah, punya dua sisi dan anak pijakan, disandarkan atau dibuka agar kamu bisa naik ke rak tinggi. Apakah aku?",
+      "answer": "Tangga",
+      "aliases": [
+        "tangga",
+        "tangga lipat"
+      ],
+      "hint": "Aku tidak terpasang tetap seperti undakan rumah.",
+      "explanation": "Tangga punya anak pijakan untuk naik ke tempat tinggi."
+    },
+    {
+      "id": "RIDDLE-0120",
+      "no": 120,
+      "concept": "riddle:dustpan",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku sekop datar berpegangan yang menerima hasil sapuan dari sikat. Apakah aku?",
+      "answer": "Pengki",
+      "aliases": [
+        "pengki"
+      ],
+      "hint": "Bibir tipisku menempel rata di lantai agar sapuan mudah naik.",
+      "explanation": "Pengki menampung kotoran hasil sapuan untuk dibuang."
+    },
+    {
+      "id": "RIDDLE-0121",
+      "no": 121,
+      "concept": "riddle:watering-can",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Corongku berakhir dengan kepala berlubang yang memercikkan hujan lembut ke tumbuhan kebun. Apakah aku?",
+      "answer": "Penyiram tanaman",
+      "aliases": [
+        "penyiram tanaman",
+        "gembor"
+      ],
+      "hint": "Kepala berlubangku bisa dilepas untuk aliran yang lebih deras.",
+      "explanation": "Penyiram tanaman memercikkan air ke tanaman lewat corongnya."
+    },
+    {
+      "id": "RIDDLE-0122",
+      "no": 122,
+      "concept": "riddle:screwdriver",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Ujungku masuk ke celah lurus atau silang agar kamu bisa memutar pengencang berulir masuk atau keluar. Apakah aku?",
+      "answer": "Obeng",
+      "aliases": [
+        "obeng"
+      ],
+      "hint": "Ujungku ada yang pipih dan ada yang bersilang.",
+      "explanation": "Obeng memutar sekrup dengan ujung yang cocok di kepalanya."
+    },
+    {
+      "id": "RIDDLE-0123",
+      "no": 123,
+      "concept": "riddle:wrench",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Rahangku yang bisa diatur mencengkeram mur dan baut agar bisa dikencangkan atau dilonggarkan. Apakah aku?",
+      "answer": "Kunci inggris",
+      "aliases": [
+        "kunci inggris"
+      ],
+      "hint": "Rahangku bergeser dengan roda kecil pengatur.",
+      "explanation": "Kunci inggris mencengkeram dan memutar mur serta baut."
+    },
+    {
+      "id": "RIDDLE-0124",
+      "no": 124,
+      "concept": "riddle:pliers",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Dua peganganku menutup rahang logam yang menjepit, membengkokkan, atau memotong kawat. Apakah aku?",
+      "answer": "Tang",
+      "aliases": [
+        "tang"
+      ],
+      "hint": "Engsel di tengahku melipatgandakan tenaga jepitan.",
+      "explanation": "Tang memakai rahang berengsel untuk menjepit atau memotong bahan."
+    },
+    {
+      "id": "RIDDLE-0125",
+      "no": 125,
+      "concept": "riddle:saw",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Mataku yang bergerigi bergerak maju mundur untuk memotong kayu. Apakah aku?",
+      "answer": "Gergaji",
+      "aliases": [
+        "gergaji"
+      ],
+      "hint": "Gigi-gigiku mengoyak serat kayu di setiap gerakan.",
+      "explanation": "Gergaji memotong bahan dengan mata bergerigi."
+    },
+    {
+      "id": "RIDDLE-0126",
+      "no": 126,
+      "concept": "riddle:drill",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Mataku yang berputar membuat lubang bundar di kayu, logam, atau dinding. Apakah aku?",
+      "answer": "Bor",
+      "aliases": [
+        "bor",
+        "mesin bor"
+      ],
+      "hint": "Mata yang bisa diganti menentukan lebar lubangku.",
+      "explanation": "Bor membuat lubang dengan mata yang berputar."
+    },
+    {
+      "id": "RIDDLE-0127",
+      "no": 127,
+      "concept": "riddle:nail",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Aku pasak logam runcing yang dipukul masuk ke kayu untuk menyatukan papan. Apakah aku?",
+      "answer": "Paku",
+      "aliases": [
+        "paku"
+      ],
+      "hint": "Aku punya kepala datar di satu ujung.",
+      "explanation": "Paku ditancapkan ke kayu untuk menyatukan potongan."
+    },
+    {
+      "id": "RIDDLE-0128",
+      "no": 128,
+      "concept": "riddle:screw",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Ulir spiral-ku menggigit kayu saat kamu memutarku, menahan bagian-bagian dengan erat. Apakah aku?",
+      "answer": "Sekrup",
+      "aliases": [
+        "sekrup"
+      ],
+      "hint": "Aku bisa dilepas dengan memutar ke arah sebaliknya.",
+      "explanation": "Sekrup mengencangkan bahan dengan ulir spiralnya."
+    },
+    {
+      "id": "RIDDLE-0129",
+      "no": 129,
+      "concept": "riddle:tape-measure",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Pita lenturku yang bertanda ditarik keluar untuk menunjukkan panjang, lalu kembali masuk ke wadahku. Apakah aku?",
+      "answer": "Meteran",
+      "aliases": [
+        "meteran",
+        "meteran gulung"
+      ],
+      "hint": "Pengait logam di ujungku menahan tepi benda yang diukur.",
+      "explanation": "Meteran menarik pita bertanda untuk mengukur panjang."
+    },
+    {
+      "id": "RIDDLE-0130",
+      "no": 130,
+      "concept": "riddle:paintbrush",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Bulu-buluku pada pegangan menyebarkan warna dengan rata di dinding atau kanvas. Apakah aku?",
+      "answer": "Kuas cat",
+      "aliases": [
+        "kuas cat",
+        "kuas"
+      ],
+      "hint": "Bulu-buluku meninggalkan bekas sapuan pada lapisan yang masih basah.",
+      "explanation": "Kuas cat mengoleskan cat dengan bulu-bulunya."
+    },
+    {
+      "id": "RIDDLE-0131",
+      "no": 131,
+      "concept": "riddle:sandpaper",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Lembaranku yang kasar digosokkan ke kayu agar permukaannya halus. Apakah aku?",
+      "answer": "Amplas",
+      "aliases": [
+        "amplas",
+        "kertas amplas"
+      ],
+      "hint": "Aku tersedia dalam tingkat kasar dan halus.",
+      "explanation": "Amplas menghaluskan permukaan dengan butiran kasar."
+    },
+    {
+      "id": "RIDDLE-0132",
+      "no": 132,
+      "concept": "riddle:glue",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Aku zat lengket yang menyatukan kertas atau kayu saat aku mengering. Apakah aku?",
+      "answer": "Lem",
+      "aliases": [
+        "lem",
+        "perekat"
+      ],
+      "hint": "Aku harus dibiarkan mengering agar sambungannya kuat.",
+      "explanation": "Lem merekatkan bahan saat mengering."
+    },
+    {
+      "id": "RIDDLE-0133",
+      "no": 133,
+      "concept": "riddle:adhesive-tape",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "tool"
+      ],
+      "prompt": "Aku pita bening lengket dalam gulungan, disobek untuk menyegel kotak atau memperbaiki kertas. Apakah aku?",
+      "answer": "Selotip",
+      "aliases": [
+        "selotip"
+      ],
+      "hint": "Satu sisiku menempel, sisi lain tidak.",
+      "explanation": "Selotip menyegel atau menyambung dengan pita lengket."
+    },
+    {
+      "id": "RIDDLE-0134",
+      "no": 134,
+      "concept": "riddle:stapler",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Kamu menekan bagian atasku dan aku mendorong kawat kecil bengkok menembus lembaran untuk menyatukannya. Apakah aku?",
+      "answer": "Stapler",
+      "aliases": [
+        "stapler",
+        "hekter"
+      ],
+      "hint": "Isi ulangku berupa deretan kawat kecil yang menyatu.",
+      "explanation": "Stapler menyatukan lembaran kertas dengan kawat staples."
+    },
+    {
+      "id": "RIDDLE-0135",
+      "no": 135,
+      "concept": "riddle:eraser",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Kamu menggosokkanku di atas coretan pensil dan coretan itu hilang dari halaman. Apakah aku?",
+      "answer": "Penghapus",
+      "aliases": [
+        "penghapus"
+      ],
+      "hint": "Aku meninggalkan remah kecil.",
+      "explanation": "Penghapus menghilangkan coretan pensil dengan gosokan."
+    },
+    {
+      "id": "RIDDLE-0136",
+      "no": 136,
+      "concept": "riddle:ruler",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Tepi lurusku yang bertanda membantumu mengukur sentimeter dan memandu pena tetap lurus. Apakah aku?",
+      "answer": "Penggaris",
+      "aliases": [
+        "penggaris",
+        "mistar"
+      ],
+      "hint": "Panjangku sering tiga puluh sentimeter.",
+      "explanation": "Penggaris mengukur panjang dan memandu garis lurus."
+    },
+    {
+      "id": "RIDDLE-0137",
+      "no": 137,
+      "concept": "riddle:backpack",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Dua taliku membuatmu bisa membawa buku dan perlengkapan di belakang bahu. Apakah aku?",
+      "answer": "Ransel",
+      "aliases": [
+        "ransel",
+        "tas punggung"
+      ],
+      "hint": "Kantong sampingku sering memuat botol minum.",
+      "explanation": "Ransel dibawa di punggung dengan dua tali bahu."
+    },
+    {
+      "id": "RIDDLE-0138",
+      "no": 138,
+      "concept": "riddle:wallet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku terlipat tertutup di sakumu, menyimpan uang tunai, kartu, dan kartu identitas. Apakah aku?",
+      "answer": "Dompet",
+      "aliases": [
+        "dompet"
+      ],
+      "hint": "Kamu membukaku di kasir.",
+      "explanation": "Dompet menyimpan uang dan kartu di saku."
+    },
+    {
+      "id": "RIDDLE-0139",
+      "no": 139,
+      "concept": "riddle:suitcase",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku wadah besar berpegangan dan beroda, diisi pakaian untuk perjalanan. Apakah aku?",
+      "answer": "Koper",
+      "aliases": [
+        "koper"
+      ],
+      "hint": "Label bagasi sering menempel padaku saat perjalanan jauh.",
+      "explanation": "Koper membawa pakaian dan barang saat bepergian."
+    },
+    {
+      "id": "RIDDLE-0140",
+      "no": 140,
+      "concept": "riddle:sunglasses",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Lensaku yang gelap melindungi penglihatanmu dari sinar terang sementara kamu tetap bisa melihat menembusnya. Apakah aku?",
+      "answer": "Kacamata hitam",
+      "aliases": [
+        "kacamata hitam"
+      ],
+      "hint": "Bingkai dan tangkaiku bertumpu di hidung dan telinga.",
+      "explanation": "Kacamata hitam mengurangi silau dengan lensa berwarna gelap."
+    },
+    {
+      "id": "RIDDLE-0141",
+      "no": 141,
+      "concept": "riddle:wristwatch",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku terikat melingkari pergelanganmu dan menunjukkan waktu ke mana pun kamu pergi. Apakah aku?",
+      "answer": "Jam tangan",
+      "aliases": [
+        "jam tangan"
+      ],
+      "hint": "Taliku menahanku di tempat sepanjang hari.",
+      "explanation": "Jam tangan menunjukkan waktu saat dipakai di pergelangan."
+    },
+    {
+      "id": "RIDDLE-0142",
+      "no": 142,
+      "concept": "riddle:necklace",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku rantai atau tali yang dipakai melingkari leher, kadang dengan liontin. Apakah aku?",
+      "answer": "Kalung",
+      "aliases": [
+        "kalung"
+      ],
+      "hint": "Pengait kecil di belakang menyambung kedua ujungku.",
+      "explanation": "Kalung adalah perhiasan yang dipakai melingkari leher."
+    },
+    {
+      "id": "RIDDLE-0143",
+      "no": 143,
+      "concept": "riddle:bracelet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku lingkaran hias yang dipakai melingkari ujung lengan dekat telapak. Apakah aku?",
+      "answer": "Gelang",
+      "aliases": [
+        "gelang"
+      ],
+      "hint": "Aku meluncur melewati tangan atau dikaitkan di ujung lengan.",
+      "explanation": "Gelang adalah perhiasan yang dipakai melingkari pergelangan."
+    },
+    {
+      "id": "RIDDLE-0144",
+      "no": 144,
+      "concept": "riddle:ring",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku lingkaran logam kecil yang dipakai di jari, kadang berhias permata. Apakah aku?",
+      "answer": "Cincin",
+      "aliases": [
+        "cincin"
+      ],
+      "hint": "Aku meluncur masuk ke satu jari.",
+      "explanation": "Cincin adalah lingkaran yang dipakai di jari."
+    },
+    {
+      "id": "RIDDLE-0145",
+      "no": 145,
+      "concept": "riddle:belt",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku tali bergesper yang menahan celana tetap naik melingkari bagian tengah tubuhmu. Apakah aku?",
+      "answer": "Ikat pinggang",
+      "aliases": [
+        "ikat pinggang",
+        "sabuk"
+      ],
+      "hint": "Kamu mengencangkanku satu lubang.",
+      "explanation": "Ikat pinggang melingkari pinggang untuk menahan pakaian."
+    },
+    {
+      "id": "RIDDLE-0146",
+      "no": 146,
+      "concept": "riddle:socks",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Kami sepasang kain lembut yang dipakai di kedua ujung tungkai di dalam sepatu. Apakah aku?",
+      "answer": "Kaus kaki",
+      "aliases": [
+        "kaus kaki"
+      ],
+      "hint": "Kami menjaga ujung tungkai tetap hangat dan menyerap keringat.",
+      "explanation": "Kaus kaki adalah penutup lembut yang dipakai di kaki."
+    },
+    {
+      "id": "RIDDLE-0147",
+      "no": 147,
+      "concept": "riddle:jacket",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku pakaian luar pendek sampai pinggul, berlengan dan beritsleting, dipakai menutupi kemeja saat cuaca sejuk. Apakah aku?",
+      "answer": "Jaket",
+      "aliases": [
+        "jaket"
+      ],
+      "hint": "Ritsletingku dibuka saat cuaca menghangat.",
+      "explanation": "Jaket adalah pakaian luar pendek berlengan."
+    },
+    {
+      "id": "RIDDLE-0148",
+      "no": 148,
+      "concept": "riddle:dress",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku pakaian satu potong yang bagian atas dan roknya menyatu. Apakah aku?",
+      "answer": "Gaun",
+      "aliases": [
+        "gaun"
+      ],
+      "hint": "Aku dipakai tanpa bawahan yang terpisah.",
+      "explanation": "Gaun menggabungkan bagian atas dan rok dalam satu pakaian."
+    },
+    {
+      "id": "RIDDLE-0149",
+      "no": 149,
+      "concept": "riddle:shirt",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku menutupi tubuh bagian atasmu, berkerah dan berkancing di depan. Apakah aku?",
+      "answer": "Kemeja",
+      "aliases": [
+        "kemeja"
+      ],
+      "hint": "Kancingku dibuka satu per satu dari atas ke bawah.",
+      "explanation": "Kemeja adalah pakaian tubuh bagian atas berkerah dan berkancing."
+    },
+    {
+      "id": "RIDDLE-0150",
+      "no": 150,
+      "concept": "riddle:trousers",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku punya dua pipa kain dari pinggang sampai mata kakimu. Apakah aku?",
+      "answer": "Celana panjang",
+      "aliases": [
+        "celana panjang",
+        "celana"
+      ],
+      "hint": "Kancing dan ritsletingku berada di pinggang depan.",
+      "explanation": "Celana panjang menutupi tiap kaki dari pinggang sampai mata kaki."
+    },
+    {
+      "id": "RIDDLE-0151",
+      "no": 151,
+      "concept": "riddle:skirt",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku tergantung dari pinggang melingkari kedua kaki, tanpa pipa terpisah untuk tiap kaki. Apakah aku?",
+      "answer": "Rok",
+      "aliases": [
+        "rok"
+      ],
+      "hint": "Aku bisa berputar mengembang saat kamu berputar.",
+      "explanation": "Rok tergantung dari pinggang melingkari kaki."
+    },
+    {
+      "id": "RIDDLE-0152",
+      "no": 152,
+      "concept": "riddle:scarf",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku kain panjang yang dililitkan melingkari leher untuk kehangatan atau gaya. Apakah aku?",
+      "answer": "Syal",
+      "aliases": [
+        "syal"
+      ],
+      "hint": "Ujung-ujungku tergantung di dada.",
+      "explanation": "Syal melingkari leher untuk kehangatan atau hiasan."
+    },
+    {
+      "id": "RIDDLE-0153",
+      "no": 153,
+      "concept": "riddle:tie",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku kain panjang sempit yang disimpul di kerah kemeja resmi. Apakah aku?",
+      "answer": "Dasi",
+      "aliases": [
+        "dasi"
+      ],
+      "hint": "Ujung lebarnya tergantung di dada.",
+      "explanation": "Dasi disimpul di kerah sebagai pelengkap pakaian resmi."
+    },
+    {
+      "id": "RIDDLE-0154",
+      "no": 154,
+      "concept": "riddle:apron",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku menutupi bagian depan pakaianmu untuk melindunginya saat kamu memasak. Apakah aku?",
+      "answer": "Celemek",
+      "aliases": [
+        "celemek",
+        "apron"
+      ],
+      "hint": "Aku diikat di belakang punggungmu.",
+      "explanation": "Celemek melindungi pakaian saat memasak atau bekerja."
+    },
+    {
+      "id": "RIDDLE-0155",
+      "no": 155,
+      "concept": "riddle:pajamas",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Aku setelan atasan dan bawahan longgar yang dipakai untuk tidur malam. Apakah aku?",
+      "answer": "Piyama",
+      "aliases": [
+        "piyama"
+      ],
+      "hint": "Bahanku lembut dan longgar agar nyaman saat berguling.",
+      "explanation": "Piyama adalah pakaian longgar untuk tidur."
+    },
+    {
+      "id": "RIDDLE-0156",
+      "no": 156,
+      "concept": "riddle:boots",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Kami alas kaki kokoh yang naik menutupi mata kaki, siap untuk lumpur atau hujan. Apakah aku?",
+      "answer": "Sepatu bot",
+      "aliases": [
+        "sepatu bot",
+        "bot"
+      ],
+      "hint": "Sol kami punya alur dalam.",
+      "explanation": "Sepatu bot adalah alas kaki kokoh yang menutupi mata kaki ke atas."
+    },
+    {
+      "id": "RIDDLE-0157",
+      "no": 157,
+      "concept": "riddle:sandals",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Kami alas kaki terbuka yang ditahan tali, membiarkan jari kaki terlihat. Apakah aku?",
+      "answer": "Sandal",
+      "aliases": [
+        "sandal"
+      ],
+      "hint": "Tali di antara jari atau melintasi punggung kaki menahanku.",
+      "explanation": "Sandal adalah alas kaki terbuka bertali di atas kaki."
+    },
+    {
+      "id": "RIDDLE-0158",
+      "no": 158,
+      "concept": "riddle:helmet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Cangkang kerasku menutupi kepalamu untuk melindunginya saat jatuh dari motor atau sepeda. Apakah aku?",
+      "answer": "Helm",
+      "aliases": [
+        "helm"
+      ],
+      "hint": "Tali terikat di bawah dagumu.",
+      "explanation": "Helm melindungi kepala dengan cangkang keras."
+    },
+    {
+      "id": "RIDDLE-0159",
+      "no": 159,
+      "concept": "riddle:toothpaste",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku krim beraroma mint dalam tabung, diperas ke sikat untuk membersihkan mulutmu. Apakah aku?",
+      "answer": "Pasta gigi",
+      "aliases": [
+        "pasta gigi"
+      ],
+      "hint": "Sebesar kacang polong saja cukup.",
+      "explanation": "Pasta gigi adalah krim pembersih yang dipakai dengan sikat gigi."
+    },
+    {
+      "id": "RIDDLE-0160",
+      "no": 160,
+      "concept": "riddle:shampoo",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku cairan dalam botol yang berbusa saat kamu mencuci rambutmu. Apakah aku?",
+      "answer": "Sampo",
+      "aliases": [
+        "sampo"
+      ],
+      "hint": "Busaku mengangkat minyak dan kotoran dari kulit kepala.",
+      "explanation": "Sampo membersihkan rambut dengan busa."
+    },
+    {
+      "id": "RIDDLE-0161",
+      "no": 161,
+      "concept": "riddle:hair-dryer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku meniup udara panas sampai helaian basah di kepalamu kehilangan lembapnya. Apakah aku?",
+      "answer": "Pengering rambut",
+      "aliases": [
+        "pengering rambut",
+        "hair dryer"
+      ],
+      "hint": "Tingkat panas dan kecepatanku bisa dipilih.",
+      "explanation": "Pengering rambut mengeringkan rambut dengan aliran udara panas."
+    },
+    {
+      "id": "RIDDLE-0162",
+      "no": 162,
+      "concept": "riddle:razor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Tepi tajamku meluncur di kulit untuk menghilangkan jenggot atau bulu pendek. Apakah aku?",
+      "answer": "Pisau cukur",
+      "aliases": [
+        "pisau cukur"
+      ],
+      "hint": "Pegang aku hati-hati agar tidak terluka.",
+      "explanation": "Pisau cukur mencukur rambut dari kulit dengan mata tajam."
+    },
+    {
+      "id": "RIDDLE-0163",
+      "no": 163,
+      "concept": "riddle:nail-clippers",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Tuas kecilku menekan mata melengkung yang memotong ujung keras jarimu. Apakah aku?",
+      "answer": "Gunting kuku",
+      "aliases": [
+        "gunting kuku"
+      ],
+      "hint": "Potongan kecil melengkung jatuh setiap kali aku menekan.",
+      "explanation": "Gunting kuku memotong kuku dengan mata melengkung."
+    },
+    {
+      "id": "RIDDLE-0164",
+      "no": 164,
+      "concept": "riddle:earrings",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "clothing"
+      ],
+      "prompt": "Kami hiasan kecil yang dipakai di cuping telinga, biasanya sepasang serasi. Apakah aku?",
+      "answer": "Anting",
+      "aliases": [
+        "anting"
+      ],
+      "hint": "Kami bisa menjuntai atau menempel sebagai stud.",
+      "explanation": "Anting adalah perhiasan yang dipakai di telinga."
+    },
+    {
+      "id": "RIDDLE-0165",
+      "no": 165,
+      "concept": "riddle:perfume",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku cairan beraroma yang disemprotkan ke leher atau pergelangan agar harum. Apakah aku?",
+      "answer": "Parfum",
+      "aliases": [
+        "parfum",
+        "minyak wangi"
+      ],
+      "hint": "Sedikit saja dariku sudah cukup terasa.",
+      "explanation": "Parfum adalah cairan wangi yang dipakai di kulit atau pakaian."
+    },
+    {
+      "id": "RIDDLE-0166",
+      "no": 166,
+      "concept": "riddle:plate",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku datar dan bundar, menampung satu porsi makanan di meja. Apakah aku?",
+      "answer": "Piring",
+      "aliases": [
+        "piring"
+      ],
+      "hint": "Nasi dan lauk berada di atasku.",
+      "explanation": "Piring adalah wadah datar untuk menyajikan makanan."
+    },
+    {
+      "id": "RIDDLE-0167",
+      "no": 167,
+      "concept": "riddle:bowl",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku dalam dan melengkung, menampung sup atau sereal tanpa tumpah. Apakah aku?",
+      "answer": "Mangkuk",
+      "aliases": [
+        "mangkuk"
+      ],
+      "hint": "Sendok sering beristirahat di tepiku.",
+      "explanation": "Mangkuk adalah wadah bundar dalam untuk makanan atau cairan."
+    },
+    {
+      "id": "RIDDLE-0168",
+      "no": 168,
+      "concept": "riddle:cup",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku menampung teh atau kopi panas dan punya pegangan agar jarimu tidak kepanasan. Apakah aku?",
+      "answer": "Cangkir",
+      "aliases": [
+        "cangkir"
+      ],
+      "hint": "Aku sering berada di atas tatakan.",
+      "explanation": "Cangkir menampung minuman panas dan biasanya berpegangan."
+    },
+    {
+      "id": "RIDDLE-0169",
+      "no": 169,
+      "concept": "riddle:drinking-glass",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku wadah bening tanpa pegangan, diisi air atau jus. Apakah aku?",
+      "answer": "Gelas",
+      "aliases": [
+        "gelas"
+      ],
+      "hint": "Kamu bisa melihat tinggi minuman menembusku.",
+      "explanation": "Gelas adalah wadah minuman tanpa pegangan."
+    },
+    {
+      "id": "RIDDLE-0170",
+      "no": 170,
+      "concept": "riddle:knife",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Mata tajam dan peganganku membuatmu bisa mengiris roti, buah, atau daging. Apakah aku?",
+      "answer": "Pisau",
+      "aliases": [
+        "pisau"
+      ],
+      "hint": "Mata tajamku diasah agar tetap mudah mengiris.",
+      "explanation": "Pisau memotong dengan mata tajam dan pegangan."
+    },
+    {
+      "id": "RIDDLE-0171",
+      "no": 171,
+      "concept": "riddle:chopsticks",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Kami sepasang batang ramping yang dijepit bersama untuk mengangkat mi dan nasi. Apakah aku?",
+      "answer": "Sumpit",
+      "aliases": [
+        "sumpit"
+      ],
+      "hint": "Kami dipakai berpasangan, tidak pernah sendirian.",
+      "explanation": "Sumpit adalah sepasang batang untuk mengambil makanan."
+    },
+    {
+      "id": "RIDDLE-0172",
+      "no": 172,
+      "concept": "riddle:frying-pan",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku dangkal bergagang lurus, dipakai memasak telur dengan minyak di atas kompor. Apakah aku?",
+      "answer": "Wajan",
+      "aliases": [
+        "wajan",
+        "penggorengan"
+      ],
+      "hint": "Minyak berdesis di alas datarku.",
+      "explanation": "Wajan memasak makanan dalam lapisan minyak tipis."
+    },
+    {
+      "id": "RIDDLE-0173",
+      "no": 173,
+      "concept": "riddle:cooking-pot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku dalam berpenutup dan berpegangan di dua sisi, dipakai merebus sup atau semur. Apakah aku?",
+      "answer": "Panci",
+      "aliases": [
+        "panci"
+      ],
+      "hint": "Uap keluar saat penutupku diangkat.",
+      "explanation": "Panci merebus atau memasak makanan dalam cairan."
+    },
+    {
+      "id": "RIDDLE-0174",
+      "no": 174,
+      "concept": "riddle:kettle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku memanaskan air sampai mendidih, sering bersiul lewat corongku. Apakah aku?",
+      "answer": "Ketel",
+      "aliases": [
+        "ketel",
+        "ceret"
+      ],
+      "hint": "Kamu menuang dariku ke cangkir.",
+      "explanation": "Ketel mendidihkan air untuk minuman atau masakan."
+    },
+    {
+      "id": "RIDDLE-0175",
+      "no": 175,
+      "concept": "riddle:toaster",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Kamu memasukkan irisan adonan panggang ke celahku dan aku memunculkannya kembali kecokelatan dan renyah. Apakah aku?",
+      "answer": "Pemanggang roti",
+      "aliases": [
+        "pemanggang roti"
+      ],
+      "hint": "Tombol pengaturku menentukan tingkat kecokelatan.",
+      "explanation": "Pemanggang roti mencokelatkan irisan roti dengan elemen panas."
+    },
+    {
+      "id": "RIDDLE-0176",
+      "no": 176,
+      "concept": "riddle:microwave",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Kotakku berpintu dan berpiringan putar memanaskan sisa makanan dengan cepat memakai energi tak terlihat. Apakah aku?",
+      "answer": "Microwave",
+      "aliases": [
+        "microwave",
+        "oven microwave"
+      ],
+      "hint": "Aku berbunyi bip saat pengatur waktu selesai.",
+      "explanation": "Microwave memanaskan makanan dengan radiasi gelombang mikro."
+    },
+    {
+      "id": "RIDDLE-0177",
+      "no": 177,
+      "concept": "riddle:blender",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Mata berputarku dalam wadah tinggi mengubah buah dan es menjadi minuman halus. Apakah aku?",
+      "answer": "Blender",
+      "aliases": [
+        "blender"
+      ],
+      "hint": "Aku meraung saat menghancurkan es.",
+      "explanation": "Blender menghaluskan bahan dengan mata berputar."
+    },
+    {
+      "id": "RIDDLE-0178",
+      "no": 178,
+      "concept": "riddle:rice-cooker",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku mengubah biji putih makanan pokok dan air menjadi sajian pulen dalam wadah tertutup, lalu beralih ke mode hangat. Apakah aku?",
+      "answer": "Penanak nasi",
+      "aliases": [
+        "penanak nasi",
+        "rice cooker",
+        "magic com"
+      ],
+      "hint": "Gelas takar disertakan bersamaku.",
+      "explanation": "Penanak nasi memasak nasi dan menjaganya tetap hangat."
+    },
+    {
+      "id": "RIDDLE-0179",
+      "no": 179,
+      "concept": "riddle:cutting-board",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Aku papan datar yang melindungi meja dapur saat kamu memotong sayur di atasku. Apakah aku?",
+      "answer": "Talenan",
+      "aliases": [
+        "talenan"
+      ],
+      "hint": "Bekas sayatan menutupi permukaanku.",
+      "explanation": "Talenan menyediakan permukaan untuk memotong makanan."
+    },
+    {
+      "id": "RIDDLE-0180",
+      "no": 180,
+      "concept": "riddle:ladle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Mangkuk kecilku yang dalam pada pegangan panjang mengambil sup dari panci ke mangkuk. Apakah aku?",
+      "answer": "Sendok sayur",
+      "aliases": [
+        "sendok sayur",
+        "centong"
+      ],
+      "hint": "Pegangan panjangku menjaga tangan jauh dari kuah panas.",
+      "explanation": "Sendok sayur menyajikan sup atau saus dengan mangkuk dalam dan pegangan panjang."
+    },
+    {
+      "id": "RIDDLE-0181",
+      "no": 181,
+      "concept": "riddle:spatula",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "household"
+      ],
+      "prompt": "Kepala datarku yang lentur meluncur ke bawah panekuk untuk membaliknya. Apakah aku?",
+      "answer": "Spatula",
+      "aliases": [
+        "spatula",
+        "sutil"
+      ],
+      "hint": "Pegangan panjangku menjaga tangan jauh dari wajan panas.",
+      "explanation": "Spatula mengangkat, membalik, atau mengeruk makanan dengan kepala datar."
+    },
+    {
+      "id": "RIDDLE-0182",
+      "no": 182,
+      "concept": "riddle:bread",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku dipanggang dari adonan menjadi bongkahan, diiris untuk sandwich atau dipanggang. Apakah aku?",
+      "answer": "Roti",
+      "aliases": [
+        "roti",
+        "roti tawar"
+      ],
+      "hint": "Ragi membuat adonanku mengembang sebelum dipanggang.",
+      "explanation": "Roti adalah makanan panggang dari adonan tepung."
+    },
+    {
+      "id": "RIDDLE-0183",
+      "no": 183,
+      "concept": "riddle:butter",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku balok kuning pucat dari krim yang dikocok, meleleh di atas roti panggang panas. Apakah aku?",
+      "answer": "Mentega",
+      "aliases": [
+        "mentega"
+      ],
+      "hint": "Aku melunak di suhu ruang dan mengeras saat dingin.",
+      "explanation": "Mentega adalah olesan susu dari krim yang dikocok."
+    },
+    {
+      "id": "RIDDLE-0184",
+      "no": 184,
+      "concept": "riddle:cheese",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku dibuat dari susu yang digumpalkan dan kadang diperam, diiris untuk burger atau dilelehkan di atas piza. Apakah aku?",
+      "answer": "Keju",
+      "aliases": [
+        "keju"
+      ],
+      "hint": "Sebagian dariku berlubang.",
+      "explanation": "Keju adalah makanan susu dari susu yang digumpalkan dan diperam."
+    },
+    {
+      "id": "RIDDLE-0185",
+      "no": 185,
+      "concept": "riddle:honey",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku keemasan dan manis, dikumpulkan dari sarang yang dibangun lebah. Apakah aku?",
+      "answer": "Madu",
+      "aliases": [
+        "madu"
+      ],
+      "hint": "Aku menetes perlahan dari sendok.",
+      "explanation": "Madu adalah zat manis yang dihasilkan dan disimpan lebah."
+    },
+    {
+      "id": "RIDDLE-0186",
+      "no": 186,
+      "concept": "riddle:jam",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku olesan buah manis dalam stoples, sering rasa stroberi, dioleskan ke roti panggang. Apakah aku?",
+      "answer": "Selai",
+      "aliases": [
+        "selai"
+      ],
+      "hint": "Gula membantu mengawetkanku.",
+      "explanation": "Selai adalah olesan manis dari buah dan gula."
+    },
+    {
+      "id": "RIDDLE-0187",
+      "no": 187,
+      "concept": "riddle:banana",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku buah kuning melengkung dalam tandan, dikupas untuk membuka daging lembut yang manis. Apakah aku?",
+      "answer": "Pisang",
+      "aliases": [
+        "pisang"
+      ],
+      "hint": "Kulitku menguning saat matang dan berbintik cokelat sesudahnya.",
+      "explanation": "Pisang adalah buah kuning melengkung berkulit yang bisa dikupas."
+    },
+    {
+      "id": "RIDDLE-0188",
+      "no": 188,
+      "concept": "riddle:watermelon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku buah besar berkulit hijau, berdaging merah berair, dan berbiji hitam. Apakah aku?",
+      "answer": "Semangka",
+      "aliases": [
+        "semangka"
+      ],
+      "hint": "Mengetuk kulitku menghasilkan bunyi berongga.",
+      "explanation": "Semangka adalah melon besar berdaging merah dan berbiji gelap."
+    },
+    {
+      "id": "RIDDLE-0189",
+      "no": 189,
+      "concept": "riddle:pineapple",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku memakai mahkota berduri dan kulit kasar menutupi daging kuning tropis yang manis. Apakah aku?",
+      "answer": "Nanas",
+      "aliases": [
+        "nanas"
+      ],
+      "hint": "Dagingku asam manis dan berserat.",
+      "explanation": "Nanas adalah buah tropis berkulit berduri dan bermahkota daun."
+    },
+    {
+      "id": "RIDDLE-0190",
+      "no": 190,
+      "concept": "riddle:carrot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku akar oranye renyah yang katanya disukai kelinci. Apakah aku?",
+      "answer": "Wortel",
+      "aliases": [
+        "wortel"
+      ],
+      "hint": "Pucuk hijauku tumbuh di atas tanah.",
+      "explanation": "Wortel adalah sayuran akar tunggang berwarna oranye."
+    },
+    {
+      "id": "RIDDLE-0191",
+      "no": 191,
+      "concept": "riddle:potato",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku umbi cokelat yang digali dari bawah tanah, ditumbuk, dipanggang, atau dipotong jadi gorengan panjang. Apakah aku?",
+      "answer": "Kentang",
+      "aliases": [
+        "kentang"
+      ],
+      "hint": "Mataku bertunas bila dibiarkan terlalu lama.",
+      "explanation": "Kentang adalah umbi bertepung yang tumbuh di bawah tanah."
+    },
+    {
+      "id": "RIDDLE-0192",
+      "no": 192,
+      "concept": "riddle:tomato",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Aku bundar dan merah dengan biji berair di dalam, diiris ke salad dan dimasak jadi saus. Apakah aku?",
+      "answer": "Tomat",
+      "aliases": [
+        "tomat"
+      ],
+      "hint": "Secara botani aku tergolong buah.",
+      "explanation": "Tomat adalah buah merah yang umum dipakai sebagai sayur dalam masakan."
+    },
+    {
+      "id": "RIDDLE-0193",
+      "no": 193,
+      "concept": "riddle:violin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Empat senar membentang di tubuh kayuku, digesek busur sambil dijepit di bawah dagu. Apakah aku?",
+      "answer": "Biola",
+      "aliases": [
+        "biola"
+      ],
+      "hint": "Aku yang terkecil di keluarga senarku.",
+      "explanation": "Biola adalah alat musik empat senar yang digesek busur di bawah dagu."
+    },
+    {
+      "id": "RIDDLE-0194",
+      "no": 194,
+      "concept": "riddle:trumpet",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Tabung kuninganku berakhir dengan corong melebar, dan tiga katup mengubah nada dari getaran bibirmu. Apakah aku?",
+      "answer": "Terompet",
+      "aliases": [
+        "terompet"
+      ],
+      "hint": "Aku mengumumkan fanfare dengan nyaring.",
+      "explanation": "Terompet adalah alat musik tiup logam berkatup dengan corong melebar."
+    },
+    {
+      "id": "RIDDLE-0195",
+      "no": 195,
+      "concept": "riddle:flute",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Kamu meniup melintasi lubang mulutku sementara jari menutup lubang di sepanjang tabung rampingku. Apakah aku?",
+      "answer": "Seruling",
+      "aliases": [
+        "seruling",
+        "suling"
+      ],
+      "hint": "Aku dipegang menyamping saat dimainkan.",
+      "explanation": "Seruling menghasilkan bunyi saat udara ditiup melintasi lubang mulutnya."
+    },
+    {
+      "id": "RIDDLE-0196",
+      "no": 196,
+      "concept": "riddle:harmonica",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Aku cukup kecil untuk saku, dan kamu meniup atau mengisap udara lewat banyak lubangku untuk memainkan lagu. Apakah aku?",
+      "answer": "Harmonika",
+      "aliases": [
+        "harmonika"
+      ],
+      "hint": "Lidah-lidahku bergetar di dalam.",
+      "explanation": "Harmonika membunyikan lidah bebas saat udara melewati lubangnya."
+    },
+    {
+      "id": "RIDDLE-0197",
+      "no": 197,
+      "concept": "riddle:cello",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Aku alat musik besar empat senar yang digesek busur sambil dipegang di antara lutut, bertumpu pada pasak. Apakah aku?",
+      "answer": "Selo",
+      "aliases": [
+        "selo"
+      ],
+      "hint": "Suaraku dalam dan hangat.",
+      "explanation": "Selo adalah alat musik senar besar yang digesek tegak di antara lutut."
+    },
+    {
+      "id": "RIDDLE-0198",
+      "no": 198,
+      "concept": "riddle:harp",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Rangka segitigaku menahan banyak senar yang dipetik jari untuk membuat nada mengalir. Apakah aku?",
+      "answer": "Harpa",
+      "aliases": [
+        "harpa"
+      ],
+      "hint": "Malaikat digambarkan memainkanku.",
+      "explanation": "Harpa punya banyak senar terbentang pada rangka segitiga."
+    },
+    {
+      "id": "RIDDLE-0199",
+      "no": 199,
+      "concept": "riddle:saxophone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Tubuh kuninganku yang melengkung memakai lidah getar dan tuts, dan aku bintang band jazz. Apakah aku?",
+      "answer": "Saksofon",
+      "aliases": [
+        "saksofon"
+      ],
+      "hint": "Corongku menghadap ke atas di depan.",
+      "explanation": "Saksofon adalah alat tiup berlidah tunggal bertubuh kuningan melengkung."
+    },
+    {
+      "id": "RIDDLE-0200",
+      "no": 200,
+      "concept": "riddle:xylophone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "instrument"
+      ],
+      "prompt": "Bilah kayuku yang disetem dipukul pemukul, tiap bilah memberi nada berbeda. Apakah aku?",
+      "answer": "Silofon",
+      "aliases": [
+        "silofon"
+      ],
+      "hint": "Bilah yang lebih panjang berbunyi lebih rendah.",
+      "explanation": "Silofon membunyikan bilah kayu bersetem yang dipukul pemukul."
+    },
+    {
+      "id": "RIDDLE-0201",
+      "no": 201,
+      "concept": "riddle:rain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Aku jatuh dari langit dalam tetesan, membasahi tanah dan membuat genangan. Apakah aku?",
+      "answer": "Hujan",
+      "aliases": [
+        "hujan"
+      ],
+      "hint": "Awan gelap sering menandakan kedatanganku.",
+      "explanation": "Hujan adalah air yang jatuh dari awan ke permukaan bumi."
+    },
+    {
+      "id": "RIDDLE-0202",
+      "no": 202,
+      "concept": "riddle:thunder",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Suara gemuruhku terdengar sesudah kilatan cahaya di langit saat badai. Apakah aku?",
+      "answer": "Guntur",
+      "aliases": [
+        "guntur"
+      ],
+      "hint": "Aku adalah bunyi, bukan cahaya.",
+      "explanation": "Guntur adalah bunyi yang dihasilkan petir."
+    },
+    {
+      "id": "RIDDLE-0203",
+      "no": 203,
+      "concept": "riddle:fog",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Aku membuat jalan terlihat putih dan samar di pagi dingin, walau aku hanya tetesan sangat kecil melayang dekat tanah. Apakah aku?",
+      "answer": "Kabut",
+      "aliases": [
+        "kabut"
+      ],
+      "hint": "Jarak pandang menyusut saat aku datang.",
+      "explanation": "Kabut adalah tetesan air kecil melayang dekat permukaan tanah."
+    },
+    {
+      "id": "RIDDLE-0204",
+      "no": 204,
+      "concept": "riddle:dew",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Di pagi hari aku menempel sebagai tetesan kecil di daun dan rumput, padahal semalam tidak ada tetesan dari langit. Apakah aku?",
+      "answer": "Embun",
+      "aliases": [
+        "embun"
+      ],
+      "hint": "Aku terbentuk saat permukaan mendingin semalaman.",
+      "explanation": "Embun terbentuk saat uap air mengembun di permukaan dingin."
+    },
+    {
+      "id": "RIDDLE-0205",
+      "no": 205,
+      "concept": "riddle:hail",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Butiran beku keras seukuran kerikil jatuh dari awan badai dan bisa merusak atap serta tanaman. Apakah aku?",
+      "answer": "Hujan es",
+      "aliases": [
+        "hujan es"
+      ],
+      "hint": "Butiranku berdenting keras di atap logam.",
+      "explanation": "Hujan es adalah butiran es yang jatuh dari awan badai."
+    },
+    {
+      "id": "RIDDLE-0206",
+      "no": 206,
+      "concept": "riddle:ocean",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku bentangan air asin sangat luas yang memisahkan benua-benua. Apakah aku?",
+      "answer": "Samudra",
+      "aliases": [
+        "samudra"
+      ],
+      "hint": "Kapal menyeberangiku berhari-hari.",
+      "explanation": "Samudra adalah bentangan air asin yang sangat luas."
+    },
+    {
+      "id": "RIDDLE-0207",
+      "no": 207,
+      "concept": "riddle:lake",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku cekungan alami besar berisi air yang dikelilingi daratan di semua sisi. Apakah aku?",
+      "answer": "Danau",
+      "aliases": [
+        "danau"
+      ],
+      "hint": "Perahu kecil bisa berlayar di permukaanku.",
+      "explanation": "Danau adalah perairan yang dikelilingi daratan."
+    },
+    {
+      "id": "RIDDLE-0208",
+      "no": 208,
+      "concept": "riddle:waterfall",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aliran deras jatuh dari tebing tinggi ke kolam di bawahnya dengan suara gemuruh. Apakah aku?",
+      "answer": "Air terjun",
+      "aliases": [
+        "air terjun"
+      ],
+      "hint": "Gravitasi menarikku ke bawah di ujung aliran sungai.",
+      "explanation": "Air terjun adalah aliran air yang jatuh dari ketinggian."
+    },
+    {
+      "id": "RIDDLE-0209",
+      "no": 209,
+      "concept": "riddle:island",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku daratan yang seluruh tepinya dikelilingi perairan. Apakah aku?",
+      "answer": "Pulau",
+      "aliases": [
+        "pulau"
+      ],
+      "hint": "Kamu butuh perahu atau pesawat untuk mencapaiku bila jauh dari daratan utama.",
+      "explanation": "Pulau adalah daratan yang dikelilingi air."
+    },
+    {
+      "id": "RIDDLE-0210",
+      "no": 210,
+      "concept": "riddle:desert",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku wilayah sangat kering yang jarang dituruni tetesan dari langit; sebagian diriku berpasir luas dan siangku panas menyengat. Apakah aku?",
+      "answer": "Gurun",
+      "aliases": [
+        "gurun"
+      ],
+      "hint": "Unta cocok hidup di tempatku.",
+      "explanation": "Gurun adalah wilayah kering dengan curah hujan sangat sedikit."
+    },
+    {
+      "id": "RIDDLE-0211",
+      "no": 211,
+      "concept": "riddle:forest",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku kawasan luas dipenuhi pepohonan rapat tempat banyak satwa berlindung. Apakah aku?",
+      "answer": "Hutan",
+      "aliases": [
+        "hutan"
+      ],
+      "hint": "Kanopi daun di atasku menaungi lantai yang lembap.",
+      "explanation": "Hutan adalah kawasan luas yang dipenuhi pepohonan."
+    },
+    {
+      "id": "RIDDLE-0212",
+      "no": 212,
+      "concept": "riddle:cave",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Ruang gelap alami di dalam bukit batu, tempat kelelawar bergantung di langit-langitnya. Apakah aku?",
+      "answer": "Gua",
+      "aliases": [
+        "gua"
+      ],
+      "hint": "Udara di dalamku sejuk dan lembap sepanjang tahun.",
+      "explanation": "Gua adalah ruang alami di dalam batuan atau bukit."
+    },
+    {
+      "id": "RIDDLE-0213",
+      "no": 213,
+      "concept": "riddle:volcano",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Puncak tinggi menjulang yang kadang meletus dan memuntahkan lava panas dari perut bumi. Apakah aku?",
+      "answer": "Gunung berapi",
+      "aliases": [
+        "gunung berapi"
+      ],
+      "hint": "Letusanku bisa menutup langit dengan abu.",
+      "explanation": "Gunung berapi dapat meletus dan mengeluarkan lava."
+    },
+    {
+      "id": "RIDDLE-0214",
+      "no": 214,
+      "concept": "riddle:earthquake",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Tanah bergetar hebat, bangunan bergoyang, dan piring berdenting tanpa ada yang menyentuhnya. Apakah aku?",
+      "answer": "Gempa bumi",
+      "aliases": [
+        "gempa bumi"
+      ],
+      "hint": "Pergerakan lempeng di bawah permukaan menyebabkanku.",
+      "explanation": "Gempa bumi adalah getaran tanah akibat pergerakan lempeng."
+    },
+    {
+      "id": "RIDDLE-0215",
+      "no": 215,
+      "concept": "riddle:wave",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku gulungan permukaan laut yang bergulir menuju pantai dan pecah di tepiannya. Apakah aku?",
+      "answer": "Ombak",
+      "aliases": [
+        "ombak"
+      ],
+      "hint": "Peselancar menunggangiku.",
+      "explanation": "Ombak adalah gulungan air laut yang bergerak ke pantai."
+    },
+    {
+      "id": "RIDDLE-0216",
+      "no": 216,
+      "concept": "riddle:beach",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku tepian berpasir tempat daratan bertemu laut, tempat orang berjemur dan bermain pasir. Apakah aku?",
+      "answer": "Pantai",
+      "aliases": [
+        "pantai"
+      ],
+      "hint": "Ombak pecah di tepiku.",
+      "explanation": "Pantai adalah tepian tempat daratan bertemu laut."
+    },
+    {
+      "id": "RIDDLE-0217",
+      "no": 217,
+      "concept": "riddle:glacier",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku massa beku raksasa yang bergerak sangat lambat menuruni lembah selama bertahun-tahun. Apakah aku?",
+      "answer": "Gletser",
+      "aliases": [
+        "gletser"
+      ],
+      "hint": "Aku terbentuk dari salju yang memadat berabad-abad.",
+      "explanation": "Gletser adalah massa es besar yang bergerak lambat."
+    },
+    {
+      "id": "RIDDLE-0218",
+      "no": 218,
+      "concept": "riddle:valley",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku cekungan memanjang di antara dua pegunungan, sering dilalui sungai di dasarnya. Apakah aku?",
+      "answer": "Lembah",
+      "aliases": [
+        "lembah"
+      ],
+      "hint": "Dinding pegunungan naik di kedua sisiku.",
+      "explanation": "Lembah adalah cekungan di antara pegunungan."
+    },
+    {
+      "id": "RIDDLE-0219",
+      "no": 219,
+      "concept": "riddle:cliff",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku dinding batu curam yang menjulang di tepi laut atau jurang. Apakah aku?",
+      "answer": "Tebing",
+      "aliases": [
+        "tebing"
+      ],
+      "hint": "Burung laut sering bersarang di celah dindingku.",
+      "explanation": "Tebing adalah dinding batu yang curam."
+    },
+    {
+      "id": "RIDDLE-0220",
+      "no": 220,
+      "concept": "riddle:horizon",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku garis jauh tempat langit tampak bertemu daratan atau laut, tetapi tak pernah bisa kamu capai. Apakah aku?",
+      "answer": "Cakrawala",
+      "aliases": [
+        "cakrawala"
+      ],
+      "hint": "Matahari terbenam tampak tenggelam di garisku.",
+      "explanation": "Cakrawala adalah garis tampak pertemuan langit dan permukaan bumi."
+    },
+    {
+      "id": "RIDDLE-0221",
+      "no": 221,
+      "concept": "riddle:dawn",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku cahaya pertama di ufuk timur sebelum matahari muncul dan ayam berkokok menyambutku. Apakah aku?",
+      "answer": "Fajar",
+      "aliases": [
+        "fajar"
+      ],
+      "hint": "Kegelapan mulai mundur dari langit timur saat aku tiba.",
+      "explanation": "Fajar adalah cahaya pertama sebelum matahari terbit."
+    },
+    {
+      "id": "RIDDLE-0222",
+      "no": 222,
+      "concept": "riddle:dusk",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku cahaya kemerahan di langit barat sesudah matahari terbenam, sebelum gelap sepenuhnya. Apakah aku?",
+      "answer": "Senja",
+      "aliases": [
+        "senja"
+      ],
+      "hint": "Lampu jalan mulai menyala saat cahayaku memudar.",
+      "explanation": "Senja adalah cahaya sesudah matahari terbenam."
+    },
+    {
+      "id": "RIDDLE-0223",
+      "no": 223,
+      "concept": "riddle:season",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Aku rentang beberapa bulan dengan pola cuaca khas, seperti penghujan atau kemarau, yang berganti sepanjang tahun. Apakah aku?",
+      "answer": "Musim",
+      "aliases": [
+        "musim"
+      ],
+      "hint": "Di banyak negeri ada empat diriku dalam setahun.",
+      "explanation": "Musim adalah rentang bulan dengan pola cuaca khas."
+    },
+    {
+      "id": "RIDDLE-0224",
+      "no": 224,
+      "concept": "riddle:tide",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Permukaan laut naik dan turun secara teratur mengikuti tarikan bulan, sering dua kali sehari. Apakah aku?",
+      "answer": "Pasang surut",
+      "aliases": [
+        "pasang surut"
+      ],
+      "hint": "Nelayan memperhatikan jadwalku sebelum berlayar.",
+      "explanation": "Pasang surut adalah naik turunnya permukaan laut secara teratur."
+    },
+    {
+      "id": "RIDDLE-0225",
+      "no": 225,
+      "concept": "riddle:sand",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Aku butiran batu sangat halus di tepi laut yang terasa kasar di antara jari kaki. Apakah aku?",
+      "answer": "Pasir",
+      "aliases": [
+        "pasir"
+      ],
+      "hint": "Aku bahan utama kaca dan beton.",
+      "explanation": "Pasir adalah butiran halus batuan."
+    },
+    {
+      "id": "RIDDLE-0226",
+      "no": 226,
+      "concept": "riddle:compass",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku punya jarum yang selalu menunjuk ke utara magnetik, tetapi aku tidak pernah menjahit apa pun. Apakah aku?",
+      "answer": "Kompas",
+      "aliases": [
+        "kompas"
+      ],
+      "hint": "Pelaut dan pendaki membawaku agar tidak tersesat.",
+      "explanation": "Kompas menunjukkan arah dengan jarum magnetik yang menunjuk ke utara."
+    },
+    {
+      "id": "RIDDLE-0227",
+      "no": 227,
+      "concept": "riddle:lion",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku kucing besar berambut lebat di leher, dijuluki raja sabana, dan aumanku terdengar jauh. Apakah aku?",
+      "answer": "Singa",
+      "aliases": [
+        "singa"
+      ],
+      "hint": "Betinaku yang kebanyakan berburu untuk kelompok.",
+      "explanation": "Singa adalah kucing besar yang jantannya berambut lebat di leher."
+    },
+    {
+      "id": "RIDDLE-0228",
+      "no": 228,
+      "concept": "riddle:tiger",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku kucing besar berbulu oranye bergaris hitam yang berburu sendirian di hutan Asia. Apakah aku?",
+      "answer": "Harimau",
+      "aliases": [
+        "harimau"
+      ],
+      "hint": "Garis-garisku unik seperti sidik jari.",
+      "explanation": "Harimau adalah kucing besar bergaris hitam."
+    },
+    {
+      "id": "RIDDLE-0229",
+      "no": 229,
+      "concept": "riddle:horse",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku hewan berkaki empat bersurai yang ditunggangi manusia dan berlari kencang sambil meringkik. Apakah aku?",
+      "answer": "Kuda",
+      "aliases": [
+        "kuda"
+      ],
+      "hint": "Sepatu besiku dipasang di kukuku.",
+      "explanation": "Kuda adalah hewan bersurai yang biasa ditunggangi."
+    },
+    {
+      "id": "RIDDLE-0230",
+      "no": 230,
+      "concept": "riddle:hourglass",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku mengukur waktu dengan butiran halus yang jatuh perlahan dari ruang atas ke ruang bawah. Apakah aku?",
+      "answer": "Jam pasir",
+      "aliases": [
+        "jam pasir"
+      ],
+      "hint": "Balik aku untuk mulai menghitung lagi.",
+      "explanation": "Jam pasir mengukur waktu dari aliran pasir di antara dua ruang kaca."
+    },
+    {
+      "id": "RIDDLE-0231",
+      "no": 231,
+      "concept": "riddle:goat",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku hewan ternak berjanggut kecil yang pandai memanjat batu dan mengembik. Apakah aku?",
+      "answer": "Kambing",
+      "aliases": [
+        "kambing"
+      ],
+      "hint": "Aku suka melompat ke tempat tinggi.",
+      "explanation": "Kambing adalah ternak kecil yang pandai memanjat."
+    },
+    {
+      "id": "RIDDLE-0232",
+      "no": 232,
+      "concept": "riddle:chicken",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku unggas yang berkotek sambil mengais tanah, bertelur, dan sayapku jarang membawaku terbang jauh. Apakah aku?",
+      "answer": "Ayam",
+      "aliases": [
+        "ayam"
+      ],
+      "hint": "Anakku menetas dari telur.",
+      "explanation": "Ayam adalah unggas yang berkotek dan bertelur."
+    },
+    {
+      "id": "RIDDLE-0233",
+      "no": 233,
+      "concept": "riddle:duck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku unggas berparuh lebar pipih yang berenang di kolam dan bersuara kwek-kwek. Apakah aku?",
+      "answer": "Bebek",
+      "aliases": [
+        "bebek"
+      ],
+      "hint": "Kakiku berselaput untuk mendayung.",
+      "explanation": "Bebek adalah unggas berparuh lebar yang berenang."
+    },
+    {
+      "id": "RIDDLE-0234",
+      "no": 234,
+      "concept": "riddle:frog",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku amfibi hijau yang melompat jauh, berkulit lembap, dan berudu saat masih kecil. Apakah aku?",
+      "answer": "Katak",
+      "aliases": [
+        "katak"
+      ],
+      "hint": "Aku berubah bentuk total saat dewasa.",
+      "explanation": "Katak adalah amfibi yang bermula sebagai berudu."
+    },
+    {
+      "id": "RIDDLE-0235",
+      "no": 235,
+      "concept": "riddle:snake",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku reptil panjang tanpa kaki yang melata di tanah dan menjulurkan lidah bercabang. Apakah aku?",
+      "answer": "Ular",
+      "aliases": [
+        "ular"
+      ],
+      "hint": "Sebagian jenis diriku berbisa.",
+      "explanation": "Ular adalah reptil panjang tanpa kaki."
+    },
+    {
+      "id": "RIDDLE-0236",
+      "no": 236,
+      "concept": "riddle:shark",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku ikan pemangsa besar bergigi segitiga tajam yang berenang di laut. Apakah aku?",
+      "answer": "Hiu",
+      "aliases": [
+        "hiu"
+      ],
+      "hint": "Sirip punggungku sering muncul di permukaan.",
+      "explanation": "Hiu adalah ikan pemangsa besar bergigi tajam."
+    },
+    {
+      "id": "RIDDLE-0237",
+      "no": 237,
+      "concept": "riddle:whale",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku mamalia laut raksasa yang bernapas lewat lubang sembur di kepalaku dan menyusui anakku. Apakah aku?",
+      "answer": "Paus",
+      "aliases": [
+        "paus"
+      ],
+      "hint": "Aku bernapas dengan paru-paru, bukan insang.",
+      "explanation": "Paus adalah mamalia laut yang menyusui anaknya."
+    },
+    {
+      "id": "RIDDLE-0238",
+      "no": 238,
+      "concept": "riddle:dolphin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku mamalia laut cerdas berparuh panjang yang melompat keluar air dan berkomunikasi dengan bunyi klik. Apakah aku?",
+      "answer": "Lumba-lumba",
+      "aliases": [
+        "lumba-lumba"
+      ],
+      "hint": "Aku memakai gema untuk menemukan mangsa.",
+      "explanation": "Lumba-lumba adalah mamalia laut cerdas berparuh panjang."
+    },
+    {
+      "id": "RIDDLE-0239",
+      "no": 239,
+      "concept": "riddle:penguin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku burung laut hitam putih yang tidak bisa terbang, berjalan tegak, dan berenang lincah di perairan dingin. Apakah aku?",
+      "answer": "Pinguin",
+      "aliases": [
+        "pinguin"
+      ],
+      "hint": "Banyak jenisku berkembang biak di koloni selatan yang dingin.",
+      "explanation": "Pinguin adalah burung laut yang tidak bisa terbang."
+    },
+    {
+      "id": "RIDDLE-0240",
+      "no": 240,
+      "concept": "riddle:owl",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku pemangsa malam bermata besar menghadap depan yang bisa memutar kepala hingga tiga perempat lingkaran. Apakah aku?",
+      "answer": "Burung hantu",
+      "aliases": [
+        "burung hantu"
+      ],
+      "hint": "Terbangku hampir tanpa suara.",
+      "explanation": "Burung hantu adalah pemangsa malam bermata besar."
+    },
+    {
+      "id": "RIDDLE-0241",
+      "no": 241,
+      "concept": "riddle:sieve",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Badanku penuh lubang kecil. Aku menahan yang kasar dan membiarkan yang halus lewat. Apakah aku?",
+      "answer": "Saringan",
+      "aliases": [
+        "saringan",
+        "ayakan"
+      ],
+      "hint": "Aku sering dipakai untuk tepung.",
+      "explanation": "Saringan memisahkan bahan kasar dari bahan halus lewat lubang-lubang kecilnya."
+    },
+    {
+      "id": "RIDDLE-0242",
+      "no": 242,
+      "concept": "riddle:monkey",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku primata berekor panjang yang bergelantungan di pohon dan suka makan buah-buahan. Apakah aku?",
+      "answer": "Monyet",
+      "aliases": [
+        "monyet"
+      ],
+      "hint": "Tanganku pandai menggenggam dahan.",
+      "explanation": "Monyet adalah primata berekor panjang."
+    },
+    {
+      "id": "RIDDLE-0243",
+      "no": 243,
+      "concept": "riddle:bear",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku mamalia besar berbulu tebal bercakar kuat; sebagian jenisku tidur panjang selama musim dingin. Apakah aku?",
+      "answer": "Beruang",
+      "aliases": [
+        "beruang"
+      ],
+      "hint": "Aku bisa berdiri dengan dua kaki belakang.",
+      "explanation": "Beruang adalah mamalia besar berbulu tebal."
+    },
+    {
+      "id": "RIDDLE-0244",
+      "no": 244,
+      "concept": "riddle:binoculars",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku punya dua mata kaca yang membuat burung jauh terlihat dekat, tetapi aku tidak bisa berkedip. Apakah aku?",
+      "answer": "Teropong",
+      "aliases": [
+        "teropong",
+        "binokular"
+      ],
+      "hint": "Pengamat burung menggantungku di leher.",
+      "explanation": "Teropong memperbesar benda jauh dengan dua tabung lensa."
+    },
+    {
+      "id": "RIDDLE-0245",
+      "no": 245,
+      "concept": "riddle:deer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku hewan hutan berkaki ramping yang jantannya bertanduk bercabang dan gugur tiap tahun. Apakah aku?",
+      "answer": "Rusa",
+      "aliases": [
+        "rusa"
+      ],
+      "hint": "Aku sangat waspada dan cepat melompat kabur.",
+      "explanation": "Rusa jantan memiliki tanduk bercabang yang gugur tiap tahun."
+    },
+    {
+      "id": "RIDDLE-0246",
+      "no": 246,
+      "concept": "riddle:rabbit",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku hewan bertelinga panjang yang melompat, bergigi depan besar, dan suka daun hijau. Apakah aku?",
+      "answer": "Kelinci",
+      "aliases": [
+        "kelinci"
+      ],
+      "hint": "Aku menggali liang untuk berlindung.",
+      "explanation": "Kelinci adalah hewan bertelinga panjang yang melompat."
+    },
+    {
+      "id": "RIDDLE-0247",
+      "no": 247,
+      "concept": "riddle:mouse",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku hewan pengerat sangat kecil bertelinga relatif besar, berhidung runcing, dan berekor panjang yang suka keju dalam cerita. Apakah aku?",
+      "answer": "Tikus",
+      "aliases": [
+        "tikus"
+      ],
+      "hint": "Kucing adalah pemburu alamiku.",
+      "explanation": "Tikus adalah pengerat kecil berhidung runcing."
+    },
+    {
+      "id": "RIDDLE-0248",
+      "no": 248,
+      "concept": "riddle:ant",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku serangga kecil yang hidup berkoloni, mengangkat beban jauh lebih berat dari tubuhku, dan berbaris rapi. Apakah aku?",
+      "answer": "Semut",
+      "aliases": [
+        "semut"
+      ],
+      "hint": "Sungutku dipakai mencium jejak bau.",
+      "explanation": "Semut adalah serangga kecil yang hidup berkoloni."
+    },
+    {
+      "id": "RIDDLE-0249",
+      "no": 249,
+      "concept": "riddle:smoke",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "fire",
+        "air"
+      ],
+      "prompt": "Aku naik dari api, hanyut bersama angin, dan membuat matamu perih, tetapi aku tidak punya tubuh padat. Apakah aku?",
+      "answer": "Asap",
+      "aliases": [
+        "asap"
+      ],
+      "hint": "Aku terbuat dari partikel kecil yang terbawa udara panas.",
+      "explanation": "Asap adalah awan partikel kecil dan gas yang naik dari bahan terbakar."
+    },
+    {
+      "id": "RIDDLE-0250",
+      "no": 250,
+      "concept": "riddle:octopus",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Aku hewan laut berlengan delapan yang menyemprotkan tinta saat terancam. Apakah aku?",
+      "answer": "Gurita",
+      "aliases": [
+        "gurita"
+      ],
+      "hint": "Aku bisa mengubah warna kulitku.",
+      "explanation": "Gurita adalah hewan laut berlengan delapan."
+    },
+    {
+      "id": "RIDDLE-0251",
+      "no": 251,
+      "concept": "riddle:eye",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku organ bulat di wajah yang menangkap cahaya supaya kamu bisa melihat. Apakah aku?",
+      "answer": "Mata",
+      "aliases": [
+        "mata"
+      ],
+      "hint": "Kelopak menutupiku saat kamu tidur.",
+      "explanation": "Mata adalah organ penglihatan."
+    },
+    {
+      "id": "RIDDLE-0252",
+      "no": 252,
+      "concept": "riddle:ear",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku organ di sisi kepala yang menangkap bunyi dan membantumu menjaga keseimbangan. Apakah aku?",
+      "answer": "Telinga",
+      "aliases": [
+        "telinga"
+      ],
+      "hint": "Bagian luar yang terlihat hanyalah sebagian kecil dariku.",
+      "explanation": "Telinga adalah organ pendengaran dan keseimbangan."
+    },
+    {
+      "id": "RIDDLE-0253",
+      "no": 253,
+      "concept": "riddle:nose",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku tonjolan di tengah wajah yang membantumu mencium bau dan menghirup udara. Apakah aku?",
+      "answer": "Hidung",
+      "aliases": [
+        "hidung"
+      ],
+      "hint": "Dua lubangku menyaring debu.",
+      "explanation": "Hidung adalah organ penciuman."
+    },
+    {
+      "id": "RIDDLE-0254",
+      "no": 254,
+      "concept": "riddle:mouth",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku bukaan di wajah tempat makanan masuk dan kata-kata keluar. Apakah aku?",
+      "answer": "Mulut",
+      "aliases": [
+        "mulut"
+      ],
+      "hint": "Bibir mengelilingiku.",
+      "explanation": "Mulut adalah bukaan tempat makanan masuk."
+    },
+    {
+      "id": "RIDDLE-0255",
+      "no": 255,
+      "concept": "riddle:teeth",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku bagian putih keras berderet di dalam mulut yang mengunyah makanan dan tampak saat kamu tersenyum. Apakah aku?",
+      "answer": "Gigi",
+      "aliases": [
+        "gigi"
+      ],
+      "hint": "Sikatlah aku dua kali sehari.",
+      "explanation": "Gigi berfungsi mengunyah makanan."
+    },
+    {
+      "id": "RIDDLE-0256",
+      "no": 256,
+      "concept": "riddle:hand",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku bagian di ujung lengan dengan lima jari yang menggenggam dan menulis. Apakah aku?",
+      "answer": "Tangan",
+      "aliases": [
+        "tangan"
+      ],
+      "hint": "Telapak adalah sisi dalamku.",
+      "explanation": "Tangan adalah bagian di ujung lengan dengan lima jari."
+    },
+    {
+      "id": "RIDDLE-0257",
+      "no": 257,
+      "concept": "riddle:foot",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku bagian terbawah tubuh yang menapak tanah, berjinjit, dan memakai sepatu. Apakah aku?",
+      "answer": "Kaki",
+      "aliases": [
+        "kaki"
+      ],
+      "hint": "Tumit dan jari-jari adalah bagianku.",
+      "explanation": "Kaki adalah bagian terbawah tubuh untuk menapak."
+    },
+    {
+      "id": "RIDDLE-0258",
+      "no": 258,
+      "concept": "riddle:heart",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku organ berotot di dada yang berdetak memompa darah ke seluruh tubuh. Apakah aku?",
+      "answer": "Jantung",
+      "aliases": [
+        "jantung"
+      ],
+      "hint": "Detakku terasa saat kamu berlari.",
+      "explanation": "Jantung memompa darah ke seluruh tubuh."
+    },
+    {
+      "id": "RIDDLE-0259",
+      "no": 259,
+      "concept": "riddle:brain",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku organ lunak di dalam tengkorak yang berpikir, mengingat, dan mengendalikan tubuh. Apakah aku?",
+      "answer": "Otak",
+      "aliases": [
+        "otak"
+      ],
+      "hint": "Aku memakai banyak energi walau beratku kecil.",
+      "explanation": "Otak adalah pusat berpikir dan pengendali tubuh."
+    },
+    {
+      "id": "RIDDLE-0260",
+      "no": 260,
+      "concept": "riddle:hair",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku helai-helai halus yang tumbuh di kepala dan bisa dipotong, disisir, serta diwarnai. Apakah aku?",
+      "answer": "Rambut",
+      "aliases": [
+        "rambut"
+      ],
+      "hint": "Aku melindungi kulit kepalamu dari matahari.",
+      "explanation": "Rambut adalah helai halus yang tumbuh di kepala."
+    },
+    {
+      "id": "RIDDLE-0261",
+      "no": 261,
+      "concept": "riddle:skin",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku lapisan terluar tubuh yang membungkusmu dan merasakan sentuhan serta suhu. Apakah aku?",
+      "answer": "Kulit",
+      "aliases": [
+        "kulit"
+      ],
+      "hint": "Aku organ terluas di tubuhmu.",
+      "explanation": "Kulit adalah lapisan terluar tubuh."
+    },
+    {
+      "id": "RIDDLE-0262",
+      "no": 262,
+      "concept": "riddle:bone",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku satu potong keras dari rangka di dalam tubuh yang menopangmu dan melindungi organ penting. Apakah aku?",
+      "answer": "Tulang",
+      "aliases": [
+        "tulang"
+      ],
+      "hint": "Kalsium membuatku kuat, dan sebagian diriku berisi sumsum.",
+      "explanation": "Tulang adalah potongan keras dari rangka penopang tubuh."
+    },
+    {
+      "id": "RIDDLE-0263",
+      "no": 263,
+      "concept": "riddle:blood",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku cairan merah yang mengalir di pembuluh membawa oksigen ke seluruh tubuh. Apakah aku?",
+      "answer": "Darah",
+      "aliases": [
+        "darah"
+      ],
+      "hint": "Sel merahku mengangkut oksigen.",
+      "explanation": "Darah membawa oksigen ke seluruh tubuh."
+    },
+    {
+      "id": "RIDDLE-0264",
+      "no": 264,
+      "concept": "riddle:finger",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku satu dari empat bagian ramping di ujung tangan, bukan yang terpendek dan tebal, yang menunjuk dan mengetik. Apakah aku?",
+      "answer": "Jari",
+      "aliases": [
+        "jari"
+      ],
+      "hint": "Sidik di ujungku unik untuk tiap orang.",
+      "explanation": "Jari adalah bagian ramping di ujung tangan."
+    },
+    {
+      "id": "RIDDLE-0265",
+      "no": 265,
+      "concept": "riddle:neck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Aku bagian tubuh yang menghubungkan kepala dengan bahu dan memutar saat kamu menoleh. Apakah aku?",
+      "answer": "Leher",
+      "aliases": [
+        "leher"
+      ],
+      "hint": "Syal melingkariku saat cuaca dingin.",
+      "explanation": "Leher menghubungkan kepala dengan bahu."
+    },
+    {
+      "id": "RIDDLE-0266",
+      "no": 266,
+      "concept": "riddle:time",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku terus berjalan maju, tidak bisa diulang, dan diukur dalam detik, menit, dan jam. Apakah aku?",
+      "answer": "Waktu",
+      "aliases": [
+        "waktu"
+      ],
+      "hint": "Semua orang memilikiku sama banyak tiap hari.",
+      "explanation": "Waktu terus berjalan maju dan tidak bisa diulang."
+    },
+    {
+      "id": "RIDDLE-0267",
+      "no": 267,
+      "concept": "riddle:past",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku rentang yang sudah terjadi dan hanya bisa dikenang, tidak bisa diubah. Apakah aku?",
+      "answer": "Masa lalu",
+      "aliases": [
+        "masa lalu"
+      ],
+      "hint": "Sejarah menceritakanku.",
+      "explanation": "Masa lalu adalah rentang yang sudah terjadi."
+    },
+    {
+      "id": "RIDDLE-0268",
+      "no": 268,
+      "concept": "riddle:future",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku rentang yang belum terjadi dan selalu kamu rencanakan serta harapkan. Apakah aku?",
+      "answer": "Masa depan",
+      "aliases": [
+        "masa depan"
+      ],
+      "hint": "Ramalan dan rencana selalu menunjuk kepadaku.",
+      "explanation": "Masa depan adalah rentang yang belum terjadi."
+    },
+    {
+      "id": "RIDDLE-0269",
+      "no": 269,
+      "concept": "riddle:memory",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku kemampuan menyimpan pengalaman dan memanggilnya kembali bertahun-tahun kemudian. Apakah aku?",
+      "answer": "Ingatan",
+      "aliases": [
+        "ingatan"
+      ],
+      "hint": "Foto lama sering membangunkanku.",
+      "explanation": "Ingatan menyimpan dan memanggil kembali pengalaman."
+    },
+    {
+      "id": "RIDDLE-0270",
+      "no": 270,
+      "concept": "riddle:thought",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku gagasan yang muncul di benakmu sebelum kamu mengucapkannya. Apakah aku?",
+      "answer": "Pikiran",
+      "aliases": [
+        "pikiran"
+      ],
+      "hint": "Aku bisa datang saat kamu melamun.",
+      "explanation": "Pikiran adalah gagasan yang muncul di benak."
+    },
+    {
+      "id": "RIDDLE-0271",
+      "no": 271,
+      "concept": "riddle:voice",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku bunyi yang dihasilkan pita di tenggorokanmu saat berbicara atau bernyanyi. Apakah aku?",
+      "answer": "Suara",
+      "aliases": [
+        "suara"
+      ],
+      "hint": "Tiap orang punya ciri khas diriku.",
+      "explanation": "Suara dihasilkan pita suara di tenggorokan."
+    },
+    {
+      "id": "RIDDLE-0272",
+      "no": 272,
+      "concept": "riddle:secret",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku hal yang disembunyikan dari orang lain dan hanya dibisikkan kepada yang dipercaya. Apakah aku?",
+      "answer": "Rahasia",
+      "aliases": [
+        "rahasia"
+      ],
+      "hint": "Membocorkanku bisa merusak kepercayaan.",
+      "explanation": "Rahasia adalah hal yang disembunyikan dari orang lain."
+    },
+    {
+      "id": "RIDDLE-0273",
+      "no": 273,
+      "concept": "riddle:promise",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku ucapan kesanggupan yang harus ditepati agar orang percaya padamu. Apakah aku?",
+      "answer": "Janji",
+      "aliases": [
+        "janji"
+      ],
+      "hint": "Mengingkariku membuat orang kecewa.",
+      "explanation": "Janji adalah kesanggupan yang harus ditepati."
+    },
+    {
+      "id": "RIDDLE-0274",
+      "no": 274,
+      "concept": "riddle:truth",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku kenyataan yang sesuai fakta, lawan dari kebohongan. Apakah aku?",
+      "answer": "Kebenaran",
+      "aliases": [
+        "kebenaran"
+      ],
+      "hint": "Bukti membantumu menemukanku.",
+      "explanation": "Kebenaran adalah kenyataan yang sesuai fakta."
+    },
+    {
+      "id": "RIDDLE-0275",
+      "no": 275,
+      "concept": "riddle:lie",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku ucapan tidak sesuai fakta yang sengaja dibuat untuk menipu. Apakah aku?",
+      "answer": "Kebohongan",
+      "aliases": [
+        "kebohongan"
+      ],
+      "hint": "Hidung tokoh dongeng memanjang karena diriku.",
+      "explanation": "Kebohongan adalah ucapan tidak sesuai fakta untuk menipu."
+    },
+    {
+      "id": "RIDDLE-0276",
+      "no": 276,
+      "concept": "riddle:luck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku kebetulan baik yang membuatmu menang undian tanpa usaha khusus. Apakah aku?",
+      "answer": "Keberuntungan",
+      "aliases": [
+        "keberuntungan"
+      ],
+      "hint": "Semanggi berdaun empat melambangkanku.",
+      "explanation": "Keberuntungan adalah kebetulan baik."
+    },
+    {
+      "id": "RIDDLE-0277",
+      "no": 277,
+      "concept": "riddle:age",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku jumlah tahun sejak kamu lahir, bertambah tiap ulang tahun. Apakah aku?",
+      "answer": "Umur",
+      "aliases": [
+        "umur"
+      ],
+      "hint": "Lilin di kue menunjukkan diriku.",
+      "explanation": "Umur adalah jumlah tahun sejak lahir."
+    },
+    {
+      "id": "RIDDLE-0278",
+      "no": 278,
+      "concept": "riddle:yesterday",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku satu hari sebelum sekarang, sudah lewat saat kamu bangun pagi. Apakah aku?",
+      "answer": "Kemarin",
+      "aliases": [
+        "kemarin"
+      ],
+      "hint": "Besok adalah lawanku dalam urutan hari.",
+      "explanation": "Kemarin adalah hari sebelum hari ini."
+    },
+    {
+      "id": "RIDDLE-0279",
+      "no": 279,
+      "concept": "riddle:today",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku rentang dua puluh empat jam yang sedang kamu jalani sekarang, di antara kemarin dan besok. Apakah aku?",
+      "answer": "Hari ini",
+      "aliases": [
+        "hari ini"
+      ],
+      "hint": "Tanggal di kalender menunjukkan diriku.",
+      "explanation": "Hari ini adalah hari yang sedang dijalani sekarang."
+    },
+    {
+      "id": "RIDDLE-0280",
+      "no": 280,
+      "concept": "riddle:darkness",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "abstract"
+      ],
+      "prompt": "Aku keadaan tanpa cahaya sama sekali, tempat mata tidak bisa melihat apa pun. Apakah aku?",
+      "answer": "Kegelapan",
+      "aliases": [
+        "kegelapan"
+      ],
+      "hint": "Lampu mengusirku dari ruangan.",
+      "explanation": "Kegelapan adalah keadaan tanpa cahaya."
+    },
+    {
+      "id": "RIDDLE-0281",
+      "no": 281,
+      "concept": "riddle:school",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "Aku tempat anak-anak belajar bersama guru, mengerjakan tugas, dan bermain saat istirahat. Apakah aku?",
+      "answer": "Sekolah",
+      "aliases": [
+        "sekolah"
+      ],
+      "hint": "Bel berbunyi menandai pergantian pelajaran di tempatku.",
+      "explanation": "Sekolah adalah tempat anak-anak belajar."
+    },
+    {
+      "id": "RIDDLE-0282",
+      "no": 282,
+      "concept": "riddle:hospital",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "Aku tempat orang berobat, dirawat inap, dan ditangani tenaga medis saat darurat. Apakah aku?",
+      "answer": "Rumah sakit",
+      "aliases": [
+        "rumah sakit"
+      ],
+      "hint": "Ambulans sering berhenti di depanku.",
+      "explanation": "Rumah sakit adalah tempat orang berobat dan dirawat."
+    },
+    {
+      "id": "RIDDLE-0283",
+      "no": 283,
+      "concept": "riddle:library",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "Aku tempat ribuan buku tersusun di rak dan bisa dipinjam untuk dibaca. Apakah aku?",
+      "answer": "Perpustakaan",
+      "aliases": [
+        "perpustakaan"
+      ],
+      "hint": "Pengunjungku harus menjaga ketenangan.",
+      "explanation": "Perpustakaan adalah tempat buku disimpan dan dipinjam."
+    },
+    {
+      "id": "RIDDLE-0284",
+      "no": 284,
+      "concept": "riddle:market",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "Aku tempat para pedagang menjual sayur, buah, dan kebutuhan harian di lapak-lapak. Apakah aku?",
+      "answer": "Pasar",
+      "aliases": [
+        "pasar"
+      ],
+      "hint": "Tawar-menawar biasa terjadi di tempatku.",
+      "explanation": "Pasar adalah tempat pedagang menjual kebutuhan harian."
+    },
+    {
+      "id": "RIDDLE-0285",
+      "no": 285,
+      "concept": "riddle:airport",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "Aku tempat pesawat lepas landas dan mendarat, penumpang menunggu di terminal. Apakah aku?",
+      "answer": "Bandara",
+      "aliases": [
+        "bandara"
+      ],
+      "hint": "Landasan pacu adalah bagian terpanjangku.",
+      "explanation": "Bandara adalah tempat pesawat lepas landas dan mendarat."
+    },
+    {
+      "id": "RIDDLE-0286",
+      "no": 286,
+      "concept": "riddle:harbor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "Aku tempat kapal bersandar, bongkar muat barang, dan berangkat menyeberangi laut. Apakah aku?",
+      "answer": "Pelabuhan",
+      "aliases": [
+        "pelabuhan"
+      ],
+      "hint": "Dermaga dan kapal yang bersandar menandai tepiku.",
+      "explanation": "Pelabuhan adalah tempat kapal bersandar dan bongkar muat."
+    },
+    {
+      "id": "RIDDLE-0287",
+      "no": 287,
+      "concept": "riddle:lighthouse",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "place"
+      ],
+      "prompt": "Aku menara tinggi di tepi laut yang cahayanya berputar memandu kapal di malam hari. Apakah aku?",
+      "answer": "Mercusuar",
+      "aliases": [
+        "mercusuar"
+      ],
+      "hint": "Cahayaku terlihat dari jauh di tengah gelap.",
+      "explanation": "Mercusuar memandu kapal dengan cahaya berputar."
+    },
+    {
+      "id": "RIDDLE-0288",
+      "no": 288,
+      "concept": "riddle:car",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "Aku kendaraan beroda empat bermesin yang dikemudikan dengan setir di jalan raya. Apakah aku?",
+      "answer": "Mobil",
+      "aliases": [
+        "mobil"
+      ],
+      "hint": "Sabuk pengaman wajib dipakai di dalamku.",
+      "explanation": "Mobil adalah kendaraan beroda empat bermesin."
+    },
+    {
+      "id": "RIDDLE-0289",
+      "no": 289,
+      "concept": "riddle:bus",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "Aku kendaraan besar yang mengangkut banyak penumpang dan berhenti di halte sepanjang rute. Apakah aku?",
+      "answer": "Bus",
+      "aliases": [
+        "bus"
+      ],
+      "hint": "Sopir mengumpulkan ongkos atau memeriksa karcis di dalamku.",
+      "explanation": "Bus adalah kendaraan besar pengangkut banyak penumpang."
+    },
+    {
+      "id": "RIDDLE-0290",
+      "no": 290,
+      "concept": "riddle:motorcycle",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "Aku kendaraan beroda dua bermesin yang dikendarai dengan stang, dan pengendaranya memakai helm. Apakah aku?",
+      "answer": "Sepeda motor",
+      "aliases": [
+        "sepeda motor"
+      ],
+      "hint": "Gas diputar di stang kananku.",
+      "explanation": "Sepeda motor adalah kendaraan beroda dua bermesin."
+    },
+    {
+      "id": "RIDDLE-0291",
+      "no": 291,
+      "concept": "riddle:helicopter",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "Aku kendaraan terbang berbaling-baling di atas yang bisa melayang diam dan mendarat di atap gedung. Apakah aku?",
+      "answer": "Helikopter",
+      "aliases": [
+        "helikopter"
+      ],
+      "hint": "Baling-baling ekorku melawan putaran badanku.",
+      "explanation": "Helikopter bisa melayang diam dengan baling-balingnya."
+    },
+    {
+      "id": "RIDDLE-0292",
+      "no": 292,
+      "concept": "riddle:ship",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "Aku kendaraan laut besar yang mengangkut penumpang dan barang menyeberangi samudra. Apakah aku?",
+      "answer": "Kapal",
+      "aliases": [
+        "kapal"
+      ],
+      "hint": "Nakhoda memimpinku dari anjungan.",
+      "explanation": "Kapal adalah kendaraan laut besar."
+    },
+    {
+      "id": "RIDDLE-0293",
+      "no": 293,
+      "concept": "riddle:truck",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "Aku kendaraan besar berbak atau berpeti yang mengangkut barang berat di jalan raya. Apakah aku?",
+      "answer": "Truk",
+      "aliases": [
+        "truk"
+      ],
+      "hint": "Ruang muatku menampung jauh lebih banyak daripada mobil penumpang.",
+      "explanation": "Truk mengangkut barang berat di jalan raya."
+    },
+    {
+      "id": "RIDDLE-0294",
+      "no": 294,
+      "concept": "riddle:ambulance",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "vehicle"
+      ],
+      "prompt": "Aku kendaraan darurat bersirene yang membawa pasien darurat cepat-cepat untuk ditolong tenaga medis. Apakah aku?",
+      "answer": "Ambulans",
+      "aliases": [
+        "ambulans"
+      ],
+      "hint": "Sirene dan lampu berkedipku meminta jalan.",
+      "explanation": "Ambulans adalah kendaraan darurat untuk pasien darurat."
+    },
+    {
+      "id": "RIDDLE-0295",
+      "no": 295,
+      "concept": "riddle:doctor",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "Aku tenaga medis yang memeriksa pasien, mendiagnosis penyakit, dan meresepkan obat. Apakah aku?",
+      "answer": "Dokter",
+      "aliases": [
+        "dokter"
+      ],
+      "hint": "Stetoskop sering tergantung di leherku.",
+      "explanation": "Dokter memeriksa pasien dan meresepkan obat."
+    },
+    {
+      "id": "RIDDLE-0296",
+      "no": 296,
+      "concept": "riddle:teacher",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "Aku orang yang mengajar murid di kelas, menjelaskan pelajaran, dan menilai tugas. Apakah aku?",
+      "answer": "Guru",
+      "aliases": [
+        "guru"
+      ],
+      "hint": "Murid memanggilku saat mereka butuh penjelasan.",
+      "explanation": "Guru mengajar murid di kelas."
+    },
+    {
+      "id": "RIDDLE-0297",
+      "no": 297,
+      "concept": "riddle:farmer",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "Aku orang yang mengolah sawah dan ladang, menanam tanaman pangan untuk dimakan banyak orang. Apakah aku?",
+      "answer": "Petani",
+      "aliases": [
+        "petani"
+      ],
+      "hint": "Musim tanam menentukan jadwalku.",
+      "explanation": "Petani mengolah sawah dan ladang."
+    },
+    {
+      "id": "RIDDLE-0298",
+      "no": 298,
+      "concept": "riddle:firefighter",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "Aku petugas berseragam tahan panas yang menyemprotkan air ke kobaran besar dan menyelamatkan orang dari gedung berasap. Apakah aku?",
+      "answer": "Pemadam kebakaran",
+      "aliases": [
+        "pemadam kebakaran"
+      ],
+      "hint": "Selang dan tangga adalah perlengkapanku.",
+      "explanation": "Pemadam kebakaran menyemprotkan air ke kobaran api."
+    },
+    {
+      "id": "RIDDLE-0299",
+      "no": 299,
+      "concept": "riddle:telescope",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "object"
+      ],
+      "prompt": "Aku mata raksasa yang diarahkan ke langit untuk melihat planet dan bintang yang sangat jauh. Apakah aku?",
+      "answer": "Teleskop",
+      "aliases": [
+        "teleskop"
+      ],
+      "hint": "Galileo memakai alat sepertiku untuk mengamati Bulan.",
+      "explanation": "Teleskop mengumpulkan cahaya agar benda langit jauh terlihat lebih jelas."
+    },
+    {
+      "id": "RIDDLE-0300",
+      "no": 300,
+      "concept": "riddle:chef",
+      "category": "riddles",
+      "type": "riddle",
+      "difficulty": 2,
+      "tags": [
+        "profession"
+      ],
+      "prompt": "Aku orang yang meracik bumbu dan memasak hidangan lezat di dapur restoran. Apakah aku?",
+      "answer": "Koki",
+      "aliases": [
+        "koki"
+      ],
+      "hint": "Menu dan cita rasa hidangan adalah tanggung jawabku.",
+      "explanation": "Koki memasak hidangan di dapur restoran."
+    }
+  ]
+}

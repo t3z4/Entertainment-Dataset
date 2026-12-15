@@ -1,0 +1,7279 @@
+{
+  "locale": "en",
+  "category": "trivia-games",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TGAME-0001",
+      "no": 1,
+      "concept": "games:nintendo-s-red-capped-plumber-mascot-mario",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo",
+        "character"
+      ],
+      "prompt": "Who is Nintendo's red-capped plumber mascot?",
+      "choices": [
+        "Sonic",
+        "Mario",
+        "Kirby",
+        "Link"
+      ],
+      "answer": "Mario",
+      "aliases": [
+        "mario"
+      ],
+      "explanation": "Mario is Nintendo's mascot known for his red cap."
+    },
+    {
+      "id": "TGAME-0002",
+      "no": 2,
+      "concept": "games:studio-created-minecraft-mojang-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "minecraft",
+        "sandbox",
+        "studio"
+      ],
+      "prompt": "Which studio created Minecraft?",
+      "choices": [
+        "Valve",
+        "Nintendo",
+        "Mojang Studios",
+        "Epic Games"
+      ],
+      "answer": "Mojang Studios",
+      "aliases": [
+        "mojang studios",
+        "mojang"
+      ],
+      "explanation": "Minecraft was created by Mojang Studios."
+    },
+    {
+      "id": "TGAME-0003",
+      "no": 3,
+      "concept": "games:pac-man-pac-man-eat-inside-small-dots",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pac-man",
+        "arcade",
+        "classic"
+      ],
+      "prompt": "In Pac-Man, what does Pac-Man eat inside the maze?",
+      "choices": [
+        "Gold coins",
+        "Gems",
+        "Stars",
+        "Small dots"
+      ],
+      "answer": "Small dots",
+      "aliases": [
+        "small dots",
+        "dots",
+        "pellets"
+      ],
+      "explanation": "Pac-Man eats small dots while avoiding ghosts."
+    },
+    {
+      "id": "TGAME-0004",
+      "no": 4,
+      "concept": "games:main-goal-tetris-arrange-falling-blocks-into-full-lines",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tetris",
+        "puzzle",
+        "classic"
+      ],
+      "prompt": "What is the main goal in Tetris?",
+      "choices": [
+        "Arrange falling blocks into full lines",
+        "Shoot enemies",
+        "Race cars",
+        "Build a city"
+      ],
+      "answer": "Arrange falling blocks into full lines",
+      "aliases": [
+        "arrange falling blocks into full lines",
+        "arrange falling blocks"
+      ],
+      "explanation": "Full lines disappear and award points."
+    },
+    {
+      "id": "TGAME-0005",
+      "no": 5,
+      "concept": "games:yellow-electric-type-pokemon-mascot-pokemon-pikachu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "character"
+      ],
+      "prompt": "Which yellow Electric-type Pokemon is the mascot of the Pokemon series?",
+      "choices": [
+        "Eevee",
+        "Pikachu",
+        "Bulbasaur",
+        "Charmander"
+      ],
+      "answer": "Pikachu",
+      "aliases": [
+        "pikachu"
+      ],
+      "explanation": "Pikachu is the best-known Pokemon mascot."
+    },
+    {
+      "id": "TGAME-0006",
+      "no": 6,
+      "concept": "games:sega-s-super-fast-blue-hedgehog-sonic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega",
+        "character"
+      ],
+      "prompt": "Who is Sega's super-fast blue hedgehog?",
+      "choices": [
+        "Tails",
+        "Shadow",
+        "Sonic",
+        "Knuckles"
+      ],
+      "answer": "Sonic",
+      "aliases": [
+        "sonic",
+        "sonic the hedgehog"
+      ],
+      "explanation": "Sonic is known for his running speed."
+    },
+    {
+      "id": "TGAME-0007",
+      "no": 7,
+      "concept": "games:main-hero-play-most-legend-zelda-link",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "zelda",
+        "nintendo",
+        "character"
+      ],
+      "prompt": "Who is the main hero you play in most The Legend of Zelda games?",
+      "choices": [
+        "Ganondorf",
+        "Zelda",
+        "Impa",
+        "Link"
+      ],
+      "answer": "Link",
+      "aliases": [
+        "link"
+      ],
+      "explanation": "Link is the main hero, while Zelda is the princess."
+    },
+    {
+      "id": "TGAME-0008",
+      "no": 8,
+      "concept": "games:main-feature-roblox-players-can-create-and-play-user-made-games",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "roblox",
+        "platform"
+      ],
+      "prompt": "What is the main feature of Roblox?",
+      "choices": [
+        "Players can create and play user-made games",
+        "Only racing games",
+        "Single-player only",
+        "No virtual worlds"
+      ],
+      "answer": "Players can create and play user-made games",
+      "aliases": [
+        "players can create and play user-made games",
+        "user-made games"
+      ],
+      "explanation": "Roblox is a platform of games made by its community."
+    },
+    {
+      "id": "TGAME-0009",
+      "no": 9,
+      "concept": "games:company-developed-fortnite-battle-royale-epic-games",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale",
+        "epic-games"
+      ],
+      "prompt": "Which company developed Fortnite Battle Royale?",
+      "choices": [
+        "Riot Games",
+        "Epic Games",
+        "Valve",
+        "Ubisoft"
+      ],
+      "answer": "Epic Games",
+      "aliases": [
+        "epic games",
+        "epic"
+      ],
+      "explanation": "Fortnite was made by Epic Games."
+    },
+    {
+      "id": "TGAME-0010",
+      "no": 10,
+      "concept": "games:studio-makes-grand-theft-auto-series-rockstar-games",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gta",
+        "rockstar",
+        "open-world"
+      ],
+      "prompt": "Which studio makes the Grand Theft Auto series?",
+      "choices": [
+        "Bethesda",
+        "Square Enix",
+        "Rockstar Games",
+        "CD Projekt Red"
+      ],
+      "answer": "Rockstar Games",
+      "aliases": [
+        "rockstar games",
+        "rockstar"
+      ],
+      "explanation": "GTA is Rockstar Games' open-world series."
+    },
+    {
+      "id": "TGAME-0011",
+      "no": 11,
+      "concept": "games:world-genshin-impact-take-place-teyvat",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genshin-impact",
+        "rpg",
+        "mihoyo"
+      ],
+      "prompt": "In which world does Genshin Impact take place?",
+      "choices": [
+        "Hyrule",
+        "Tamriel",
+        "Azeroth",
+        "Teyvat"
+      ],
+      "answer": "Teyvat",
+      "aliases": [
+        "teyvat"
+      ],
+      "explanation": "Teyvat is the world of Genshin Impact with seven elemental nations."
+    },
+    {
+      "id": "TGAME-0012",
+      "no": 12,
+      "concept": "games:genre-mobile-legends-bang-bang-moba-5-versus-5",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile-legends",
+        "moba",
+        "mobile"
+      ],
+      "prompt": "What genre is Mobile Legends: Bang Bang?",
+      "choices": [
+        "MOBA 5 versus 5",
+        "Racing",
+        "Word puzzle",
+        "Farming simulation"
+      ],
+      "answer": "MOBA 5 versus 5",
+      "aliases": [
+        "moba 5 versus 5",
+        "moba"
+      ],
+      "explanation": "Two teams of five fight to destroy the enemy base."
+    },
+    {
+      "id": "TGAME-0013",
+      "no": 13,
+      "concept": "games:valorant-bomb-attacking-team-must-plant-spike",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "valorant",
+        "riot-games",
+        "shooter"
+      ],
+      "prompt": "In Valorant, what is the bomb the attacking team must plant called?",
+      "choices": [
+        "Orb",
+        "Spike",
+        "Rune",
+        "Beacon"
+      ],
+      "answer": "Spike",
+      "aliases": [
+        "spike"
+      ],
+      "explanation": "Attackers plant the Spike and defenders try to defuse it."
+    },
+    {
+      "id": "TGAME-0014",
+      "no": 14,
+      "concept": "games:main-5-versus-5-map-league-summoner-s-rift",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "league-of-legends",
+        "moba",
+        "riot-games"
+      ],
+      "prompt": "What is the main 5 versus 5 map in League of Legends?",
+      "choices": [
+        "Dust II",
+        "King's Canyon",
+        "Summoner's Rift",
+        "Erangel"
+      ],
+      "answer": "Summoner's Rift",
+      "aliases": [
+        "summoner's rift",
+        "summoners rift"
+      ],
+      "explanation": "Summoner's Rift is the classic League of Legends map."
+    },
+    {
+      "id": "TGAME-0015",
+      "no": 15,
+      "concept": "games:dota-2-big-monster-drops-aegis-roshan",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dota",
+        "moba",
+        "valve"
+      ],
+      "prompt": "In Dota 2, which big monster drops the Aegis of the Immortal?",
+      "choices": [
+        "Baron Nashor",
+        "Kraken",
+        "Ender Dragon",
+        "Roshan"
+      ],
+      "answer": "Roshan",
+      "aliases": [
+        "roshan"
+      ],
+      "explanation": "Roshan drops the Aegis, which revives its holder."
+    },
+    {
+      "id": "TGAME-0016",
+      "no": 16,
+      "concept": "games:counter-strike-team-must-defuse-bomb-counter-terrorist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "counter-strike",
+        "shooter",
+        "valve"
+      ],
+      "prompt": "In Counter-Strike, which team must defuse the bomb?",
+      "choices": [
+        "Counter-Terrorist",
+        "Terrorist",
+        "Hostage",
+        "Spectator"
+      ],
+      "answer": "Counter-Terrorist",
+      "aliases": [
+        "counter-terrorist",
+        "ct"
+      ],
+      "explanation": "Counter-Terrorists win by defusing the bomb or letting time expire."
+    },
+    {
+      "id": "TGAME-0017",
+      "no": 17,
+      "concept": "games:fictional-company-runs-testing-facility-portal-aperture-science",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "portal",
+        "valve",
+        "puzzle"
+      ],
+      "prompt": "Which fictional company runs the testing facility in Portal?",
+      "choices": [
+        "Vault-Tec",
+        "Aperture Science",
+        "Umbrella Corporation",
+        "Abstergo"
+      ],
+      "answer": "Aperture Science",
+      "aliases": [
+        "aperture science",
+        "aperture"
+      ],
+      "explanation": "Aperture Science is the company behind the portal gun and GLaDOS."
+    },
+    {
+      "id": "TGAME-0018",
+      "no": 18,
+      "concept": "games:created-undertale-toby-fox",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "undertale",
+        "indie",
+        "creator"
+      ],
+      "prompt": "Who created Undertale?",
+      "choices": [
+        "Eric Barone",
+        "Hideo Kojima",
+        "Toby Fox",
+        "Markus Persson"
+      ],
+      "answer": "Toby Fox",
+      "aliases": [
+        "toby fox"
+      ],
+      "explanation": "Undertale was created by Toby Fox."
+    },
+    {
+      "id": "TGAME-0019",
+      "no": 19,
+      "concept": "games:town-stardew-valley-set-pelican-town",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stardew-valley",
+        "farming",
+        "indie"
+      ],
+      "prompt": "In which town is Stardew Valley set?",
+      "choices": [
+        "New Leaf",
+        "Hogsmeade",
+        "Stardew City",
+        "Pelican Town"
+      ],
+      "answer": "Pelican Town",
+      "aliases": [
+        "pelican town"
+      ],
+      "explanation": "Your farm is near Pelican Town."
+    },
+    {
+      "id": "TGAME-0020",
+      "no": 20,
+      "concept": "games:name-kratos-s-son-god-war-atreus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "god-of-war",
+        "playstation",
+        "character"
+      ],
+      "prompt": "What is the name of Kratos's son in God of War (2018)?",
+      "choices": [
+        "Atreus",
+        "Baldur",
+        "Thor",
+        "Mimir"
+      ],
+      "answer": "Atreus",
+      "aliases": [
+        "atreus"
+      ],
+      "explanation": "Atreus joins Kratos on the journey to the mountain peak."
+    },
+    {
+      "id": "TGAME-0021",
+      "no": 21,
+      "concept": "games:iconic-green-armored-supersoldier-halo-series-master-chief",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "halo",
+        "xbox",
+        "character"
+      ],
+      "prompt": "Who is the iconic green-armored supersoldier of the Halo series?",
+      "choices": [
+        "Marcus Fenix",
+        "Master Chief",
+        "Doom Slayer",
+        "Samus Aran"
+      ],
+      "answer": "Master Chief",
+      "aliases": [
+        "master chief",
+        "john-117"
+      ],
+      "explanation": "Master Chief is the main protagonist of the Halo series."
+    },
+    {
+      "id": "TGAME-0022",
+      "no": 22,
+      "concept": "games:evil-company-behind-outbreaks-resident-evil-umbrella-corporation",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "horror",
+        "capcom"
+      ],
+      "prompt": "Which evil company is behind the outbreaks in Resident Evil?",
+      "choices": [
+        "Shinra",
+        "Arasaka",
+        "Umbrella Corporation",
+        "Aperture Science"
+      ],
+      "answer": "Umbrella Corporation",
+      "aliases": [
+        "umbrella corporation",
+        "umbrella"
+      ],
+      "explanation": "Umbrella Corporation developed bioweapon viruses in the series."
+    },
+    {
+      "id": "TGAME-0023",
+      "no": 23,
+      "concept": "games:hero-huge-buster-sword-final-fantasy-cloud-strife",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "rpg",
+        "character"
+      ],
+      "prompt": "Who is the hero with the huge Buster Sword in Final Fantasy VII?",
+      "choices": [
+        "Tidus",
+        "Noctis",
+        "Squall Leonhart",
+        "Cloud Strife"
+      ],
+      "answer": "Cloud Strife",
+      "aliases": [
+        "cloud strife",
+        "cloud"
+      ],
+      "explanation": "Cloud Strife is the protagonist of Final Fantasy VII."
+    },
+    {
+      "id": "TGAME-0024",
+      "no": 24,
+      "concept": "games:name-white-haired-witcher-protagonist-witcher-geralt-of-rivia",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "the-witcher",
+        "rpg",
+        "character"
+      ],
+      "prompt": "What is the name of the white-haired witcher protagonist of The Witcher series?",
+      "choices": [
+        "Geralt of Rivia",
+        "Dandelion",
+        "Lambert",
+        "Vesemir"
+      ],
+      "answer": "Geralt of Rivia",
+      "aliases": [
+        "geralt of rivia",
+        "geralt"
+      ],
+      "explanation": "Geralt of Rivia is a professional monster hunter."
+    },
+    {
+      "id": "TGAME-0025",
+      "no": 25,
+      "concept": "games:giant-glowing-tree-elden-ring-called-erdtree",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "elden-ring",
+        "fromsoftware",
+        "rpg"
+      ],
+      "prompt": "What is the giant glowing tree in Elden Ring called?",
+      "choices": [
+        "Deku Tree",
+        "Erdtree",
+        "Yggdrasil",
+        "World Tree"
+      ],
+      "answer": "Erdtree",
+      "aliases": [
+        "erdtree"
+      ],
+      "explanation": "The Erdtree towers over the Lands Between."
+    },
+    {
+      "id": "TGAME-0026",
+      "no": 26,
+      "concept": "games:dark-souls-light-rest-set-respawn-bonfire",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dark-souls",
+        "fromsoftware",
+        "mechanic"
+      ],
+      "prompt": "In Dark Souls, what do you light to rest and set a respawn point?",
+      "choices": [
+        "Lantern",
+        "Altar",
+        "Bonfire",
+        "Portal"
+      ],
+      "answer": "Bonfire",
+      "aliases": [
+        "bonfire",
+        "bonfires"
+      ],
+      "explanation": "Bonfires restore your Estus Flask and respawn regular enemies."
+    },
+    {
+      "id": "TGAME-0027",
+      "no": 27,
+      "concept": "games:legendary-sword-link-usually-wield-against-master-sword",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "zelda",
+        "nintendo",
+        "item"
+      ],
+      "prompt": "Which legendary sword does Link usually wield against evil?",
+      "choices": [
+        "Excalibur",
+        "Keyblade",
+        "Buster Sword",
+        "Master Sword"
+      ],
+      "answer": "Master Sword",
+      "aliases": [
+        "master sword"
+      ],
+      "explanation": "The Master Sword is known as the blade of evil's bane."
+    },
+    {
+      "id": "TGAME-0028",
+      "no": 28,
+      "concept": "games:charizard-final-evolution-pokemon-charmander",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "pokemon",
+        "evolution"
+      ],
+      "prompt": "Charizard is the final evolution of which Pokemon?",
+      "choices": [
+        "Charmander",
+        "Cyndaquil",
+        "Vulpix",
+        "Torchic"
+      ],
+      "answer": "Charmander",
+      "aliases": [
+        "charmander"
+      ],
+      "explanation": "Charmander evolves into Charmeleon and then Charizard."
+    },
+    {
+      "id": "TGAME-0029",
+      "no": 29,
+      "concept": "games:mario-kart-item-hunts-down-racer-spiny-shell",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "mario-kart",
+        "nintendo",
+        "item"
+      ],
+      "prompt": "Which Mario Kart item hunts down the racer in first place?",
+      "choices": [
+        "Banana peel",
+        "Spiny Shell",
+        "Mushroom",
+        "Star"
+      ],
+      "answer": "Spiny Shell",
+      "aliases": [
+        "spiny shell",
+        "blue shell"
+      ],
+      "explanation": "The Spiny Shell flies toward the race leader."
+    },
+    {
+      "id": "TGAME-0030",
+      "no": 30,
+      "concept": "games:green-minecraft-mob-sneaks-up-explodes-creeper",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "minecraft",
+        "mob"
+      ],
+      "prompt": "Which green Minecraft mob sneaks up and explodes?",
+      "choices": [
+        "Skeleton",
+        "Zombie",
+        "Creeper",
+        "Enderman"
+      ],
+      "answer": "Creeper",
+      "aliases": [
+        "creeper"
+      ],
+      "explanation": "Creepers explode when close to the player."
+    },
+    {
+      "id": "TGAME-0031",
+      "no": 31,
+      "concept": "games:created-tetris-alexey-pajitnov",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "tetris",
+        "creator",
+        "classic"
+      ],
+      "prompt": "Who created Tetris?",
+      "choices": [
+        "Toru Iwatani",
+        "Sid Meier",
+        "Shigeru Miyamoto",
+        "Alexey Pajitnov"
+      ],
+      "answer": "Alexey Pajitnov",
+      "aliases": [
+        "alexey pajitnov"
+      ],
+      "explanation": "Tetris was created by Alexey Pajitnov in 1984."
+    },
+    {
+      "id": "TGAME-0032",
+      "no": 32,
+      "concept": "games:red-ghost-pac-man-called-blinky",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "pac-man",
+        "arcade",
+        "character"
+      ],
+      "prompt": "What is the red ghost in Pac-Man called?",
+      "choices": [
+        "Blinky",
+        "Pinky",
+        "Clyde",
+        "Inky"
+      ],
+      "answer": "Blinky",
+      "aliases": [
+        "blinky"
+      ],
+      "explanation": "Blinky is the red ghost that chases Pac-Man."
+    },
+    {
+      "id": "TGAME-0033",
+      "no": 33,
+      "concept": "games:many-chaos-emeralds-sonic-collect-classic-7",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sonic",
+        "sega",
+        "item"
+      ],
+      "prompt": "How many Chaos Emeralds does Sonic collect in the classic games?",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7",
+        "seven"
+      ],
+      "explanation": "There are seven Chaos Emeralds in the Sonic series."
+    },
+    {
+      "id": "TGAME-0034",
+      "no": 34,
+      "concept": "games:protagonist-grand-theft-auto-san-andreas-carl-johnson",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "gta",
+        "rockstar",
+        "character"
+      ],
+      "prompt": "Who is the protagonist of Grand Theft Auto: San Andreas?",
+      "choices": [
+        "Niko Bellic",
+        "Tommy Vercetti",
+        "Carl Johnson",
+        "Michael De Santa"
+      ],
+      "answer": "Carl Johnson",
+      "aliases": [
+        "carl johnson",
+        "cj"
+      ],
+      "explanation": "Carl Johnson, or CJ, returns to Los Santos at the start."
+    },
+    {
+      "id": "TGAME-0035",
+      "no": 35,
+      "concept": "games:fortnite-s-game-currency-buying-skins-v-bucks",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fortnite",
+        "currency",
+        "epic-games"
+      ],
+      "prompt": "What is Fortnite's in-game currency for buying skins?",
+      "choices": [
+        "Robux",
+        "Minecoins",
+        "RP",
+        "V-Bucks"
+      ],
+      "answer": "V-Bucks",
+      "aliases": [
+        "v-bucks",
+        "vbucks"
+      ],
+      "explanation": "V-Bucks are used to buy Fortnite cosmetic items."
+    },
+    {
+      "id": "TGAME-0036",
+      "no": 36,
+      "concept": "games:elemental-reaction-happens-pyro-meets-hydro-vaporize",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "genshin-impact",
+        "mechanic",
+        "element"
+      ],
+      "prompt": "Which elemental reaction happens when Pyro meets Hydro in Genshin Impact?",
+      "choices": [
+        "Vaporize",
+        "Swirl",
+        "Crystallize",
+        "Frozen"
+      ],
+      "answer": "Vaporize",
+      "aliases": [
+        "vaporize"
+      ],
+      "explanation": "Vaporize gives a big damage bonus to the triggering hit."
+    },
+    {
+      "id": "TGAME-0037",
+      "no": 37,
+      "concept": "games:valorant-agent-revive-teammate-ultimate-sage",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "valorant",
+        "agent",
+        "riot-games"
+      ],
+      "prompt": "Which Valorant agent can revive a teammate with her ultimate?",
+      "choices": [
+        "Sova",
+        "Sage",
+        "Jett",
+        "Reyna"
+      ],
+      "answer": "Sage",
+      "aliases": [
+        "sage"
+      ],
+      "explanation": "Sage's ultimate, Resurrection, revives one teammate."
+    },
+    {
+      "id": "TGAME-0038",
+      "no": 38,
+      "concept": "games:major-objective-monster-league-legends-grants-baron-nashor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "league-of-legends",
+        "moba",
+        "objective"
+      ],
+      "prompt": "Which major objective monster in League of Legends grants the Hand of Baron buff?",
+      "choices": [
+        "Rift Herald",
+        "Dragon",
+        "Baron Nashor",
+        "Blue Sentinel"
+      ],
+      "answer": "Baron Nashor",
+      "aliases": [
+        "baron nashor",
+        "baron"
+      ],
+      "explanation": "Baron Nashor is the key late-game objective on Summoner's Rift."
+    },
+    {
+      "id": "TGAME-0039",
+      "no": 39,
+      "concept": "games:dota-2-mechanic-killing-own-creep-deny",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "dota",
+        "moba",
+        "mechanic"
+      ],
+      "prompt": "What is the Dota 2 mechanic of killing your own creep to deny enemy gold called?",
+      "choices": [
+        "Buyback",
+        "Gank",
+        "Roshan pit",
+        "Deny"
+      ],
+      "answer": "Deny",
+      "aliases": [
+        "deny"
+      ],
+      "explanation": "Denying reduces the gold and experience the enemy gets in lane."
+    },
+    {
+      "id": "TGAME-0040",
+      "no": 40,
+      "concept": "games:iconic-expensive-sniper-rifle-counter-strike-awp",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "counter-strike",
+        "weapon",
+        "valve"
+      ],
+      "prompt": "What is the iconic expensive sniper rifle in Counter-Strike called?",
+      "choices": [
+        "AWP",
+        "AK-47",
+        "Desert Eagle",
+        "MP5"
+      ],
+      "answer": "AWP",
+      "aliases": [
+        "awp"
+      ],
+      "explanation": "The AWP can kill with one body shot in many situations."
+    },
+    {
+      "id": "TGAME-0041",
+      "no": 41,
+      "concept": "games:cube-portal-must-carry-care-according-companion-cube",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "portal",
+        "valve",
+        "item"
+      ],
+      "prompt": "Which cube in Portal must you carry and care for, according to GLaDOS?",
+      "choices": [
+        "Tesseract",
+        "Companion Cube",
+        "Storage Crate",
+        "Rubik Cube"
+      ],
+      "answer": "Companion Cube",
+      "aliases": [
+        "companion cube",
+        "weighted companion cube"
+      ],
+      "explanation": "The Weighted Companion Cube accompanies you through a test chamber."
+    },
+    {
+      "id": "TGAME-0042",
+      "no": 42,
+      "concept": "games:undertale-power-lets-save-come-back-determination",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "undertale",
+        "indie",
+        "mechanic"
+      ],
+      "prompt": "In Undertale, what power lets you SAVE and come back after death?",
+      "choices": [
+        "Bravery",
+        "Kindness",
+        "Determination",
+        "Justice"
+      ],
+      "answer": "Determination",
+      "aliases": [
+        "determination"
+      ],
+      "explanation": "Determination is the power of the protagonist's red soul."
+    },
+    {
+      "id": "TGAME-0043",
+      "no": 43,
+      "concept": "games:company-rivals-community-center-stardew-valley-joja-corporation",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stardew-valley",
+        "farming",
+        "story"
+      ],
+      "prompt": "Which company rivals the Community Center in Stardew Valley?",
+      "choices": [
+        "Pierre's",
+        "Willy's Fish Shop",
+        "Gus's Saloon",
+        "Joja Corporation"
+      ],
+      "answer": "Joja Corporation",
+      "aliases": [
+        "joja corporation",
+        "joja"
+      ],
+      "explanation": "Joja Corporation wants to turn the Community Center into a warehouse."
+    },
+    {
+      "id": "TGAME-0044",
+      "no": 44,
+      "concept": "games:ice-axe-kratos-wield-god-war-leviathan-axe",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "god-of-war",
+        "playstation",
+        "weapon"
+      ],
+      "prompt": "Which ice axe does Kratos wield in God of War (2018)?",
+      "choices": [
+        "Leviathan Axe",
+        "Blades of Chaos",
+        "Mjolnir",
+        "Draupnir Spear"
+      ],
+      "answer": "Leviathan Axe",
+      "aliases": [
+        "leviathan axe"
+      ],
+      "explanation": "The Leviathan Axe can be thrown and recalled to Kratos's hand."
+    },
+    {
+      "id": "TGAME-0045",
+      "no": 45,
+      "concept": "games:parasitic-species-major-threat-halo-series-flood",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "halo",
+        "xbox",
+        "enemy"
+      ],
+      "prompt": "Which parasitic species is a major threat in the Halo series?",
+      "choices": [
+        "Covenant",
+        "Flood",
+        "Banished",
+        "Prometheans"
+      ],
+      "answer": "Flood",
+      "aliases": [
+        "flood",
+        "the flood"
+      ],
+      "explanation": "The Flood infects living hosts and spreads quickly."
+    },
+    {
+      "id": "TGAME-0046",
+      "no": 46,
+      "concept": "games:city-resident-evil-2-3-take-raccoon-city",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "resident-evil",
+        "horror",
+        "story"
+      ],
+      "prompt": "In which city do Resident Evil 2 and 3 take place?",
+      "choices": [
+        "Silent Hill",
+        "Midgar",
+        "Raccoon City",
+        "Los Santos"
+      ],
+      "answer": "Raccoon City",
+      "aliases": [
+        "raccoon city"
+      ],
+      "explanation": "Raccoon City was destroyed by the T-virus outbreak."
+    },
+    {
+      "id": "TGAME-0047",
+      "no": 47,
+      "concept": "games:silver-haired-long-sword-villain-final-sephiroth",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "final-fantasy",
+        "rpg",
+        "villain"
+      ],
+      "prompt": "Who is the silver-haired, long-sword villain of Final Fantasy VII?",
+      "choices": [
+        "Kefka",
+        "Ardyn",
+        "Garland",
+        "Sephiroth"
+      ],
+      "answer": "Sephiroth",
+      "aliases": [
+        "sephiroth"
+      ],
+      "explanation": "Sephiroth is a former SOLDIER who becomes Cloud's main enemy."
+    },
+    {
+      "id": "TGAME-0048",
+      "no": 48,
+      "concept": "games:sign-geralt-use-spray-fire-igni",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "the-witcher",
+        "rpg",
+        "mechanic"
+      ],
+      "prompt": "Which Sign does Geralt use to spray fire?",
+      "choices": [
+        "Igni",
+        "Quen",
+        "Yrden",
+        "Aard"
+      ],
+      "answer": "Igni",
+      "aliases": [
+        "igni"
+      ],
+      "explanation": "Igni is the fire Sign used to burn enemies."
+    },
+    {
+      "id": "TGAME-0049",
+      "no": 49,
+      "concept": "games:elden-ring-boss-known-blade-miquella-malenia",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "elden-ring",
+        "fromsoftware",
+        "boss"
+      ],
+      "prompt": "Which Elden Ring boss is known as the Blade of Miquella and spreads Scarlet Rot?",
+      "choices": [
+        "Radahn",
+        "Malenia",
+        "Godrick",
+        "Morgott"
+      ],
+      "answer": "Malenia",
+      "aliases": [
+        "malenia"
+      ],
+      "explanation": "Malenia is famous as one of Elden Ring's hardest bosses."
+    },
+    {
+      "id": "TGAME-0050",
+      "no": 50,
+      "concept": "games:dark-souls-knight-famous-praise-sun-solaire-of-astora",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "dark-souls",
+        "fromsoftware",
+        "character"
+      ],
+      "prompt": "Which Dark Souls knight is famous for the Praise the Sun pose?",
+      "choices": [
+        "Siegmeyer",
+        "Artorias",
+        "Solaire of Astora",
+        "Lautrec"
+      ],
+      "answer": "Solaire of Astora",
+      "aliases": [
+        "solaire of astora",
+        "solaire"
+      ],
+      "explanation": "Solaire of Astora is the friendly knight of the sun."
+    },
+    {
+      "id": "TGAME-0051",
+      "no": 51,
+      "concept": "games:legend-zelda-breath-wild-launched-alongside-nintendo-switch",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "zelda",
+        "nintendo",
+        "console"
+      ],
+      "prompt": "The Legend of Zelda: Breath of the Wild launched alongside which console?",
+      "choices": [
+        "Nintendo 3DS",
+        "GameCube",
+        "Wii U only",
+        "Nintendo Switch"
+      ],
+      "answer": "Nintendo Switch",
+      "aliases": [
+        "nintendo switch",
+        "switch"
+      ],
+      "explanation": "Breath of the Wild was a Nintendo Switch launch game in 2017."
+    },
+    {
+      "id": "TGAME-0052",
+      "no": 52,
+      "concept": "games:legendary-pokemon-created-mew-s-dna-mewtwo",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "pokemon",
+        "lore"
+      ],
+      "prompt": "Which legendary Pokemon was created from Mew's DNA?",
+      "choices": [
+        "Mewtwo",
+        "Lugia",
+        "Dialga",
+        "Rayquaza"
+      ],
+      "answer": "Mewtwo",
+      "aliases": [
+        "mewtwo"
+      ],
+      "explanation": "Mewtwo was genetically engineered from Mew."
+    },
+    {
+      "id": "TGAME-0053",
+      "no": 53,
+      "concept": "games:created-mario-legend-zelda-shigeru-miyamoto",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "mario",
+        "nintendo",
+        "creator"
+      ],
+      "prompt": "Who created Mario and The Legend of Zelda?",
+      "choices": [
+        "Masahiro Sakurai",
+        "Shigeru Miyamoto",
+        "Hideo Kojima",
+        "Yuji Naka"
+      ],
+      "answer": "Shigeru Miyamoto",
+      "aliases": [
+        "shigeru miyamoto",
+        "miyamoto"
+      ],
+      "explanation": "Shigeru Miyamoto created Mario, Zelda, and Donkey Kong."
+    },
+    {
+      "id": "TGAME-0054",
+      "no": 54,
+      "concept": "games:minecraft-material-used-build-circuits-automatic-redstone",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "minecraft",
+        "mechanic",
+        "redstone"
+      ],
+      "prompt": "Which Minecraft material is used to build circuits and automatic machines?",
+      "choices": [
+        "Glowstone",
+        "Obsidian",
+        "Redstone",
+        "Lapis Lazuli"
+      ],
+      "answer": "Redstone",
+      "aliases": [
+        "redstone"
+      ],
+      "explanation": "Redstone carries signals like electrical wire."
+    },
+    {
+      "id": "TGAME-0055",
+      "no": 55,
+      "concept": "games:detachable-controllers-nintendo-switch-called-joy-con",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "console",
+        "nintendo",
+        "switch"
+      ],
+      "prompt": "What are the detachable controllers of the Nintendo Switch called?",
+      "choices": [
+        "DualSense",
+        "Wii Remote",
+        "Pro Controller only",
+        "Joy-Con"
+      ],
+      "answer": "Joy-Con",
+      "aliases": [
+        "joy-con",
+        "joycon"
+      ],
+      "explanation": "Joy-Con attach to the sides of the Switch or work separately."
+    },
+    {
+      "id": "TGAME-0056",
+      "no": 56,
+      "concept": "games:playstation-5-controller-called-dualsense",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "console",
+        "playstation",
+        "controller"
+      ],
+      "prompt": "What is the PlayStation 5 controller called?",
+      "choices": [
+        "DualSense",
+        "DualShock 4",
+        "Sixaxis",
+        "Move"
+      ],
+      "answer": "DualSense",
+      "aliases": [
+        "dualsense"
+      ],
+      "explanation": "The DualSense has adaptive triggers and haptic feedback."
+    },
+    {
+      "id": "TGAME-0057",
+      "no": 57,
+      "concept": "games:protagonist-hades-trying-escape-underworld-zagreus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "hades",
+        "roguelike",
+        "indie"
+      ],
+      "prompt": "Who is the protagonist of Hades trying to escape the underworld?",
+      "choices": [
+        "Hades",
+        "Zagreus",
+        "Thanatos",
+        "Achilles"
+      ],
+      "answer": "Zagreus",
+      "aliases": [
+        "zagreus"
+      ],
+      "explanation": "Zagreus is the prince of the underworld and son of Hades."
+    },
+    {
+      "id": "TGAME-0058",
+      "no": 58,
+      "concept": "games:underground-kingdom-explore-hollow-knight-hallownest",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "hollow-knight",
+        "metroidvania",
+        "indie"
+      ],
+      "prompt": "Which underground kingdom do you explore in Hollow Knight?",
+      "choices": [
+        "Yharnam",
+        "Drangleic",
+        "Hallownest",
+        "Lordran"
+      ],
+      "answer": "Hallownest",
+      "aliases": [
+        "hallownest"
+      ],
+      "explanation": "Hallownest is a fallen kingdom of bugs."
+    },
+    {
+      "id": "TGAME-0059",
+      "no": 59,
+      "concept": "games:girl-climbing-mountain-celeste-madeline",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "celeste",
+        "platformer",
+        "indie"
+      ],
+      "prompt": "Who is the girl climbing the mountain in Celeste?",
+      "choices": [
+        "Theo",
+        "Badeline",
+        "Granny",
+        "Madeline"
+      ],
+      "answer": "Madeline",
+      "aliases": [
+        "madeline"
+      ],
+      "explanation": "Madeline climbs Celeste Mountain while facing herself."
+    },
+    {
+      "id": "TGAME-0060",
+      "no": 60,
+      "concept": "games:among-role-secretly-kills-crewmates-impostor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "among-us",
+        "multiplayer",
+        "indie"
+      ],
+      "prompt": "In Among Us, which role secretly kills Crewmates?",
+      "choices": [
+        "Impostor",
+        "Engineer",
+        "Scientist",
+        "Guardian Angel"
+      ],
+      "answer": "Impostor",
+      "aliases": [
+        "impostor",
+        "imposter"
+      ],
+      "explanation": "Impostors sabotage the ship and kill Crewmates without being caught."
+    },
+    {
+      "id": "TGAME-0061",
+      "no": 61,
+      "concept": "games:baldurs-gate-3-larian-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "baldurs-gate-3"
+      ],
+      "prompt": "Which studio developed Baldur's Gate 3?",
+      "choices": [
+        "Larian Studios",
+        "BioWare",
+        "CD Projekt Red",
+        "Obsidian Entertainment"
+      ],
+      "answer": "Larian Studios",
+      "aliases": [
+        "larian studios"
+      ],
+      "explanation": "Baldur's Gate 3 was developed by Larian Studios."
+    },
+    {
+      "id": "TGAME-0062",
+      "no": 62,
+      "concept": "games:cyberpunk-2077-night-city",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cyberpunk-2077"
+      ],
+      "prompt": "In which fictional city is Cyberpunk 2077 set?",
+      "choices": [
+        "Raccoon City",
+        "Night City",
+        "Vice City",
+        "Liberty City"
+      ],
+      "answer": "Night City",
+      "aliases": [
+        "night city"
+      ],
+      "explanation": "Cyberpunk 2077 is set in Night City."
+    },
+    {
+      "id": "TGAME-0063",
+      "no": 63,
+      "concept": "games:red-dead-redemption-2-arthur-morgan",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "red-dead-redemption"
+      ],
+      "prompt": "Who is the protagonist of Red Dead Redemption 2?",
+      "choices": [
+        "John Marston",
+        "Dutch van der Linde",
+        "Arthur Morgan",
+        "Micah Bell"
+      ],
+      "answer": "Arthur Morgan",
+      "aliases": [
+        "arthur morgan"
+      ],
+      "explanation": "Arthur Morgan is the protagonist of Red Dead Redemption 2."
+    },
+    {
+      "id": "TGAME-0064",
+      "no": 64,
+      "concept": "games:animal-crossing-bells-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "animal-crossing"
+      ],
+      "prompt": "What is the main currency in Animal Crossing?",
+      "choices": [
+        "Rupees",
+        "Gil",
+        "Poké Dollars",
+        "Bells"
+      ],
+      "answer": "Bells",
+      "aliases": [
+        "bells"
+      ],
+      "explanation": "Animal Crossing currency is Bells."
+    },
+    {
+      "id": "TGAME-0065",
+      "no": 65,
+      "concept": "games:kirby-copy-ability-inhale",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kirby"
+      ],
+      "prompt": "What is Kirby's signature ability?",
+      "choices": [
+        "Inhaling enemies and copying abilities",
+        "Running at light speed",
+        "Climbing walls with claws",
+        "Turning into a car"
+      ],
+      "answer": "Inhaling enemies and copying abilities",
+      "aliases": [
+        "inhaling enemies and copying abilities"
+      ],
+      "explanation": "Kirby inhales enemies and copies their abilities."
+    },
+    {
+      "id": "TGAME-0066",
+      "no": 66,
+      "concept": "games:metroid-samus-aran",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metroid"
+      ],
+      "prompt": "Who is the protagonist of the Metroid series?",
+      "choices": [
+        "Fox McCloud",
+        "Samus Aran",
+        "Captain Falcon",
+        "Ness"
+      ],
+      "answer": "Samus Aran",
+      "aliases": [
+        "samus aran"
+      ],
+      "explanation": "Samus Aran is the bounty hunter protagonist of Metroid."
+    },
+    {
+      "id": "TGAME-0067",
+      "no": 67,
+      "concept": "games:street-fighter-ryu-hadouken",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "street-fighter"
+      ],
+      "prompt": "What is Ryu's famous projectile move in Street Fighter?",
+      "choices": [
+        "Shoryuken",
+        "Tatsumaki",
+        "Hadouken",
+        "Sonic Boom"
+      ],
+      "answer": "Hadouken",
+      "aliases": [
+        "hadouken"
+      ],
+      "explanation": "The Hadouken is Ryu's projectile move."
+    },
+    {
+      "id": "TGAME-0068",
+      "no": 68,
+      "concept": "games:mortal-kombat-scorpion-spear",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mortal-kombat"
+      ],
+      "prompt": "Which Mortal Kombat character is famous for a spear and shouting Get over here?",
+      "choices": [
+        "Sub-Zero",
+        "Raiden",
+        "Liu Kang",
+        "Scorpion"
+      ],
+      "answer": "Scorpion",
+      "aliases": [
+        "scorpion"
+      ],
+      "explanation": "Scorpion pulls enemies in with his spear."
+    },
+    {
+      "id": "TGAME-0069",
+      "no": 69,
+      "concept": "games:apex-legends-respawn-entertainment",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "apex-legends"
+      ],
+      "prompt": "Which studio developed Apex Legends?",
+      "choices": [
+        "Respawn Entertainment",
+        "Bungie",
+        "Valve",
+        "Epic Games"
+      ],
+      "answer": "Respawn Entertainment",
+      "aliases": [
+        "respawn entertainment"
+      ],
+      "explanation": "Apex Legends was developed by Respawn Entertainment."
+    },
+    {
+      "id": "TGAME-0070",
+      "no": 70,
+      "concept": "games:pubg-winner-winner-chicken-dinner",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pubg"
+      ],
+      "prompt": "What is the famous victory phrase in PUBG?",
+      "choices": [
+        "Victory Royale",
+        "Winner Winner Chicken Dinner",
+        "Booyah",
+        "Champion of the Arena"
+      ],
+      "answer": "Winner Winner Chicken Dinner",
+      "aliases": [
+        "winner winner chicken dinner"
+      ],
+      "explanation": "PUBG winners get the phrase Winner Winner Chicken Dinner."
+    },
+    {
+      "id": "TGAME-0071",
+      "no": 71,
+      "concept": "games:clash-of-clans-supercell",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "clash-of-clans"
+      ],
+      "prompt": "Which company developed Clash of Clans?",
+      "choices": [
+        "King",
+        "Zynga",
+        "Supercell",
+        "Niantic"
+      ],
+      "answer": "Supercell",
+      "aliases": [
+        "supercell"
+      ],
+      "explanation": "Clash of Clans was developed by Supercell."
+    },
+    {
+      "id": "TGAME-0072",
+      "no": 72,
+      "concept": "games:plants-vs-zombies-sun-resource",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "plants-vs-zombies"
+      ],
+      "prompt": "What resource is collected to plant defenses in Plants vs. Zombies?",
+      "choices": [
+        "Gold",
+        "Crystals",
+        "Wood",
+        "Sun"
+      ],
+      "answer": "Sun",
+      "aliases": [
+        "sun"
+      ],
+      "explanation": "Players collect sun to plant defenses."
+    },
+    {
+      "id": "TGAME-0073",
+      "no": 73,
+      "concept": "games:terraria-re-logic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "terraria"
+      ],
+      "prompt": "Which studio developed Terraria?",
+      "choices": [
+        "Re-Logic",
+        "Mojang Studios",
+        "Chucklefish",
+        "ConcernedApe"
+      ],
+      "answer": "Re-Logic",
+      "aliases": [
+        "re-logic"
+      ],
+      "explanation": "Terraria was developed by Re-Logic."
+    },
+    {
+      "id": "TGAME-0074",
+      "no": 74,
+      "concept": "games:persona-5-joker-phantom-thieves",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "persona-5"
+      ],
+      "prompt": "What is the Persona 5 protagonist's codename as a Phantom Thief?",
+      "choices": [
+        "Skull",
+        "Joker",
+        "Panther",
+        "Fox"
+      ],
+      "answer": "Joker",
+      "aliases": [
+        "joker"
+      ],
+      "explanation": "The Persona 5 protagonist uses the codename Joker."
+    },
+    {
+      "id": "TGAME-0075",
+      "no": 75,
+      "concept": "games:bloodborne-yharnam",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "bloodborne"
+      ],
+      "prompt": "In which city is Bloodborne set?",
+      "choices": [
+        "Lordran",
+        "Drangleic",
+        "Yharnam",
+        "Lothric"
+      ],
+      "answer": "Yharnam",
+      "aliases": [
+        "yharnam"
+      ],
+      "explanation": "Bloodborne is set in the city of Yharnam."
+    },
+    {
+      "id": "TGAME-0076",
+      "no": 76,
+      "concept": "games:devil-may-cry-dante",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "devil-may-cry"
+      ],
+      "prompt": "Who is the white-haired demon hunter who has been the main protagonist of Devil May Cry since the first game?",
+      "choices": [
+        "Vergil",
+        "Nero",
+        "Sparda",
+        "Dante"
+      ],
+      "answer": "Dante",
+      "aliases": [
+        "dante"
+      ],
+      "explanation": "Dante is the main protagonist of Devil May Cry."
+    },
+    {
+      "id": "TGAME-0077",
+      "no": 77,
+      "concept": "games:kingdom-hearts-sora-keyblade",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "kingdom-hearts"
+      ],
+      "prompt": "What is Sora's key-shaped weapon in Kingdom Hearts called?",
+      "choices": [
+        "Keyblade",
+        "Master Sword",
+        "Buster Sword",
+        "Gunblade"
+      ],
+      "answer": "Keyblade",
+      "aliases": [
+        "keyblade"
+      ],
+      "explanation": "Sora wields the Keyblade."
+    },
+    {
+      "id": "TGAME-0078",
+      "no": 78,
+      "concept": "games:dragon-quest-slime-mascot",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-quest"
+      ],
+      "prompt": "What is the mascot monster of the Dragon Quest series?",
+      "choices": [
+        "Chocobo",
+        "Slime",
+        "Moogle",
+        "Pikachu"
+      ],
+      "answer": "Slime",
+      "aliases": [
+        "slime"
+      ],
+      "explanation": "The blue Slime is the Dragon Quest mascot."
+    },
+    {
+      "id": "TGAME-0079",
+      "no": 79,
+      "concept": "games:monster-hunter-palico-companion",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "monster-hunter"
+      ],
+      "prompt": "What are the cat companions of hunters in Monster Hunter called?",
+      "choices": [
+        "Palamute",
+        "Moogle",
+        "Palico",
+        "Korok"
+      ],
+      "answer": "Palico",
+      "aliases": [
+        "palico"
+      ],
+      "explanation": "Palicoes are the hunters' cat companions."
+    },
+    {
+      "id": "TGAME-0080",
+      "no": 80,
+      "concept": "games:the-sims-maxis",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "the-sims"
+      ],
+      "prompt": "Which studio created The Sims?",
+      "choices": [
+        "Bethesda",
+        "Ubisoft",
+        "Square Enix",
+        "Maxis"
+      ],
+      "answer": "Maxis",
+      "aliases": [
+        "maxis"
+      ],
+      "explanation": "The Sims was created by Maxis."
+    },
+    {
+      "id": "TGAME-0081",
+      "no": 81,
+      "concept": "games:mario-brother-luigi",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "Who is Mario's younger brother, usually dressed in green?",
+      "choices": [
+        "Luigi",
+        "Wario",
+        "Toad",
+        "Yoshi"
+      ],
+      "answer": "Luigi",
+      "aliases": [
+        "luigi"
+      ],
+      "explanation": "Luigi is Mario's younger brother."
+    },
+    {
+      "id": "TGAME-0082",
+      "no": 82,
+      "concept": "games:peach-mushroom-kingdom",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "Princess Peach rules which kingdom?",
+      "choices": [
+        "Hyrule",
+        "Mushroom Kingdom",
+        "Dream Land",
+        "Kanto"
+      ],
+      "answer": "Mushroom Kingdom",
+      "aliases": [
+        "mushroom kingdom"
+      ],
+      "explanation": "Peach is the princess of the Mushroom Kingdom."
+    },
+    {
+      "id": "TGAME-0083",
+      "no": 83,
+      "concept": "games:mario-odyssey-cappy",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "What is the name of Mario's cap companion in Super Mario Odyssey?",
+      "choices": [
+        "Tiara",
+        "Pauline",
+        "Cappy",
+        "Toadette"
+      ],
+      "answer": "Cappy",
+      "aliases": [
+        "cappy"
+      ],
+      "explanation": "Cappy lets Mario capture enemies and objects."
+    },
+    {
+      "id": "TGAME-0084",
+      "no": 84,
+      "concept": "games:mario-kart-rainbow-road",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mario",
+        "nintendo"
+      ],
+      "prompt": "Which colorful Mario Kart track is traditionally the final race of a cup?",
+      "choices": [
+        "Mario Circuit",
+        "Bowser's Castle",
+        "Moo Moo Meadows",
+        "Rainbow Road"
+      ],
+      "answer": "Rainbow Road",
+      "aliases": [
+        "rainbow road"
+      ],
+      "explanation": "Rainbow Road is the iconic final track."
+    },
+    {
+      "id": "TGAME-0085",
+      "no": 85,
+      "concept": "games:zelda-triforce-wisdom",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "Which part of the Triforce is associated with Princess Zelda?",
+      "choices": [
+        "Triforce of Wisdom",
+        "Triforce of Power",
+        "Triforce of Courage",
+        "Triforce of Time"
+      ],
+      "answer": "Triforce of Wisdom",
+      "aliases": [
+        "triforce of wisdom"
+      ],
+      "explanation": "Zelda is linked to Wisdom, Link to Courage, and Ganondorf to Power."
+    },
+    {
+      "id": "TGAME-0086",
+      "no": 86,
+      "concept": "games:ocarina-of-time-release-1998",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "In what year was The Legend of Zelda: Ocarina of Time first released?",
+      "choices": [
+        "1996",
+        "1998",
+        "2000",
+        "2002"
+      ],
+      "answer": "1998",
+      "aliases": [
+        "1998"
+      ],
+      "explanation": "Ocarina of Time launched for Nintendo 64 in 1998."
+    },
+    {
+      "id": "TGAME-0087",
+      "no": 87,
+      "concept": "games:ganondorf-triforce-power",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "Which part of the Triforce does Ganondorf hold?",
+      "choices": [
+        "Triforce of Wisdom",
+        "Triforce of Courage",
+        "Triforce of Power",
+        "Triforce of Shadow"
+      ],
+      "answer": "Triforce of Power",
+      "aliases": [
+        "triforce of power"
+      ],
+      "explanation": "Ganondorf holds the Triforce of Power."
+    },
+    {
+      "id": "TGAME-0088",
+      "no": 88,
+      "concept": "games:zelda-tears-depths",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "In Tears of the Kingdom, what is the vast underground area beneath Hyrule called?",
+      "choices": [
+        "The Twilight Realm",
+        "Lorule",
+        "Termina",
+        "The Depths"
+      ],
+      "answer": "The Depths",
+      "aliases": [
+        "the depths"
+      ],
+      "explanation": "The Depths lie far below Hyrule's surface."
+    },
+    {
+      "id": "TGAME-0089",
+      "no": 89,
+      "concept": "games:bulbasaur-grass-poison",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "What are Bulbasaur's two types?",
+      "choices": [
+        "Grass and Poison",
+        "Grass and Ground",
+        "Poison and Bug",
+        "Grass and Fairy"
+      ],
+      "answer": "Grass and Poison",
+      "aliases": [
+        "grass and poison"
+      ],
+      "explanation": "Bulbasaur is a Grass and Poison type."
+    },
+    {
+      "id": "TGAME-0090",
+      "no": 90,
+      "concept": "games:vaporeon-water-evolution",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Which Eevee evolution is a Water type?",
+      "choices": [
+        "Jolteon",
+        "Vaporeon",
+        "Flareon",
+        "Espeon"
+      ],
+      "answer": "Vaporeon",
+      "aliases": [
+        "vaporeon"
+      ],
+      "explanation": "Vaporeon is Eevee's Water-type evolution."
+    },
+    {
+      "id": "TGAME-0091",
+      "no": 91,
+      "concept": "games:professor-oak-kanto",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Professor Oak is the Pokemon professor of which region?",
+      "choices": [
+        "Johto",
+        "Hoenn",
+        "Kanto",
+        "Sinnoh"
+      ],
+      "answer": "Kanto",
+      "aliases": [
+        "kanto"
+      ],
+      "explanation": "Professor Oak lives in Pallet Town, Kanto."
+    },
+    {
+      "id": "TGAME-0092",
+      "no": 92,
+      "concept": "games:pokemon-gold-silver-johto",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Pokemon Gold and Silver are mainly set in which region?",
+      "choices": [
+        "Kanto",
+        "Unova",
+        "Kalos",
+        "Johto"
+      ],
+      "answer": "Johto",
+      "aliases": [
+        "johto"
+      ],
+      "explanation": "Gold and Silver introduced the Johto region."
+    },
+    {
+      "id": "TGAME-0093",
+      "no": 93,
+      "concept": "games:master-ball-catch",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "pokemon",
+        "nintendo"
+      ],
+      "prompt": "Which Poke Ball is designed to catch a wild Pokemon without fail in the main games?",
+      "choices": [
+        "Master Ball",
+        "Ultra Ball",
+        "Great Ball",
+        "Timer Ball"
+      ],
+      "answer": "Master Ball",
+      "aliases": [
+        "master ball"
+      ],
+      "explanation": "The Master Ball is designed to catch a wild Pokemon without fail."
+    },
+    {
+      "id": "TGAME-0094",
+      "no": 94,
+      "concept": "games:metroid-planet-zebes",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metroid",
+        "nintendo"
+      ],
+      "prompt": "On which planet is the first Metroid game set?",
+      "choices": [
+        "SR388",
+        "Zebes",
+        "Tallon IV",
+        "Aether"
+      ],
+      "answer": "Zebes",
+      "aliases": [
+        "zebes"
+      ],
+      "explanation": "Samus first battles the Space Pirates on Zebes."
+    },
+    {
+      "id": "TGAME-0095",
+      "no": 95,
+      "concept": "games:metroid-ridley",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metroid",
+        "nintendo"
+      ],
+      "prompt": "Which dragon-like Space Pirate leader is Samus Aran's recurring nemesis?",
+      "choices": [
+        "Kraid",
+        "Mother Brain",
+        "Ridley",
+        "Dark Samus"
+      ],
+      "answer": "Ridley",
+      "aliases": [
+        "ridley"
+      ],
+      "explanation": "Ridley is a high-ranking Space Pirate."
+    },
+    {
+      "id": "TGAME-0096",
+      "no": 96,
+      "concept": "games:metroid-prime-retro-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "metroid",
+        "nintendo"
+      ],
+      "prompt": "Which studio developed Metroid Prime?",
+      "choices": [
+        "Next Level Games",
+        "Monolith Soft",
+        "HAL Laboratory",
+        "Retro Studios"
+      ],
+      "answer": "Retro Studios",
+      "aliases": [
+        "retro studios"
+      ],
+      "explanation": "Retro Studios made the Metroid Prime trilogy."
+    },
+    {
+      "id": "TGAME-0097",
+      "no": 97,
+      "concept": "games:kirby-planet-popstar",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "kirby",
+        "nintendo"
+      ],
+      "prompt": "Kirby lives in Dream Land on which planet?",
+      "choices": [
+        "Planet Popstar",
+        "Planet Zebes",
+        "Planet Wisp",
+        "Planet Hocotate"
+      ],
+      "answer": "Planet Popstar",
+      "aliases": [
+        "planet popstar"
+      ],
+      "explanation": "Dream Land is on Planet Popstar."
+    },
+    {
+      "id": "TGAME-0098",
+      "no": 98,
+      "concept": "games:kirby-king-dedede",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kirby",
+        "nintendo"
+      ],
+      "prompt": "Who is the self-proclaimed king of Dream Land in the Kirby series?",
+      "choices": [
+        "Meta Knight",
+        "King Dedede",
+        "Magolor",
+        "Marx"
+      ],
+      "answer": "King Dedede",
+      "aliases": [
+        "king dedede"
+      ],
+      "explanation": "King Dedede rules Dream Land, at least by his own claim."
+    },
+    {
+      "id": "TGAME-0099",
+      "no": 99,
+      "concept": "games:animal-crossing-tom-nook",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animal-crossing",
+        "nintendo"
+      ],
+      "prompt": "Which tanuki lends you your home in Animal Crossing?",
+      "choices": [
+        "K.K. Slider",
+        "Blathers",
+        "Tom Nook",
+        "Resetti"
+      ],
+      "answer": "Tom Nook",
+      "aliases": [
+        "tom nook"
+      ],
+      "explanation": "Tom Nook handles your house loan."
+    },
+    {
+      "id": "TGAME-0100",
+      "no": 100,
+      "concept": "games:animal-crossing-isabelle",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "animal-crossing",
+        "nintendo"
+      ],
+      "prompt": "Who is the helpful Shih Tzu assistant in Animal Crossing: New Leaf and New Horizons?",
+      "choices": [
+        "Mabel",
+        "Celeste",
+        "Brewster",
+        "Isabelle"
+      ],
+      "answer": "Isabelle",
+      "aliases": [
+        "isabelle"
+      ],
+      "explanation": "Isabelle assists at the town hall and Resident Services."
+    },
+    {
+      "id": "TGAME-0101",
+      "no": 101,
+      "concept": "games:splatoon-turf-war",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "splatoon",
+        "nintendo"
+      ],
+      "prompt": "In Splatoon's Turf War, what decides the winning team?",
+      "choices": [
+        "Covering more ground with ink",
+        "Most knockouts",
+        "Fastest lap time",
+        "Most coins collected"
+      ],
+      "answer": "Covering more ground with ink",
+      "aliases": [
+        "covering more ground with ink"
+      ],
+      "explanation": "Turf War is won by inking more turf."
+    },
+    {
+      "id": "TGAME-0102",
+      "no": 102,
+      "concept": "games:splatoon-3-splatsville",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "splatoon",
+        "nintendo"
+      ],
+      "prompt": "What was the main hub city when Splatoon 3 launched?",
+      "choices": [
+        "Inkopolis",
+        "Splatsville",
+        "New Albacore",
+        "Barnacle Bay"
+      ],
+      "answer": "Splatsville",
+      "aliases": [
+        "splatsville"
+      ],
+      "explanation": "Splatsville was Splatoon 3's main hub at launch, in the Splatlands."
+    },
+    {
+      "id": "TGAME-0103",
+      "no": 103,
+      "concept": "games:fire-emblem-marth",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fire-emblem",
+        "nintendo"
+      ],
+      "prompt": "Who was the protagonist of the first Fire Emblem game?",
+      "choices": [
+        "Roy",
+        "Ike",
+        "Marth",
+        "Chrom"
+      ],
+      "answer": "Marth",
+      "aliases": [
+        "marth"
+      ],
+      "explanation": "Marth starred in Fire Emblem: Shadow Dragon and the Blade of Light."
+    },
+    {
+      "id": "TGAME-0104",
+      "no": 104,
+      "concept": "games:fire-emblem-edelgard-black-eagles",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fire-emblem",
+        "nintendo"
+      ],
+      "prompt": "In Fire Emblem: Three Houses, Edelgard leads which house?",
+      "choices": [
+        "Blue Lions",
+        "Golden Deer",
+        "Ashen Wolves",
+        "Black Eagles"
+      ],
+      "answer": "Black Eagles",
+      "aliases": [
+        "black eagles"
+      ],
+      "explanation": "Edelgard heads the Black Eagles."
+    },
+    {
+      "id": "TGAME-0105",
+      "no": 105,
+      "concept": "games:fire-emblem-weapon-triangle-sword-axe",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fire-emblem",
+        "nintendo"
+      ],
+      "prompt": "In the classic Fire Emblem weapon triangle, swords have an advantage over which weapon?",
+      "choices": [
+        "Axes",
+        "Lances",
+        "Bows",
+        "Tomes"
+      ],
+      "answer": "Axes",
+      "aliases": [
+        "axes"
+      ],
+      "explanation": "Swords beat axes, axes beat lances, and lances beat swords."
+    },
+    {
+      "id": "TGAME-0106",
+      "no": 106,
+      "concept": "games:xenoblade-shulk-monado",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "xenoblade",
+        "nintendo"
+      ],
+      "prompt": "What is the name of Shulk's red sword in Xenoblade Chronicles?",
+      "choices": [
+        "Aegis",
+        "Monado",
+        "Falchion",
+        "Master Sword"
+      ],
+      "answer": "Monado",
+      "aliases": [
+        "monado"
+      ],
+      "explanation": "The Monado lets Shulk glimpse the future."
+    },
+    {
+      "id": "TGAME-0107",
+      "no": 107,
+      "concept": "games:xenoblade-3-noah",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "xenoblade",
+        "nintendo"
+      ],
+      "prompt": "Who is the Kevesi swordsman protagonist of Xenoblade Chronicles 3?",
+      "choices": [
+        "Rex",
+        "Shulk",
+        "Noah",
+        "Lao"
+      ],
+      "answer": "Noah",
+      "aliases": [
+        "noah"
+      ],
+      "explanation": "Noah is one of the two lead protagonists."
+    },
+    {
+      "id": "TGAME-0108",
+      "no": 108,
+      "concept": "games:pikmin-captain-olimar",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pikmin",
+        "nintendo"
+      ],
+      "prompt": "Which Hocotatian captain first commands the Pikmin?",
+      "choices": [
+        "Captain Falcon",
+        "Louie",
+        "Alph",
+        "Captain Olimar"
+      ],
+      "answer": "Captain Olimar",
+      "aliases": [
+        "captain olimar"
+      ],
+      "explanation": "Olimar crash-lands and meets the Pikmin."
+    },
+    {
+      "id": "TGAME-0109",
+      "no": 109,
+      "concept": "games:red-pikmin-fire-resistant",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "pikmin",
+        "nintendo"
+      ],
+      "prompt": "Which Pikmin type is resistant to fire?",
+      "choices": [
+        "Red Pikmin",
+        "Blue Pikmin",
+        "Yellow Pikmin",
+        "Winged Pikmin"
+      ],
+      "answer": "Red Pikmin",
+      "aliases": [
+        "red pikmin"
+      ],
+      "explanation": "Red Pikmin can withstand flames."
+    },
+    {
+      "id": "TGAME-0110",
+      "no": 110,
+      "concept": "games:zelda-wind-waker-great-sea",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zelda",
+        "nintendo"
+      ],
+      "prompt": "In The Wind Waker, Link sails across which sea?",
+      "choices": [
+        "The Sand Sea",
+        "The Great Sea",
+        "The Sea of Clouds",
+        "The Zora Sea"
+      ],
+      "answer": "The Great Sea",
+      "aliases": [
+        "the great sea"
+      ],
+      "explanation": "The Great Sea covers a flooded Hyrule."
+    },
+    {
+      "id": "TGAME-0111",
+      "no": 111,
+      "concept": "games:god-of-war-ares",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "god-of-war",
+        "playstation"
+      ],
+      "prompt": "Which Greek god is Kratos's main enemy in the first God of War?",
+      "choices": [
+        "Zeus",
+        "Hades",
+        "Ares",
+        "Poseidon"
+      ],
+      "answer": "Ares",
+      "aliases": [
+        "ares"
+      ],
+      "explanation": "Kratos seeks revenge against Ares."
+    },
+    {
+      "id": "TGAME-0112",
+      "no": 112,
+      "concept": "games:god-of-war-2018-norse",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "god-of-war",
+        "playstation"
+      ],
+      "prompt": "God of War (2018) moves Kratos into which mythology?",
+      "choices": [
+        "Egyptian mythology",
+        "Japanese mythology",
+        "Aztec mythology",
+        "Norse mythology"
+      ],
+      "answer": "Norse mythology",
+      "aliases": [
+        "norse mythology"
+      ],
+      "explanation": "The 2018 game is set in the Norse realms."
+    },
+    {
+      "id": "TGAME-0113",
+      "no": 113,
+      "concept": "games:uncharted-nathan-drake",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "Who is the treasure-hunting protagonist of the Uncharted series?",
+      "choices": [
+        "Nathan Drake",
+        "Joel Miller",
+        "Desmond Miles",
+        "Lara Croft"
+      ],
+      "answer": "Nathan Drake",
+      "aliases": [
+        "nathan drake"
+      ],
+      "explanation": "Nathan Drake stars in the main Uncharted games."
+    },
+    {
+      "id": "TGAME-0114",
+      "no": 114,
+      "concept": "games:uncharted-4-sam-drake",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "In Uncharted 4, what is the name of Nathan Drake's older brother?",
+      "choices": [
+        "Victor Sullivan",
+        "Sam Drake",
+        "Rafe Adler",
+        "Harry Flynn"
+      ],
+      "answer": "Sam Drake",
+      "aliases": [
+        "sam drake"
+      ],
+      "explanation": "Sam pulls Nathan back into treasure hunting."
+    },
+    {
+      "id": "TGAME-0115",
+      "no": 115,
+      "concept": "games:uncharted-elena-fisher",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "Which journalist becomes Nathan Drake's partner and later wife in Uncharted?",
+      "choices": [
+        "Chloe Frazer",
+        "Nadine Ross",
+        "Elena Fisher",
+        "Marlowe"
+      ],
+      "answer": "Elena Fisher",
+      "aliases": [
+        "elena fisher"
+      ],
+      "explanation": "Elena Fisher is a journalist and adventurer."
+    },
+    {
+      "id": "TGAME-0116",
+      "no": 116,
+      "concept": "games:last-of-us-ellie-immune",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "the-last-of-us",
+        "playstation"
+      ],
+      "prompt": "In The Last of Us, why is Ellie so important to the Fireflies?",
+      "choices": [
+        "She knows a cure recipe",
+        "She leads the Fireflies",
+        "She is immune to bullets",
+        "She is immune to the infection"
+      ],
+      "answer": "She is immune to the infection",
+      "aliases": [
+        "she is immune to the infection"
+      ],
+      "explanation": "Ellie's immunity could lead to a vaccine."
+    },
+    {
+      "id": "TGAME-0117",
+      "no": 117,
+      "concept": "games:last-of-us-cordyceps",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "the-last-of-us",
+        "playstation"
+      ],
+      "prompt": "What fungus causes the outbreak in The Last of Us?",
+      "choices": [
+        "Cordyceps",
+        "Aspergillus",
+        "Penicillium",
+        "Candida"
+      ],
+      "answer": "Cordyceps",
+      "aliases": [
+        "cordyceps"
+      ],
+      "explanation": "A mutated Cordyceps infects human brains."
+    },
+    {
+      "id": "TGAME-0118",
+      "no": 118,
+      "concept": "games:last-of-us-part2-abby",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "the-last-of-us",
+        "playstation"
+      ],
+      "prompt": "Who is Ellie's fellow playable protagonist in The Last of Us Part II?",
+      "choices": [
+        "Dina",
+        "Abby Anderson",
+        "Lev",
+        "Mel"
+      ],
+      "answer": "Abby Anderson",
+      "aliases": [
+        "abby anderson"
+      ],
+      "explanation": "Abby's story runs parallel to Ellie's."
+    },
+    {
+      "id": "TGAME-0119",
+      "no": 119,
+      "concept": "games:horizon-aloy",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "horizon",
+        "playstation"
+      ],
+      "prompt": "Who is the machine-hunting protagonist of Horizon Zero Dawn?",
+      "choices": [
+        "Senua",
+        "Jesse Faden",
+        "Aloy",
+        "Amicia"
+      ],
+      "answer": "Aloy",
+      "aliases": [
+        "aloy"
+      ],
+      "explanation": "Aloy is an outcast Nora hunter."
+    },
+    {
+      "id": "TGAME-0120",
+      "no": 120,
+      "concept": "games:horizon-tallneck-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "horizon",
+        "playstation"
+      ],
+      "prompt": "In Horizon, climbing which machine reveals the surrounding map?",
+      "choices": [
+        "Thunderjaw",
+        "Sawtooth",
+        "Stormbird",
+        "Tallneck"
+      ],
+      "answer": "Tallneck",
+      "aliases": [
+        "tallneck"
+      ],
+      "explanation": "Overriding a Tallneck reveals map data."
+    },
+    {
+      "id": "TGAME-0121",
+      "no": 121,
+      "concept": "games:horizon-sylens",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "horizon",
+        "playstation"
+      ],
+      "prompt": "Which mysterious scholar manipulates events from the shadows in the Horizon series?",
+      "choices": [
+        "Sylens",
+        "Rost",
+        "Erend",
+        "Varl"
+      ],
+      "answer": "Sylens",
+      "aliases": [
+        "sylens"
+      ],
+      "explanation": "Sylens pursues knowledge of the Old Ones."
+    },
+    {
+      "id": "TGAME-0122",
+      "no": 122,
+      "concept": "games:ghost-of-tsushima-jin-sakai",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ghost-of-tsushima",
+        "playstation"
+      ],
+      "prompt": "Who is the samurai protagonist of Ghost of Tsushima?",
+      "choices": [
+        "Kazuma Kiryu",
+        "Jin Sakai",
+        "Sekiro",
+        "William Adams"
+      ],
+      "answer": "Jin Sakai",
+      "aliases": [
+        "jin sakai"
+      ],
+      "explanation": "Jin Sakai defends Tsushima from the Mongols."
+    },
+    {
+      "id": "TGAME-0123",
+      "no": 123,
+      "concept": "games:ghost-of-tsushima-sucker-punch",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ghost-of-tsushima",
+        "playstation"
+      ],
+      "prompt": "Which studio developed Ghost of Tsushima?",
+      "choices": [
+        "Bend Studio",
+        "Insomniac Games",
+        "Sucker Punch Productions",
+        "Guerrilla Games"
+      ],
+      "answer": "Sucker Punch Productions",
+      "aliases": [
+        "sucker punch productions"
+      ],
+      "explanation": "Sucker Punch also made the inFamous series."
+    },
+    {
+      "id": "TGAME-0124",
+      "no": 124,
+      "concept": "games:ratchet-clank-robot",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "ratchet-and-clank",
+        "playstation"
+      ],
+      "prompt": "Ratchet's small robot companion is named what?",
+      "choices": [
+        "Daxter",
+        "Sparx",
+        "Orbot",
+        "Clank"
+      ],
+      "answer": "Clank",
+      "aliases": [
+        "clank"
+      ],
+      "explanation": "Clank rides on Ratchet's back."
+    },
+    {
+      "id": "TGAME-0125",
+      "no": 125,
+      "concept": "games:ratchet-ryno-weapon",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "ratchet-and-clank",
+        "playstation"
+      ],
+      "prompt": "What is the famously overpowered weapon series in Ratchet & Clank abbreviated as?",
+      "choices": [
+        "RYNO",
+        "BFG",
+        "MIRV",
+        "ZPG"
+      ],
+      "answer": "RYNO",
+      "aliases": [
+        "ryno"
+      ],
+      "explanation": "RYNO stands for Rip Ya a New One."
+    },
+    {
+      "id": "TGAME-0126",
+      "no": 126,
+      "concept": "games:jak-daxter-ottsel",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "jak-and-daxter",
+        "playstation"
+      ],
+      "prompt": "In Jak and Daxter, Daxter is transformed into which creature?",
+      "choices": [
+        "Wombat",
+        "Ottsel",
+        "Lemur",
+        "Ferret"
+      ],
+      "answer": "Ottsel",
+      "aliases": [
+        "ottsel"
+      ],
+      "explanation": "An ottsel is part otter, part weasel."
+    },
+    {
+      "id": "TGAME-0127",
+      "no": 127,
+      "concept": "games:jak-precursor-orbs",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "jak-and-daxter",
+        "playstation"
+      ],
+      "prompt": "Which collectible orbs do Jak and Daxter gather in their first game?",
+      "choices": [
+        "Power Cells",
+        "Eco Crystals",
+        "Precursor Orbs",
+        "Lums"
+      ],
+      "answer": "Precursor Orbs",
+      "aliases": [
+        "precursor orbs"
+      ],
+      "explanation": "Precursor Orbs are a key collectible."
+    },
+    {
+      "id": "TGAME-0128",
+      "no": 128,
+      "concept": "games:sly-cooper-raccoon",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sly-cooper",
+        "playstation"
+      ],
+      "prompt": "Sly Cooper is what kind of animal?",
+      "choices": [
+        "Fox",
+        "Cat",
+        "Skunk",
+        "Raccoon"
+      ],
+      "answer": "Raccoon",
+      "aliases": [
+        "raccoon"
+      ],
+      "explanation": "Sly is a raccoon master thief."
+    },
+    {
+      "id": "TGAME-0129",
+      "no": 129,
+      "concept": "games:sly-cooper-bentley-turtle",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sly-cooper",
+        "playstation"
+      ],
+      "prompt": "In the Sly Cooper gang, who is the turtle hacker and planner?",
+      "choices": [
+        "Bentley",
+        "Murray",
+        "Carmelita",
+        "Clockwerk"
+      ],
+      "answer": "Bentley",
+      "aliases": [
+        "bentley"
+      ],
+      "explanation": "Bentley plans the gang's heists."
+    },
+    {
+      "id": "TGAME-0130",
+      "no": 130,
+      "concept": "games:bloodborne-trick-weapons",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "bloodborne",
+        "playstation"
+      ],
+      "prompt": "What are Bloodborne's transforming hunter weapons called?",
+      "choices": [
+        "Ashes of War",
+        "Trick weapons",
+        "Gunblades",
+        "Keyblades"
+      ],
+      "answer": "Trick weapons",
+      "aliases": [
+        "trick weapons"
+      ],
+      "explanation": "Trick weapons switch between two forms."
+    },
+    {
+      "id": "TGAME-0131",
+      "no": 131,
+      "concept": "games:bloodborne-fromsoftware",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "bloodborne",
+        "playstation"
+      ],
+      "prompt": "Which studio developed Bloodborne?",
+      "choices": [
+        "Team Ninja",
+        "PlatinumGames",
+        "FromSoftware",
+        "Shift Up"
+      ],
+      "answer": "FromSoftware",
+      "aliases": [
+        "fromsoftware"
+      ],
+      "explanation": "FromSoftware also created Dark Souls."
+    },
+    {
+      "id": "TGAME-0132",
+      "no": 132,
+      "concept": "games:demons-souls-nexus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "demons-souls",
+        "playstation"
+      ],
+      "prompt": "What is the hub area in Demon's Souls called?",
+      "choices": [
+        "Firelink Shrine",
+        "Majula",
+        "The Hunter's Dream",
+        "The Nexus"
+      ],
+      "answer": "The Nexus",
+      "aliases": [
+        "the nexus"
+      ],
+      "explanation": "The Nexus connects the archstones."
+    },
+    {
+      "id": "TGAME-0133",
+      "no": 133,
+      "concept": "games:demons-souls-remake-bluepoint",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "demons-souls",
+        "playstation"
+      ],
+      "prompt": "Which studio made the Demon's Souls remake for PlayStation 5?",
+      "choices": [
+        "Bluepoint Games",
+        "Housemarque",
+        "Bend Studio",
+        "Pixelopus"
+      ],
+      "answer": "Bluepoint Games",
+      "aliases": [
+        "bluepoint games"
+      ],
+      "explanation": "Bluepoint is known for high-quality remakes."
+    },
+    {
+      "id": "TGAME-0134",
+      "no": 134,
+      "concept": "games:god-of-war-ragnarok-odin",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "god-of-war",
+        "playstation"
+      ],
+      "prompt": "In God of War Ragnarok, who is the All-Father ruler of Asgard?",
+      "choices": [
+        "Thor",
+        "Odin",
+        "Tyr",
+        "Baldur"
+      ],
+      "answer": "Odin",
+      "aliases": [
+        "odin"
+      ],
+      "explanation": "Odin rules Asgard and the Aesir."
+    },
+    {
+      "id": "TGAME-0135",
+      "no": 135,
+      "concept": "games:uncharted-2-shambhala",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "uncharted",
+        "playstation"
+      ],
+      "prompt": "In Uncharted 2, Nathan Drake searches for which legendary city?",
+      "choices": [
+        "El Dorado",
+        "Iram of the Pillars",
+        "Shambhala",
+        "Libertalia"
+      ],
+      "answer": "Shambhala",
+      "aliases": [
+        "shambhala"
+      ],
+      "explanation": "Shambhala holds the Cintamani Stone."
+    },
+    {
+      "id": "TGAME-0136",
+      "no": 136,
+      "concept": "games:halo-cortana-ai",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "What is the name of Master Chief's AI companion in Halo?",
+      "choices": [
+        "EDI",
+        "343 Guilty Spark",
+        "Serina",
+        "Cortana"
+      ],
+      "answer": "Cortana",
+      "aliases": [
+        "cortana"
+      ],
+      "explanation": "Cortana aids Master Chief through most of the series."
+    },
+    {
+      "id": "TGAME-0137",
+      "no": 137,
+      "concept": "games:halo-elites-sangheili",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "The Covenant Elites in Halo belong to which species?",
+      "choices": [
+        "Sangheili",
+        "Jiralhanae",
+        "Unggoy",
+        "Kig-Yar"
+      ],
+      "answer": "Sangheili",
+      "aliases": [
+        "sangheili"
+      ],
+      "explanation": "Elites are the Sangheili."
+    },
+    {
+      "id": "TGAME-0138",
+      "no": 138,
+      "concept": "games:halo-original-developer-bungie",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "Which studio created the Halo series?",
+      "choices": [
+        "343 Industries",
+        "Bungie",
+        "Gearbox Software",
+        "Respawn Entertainment"
+      ],
+      "answer": "Bungie",
+      "aliases": [
+        "bungie"
+      ],
+      "explanation": "Bungie created Halo before moving to Destiny."
+    },
+    {
+      "id": "TGAME-0139",
+      "no": 139,
+      "concept": "games:halo-infinite-zeta-halo",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "halo",
+        "xbox"
+      ],
+      "prompt": "Halo Infinite takes place on which ring installation?",
+      "choices": [
+        "Alpha Halo",
+        "Delta Halo",
+        "Zeta Halo",
+        "Gamma Halo"
+      ],
+      "answer": "Zeta Halo",
+      "aliases": [
+        "zeta halo"
+      ],
+      "explanation": "Zeta Halo is Installation 07."
+    },
+    {
+      "id": "TGAME-0140",
+      "no": 140,
+      "concept": "games:gears-marcus-fenix",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "Who is the main protagonist of the original Gears of War trilogy?",
+      "choices": [
+        "Dominic Santiago",
+        "Augustus Cole",
+        "JD Fenix",
+        "Marcus Fenix"
+      ],
+      "answer": "Marcus Fenix",
+      "aliases": [
+        "marcus fenix"
+      ],
+      "explanation": "Marcus Fenix leads Delta Squad."
+    },
+    {
+      "id": "TGAME-0141",
+      "no": 141,
+      "concept": "games:gears-locust-horde",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "Which underground enemy does humanity fight in Gears of War?",
+      "choices": [
+        "Locust Horde",
+        "Covenant",
+        "Reapers",
+        "Helghast"
+      ],
+      "answer": "Locust Horde",
+      "aliases": [
+        "locust horde"
+      ],
+      "explanation": "The Locust emerge from below Sera's surface."
+    },
+    {
+      "id": "TGAME-0142",
+      "no": 142,
+      "concept": "games:gears-lancer-chainsaw",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "What is attached under the barrel of the iconic Gears of War Lancer rifle?",
+      "choices": [
+        "A flamethrower",
+        "A chainsaw",
+        "A grappling hook",
+        "A bayonet only"
+      ],
+      "answer": "A chainsaw",
+      "aliases": [
+        "a chainsaw"
+      ],
+      "explanation": "The Lancer's chainsaw bayonet is a series trademark."
+    },
+    {
+      "id": "TGAME-0143",
+      "no": 143,
+      "concept": "games:gears-original-developer-epic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "gears-of-war",
+        "xbox"
+      ],
+      "prompt": "Which studio created Gears of War?",
+      "choices": [
+        "The Coalition",
+        "id Software",
+        "Epic Games",
+        "People Can Fly"
+      ],
+      "answer": "Epic Games",
+      "aliases": [
+        "epic games"
+      ],
+      "explanation": "Epic Games created Gears before The Coalition took over."
+    },
+    {
+      "id": "TGAME-0144",
+      "no": 144,
+      "concept": "games:forza-horizon-5-mexico",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "forza",
+        "xbox"
+      ],
+      "prompt": "Forza Horizon 5 is set in which country?",
+      "choices": [
+        "Australia",
+        "United Kingdom",
+        "Japan",
+        "Mexico"
+      ],
+      "answer": "Mexico",
+      "aliases": [
+        "mexico"
+      ],
+      "explanation": "Horizon 5's festival takes place in Mexico."
+    },
+    {
+      "id": "TGAME-0145",
+      "no": 145,
+      "concept": "games:forza-motorsport-turn10",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "forza",
+        "xbox"
+      ],
+      "prompt": "Which studio created the Forza Motorsport series?",
+      "choices": [
+        "Turn 10 Studios",
+        "Playground Games",
+        "Polyphony Digital",
+        "Codemasters"
+      ],
+      "answer": "Turn 10 Studios",
+      "aliases": [
+        "turn 10 studios"
+      ],
+      "explanation": "Playground Games makes Forza Horizon instead."
+    },
+    {
+      "id": "TGAME-0146",
+      "no": 146,
+      "concept": "games:fable-albion",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fable",
+        "xbox"
+      ],
+      "prompt": "The Fable series is set in which land?",
+      "choices": [
+        "Tamriel",
+        "Albion",
+        "Ferelden",
+        "Hyrule"
+      ],
+      "answer": "Albion",
+      "aliases": [
+        "albion"
+      ],
+      "explanation": "Albion is Fable's fairy-tale kingdom."
+    },
+    {
+      "id": "TGAME-0147",
+      "no": 147,
+      "concept": "games:fable-lionhead-studios",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fable",
+        "xbox"
+      ],
+      "prompt": "Which studio created the Fable series?",
+      "choices": [
+        "Rare",
+        "BioWare",
+        "Lionhead Studios",
+        "Obsidian Entertainment"
+      ],
+      "answer": "Lionhead Studios",
+      "aliases": [
+        "lionhead studios"
+      ],
+      "explanation": "Lionhead was co-founded by Peter Molyneux."
+    },
+    {
+      "id": "TGAME-0148",
+      "no": 148,
+      "concept": "games:sonic-tails-fox",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "Sonic's two-tailed fox sidekick is named what?",
+      "choices": [
+        "Knuckles",
+        "Amy",
+        "Cream",
+        "Tails"
+      ],
+      "answer": "Tails",
+      "aliases": [
+        "tails"
+      ],
+      "explanation": "Miles 'Tails' Prower flies with his twin tails."
+    },
+    {
+      "id": "TGAME-0149",
+      "no": 149,
+      "concept": "games:sonic-doctor-eggman",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "Who is Sonic the Hedgehog's mustachioed nemesis?",
+      "choices": [
+        "Dr. Eggman",
+        "Dr. Wily",
+        "Dr. Cortex",
+        "Dr. Nefarious"
+      ],
+      "answer": "Dr. Eggman",
+      "aliases": [
+        "dr. eggman"
+      ],
+      "explanation": "Dr. Eggman builds robot armies to stop Sonic."
+    },
+    {
+      "id": "TGAME-0150",
+      "no": 150,
+      "concept": "games:sonic-rings-protect",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "In classic Sonic games, collecting what lets Sonic survive a hit?",
+      "choices": [
+        "Chaos Emeralds",
+        "Gold rings",
+        "Lives",
+        "Stars"
+      ],
+      "answer": "Gold rings",
+      "aliases": [
+        "gold rings"
+      ],
+      "explanation": "Losing your rings is better than losing a life."
+    },
+    {
+      "id": "TGAME-0151",
+      "no": 151,
+      "concept": "games:sonic-knuckles-master-emerald",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sonic",
+        "sega"
+      ],
+      "prompt": "Knuckles the Echidna guards which giant gem?",
+      "choices": [
+        "Chaos Emerald",
+        "Time Stone",
+        "Master Emerald",
+        "Phantom Ruby"
+      ],
+      "answer": "Master Emerald",
+      "aliases": [
+        "master emerald"
+      ],
+      "explanation": "Knuckles protects the Master Emerald on Angel Island."
+    },
+    {
+      "id": "TGAME-0152",
+      "no": 152,
+      "concept": "games:yakuza-kazuma-kiryu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "yakuza",
+        "sega"
+      ],
+      "prompt": "Who is the longtime protagonist of the Yakuza series?",
+      "choices": [
+        "Goro Majima",
+        "Ichiban Kasuga",
+        "Akira Nishikiyama",
+        "Kazuma Kiryu"
+      ],
+      "answer": "Kazuma Kiryu",
+      "aliases": [
+        "kazuma kiryu"
+      ],
+      "explanation": "Kiryu is the Dragon of Dojima."
+    },
+    {
+      "id": "TGAME-0153",
+      "no": 153,
+      "concept": "games:yakuza-kamurocho",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "yakuza",
+        "sega"
+      ],
+      "prompt": "Which fictional Tokyo district is the main setting of most Yakuza games?",
+      "choices": [
+        "Kamurocho",
+        "Shibuya",
+        "Akihabara",
+        "Sotenbori"
+      ],
+      "answer": "Kamurocho",
+      "aliases": [
+        "kamurocho"
+      ],
+      "explanation": "Kamurocho is modeled on Kabukicho."
+    },
+    {
+      "id": "TGAME-0154",
+      "no": 154,
+      "concept": "games:like-a-dragon-ichiban-kasuga",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "yakuza",
+        "sega"
+      ],
+      "prompt": "Who is the protagonist of Yakuza: Like a Dragon?",
+      "choices": [
+        "Kazuma Kiryu",
+        "Ichiban Kasuga",
+        "Takayuki Yagami",
+        "Masayoshi Tanimura"
+      ],
+      "answer": "Ichiban Kasuga",
+      "aliases": [
+        "ichiban kasuga"
+      ],
+      "explanation": "Ichiban imagines battles like a role-playing game."
+    },
+    {
+      "id": "TGAME-0155",
+      "no": 155,
+      "concept": "games:persona-3-dark-hour",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "persona",
+        "atlus"
+      ],
+      "prompt": "In Persona 3, what is the hidden hour between days called?",
+      "choices": [
+        "Midnight Channel",
+        "Metaverse",
+        "Dark Hour",
+        "TV World"
+      ],
+      "answer": "Dark Hour",
+      "aliases": [
+        "dark hour"
+      ],
+      "explanation": "Shadows roam during the Dark Hour."
+    },
+    {
+      "id": "TGAME-0156",
+      "no": 156,
+      "concept": "games:persona-4-inaba",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "persona",
+        "atlus"
+      ],
+      "prompt": "Persona 4 is set in which rural Japanese town?",
+      "choices": [
+        "Iwatodai",
+        "Sumaru City",
+        "Okina City",
+        "Inaba"
+      ],
+      "answer": "Inaba",
+      "aliases": [
+        "inaba"
+      ],
+      "explanation": "The Investigation Team lives in Inaba."
+    },
+    {
+      "id": "TGAME-0157",
+      "no": 157,
+      "concept": "games:persona-velvet-room-igor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "persona",
+        "atlus"
+      ],
+      "prompt": "Who oversees the Velvet Room in the Persona series?",
+      "choices": [
+        "Igor",
+        "Philemon",
+        "Nyarlathotep",
+        "Lavenza"
+      ],
+      "answer": "Igor",
+      "aliases": [
+        "igor"
+      ],
+      "explanation": "Igor welcomes guests to the Velvet Room."
+    },
+    {
+      "id": "TGAME-0158",
+      "no": 158,
+      "concept": "games:resident-evil-jill-valentine",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "capcom"
+      ],
+      "prompt": "Which S.T.A.R.S. officer is one of the two main protagonists selectable at the start of the first Resident Evil?",
+      "choices": [
+        "Claire Redfield",
+        "Jill Valentine",
+        "Ada Wong",
+        "Rebecca Chambers"
+      ],
+      "answer": "Jill Valentine",
+      "aliases": [
+        "jill valentine"
+      ],
+      "explanation": "Jill Valentine explores the Spencer Mansion."
+    },
+    {
+      "id": "TGAME-0159",
+      "no": 159,
+      "concept": "games:resident-evil-4-ashley-graham",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "capcom"
+      ],
+      "prompt": "In Resident Evil 4, Leon S. Kennedy must rescue whom?",
+      "choices": [
+        "Sherry Birkin",
+        "Moira Burton",
+        "Ashley Graham",
+        "Helena Harper"
+      ],
+      "answer": "Ashley Graham",
+      "aliases": [
+        "ashley graham"
+      ],
+      "explanation": "Ashley is the president's daughter."
+    },
+    {
+      "id": "TGAME-0160",
+      "no": 160,
+      "concept": "games:resident-evil-village-dimitrescu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "resident-evil",
+        "capcom"
+      ],
+      "prompt": "Which towering lady rules the castle in Resident Evil Village?",
+      "choices": [
+        "Mother Miranda",
+        "Donna Beneviento",
+        "Mia Winters",
+        "Alcina Dimitrescu"
+      ],
+      "answer": "Alcina Dimitrescu",
+      "aliases": [
+        "alcina dimitrescu"
+      ],
+      "explanation": "Lady Dimitrescu hunts Ethan through her castle."
+    },
+    {
+      "id": "TGAME-0161",
+      "no": 161,
+      "concept": "games:street-fighter-chun-li",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "street-fighter",
+        "capcom"
+      ],
+      "prompt": "Which Street Fighter fighter is famous for the Lightning Kick?",
+      "choices": [
+        "Chun-Li",
+        "Cammy",
+        "Sakura",
+        "Ibuki"
+      ],
+      "answer": "Chun-Li",
+      "aliases": [
+        "chun-li"
+      ],
+      "explanation": "Chun-Li's Hyakuretsukyaku is the Lightning Kick."
+    },
+    {
+      "id": "TGAME-0162",
+      "no": 162,
+      "concept": "games:street-fighter-ii-release-1991",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "street-fighter",
+        "capcom"
+      ],
+      "prompt": "In what year was Street Fighter II first released in arcades?",
+      "choices": [
+        "1987",
+        "1991",
+        "1993",
+        "1995"
+      ],
+      "answer": "1991",
+      "aliases": [
+        "1991"
+      ],
+      "explanation": "Street Fighter II defined the fighting game boom in 1991."
+    },
+    {
+      "id": "TGAME-0163",
+      "no": 163,
+      "concept": "games:street-fighter-m-bison-shadaloo",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "street-fighter",
+        "capcom"
+      ],
+      "prompt": "Who leads the criminal organization Shadaloo in Street Fighter?",
+      "choices": [
+        "Akuma",
+        "Sagat",
+        "M. Bison",
+        "Gill"
+      ],
+      "answer": "M. Bison",
+      "aliases": [
+        "m. bison"
+      ],
+      "explanation": "M. Bison wields Psycho Power."
+    },
+    {
+      "id": "TGAME-0164",
+      "no": 164,
+      "concept": "games:mega-man-doctor-light",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mega-man",
+        "capcom"
+      ],
+      "prompt": "Which scientist created Mega Man?",
+      "choices": [
+        "Dr. Wily",
+        "Dr. Eggman",
+        "Dr. Cossack",
+        "Dr. Light"
+      ],
+      "answer": "Dr. Light",
+      "aliases": [
+        "dr. light"
+      ],
+      "explanation": "Dr. Thomas Light built Mega Man."
+    },
+    {
+      "id": "TGAME-0165",
+      "no": 165,
+      "concept": "games:mega-man-x-zero",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mega-man",
+        "capcom"
+      ],
+      "prompt": "In Mega Man X, who is X's red-armored partner?",
+      "choices": [
+        "Zero",
+        "Axl",
+        "Proto Man",
+        "Bass"
+      ],
+      "answer": "Zero",
+      "aliases": [
+        "zero"
+      ],
+      "explanation": "Zero fights alongside X as a Maverick Hunter."
+    },
+    {
+      "id": "TGAME-0166",
+      "no": 166,
+      "concept": "games:monster-hunter-rathalos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "monster-hunter",
+        "capcom"
+      ],
+      "prompt": "Which red flying wyvern is the flagship monster of Monster Hunter?",
+      "choices": [
+        "Rathian",
+        "Rathalos",
+        "Diablos",
+        "Tigrex"
+      ],
+      "answer": "Rathalos",
+      "aliases": [
+        "rathalos"
+      ],
+      "explanation": "Rathalos is the King of the Skies."
+    },
+    {
+      "id": "TGAME-0167",
+      "no": 167,
+      "concept": "games:monster-hunter-great-sword-charge",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "monster-hunter",
+        "capcom"
+      ],
+      "prompt": "Which Monster Hunter weapon is known for slow, powerful charged slashes?",
+      "choices": [
+        "Long Sword",
+        "Dual Blades",
+        "Great Sword",
+        "Insect Glaive"
+      ],
+      "answer": "Great Sword",
+      "aliases": [
+        "great sword"
+      ],
+      "explanation": "The Great Sword charges up for huge hits."
+    },
+    {
+      "id": "TGAME-0168",
+      "no": 168,
+      "concept": "games:devil-may-cry-vergil-twin",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "devil-may-cry",
+        "capcom"
+      ],
+      "prompt": "What is the name of Dante's twin brother in Devil May Cry?",
+      "choices": [
+        "Nero",
+        "Sparda",
+        "Credo",
+        "Vergil"
+      ],
+      "answer": "Vergil",
+      "aliases": [
+        "vergil"
+      ],
+      "explanation": "Vergil seeks power above all else."
+    },
+    {
+      "id": "TGAME-0169",
+      "no": 169,
+      "concept": "games:final-fantasy-vii-midgar",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Final Fantasy VII opens in which industrial city?",
+      "choices": [
+        "Midgar",
+        "Junon",
+        "Nibelheim",
+        "Costa del Sol"
+      ],
+      "answer": "Midgar",
+      "aliases": [
+        "midgar"
+      ],
+      "explanation": "Midgar is controlled by the Shinra company."
+    },
+    {
+      "id": "TGAME-0170",
+      "no": 170,
+      "concept": "games:final-fantasy-x-tidus-blitzball",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Which Final Fantasy X protagonist is a star blitzball player?",
+      "choices": [
+        "Seymour",
+        "Tidus",
+        "Auron",
+        "Kimahri"
+      ],
+      "answer": "Tidus",
+      "aliases": [
+        "tidus"
+      ],
+      "explanation": "Tidus plays for the Zanarkand Abes."
+    },
+    {
+      "id": "TGAME-0171",
+      "no": 171,
+      "concept": "games:final-fantasy-xiv-eorzea",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Final Fantasy XIV is mainly set in which realm?",
+      "choices": [
+        "Ivalice",
+        "Vana'diel",
+        "Eorzea",
+        "Spira"
+      ],
+      "answer": "Eorzea",
+      "aliases": [
+        "eorzea"
+      ],
+      "explanation": "Eorzea is home to the city-states of Hydaelyn."
+    },
+    {
+      "id": "TGAME-0172",
+      "no": 172,
+      "concept": "games:final-fantasy-xvi-clive-rosfield",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "Who is the protagonist of Final Fantasy XVI?",
+      "choices": [
+        "Noctis Lucis Caelum",
+        "Lightning",
+        "Vaan",
+        "Clive Rosfield"
+      ],
+      "answer": "Clive Rosfield",
+      "aliases": [
+        "clive rosfield"
+      ],
+      "explanation": "Clive seeks revenge in Valisthea."
+    },
+    {
+      "id": "TGAME-0173",
+      "no": 173,
+      "concept": "games:final-fantasy-first-release-1987",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "final-fantasy",
+        "square-enix"
+      ],
+      "prompt": "In what year was the first Final Fantasy released in Japan?",
+      "choices": [
+        "1987",
+        "1985",
+        "1989",
+        "1990"
+      ],
+      "answer": "1987",
+      "aliases": [
+        "1987"
+      ],
+      "explanation": "Final Fantasy launched on the Famicom in 1987."
+    },
+    {
+      "id": "TGAME-0174",
+      "no": 174,
+      "concept": "games:kingdom-hearts-kairi",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kingdom-hearts",
+        "square-enix"
+      ],
+      "prompt": "Which friend of Sora and Riku is one of the Princesses of Heart in Kingdom Hearts?",
+      "choices": [
+        "Namine",
+        "Kairi",
+        "Xion",
+        "Aqua"
+      ],
+      "answer": "Kairi",
+      "aliases": [
+        "kairi"
+      ],
+      "explanation": "Kairi is a Princess of Heart."
+    },
+    {
+      "id": "TGAME-0175",
+      "no": 175,
+      "concept": "games:kingdom-hearts-organization-xiii",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "kingdom-hearts",
+        "square-enix"
+      ],
+      "prompt": "What is the group of Nobodies in black coats called in Kingdom Hearts?",
+      "choices": [
+        "Organization VII",
+        "The Turks",
+        "Organization XIII",
+        "Avalanche"
+      ],
+      "answer": "Organization XIII",
+      "aliases": [
+        "organization xiii"
+      ],
+      "explanation": "Organization XIII seeks Kingdom Hearts."
+    },
+    {
+      "id": "TGAME-0176",
+      "no": 176,
+      "concept": "games:kingdom-hearts-king-mickey",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "kingdom-hearts",
+        "square-enix"
+      ],
+      "prompt": "Who is the king of Disney Castle in Kingdom Hearts?",
+      "choices": [
+        "King Triton",
+        "Yen Sid",
+        "Scrooge McDuck",
+        "King Mickey"
+      ],
+      "answer": "King Mickey",
+      "aliases": [
+        "king mickey"
+      ],
+      "explanation": "King Mickey wields a Keyblade of his own."
+    },
+    {
+      "id": "TGAME-0177",
+      "no": 177,
+      "concept": "games:dragon-quest-erdrick",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-quest",
+        "square-enix"
+      ],
+      "prompt": "Which legendary hero's legacy spans the first Dragon Quest trilogy?",
+      "choices": [
+        "Erdrick",
+        "Eight",
+        "Alena",
+        "Yangus"
+      ],
+      "answer": "Erdrick",
+      "aliases": [
+        "erdrick"
+      ],
+      "explanation": "Erdrick saved Alefgard in the past."
+    },
+    {
+      "id": "TGAME-0178",
+      "no": 178,
+      "concept": "games:dragon-quest-yuji-horii",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-quest",
+        "square-enix"
+      ],
+      "prompt": "Who created the Dragon Quest series?",
+      "choices": [
+        "Hironobu Sakaguchi",
+        "Yuji Horii",
+        "Tetsuya Nomura",
+        "Shigeru Miyamoto"
+      ],
+      "answer": "Yuji Horii",
+      "aliases": [
+        "yuji horii"
+      ],
+      "explanation": "Yuji Horii designed Dragon Quest."
+    },
+    {
+      "id": "TGAME-0179",
+      "no": 179,
+      "concept": "games:nier-automata-2b-yorha",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "nier",
+        "square-enix"
+      ],
+      "prompt": "In NieR: Automata, 2B is an android soldier of which organization?",
+      "choices": [
+        "Shinra",
+        "Avalanche",
+        "YoRHa",
+        "SeeD"
+      ],
+      "answer": "YoRHa",
+      "aliases": [
+        "yorha"
+      ],
+      "explanation": "YoRHa androids fight machine lifeforms for humanity."
+    },
+    {
+      "id": "TGAME-0180",
+      "no": 180,
+      "concept": "games:chrono-trigger-lavos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "chrono",
+        "square-enix"
+      ],
+      "prompt": "Which parasitic entity threatens the world across time in Chrono Trigger?",
+      "choices": [
+        "Jenova",
+        "Kefka",
+        "Ultimecia",
+        "Lavos"
+      ],
+      "answer": "Lavos",
+      "aliases": [
+        "lavos"
+      ],
+      "explanation": "Crono's party travels through time to stop Lavos."
+    },
+    {
+      "id": "TGAME-0181",
+      "no": 181,
+      "concept": "games:minecraft-villager-emerald-trading",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "minecraft",
+        "villager"
+      ],
+      "prompt": "What item do villagers mainly use as currency when trading in Minecraft?",
+      "choices": [
+        "Emerald",
+        "Diamond",
+        "Gold Ingot",
+        "Lapis Lazuli"
+      ],
+      "answer": "Emerald",
+      "aliases": [
+        "emerald"
+      ],
+      "explanation": "Villagers trade goods for emeralds in Minecraft."
+    },
+    {
+      "id": "TGAME-0182",
+      "no": 182,
+      "concept": "games:minecraft-ender-dragon-the-end",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "minecraft",
+        "boss"
+      ],
+      "prompt": "In which dimension do you fight the Ender Dragon in Minecraft?",
+      "choices": [
+        "The Nether",
+        "The End",
+        "The Overworld",
+        "The Deep Dark"
+      ],
+      "answer": "The End",
+      "aliases": [
+        "the end"
+      ],
+      "explanation": "The Ender Dragon is fought in The End."
+    },
+    {
+      "id": "TGAME-0183",
+      "no": 183,
+      "concept": "games:minecraft-nether-portal-obsidian",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "minecraft",
+        "nether"
+      ],
+      "prompt": "Which block forms the frame of a Nether portal in Minecraft?",
+      "choices": [
+        "Bedrock",
+        "Blackstone",
+        "Obsidian",
+        "Basalt"
+      ],
+      "answer": "Obsidian",
+      "aliases": [
+        "obsidian"
+      ],
+      "explanation": "A Nether portal frame is built from obsidian blocks."
+    },
+    {
+      "id": "TGAME-0184",
+      "no": 184,
+      "concept": "games:roblox-robux-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "roblox",
+        "currency"
+      ],
+      "prompt": "What is the main virtual currency of Roblox?",
+      "choices": [
+        "V-Bucks",
+        "Minecoins",
+        "Simoleons",
+        "Robux"
+      ],
+      "answer": "Robux",
+      "aliases": [
+        "robux"
+      ],
+      "explanation": "Robux is the virtual currency used on Roblox."
+    },
+    {
+      "id": "TGAME-0185",
+      "no": 185,
+      "concept": "games:roblox-studio-creation-tool",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "roblox",
+        "creation"
+      ],
+      "prompt": "What is the official tool used to create experiences on Roblox called?",
+      "choices": [
+        "Roblox Studio",
+        "Roblox Forge",
+        "Blox Builder",
+        "Studio Blocks"
+      ],
+      "answer": "Roblox Studio",
+      "aliases": [
+        "roblox studio"
+      ],
+      "explanation": "Creators build Roblox experiences with Roblox Studio."
+    },
+    {
+      "id": "TGAME-0186",
+      "no": 186,
+      "concept": "games:fortnite-battle-bus",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale"
+      ],
+      "prompt": "How do players drop onto the island at the start of a Fortnite match?",
+      "choices": [
+        "From a cargo plane",
+        "From the Battle Bus",
+        "Through a portal",
+        "From a helicopter"
+      ],
+      "answer": "From the Battle Bus",
+      "aliases": [
+        "from the battle bus"
+      ],
+      "explanation": "Players jump from the Battle Bus in Fortnite."
+    },
+    {
+      "id": "TGAME-0187",
+      "no": 187,
+      "concept": "games:fortnite-victory-royale",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale"
+      ],
+      "prompt": "What phrase appears when you win a Fortnite Battle Royale match?",
+      "choices": [
+        "Winner Winner",
+        "Champion Crown",
+        "Victory Royale",
+        "Last Legend"
+      ],
+      "answer": "Victory Royale",
+      "aliases": [
+        "victory royale"
+      ],
+      "explanation": "Winning a Fortnite match awards a Victory Royale."
+    },
+    {
+      "id": "TGAME-0188",
+      "no": 188,
+      "concept": "games:fortnite-storm-shrinks-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fortnite",
+        "battle-royale"
+      ],
+      "prompt": "What forces Fortnite players closer together as a match goes on?",
+      "choices": [
+        "Rising lava",
+        "A moving wall",
+        "Falling meteors",
+        "The Storm"
+      ],
+      "answer": "The Storm",
+      "aliases": [
+        "the storm"
+      ],
+      "explanation": "The Storm shrinks the safe area in Fortnite."
+    },
+    {
+      "id": "TGAME-0189",
+      "no": 189,
+      "concept": "games:gta-iv-niko-bellic",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "gta",
+        "protagonist"
+      ],
+      "prompt": "Who is the protagonist of Grand Theft Auto IV?",
+      "choices": [
+        "Niko Bellic",
+        "Tommy Vercetti",
+        "Michael De Santa",
+        "Franklin Clinton"
+      ],
+      "answer": "Niko Bellic",
+      "aliases": [
+        "niko bellic"
+      ],
+      "explanation": "Niko Bellic is the protagonist of GTA IV."
+    },
+    {
+      "id": "TGAME-0190",
+      "no": 190,
+      "concept": "games:gta-v-los-santos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "gta",
+        "city"
+      ],
+      "prompt": "In which fictional city is most of Grand Theft Auto V set?",
+      "choices": [
+        "Liberty City",
+        "Los Santos",
+        "Vice City",
+        "San Fierro"
+      ],
+      "answer": "Los Santos",
+      "aliases": [
+        "los santos"
+      ],
+      "explanation": "GTA V is mainly set in Los Santos."
+    },
+    {
+      "id": "TGAME-0191",
+      "no": 191,
+      "concept": "games:gta-vice-city-tommy-vercetti",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "gta",
+        "protagonist"
+      ],
+      "prompt": "Who is the protagonist of Grand Theft Auto: Vice City?",
+      "choices": [
+        "Carl Johnson",
+        "Niko Bellic",
+        "Tommy Vercetti",
+        "Trevor Philips"
+      ],
+      "answer": "Tommy Vercetti",
+      "aliases": [
+        "tommy vercetti"
+      ],
+      "explanation": "Tommy Vercetti leads GTA: Vice City."
+    },
+    {
+      "id": "TGAME-0192",
+      "no": 192,
+      "concept": "games:red-dead-van-der-linde-gang",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "red-dead",
+        "gang"
+      ],
+      "prompt": "Which outlaw gang does Arthur Morgan ride with in Red Dead Redemption 2?",
+      "choices": [
+        "O'Driscoll Boys",
+        "Lemoyne Raiders",
+        "Del Lobo gang",
+        "Van der Linde gang"
+      ],
+      "answer": "Van der Linde gang",
+      "aliases": [
+        "van der linde gang"
+      ],
+      "explanation": "Arthur rides with the Van der Linde gang."
+    },
+    {
+      "id": "TGAME-0193",
+      "no": 193,
+      "concept": "games:red-dead-dead-eye-ability",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "red-dead",
+        "ability"
+      ],
+      "prompt": "What is the slow-motion aiming ability in Red Dead Redemption called?",
+      "choices": [
+        "Dead Eye",
+        "Eagle Vision",
+        "Focus Shot",
+        "Bullet Time"
+      ],
+      "answer": "Dead Eye",
+      "aliases": [
+        "dead eye"
+      ],
+      "explanation": "Dead Eye slows time while aiming in Red Dead Redemption."
+    },
+    {
+      "id": "TGAME-0194",
+      "no": 194,
+      "concept": "games:witcher-roach-horse",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "witcher",
+        "horse"
+      ],
+      "prompt": "What name does Geralt give his horses in The Witcher?",
+      "choices": [
+        "Kelpie",
+        "Roach",
+        "Shadowmere",
+        "Agro"
+      ],
+      "answer": "Roach",
+      "aliases": [
+        "roach"
+      ],
+      "explanation": "Geralt calls his horses Roach."
+    },
+    {
+      "id": "TGAME-0195",
+      "no": 195,
+      "concept": "games:witcher-yennefer-sorceress",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "witcher",
+        "character"
+      ],
+      "prompt": "Which powerful sorceress is a mother figure to Ciri and Geralt's long-time love interest in The Witcher?",
+      "choices": [
+        "Triss Merigold",
+        "Keira Metz",
+        "Yennefer of Vengerberg",
+        "Philippa Eilhart"
+      ],
+      "answer": "Yennefer of Vengerberg",
+      "aliases": [
+        "yennefer of vengerberg"
+      ],
+      "explanation": "Yennefer of Vengerberg is Geralt's long-time love interest."
+    },
+    {
+      "id": "TGAME-0196",
+      "no": 196,
+      "concept": "games:witcher-ciri-adopted-daughter",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "witcher",
+        "character"
+      ],
+      "prompt": "Who is Geralt's adopted daughter, central to The Witcher 3 story?",
+      "choices": [
+        "Yennefer",
+        "Triss",
+        "Shani",
+        "Ciri"
+      ],
+      "answer": "Ciri",
+      "aliases": [
+        "ciri"
+      ],
+      "explanation": "Ciri is Geralt's adopted daughter."
+    },
+    {
+      "id": "TGAME-0197",
+      "no": 197,
+      "concept": "games:cyberpunk-johnny-silverhand-keanu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cyberpunk",
+        "character"
+      ],
+      "prompt": "Which actor plays Johnny Silverhand in Cyberpunk 2077?",
+      "choices": [
+        "Keanu Reeves",
+        "Idris Elba",
+        "Norman Reedus",
+        "Giancarlo Esposito"
+      ],
+      "answer": "Keanu Reeves",
+      "aliases": [
+        "keanu reeves"
+      ],
+      "explanation": "Keanu Reeves plays Johnny Silverhand."
+    },
+    {
+      "id": "TGAME-0198",
+      "no": 198,
+      "concept": "games:cyberpunk-arasaka-corporation",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "cyberpunk",
+        "corporation"
+      ],
+      "prompt": "Which megacorporation created the Relic containing Johnny Silverhand's engram in Cyberpunk 2077?",
+      "choices": [
+        "Militech",
+        "Arasaka",
+        "Kang Tao",
+        "Biotechnica"
+      ],
+      "answer": "Arasaka",
+      "aliases": [
+        "arasaka"
+      ],
+      "explanation": "Arasaka is a central antagonist corporation in Cyberpunk 2077."
+    },
+    {
+      "id": "TGAME-0199",
+      "no": 199,
+      "concept": "games:elden-ring-runes-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "elden-ring",
+        "currency"
+      ],
+      "prompt": "What do you spend to level up and buy items in Elden Ring?",
+      "choices": [
+        "Souls",
+        "Blood Echoes",
+        "Runes",
+        "Sen"
+      ],
+      "answer": "Runes",
+      "aliases": [
+        "runes"
+      ],
+      "explanation": "Runes are used for leveling and purchases in Elden Ring."
+    },
+    {
+      "id": "TGAME-0200",
+      "no": 200,
+      "concept": "games:elden-ring-sites-of-grace",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "elden-ring",
+        "checkpoint"
+      ],
+      "prompt": "Where do you rest and level up in Elden Ring?",
+      "choices": [
+        "Bonfires",
+        "Shrines of Amana",
+        "Hunter's Dream",
+        "Sites of Grace"
+      ],
+      "answer": "Sites of Grace",
+      "aliases": [
+        "sites of grace"
+      ],
+      "explanation": "Sites of Grace are rest points in Elden Ring."
+    },
+    {
+      "id": "TGAME-0201",
+      "no": 201,
+      "concept": "games:dark-souls-estus-flask",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dark-souls",
+        "item"
+      ],
+      "prompt": "Which flask restores health in Dark Souls?",
+      "choices": [
+        "Estus Flask",
+        "Ashen Flask",
+        "Crimson Flask",
+        "Gourd Flask"
+      ],
+      "answer": "Estus Flask",
+      "aliases": [
+        "estus flask"
+      ],
+      "explanation": "The Estus Flask restores health in Dark Souls."
+    },
+    {
+      "id": "TGAME-0202",
+      "no": 202,
+      "concept": "games:dark-souls-lordran-setting",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dark-souls",
+        "setting"
+      ],
+      "prompt": "In which land is the first Dark Souls game set?",
+      "choices": [
+        "Drangleic",
+        "Lordran",
+        "Lothric",
+        "Boletaria"
+      ],
+      "answer": "Lordran",
+      "aliases": [
+        "lordran"
+      ],
+      "explanation": "Dark Souls is set in Lordran."
+    },
+    {
+      "id": "TGAME-0203",
+      "no": 203,
+      "concept": "games:sekiro-wolf-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "sekiro",
+        "protagonist"
+      ],
+      "prompt": "What is the shinobi protagonist of Sekiro commonly called?",
+      "choices": [
+        "Owl",
+        "Genichiro",
+        "Wolf",
+        "Isshin"
+      ],
+      "answer": "Wolf",
+      "aliases": [
+        "wolf"
+      ],
+      "explanation": "Sekiro's protagonist is known as Wolf."
+    },
+    {
+      "id": "TGAME-0204",
+      "no": 204,
+      "concept": "games:sekiro-ashina-setting",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sekiro",
+        "setting"
+      ],
+      "prompt": "Which land is the main setting of Sekiro: Shadows Die Twice?",
+      "choices": [
+        "Yharnam",
+        "Tsushima",
+        "Hirata",
+        "Ashina"
+      ],
+      "answer": "Ashina",
+      "aliases": [
+        "ashina"
+      ],
+      "explanation": "Sekiro is mainly set in Ashina."
+    },
+    {
+      "id": "TGAME-0205",
+      "no": 205,
+      "concept": "games:baldurs-gate-3-mind-flayer-tadpole",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "baldurs-gate-3",
+        "story"
+      ],
+      "prompt": "What is implanted in the player character's head at the start of Baldur's Gate 3?",
+      "choices": [
+        "A mind flayer tadpole",
+        "A magic crystal",
+        "A dragon egg",
+        "A cursed coin"
+      ],
+      "answer": "A mind flayer tadpole",
+      "aliases": [
+        "a mind flayer tadpole"
+      ],
+      "explanation": "A mind flayer tadpole is implanted in your head in Baldur's Gate 3."
+    },
+    {
+      "id": "TGAME-0206",
+      "no": 206,
+      "concept": "games:baldurs-gate-3-astarion-vampire-spawn",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "baldurs-gate-3",
+        "companion"
+      ],
+      "prompt": "Which Baldur's Gate 3 companion is a vampire spawn?",
+      "choices": [
+        "Gale",
+        "Astarion",
+        "Wyll",
+        "Halsin"
+      ],
+      "answer": "Astarion",
+      "aliases": [
+        "astarion"
+      ],
+      "explanation": "Astarion is a vampire spawn."
+    },
+    {
+      "id": "TGAME-0207",
+      "no": 207,
+      "concept": "games:divinity-rivellon-world",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "divinity",
+        "world"
+      ],
+      "prompt": "In which world does Divinity: Original Sin 2 take place?",
+      "choices": [
+        "Faerun",
+        "Thedas",
+        "Rivellon",
+        "Tamriel"
+      ],
+      "answer": "Rivellon",
+      "aliases": [
+        "rivellon"
+      ],
+      "explanation": "Divinity: Original Sin 2 is set in Rivellon."
+    },
+    {
+      "id": "TGAME-0208",
+      "no": 208,
+      "concept": "games:divinity-fort-joy-prison-island",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "divinity",
+        "location"
+      ],
+      "prompt": "On which prison island does Divinity: Original Sin 2 begin?",
+      "choices": [
+        "Reaper's Coast",
+        "Bloodmoon Island",
+        "Nameless Isle",
+        "Fort Joy"
+      ],
+      "answer": "Fort Joy",
+      "aliases": [
+        "fort joy"
+      ],
+      "explanation": "The game begins at Fort Joy."
+    },
+    {
+      "id": "TGAME-0209",
+      "no": 209,
+      "concept": "games:stardew-valley-junimos",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stardew-valley",
+        "spirits"
+      ],
+      "prompt": "Which forest spirits ask for bundles in the Community Center in Stardew Valley?",
+      "choices": [
+        "Junimos",
+        "Krobus",
+        "Dwarves",
+        "Shadow People"
+      ],
+      "answer": "Junimos",
+      "aliases": [
+        "junimos"
+      ],
+      "explanation": "Junimos request the Community Center bundles."
+    },
+    {
+      "id": "TGAME-0210",
+      "no": 210,
+      "concept": "games:stardew-valley-season-28-days",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stardew-valley",
+        "calendar"
+      ],
+      "prompt": "How many days does each season last in Stardew Valley?",
+      "choices": [
+        "30",
+        "28",
+        "31",
+        "90"
+      ],
+      "answer": "28",
+      "aliases": [
+        "28"
+      ],
+      "explanation": "Each Stardew Valley season lasts 28 days."
+    },
+    {
+      "id": "TGAME-0211",
+      "no": 211,
+      "concept": "games:terraria-wall-of-flesh-hardmode",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "terraria",
+        "boss"
+      ],
+      "prompt": "Defeating which Terraria boss triggers Hardmode?",
+      "choices": [
+        "Eye of Cthulhu",
+        "Skeletron",
+        "Wall of Flesh",
+        "King Slime"
+      ],
+      "answer": "Wall of Flesh",
+      "aliases": [
+        "wall of flesh"
+      ],
+      "explanation": "Defeating the Wall of Flesh starts Hardmode in Terraria."
+    },
+    {
+      "id": "TGAME-0212",
+      "no": 212,
+      "concept": "games:terraria-eye-of-cthulhu-boss",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "terraria",
+        "boss"
+      ],
+      "prompt": "Which giant floating eye is an early boss in Terraria?",
+      "choices": [
+        "Brain of Cthulhu",
+        "Eater of Worlds",
+        "Queen Bee",
+        "Eye of Cthulhu"
+      ],
+      "answer": "Eye of Cthulhu",
+      "aliases": [
+        "eye of cthulhu"
+      ],
+      "explanation": "The Eye of Cthulhu is an early Terraria boss."
+    },
+    {
+      "id": "TGAME-0213",
+      "no": 213,
+      "concept": "games:hollow-knight-geo-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hollow-knight",
+        "currency"
+      ],
+      "prompt": "What currency do enemies drop in Hollow Knight?",
+      "choices": [
+        "Geo",
+        "Soul",
+        "Essence",
+        "Pale Ore"
+      ],
+      "answer": "Geo",
+      "aliases": [
+        "geo"
+      ],
+      "explanation": "Enemies drop Geo in Hollow Knight."
+    },
+    {
+      "id": "TGAME-0214",
+      "no": 214,
+      "concept": "games:hollow-knight-hornet-needle",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hollow-knight",
+        "character"
+      ],
+      "prompt": "What weapon does Hornet wield in Hollow Knight?",
+      "choices": [
+        "A nail",
+        "A needle",
+        "A greatnail",
+        "A pinwheel"
+      ],
+      "answer": "A needle",
+      "aliases": [
+        "a needle"
+      ],
+      "explanation": "Hornet fights with a needle and thread."
+    },
+    {
+      "id": "TGAME-0215",
+      "no": 215,
+      "concept": "games:celeste-strawberries-collectible",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "celeste",
+        "collectible"
+      ],
+      "prompt": "Which fruit is the main collectible in Celeste?",
+      "choices": [
+        "Cherries",
+        "Apples",
+        "Strawberries",
+        "Oranges"
+      ],
+      "answer": "Strawberries",
+      "aliases": [
+        "strawberries"
+      ],
+      "explanation": "Strawberries are Celeste's main collectible."
+    },
+    {
+      "id": "TGAME-0216",
+      "no": 216,
+      "concept": "games:celeste-badeline-part-of-madeline",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "celeste",
+        "character"
+      ],
+      "prompt": "Who is Badeline in Celeste?",
+      "choices": [
+        "Madeline's sister",
+        "A mountain guide",
+        "Theo's grandmother",
+        "A part of Madeline"
+      ],
+      "answer": "A part of Madeline",
+      "aliases": [
+        "a part of madeline"
+      ],
+      "explanation": "Badeline is a part of Madeline herself."
+    },
+    {
+      "id": "TGAME-0217",
+      "no": 217,
+      "concept": "games:hades-megaera-first-boss",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hades",
+        "boss"
+      ],
+      "prompt": "Which Fury do you first fight as a boss in Hades?",
+      "choices": [
+        "Megaera",
+        "Alecto",
+        "Tisiphone",
+        "Nyx"
+      ],
+      "answer": "Megaera",
+      "aliases": [
+        "megaera"
+      ],
+      "explanation": "Megaera is the first Fury boss you fight in Hades."
+    },
+    {
+      "id": "TGAME-0218",
+      "no": 218,
+      "concept": "games:hades-cerberus-three-headed-dog",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hades",
+        "character"
+      ],
+      "prompt": "Which three-headed dog guards the House of Hades?",
+      "choices": [
+        "Orthrus",
+        "Cerberus",
+        "Chimera",
+        "Hydra"
+      ],
+      "answer": "Cerberus",
+      "aliases": [
+        "cerberus"
+      ],
+      "explanation": "Cerberus guards the House of Hades."
+    },
+    {
+      "id": "TGAME-0219",
+      "no": 219,
+      "concept": "games:undertale-papyrus-sans-brother",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "undertale",
+        "character"
+      ],
+      "prompt": "Who is Sans's tall, enthusiastic brother in Undertale?",
+      "choices": [
+        "Asgore",
+        "Mettaton",
+        "Papyrus",
+        "Undyne"
+      ],
+      "answer": "Papyrus",
+      "aliases": [
+        "papyrus"
+      ],
+      "explanation": "Papyrus is Sans's brother."
+    },
+    {
+      "id": "TGAME-0220",
+      "no": 220,
+      "concept": "games:undertale-flowey-talking-flower",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "undertale",
+        "character"
+      ],
+      "prompt": "Which talking flower first greets you in Undertale?",
+      "choices": [
+        "Toriel",
+        "Napstablook",
+        "Alphys",
+        "Flowey"
+      ],
+      "answer": "Flowey",
+      "aliases": [
+        "flowey"
+      ],
+      "explanation": "Flowey greets you at the start of Undertale."
+    },
+    {
+      "id": "TGAME-0221",
+      "no": 221,
+      "concept": "games:deltarune-kris-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "deltarune",
+        "protagonist"
+      ],
+      "prompt": "Who is the main protagonist of Deltarune?",
+      "choices": [
+        "Kris",
+        "Frisk",
+        "Susie",
+        "Noelle"
+      ],
+      "answer": "Kris",
+      "aliases": [
+        "kris"
+      ],
+      "explanation": "Kris is Deltarune's protagonist."
+    },
+    {
+      "id": "TGAME-0222",
+      "no": 222,
+      "concept": "games:deltarune-ralsei-prince",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "deltarune",
+        "character"
+      ],
+      "prompt": "Which green-robed Darkner prince joins Kris and Susie in Deltarune's Dark World?",
+      "choices": [
+        "Lancer",
+        "Ralsei",
+        "Jevil",
+        "Spamton"
+      ],
+      "answer": "Ralsei",
+      "aliases": [
+        "ralsei"
+      ],
+      "explanation": "Ralsei joins the party in the Dark World."
+    },
+    {
+      "id": "TGAME-0223",
+      "no": 223,
+      "concept": "games:among-us-the-skeld-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "among-us",
+        "map"
+      ],
+      "prompt": "What is the original spaceship map in Among Us?",
+      "choices": [
+        "MIRA HQ",
+        "Polus",
+        "The Skeld",
+        "The Airship"
+      ],
+      "answer": "The Skeld",
+      "aliases": [
+        "the skeld"
+      ],
+      "explanation": "The Skeld is the original Among Us map."
+    },
+    {
+      "id": "TGAME-0224",
+      "no": 224,
+      "concept": "games:among-us-emergency-button",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "among-us",
+        "meeting"
+      ],
+      "prompt": "What do Crewmates press to call an emergency meeting in Among Us?",
+      "choices": [
+        "A vent",
+        "The reactor",
+        "A task panel",
+        "The emergency button"
+      ],
+      "answer": "The emergency button",
+      "aliases": [
+        "the emergency button"
+      ],
+      "explanation": "The emergency button calls a meeting in Among Us."
+    },
+    {
+      "id": "TGAME-0225",
+      "no": 225,
+      "concept": "games:fall-guys-crown-win",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fall-guys",
+        "goal"
+      ],
+      "prompt": "What does the winner earn at the end of a Fall Guys match?",
+      "choices": [
+        "A crown",
+        "A trophy",
+        "A golden bean",
+        "A flag"
+      ],
+      "answer": "A crown",
+      "aliases": [
+        "a crown"
+      ],
+      "explanation": "The Fall Guys winner earns a crown."
+    },
+    {
+      "id": "TGAME-0226",
+      "no": 226,
+      "concept": "games:fall-guys-mediatonic-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fall-guys",
+        "studio"
+      ],
+      "prompt": "Which studio developed Fall Guys?",
+      "choices": [
+        "InnerSloth",
+        "Mediatonic",
+        "Supergiant Games",
+        "Hello Games"
+      ],
+      "answer": "Mediatonic",
+      "aliases": [
+        "mediatonic"
+      ],
+      "explanation": "Mediatonic developed Fall Guys."
+    },
+    {
+      "id": "TGAME-0227",
+      "no": 227,
+      "concept": "games:apex-legends-kings-canyon-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "apex-legends",
+        "map"
+      ],
+      "prompt": "What was the original map of Apex Legends?",
+      "choices": [
+        "World's Edge",
+        "Olympus",
+        "Kings Canyon",
+        "Storm Point"
+      ],
+      "answer": "Kings Canyon",
+      "aliases": [
+        "kings canyon"
+      ],
+      "explanation": "Kings Canyon was Apex Legends' original map."
+    },
+    {
+      "id": "TGAME-0228",
+      "no": 228,
+      "concept": "games:apex-legends-pathfinder-robot",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "apex-legends",
+        "legend"
+      ],
+      "prompt": "Which cheerful robot Legend uses a grappling hook in Apex Legends?",
+      "choices": [
+        "Revenant",
+        "Ash",
+        "Crypto",
+        "Pathfinder"
+      ],
+      "answer": "Pathfinder",
+      "aliases": [
+        "pathfinder"
+      ],
+      "explanation": "Pathfinder is the grappling robot Legend."
+    },
+    {
+      "id": "TGAME-0229",
+      "no": 229,
+      "concept": "games:valorant-riot-games-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "valorant",
+        "studio"
+      ],
+      "prompt": "Which company developed Valorant?",
+      "choices": [
+        "Riot Games",
+        "Valve",
+        "Blizzard Entertainment",
+        "Epic Games"
+      ],
+      "answer": "Riot Games",
+      "aliases": [
+        "riot games"
+      ],
+      "explanation": "Riot Games developed Valorant."
+    },
+    {
+      "id": "TGAME-0230",
+      "no": 230,
+      "concept": "games:valorant-radiant-highest-rank",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "valorant",
+        "rank"
+      ],
+      "prompt": "As of 2026, what is the highest competitive rank in Valorant?",
+      "choices": [
+        "Immortal",
+        "Radiant",
+        "Ascendant",
+        "Diamond"
+      ],
+      "answer": "Radiant",
+      "aliases": [
+        "radiant"
+      ],
+      "explanation": "As of 2026, Radiant is Valorant's highest rank."
+    },
+    {
+      "id": "TGAME-0231",
+      "no": 231,
+      "concept": "games:league-of-legends-nexus-objective",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "league-of-legends",
+        "objective"
+      ],
+      "prompt": "What must a team destroy to win a League of Legends match?",
+      "choices": [
+        "The enemy Inhibitor",
+        "Baron Nashor",
+        "The enemy Nexus",
+        "The Dragon pit"
+      ],
+      "answer": "The enemy Nexus",
+      "aliases": [
+        "the enemy nexus"
+      ],
+      "explanation": "Destroying the enemy Nexus wins the match."
+    },
+    {
+      "id": "TGAME-0232",
+      "no": 232,
+      "concept": "games:league-of-legends-ahri-nine-tailed-fox",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "league-of-legends",
+        "champion"
+      ],
+      "prompt": "Which League of Legends champion is a nine-tailed fox?",
+      "choices": [
+        "Yasuo",
+        "Lux",
+        "Teemo",
+        "Ahri"
+      ],
+      "answer": "Ahri",
+      "aliases": [
+        "ahri"
+      ],
+      "explanation": "Ahri is the nine-tailed fox champion."
+    },
+    {
+      "id": "TGAME-0233",
+      "no": 233,
+      "concept": "games:dota-2-radiant-and-dire",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dota-2",
+        "teams"
+      ],
+      "prompt": "What are the two sides in Dota 2 called?",
+      "choices": [
+        "Radiant and Dire",
+        "Red and Blue",
+        "Sentinel and Scourge",
+        "Light and Void"
+      ],
+      "answer": "Radiant and Dire",
+      "aliases": [
+        "radiant and dire"
+      ],
+      "explanation": "Dota 2 teams are the Radiant and the Dire."
+    },
+    {
+      "id": "TGAME-0234",
+      "no": 234,
+      "concept": "games:dota-2-pudge-meat-hook",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "dota-2",
+        "hero"
+      ],
+      "prompt": "Which Dota 2 hero is famous for the Meat Hook ability?",
+      "choices": [
+        "Invoker",
+        "Pudge",
+        "Axe",
+        "Crystal Maiden"
+      ],
+      "answer": "Pudge",
+      "aliases": [
+        "pudge"
+      ],
+      "explanation": "Pudge pulls enemies with Meat Hook."
+    },
+    {
+      "id": "TGAME-0235",
+      "no": 235,
+      "concept": "games:cs2-dust-ii-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "cs2",
+        "map"
+      ],
+      "prompt": "Which desert map is one of the most iconic in Counter-Strike?",
+      "choices": [
+        "Ancient",
+        "Inferno",
+        "Dust II",
+        "Nuke"
+      ],
+      "answer": "Dust II",
+      "aliases": [
+        "dust ii"
+      ],
+      "explanation": "Dust II is an iconic Counter-Strike map."
+    },
+    {
+      "id": "TGAME-0236",
+      "no": 236,
+      "concept": "games:cs2-source-2-engine",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cs2",
+        "engine"
+      ],
+      "prompt": "Which engine does Counter-Strike 2 run on?",
+      "choices": [
+        "Unreal Engine 5",
+        "Unity",
+        "id Tech 7",
+        "Source 2"
+      ],
+      "answer": "Source 2",
+      "aliases": [
+        "source 2"
+      ],
+      "explanation": "Counter-Strike 2 runs on Source 2."
+    },
+    {
+      "id": "TGAME-0237",
+      "no": 237,
+      "concept": "games:overwatch-tracer-blink",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "overwatch",
+        "hero"
+      ],
+      "prompt": "Which Overwatch hero can Blink and Recall through time?",
+      "choices": [
+        "Tracer",
+        "Reaper",
+        "Genji",
+        "Sombra"
+      ],
+      "answer": "Tracer",
+      "aliases": [
+        "tracer"
+      ],
+      "explanation": "Tracer blinks and recalls through time."
+    },
+    {
+      "id": "TGAME-0238",
+      "no": 238,
+      "concept": "games:overwatch-reinhardt-rocket-hammer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "overwatch",
+        "hero"
+      ],
+      "prompt": "Which Overwatch tank fights with a rocket hammer and a barrier shield?",
+      "choices": [
+        "Winston",
+        "Reinhardt",
+        "D.Va",
+        "Sigma"
+      ],
+      "answer": "Reinhardt",
+      "aliases": [
+        "reinhardt"
+      ],
+      "explanation": "Reinhardt wields a rocket hammer and barrier."
+    },
+    {
+      "id": "TGAME-0239",
+      "no": 239,
+      "concept": "games:team-fortress-red-and-blu",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "team-fortress",
+        "teams"
+      ],
+      "prompt": "What are the two teams in Team Fortress 2 called?",
+      "choices": [
+        "Radiant and Dire",
+        "Attackers and Defenders",
+        "RED and BLU",
+        "Alpha and Omega"
+      ],
+      "answer": "RED and BLU",
+      "aliases": [
+        "red and blu"
+      ],
+      "explanation": "Team Fortress 2 pits RED against BLU."
+    },
+    {
+      "id": "TGAME-0240",
+      "no": 240,
+      "concept": "games:team-fortress-medic-ubercharge",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "team-fortress",
+        "class"
+      ],
+      "prompt": "Which Team Fortress 2 class can make a teammate invulnerable with an UberCharge?",
+      "choices": [
+        "Engineer",
+        "Spy",
+        "Scout",
+        "Medic"
+      ],
+      "answer": "Medic",
+      "aliases": [
+        "medic"
+      ],
+      "explanation": "The Medic's UberCharge grants invulnerability."
+    },
+    {
+      "id": "TGAME-0241",
+      "no": 241,
+      "concept": "games:portal-glados-ai",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "portal",
+        "character"
+      ],
+      "prompt": "Which AI oversees the tests in the first Portal game?",
+      "choices": [
+        "GLaDOS",
+        "Wheatley",
+        "SHODAN",
+        "Cortana"
+      ],
+      "answer": "GLaDOS",
+      "aliases": [
+        "glados"
+      ],
+      "explanation": "GLaDOS oversees Portal's tests."
+    },
+    {
+      "id": "TGAME-0242",
+      "no": 242,
+      "concept": "games:portal-chell-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "portal",
+        "protagonist"
+      ],
+      "prompt": "Who is the silent protagonist of Portal?",
+      "choices": [
+        "Alyx Vance",
+        "Chell",
+        "Faith Connors",
+        "Lara Croft"
+      ],
+      "answer": "Chell",
+      "aliases": [
+        "chell"
+      ],
+      "explanation": "Chell is Portal's protagonist."
+    },
+    {
+      "id": "TGAME-0243",
+      "no": 243,
+      "concept": "games:half-life-gordon-freeman",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "half-life",
+        "protagonist"
+      ],
+      "prompt": "Who is the theoretical physicist protagonist of Half-Life?",
+      "choices": [
+        "Barney Calhoun",
+        "Adrian Shephard",
+        "Gordon Freeman",
+        "Isaac Kleiner"
+      ],
+      "answer": "Gordon Freeman",
+      "aliases": [
+        "gordon freeman"
+      ],
+      "explanation": "Gordon Freeman stars in Half-Life."
+    },
+    {
+      "id": "TGAME-0244",
+      "no": 244,
+      "concept": "games:half-life-black-mesa-facility",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "half-life",
+        "location"
+      ],
+      "prompt": "At which research facility does the first Half-Life take place?",
+      "choices": [
+        "Aperture Science",
+        "City 17",
+        "Ravenholm",
+        "Black Mesa"
+      ],
+      "answer": "Black Mesa",
+      "aliases": [
+        "black mesa"
+      ],
+      "explanation": "Half-Life is set at Black Mesa."
+    },
+    {
+      "id": "TGAME-0245",
+      "no": 245,
+      "concept": "games:doom-bfg-9000-weapon",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "doom",
+        "weapon"
+      ],
+      "prompt": "What is the huge energy weapon famous in Doom called?",
+      "choices": [
+        "BFG 9000",
+        "Plasma Cutter",
+        "Gravity Gun",
+        "Railgun"
+      ],
+      "answer": "BFG 9000",
+      "aliases": [
+        "bfg 9000"
+      ],
+      "explanation": "The BFG 9000 is Doom's famous huge weapon."
+    },
+    {
+      "id": "TGAME-0246",
+      "no": 246,
+      "concept": "games:doom-id-software-creator",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "doom",
+        "studio"
+      ],
+      "prompt": "Which studio created Doom?",
+      "choices": [
+        "Valve",
+        "id Software",
+        "Bungie",
+        "Gearbox Software"
+      ],
+      "answer": "id Software",
+      "aliases": [
+        "id software"
+      ],
+      "explanation": "id Software created Doom."
+    },
+    {
+      "id": "TGAME-0247",
+      "no": 247,
+      "concept": "games:wolfenstein-bj-blazkowicz",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "wolfenstein",
+        "protagonist"
+      ],
+      "prompt": "Who is the hero of the Wolfenstein series?",
+      "choices": [
+        "Doom Slayer",
+        "Duke Nukem",
+        "B.J. Blazkowicz",
+        "Sam Stone"
+      ],
+      "answer": "B.J. Blazkowicz",
+      "aliases": [
+        "b.j. blazkowicz"
+      ],
+      "explanation": "B.J. Blazkowicz leads Wolfenstein."
+    },
+    {
+      "id": "TGAME-0248",
+      "no": 248,
+      "concept": "games:wolfenstein-machinegames-modern",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "wolfenstein",
+        "studio"
+      ],
+      "prompt": "Which studio developed Wolfenstein: The New Order?",
+      "choices": [
+        "Arkane Studios",
+        "Tango Gameworks",
+        "Remedy Entertainment",
+        "MachineGames"
+      ],
+      "answer": "MachineGames",
+      "aliases": [
+        "machinegames"
+      ],
+      "explanation": "MachineGames developed The New Order."
+    },
+    {
+      "id": "TGAME-0249",
+      "no": 249,
+      "concept": "games:elder-scrolls-tamriel-continent",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "elder-scrolls",
+        "world"
+      ],
+      "prompt": "On which continent do The Elder Scrolls games mainly take place?",
+      "choices": [
+        "Tamriel",
+        "Thedas",
+        "Azeroth",
+        "Westeros"
+      ],
+      "answer": "Tamriel",
+      "aliases": [
+        "tamriel"
+      ],
+      "explanation": "The Elder Scrolls is set mainly in Tamriel."
+    },
+    {
+      "id": "TGAME-0250",
+      "no": 250,
+      "concept": "games:elder-scrolls-fus-ro-dah-shout",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "elder-scrolls",
+        "skyrim"
+      ],
+      "prompt": "Which famous dragon shout pushes enemies away in Skyrim?",
+      "choices": [
+        "Yol Toor Shul",
+        "Fus Ro Dah",
+        "Wuld Nah Kest",
+        "Feim Zii Gron"
+      ],
+      "answer": "Fus Ro Dah",
+      "aliases": [
+        "fus ro dah"
+      ],
+      "explanation": "Fus Ro Dah is the Unrelenting Force shout."
+    },
+    {
+      "id": "TGAME-0251",
+      "no": 251,
+      "concept": "games:elder-scrolls-skyrim-dragonborn",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "elder-scrolls",
+        "skyrim"
+      ],
+      "prompt": "What is the player character of Skyrim known as?",
+      "choices": [
+        "The Nerevarine",
+        "The Hero of Kvatch",
+        "The Dragonborn",
+        "The Vestige"
+      ],
+      "answer": "The Dragonborn",
+      "aliases": [
+        "the dragonborn"
+      ],
+      "explanation": "Skyrim's hero is the Dragonborn."
+    },
+    {
+      "id": "TGAME-0252",
+      "no": 252,
+      "concept": "games:fallout-pip-boy-wrist-computer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fallout",
+        "item"
+      ],
+      "prompt": "What wrist-mounted computer do Fallout protagonists wear?",
+      "choices": [
+        "Omni-tool",
+        "Focus",
+        "Codec",
+        "Pip-Boy"
+      ],
+      "answer": "Pip-Boy",
+      "aliases": [
+        "pip-boy"
+      ],
+      "explanation": "Fallout heroes wear a Pip-Boy."
+    },
+    {
+      "id": "TGAME-0253",
+      "no": 253,
+      "concept": "games:fallout-nuka-cola-soda",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "fallout",
+        "drink"
+      ],
+      "prompt": "Which cola brand is iconic in the Fallout series?",
+      "choices": [
+        "Nuka-Cola",
+        "Sunset Sarsaparilla",
+        "Quantum Cola",
+        "Vault Soda"
+      ],
+      "answer": "Nuka-Cola",
+      "aliases": [
+        "nuka-cola"
+      ],
+      "explanation": "Nuka-Cola is Fallout's iconic cola."
+    },
+    {
+      "id": "TGAME-0254",
+      "no": 254,
+      "concept": "games:fallout-vault-tec-vaults",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fallout",
+        "corporation"
+      ],
+      "prompt": "Which company built the underground Vaults in Fallout?",
+      "choices": [
+        "RobCo",
+        "Vault-Tec",
+        "West Tek",
+        "Poseidon Energy"
+      ],
+      "answer": "Vault-Tec",
+      "aliases": [
+        "vault-tec"
+      ],
+      "explanation": "Vault-Tec built Fallout's Vaults."
+    },
+    {
+      "id": "TGAME-0255",
+      "no": 255,
+      "concept": "games:mass-effect-normandy-ship",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mass-effect",
+        "ship"
+      ],
+      "prompt": "What is Commander Shepard's starship in Mass Effect called?",
+      "choices": [
+        "Tempest",
+        "Enterprise",
+        "Normandy",
+        "Pillar of Autumn"
+      ],
+      "answer": "Normandy",
+      "aliases": [
+        "normandy"
+      ],
+      "explanation": "Shepard commands the Normandy."
+    },
+    {
+      "id": "TGAME-0256",
+      "no": 256,
+      "concept": "games:mass-effect-reapers-ancient-machines",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mass-effect",
+        "enemy"
+      ],
+      "prompt": "Which ancient machine race threatens the galaxy in Mass Effect?",
+      "choices": [
+        "The Geth",
+        "The Collectors",
+        "The Kett",
+        "The Reapers"
+      ],
+      "answer": "The Reapers",
+      "aliases": [
+        "the reapers"
+      ],
+      "explanation": "The Reapers threaten the galaxy in Mass Effect."
+    },
+    {
+      "id": "TGAME-0257",
+      "no": 257,
+      "concept": "games:dragon-age-grey-wardens",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "dragon-age",
+        "order"
+      ],
+      "prompt": "Which order fights the Blights in Dragon Age?",
+      "choices": [
+        "Grey Wardens",
+        "Templars",
+        "Seekers of Truth",
+        "Antivan Crows"
+      ],
+      "answer": "Grey Wardens",
+      "aliases": [
+        "grey wardens"
+      ],
+      "explanation": "Grey Wardens fight the Blights."
+    },
+    {
+      "id": "TGAME-0258",
+      "no": 258,
+      "concept": "games:dragon-age-thedas-continent",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dragon-age",
+        "world"
+      ],
+      "prompt": "On which continent does Dragon Age take place?",
+      "choices": [
+        "Tamriel",
+        "Thedas",
+        "Rivellon",
+        "Faerun"
+      ],
+      "answer": "Thedas",
+      "aliases": [
+        "thedas"
+      ],
+      "explanation": "Dragon Age is set in Thedas."
+    },
+    {
+      "id": "TGAME-0259",
+      "no": 259,
+      "concept": "games:assassins-creed-animus-machine",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "assassins-creed",
+        "device"
+      ],
+      "prompt": "Which machine lets users relive ancestral memories in Assassin's Creed?",
+      "choices": [
+        "The Helix",
+        "The Nexus",
+        "The Animus",
+        "The Shroud"
+      ],
+      "answer": "The Animus",
+      "aliases": [
+        "the animus"
+      ],
+      "explanation": "The Animus replays ancestral memories."
+    },
+    {
+      "id": "TGAME-0260",
+      "no": 260,
+      "concept": "games:assassins-creed-ezio-renaissance-italy",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "assassins-creed",
+        "character"
+      ],
+      "prompt": "Which Assassin stars in the Renaissance Italy games of Assassin's Creed?",
+      "choices": [
+        "Altair Ibn-La'Ahad",
+        "Connor Kenway",
+        "Bayek of Siwa",
+        "Ezio Auditore"
+      ],
+      "answer": "Ezio Auditore",
+      "aliases": [
+        "ezio auditore"
+      ],
+      "explanation": "Ezio Auditore stars in Renaissance Italy."
+    },
+    {
+      "id": "TGAME-0261",
+      "no": 261,
+      "concept": "games:far-cry-vaas-villain",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "far-cry",
+        "villain"
+      ],
+      "prompt": "Which villain asks about the definition of insanity in Far Cry 3?",
+      "choices": [
+        "Vaas Montenegro",
+        "Pagan Min",
+        "Joseph Seed",
+        "Anton Castillo"
+      ],
+      "answer": "Vaas Montenegro",
+      "aliases": [
+        "vaas montenegro"
+      ],
+      "explanation": "Vaas Montenegro is Far Cry 3's famous villain."
+    },
+    {
+      "id": "TGAME-0262",
+      "no": 262,
+      "concept": "games:far-cry-kyrat-country",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "far-cry",
+        "setting"
+      ],
+      "prompt": "In which fictional Himalayan country is Far Cry 4 set?",
+      "choices": [
+        "Yara",
+        "Kyrat",
+        "Hope County",
+        "Rook Islands"
+      ],
+      "answer": "Kyrat",
+      "aliases": [
+        "kyrat"
+      ],
+      "explanation": "Far Cry 4 is set in Kyrat."
+    },
+    {
+      "id": "TGAME-0263",
+      "no": 263,
+      "concept": "games:watch-dogs-ctos-system",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "watch-dogs",
+        "technology"
+      ],
+      "prompt": "Which city operating system do hackers exploit in Watch Dogs?",
+      "choices": [
+        "OSIRIS",
+        "SKYNET",
+        "ctOS",
+        "Aperture OS"
+      ],
+      "answer": "ctOS",
+      "aliases": [
+        "ctos"
+      ],
+      "explanation": "Hackers exploit ctOS in Watch Dogs."
+    },
+    {
+      "id": "TGAME-0264",
+      "no": 264,
+      "concept": "games:watch-dogs-dedsec-hacker-group",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "watch-dogs",
+        "group"
+      ],
+      "prompt": "Which hacker collective is central to Watch Dogs 2?",
+      "choices": [
+        "Anonymous Legion",
+        "Blume",
+        "The Fixers",
+        "DedSec"
+      ],
+      "answer": "DedSec",
+      "aliases": [
+        "dedsec"
+      ],
+      "explanation": "DedSec is central to Watch Dogs 2."
+    },
+    {
+      "id": "TGAME-0265",
+      "no": 265,
+      "concept": "games:tomb-raider-lara-croft",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "tomb-raider",
+        "protagonist"
+      ],
+      "prompt": "Who is the archaeologist protagonist of Tomb Raider?",
+      "choices": [
+        "Lara Croft",
+        "Nathan Drake",
+        "Chloe Frazer",
+        "Indiana Jones"
+      ],
+      "answer": "Lara Croft",
+      "aliases": [
+        "lara croft"
+      ],
+      "explanation": "Lara Croft stars in Tomb Raider."
+    },
+    {
+      "id": "TGAME-0266",
+      "no": 266,
+      "concept": "games:tomb-raider-yamatai-island-2013",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "tomb-raider",
+        "setting"
+      ],
+      "prompt": "On which island is Lara stranded in Tomb Raider (2013)?",
+      "choices": [
+        "Kitezh",
+        "Yamatai",
+        "Paititi",
+        "Avalon"
+      ],
+      "answer": "Yamatai",
+      "aliases": [
+        "yamatai"
+      ],
+      "explanation": "Lara is stranded on Yamatai in Tomb Raider (2013)."
+    },
+    {
+      "id": "TGAME-0267",
+      "no": 267,
+      "concept": "games:hitman-agent-47-barcode",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "hitman",
+        "protagonist"
+      ],
+      "prompt": "Which hitman has a barcode tattooed on the back of his head?",
+      "choices": [
+        "Sam Fisher",
+        "Garrett",
+        "Agent 47",
+        "Corvo Attano"
+      ],
+      "answer": "Agent 47",
+      "aliases": [
+        "agent 47"
+      ],
+      "explanation": "Agent 47 has a barcode tattoo."
+    },
+    {
+      "id": "TGAME-0268",
+      "no": 268,
+      "concept": "games:hitman-diana-burnwood-handler",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hitman",
+        "character"
+      ],
+      "prompt": "Who is Agent 47's handler in the Hitman series?",
+      "choices": [
+        "Olivia Hall",
+        "Victoria",
+        "Jade Nguyen",
+        "Diana Burnwood"
+      ],
+      "answer": "Diana Burnwood",
+      "aliases": [
+        "diana burnwood"
+      ],
+      "explanation": "Diana Burnwood is Agent 47's handler."
+    },
+    {
+      "id": "TGAME-0269",
+      "no": 269,
+      "concept": "games:metal-gear-cardboard-box-hiding",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "metal-gear",
+        "item"
+      ],
+      "prompt": "What humble item does Snake famously hide under in Metal Gear?",
+      "choices": [
+        "A cardboard box",
+        "A barrel",
+        "A locker",
+        "A haystack"
+      ],
+      "answer": "A cardboard box",
+      "aliases": [
+        "a cardboard box"
+      ],
+      "explanation": "Snake famously hides under a cardboard box."
+    },
+    {
+      "id": "TGAME-0270",
+      "no": 270,
+      "concept": "games:metal-gear-hideo-kojima-creator",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "metal-gear",
+        "creator"
+      ],
+      "prompt": "Who created the Metal Gear series?",
+      "choices": [
+        "Shinji Mikami",
+        "Hideo Kojima",
+        "Hideki Kamiya",
+        "Yoko Taro"
+      ],
+      "answer": "Hideo Kojima",
+      "aliases": [
+        "hideo kojima"
+      ],
+      "explanation": "Hideo Kojima created Metal Gear."
+    },
+    {
+      "id": "TGAME-0271",
+      "no": 271,
+      "concept": "games:death-stranding-sam-porter-bridges",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "death-stranding",
+        "protagonist"
+      ],
+      "prompt": "Who is the porter protagonist of Death Stranding?",
+      "choices": [
+        "Cliff Unger",
+        "Higgs Monaghan",
+        "Sam Porter Bridges",
+        "Die-Hardman"
+      ],
+      "answer": "Sam Porter Bridges",
+      "aliases": [
+        "sam porter bridges"
+      ],
+      "explanation": "Sam Porter Bridges is the protagonist."
+    },
+    {
+      "id": "TGAME-0272",
+      "no": 272,
+      "concept": "games:death-stranding-bridge-baby-bt",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "death-stranding",
+        "story"
+      ],
+      "prompt": "What does Sam carry in a pod to sense BTs in Death Stranding?",
+      "choices": [
+        "A chiral crystal",
+        "A cryptobiote",
+        "An odradek",
+        "A Bridge Baby"
+      ],
+      "answer": "A Bridge Baby",
+      "aliases": [
+        "a bridge baby"
+      ],
+      "explanation": "A Bridge Baby helps Sam sense BTs."
+    },
+    {
+      "id": "TGAME-0273",
+      "no": 273,
+      "concept": "games:genshin-impact-paimon-companion",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genshin-impact",
+        "companion"
+      ],
+      "prompt": "Who is the floating companion of the Traveler in Genshin Impact?",
+      "choices": [
+        "Paimon",
+        "Amber",
+        "Lisa",
+        "Kaeya"
+      ],
+      "answer": "Paimon",
+      "aliases": [
+        "paimon"
+      ],
+      "explanation": "Paimon travels with the Traveler."
+    },
+    {
+      "id": "TGAME-0274",
+      "no": 274,
+      "concept": "games:genshin-impact-mora-currency",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "genshin-impact",
+        "currency"
+      ],
+      "prompt": "What is the main currency of Teyvat in Genshin Impact?",
+      "choices": [
+        "Primogems",
+        "Mora",
+        "Resin",
+        "Sigils"
+      ],
+      "answer": "Mora",
+      "aliases": [
+        "mora"
+      ],
+      "explanation": "Mora is Teyvat's main currency."
+    },
+    {
+      "id": "TGAME-0275",
+      "no": 275,
+      "concept": "games:honkai-star-rail-astral-express",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "honkai-star-rail",
+        "train"
+      ],
+      "prompt": "What is the star-travelling train in Honkai: Star Rail called?",
+      "choices": [
+        "Stellar Liner",
+        "Galaxy Rail",
+        "Astral Express",
+        "Cosmic Ark"
+      ],
+      "answer": "Astral Express",
+      "aliases": [
+        "astral express"
+      ],
+      "explanation": "The Astral Express travels between worlds."
+    },
+    {
+      "id": "TGAME-0276",
+      "no": 276,
+      "concept": "games:honkai-star-rail-pom-pom-conductor",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "honkai-star-rail",
+        "character"
+      ],
+      "prompt": "Who is the conductor of the Astral Express in Honkai: Star Rail?",
+      "choices": [
+        "Himeko",
+        "Welt Yang",
+        "March 7th",
+        "Pom-Pom"
+      ],
+      "answer": "Pom-Pom",
+      "aliases": [
+        "pom-pom"
+      ],
+      "explanation": "Pom-Pom conducts the Astral Express."
+    },
+    {
+      "id": "TGAME-0277",
+      "no": 277,
+      "concept": "games:wuthering-waves-rover-protagonist",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "wuthering-waves",
+        "protagonist"
+      ],
+      "prompt": "What is the protagonist of Wuthering Waves called?",
+      "choices": [
+        "Rover",
+        "Traveler",
+        "Trailblazer",
+        "Proxy"
+      ],
+      "answer": "Rover",
+      "aliases": [
+        "rover"
+      ],
+      "explanation": "Rover is the protagonist of Wuthering Waves."
+    },
+    {
+      "id": "TGAME-0278",
+      "no": 278,
+      "concept": "games:wuthering-waves-kuro-games-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "wuthering-waves",
+        "studio"
+      ],
+      "prompt": "Which studio developed Wuthering Waves?",
+      "choices": [
+        "HoYoverse",
+        "Kuro Games",
+        "Hypergryph",
+        "Shift Up"
+      ],
+      "answer": "Kuro Games",
+      "aliases": [
+        "kuro games"
+      ],
+      "explanation": "Kuro Games developed Wuthering Waves."
+    },
+    {
+      "id": "TGAME-0279",
+      "no": 279,
+      "concept": "games:zenless-zone-zero-new-eridu-city",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zenless-zone-zero",
+        "city"
+      ],
+      "prompt": "In which city is Zenless Zone Zero mainly set?",
+      "choices": [
+        "Belobog",
+        "Penacony",
+        "New Eridu",
+        "Mondstadt"
+      ],
+      "answer": "New Eridu",
+      "aliases": [
+        "new eridu"
+      ],
+      "explanation": "Zenless Zone Zero is set in New Eridu."
+    },
+    {
+      "id": "TGAME-0280",
+      "no": 280,
+      "concept": "games:zenless-zone-zero-bangboo-companions",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "zenless-zone-zero",
+        "companions"
+      ],
+      "prompt": "What are the small rabbit-like robot companions in Zenless Zone Zero called?",
+      "choices": [
+        "Hollows",
+        "Ethereals",
+        "W-Engines",
+        "Bangboo"
+      ],
+      "answer": "Bangboo",
+      "aliases": [
+        "bangboo"
+      ],
+      "explanation": "Bangboo are the small robot companions."
+    },
+    {
+      "id": "TGAME-0281",
+      "no": 281,
+      "concept": "games:pong-1972-atari-arcade",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "Which simple table-tennis arcade game did Atari release in 1972?",
+      "choices": [
+        "Pong",
+        "Asteroids",
+        "Breakout",
+        "Space Invaders"
+      ],
+      "answer": "Pong",
+      "aliases": [
+        "pong"
+      ],
+      "explanation": "Pong was released by Atari in 1972 and became an early commercial arcade success."
+    },
+    {
+      "id": "TGAME-0282",
+      "no": 282,
+      "concept": "games:space-invaders-1978-taito",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "Which Japanese company released Space Invaders in 1978?",
+      "choices": [
+        "Konami",
+        "Taito",
+        "Capcom",
+        "Namco"
+      ],
+      "answer": "Taito",
+      "aliases": [
+        "taito"
+      ],
+      "explanation": "Space Invaders was designed by Tomohiro Nishikado and released by Taito in 1978."
+    },
+    {
+      "id": "TGAME-0283",
+      "no": 283,
+      "concept": "games:donkey-kong-1981-jumpman",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "In the 1981 American arcade release of Donkey Kong, what was the hero later known as Mario called?",
+      "choices": [
+        "Plumber Pete",
+        "Jumping Jack",
+        "Jumpman",
+        "Mr. Video"
+      ],
+      "answer": "Jumpman",
+      "aliases": [
+        "jumpman"
+      ],
+      "explanation": "In the 1981 American arcade release of Donkey Kong, the hero was known as Jumpman."
+    },
+    {
+      "id": "TGAME-0284",
+      "no": 284,
+      "concept": "games:frogger-1981-crossing",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "In Frogger (1981), what is the player frog's main goal?",
+      "choices": [
+        "Build a nest in a tree",
+        "Catch golden flies",
+        "Dive for pearls",
+        "Cross the road and river safely"
+      ],
+      "answer": "Cross the road and river safely",
+      "aliases": [
+        "cross the road and river safely"
+      ],
+      "explanation": "The player guides the frog through traffic and across a river to safety."
+    },
+    {
+      "id": "TGAME-0285",
+      "no": 285,
+      "concept": "games:galaga-1981-tractor-beam",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "retro",
+        "arcade"
+      ],
+      "prompt": "In Galaga (1981), what happens if a captured player ship is rescued from the enemy tractor beam?",
+      "choices": [
+        "The player gets a dual fighter",
+        "The level ends immediately",
+        "The score is multiplied by ten",
+        "The ship becomes invisible"
+      ],
+      "answer": "The player gets a dual fighter",
+      "aliases": [
+        "dual fighter"
+      ],
+      "explanation": "The rescued ship joins the player's ship, letting them fire as a dual fighter."
+    },
+    {
+      "id": "TGAME-0286",
+      "no": 286,
+      "concept": "games:atari-2600-original-vcs-name",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "console"
+      ],
+      "prompt": "What was the Atari 2600 console, released in 1977, originally marketed as?",
+      "choices": [
+        "Atari Pong Console",
+        "Atari Video Computer System",
+        "Atari Jaguar",
+        "Atari Lynx"
+      ],
+      "answer": "Atari Video Computer System",
+      "aliases": [
+        "atari video computer system",
+        "video computer system",
+        "vcs"
+      ],
+      "explanation": "The console was originally called the Atari Video Computer System before becoming known as the Atari 2600."
+    },
+    {
+      "id": "TGAME-0287",
+      "no": 287,
+      "concept": "games:famicom-1983-family-computer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "console"
+      ],
+      "prompt": "Under what name was the NES first released in Japan in 1983?",
+      "choices": [
+        "PC Engine",
+        "Super Famicom",
+        "Family Computer",
+        "GameCube"
+      ],
+      "answer": "Family Computer",
+      "aliases": [
+        "family computer",
+        "famicom"
+      ],
+      "explanation": "In Japan the console was called the Family Computer, or Famicom, before the NES version launched elsewhere."
+    },
+    {
+      "id": "TGAME-0288",
+      "no": 288,
+      "concept": "games:game-boy-1989-gunpei-yokoi",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "hardware",
+        "handheld"
+      ],
+      "prompt": "Who was the lead designer of Nintendo's original Game Boy, released in 1989?",
+      "choices": [
+        "Hiroshi Yamauchi",
+        "Shigeru Miyamoto",
+        "Satoru Iwata",
+        "Gunpei Yokoi"
+      ],
+      "answer": "Gunpei Yokoi",
+      "aliases": [
+        "gunpei yokoi"
+      ],
+      "explanation": "The Game Boy was designed by a team led by Gunpei Yokoi and released in 1989."
+    },
+    {
+      "id": "TGAME-0289",
+      "no": 289,
+      "concept": "games:sega-mega-drive-genesis-name",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "console"
+      ],
+      "prompt": "By what name was the Sega Genesis known in Japan and Europe?",
+      "choices": [
+        "Sega Mega Drive",
+        "Sega Dreamcast",
+        "Sega Master System",
+        "Sega Saturn"
+      ],
+      "answer": "Sega Mega Drive",
+      "aliases": [
+        "sega mega drive",
+        "mega drive"
+      ],
+      "explanation": "Sega's 16-bit console was called the Mega Drive in Japan and Europe and the Genesis in North America."
+    },
+    {
+      "id": "TGAME-0290",
+      "no": 290,
+      "concept": "games:dualshock-1997-vibration-analog",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "hardware",
+        "controller"
+      ],
+      "prompt": "Which PlayStation controller was introduced in 1997 with two analog sticks and vibration?",
+      "choices": [
+        "DualSense",
+        "DualShock",
+        "Sixaxis",
+        "PlayStation Move"
+      ],
+      "answer": "DualShock",
+      "aliases": [
+        "dualshock"
+      ],
+      "explanation": "The DualShock was introduced in 1997 with two analog sticks and vibration feedback."
+    },
+    {
+      "id": "TGAME-0291",
+      "no": 291,
+      "concept": "games:candy-crush-king-developer",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "Which studio developed Candy Crush Saga, released on Facebook in 2012 and then on mobile?",
+      "choices": [
+        "Zynga",
+        "Rovio",
+        "King",
+        "Supercell"
+      ],
+      "answer": "King",
+      "aliases": [
+        "king"
+      ],
+      "explanation": "Candy Crush Saga was developed by King and released in 2012."
+    },
+    {
+      "id": "TGAME-0292",
+      "no": 292,
+      "concept": "games:angry-birds-2009-rovio-finland",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "Angry Birds was first released in 2009 by a studio from which country?",
+      "choices": [
+        "Japan",
+        "Canada",
+        "Sweden",
+        "Finland"
+      ],
+      "answer": "Finland",
+      "aliases": [
+        "finland"
+      ],
+      "explanation": "Angry Birds was developed by Rovio, a Finnish studio, and released in 2009."
+    },
+    {
+      "id": "TGAME-0293",
+      "no": 293,
+      "concept": "games:subway-surfers-jake-inspector",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "In Subway Surfers (2012), who chases Jake and his friends along the train tracks?",
+      "choices": [
+        "An inspector and his dog",
+        "A police officer and his horse",
+        "A guard and his bird",
+        "A train driver and his cat"
+      ],
+      "answer": "An inspector and his dog",
+      "aliases": [
+        "inspector and his dog",
+        "an inspector and his dog"
+      ],
+      "explanation": "Jake runs along the tracks while an inspector and his dog chase him."
+    },
+    {
+      "id": "TGAME-0294",
+      "no": 294,
+      "concept": "games:temple-run-2011-golden-idol",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "In Temple Run (2011), what does the runner take that causes the temple creatures to chase them?",
+      "choices": [
+        "A treasure map",
+        "A golden idol",
+        "A crystal key",
+        "A silver crown"
+      ],
+      "answer": "A golden idol",
+      "aliases": [
+        "golden idol",
+        "a golden idol"
+      ],
+      "explanation": "The runner takes a golden idol from the temple and is chased by its guardian creatures."
+    },
+    {
+      "id": "TGAME-0295",
+      "no": 295,
+      "concept": "games:plants-vs-zombies-2009-popcap-pc",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mobile",
+        "history"
+      ],
+      "prompt": "Plants vs. Zombies was first released by PopCap in 2009 for which platforms, before its mobile versions became popular?",
+      "choices": [
+        "PlayStation 3 only",
+        "Java phones only",
+        "PC and Mac",
+        "Nintendo DS only"
+      ],
+      "answer": "PC and Mac",
+      "aliases": [
+        "pc and mac",
+        "pc",
+        "mac"
+      ],
+      "explanation": "Plants vs. Zombies was originally released for PC and Mac in 2009 and later brought to mobile platforms."
+    },
+    {
+      "id": "TGAME-0296",
+      "no": 296,
+      "concept": "games:clash-of-clans-town-hall",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile"
+      ],
+      "prompt": "In Clash of Clans (2012), which central building is the heart of a player's village?",
+      "choices": [
+        "Clan Castle",
+        "Laboratory",
+        "Wizard Tower",
+        "Town Hall"
+      ],
+      "answer": "Town Hall",
+      "aliases": [
+        "town hall"
+      ],
+      "explanation": "The Town Hall is the village's central building and its level limits many other upgrades."
+    },
+    {
+      "id": "TGAME-0297",
+      "no": 297,
+      "concept": "games:free-fire-50-players",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mobile",
+        "battle-royale"
+      ],
+      "prompt": "In a standard Free Fire (2017) battle royale match, how many players compete on one island?",
+      "choices": [
+        "50 players",
+        "100 players",
+        "150 players",
+        "24 players"
+      ],
+      "answer": "50 players",
+      "aliases": [
+        "50 players",
+        "50"
+      ],
+      "explanation": "Free Fire places 50 players in a standard battle royale match."
+    },
+    {
+      "id": "TGAME-0298",
+      "no": 298,
+      "concept": "games:pubg-mobile-erangel-first-map",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "mobile",
+        "battle-royale"
+      ],
+      "prompt": "What is the name of the first classic map in PUBG Mobile, released in 2018?",
+      "choices": [
+        "Sanhok",
+        "Erangel",
+        "Livik",
+        "Miramar"
+      ],
+      "answer": "Erangel",
+      "aliases": [
+        "erangel"
+      ],
+      "explanation": "Erangel is PUBG's first classic map and was present when PUBG Mobile launched in 2018."
+    },
+    {
+      "id": "TGAME-0299",
+      "no": 299,
+      "concept": "games:mobile-legends-lord-objective",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "mobile",
+        "moba"
+      ],
+      "prompt": "In Mobile Legends: Bang Bang, which major objective monster helps a team push lanes after it is defeated?",
+      "choices": [
+        "Serpent",
+        "Turtle",
+        "Lord",
+        "Lithowanderer"
+      ],
+      "answer": "Lord",
+      "aliases": [
+        "lord"
+      ],
+      "explanation": "Defeating the Lord makes it help the team push lanes and attack enemy defenses."
+    },
+    {
+      "id": "TGAME-0300",
+      "no": 300,
+      "concept": "games:speedrun-any-percent-meaning",
+      "category": "trivia-games",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "speedrunning",
+        "esports"
+      ],
+      "prompt": "In speedrunning, what does the any% category mean?",
+      "choices": [
+        "Play without taking any damage",
+        "Complete every side quest",
+        "Play only at a certain battery percentage",
+        "Finish the game as fast as possible without needing 100% completion"
+      ],
+      "answer": "Finish the game as fast as possible without needing 100% completion",
+      "aliases": [
+        "finish the game as fast as possible without needing 100% completion",
+        "any percent",
+        "any%"
+      ],
+      "explanation": "Any% means reaching the end of the game as fast as possible, with no requirement to complete all content."
+    }
+  ]
+}

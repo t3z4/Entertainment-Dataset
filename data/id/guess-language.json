@@ -1,0 +1,2858 @@
+{
+  "locale": "id",
+  "category": "guess-language",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "GLANG-0001",
+      "no": 1,
+      "concept": "language:spanish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"¡Hola! ¿Cómo estás?\"",
+      "answer": "Bahasa Spanyol",
+      "aliases": [
+        "bahasa spanyol",
+        "spanyol"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di Eropa barat daya dan Amerika Latin.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0002",
+      "no": 2,
+      "concept": "language:french",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bonjour, comment allez-vous ?\"",
+      "answer": "Bahasa Prancis",
+      "aliases": [
+        "bahasa prancis",
+        "prancis"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di Eropa Barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0003",
+      "no": 3,
+      "concept": "language:italian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Ciao, come stai?\"",
+      "answer": "Bahasa Italia",
+      "aliases": [
+        "bahasa italia",
+        "italia"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di Eropa selatan di Semenanjung Apenina.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0004",
+      "no": 4,
+      "concept": "language:portuguese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Olá, como você está?\"",
+      "answer": "Bahasa Portugis",
+      "aliases": [
+        "bahasa portugis",
+        "portugis"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di Eropa barat daya dan Amerika Selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0005",
+      "no": 5,
+      "concept": "language:dutch",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hallo, hoe gaat het?\"",
+      "answer": "Bahasa Belanda",
+      "aliases": [
+        "bahasa belanda",
+        "belanda"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di Eropa barat laut di pesisir Laut Utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0006",
+      "no": 6,
+      "concept": "language:polish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Cześć, jak się masz?\"",
+      "answer": "Bahasa Polandia",
+      "aliases": [
+        "bahasa polandia",
+        "polandia"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Eropa Tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0007",
+      "no": 7,
+      "concept": "language:czech",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Ahoj, jak se máš?\"",
+      "answer": "Bahasa Ceko",
+      "aliases": [
+        "bahasa ceko",
+        "ceko"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Eropa Tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0008",
+      "no": 8,
+      "concept": "language:romanian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salut, ce mai faci?\"",
+      "answer": "Bahasa Rumania",
+      "aliases": [
+        "bahasa rumania",
+        "rumania"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di Eropa tenggara.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0009",
+      "no": 9,
+      "concept": "language:bulgarian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Здравей, как си?\"",
+      "answer": "Bahasa Bulgaria",
+      "aliases": [
+        "bahasa bulgaria",
+        "bulgaria"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Balkan bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0010",
+      "no": 10,
+      "concept": "language:serbian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Здраво, како си? Лепо је видети те.\"",
+      "answer": "Bahasa Serbia",
+      "aliases": [
+        "bahasa serbia",
+        "serbia"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Balkan bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu? Senang bertemu denganmu.\""
+    },
+    {
+      "id": "GLANG-0011",
+      "no": 11,
+      "concept": "language:macedonian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Добар ден, како сте?\"",
+      "answer": "Bahasa Makedonia",
+      "aliases": [
+        "bahasa makedonia",
+        "makedonia"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Balkan bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Selamat siang, apa kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0012",
+      "no": 12,
+      "concept": "language:albanian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Përshëndetje, si je?\"",
+      "answer": "Bahasa Albania",
+      "aliases": [
+        "bahasa albania",
+        "albania"
+      ],
+      "hint": "Bahasa Indo-Eropa yang dituturkan di Balkan bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0013",
+      "no": 13,
+      "concept": "language:greek",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Γεια σου, τι κάνεις;\"",
+      "answer": "Bahasa Yunani",
+      "aliases": [
+        "bahasa yunani",
+        "yunani"
+      ],
+      "hint": "Bahasa Helenik yang dituturkan di Eropa tenggara dan Mediterania timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0014",
+      "no": 14,
+      "concept": "language:irish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Dia duit, conas atá tú?\"",
+      "answer": "Bahasa Irlandia",
+      "aliases": [
+        "bahasa irlandia",
+        "irlandia"
+      ],
+      "hint": "Bahasa Keltik yang dituturkan di pulau di sebelah barat Britania Raya.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0015",
+      "no": 15,
+      "concept": "language:welsh",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Helô, sut wyt ti?\"",
+      "answer": "Bahasa Wales",
+      "aliases": [
+        "bahasa wales",
+        "wales"
+      ],
+      "hint": "Bahasa Keltik yang dituturkan di bagian barat pulau Britania.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0016",
+      "no": 16,
+      "concept": "language:breton",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Demat, penaos emañ kont ganit?\"",
+      "answer": "Bahasa Breton",
+      "aliases": [
+        "bahasa breton",
+        "breton"
+      ],
+      "hint": "Bahasa Keltik yang dituturkan di semenanjung barat laut Eropa kontinental.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0017",
+      "no": 17,
+      "concept": "language:catalan",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hola, com estàs?\"",
+      "answer": "Bahasa Katalan",
+      "aliases": [
+        "bahasa katalan",
+        "katalan"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di Mediterania bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0018",
+      "no": 18,
+      "concept": "language:galician",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Ola, como che vai?\"",
+      "answer": "Bahasa Galisia",
+      "aliases": [
+        "bahasa galisia",
+        "galisia"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di sudut barat laut Semenanjung Iberia.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0019",
+      "no": 19,
+      "concept": "language:corsican",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bonghjornu, cumu stai?\"",
+      "answer": "Bahasa Korsika",
+      "aliases": [
+        "bahasa korsika",
+        "korsika"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di pulau Mediterania di utara Sardinia.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0020",
+      "no": 20,
+      "concept": "language:west-frisian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hoi, hoe giet it?\"",
+      "answer": "Bahasa Frisia Barat",
+      "aliases": [
+        "bahasa frisia barat",
+        "frisia barat"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di provinsi utara Belanda.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0021",
+      "no": 21,
+      "concept": "language:danish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hej, hvordan har du det?\"",
+      "answer": "Bahasa Denmark",
+      "aliases": [
+        "bahasa denmark",
+        "denmark"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di Semenanjung Jutland dan kepulauan sekitarnya.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0022",
+      "no": 22,
+      "concept": "language:swedish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hej, hur mår du?\"",
+      "answer": "Bahasa Swedia",
+      "aliases": [
+        "bahasa swedia",
+        "swedia"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di Skandinavia bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0023",
+      "no": 23,
+      "concept": "language:estonian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Tere, kuidas läheb?\"",
+      "answer": "Bahasa Estonia",
+      "aliases": [
+        "bahasa estonia",
+        "estonia"
+      ],
+      "hint": "Bahasa Uralik yang dituturkan di pesisir selatan Teluk Finlandia.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0024",
+      "no": 24,
+      "concept": "language:latvian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Sveiki, kā iet?\"",
+      "answer": "Bahasa Latvia",
+      "aliases": [
+        "bahasa latvia",
+        "latvia"
+      ],
+      "hint": "Bahasa Baltik yang dituturkan di pesisir timur Laut Baltik.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0025",
+      "no": 25,
+      "concept": "language:belarusian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Прывітанне, як справы?\"",
+      "answer": "Bahasa Belarus",
+      "aliases": [
+        "bahasa belarus",
+        "belarus"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Eropa Timur di antara Polandia dan Rusia.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0026",
+      "no": 26,
+      "concept": "language:faroese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Halló, hvussu hevur tú tað?\"",
+      "answer": "Bahasa Faroe",
+      "aliases": [
+        "bahasa faroe",
+        "faroe"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di kepulauan Atlantik Utara di antara Islandia dan Norwegia.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0027",
+      "no": 27,
+      "concept": "language:romani",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Sastipe, sar san?\"",
+      "answer": "Bahasa Romani",
+      "aliases": [
+        "bahasa romani",
+        "romani"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di komunitas diaspora di Eropa dan Amerika.",
+      "explanation": "Frasa tersebut berarti \"Salam sehat, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0028",
+      "no": 28,
+      "concept": "language:latin",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salve, quid agis?\"",
+      "answer": "Bahasa Latin",
+      "aliases": [
+        "bahasa latin",
+        "latin"
+      ],
+      "hint": "Bahasa Italik yang dituturkan di Eropa kuno dan tradisi ilmiah.",
+      "explanation": "Frasa tersebut berarti \"Salam, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0029",
+      "no": 29,
+      "concept": "language:yiddish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"שלום־עליכם, וואָס מאַכסטו?\"",
+      "answer": "Bahasa Yiddish",
+      "aliases": [
+        "bahasa yiddish",
+        "yiddish"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di komunitas Yahudi Ashkenazi.",
+      "explanation": "Frasa tersebut berarti \"Damai atasmu, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0030",
+      "no": 30,
+      "concept": "language:afrikaans",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hallo, hoe gaan dit?\"",
+      "answer": "Bahasa Afrikaans",
+      "aliases": [
+        "bahasa afrikaans",
+        "afrikaans"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di Afrika bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0031",
+      "no": 31,
+      "concept": "language:turkish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Merhaba, nasılsın?\"",
+      "answer": "Bahasa Turki",
+      "aliases": [
+        "bahasa turki",
+        "turki"
+      ],
+      "hint": "Bahasa Turkik yang dituturkan di Anatolia dan berkerabat dengan Azerbaijan dan Uzbek.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0032",
+      "no": 32,
+      "concept": "language:arabic",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"مرحبا، كيف حالك؟\"",
+      "answer": "Bahasa Arab",
+      "aliases": [
+        "bahasa arab",
+        "arab"
+      ],
+      "hint": "Bahasa Semitik yang dituturkan di Timur Tengah dan Afrika Utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0033",
+      "no": 33,
+      "concept": "language:persian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"سلام، چطوری؟\"",
+      "answer": "Bahasa Persia",
+      "aliases": [
+        "bahasa persia",
+        "persia"
+      ],
+      "hint": "Bahasa Iranik yang dituturkan di dataran tinggi di Asia barat daya.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0034",
+      "no": 34,
+      "concept": "language:georgian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"გამარჯობა, როგორ ხარ?\"",
+      "answer": "Bahasa Georgia",
+      "aliases": [
+        "bahasa georgia",
+        "georgia"
+      ],
+      "hint": "Bahasa Kartvelia yang dituturkan di Kaukasus bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0035",
+      "no": 35,
+      "concept": "language:azerbaijani",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salam, necəsən?\"",
+      "answer": "Bahasa Azerbaijan",
+      "aliases": [
+        "bahasa azerbaijan",
+        "azerbaijan"
+      ],
+      "hint": "Bahasa Turkik yang dituturkan di Kaukasus bagian tenggara dan Asia barat laut.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0036",
+      "no": 36,
+      "concept": "language:kazakh",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Сәлем, қалайсың?\"",
+      "answer": "Bahasa Kazakh",
+      "aliases": [
+        "bahasa kazakh",
+        "kazakh"
+      ],
+      "hint": "Bahasa Turkik yang dituturkan di stepa Asia Tengah bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0037",
+      "no": 37,
+      "concept": "language:kyrgyz",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Салам, кандайсың?\"",
+      "answer": "Bahasa Kirgiz",
+      "aliases": [
+        "bahasa kirgiz",
+        "kirgiz"
+      ],
+      "hint": "Bahasa Turkik yang dituturkan di Pegunungan Tian Shan di Asia Tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0038",
+      "no": 38,
+      "concept": "language:tajik",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Салом, шумо чӣ ҳол доред?\"",
+      "answer": "Bahasa Tajik",
+      "aliases": [
+        "bahasa tajik",
+        "tajik"
+      ],
+      "hint": "Bahasa Iranik yang dituturkan di Asia Tengah bagian tenggara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana keadaan Anda?\""
+    },
+    {
+      "id": "GLANG-0039",
+      "no": 39,
+      "concept": "language:mongolian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Сайн байна уу?\"",
+      "answer": "Bahasa Mongolia",
+      "aliases": [
+        "bahasa mongolia",
+        "mongolia"
+      ],
+      "hint": "Bahasa Mongolik yang dituturkan di stepa Asia timur laut.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah Anda baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0040",
+      "no": 40,
+      "concept": "language:pashto",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"سلام، تاسو څنګه یاست؟\"",
+      "answer": "Bahasa Pashto",
+      "aliases": [
+        "bahasa pashto",
+        "pashto"
+      ],
+      "hint": "Bahasa Iranik yang dituturkan di Asia Selatan bagian barat laut dan Asia Tengah bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0041",
+      "no": 41,
+      "concept": "language:syriac",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ܫܠܡܐ, ܐܝܟܢܐ ܐܝܬܝܟ?\"",
+      "answer": "Bahasa Suryani",
+      "aliases": [
+        "bahasa suryani",
+        "suryani"
+      ],
+      "hint": "Bahasa Semitik yang dituturkan di Mesopotamia dan komunitas diaspora.",
+      "explanation": "Frasa tersebut berarti \"Damai, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0042",
+      "no": 42,
+      "concept": "language:urdu",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"السلام علیکم، آپ کیسے ہیں؟\"",
+      "answer": "Bahasa Urdu",
+      "aliases": [
+        "bahasa urdu",
+        "urdu"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di Asia Selatan bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Damai atas Anda, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0043",
+      "no": 43,
+      "concept": "language:hindi",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"नमस्ते, आप कैसे हैं?\"",
+      "answer": "Bahasa Hindi",
+      "aliases": [
+        "bahasa hindi",
+        "hindi"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di Asia Selatan bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0044",
+      "no": 44,
+      "concept": "language:bengali",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"নমস্কার, কেমন আছেন?\"",
+      "answer": "Bahasa Benggala",
+      "aliases": [
+        "bahasa benggala",
+        "benggala"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di delta Gangga dan Brahmaputra.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0045",
+      "no": 45,
+      "concept": "language:punjabi",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?\"",
+      "answer": "Bahasa Punjabi",
+      "aliases": [
+        "bahasa punjabi",
+        "punjabi"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di dataran lima sungai di Asia Selatan barat laut.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0046",
+      "no": 46,
+      "concept": "language:gujarati",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"નમસ્તે, તમે કેમ છો?\"",
+      "answer": "Bahasa Gujarat",
+      "aliases": [
+        "bahasa gujarat",
+        "gujarat"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di pesisir barat Asia Selatan.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0047",
+      "no": 47,
+      "concept": "language:telugu",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"నమస్కారం, మీరు ఎలా ఉన్నారు?\"",
+      "answer": "Bahasa Telugu",
+      "aliases": [
+        "bahasa telugu",
+        "telugu"
+      ],
+      "hint": "Bahasa Dravida yang dituturkan di Asia Selatan bagian tenggara di pesisir Teluk Benggala.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0048",
+      "no": 48,
+      "concept": "language:kannada",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?\"",
+      "answer": "Bahasa Kannada",
+      "aliases": [
+        "bahasa kannada",
+        "kannada"
+      ],
+      "hint": "Bahasa Dravida yang dituturkan di dataran tinggi Deccan bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0049",
+      "no": 49,
+      "concept": "language:sinhala",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ආයුබෝවන්, කොහොමද?\"",
+      "answer": "Bahasa Sinhala",
+      "aliases": [
+        "bahasa sinhala",
+        "sinhala"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di pulau di selatan Asia Selatan.",
+      "explanation": "Frasa tersebut berarti \"Semoga panjang umur, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0050",
+      "no": 50,
+      "concept": "language:nepali",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"नमस्ते, तपाईंलाई कस्तो छ?\"",
+      "answer": "Bahasa Nepal",
+      "aliases": [
+        "bahasa nepal",
+        "nepal"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di Himalaya bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0051",
+      "no": 51,
+      "concept": "language:assamese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"নমস্কাৰ, আপুনি কেনে আছে?\"",
+      "answer": "Bahasa Assam",
+      "aliases": [
+        "bahasa assam",
+        "assam"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di Lembah Brahmaputra.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0052",
+      "no": 52,
+      "concept": "language:dhivehi",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"އައްސަލާމު ޢަލައިކުމް، ކިހިނެއްތޯ؟\"",
+      "answer": "Bahasa Dhivehi",
+      "aliases": [
+        "bahasa dhivehi",
+        "dhivehi"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di kepulauan atol di Samudra Hindia.",
+      "explanation": "Frasa tersebut berarti \"Damai atas Anda, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0053",
+      "no": 53,
+      "concept": "language:sanskrit",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"नमस्ते, भवान् कथम् अस्ति?\"",
+      "answer": "Bahasa Sanskerta",
+      "aliases": [
+        "bahasa sanskerta",
+        "sanskerta"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di Asia Selatan kuno dan tradisi keagamaan.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana keadaan Anda?\""
+    },
+    {
+      "id": "GLANG-0054",
+      "no": 54,
+      "concept": "language:cantonese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"早晨，你食咗飯未呀？\"",
+      "answer": "Bahasa Kanton",
+      "aliases": [
+        "bahasa kanton",
+        "kanton"
+      ],
+      "hint": "Bahasa Sino-Tibet yang dituturkan di pesisir selatan Asia Timur.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, sudah makan belum?\""
+    },
+    {
+      "id": "GLANG-0055",
+      "no": 55,
+      "concept": "language:japanese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"こんにちは、元気ですか？\"",
+      "answer": "Bahasa Jepang",
+      "aliases": [
+        "bahasa jepang",
+        "jepang"
+      ],
+      "hint": "Bahasa Japonik yang dituturkan di kepulauan di Asia Timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah kamu sehat?\""
+    },
+    {
+      "id": "GLANG-0056",
+      "no": 56,
+      "concept": "language:korean",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"안녕하세요, 잘 지내세요?\"",
+      "answer": "Bahasa Korea",
+      "aliases": [
+        "bahasa korea",
+        "korea"
+      ],
+      "hint": "Bahasa semenanjung Asia Timur yang berkerabat dekat dengan bahasa Jeju.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah Anda baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0057",
+      "no": 57,
+      "concept": "language:vietnamese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Xin chào, bạn khỏe không?\"",
+      "answer": "Bahasa Vietnam",
+      "aliases": [
+        "bahasa vietnam",
+        "vietnam"
+      ],
+      "hint": "Bahasa Austroasiatik yang dituturkan di daratan Asia Tenggara bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah kamu sehat?\""
+    },
+    {
+      "id": "GLANG-0058",
+      "no": 58,
+      "concept": "language:thai",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"สวัสดีครับ สบายดีไหมครับ\"",
+      "answer": "Bahasa Thai",
+      "aliases": [
+        "bahasa thai",
+        "thai"
+      ],
+      "hint": "Bahasa Kra-Dai yang dituturkan di daratan Asia Tenggara bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah Anda baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0059",
+      "no": 59,
+      "concept": "language:lao",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ສະບາຍດີ, ສະບາຍດີບໍ?\"",
+      "answer": "Bahasa Laos",
+      "aliases": [
+        "bahasa laos",
+        "laos"
+      ],
+      "hint": "Bahasa Kra-Dai yang dituturkan di daratan Asia Tenggara di sepanjang Sungai Mekong.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah kamu baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0060",
+      "no": 60,
+      "concept": "language:burmese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"မင်္ဂလာပါ၊ နေကောင်းလား?\"",
+      "answer": "Bahasa Myanmar",
+      "aliases": [
+        "bahasa myanmar",
+        "myanmar"
+      ],
+      "hint": "Bahasa Sino-Tibet yang dituturkan di Asia Tenggara bagian barat di Lembah Irrawaddy.",
+      "explanation": "Frasa tersebut berarti \"Salam, apakah kamu sehat?\""
+    },
+    {
+      "id": "GLANG-0061",
+      "no": 61,
+      "concept": "language:indonesian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Halo, apa kabar?\"",
+      "answer": "Bahasa Indonesia",
+      "aliases": [
+        "bahasa indonesia",
+        "indonesia"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di negara kepulauan terbesar di Asia Tenggara.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0062",
+      "no": 62,
+      "concept": "language:javanese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Sugeng enjing, pripun kabare?\"",
+      "answer": "Bahasa Jawa",
+      "aliases": [
+        "bahasa jawa",
+        "jawa"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di bagian tengah pulau terpadat di Asia Tenggara.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, bagaimana kabarnya?\""
+    },
+    {
+      "id": "GLANG-0063",
+      "no": 63,
+      "concept": "language:sundanese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Wilujeng enjing, kumaha damang?\"",
+      "answer": "Bahasa Sunda",
+      "aliases": [
+        "bahasa sunda",
+        "sunda"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di bagian barat pulau terpadat di Asia Tenggara.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, bagaimana kabarnya?\""
+    },
+    {
+      "id": "GLANG-0064",
+      "no": 64,
+      "concept": "language:acehnese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Assalamualaikum, kiban haba?\"",
+      "answer": "Bahasa Aceh",
+      "aliases": [
+        "bahasa aceh",
+        "aceh"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di ujung utara Sumatra.",
+      "explanation": "Frasa tersebut berarti \"Damai atas Anda, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0065",
+      "no": 65,
+      "concept": "language:buginese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Aga kareba?\"",
+      "answer": "Bahasa Bugis",
+      "aliases": [
+        "bahasa bugis",
+        "bugis"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di Sulawesi bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Apa kabar?\""
+    },
+    {
+      "id": "GLANG-0066",
+      "no": 66,
+      "concept": "language:batak-toba",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Horas, aha baritam?\"",
+      "answer": "Bahasa Batak Toba",
+      "aliases": [
+        "bahasa batak toba",
+        "batak toba"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di sekitar danau vulkanik besar di Sumatra utara.",
+      "explanation": "Frasa tersebut berarti \"Salam, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0067",
+      "no": 67,
+      "concept": "language:banjarese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Kayapa habar pian?\"",
+      "answer": "Bahasa Banjar",
+      "aliases": [
+        "bahasa banjar",
+        "banjar"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di Kalimantan bagian selatan dan tenggara.",
+      "explanation": "Frasa tersebut berarti \"Bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0068",
+      "no": 68,
+      "concept": "language:tibetan",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"བཀྲ་ཤིས་བདེ་ལེགས། ཁྱེད་རང་བདེ་པོ་ཡིན་པས།\"",
+      "answer": "Bahasa Tibet",
+      "aliases": [
+        "bahasa tibet",
+        "tibet"
+      ],
+      "hint": "Bahasa Trans-Himalaya yang dituturkan di dataran tinggi tertinggi di Asia.",
+      "explanation": "Frasa tersebut berarti \"Salam keberuntungan, apakah Anda baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0069",
+      "no": 69,
+      "concept": "language:hmong",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Nyob zoo, koj nyob li cas?\"",
+      "answer": "Bahasa Hmong",
+      "aliases": [
+        "bahasa hmong",
+        "hmong"
+      ],
+      "hint": "Bahasa Miao-Yao yang dituturkan di pegunungan Asia Tenggara dan Asia Timur bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0070",
+      "no": 70,
+      "concept": "language:shan",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"မႂ်ႇသုင်ၶႃႈ\"",
+      "answer": "Bahasa Shan",
+      "aliases": [
+        "bahasa shan",
+        "shan"
+      ],
+      "hint": "Bahasa Kra-Dai yang dituturkan di dataran tinggi daratan Asia Tenggara bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, sapaan sopan.\""
+    },
+    {
+      "id": "GLANG-0071",
+      "no": 71,
+      "concept": "language:swahili",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Jambo, habari yako?\"",
+      "answer": "Bahasa Swahili",
+      "aliases": [
+        "bahasa swahili",
+        "swahili"
+      ],
+      "hint": "Bahasa Bantu yang dituturkan di pesisir Afrika Timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0072",
+      "no": 72,
+      "concept": "language:hausa",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Sannu, lafiya lau?\"",
+      "answer": "Bahasa Hausa",
+      "aliases": [
+        "bahasa hausa",
+        "hausa"
+      ],
+      "hint": "Bahasa Afroasiatik yang dituturkan di Afrika Barat bagian utara di Sahel tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah sehat-sehat saja?\""
+    },
+    {
+      "id": "GLANG-0073",
+      "no": 73,
+      "concept": "language:igbo",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Ndewo, kedu ka ị mere?\"",
+      "answer": "Bahasa Igbo",
+      "aliases": [
+        "bahasa igbo",
+        "igbo"
+      ],
+      "hint": "Bahasa Niger-Kongo yang dituturkan di Afrika Barat bagian tenggara di delta Niger.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0074",
+      "no": 74,
+      "concept": "language:amharic",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ሰላም, እንዴት ነህ?\"",
+      "answer": "Bahasa Amharik",
+      "aliases": [
+        "bahasa amharik",
+        "amharik"
+      ],
+      "hint": "Bahasa Semitik yang dituturkan di Tanduk Afrika bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Damai, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0075",
+      "no": 75,
+      "concept": "language:oromo",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Akkam jirta?\"",
+      "answer": "Bahasa Oromo",
+      "aliases": [
+        "bahasa oromo",
+        "oromo"
+      ],
+      "hint": "Bahasa Kushitik yang dituturkan di Tanduk Afrika bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0076",
+      "no": 76,
+      "concept": "language:zulu",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Sawubona, unjani?\"",
+      "answer": "Bahasa Zulu",
+      "aliases": [
+        "bahasa zulu",
+        "zulu"
+      ],
+      "hint": "Bahasa Bantu yang dituturkan di Afrika bagian selatan di pesisir Samudra Hindia.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0077",
+      "no": 77,
+      "concept": "language:shona",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Mhoro, wakadii?\"",
+      "answer": "Bahasa Shona",
+      "aliases": [
+        "bahasa shona",
+        "shona"
+      ],
+      "hint": "Bahasa Bantu yang dituturkan di Afrika bagian tenggara di antara Sungai Zambezi dan Limpopo.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0078",
+      "no": 78,
+      "concept": "language:wolof",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salaam aleykum, nanga def?\"",
+      "answer": "Bahasa Wolof",
+      "aliases": [
+        "bahasa wolof",
+        "wolof"
+      ],
+      "hint": "Bahasa Niger-Kongo yang dituturkan di Afrika Barat bagian paling barat di Sahel pesisir.",
+      "explanation": "Frasa tersebut berarti \"Damai atasmu, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0079",
+      "no": 79,
+      "concept": "language:malagasy",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salama, manao ahoana ianao?\"",
+      "answer": "Bahasa Malagasi",
+      "aliases": [
+        "bahasa malagasi",
+        "malagasi"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di pulau besar di Samudra Hindia sebelah tenggara Afrika.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0080",
+      "no": 80,
+      "concept": "language:lingala",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Mbote, ndenge nini?\"",
+      "answer": "Bahasa Lingala",
+      "aliases": [
+        "bahasa lingala",
+        "lingala"
+      ],
+      "hint": "Bahasa Bantu yang dituturkan di Cekungan Kongo bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0081",
+      "no": 81,
+      "concept": "language:kinyarwanda",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Muraho, umeze ute?\"",
+      "answer": "Bahasa Kinyarwanda",
+      "aliases": [
+        "bahasa kinyarwanda",
+        "kinyarwanda"
+      ],
+      "hint": "Bahasa Bantu yang dituturkan di daerah Danau-Danau Besar Afrika bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0082",
+      "no": 82,
+      "concept": "language:ewe",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Ŋdi na wò, èfɔ̃ nyuiea?\"",
+      "answer": "Bahasa Ewe",
+      "aliases": [
+        "bahasa ewe",
+        "ewe"
+      ],
+      "hint": "Bahasa Niger-Kongo yang dituturkan di pesisir Teluk Guinea bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, apakah kamu bangun dengan baik?\""
+    },
+    {
+      "id": "GLANG-0083",
+      "no": 83,
+      "concept": "language:kabyle",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Azul, amek telliḍ?\"",
+      "answer": "Bahasa Kabyle",
+      "aliases": [
+        "bahasa kabyle",
+        "kabyle"
+      ],
+      "hint": "Bahasa Berber yang dituturkan di Afrika Utara bagian tengah di Pegunungan Atlas.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0084",
+      "no": 84,
+      "concept": "language:maori",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Kia ora, kei te pēhea koe?\"",
+      "answer": "Bahasa Maori",
+      "aliases": [
+        "bahasa maori",
+        "maori"
+      ],
+      "hint": "Bahasa Polinesia yang dituturkan di kepulauan Pasifik barat daya.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0085",
+      "no": 85,
+      "concept": "language:samoan",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Talofa, o ā mai oe?\"",
+      "answer": "Bahasa Samoa",
+      "aliases": [
+        "bahasa samoa",
+        "samoa"
+      ],
+      "hint": "Bahasa Polinesia yang dituturkan di Pasifik Selatan bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0086",
+      "no": 86,
+      "concept": "language:fijian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bula, vacava tiko?\"",
+      "answer": "Bahasa Fiji",
+      "aliases": [
+        "bahasa fiji",
+        "fiji"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di kepulauan Melanesia bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0087",
+      "no": 87,
+      "concept": "language:chamorro",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Håfa adai!\"",
+      "answer": "Bahasa Chamorro",
+      "aliases": [
+        "bahasa chamorro",
+        "chamorro"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di Kepulauan Mariana.",
+      "explanation": "Frasa tersebut berarti \"Halo, sapaan umum\""
+    },
+    {
+      "id": "GLANG-0088",
+      "no": 88,
+      "concept": "language:tok-pisin",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Gude, yu orait?\"",
+      "answer": "Bahasa Tok Pisin",
+      "aliases": [
+        "bahasa tok pisin",
+        "tok pisin"
+      ],
+      "hint": "Bahasa kreol berbasis Inggris yang dituturkan di Melanesia bagian barat di pulau besar sebelah utara Australia.",
+      "explanation": "Frasa tersebut berarti \"Selamat siang, apakah kamu baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0089",
+      "no": 89,
+      "concept": "language:marshallese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Iakwe, ejet am mour?\"",
+      "answer": "Bahasa Marshall",
+      "aliases": [
+        "bahasa marshall",
+        "marshall"
+      ],
+      "hint": "Bahasa Mikronesia yang dituturkan di atol Pasifik tengah bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana hidupmu?\""
+    },
+    {
+      "id": "GLANG-0090",
+      "no": 90,
+      "concept": "language:palauan",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Alii, ke ua ngerang?\"",
+      "answer": "Bahasa Palau",
+      "aliases": [
+        "bahasa palau",
+        "palau"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di kepulauan Mikronesia bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0091",
+      "no": 91,
+      "concept": "language:cook-islands-maori",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Kia orana, peea koe?\"",
+      "answer": "Bahasa Maori Kepulauan Cook",
+      "aliases": [
+        "bahasa maori kepulauan cook",
+        "maori kepulauan cook"
+      ],
+      "hint": "Bahasa Polinesia yang dituturkan di kepulauan Pasifik Selatan bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0092",
+      "no": 92,
+      "concept": "language:rapanui",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Iorana, pehe koe?\"",
+      "answer": "Bahasa Rapa Nui",
+      "aliases": [
+        "bahasa rapa nui",
+        "rapa nui"
+      ],
+      "hint": "Bahasa Polinesia yang dituturkan di pulau Pasifik tenggara yang terpencil.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0093",
+      "no": 93,
+      "concept": "language:quechua",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Allillanchu?\"",
+      "answer": "Bahasa Quechua",
+      "aliases": [
+        "bahasa quechua",
+        "quechua"
+      ],
+      "hint": "Bahasa Andes yang dituturkan di Amerika Selatan bagian barat di pegunungan tinggi.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0094",
+      "no": 94,
+      "concept": "language:guarani",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Mba'éichapa, iporãpa?\"",
+      "answer": "Bahasa Guarani",
+      "aliases": [
+        "bahasa guarani",
+        "guarani"
+      ],
+      "hint": "Bahasa Tupi yang dituturkan di Amerika Selatan bagian tengah di cekungan Paraguay dan Parana.",
+      "explanation": "Frasa tersebut berarti \"Bagaimana kabarmu, apakah baik?\""
+    },
+    {
+      "id": "GLANG-0095",
+      "no": 95,
+      "concept": "language:nahuatl",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Niltze, quen tinemi?\"",
+      "answer": "Bahasa Nahuatl",
+      "aliases": [
+        "bahasa nahuatl",
+        "nahuatl"
+      ],
+      "hint": "Bahasa Uto-Aztecan yang dituturkan di Mesoamerika bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0096",
+      "no": 96,
+      "concept": "language:yucatec-maya",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Ba'ax ka wa'alik, bix a beel?\"",
+      "answer": "Bahasa Maya Yucatec",
+      "aliases": [
+        "bahasa maya yucatec",
+        "maya yucatec"
+      ],
+      "hint": "Bahasa Mesoamerika yang dituturkan di semenanjung di Meksiko bagian tenggara.",
+      "explanation": "Frasa tersebut berarti \"Apa kabar, bagaimana perjalananmu?\""
+    },
+    {
+      "id": "GLANG-0097",
+      "no": 97,
+      "concept": "language:navajo",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Yáʼátʼééh, háash yitʼéego naniná?\"",
+      "answer": "Bahasa Navajo",
+      "aliases": [
+        "bahasa navajo",
+        "navajo"
+      ],
+      "hint": "Bahasa Athabaskan yang dituturkan di Amerika Utara bagian barat daya di dataran tinggi gurun.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0098",
+      "no": 98,
+      "concept": "language:cherokee",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ᎣᏏᏲ, ᏙᎯᏧ?\"",
+      "answer": "Bahasa Cherokee",
+      "aliases": [
+        "bahasa cherokee",
+        "cherokee"
+      ],
+      "hint": "Bahasa Iroquoian yang dituturkan di Amerika Utara bagian tenggara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0099",
+      "no": 99,
+      "concept": "language:cree",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Tansi, tanisi?\"",
+      "answer": "Bahasa Cree",
+      "aliases": [
+        "bahasa cree",
+        "cree"
+      ],
+      "hint": "Bahasa Algonquian yang dituturkan di Kanada bagian tengah dan utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0100",
+      "no": 100,
+      "concept": "language:inuktitut",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ᐊᐃ, ᖃᓄᐃᑉᐱᑦ?\"",
+      "answer": "Bahasa Inuktitut",
+      "aliases": [
+        "bahasa inuktitut",
+        "inuktitut"
+      ],
+      "hint": "Bahasa Eskimo-Aleut yang dituturkan di Arktik Amerika Utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0101",
+      "no": 101,
+      "concept": "language:german",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Guten Tag, wie geht es dir?\"",
+      "answer": "Bahasa Jerman",
+      "aliases": [
+        "bahasa jerman",
+        "jerman"
+      ],
+      "hint": "Bahasa Eropa Tengah yang berkerabat dekat dengan Belanda dan Inggris.",
+      "explanation": "Frasa tersebut berarti \"Selamat siang, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0102",
+      "no": 102,
+      "concept": "language:russian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Привет, как дела?\"",
+      "answer": "Bahasa Rusia",
+      "aliases": [
+        "bahasa rusia",
+        "rusia"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Eropa Timur dan Asia utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0103",
+      "no": 103,
+      "concept": "language:ukrainian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Привіт, як справи?\"",
+      "answer": "Bahasa Ukraina",
+      "aliases": [
+        "bahasa ukraina",
+        "ukraina"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Eropa Timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0104",
+      "no": 104,
+      "concept": "language:slovak",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Ahoj, ako sa máš?\"",
+      "answer": "Bahasa Slowakia",
+      "aliases": [
+        "bahasa slowakia",
+        "slowakia"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di Eropa Tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0105",
+      "no": 105,
+      "concept": "language:hungarian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Szia, hogy vagy?\"",
+      "answer": "Bahasa Hungaria",
+      "aliases": [
+        "bahasa hungaria",
+        "hungaria"
+      ],
+      "hint": "Bahasa Uralik yang dituturkan di Cekungan Danube di Eropa Tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0106",
+      "no": 106,
+      "concept": "language:croatian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bok, kako si? Lijepo te vidjeti.\"",
+      "answer": "Bahasa Kroasia",
+      "aliases": [
+        "bahasa kroasia",
+        "kroasia"
+      ],
+      "hint": "Bahasa Slavia yang dituturkan di pesisir timur Laut Adriatik.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu? Senang bertemu denganmu.\""
+    },
+    {
+      "id": "GLANG-0107",
+      "no": 107,
+      "concept": "language:icelandic",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Halló, hvernig hefur þú það?\"",
+      "answer": "Bahasa Islandia",
+      "aliases": [
+        "bahasa islandia",
+        "islandia"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di pulau di Atlantik Utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0108",
+      "no": 108,
+      "concept": "language:scottish-gaelic",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Halò, ciamar a tha thu?\"",
+      "answer": "Bahasa Gaelik Skotlandia",
+      "aliases": [
+        "bahasa gaelik skotlandia",
+        "gaelik skotlandia"
+      ],
+      "hint": "Bahasa Keltik yang dituturkan di dataran tinggi utara pulau Britania.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0109",
+      "no": 109,
+      "concept": "language:basque",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Kaixo, zer moduz?\"",
+      "answer": "Bahasa Basque",
+      "aliases": [
+        "bahasa basque",
+        "basque"
+      ],
+      "hint": "Bahasa isolat yang dituturkan di Pegunungan Pirenia bagian barat dan Teluk Biscay.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0110",
+      "no": 110,
+      "concept": "language:sardinian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salude, comente istas?\"",
+      "answer": "Bahasa Sardinia",
+      "aliases": [
+        "bahasa sardinia",
+        "sardinia"
+      ],
+      "hint": "Bahasa Roman yang dituturkan di pulau Mediterania di selatan Korsika.",
+      "explanation": "Frasa tersebut berarti \"Salam, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0111",
+      "no": 111,
+      "concept": "language:maltese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bonġu, kif int?\"",
+      "answer": "Bahasa Malta",
+      "aliases": [
+        "bahasa malta",
+        "malta"
+      ],
+      "hint": "Bahasa Semitik yang dituturkan di kepulauan Mediterania tengah.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0112",
+      "no": 112,
+      "concept": "language:norwegian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hei, hvordan har du det?\"",
+      "answer": "Bahasa Norwegia",
+      "aliases": [
+        "bahasa norwegia",
+        "norwegia"
+      ],
+      "hint": "Bahasa Jermanik yang dituturkan di Skandinavia bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0113",
+      "no": 113,
+      "concept": "language:finnish",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Hei, mitä kuuluu?\"",
+      "answer": "Bahasa Finlandia",
+      "aliases": [
+        "bahasa finlandia",
+        "finlandia"
+      ],
+      "hint": "Bahasa Uralik yang dituturkan di Eropa utara di timur Teluk Bothnia.",
+      "explanation": "Frasa tersebut berarti \"Halo, ada kabar apa?\""
+    },
+    {
+      "id": "GLANG-0114",
+      "no": 114,
+      "concept": "language:lithuanian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Labas, kaip sekasi?\"",
+      "answer": "Bahasa Lituania",
+      "aliases": [
+        "bahasa lituania",
+        "lituania"
+      ],
+      "hint": "Bahasa Baltik yang dituturkan di pesisir tenggara Laut Baltik.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0115",
+      "no": 115,
+      "concept": "language:northern-sami",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bures, mo manná?\"",
+      "answer": "Bahasa Sami Utara",
+      "aliases": [
+        "bahasa sami utara",
+        "sami utara"
+      ],
+      "hint": "Bahasa Uralik yang dituturkan di Sápmi di Eropa utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarnya?\""
+    },
+    {
+      "id": "GLANG-0116",
+      "no": 116,
+      "concept": "language:esperanto",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Saluton, kiel vi fartas?\"",
+      "answer": "Bahasa Esperanto",
+      "aliases": [
+        "bahasa esperanto",
+        "esperanto"
+      ],
+      "hint": "Bahasa buatan yang dituturkan di komunitas penutur di seluruh dunia.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0117",
+      "no": 117,
+      "concept": "language:hebrew",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"שלום, מה שלומך?\"",
+      "answer": "Bahasa Ibrani",
+      "aliases": [
+        "bahasa ibrani",
+        "ibrani"
+      ],
+      "hint": "Bahasa Semitik yang dituturkan di Mediterania bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Damai, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0118",
+      "no": 118,
+      "concept": "language:armenian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Բարև, ինչպե՞ս ես։\"",
+      "answer": "Bahasa Armenia",
+      "aliases": [
+        "bahasa armenia",
+        "armenia"
+      ],
+      "hint": "Bahasa Indo-Eropa yang dituturkan di dataran tinggi di Kaukasus bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0119",
+      "no": 119,
+      "concept": "language:uzbek",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salom, qandaysiz?\"",
+      "answer": "Bahasa Uzbek",
+      "aliases": [
+        "bahasa uzbek",
+        "uzbek"
+      ],
+      "hint": "Bahasa Turkik yang dituturkan di Asia Tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0120",
+      "no": 120,
+      "concept": "language:turkmen",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salam, ýagdaýlaryň nähili?\"",
+      "answer": "Bahasa Turkmen",
+      "aliases": [
+        "bahasa turkmen",
+        "turkmen"
+      ],
+      "hint": "Bahasa Turkik yang dituturkan di Asia Tengah bagian barat daya dekat Laut Kaspia.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana keadaanmu?\""
+    },
+    {
+      "id": "GLANG-0121",
+      "no": 121,
+      "concept": "language:kurdish-kurmanji",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Silav, tu çawa yî?\"",
+      "answer": "Bahasa Kurdi Kurmanji",
+      "aliases": [
+        "bahasa kurdi kurmanji",
+        "kurdi kurmanji"
+      ],
+      "hint": "Bahasa Iranik yang dituturkan di Mesopotamia bagian utara dan Anatolia bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0122",
+      "no": 122,
+      "concept": "language:uyghur",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ياخشىمۇسىز، قانداق ئەھۋالىڭىز؟\"",
+      "answer": "Bahasa Uyghur",
+      "aliases": [
+        "bahasa uyghur",
+        "uyghur"
+      ],
+      "hint": "Bahasa Turkik yang dituturkan di Asia Tengah bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana keadaan Anda?\""
+    },
+    {
+      "id": "GLANG-0123",
+      "no": 123,
+      "concept": "language:marathi",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"नमस्कार, तुम्ही कसे आहात?\"",
+      "answer": "Bahasa Marathi",
+      "aliases": [
+        "bahasa marathi",
+        "marathi"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di Asia Selatan bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0124",
+      "no": 124,
+      "concept": "language:tamil",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?\"",
+      "answer": "Bahasa Tamil",
+      "aliases": [
+        "bahasa tamil",
+        "tamil"
+      ],
+      "hint": "Bahasa Dravida yang dituturkan di Asia Selatan bagian tenggara dan Sri Lanka bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0125",
+      "no": 125,
+      "concept": "language:malayalam",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"നമസ്കാരം, സുഖമാണോ?\"",
+      "answer": "Bahasa Malayalam",
+      "aliases": [
+        "bahasa malayalam",
+        "malayalam"
+      ],
+      "hint": "Bahasa Dravida yang dituturkan di Pesisir Malabar.",
+      "explanation": "Frasa tersebut berarti \"Salam, apakah Anda sehat?\""
+    },
+    {
+      "id": "GLANG-0126",
+      "no": 126,
+      "concept": "language:odia",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ନମସ୍କାର, ଆପଣ କେମିତି ଅଛନ୍ତି?\"",
+      "answer": "Bahasa Odia",
+      "aliases": [
+        "bahasa odia",
+        "odia"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di pesisir timur Asia Selatan.",
+      "explanation": "Frasa tersebut berarti \"Salam, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0127",
+      "no": 127,
+      "concept": "language:sindhi",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"السلام عليڪم، توهان ڪيئن آهيو؟\"",
+      "answer": "Bahasa Sindhi",
+      "aliases": [
+        "bahasa sindhi",
+        "sindhi"
+      ],
+      "hint": "Bahasa Indo-Arya yang dituturkan di Lembah Indus bagian hilir.",
+      "explanation": "Frasa tersebut berarti \"Damai atas Anda, bagaimana kabar Anda?\""
+    },
+    {
+      "id": "GLANG-0128",
+      "no": 128,
+      "concept": "language:mandarin",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"你好，你好吗？\"",
+      "answer": "Bahasa Mandarin",
+      "aliases": [
+        "bahasa mandarin",
+        "mandarin"
+      ],
+      "hint": "Bahasa Sino-Tibet yang dituturkan di Asia Timur dan diaspora di seluruh dunia.",
+      "explanation": "Frasa tersebut berarti \"Halo, apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0129",
+      "no": 129,
+      "concept": "language:khmer",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"សួស្តី, អ្នកសុខសប្បាយទេ?\"",
+      "answer": "Bahasa Khmer",
+      "aliases": [
+        "bahasa khmer",
+        "khmer"
+      ],
+      "hint": "Bahasa Austroasiatik yang dituturkan di dataran rendah Mekong bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah Anda baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0130",
+      "no": 130,
+      "concept": "language:malay",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Selamat sejahtera, apa khabar?\"",
+      "answer": "Bahasa Melayu",
+      "aliases": [
+        "bahasa melayu",
+        "melayu"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di semenanjung di Asia Tenggara dan pulau-pulau sekitarnya.",
+      "explanation": "Frasa tersebut berarti \"Salam sejahtera, apa kabar?\""
+    },
+    {
+      "id": "GLANG-0131",
+      "no": 131,
+      "concept": "language:tagalog",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Kumusta ka?\"",
+      "answer": "Bahasa Tagalog",
+      "aliases": [
+        "bahasa tagalog",
+        "tagalog"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di kepulauan Asia Tenggara bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Apa kabarmu?\""
+    },
+    {
+      "id": "GLANG-0132",
+      "no": 132,
+      "concept": "language:balinese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Om swastiastu, kenken kabare?\"",
+      "answer": "Bahasa Bali",
+      "aliases": [
+        "bahasa bali",
+        "bali"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di pulau kecil di sebelah timur pulau terpadat di Asia Tenggara.",
+      "explanation": "Frasa tersebut berarti \"Salam sejahtera, bagaimana kabarnya?\""
+    },
+    {
+      "id": "GLANG-0133",
+      "no": 133,
+      "concept": "language:minangkabau",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Baa kaba?\"",
+      "answer": "Bahasa Minangkabau",
+      "aliases": [
+        "bahasa minangkabau",
+        "minangkabau"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di dataran tinggi Sumatra bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Apa kabar?\""
+    },
+    {
+      "id": "GLANG-0134",
+      "no": 134,
+      "concept": "language:madurese",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bârâmma kabhârrâ?\"",
+      "answer": "Bahasa Madura",
+      "aliases": [
+        "bahasa madura",
+        "madura"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di pulau di utara bagian timur pulau terpadat di Asia Tenggara.",
+      "explanation": "Frasa tersebut berarti \"Bagaimana kabarnya?\""
+    },
+    {
+      "id": "GLANG-0135",
+      "no": 135,
+      "concept": "language:tetum",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Bondia, o di'ak ka lae?\"",
+      "answer": "Bahasa Tetum",
+      "aliases": [
+        "bahasa tetum",
+        "tetum"
+      ],
+      "hint": "Bahasa Austronesia yang dituturkan di pulau Timor bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, apakah kamu baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0136",
+      "no": 136,
+      "concept": "language:yoruba",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Báwo ni, ṣé àlàáfíà ni?\"",
+      "answer": "Bahasa Yoruba",
+      "aliases": [
+        "bahasa yoruba",
+        "yoruba"
+      ],
+      "hint": "Bahasa Niger-Kongo yang dituturkan di Afrika Barat bagian selatan di Teluk Guinea.",
+      "explanation": "Frasa tersebut berarti \"Bagaimana kabarnya, apakah sehat dan damai?\""
+    },
+    {
+      "id": "GLANG-0137",
+      "no": 137,
+      "concept": "language:somali",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Salaam, sidee tahay?\"",
+      "answer": "Bahasa Somali",
+      "aliases": [
+        "bahasa somali",
+        "somali"
+      ],
+      "hint": "Bahasa Kushitik yang dituturkan di Tanduk Afrika bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0138",
+      "no": 138,
+      "concept": "language:tigrinya",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ሰላም, ከመይ አለኻ?\"",
+      "answer": "Bahasa Tigrinya",
+      "aliases": [
+        "bahasa tigrinya",
+        "tigrinya"
+      ],
+      "hint": "Bahasa Semitik yang dituturkan di Tanduk Afrika bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Damai, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0139",
+      "no": 139,
+      "concept": "language:xhosa",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Molo, unjani?\"",
+      "answer": "Bahasa Xhosa",
+      "aliases": [
+        "bahasa xhosa",
+        "xhosa"
+      ],
+      "hint": "Bahasa Bantu yang dituturkan di Afrika bagian selatan di pesisir tenggara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0140",
+      "no": 140,
+      "concept": "language:twi",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Maakye, wo ho te sɛn?\"",
+      "answer": "Bahasa Twi",
+      "aliases": [
+        "bahasa twi",
+        "twi"
+      ],
+      "hint": "Bahasa Niger-Kongo yang dituturkan di Afrika Barat di pesisir Teluk Guinea bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Selamat pagi, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0141",
+      "no": 141,
+      "concept": "language:fulah",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Jam tan, no mbadda?\"",
+      "answer": "Bahasa Fula",
+      "aliases": [
+        "bahasa fula",
+        "fula"
+      ],
+      "hint": "Bahasa Niger-Kongo yang dituturkan di Sahel dari Afrika Barat sampai Afrika Tengah.",
+      "explanation": "Frasa tersebut berarti \"Damai saja, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0142",
+      "no": 142,
+      "concept": "language:hawaiian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Aloha, pehea ʻoe?\"",
+      "answer": "Bahasa Hawaii",
+      "aliases": [
+        "bahasa hawaii",
+        "hawaii"
+      ],
+      "hint": "Bahasa Polinesia yang dituturkan di kepulauan Pasifik utara bagian tengah.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0143",
+      "no": 143,
+      "concept": "language:tahitian",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"ʻIa ora na, e aha te huru?\"",
+      "answer": "Bahasa Tahiti",
+      "aliases": [
+        "bahasa tahiti",
+        "tahiti"
+      ],
+      "hint": "Bahasa Polinesia yang dituturkan di Pasifik Selatan bagian timur.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0144",
+      "no": 144,
+      "concept": "language:tongan",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Mālō e lelei, fēfē hake?\"",
+      "answer": "Bahasa Tonga",
+      "aliases": [
+        "bahasa tonga",
+        "tonga"
+      ],
+      "hint": "Bahasa Polinesia yang dituturkan di Pasifik Selatan bagian barat.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0145",
+      "no": 145,
+      "concept": "language:bislama",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Halo, yu oraet?\"",
+      "answer": "Bahasa Bislama",
+      "aliases": [
+        "bahasa bislama",
+        "bislama"
+      ],
+      "hint": "Bahasa kreol berbasis Inggris yang dituturkan di kepulauan Melanesia bagian selatan.",
+      "explanation": "Frasa tersebut berarti \"Halo, apakah kamu baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0146",
+      "no": 146,
+      "concept": "language:kiribati",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Mauri, ko uara?\"",
+      "answer": "Bahasa Kiribati",
+      "aliases": [
+        "bahasa kiribati",
+        "kiribati"
+      ],
+      "hint": "Bahasa Mikronesia yang dituturkan di atol Pasifik tengah di sekitar khatulistiwa.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0147",
+      "no": 147,
+      "concept": "language:aymara",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Kamisaki, walikisktati?\"",
+      "answer": "Bahasa Aymara",
+      "aliases": [
+        "bahasa aymara",
+        "aymara"
+      ],
+      "hint": "Bahasa Jaqi yang dituturkan di dataran tinggi Andes di sekitar Danau Titicaca.",
+      "explanation": "Frasa tersebut berarti \"Bagaimana kabarmu, apakah kamu baik-baik saja?\""
+    },
+    {
+      "id": "GLANG-0148",
+      "no": 148,
+      "concept": "language:mapudungun",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Mari mari, chumleymi?\"",
+      "answer": "Bahasa Mapudungun",
+      "aliases": [
+        "bahasa mapudungun",
+        "mapudungun"
+      ],
+      "hint": "Bahasa Araucanian yang dituturkan di Amerika Selatan bagian selatan di barat Andes.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0149",
+      "no": 149,
+      "concept": "language:ojibwe",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Aaniin, aaniish na ezhi-ayaayan?\"",
+      "answer": "Bahasa Ojibwe",
+      "aliases": [
+        "bahasa ojibwe",
+        "ojibwe"
+      ],
+      "hint": "Bahasa Algonquian yang dituturkan di Danau-Danau Besar Amerika Utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    },
+    {
+      "id": "GLANG-0150",
+      "no": 150,
+      "concept": "language:lakota",
+      "category": "guess-language",
+      "type": "guess",
+      "difficulty": 4,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Bahasa apa ini? \"Háŋ, tókheškhe yaúŋ he?\"",
+      "answer": "Bahasa Lakota",
+      "aliases": [
+        "bahasa lakota",
+        "lakota"
+      ],
+      "hint": "Bahasa Siouan yang dituturkan di Dataran Besar Amerika Utara bagian utara.",
+      "explanation": "Frasa tersebut berarti \"Halo, bagaimana kabarmu?\""
+    }
+  ]
+}

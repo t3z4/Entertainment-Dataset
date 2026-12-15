@@ -1,0 +1,700 @@
+{
+  "name": "Entertainment Dataset",
+  "version": "1.0.0",
+  "locales": [
+    "id",
+    "en"
+  ],
+  "default_locale": "id",
+  "total_per_locale": 10500,
+  "categories": [
+    {
+      "slug": "guess-flag",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Bendera",
+        "en": "Guess the Flag"
+      },
+      "counts": {
+        "id": 234,
+        "en": 234
+      },
+      "files": {
+        "id": "data/id/guess-flag.json",
+        "en": "data/en/guess-flag.json"
+      }
+    },
+    {
+      "slug": "guess-food",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Makanan",
+        "en": "Guess the Food"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/guess-food.json",
+        "en": "data/en/guess-food.json"
+      }
+    },
+    {
+      "slug": "guess-animal",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Hewan",
+        "en": "Guess the Animal"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/guess-animal.json",
+        "en": "data/en/guess-animal.json"
+      }
+    },
+    {
+      "slug": "guess-emoji",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Emoji",
+        "en": "Guess the Emoji"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/guess-emoji.json",
+        "en": "data/en/guess-emoji.json"
+      }
+    },
+    {
+      "slug": "guess-capital",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Ibu Kota",
+        "en": "Guess the Capital"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/guess-capital.json",
+        "en": "data/en/guess-capital.json"
+      }
+    },
+    {
+      "slug": "guess-currency",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Mata Uang",
+        "en": "Guess the Currency"
+      },
+      "counts": {
+        "id": 150,
+        "en": 150
+      },
+      "files": {
+        "id": "data/id/guess-currency.json",
+        "en": "data/en/guess-currency.json"
+      }
+    },
+    {
+      "slug": "guess-element",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Unsur",
+        "en": "Guess the Element"
+      },
+      "counts": {
+        "id": 236,
+        "en": 236
+      },
+      "files": {
+        "id": "data/id/guess-element.json",
+        "en": "data/en/guess-element.json"
+      }
+    },
+    {
+      "slug": "guess-landmark",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Landmark",
+        "en": "Guess the Landmark"
+      },
+      "counts": {
+        "id": 150,
+        "en": 150
+      },
+      "files": {
+        "id": "data/id/guess-landmark.json",
+        "en": "data/en/guess-landmark.json"
+      }
+    },
+    {
+      "slug": "guess-character",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Karakter",
+        "en": "Guess the Character"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/guess-character.json",
+        "en": "data/en/guess-character.json"
+      }
+    },
+    {
+      "slug": "guess-movie",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Film",
+        "en": "Guess the Movie"
+      },
+      "counts": {
+        "id": 100,
+        "en": 100
+      },
+      "files": {
+        "id": "data/id/guess-movie.json",
+        "en": "data/en/guess-movie.json"
+      }
+    },
+    {
+      "slug": "guess-movie-synopsis",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Sinopsis Film",
+        "en": "Guess the Movie Synopsis"
+      },
+      "counts": {
+        "id": 100,
+        "en": 100
+      },
+      "files": {
+        "id": "data/id/guess-movie-synopsis.json",
+        "en": "data/en/guess-movie-synopsis.json"
+      }
+    },
+    {
+      "slug": "guess-movie-poster",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Poster Film",
+        "en": "Guess the Movie Poster"
+      },
+      "counts": {
+        "id": 100,
+        "en": 100
+      },
+      "files": {
+        "id": "data/id/guess-movie-poster.json",
+        "en": "data/en/guess-movie-poster.json"
+      }
+    },
+    {
+      "slug": "guess-actor",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Aktor",
+        "en": "Guess the Actor"
+      },
+      "counts": {
+        "id": 100,
+        "en": 100
+      },
+      "files": {
+        "id": "data/id/guess-actor.json",
+        "en": "data/en/guess-actor.json"
+      }
+    },
+    {
+      "slug": "guess-series",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Series",
+        "en": "Guess the Series"
+      },
+      "counts": {
+        "id": 100,
+        "en": 100
+      },
+      "files": {
+        "id": "data/id/guess-series.json",
+        "en": "data/en/guess-series.json"
+      }
+    },
+    {
+      "slug": "guess-profession",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Profesi",
+        "en": "Guess the Profession"
+      },
+      "counts": {
+        "id": 150,
+        "en": 150
+      },
+      "files": {
+        "id": "data/id/guess-profession.json",
+        "en": "data/en/guess-profession.json"
+      }
+    },
+    {
+      "slug": "guess-instrument",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Alat Musik",
+        "en": "Guess the Instrument"
+      },
+      "counts": {
+        "id": 100,
+        "en": 100
+      },
+      "files": {
+        "id": "data/id/guess-instrument.json",
+        "en": "data/en/guess-instrument.json"
+      }
+    },
+    {
+      "slug": "guess-language",
+      "group": "guess",
+      "name": {
+        "id": "Tebak Bahasa",
+        "en": "Guess the Language"
+      },
+      "counts": {
+        "id": 150,
+        "en": 150
+      },
+      "files": {
+        "id": "data/id/guess-language.json",
+        "en": "data/en/guess-language.json"
+      }
+    },
+    {
+      "slug": "trivia-culture",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Budaya",
+        "en": "Culture Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-culture.json",
+        "en": "data/en/trivia-culture.json"
+      }
+    },
+    {
+      "slug": "trivia-science",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Sains",
+        "en": "Science Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-science.json",
+        "en": "data/en/trivia-science.json"
+      }
+    },
+    {
+      "slug": "trivia-history",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Sejarah",
+        "en": "History Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-history.json",
+        "en": "data/en/trivia-history.json"
+      }
+    },
+    {
+      "slug": "trivia-geography",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Geografi",
+        "en": "Geography Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-geography.json",
+        "en": "data/en/trivia-geography.json"
+      }
+    },
+    {
+      "slug": "trivia-indonesia",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Indonesia",
+        "en": "Indonesia Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-indonesia.json",
+        "en": "data/en/trivia-indonesia.json"
+      }
+    },
+    {
+      "slug": "trivia-sports",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Olahraga",
+        "en": "Sports Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-sports.json",
+        "en": "data/en/trivia-sports.json"
+      }
+    },
+    {
+      "slug": "trivia-anime",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Anime",
+        "en": "Anime Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-anime.json",
+        "en": "data/en/trivia-anime.json"
+      }
+    },
+    {
+      "slug": "trivia-games",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Game",
+        "en": "Games Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-games.json",
+        "en": "data/en/trivia-games.json"
+      }
+    },
+    {
+      "slug": "trivia-movies",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Film",
+        "en": "Movies Trivia"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/trivia-movies.json",
+        "en": "data/en/trivia-movies.json"
+      }
+    },
+    {
+      "slug": "trivia-music",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Musik",
+        "en": "Music Trivia"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/trivia-music.json",
+        "en": "data/en/trivia-music.json"
+      }
+    },
+    {
+      "slug": "trivia-books",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Buku",
+        "en": "Books Trivia"
+      },
+      "counts": {
+        "id": 150,
+        "en": 150
+      },
+      "files": {
+        "id": "data/id/trivia-books.json",
+        "en": "data/en/trivia-books.json"
+      }
+    },
+    {
+      "slug": "trivia-technology",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Teknologi",
+        "en": "Technology Trivia"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/trivia-technology.json",
+        "en": "data/en/trivia-technology.json"
+      }
+    },
+    {
+      "slug": "trivia-space",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Antariksa",
+        "en": "Space Trivia"
+      },
+      "counts": {
+        "id": 150,
+        "en": 150
+      },
+      "files": {
+        "id": "data/id/trivia-space.json",
+        "en": "data/en/trivia-space.json"
+      }
+    },
+    {
+      "slug": "trivia-animals",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Hewan",
+        "en": "Animals Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-animals.json",
+        "en": "data/en/trivia-animals.json"
+      }
+    },
+    {
+      "slug": "trivia-food",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Makanan",
+        "en": "Food Trivia"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/trivia-food.json",
+        "en": "data/en/trivia-food.json"
+      }
+    },
+    {
+      "slug": "trivia-nature",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Alam",
+        "en": "Nature Trivia"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/trivia-nature.json",
+        "en": "data/en/trivia-nature.json"
+      }
+    },
+    {
+      "slug": "trivia-body",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Tubuh",
+        "en": "Body Trivia"
+      },
+      "counts": {
+        "id": 200,
+        "en": 200
+      },
+      "files": {
+        "id": "data/id/trivia-body.json",
+        "en": "data/en/trivia-body.json"
+      }
+    },
+    {
+      "slug": "trivia-transport",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Transportasi",
+        "en": "Transport Trivia"
+      },
+      "counts": {
+        "id": 150,
+        "en": 150
+      },
+      "files": {
+        "id": "data/id/trivia-transport.json",
+        "en": "data/en/trivia-transport.json"
+      }
+    },
+    {
+      "slug": "fun-facts",
+      "group": "play",
+      "name": {
+        "id": "Fakta Menarik",
+        "en": "Fun Facts"
+      },
+      "counts": {
+        "id": 400,
+        "en": 400
+      },
+      "files": {
+        "id": "data/id/fun-facts.json",
+        "en": "data/en/fun-facts.json"
+      }
+    },
+    {
+      "slug": "riddles",
+      "group": "play",
+      "name": {
+        "id": "Teka-teki",
+        "en": "Riddles"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/riddles.json",
+        "en": "data/en/riddles.json"
+      }
+    },
+    {
+      "slug": "true-or-false",
+      "group": "play",
+      "name": {
+        "id": "Benar atau Salah",
+        "en": "True or False"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/true-or-false.json",
+        "en": "data/en/true-or-false.json"
+      }
+    },
+    {
+      "slug": "math-quiz",
+      "group": "play",
+      "name": {
+        "id": "Kuis Matematika",
+        "en": "Math Quiz"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/math-quiz.json",
+        "en": "data/en/math-quiz.json"
+      }
+    },
+    {
+      "slug": "absurd",
+      "group": "play",
+      "name": {
+        "id": "Absurd",
+        "en": "Absurd"
+      },
+      "counts": {
+        "id": 650,
+        "en": 650
+      },
+      "files": {
+        "id": "data/id/absurd.json",
+        "en": "data/en/absurd.json"
+      }
+    },
+    {
+      "slug": "would-you-rather",
+      "group": "play",
+      "name": {
+        "id": "Pilih Mana",
+        "en": "Would You Rather"
+      },
+      "counts": {
+        "id": 330,
+        "en": 330
+      },
+      "files": {
+        "id": "data/id/would-you-rather.json",
+        "en": "data/en/would-you-rather.json"
+      }
+    },
+    {
+      "slug": "word-games",
+      "group": "play",
+      "name": {
+        "id": "Permainan Kata",
+        "en": "Word Games"
+      },
+      "counts": {
+        "id": 500,
+        "en": 500
+      },
+      "files": {
+        "id": "data/id/word-games.json",
+        "en": "data/en/word-games.json"
+      }
+    },
+    {
+      "slug": "logic-puzzles",
+      "group": "play",
+      "name": {
+        "id": "Teka-teki Logika",
+        "en": "Logic Puzzles"
+      },
+      "counts": {
+        "id": 400,
+        "en": 400
+      },
+      "files": {
+        "id": "data/id/logic-puzzles.json",
+        "en": "data/en/logic-puzzles.json"
+      }
+    }
+  ]
+}

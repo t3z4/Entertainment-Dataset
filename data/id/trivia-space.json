@@ -1,0 +1,3563 @@
+{
+  "locale": "id",
+  "category": "trivia-space",
+  "version": "1.0.0",
+  "count": 150,
+  "items": [
+    {
+      "id": "TSPACE-0001",
+      "no": 1,
+      "concept": "space:mercury-orbital-period-88-days",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "mercury"
+      ],
+      "prompt": "Berapa lama kira-kira Merkurius mengelilingi Matahari sekali?",
+      "choices": [
+        "88 hari Bumi",
+        "225 hari Bumi",
+        "365 hari Bumi",
+        "687 hari Bumi"
+      ],
+      "answer": "88 hari Bumi",
+      "aliases": [
+        "88 hari bumi"
+      ],
+      "explanation": "Merkurius, planet terdekat Matahari, menyelesaikan satu orbit dalam sekitar 88 hari Bumi."
+    },
+    {
+      "id": "TSPACE-0002",
+      "no": 2,
+      "concept": "space:mercury-caloris-basin",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "planets",
+        "mercury"
+      ],
+      "prompt": "Apa nama cekungan tumbukan raksasa di Merkurius?",
+      "choices": [
+        "Cekungan Hellas",
+        "Cekungan Caloris",
+        "Cekungan Chicxulub",
+        "Cekungan Kutub Selatan-Aitken"
+      ],
+      "answer": "Cekungan Caloris",
+      "aliases": [
+        "cekungan caloris"
+      ],
+      "explanation": "Cekungan Caloris adalah salah satu cekungan tumbukan terbesar di tata surya."
+    },
+    {
+      "id": "TSPACE-0003",
+      "no": 3,
+      "concept": "space:venus-surface-pressure",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "venus"
+      ],
+      "prompt": "Tekanan permukaan Venus kira-kira berapa kali tekanan permukaan laut Bumi?",
+      "choices": [
+        "Sekitar 9 kali",
+        "Sekitar 2 kali",
+        "Sekitar 92 kali",
+        "Sekitar 900 kali"
+      ],
+      "answer": "Sekitar 92 kali",
+      "aliases": [
+        "sekitar 92 kali"
+      ],
+      "explanation": "Venus memiliki tekanan permukaan yang sangat tinggi, sekitar 92 atmosfer Bumi."
+    },
+    {
+      "id": "TSPACE-0004",
+      "no": 4,
+      "concept": "space:venus-rotation-243-days",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "venus"
+      ],
+      "prompt": "Berapa lama kira-kira Venus berputar sekali pada porosnya?",
+      "choices": [
+        "24 jam Bumi",
+        "88 hari Bumi",
+        "365 hari Bumi",
+        "243 hari Bumi"
+      ],
+      "answer": "243 hari Bumi",
+      "aliases": [
+        "243 hari bumi"
+      ],
+      "explanation": "Venus berputar sangat lambat, membutuhkan sekitar 243 hari Bumi untuk satu putaran."
+    },
+    {
+      "id": "TSPACE-0005",
+      "no": 5,
+      "concept": "space:earth-perihelion-january",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "earth"
+      ],
+      "prompt": "Pada bulan apa Bumi biasanya paling dekat dengan Matahari, yaitu di perihelion?",
+      "choices": [
+        "Januari",
+        "Juli",
+        "Maret",
+        "September"
+      ],
+      "answer": "Januari",
+      "aliases": [
+        "januari"
+      ],
+      "explanation": "Bumi mencapai perihelion pada awal Januari setiap tahun."
+    },
+    {
+      "id": "TSPACE-0006",
+      "no": 6,
+      "concept": "space:mars-olympus-mons",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "mars"
+      ],
+      "prompt": "Apa itu Olympus Mons di Mars?",
+      "choices": [
+        "Palung laut yang dalam",
+        "Gunung berapi perisai raksasa",
+        "Tudung es kutub",
+        "Delta sungai yang kering"
+      ],
+      "answer": "Gunung berapi perisai raksasa",
+      "aliases": [
+        "gunung berapi perisai raksasa"
+      ],
+      "explanation": "Olympus Mons adalah gunung berapi perisai raksasa yang jauh lebih tinggi daripada Everest."
+    },
+    {
+      "id": "TSPACE-0007",
+      "no": 7,
+      "concept": "space:mars-valles-marineris",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "mars"
+      ],
+      "prompt": "Apa itu Valles Marineris di Mars?",
+      "choices": [
+        "Rangkaian gunung berapi",
+        "Danau beku",
+        "Sistem ngarai yang sangat luas",
+        "Pegunungan es"
+      ],
+      "answer": "Sistem ngarai yang sangat luas",
+      "aliases": [
+        "sistem ngarai yang sangat luas"
+      ],
+      "explanation": "Valles Marineris adalah sistem ngarai yang membentang ribuan kilometer."
+    },
+    {
+      "id": "TSPACE-0008",
+      "no": 8,
+      "concept": "space:mars-smaller-moon-deimos",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "mars"
+      ],
+      "prompt": "Dari dua bulan Mars, mana yang lebih kecil?",
+      "choices": [
+        "Phobos",
+        "Charon",
+        "Mimas",
+        "Deimos"
+      ],
+      "answer": "Deimos",
+      "aliases": [
+        "deimos"
+      ],
+      "explanation": "Deimos lebih kecil dan lebih jauh dari Mars daripada Phobos."
+    },
+    {
+      "id": "TSPACE-0009",
+      "no": 9,
+      "concept": "space:jupiter-great-red-spot-storm",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "jupiter"
+      ],
+      "prompt": "Apa itu Bintik Merah Besar di Jupiter?",
+      "choices": [
+        "Badai raksasa yang berumur panjang",
+        "Kawah gunung berapi",
+        "Benua batuan merah",
+        "Lubang di awan"
+      ],
+      "answer": "Badai raksasa yang berumur panjang",
+      "aliases": [
+        "badai raksasa yang berumur panjang"
+      ],
+      "explanation": "Bintik Merah Besar adalah badai antisiklon raksasa yang telah diamati sejak awal abad ke-19."
+    },
+    {
+      "id": "TSPACE-0010",
+      "no": 10,
+      "concept": "space:jupiter-orbital-period",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "planets",
+        "jupiter"
+      ],
+      "prompt": "Berapa lama kira-kira Jupiter mengelilingi Matahari sekali?",
+      "choices": [
+        "Sekitar 2 tahun Bumi",
+        "Sekitar 12 tahun Bumi",
+        "Sekitar 29 tahun Bumi",
+        "Sekitar 84 tahun Bumi"
+      ],
+      "answer": "Sekitar 12 tahun Bumi",
+      "aliases": [
+        "sekitar 12 tahun bumi"
+      ],
+      "explanation": "Periode orbit Jupiter sekitar 11,9 tahun Bumi."
+    },
+    {
+      "id": "TSPACE-0011",
+      "no": 11,
+      "concept": "space:saturn-north-pole-hexagon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "planets",
+        "saturn"
+      ],
+      "prompt": "Bentuk tidak biasa apa yang mengelilingi kutub utara Saturnus di awannya?",
+      "choices": [
+        "Segitiga sempurna",
+        "Spiral persegi",
+        "Segi enam",
+        "Bintang berujung lima"
+      ],
+      "answer": "Segi enam",
+      "aliases": [
+        "segi enam"
+      ],
+      "explanation": "Saturnus memiliki aliran jet berbentuk segi enam yang menetap di sekitar kutub utaranya."
+    },
+    {
+      "id": "TSPACE-0012",
+      "no": 12,
+      "concept": "space:uranus-blue-green-methane",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "uranus"
+      ],
+      "prompt": "Gas apa yang memberi Uranus warna biru kehijauan?",
+      "choices": [
+        "Klorin",
+        "Oksigen",
+        "Karbon dioksida",
+        "Metana"
+      ],
+      "answer": "Metana",
+      "aliases": [
+        "metana"
+      ],
+      "explanation": "Metana di atmosfer Uranus menyerap cahaya merah sehingga tampak biru kehijauan."
+    },
+    {
+      "id": "TSPACE-0013",
+      "no": 13,
+      "concept": "space:uranus-discovered-1781-herschel",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "history"
+      ],
+      "prompt": "Siapa yang menemukan Uranus pada tahun 1781?",
+      "choices": [
+        "William Herschel",
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Edwin Hubble"
+      ],
+      "answer": "William Herschel",
+      "aliases": [
+        "william herschel"
+      ],
+      "explanation": "William Herschel menemukan Uranus pada 1781 dengan teleskop buatannya."
+    },
+    {
+      "id": "TSPACE-0014",
+      "no": 14,
+      "concept": "space:neptune-observed-1846-galle",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "planets",
+        "history"
+      ],
+      "prompt": "Siapa yang pertama mengamati dan mengenali Neptunus sebagai planet pada 1846, dekat posisi hasil perhitungannya?",
+      "choices": [
+        "William Herschel",
+        "Johann Galle",
+        "Christiaan Huygens",
+        "Clyde Tombaugh"
+      ],
+      "answer": "Johann Galle",
+      "aliases": [
+        "johann galle"
+      ],
+      "explanation": "Johann Galle mengamati Neptunus pada 1846 memakai perhitungan Urbain Le Verrier."
+    },
+    {
+      "id": "TSPACE-0015",
+      "no": 15,
+      "concept": "space:neptune-fastest-winds",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "planets",
+        "neptune"
+      ],
+      "prompt": "Planet mana yang memiliki angin tercepat yang tercatat di tata surya?",
+      "choices": [
+        "Jupiter",
+        "Venus",
+        "Neptunus",
+        "Mars"
+      ],
+      "answer": "Neptunus",
+      "aliases": [
+        "neptunus"
+      ],
+      "explanation": "Angin Neptunus dapat melebihi 2.000 kilometer per jam."
+    },
+    {
+      "id": "TSPACE-0016",
+      "no": 16,
+      "concept": "space:pluto-discovered-1930-tombaugh",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dwarf-planets",
+        "history"
+      ],
+      "prompt": "Siapa yang menemukan Pluto pada tahun 1930?",
+      "choices": [
+        "Percival Lowell",
+        "Carl Sagan",
+        "Gerard Kuiper",
+        "Clyde Tombaugh"
+      ],
+      "answer": "Clyde Tombaugh",
+      "aliases": [
+        "clyde tombaugh"
+      ],
+      "explanation": "Clyde Tombaugh menemukan Pluto pada 1930 di Observatorium Lowell."
+    },
+    {
+      "id": "TSPACE-0017",
+      "no": 17,
+      "concept": "space:pluto-largest-moon-charon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "moons",
+        "dwarf-planets"
+      ],
+      "prompt": "Apa bulan terbesar Pluto?",
+      "choices": [
+        "Charon",
+        "Styx",
+        "Nix",
+        "Kerberos"
+      ],
+      "answer": "Charon",
+      "aliases": [
+        "charon"
+      ],
+      "explanation": "Charon sangat besar dibanding Pluto sehingga keduanya mengorbit titik bersama di luar Pluto."
+    },
+    {
+      "id": "TSPACE-0018",
+      "no": 18,
+      "concept": "space:eris-dwarf-planet",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dwarf-planets"
+      ],
+      "prompt": "Planet katai mana yang lebih masif daripada Pluto?",
+      "choices": [
+        "Ceres",
+        "Eris",
+        "Haumea",
+        "Makemake"
+      ],
+      "answer": "Eris",
+      "aliases": [
+        "eris"
+      ],
+      "explanation": "Eris sedikit lebih masif daripada Pluto, walau diameternya sedikit lebih kecil."
+    },
+    {
+      "id": "TSPACE-0019",
+      "no": 19,
+      "concept": "space:kuiper-belt-location",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "solar-system"
+      ],
+      "prompt": "Di mana Sabuk Kuiper berada?",
+      "choices": [
+        "Antara Bumi dan Mars",
+        "Di dalam orbit Merkurius",
+        "Di luar orbit Neptunus",
+        "Antara Jupiter dan Saturnus"
+      ],
+      "answer": "Di luar orbit Neptunus",
+      "aliases": [
+        "di luar orbit neptunus"
+      ],
+      "explanation": "Sabuk Kuiper adalah cincin benda es di luar Neptunus."
+    },
+    {
+      "id": "TSPACE-0020",
+      "no": 20,
+      "concept": "space:oort-cloud-long-period-comets",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "solar-system",
+        "comets"
+      ],
+      "prompt": "Komet periode panjang diduga terutama berasal dari wilayah mana?",
+      "choices": [
+        "Sabuk asteroid",
+        "Tepi dalam Sabuk Kuiper",
+        "Cincin Saturnus",
+        "Awan Oort"
+      ],
+      "answer": "Awan Oort",
+      "aliases": [
+        "awan oort"
+      ],
+      "explanation": "Awan Oort yang jauh dan berbentuk bola memasok komet periode panjang."
+    },
+    {
+      "id": "TSPACE-0021",
+      "no": 21,
+      "concept": "space:ceres-asteroid-belt-dwarf",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "dwarf-planets",
+        "asteroids"
+      ],
+      "prompt": "Ceres adalah planet katai yang berada di wilayah mana?",
+      "choices": [
+        "Sabuk asteroid utama",
+        "Sabuk Kuiper",
+        "Awan Oort",
+        "Orbit Bumi"
+      ],
+      "answer": "Sabuk asteroid utama",
+      "aliases": [
+        "sabuk asteroid utama"
+      ],
+      "explanation": "Ceres adalah objek terbesar di sabuk asteroid utama."
+    },
+    {
+      "id": "TSPACE-0022",
+      "no": 22,
+      "concept": "space:exoplanet-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "exoplanets"
+      ],
+      "prompt": "Apa itu eksoplanet?",
+      "choices": [
+        "Planet tanpa atmosfer",
+        "Planet di luar tata surya kita",
+        "Bulan yang meninggalkan planetnya",
+        "Planet di dalam nebula"
+      ],
+      "answer": "Planet di luar tata surya kita",
+      "aliases": [
+        "planet di luar tata surya kita"
+      ],
+      "explanation": "Eksoplanet adalah planet di luar tata surya kita."
+    },
+    {
+      "id": "TSPACE-0023",
+      "no": 23,
+      "concept": "space:hot-jupiter-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "exoplanets"
+      ],
+      "prompt": "Apa itu Jupiter panas?",
+      "choices": [
+        "Planet mirip Jupiter yang terbakar",
+        "Planet batuan yang lebih panas dari Venus",
+        "Raksasa gas yang mengorbit sangat dekat dengan bintangnya",
+        "Bintang muda di dekat Jupiter"
+      ],
+      "answer": "Raksasa gas yang mengorbit sangat dekat dengan bintangnya",
+      "aliases": [
+        "raksasa gas yang mengorbit sangat dekat dengan bintangnya"
+      ],
+      "explanation": "Jupiter panas adalah raksasa gas di orbit dekat yang panas mengelilingi bintangnya."
+    },
+    {
+      "id": "TSPACE-0024",
+      "no": 24,
+      "concept": "space:habitable-zone-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "exoplanets"
+      ],
+      "prompt": "Apa arti zona layak huni sebuah bintang?",
+      "choices": [
+        "Tempat radiasi tidak bisa mencapai",
+        "Tempat planet tidak bisa terbentuk",
+        "Tempat gravitasi nol",
+        "Tempat air cair bisa ada di permukaan planet"
+      ],
+      "answer": "Tempat air cair bisa ada di permukaan planet",
+      "aliases": [
+        "tempat air cair bisa ada di permukaan planet"
+      ],
+      "explanation": "Di zona layak huni, suhu mungkin memungkinkan air cair di permukaan."
+    },
+    {
+      "id": "TSPACE-0025",
+      "no": 25,
+      "concept": "space:europa-subsurface-ocean",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "jupiter"
+      ],
+      "prompt": "Bulan Jupiter mana yang terkenal karena kemungkinan lautan di bawah kerak esnya?",
+      "choices": [
+        "Europa",
+        "Io",
+        "Amalthea",
+        "Himalia"
+      ],
+      "answer": "Europa",
+      "aliases": [
+        "europa"
+      ],
+      "explanation": "Lapisan es Europa yang retak kemungkinan menyembunyikan lautan asin di bawahnya."
+    },
+    {
+      "id": "TSPACE-0026",
+      "no": 26,
+      "concept": "space:ganymede-largest-moon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "moons",
+        "jupiter"
+      ],
+      "prompt": "Apa bulan terbesar di tata surya?",
+      "choices": [
+        "Titan",
+        "Ganymede",
+        "Callisto",
+        "Bulan Bumi"
+      ],
+      "answer": "Ganymede",
+      "aliases": [
+        "ganymede"
+      ],
+      "explanation": "Diameter Ganymede lebih besar daripada diameter planet Merkurius."
+    },
+    {
+      "id": "TSPACE-0027",
+      "no": 27,
+      "concept": "space:janus-epimetheus-orbit-swap",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Dua bulan Saturnus mana yang berbagi orbit yang hampir sama dan secara berkala bertukar posisi?",
+      "choices": [
+        "Prometheus dan Pandora",
+        "Janus dan Epimetheus",
+        "Atlas dan Pan",
+        "Telesto dan Calypso"
+      ],
+      "answer": "Janus dan Epimetheus",
+      "aliases": [
+        "janus dan epimetheus"
+      ],
+      "explanation": "Janus dan Epimetheus adalah bulan koorbital yang jari-jari orbitnya hanya berbeda sekitar 50 kilometer, sehingga keduanya bertukar posisi kira-kira setiap empat tahun."
+    },
+    {
+      "id": "TSPACE-0028",
+      "no": 28,
+      "concept": "space:callisto-cratered-surface",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "jupiter"
+      ],
+      "prompt": "Bulan besar Jupiter mana yang permukaannya termasuk paling banyak kawah?",
+      "choices": [
+        "Europa",
+        "Io",
+        "Metis",
+        "Callisto"
+      ],
+      "answer": "Callisto",
+      "aliases": [
+        "callisto"
+      ],
+      "explanation": "Permukaan kuno Callisto dipenuhi kawah tumbukan."
+    },
+    {
+      "id": "TSPACE-0029",
+      "no": 29,
+      "concept": "space:enceladus-geysers",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Bulan Saturnus mana yang menyemburkan geyser es dari kutub selatannya?",
+      "choices": [
+        "Enceladus",
+        "Mimas",
+        "Rhea",
+        "Iapetus"
+      ],
+      "answer": "Enceladus",
+      "aliases": [
+        "enceladus"
+      ],
+      "explanation": "Enceladus menyemburkan butiran es dan uap ke luar angkasa."
+    },
+    {
+      "id": "TSPACE-0030",
+      "no": 30,
+      "concept": "space:titan-methane-lakes",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Danau dan laut Titan terutama terisi cairan apa?",
+      "choices": [
+        "Air",
+        "Metana dan etana",
+        "Asam sulfat",
+        "Besi cair"
+      ],
+      "answer": "Metana dan etana",
+      "aliases": [
+        "metana dan etana"
+      ],
+      "explanation": "Pada suhu Titan yang sangat dingin, metana dan etana membentuk danau."
+    },
+    {
+      "id": "TSPACE-0031",
+      "no": 31,
+      "concept": "space:triton-retrograde-orbit",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "neptune"
+      ],
+      "prompt": "Apa yang tidak biasa dari orbit Triton mengelilingi Neptunus?",
+      "choices": [
+        "Orbitnya sangat lonjong",
+        "Ia tidak pernah bergerak",
+        "Ia mengorbit mundur, berlawanan dengan rotasi Neptunus",
+        "Ia mengorbit di dalam cincin Neptunus"
+      ],
+      "answer": "Ia mengorbit mundur, berlawanan dengan rotasi Neptunus",
+      "aliases": [
+        "ia mengorbit mundur, berlawanan dengan rotasi neptunus"
+      ],
+      "explanation": "Orbit retrograde Triton menunjukkan Neptunus menangkapnya dahulu kala."
+    },
+    {
+      "id": "TSPACE-0032",
+      "no": 32,
+      "concept": "space:miranda-verona-rupes-cliff",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "moons",
+        "uranus"
+      ],
+      "prompt": "Verona Rupes, tebing yang mungkin setinggi sekitar 20 km, ada di bulan mana?",
+      "choices": [
+        "Titania",
+        "Oberon",
+        "Ariel",
+        "Miranda"
+      ],
+      "answer": "Miranda",
+      "aliases": [
+        "miranda"
+      ],
+      "explanation": "Verona Rupes di Miranda mungkin tebing tertinggi yang dikenal di tata surya."
+    },
+    {
+      "id": "TSPACE-0033",
+      "no": 33,
+      "concept": "space:moon-far-side-luna-3-1959",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moons",
+        "history"
+      ],
+      "prompt": "Wahana mana yang pertama memotret sisi jauh Bulan, pada 1959?",
+      "choices": [
+        "Luna 3",
+        "Apollo 8",
+        "Surveyor 1",
+        "Ranger 7"
+      ],
+      "answer": "Luna 3",
+      "aliases": [
+        "luna 3"
+      ],
+      "explanation": "Luna 3 milik Soviet mengirim gambar sisi jauh pertama pada 1959."
+    },
+    {
+      "id": "TSPACE-0034",
+      "no": 34,
+      "concept": "space:phobos-spiralling-toward-mars",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "mars"
+      ],
+      "prompt": "Apa yang perlahan terjadi pada bulan Mars, Phobos?",
+      "choices": [
+        "Ia lepas dari Mars",
+        "Orbitnya makin menyusut mendekati Mars",
+        "Ia membesar",
+        "Ia berhenti mengorbit"
+      ],
+      "answer": "Orbitnya makin menyusut mendekati Mars",
+      "aliases": [
+        "orbitnya makin menyusut mendekati mars"
+      ],
+      "explanation": "Orbit Phobos makin rendah dari waktu ke waktu dan suatu hari ia akan hancur atau jatuh ke Mars."
+    },
+    {
+      "id": "TSPACE-0035",
+      "no": 35,
+      "concept": "space:iapetus-two-tone-surface",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Bulan Saturnus mana yang satu belahannya jauh lebih gelap daripada belahan lain?",
+      "choices": [
+        "Dione",
+        "Tethys",
+        "Iapetus",
+        "Hyperion"
+      ],
+      "answer": "Iapetus",
+      "aliases": [
+        "iapetus"
+      ],
+      "explanation": "Iapetus tampak dua warna, dengan belahan yang menghadap arah geraknya jauh lebih gelap."
+    },
+    {
+      "id": "TSPACE-0036",
+      "no": 36,
+      "concept": "space:mimas-herschel-crater",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "saturn"
+      ],
+      "prompt": "Kawah Herschel yang raksasa mendominasi bulan kecil Saturnus mana?",
+      "choices": [
+        "Enceladus",
+        "Phoebe",
+        "Pan",
+        "Mimas"
+      ],
+      "answer": "Mimas",
+      "aliases": [
+        "mimas"
+      ],
+      "explanation": "Kawah Herschel membuat Mimas tampak mencolok mirip Death Star."
+    },
+    {
+      "id": "TSPACE-0037",
+      "no": 37,
+      "concept": "space:titania-largest-uranus-moon",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "moons",
+        "uranus"
+      ],
+      "prompt": "Apa bulan terbesar Uranus?",
+      "choices": [
+        "Titania",
+        "Oberon",
+        "Umbriel",
+        "Ariel"
+      ],
+      "answer": "Titania",
+      "aliases": [
+        "titania"
+      ],
+      "explanation": "Titania adalah yang terbesar di antara bulan-bulan Uranus yang dikenal."
+    },
+    {
+      "id": "TSPACE-0038",
+      "no": 38,
+      "concept": "space:proxima-centauri-nearest-star-to-sun",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "Bintang mana yang paling dekat dengan Matahari?",
+      "choices": [
+        "Sirius",
+        "Proxima Centauri",
+        "Bintang Barnard",
+        "Vega"
+      ],
+      "answer": "Proxima Centauri",
+      "aliases": [
+        "proxima centauri"
+      ],
+      "explanation": "Proxima Centauri berjarak sekitar 4,24 tahun cahaya dari Matahari."
+    },
+    {
+      "id": "TSPACE-0039",
+      "no": 39,
+      "concept": "space:sirius-brightest-night-star",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "Apa bintang paling terang di langit malam Bumi?",
+      "choices": [
+        "Polaris",
+        "Betelgeuse",
+        "Sirius",
+        "Antares"
+      ],
+      "answer": "Sirius",
+      "aliases": [
+        "sirius"
+      ],
+      "explanation": "Sirius di Canis Major tampak lebih terang daripada bintang langit malam lainnya."
+    },
+    {
+      "id": "TSPACE-0040",
+      "no": 40,
+      "concept": "space:betelgeuse-red-supergiant-orion",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Betelgeuse, superraksasa merah, menandai bahu rasi apa?",
+      "choices": [
+        "Taurus",
+        "Lyra",
+        "Cygnus",
+        "Orion"
+      ],
+      "answer": "Orion",
+      "aliases": [
+        "orion"
+      ],
+      "explanation": "Betelgeuse adalah bintang bahu kemerahan Orion."
+    },
+    {
+      "id": "TSPACE-0041",
+      "no": 41,
+      "concept": "space:polaris-ursa-minor",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Polaris, Bintang Utara, termasuk rasi apa?",
+      "choices": [
+        "Ursa Minor",
+        "Ursa Major",
+        "Draco",
+        "Cepheus"
+      ],
+      "answer": "Ursa Minor",
+      "aliases": [
+        "ursa minor"
+      ],
+      "explanation": "Polaris berada dekat ujung gagang Ursa Minor."
+    },
+    {
+      "id": "TSPACE-0042",
+      "no": 42,
+      "concept": "space:vega-lyra-constellation",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Vega adalah bintang paling terang di rasi apa?",
+      "choices": [
+        "Aquila",
+        "Lyra",
+        "Cygnus",
+        "Hercules"
+      ],
+      "answer": "Lyra",
+      "aliases": [
+        "lyra"
+      ],
+      "explanation": "Vega adalah bintang paling terang di rasi kecil Lyra, sang lira."
+    },
+    {
+      "id": "TSPACE-0043",
+      "no": 43,
+      "concept": "space:antares-scorpius-heart",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Antares sering disebut jantung rasi apa?",
+      "choices": [
+        "Sagittarius",
+        "Leo",
+        "Scorpius",
+        "Virgo"
+      ],
+      "answer": "Scorpius",
+      "aliases": [
+        "scorpius"
+      ],
+      "explanation": "Antares bersinar merah di jantung kalajengking, Scorpius."
+    },
+    {
+      "id": "TSPACE-0044",
+      "no": 44,
+      "concept": "space:aldebaran-taurus-eye",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Aldebaran menandai mata banteng rasi apa?",
+      "choices": [
+        "Aries",
+        "Capricornus",
+        "Cetus",
+        "Taurus"
+      ],
+      "answer": "Taurus",
+      "aliases": [
+        "taurus"
+      ],
+      "explanation": "Aldebaran adalah mata oranye banteng Taurus."
+    },
+    {
+      "id": "TSPACE-0045",
+      "no": 45,
+      "concept": "space:deneb-cygnus-tail",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Deneb menandai ekor rasi angsa apa?",
+      "choices": [
+        "Cygnus",
+        "Aquila",
+        "Pegasus",
+        "Lyra"
+      ],
+      "answer": "Cygnus",
+      "aliases": [
+        "cygnus"
+      ],
+      "explanation": "Deneb adalah bintang ekor Cygnus dan bagian Segitiga Musim Panas."
+    },
+    {
+      "id": "TSPACE-0046",
+      "no": 46,
+      "concept": "space:sun-spectral-type-g",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "sun"
+      ],
+      "prompt": "Matahari digolongkan sebagai bintang tipe apa?",
+      "choices": [
+        "Raksasa merah",
+        "Bintang deret utama tipe G",
+        "Katai putih",
+        "Superraksasa biru"
+      ],
+      "answer": "Bintang deret utama tipe G",
+      "aliases": [
+        "bintang deret utama tipe g"
+      ],
+      "explanation": "Matahari adalah bintang deret utama G2 V yang menggabungkan hidrogen di intinya."
+    },
+    {
+      "id": "TSPACE-0047",
+      "no": 47,
+      "concept": "space:main-sequence-fusion",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "Bintang deret utama bersinar terutama dengan menggabungkan apa menjadi helium?",
+      "choices": [
+        "Karbon",
+        "Besi",
+        "Hidrogen",
+        "Oksigen"
+      ],
+      "answer": "Hidrogen",
+      "aliases": [
+        "hidrogen"
+      ],
+      "explanation": "Fusi hidrogen memberi tenaga bintang deret utama seperti Matahari."
+    },
+    {
+      "id": "TSPACE-0048",
+      "no": 48,
+      "concept": "space:white-dwarf-remnant",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "Katai putih adalah sisa setelah bintang jenis apa mati?",
+      "choices": [
+        "Superraksasa masif",
+        "Bintang neutron",
+        "Katai cokelat",
+        "Bintang bermassa rendah atau sedang seperti Matahari"
+      ],
+      "answer": "Bintang bermassa rendah atau sedang seperti Matahari",
+      "aliases": [
+        "bintang bermassa rendah atau sedang seperti matahari"
+      ],
+      "explanation": "Bintang mirip Matahari berakhir sebagai katai putih setelah melepas lapisan luarnya."
+    },
+    {
+      "id": "TSPACE-0049",
+      "no": 49,
+      "concept": "space:pulsar-rotating-neutron-star",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars"
+      ],
+      "prompt": "Apa itu pulsar?",
+      "choices": [
+        "Bintang neutron berputar yang memancarkan berkas radiasi",
+        "Planet yang berdenyut cahaya",
+        "Galaksi yang berkedip",
+        "Komet berekor gelombang radio"
+      ],
+      "answer": "Bintang neutron berputar yang memancarkan berkas radiasi",
+      "aliases": [
+        "bintang neutron berputar yang memancarkan berkas radiasi"
+      ],
+      "explanation": "Pulsar menyapu berkas radiasi melewati Bumi seperti mercusuar."
+    },
+    {
+      "id": "TSPACE-0050",
+      "no": 50,
+      "concept": "space:cepheid-variable-distance",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "astronomy"
+      ],
+      "prompt": "Mengapa bintang variabel Cepheid berguna bagi astronom?",
+      "choices": [
+        "Mereka tidak pernah berubah",
+        "Periode denyutnya menunjukkan kecerahan sejatinya sehingga jaraknya dapat ditentukan",
+        "Mereka adalah bintang-bintang terdekat",
+        "Mereka hanya memancarkan sinar-X"
+      ],
+      "answer": "Periode denyutnya menunjukkan kecerahan sejatinya sehingga jaraknya dapat ditentukan",
+      "aliases": [
+        "periode denyutnya menunjukkan kecerahan sejatinya sehingga jaraknya dapat ditentukan"
+      ],
+      "explanation": "Hubungan periode-luminositas Cepheid adalah alat penting pengukur jarak kosmik."
+    },
+    {
+      "id": "TSPACE-0051",
+      "no": 51,
+      "concept": "space:parallax-star-distance",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "Paralaks bintang mengukur jarak bintang dekat menggunakan apa?",
+      "choices": [
+        "Warnanya saja",
+        "Kecepatan rotasinya",
+        "Pergeseran semunya saat Bumi mengelilingi Matahari",
+        "Medan magnetnya"
+      ],
+      "answer": "Pergeseran semunya saat Bumi mengelilingi Matahari",
+      "aliases": [
+        "pergeseran semunya saat bumi mengelilingi matahari"
+      ],
+      "explanation": "Paralaks memakai orbit Bumi sebagai garis dasar triangulasi."
+    },
+    {
+      "id": "TSPACE-0052",
+      "no": 52,
+      "concept": "space:apparent-magnitude-scale",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronomy",
+        "stars"
+      ],
+      "prompt": "Pada skala magnitudo tampak, bintang yang lebih terang angkanya bagaimana?",
+      "choices": [
+        "Angka lebih besar",
+        "Selalu tepat nol",
+        "Tidak ada angka sama sekali",
+        "Angka lebih kecil atau lebih negatif"
+      ],
+      "answer": "Angka lebih kecil atau lebih negatif",
+      "aliases": [
+        "angka lebih kecil atau lebih negatif"
+      ],
+      "explanation": "Magnitudo berjalan terbalik: Sirius sekitar -1,46, jauh lebih terang daripada bintang magnitudo 6."
+    },
+    {
+      "id": "TSPACE-0053",
+      "no": 53,
+      "concept": "space:light-year-distance-km",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "Berapa jauh kira-kira satu tahun cahaya?",
+      "choices": [
+        "Sekitar 9,46 triliun kilometer",
+        "Sekitar 150 juta kilometer",
+        "Sekitar 384.000 kilometer",
+        "Sekitar 1 miliar kilometer"
+      ],
+      "answer": "Sekitar 9,46 triliun kilometer",
+      "aliases": [
+        "sekitar 9,46 triliun kilometer"
+      ],
+      "explanation": "Satu tahun cahaya adalah jarak yang ditempuh cahaya dalam setahun, sekitar 9,46 triliun km."
+    },
+    {
+      "id": "TSPACE-0054",
+      "no": 54,
+      "concept": "space:astronomical-unit-distance",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "Satu satuan astronomi (SA) kira-kira jarak antara apa?",
+      "choices": [
+        "Bumi dan Bulan",
+        "Bumi dan Matahari",
+        "Mars dan Jupiter",
+        "Matahari dan Proxima Centauri"
+      ],
+      "answer": "Bumi dan Matahari",
+      "aliases": [
+        "bumi dan matahari"
+      ],
+      "explanation": "Satu SA sekitar 149,6 juta kilometer."
+    },
+    {
+      "id": "TSPACE-0055",
+      "no": 55,
+      "concept": "space:parsec-light-years",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "Satu parsec kira-kira berapa tahun cahaya?",
+      "choices": [
+        "Sekitar 0,5",
+        "Sekitar 10",
+        "Sekitar 3,26",
+        "Sekitar 100"
+      ],
+      "answer": "Sekitar 3,26",
+      "aliases": [
+        "sekitar 3,26"
+      ],
+      "explanation": "Satu parsec, berdasarkan paralaks, sama dengan sekitar 3,26 tahun cahaya."
+    },
+    {
+      "id": "TSPACE-0056",
+      "no": 56,
+      "concept": "space:andromeda-approaching-milky-way",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "Galaksi Andromeda sedang melakukan apa terhadap Bima Sakti?",
+      "choices": [
+        "Menjauh tepat dengan kecepatan cahaya",
+        "Mengorbitnya setiap tahun",
+        "Menyusut menjadi bintang",
+        "Bergerak mendekatinya"
+      ],
+      "answer": "Bergerak mendekatinya",
+      "aliases": [
+        "bergerak mendekatinya"
+      ],
+      "explanation": "Andromeda mendekati kita dan mungkin bergabung dengan Bima Sakti dalam miliaran tahun."
+    },
+    {
+      "id": "TSPACE-0057",
+      "no": 57,
+      "concept": "space:large-magellanic-cloud-satellite",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "Awan Magellan Besar paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Galaksi satelit Bima Sakti",
+        "Nebula di dalam Matahari",
+        "Gugus bintang di Orion",
+        "Planet di sistem lain"
+      ],
+      "answer": "Galaksi satelit Bima Sakti",
+      "aliases": [
+        "galaksi satelit bima sakti"
+      ],
+      "explanation": "Awan Magellan Besar adalah galaksi katai pendamping Bima Sakti."
+    },
+    {
+      "id": "TSPACE-0058",
+      "no": 58,
+      "concept": "space:milky-way-barred-spiral",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "Apa bentuk galaksi Bima Sakti?",
+      "choices": [
+        "Berbentuk elips",
+        "Spiral berpalang",
+        "Hanya awan tak beraturan",
+        "Cincin tanpa pusat"
+      ],
+      "answer": "Spiral berpalang",
+      "aliases": [
+        "spiral berpalang"
+      ],
+      "explanation": "Bima Sakti adalah galaksi spiral berpalang."
+    },
+    {
+      "id": "TSPACE-0059",
+      "no": 59,
+      "concept": "space:sagittarius-a-star-black-hole",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "galaxies",
+        "black-holes"
+      ],
+      "prompt": "Apa yang berada di pusat Bima Sakti?",
+      "choices": [
+        "Katai putih raksasa",
+        "Bintang biru muda",
+        "Lubang hitam supermasif, Sagittarius A*",
+        "Ruang hampa"
+      ],
+      "answer": "Lubang hitam supermasif, Sagittarius A*",
+      "aliases": [
+        "lubang hitam supermasif, sagittarius a*"
+      ],
+      "explanation": "Sagittarius A* adalah lubang hitam supermasif di pusat Bima Sakti."
+    },
+    {
+      "id": "TSPACE-0060",
+      "no": 60,
+      "concept": "space:orion-nebula-star-forming",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nebulae"
+      ],
+      "prompt": "Nebula Orion terkenal sebagai wilayah tempat apa terjadi?",
+      "choices": [
+        "Planet hancur",
+        "Lubang hitam menguap",
+        "Komet ditangkap",
+        "Bintang baru terbentuk"
+      ],
+      "answer": "Bintang baru terbentuk",
+      "aliases": [
+        "bintang baru terbentuk"
+      ],
+      "explanation": "Nebula Orion adalah tempat kelahiran bintang yang dekat."
+    },
+    {
+      "id": "TSPACE-0061",
+      "no": 61,
+      "concept": "space:crab-nebula-supernova-1054",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nebulae",
+        "history"
+      ],
+      "prompt": "Nebula Kepiting adalah sisa supernova yang tercatat pada tahun berapa?",
+      "choices": [
+        "1054",
+        "1604",
+        "1885",
+        "1987"
+      ],
+      "answer": "1054",
+      "aliases": [
+        "1054"
+      ],
+      "explanation": "Astronom Tiongkok mencatat supernova Kepiting pada 1054."
+    },
+    {
+      "id": "TSPACE-0062",
+      "no": 62,
+      "concept": "space:pillars-of-creation-eagle",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "nebulae"
+      ],
+      "prompt": "Pilar Penciptaan adalah bagian dari nebula apa?",
+      "choices": [
+        "Nebula Orion",
+        "Nebula Elang",
+        "Nebula Cincin",
+        "Nebula Laguna"
+      ],
+      "answer": "Nebula Elang",
+      "aliases": [
+        "nebula elang"
+      ],
+      "explanation": "Hubble dan Webb memotret Pilar Penciptaan di Nebula Elang."
+    },
+    {
+      "id": "TSPACE-0063",
+      "no": 63,
+      "concept": "space:ring-nebula-planetary-nebula",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "nebulae"
+      ],
+      "prompt": "Nebula Cincin di Lyra adalah contoh apa?",
+      "choices": [
+        "Sisa supernova",
+        "Gugus bola",
+        "Nebula planet",
+        "Galaksi"
+      ],
+      "answer": "Nebula planet",
+      "aliases": [
+        "nebula planet"
+      ],
+      "explanation": "Nebula planet adalah gas yang dilepas bintang mirip Matahari yang sekarat; namanya historis."
+    },
+    {
+      "id": "TSPACE-0064",
+      "no": 64,
+      "concept": "space:pleiades-seven-sisters-taurus",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "stars",
+        "constellations"
+      ],
+      "prompt": "Gugus bintang Pleiades, Tujuh Saudari, berada di rasi apa?",
+      "choices": [
+        "Gemini",
+        "Leo",
+        "Perseus",
+        "Taurus"
+      ],
+      "answer": "Taurus",
+      "aliases": [
+        "taurus"
+      ],
+      "explanation": "Pleiades biru yang muda bersinar di Taurus."
+    },
+    {
+      "id": "TSPACE-0065",
+      "no": 65,
+      "concept": "space:globular-cluster-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "stars",
+        "galaxies"
+      ],
+      "prompt": "Apa itu gugus bola?",
+      "choices": [
+        "Kumpulan padat bintang-bintang tua berbentuk bola",
+        "Gugus galaksi",
+        "Cincin asteroid",
+        "Awan gas tanpa bintang"
+      ],
+      "answer": "Kumpulan padat bintang-bintang tua berbentuk bola",
+      "aliases": [
+        "kumpulan padat bintang-bintang tua berbentuk bola"
+      ],
+      "explanation": "Gugus bola memadatkan ratusan ribu bintang tua dalam bentuk bola."
+    },
+    {
+      "id": "TSPACE-0066",
+      "no": 66,
+      "concept": "space:ecliptic-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronomy"
+      ],
+      "prompt": "Apa itu ekliptika?",
+      "choices": [
+        "Bayangan Bulan di Bumi",
+        "Lintasan semu tahunan Matahari di langit",
+        "Tepi Bima Sakti",
+        "Khatulistiwa Bumi yang diperpanjang ke angkasa"
+      ],
+      "answer": "Lintasan semu tahunan Matahari di langit",
+      "aliases": [
+        "lintasan semu tahunan matahari di langit"
+      ],
+      "explanation": "Ekliptika adalah bidang orbit Bumi yang diproyeksikan ke langit."
+    },
+    {
+      "id": "TSPACE-0067",
+      "no": 67,
+      "concept": "space:lunar-eclipse-earth-shadow",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronomy",
+        "moon"
+      ],
+      "prompt": "Selama gerhana Bulan total, Bulan melewati apa?",
+      "choices": [
+        "Korona Matahari",
+        "Bayangan Mars",
+        "Bayangan Bumi",
+        "Ekor komet"
+      ],
+      "answer": "Bayangan Bumi",
+      "aliases": [
+        "bayangan bumi"
+      ],
+      "explanation": "Bayangan Bumi jatuh ke Bulan selama gerhana Bulan."
+    },
+    {
+      "id": "TSPACE-0068",
+      "no": 68,
+      "concept": "space:tidal-locking-moon-same-face",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "moon",
+        "astronomy"
+      ],
+      "prompt": "Mengapa kita selalu melihat hampir sisi Bulan yang sama?",
+      "choices": [
+        "Ia tidak berputar sama sekali",
+        "Awan Bumi menyembunyikan sisanya",
+        "Matahari hanya menyinari satu sisi selamanya",
+        "Ia berputar sekali per orbit, terkunci pasang surut"
+      ],
+      "answer": "Ia berputar sekali per orbit, terkunci pasang surut",
+      "aliases": [
+        "ia berputar sekali per orbit, terkunci pasang surut"
+      ],
+      "explanation": "Penguncian pasang surut membuat periode rotasi Bulan sama dengan periode orbitnya."
+    },
+    {
+      "id": "TSPACE-0069",
+      "no": 69,
+      "concept": "space:quasar-active-galactic-nucleus",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "galaxies"
+      ],
+      "prompt": "Apa yang memberi tenaga cahaya terang kuasar?",
+      "choices": [
+        "Gas yang jatuh ke lubang hitam supermasif",
+        "Bintang raksasa yang meledak setiap hari",
+        "Gugus katai putih",
+        "Sinar matahari yang dipantulkan"
+      ],
+      "answer": "Gas yang jatuh ke lubang hitam supermasif",
+      "aliases": [
+        "gas yang jatuh ke lubang hitam supermasif"
+      ],
+      "explanation": "Kuasar adalah inti galaksi aktif yang diberi makan gas yang jatuh."
+    },
+    {
+      "id": "TSPACE-0070",
+      "no": 70,
+      "concept": "space:redshift-expanding-universe",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "cosmology"
+      ],
+      "prompt": "Pergeseran merah galaksi jauh adalah bukti bahwa alam semesta bagaimana?",
+      "choices": [
+        "Menyusut",
+        "Mengembang",
+        "Benar-benar diam",
+        "Berputar mengelilingi Bumi"
+      ],
+      "answer": "Mengembang",
+      "aliases": [
+        "mengembang"
+      ],
+      "explanation": "Cahaya dari galaksi yang menjauh teregang ke panjang gelombang yang lebih panjang dan merah."
+    },
+    {
+      "id": "TSPACE-0071",
+      "no": 71,
+      "concept": "space:cosmic-microwave-background",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "cosmology"
+      ],
+      "prompt": "Latar belakang gelombang mikro kosmik paling tepat digambarkan sebagai apa?",
+      "choices": [
+        "Derau radio dari Bumi",
+        "Cahaya dari bintang terdekat",
+        "Radiasi panas sisa dari alam semesta awal",
+        "Panas dari permukaan Matahari"
+      ],
+      "answer": "Radiasi panas sisa dari alam semesta awal",
+      "aliases": [
+        "radiasi panas sisa dari alam semesta awal"
+      ],
+      "explanation": "CMB adalah cahaya sisa yang telah mendingin dari alam semesta awal yang panas."
+    },
+    {
+      "id": "TSPACE-0072",
+      "no": 72,
+      "concept": "space:dark-matter-evidence",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "cosmology"
+      ],
+      "prompt": "Pengamatan klasik apa yang menunjukkan adanya materi gelap?",
+      "choices": [
+        "Ia bersinar terang di teleskop",
+        "Ia menghalangi semua sinar matahari",
+        "Ia diambil sampelnya oleh wahana",
+        "Galaksi berputar seolah mengandung massa jauh lebih banyak daripada yang terlihat"
+      ],
+      "answer": "Galaksi berputar seolah mengandung massa jauh lebih banyak daripada yang terlihat",
+      "aliases": [
+        "galaksi berputar seolah mengandung massa jauh lebih banyak daripada yang terlihat"
+      ],
+      "explanation": "Kurva rotasi galaksi menunjukkan massa tak terlihat yang disebut materi gelap."
+    },
+    {
+      "id": "TSPACE-0073",
+      "no": 73,
+      "concept": "space:hubble-launched-1990",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "telescopes",
+        "missions"
+      ],
+      "prompt": "Pada tahun berapa Teleskop Antariksa Hubble diluncurkan?",
+      "choices": [
+        "1990",
+        "1981",
+        "2000",
+        "2011"
+      ],
+      "answer": "1990",
+      "aliases": [
+        "1990"
+      ],
+      "explanation": "Hubble dilepas dari pesawat ulang-alik Discovery pada 1990."
+    },
+    {
+      "id": "TSPACE-0074",
+      "no": 74,
+      "concept": "space:webb-launched-2021",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "telescopes",
+        "missions"
+      ],
+      "prompt": "Pada tahun berapa Teleskop Antariksa James Webb diluncurkan?",
+      "choices": [
+        "2016",
+        "2021",
+        "2011",
+        "2024"
+      ],
+      "answer": "2021",
+      "aliases": [
+        "2021"
+      ],
+      "explanation": "Webb diluncurkan pada Hari Natal 2021 dengan Ariane 5."
+    },
+    {
+      "id": "TSPACE-0075",
+      "no": 75,
+      "concept": "space:webb-infrared-l2",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "Teleskop Antariksa James Webb terutama mengamati cahaya jenis apa, dari dekat titik L2 Matahari-Bumi?",
+      "choices": [
+        "Hanya cahaya tampak",
+        "Radio",
+        "Inframerah",
+        "Sinar gamma"
+      ],
+      "answer": "Inframerah",
+      "aliases": [
+        "inframerah"
+      ],
+      "explanation": "Mata inframerah dingin Webb mempelajari galaksi awal dan atmosfer eksoplanet."
+    },
+    {
+      "id": "TSPACE-0076",
+      "no": 76,
+      "concept": "space:chandra-xray-observatory",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "Observatorium Chandra NASA dirancang untuk mendeteksi apa?",
+      "choices": [
+        "Gelombang radio",
+        "Neutrino",
+        "Gelombang gravitasi",
+        "Sinar-X"
+      ],
+      "answer": "Sinar-X",
+      "aliases": [
+        "sinar-x"
+      ],
+      "explanation": "Chandra adalah teleskop sinar-X yang diluncurkan pada 1999."
+    },
+    {
+      "id": "TSPACE-0077",
+      "no": 77,
+      "concept": "space:kepler-transit-exoplanets",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes",
+        "exoplanets"
+      ],
+      "prompt": "Bagaimana teleskop antariksa Kepler menemukan sebagian besar eksoplanetnya?",
+      "choices": [
+        "Dengan melihat bintang meredup saat planet melintas di depannya",
+        "Dengan memotret planet langsung",
+        "Dengan mendengarkan sinyal radio",
+        "Dengan mengukur bayangan planet di Bulan"
+      ],
+      "answer": "Dengan melihat bintang meredup saat planet melintas di depannya",
+      "aliases": [
+        "dengan melihat bintang meredup saat planet melintas di depannya"
+      ],
+      "explanation": "Kepler memakai metode transit pada lebih dari 150.000 bintang."
+    },
+    {
+      "id": "TSPACE-0078",
+      "no": 78,
+      "concept": "space:tess-exoplanet-survey",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes",
+        "exoplanets"
+      ],
+      "prompt": "Apa tugas utama satelit TESS NASA yang diluncurkan pada 2018?",
+      "choices": [
+        "Memetakan Bulan",
+        "Mencari eksoplanet transit pada bintang-bintang terang yang relatif dekat",
+        "Mempelajari cincin Saturnus",
+        "Mengukur lautan Bumi"
+      ],
+      "answer": "Mencari eksoplanet transit pada bintang-bintang terang yang relatif dekat",
+      "aliases": [
+        "mencari eksoplanet transit pada bintang-bintang terang yang relatif dekat"
+      ],
+      "explanation": "TESS menyurvei hampir seluruh langit untuk transit eksoplanet."
+    },
+    {
+      "id": "TSPACE-0079",
+      "no": 79,
+      "concept": "space:gaia-astrometry-esa",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes",
+        "agencies"
+      ],
+      "prompt": "Misi Gaia ESA terkenal karena mengukur apa dengan presisi tinggi?",
+      "choices": [
+        "Suhu lautan",
+        "Cuaca Mars",
+        "Posisi dan gerak lebih dari satu miliar bintang",
+        "Kecepatan angin matahari"
+      ],
+      "answer": "Posisi dan gerak lebih dari satu miliar bintang",
+      "aliases": [
+        "posisi dan gerak lebih dari satu miliar bintang"
+      ],
+      "explanation": "Gaia membuat peta 3D Bima Sakti dari astrometri bintang."
+    },
+    {
+      "id": "TSPACE-0080",
+      "no": 80,
+      "concept": "space:alma-atacama-radio",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "Observatorium ALMA di Gurun Atacama, Chili, mengamati langit menggunakan apa?",
+      "choices": [
+        "Satu cermin raksasa",
+        "Balon",
+        "Detektor bawah tanah",
+        "Susunan antena radio"
+      ],
+      "answer": "Susunan antena radio",
+      "aliases": [
+        "susunan antena radio"
+      ],
+      "explanation": "66 antena ALMA bekerja bersama sebagai satu teleskop gelombang milimeter."
+    },
+    {
+      "id": "TSPACE-0081",
+      "no": 81,
+      "concept": "space:keck-twin-telescopes-mauna-kea",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "Teleskop kembar Keck 10 meter berdiri di gunung Hawaii mana?",
+      "choices": [
+        "Mauna Kea",
+        "Mauna Loa",
+        "Haleakala",
+        "Kilauea"
+      ],
+      "answer": "Mauna Kea",
+      "aliases": [
+        "mauna kea"
+      ],
+      "explanation": "Puncak Mauna Kea menjadi tempat Observatorium Keck."
+    },
+    {
+      "id": "TSPACE-0082",
+      "no": 82,
+      "concept": "space:arecibo-collapse-2020",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes",
+        "history"
+      ],
+      "prompt": "Teleskop radio raksasa Arecibo di Puerto Riko runtuh pada tahun berapa?",
+      "choices": [
+        "2010",
+        "2020",
+        "2005",
+        "1999"
+      ],
+      "answer": "2020",
+      "aliases": [
+        "2020"
+      ],
+      "explanation": "Platform penerima Arecibo runtuh ke piringan 305 meternya pada Desember 2020 setelah kabelnya gagal."
+    },
+    {
+      "id": "TSPACE-0083",
+      "no": 83,
+      "concept": "space:fast-china-500-metre-dish",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "telescopes"
+      ],
+      "prompt": "FAST, teleskop radio berbentuk piringan 500 meter, berada di negara mana?",
+      "choices": [
+        "India",
+        "Australia",
+        "Tiongkok",
+        "Afrika Selatan"
+      ],
+      "answer": "Tiongkok",
+      "aliases": [
+        "tiongkok"
+      ],
+      "explanation": "FAST Tiongkok adalah teleskop radio bukaan penuh terbesar di dunia."
+    },
+    {
+      "id": "TSPACE-0084",
+      "no": 84,
+      "concept": "space:event-horizon-telescope-m87-2019",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "telescopes",
+        "black-holes"
+      ],
+      "prompt": "Pada 2019, Event Horizon Telescope merilis gambar pertama apa?",
+      "choices": [
+        "Planet di luar Bima Sakti",
+        "Permukaan bintang neutron",
+        "Materi gelap",
+        "Bayangan lubang hitam di galaksi M87"
+      ],
+      "answer": "Bayangan lubang hitam di galaksi M87",
+      "aliases": [
+        "bayangan lubang hitam di galaksi m87"
+      ],
+      "explanation": "Gambar cincin oranye itu menunjukkan lubang hitam supermasif M87."
+    },
+    {
+      "id": "TSPACE-0085",
+      "no": 85,
+      "concept": "space:voyager-1-interstellar-2012",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Wahana mana yang pertama memasuki ruang antarbintang, pada 2012?",
+      "choices": [
+        "Voyager 1",
+        "Voyager 2",
+        "Pioneer 10",
+        "New Horizons"
+      ],
+      "answer": "Voyager 1",
+      "aliases": [
+        "voyager 1"
+      ],
+      "explanation": "Voyager 1 melewati heliopause pada 2012."
+    },
+    {
+      "id": "TSPACE-0086",
+      "no": 86,
+      "concept": "space:voyager-golden-record",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Apa yang dibawa kedua wahana Voyager sebagai pesan dari Bumi?",
+      "choices": [
+        "Bendera Perserikatan Bangsa-Bangsa",
+        "Piringan Emas berisi suara dan gambar",
+        "Sebotol air laut",
+        "Ensiklopedia cetak"
+      ],
+      "answer": "Piringan Emas berisi suara dan gambar",
+      "aliases": [
+        "piringan emas berisi suara dan gambar"
+      ],
+      "explanation": "Piringan Emas membawa salam, musik, dan gambar Bumi."
+    },
+    {
+      "id": "TSPACE-0087",
+      "no": 87,
+      "concept": "space:pioneer-10-jupiter-flyby-1973",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Wahana mana yang pertama terbang melewati Jupiter, pada 1973?",
+      "choices": [
+        "Pioneer 11",
+        "Voyager 1",
+        "Pioneer 10",
+        "Galileo"
+      ],
+      "answer": "Pioneer 10",
+      "aliases": [
+        "pioneer 10"
+      ],
+      "explanation": "Pioneer 10 melakukan terbang lintas Jupiter pertama pada Desember 1973."
+    },
+    {
+      "id": "TSPACE-0088",
+      "no": 88,
+      "concept": "space:new-horizons-pluto-2015",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Wahana mana yang terbang melewati Pluto pada 2015?",
+      "choices": [
+        "Cassini",
+        "Dawn",
+        "Rosetta",
+        "New Horizons"
+      ],
+      "answer": "New Horizons",
+      "aliases": [
+        "new horizons"
+      ],
+      "explanation": "New Horizons mengungkap wilayah terang berbentuk hati di Pluto pada 2015."
+    },
+    {
+      "id": "TSPACE-0089",
+      "no": 89,
+      "concept": "space:cassini-huygens-titan-2005",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Wahana Huygens ESA mendarat di Titan pada 2005 setelah bepergian dengan pengorbit mana?",
+      "choices": [
+        "Cassini",
+        "Galileo",
+        "Juno",
+        "Magellan"
+      ],
+      "answer": "Cassini",
+      "aliases": [
+        "cassini"
+      ],
+      "explanation": "Cassini membawa Huygens ke sistem Saturnus."
+    },
+    {
+      "id": "TSPACE-0090",
+      "no": 90,
+      "concept": "space:juno-jupiter-polar-orbit-2016",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Wahana Juno NASA yang tiba pada 2016 dikirim untuk mengorbit planet apa?",
+      "choices": [
+        "Saturnus",
+        "Jupiter",
+        "Neptunus",
+        "Venus"
+      ],
+      "answer": "Jupiter",
+      "aliases": [
+        "jupiter"
+      ],
+      "explanation": "Juno mempelajari interior dan medan magnet Jupiter dari orbit kutub."
+    },
+    {
+      "id": "TSPACE-0091",
+      "no": 91,
+      "concept": "space:galileo-jupiter-orbiter-1995",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Wahana mana yang pertama mengorbit Jupiter, pada 1995?",
+      "choices": [
+        "Juno",
+        "Ulysses",
+        "Galileo",
+        "Cassini"
+      ],
+      "answer": "Galileo",
+      "aliases": [
+        "galileo"
+      ],
+      "explanation": "Galileo memasuki orbit Jupiter pada Desember 1995."
+    },
+    {
+      "id": "TSPACE-0092",
+      "no": 92,
+      "concept": "space:magellan-venus-radar-mapping",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Wahana Magellan NASA memetakan permukaan planet apa dengan radar pada 1990-an?",
+      "choices": [
+        "Mars",
+        "Merkurius",
+        "Pluto",
+        "Venus"
+      ],
+      "answer": "Venus",
+      "aliases": [
+        "venus"
+      ],
+      "explanation": "Radar Magellan menembus awan tebal Venus."
+    },
+    {
+      "id": "TSPACE-0093",
+      "no": 93,
+      "concept": "space:messenger-mercury-orbit-2011",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "MESSENGER menjadi wahana pertama yang mengorbit planet apa, pada 2011?",
+      "choices": [
+        "Merkurius",
+        "Venus",
+        "Mars",
+        "Neptunus"
+      ],
+      "answer": "Merkurius",
+      "aliases": [
+        "merkurius"
+      ],
+      "explanation": "MESSENGER mengorbit Merkurius dari 2011 sampai 2015."
+    },
+    {
+      "id": "TSPACE-0094",
+      "no": 94,
+      "concept": "space:parker-solar-probe-corona",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "sun"
+      ],
+      "prompt": "Wahana Parker Solar Probe NASA yang diluncurkan pada 2018 dirancang terbang melalui bagian atmosfer Matahari mana?",
+      "choices": [
+        "Permukaan fotosfer",
+        "Korona",
+        "Inti",
+        "Hanya kromosfer"
+      ],
+      "answer": "Korona",
+      "aliases": [
+        "korona"
+      ],
+      "explanation": "Parker berulang kali menyelam melalui korona Matahari."
+    },
+    {
+      "id": "TSPACE-0095",
+      "no": 95,
+      "concept": "space:curiosity-gale-crater-2012",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "Penjelajah Curiosity NASA mendarat di kawah Mars mana pada 2012?",
+      "choices": [
+        "Kawah Jezero",
+        "Kawah Gusev",
+        "Kawah Gale",
+        "Kawah Endeavour"
+      ],
+      "answer": "Kawah Gale",
+      "aliases": [
+        "kawah gale"
+      ],
+      "explanation": "Curiosity menjelajahi Kawah Gale dan gunung berlapis batuan di dalamnya."
+    },
+    {
+      "id": "TSPACE-0096",
+      "no": 96,
+      "concept": "space:perseverance-jezero-ingenuity-2021",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "Helikopter mana yang melakukan penerbangan bertenaga pertama di planet lain, pada 2021?",
+      "choices": [
+        "Dragonfly",
+        "Sojourner",
+        "Opportunity",
+        "Ingenuity"
+      ],
+      "answer": "Ingenuity",
+      "aliases": [
+        "ingenuity"
+      ],
+      "explanation": "Ingenuity terbang di Mars bersama penjelajah Perseverance."
+    },
+    {
+      "id": "TSPACE-0097",
+      "no": 97,
+      "concept": "space:pathfinder-sojourner-1997",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "Apa nama penjelajah kecil yang diantar ke Mars oleh Pathfinder pada 1997?",
+      "choices": [
+        "Sojourner",
+        "Spirit",
+        "Curiosity",
+        "Perseverance"
+      ],
+      "answer": "Sojourner",
+      "aliases": [
+        "sojourner"
+      ],
+      "explanation": "Sojourner adalah penjelajah Mars pertama yang berhasil."
+    },
+    {
+      "id": "TSPACE-0098",
+      "no": 98,
+      "concept": "space:viking-1-mars-landing-1976",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "mars"
+      ],
+      "prompt": "Pendarat NASA mana yang pertama berhasil mendarat di Mars, pada 1976?",
+      "choices": [
+        "Mariner 9",
+        "Viking 1",
+        "Pathfinder",
+        "Phoenix"
+      ],
+      "answer": "Viking 1",
+      "aliases": [
+        "viking 1"
+      ],
+      "explanation": "Viking 1 mendarat di Mars pada Juli 1976."
+    },
+    {
+      "id": "TSPACE-0099",
+      "no": 99,
+      "concept": "space:mariner-4-mars-flyby-1965",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Wahana mana yang mengirim foto jarak dekat Mars pertama, pada 1965?",
+      "choices": [
+        "Mariner 2",
+        "Viking 1",
+        "Mariner 4",
+        "Mars Global Surveyor"
+      ],
+      "answer": "Mariner 4",
+      "aliases": [
+        "mariner 4"
+      ],
+      "explanation": "Mariner 4 memotret permukaan Mars yang berkawah pada 1965."
+    },
+    {
+      "id": "TSPACE-0100",
+      "no": 100,
+      "concept": "space:luna-9-first-soft-moon-landing-1966",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "Wahana mana yang melakukan pendaratan lunak pertama di Bulan, pada 1966?",
+      "choices": [
+        "Surveyor 1",
+        "Apollo 11",
+        "Ranger 9",
+        "Luna 9"
+      ],
+      "answer": "Luna 9",
+      "aliases": [
+        "luna 9"
+      ],
+      "explanation": "Luna 9 Soviet mendarat lunak di Bulan pada Februari 1966."
+    },
+    {
+      "id": "TSPACE-0101",
+      "no": 101,
+      "concept": "space:chandrayaan-3-south-pole-2023",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "Pencapaian pertama apa yang diraih Chandrayaan-3 India pada 2023?",
+      "choices": [
+        "Pendaratan berhasil pertama di dekat kutub selatan Bulan",
+        "Orbit Bulan pertama",
+        "Pengembalian sampel Bulan pertama",
+        "Pendaratan Bulan berawak pertama"
+      ],
+      "answer": "Pendaratan berhasil pertama di dekat kutub selatan Bulan",
+      "aliases": [
+        "pendaratan berhasil pertama di dekat kutub selatan bulan"
+      ],
+      "explanation": "Chandrayaan-3 mendarat di wilayah kutub selatan Bulan pada Agustus 2023."
+    },
+    {
+      "id": "TSPACE-0102",
+      "no": 102,
+      "concept": "space:change-4-far-side-landing-2019",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "Pencapaian pertama apa yang diraih Chang'e 4 Tiongkok pada 2019?",
+      "choices": [
+        "Pendaratan di Mars",
+        "Pendaratan pertama di sisi jauh Bulan",
+        "Pengembalian sampel dari asteroid",
+        "Stasiun antariksa berawak"
+      ],
+      "answer": "Pendaratan pertama di sisi jauh Bulan",
+      "aliases": [
+        "pendaratan pertama di sisi jauh bulan"
+      ],
+      "explanation": "Chang'e 4 mendarat di kawah Von Karman di sisi jauh pada Januari 2019."
+    },
+    {
+      "id": "TSPACE-0103",
+      "no": 103,
+      "concept": "space:hayabusa2-ryugu-samples-2020",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "Hayabusa2 Jepang mengembalikan sampel ke Bumi pada 2020 dari asteroid mana?",
+      "choices": [
+        "Bennu",
+        "Itokawa",
+        "Ryugu",
+        "Eros"
+      ],
+      "answer": "Ryugu",
+      "aliases": [
+        "ryugu"
+      ],
+      "explanation": "Hayabusa2 mengambil sampel asteroid Ryugu yang kaya karbon."
+    },
+    {
+      "id": "TSPACE-0104",
+      "no": 104,
+      "concept": "space:osiris-rex-bennu-sample-2023",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "OSIRIS-REx NASA mengantar sampel pada 2023 dari asteroid mana?",
+      "choices": [
+        "Ryugu",
+        "Vesta",
+        "Ceres",
+        "Bennu"
+      ],
+      "answer": "Bennu",
+      "aliases": [
+        "bennu"
+      ],
+      "explanation": "OSIRIS-REx mengumpulkan material dari Bennu pada 2020 dan mengembalikannya pada 2023."
+    },
+    {
+      "id": "TSPACE-0105",
+      "no": 105,
+      "concept": "space:rosetta-philae-comet-2014",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "comets"
+      ],
+      "prompt": "Pendarat Philae ESA mendarat pada 2014 di objek jenis apa?",
+      "choices": [
+        "Komet",
+        "Bulan Jupiter",
+        "Asteroid dekat Bumi",
+        "Mars"
+      ],
+      "answer": "Komet",
+      "aliases": [
+        "komet"
+      ],
+      "explanation": "Philae mendarat di komet 67P setelah menumpang Rosetta."
+    },
+    {
+      "id": "TSPACE-0106",
+      "no": 106,
+      "concept": "space:dawn-ceres-vesta",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions"
+      ],
+      "prompt": "Wahana Dawn NASA mengorbit dua benda langit apa di sabuk asteroid?",
+      "choices": [
+        "Eros dan Itokawa",
+        "Vesta dan Ceres",
+        "Pallas dan Hygiea",
+        "Bennu dan Ryugu"
+      ],
+      "answer": "Vesta dan Ceres",
+      "aliases": [
+        "vesta dan ceres"
+      ],
+      "explanation": "Dawn memakai propulsi ion untuk mengorbit Vesta, lalu Ceres."
+    },
+    {
+      "id": "TSPACE-0107",
+      "no": 107,
+      "concept": "space:dart-dimorphos-impact-2022",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "Misi DART NASA sengaja ditabrakkan ke Dimorphos pada 2022 untuk menguji apa?",
+      "choices": [
+        "Menambang asteroid",
+        "Mendaratkan astronaut",
+        "Mengubah orbit asteroid",
+        "Mencairkan es"
+      ],
+      "answer": "Mengubah orbit asteroid",
+      "aliases": [
+        "mengubah orbit asteroid"
+      ],
+      "explanation": "DART memperpendek orbit Dimorphos, membuktikan defleksi tumbukan kinetik berhasil."
+    },
+    {
+      "id": "TSPACE-0108",
+      "no": 108,
+      "concept": "space:artemis-1-orion-2022",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moon"
+      ],
+      "prompt": "Kapsul tanpa awak apa yang dikirim mengelilingi Bulan dalam Artemis I pada 2022?",
+      "choices": [
+        "Dragon",
+        "Starliner",
+        "Soyuz",
+        "Orion"
+      ],
+      "answer": "Orion",
+      "aliases": [
+        "orion"
+      ],
+      "explanation": "Orion terbang tanpa awak mengelilingi Bulan dalam Artemis I."
+    },
+    {
+      "id": "TSPACE-0109",
+      "no": 109,
+      "concept": "space:apollo-8-moon-orbit-1968",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Apollo 8 pada 1968 adalah misi berawak pertama yang melakukan apa?",
+      "choices": [
+        "Mengorbit Bulan",
+        "Mendarat di Bulan",
+        "Berlabuh di orbit Bumi",
+        "Mengunjungi stasiun antariksa"
+      ],
+      "answer": "Mengorbit Bulan",
+      "aliases": [
+        "mengorbit bulan"
+      ],
+      "explanation": "Awak Apollo 8 mengorbit Bulan pada malam Natal 1968."
+    },
+    {
+      "id": "TSPACE-0110",
+      "no": 110,
+      "concept": "space:apollo-13-return-1970",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "missions",
+        "history"
+      ],
+      "prompt": "Apollo 13 pada 1970 terkenal karena apa?",
+      "choices": [
+        "Pendaratan Bulan pertama",
+        "Memulangkan awaknya dengan selamat setelah tangki oksigen meledak",
+        "Spacewalk pertama",
+        "Melepas Hubble"
+      ],
+      "answer": "Memulangkan awaknya dengan selamat setelah tangki oksigen meledak",
+      "aliases": [
+        "memulangkan awaknya dengan selamat setelah tangki oksigen meledak"
+      ],
+      "explanation": "Ledakan memaksa Apollo 13 memutari Bulan dan pulang."
+    },
+    {
+      "id": "TSPACE-0111",
+      "no": 111,
+      "concept": "space:gagarin-vostok-1-1961",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa manusia pertama di luar angkasa, pada 1961?",
+      "choices": [
+        "Alan Shepard",
+        "John Glenn",
+        "Yuri Gagarin",
+        "Gherman Titov"
+      ],
+      "answer": "Yuri Gagarin",
+      "aliases": [
+        "yuri gagarin"
+      ],
+      "explanation": "Yuri Gagarin mengorbit Bumi dengan Vostok 1 pada April 1961."
+    },
+    {
+      "id": "TSPACE-0112",
+      "no": 112,
+      "concept": "space:tereshkova-first-woman-1963",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa perempuan pertama di luar angkasa, pada 1963?",
+      "choices": [
+        "Sally Ride",
+        "Mae Jemison",
+        "Yelena Serova",
+        "Valentina Tereshkova"
+      ],
+      "answer": "Valentina Tereshkova",
+      "aliases": [
+        "valentina tereshkova"
+      ],
+      "explanation": "Valentina Tereshkova terbang dengan Vostok 6 pada 1963."
+    },
+    {
+      "id": "TSPACE-0113",
+      "no": 113,
+      "concept": "space:guion-bluford-first-african-american-1983",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa orang Afrika-Amerika pertama yang pergi ke luar angkasa, dengan pesawat ulang-alik Challenger pada 1983?",
+      "choices": [
+        "Frederick Gregory",
+        "Guion Bluford",
+        "Ronald McNair",
+        "Charles Bolden"
+      ],
+      "answer": "Guion Bluford",
+      "aliases": [
+        "guion bluford"
+      ],
+      "explanation": "Guion Bluford terbang sebagai spesialis misi dalam misi STS-8 Challenger pada Agustus 1983."
+    },
+    {
+      "id": "TSPACE-0114",
+      "no": 114,
+      "concept": "space:alan-shepard-first-american-1961",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa orang Amerika pertama di luar angkasa, dalam penerbangan suborbital pada 1961?",
+      "choices": [
+        "John Glenn",
+        "Alan Shepard",
+        "Gus Grissom",
+        "Scott Carpenter"
+      ],
+      "answer": "Alan Shepard",
+      "aliases": [
+        "alan shepard"
+      ],
+      "explanation": "Penerbangan Freedom 7 Alan Shepard berlangsung sekitar 15 menit pada Mei 1961."
+    },
+    {
+      "id": "TSPACE-0115",
+      "no": 115,
+      "concept": "space:john-glenn-orbit-1962",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa orang Amerika pertama yang mengorbit Bumi, pada 1962?",
+      "choices": [
+        "Alan Shepard",
+        "Wally Schirra",
+        "John Glenn",
+        "Gordon Cooper"
+      ],
+      "answer": "John Glenn",
+      "aliases": [
+        "john glenn"
+      ],
+      "explanation": "John Glenn mengelilingi Bumi tiga kali dengan Friendship 7 pada 1962."
+    },
+    {
+      "id": "TSPACE-0116",
+      "no": 116,
+      "concept": "space:michael-collins-apollo-11-command",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "moon"
+      ],
+      "prompt": "Astronaut Apollo 11 mana yang tetap di orbit Bulan saat dua lainnya mendarat?",
+      "choices": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Jim Lovell",
+        "Michael Collins"
+      ],
+      "answer": "Michael Collins",
+      "aliases": [
+        "michael collins"
+      ],
+      "explanation": "Michael Collins menerbangkan modul komando Columbia sendirian mengelilingi Bulan."
+    },
+    {
+      "id": "TSPACE-0117",
+      "no": 117,
+      "concept": "space:sally-ride-first-american-woman-1983",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa perempuan Amerika pertama di luar angkasa, pada 1983?",
+      "choices": [
+        "Sally Ride",
+        "Judith Resnik",
+        "Kathryn Sullivan",
+        "Eileen Collins"
+      ],
+      "answer": "Sally Ride",
+      "aliases": [
+        "sally ride"
+      ],
+      "explanation": "Sally Ride terbang dengan Challenger pada Juni 1983."
+    },
+    {
+      "id": "TSPACE-0118",
+      "no": 118,
+      "concept": "space:mae-jemison-1992",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Mae Jemison menjadi perempuan kulit hitam pertama di luar angkasa pada tahun berapa?",
+      "choices": [
+        "1983",
+        "1992",
+        "1998",
+        "2006"
+      ],
+      "answer": "1992",
+      "aliases": [
+        "1992"
+      ],
+      "explanation": "Mae Jemison terbang dengan Endeavour pada 1992."
+    },
+    {
+      "id": "TSPACE-0119",
+      "no": 119,
+      "concept": "space:yang-liwei-china-2003",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa warga negara Tiongkok pertama di luar angkasa, pada 2003?",
+      "choices": [
+        "Nie Haisheng",
+        "Fei Junlong",
+        "Yang Liwei",
+        "Zhai Zhigang"
+      ],
+      "answer": "Yang Liwei",
+      "aliases": [
+        "yang liwei"
+      ],
+      "explanation": "Yang Liwei mengorbit Bumi dengan Shenzhou 5 pada 2003."
+    },
+    {
+      "id": "TSPACE-0120",
+      "no": 120,
+      "concept": "space:rakesh-sharma-india-1984",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronauts",
+        "history"
+      ],
+      "prompt": "Siapa warga India pertama di luar angkasa, pada 1984?",
+      "choices": [
+        "Kalpana Chawla",
+        "Sunita Williams",
+        "Ravish Malhotra",
+        "Rakesh Sharma"
+      ],
+      "answer": "Rakesh Sharma",
+      "aliases": [
+        "rakesh sharma"
+      ],
+      "explanation": "Rakesh Sharma terbang ke Salyut 7 dengan Soyuz Soviet pada 1984."
+    },
+    {
+      "id": "TSPACE-0121",
+      "no": 121,
+      "concept": "space:iss-first-module-zarya-1998",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "Apa modul pertama Stasiun Antariksa Internasional yang diluncurkan pada 1998?",
+      "choices": [
+        "Zarya",
+        "Unity",
+        "Destiny",
+        "Harmony"
+      ],
+      "answer": "Zarya",
+      "aliases": [
+        "zarya"
+      ],
+      "explanation": "Modul Zarya Rusia memulai perakitan ISS pada November 1998."
+    },
+    {
+      "id": "TSPACE-0122",
+      "no": 122,
+      "concept": "space:mir-deorbited-2001",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "Stasiun antariksa Mir Rusia sengaja diarahkan masuk kembali ke atmosfer Bumi pada tahun berapa?",
+      "choices": [
+        "1991",
+        "2001",
+        "2011",
+        "1986"
+      ],
+      "answer": "2001",
+      "aliases": [
+        "2001"
+      ],
+      "explanation": "Mir masuk kembali atmosfer di atas Pasifik pada Maret 2001."
+    },
+    {
+      "id": "TSPACE-0123",
+      "no": 123,
+      "concept": "space:skylab-first-us-station-1973",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "Apa stasiun antariksa pertama AS yang diluncurkan pada 1973?",
+      "choices": [
+        "Salyut 1",
+        "Mir",
+        "Skylab",
+        "Freedom"
+      ],
+      "answer": "Skylab",
+      "aliases": [
+        "skylab"
+      ],
+      "explanation": "Skylab menampung tiga kru astronaut pada 1973 dan 1974."
+    },
+    {
+      "id": "TSPACE-0124",
+      "no": 124,
+      "concept": "space:tiangong-china-station",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "Tiangong adalah stasiun antariksa yang dioperasikan negara mana?",
+      "choices": [
+        "Jepang",
+        "India",
+        "Korea Selatan",
+        "Tiongkok"
+      ],
+      "answer": "Tiongkok",
+      "aliases": [
+        "tiongkok"
+      ],
+      "explanation": "Tahap pembangunan awal stasiun Tiangong Tiongkok selesai di orbit Bumi rendah pada 2022."
+    },
+    {
+      "id": "TSPACE-0125",
+      "no": 125,
+      "concept": "space:shuttle-columbia-first-flight-1981",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "Pesawat ulang-alik mana yang melakukan penerbangan pertama programnya pada 1981?",
+      "choices": [
+        "Columbia",
+        "Challenger",
+        "Discovery",
+        "Atlantis"
+      ],
+      "answer": "Columbia",
+      "aliases": [
+        "columbia"
+      ],
+      "explanation": "Columbia meluncur bersama John Young dan Robert Crippen pada April 1981."
+    },
+    {
+      "id": "TSPACE-0126",
+      "no": 126,
+      "concept": "space:sputnik-1-1957",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "Apa itu Sputnik 1 yang diluncurkan pada 1957?",
+      "choices": [
+        "Kapsul berawak pertama",
+        "Satelit buatan pertama",
+        "Wahana Bulan pertama",
+        "Stasiun antariksa pertama"
+      ],
+      "answer": "Satelit buatan pertama",
+      "aliases": [
+        "satelit buatan pertama"
+      ],
+      "explanation": "Sputnik 1 Soviet berbunyi bip dari orbit mulai Oktober 1957."
+    },
+    {
+      "id": "TSPACE-0127",
+      "no": 127,
+      "concept": "space:explorer-1-van-allen-1958",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "Satelit AS pertama, Explorer 1 pada 1958, membantu menemukan apa?",
+      "choices": [
+        "Lubang ozon",
+        "Cincin Saturnus",
+        "Sabuk radiasi Van Allen",
+        "Sabuk Kuiper"
+      ],
+      "answer": "Sabuk radiasi Van Allen",
+      "aliases": [
+        "sabuk radiasi van allen"
+      ],
+      "explanation": "Explorer 1 mendeteksi partikel bermuatan yang terperangkap di medan magnet Bumi."
+    },
+    {
+      "id": "TSPACE-0128",
+      "no": 128,
+      "concept": "space:nasa-founded-1958",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "agencies",
+        "history"
+      ],
+      "prompt": "Pada tahun berapa NASA didirikan?",
+      "choices": [
+        "1945",
+        "1961",
+        "1969",
+        "1958"
+      ],
+      "answer": "1958",
+      "aliases": [
+        "1958"
+      ],
+      "explanation": "NASA mulai beroperasi pada Oktober 1958."
+    },
+    {
+      "id": "TSPACE-0129",
+      "no": 129,
+      "concept": "space:esa-founded-1975",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "agencies",
+        "history"
+      ],
+      "prompt": "Badan Antariksa Eropa (ESA) didirikan pada tahun berapa?",
+      "choices": [
+        "1975",
+        "1958",
+        "1988",
+        "2000"
+      ],
+      "answer": "1975",
+      "aliases": [
+        "1975"
+      ],
+      "explanation": "ESA dibentuk pada 1975, berkantor pusat di Paris."
+    },
+    {
+      "id": "TSPACE-0130",
+      "no": 130,
+      "concept": "space:jaxa-japan-agency",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "agencies"
+      ],
+      "prompt": "JAXA adalah badan antariksa negara mana?",
+      "choices": [
+        "Korea Selatan",
+        "Jepang",
+        "Tiongkok",
+        "India"
+      ],
+      "answer": "Jepang",
+      "aliases": [
+        "jepang"
+      ],
+      "explanation": "JAXA adalah Badan Eksplorasi Antariksa Jepang."
+    },
+    {
+      "id": "TSPACE-0131",
+      "no": 131,
+      "concept": "space:isro-india-agency-1969",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "agencies",
+        "history"
+      ],
+      "prompt": "ISRO yang didirikan pada 1969 adalah badan antariksa negara mana?",
+      "choices": [
+        "Indonesia",
+        "Iran",
+        "India",
+        "Israel"
+      ],
+      "answer": "India",
+      "aliases": [
+        "india"
+      ],
+      "explanation": "ISRO adalah Organisasi Penelitian Antariksa India."
+    },
+    {
+      "id": "TSPACE-0132",
+      "no": 132,
+      "concept": "space:baikonur-kazakhstan",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "launch-sites"
+      ],
+      "prompt": "Kosmodrom Baikonur yang dipakai untuk peluncuran Soyuz berada di negara mana?",
+      "choices": [
+        "Rusia",
+        "Ukraina",
+        "Mongolia",
+        "Kazakhstan"
+      ],
+      "answer": "Kazakhstan",
+      "aliases": [
+        "kazakhstan"
+      ],
+      "explanation": "Baikonur berada di Kazakhstan dan disewa oleh Rusia dari Kazakhstan."
+    },
+    {
+      "id": "TSPACE-0133",
+      "no": 133,
+      "concept": "space:kourou-french-guiana-esa",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "launch-sites"
+      ],
+      "prompt": "Tempat peluncuran utama ESA di Kourou berada di wilayah mana?",
+      "choices": [
+        "Guyana Prancis",
+        "Brasil",
+        "Spanyol",
+        "Aljazair"
+      ],
+      "answer": "Guyana Prancis",
+      "aliases": [
+        "guyana prancis"
+      ],
+      "explanation": "Lokasi Kourou yang dekat khatulistiwa cocok untuk peluncuran Ariane."
+    },
+    {
+      "id": "TSPACE-0134",
+      "no": 134,
+      "concept": "space:tanegashima-japan-launch-site",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "launch-sites"
+      ],
+      "prompt": "Pusat Antariksa Tanegashima adalah tempat peluncuran utama negara mana?",
+      "choices": [
+        "Tiongkok",
+        "Jepang",
+        "Korea Selatan",
+        "Australia"
+      ],
+      "answer": "Jepang",
+      "aliases": [
+        "jepang"
+      ],
+      "explanation": "Jepang meluncurkan roket H3 dari pulau Tanegashima."
+    },
+    {
+      "id": "TSPACE-0135",
+      "no": 135,
+      "concept": "space:karman-line-100-km",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight"
+      ],
+      "prompt": "Garis Kármán, batas umum luar angkasa, berada di ketinggian kira-kira berapa?",
+      "choices": [
+        "10 kilometer",
+        "400 kilometer",
+        "100 kilometer",
+        "1.000 kilometer"
+      ],
+      "answer": "100 kilometer",
+      "aliases": [
+        "100 kilometer"
+      ],
+      "explanation": "Garis Kármán ditetapkan pada 100 km di atas permukaan laut."
+    },
+    {
+      "id": "TSPACE-0136",
+      "no": 136,
+      "concept": "space:earth-escape-velocity",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "physics"
+      ],
+      "prompt": "Kecepatan kira-kira berapa yang harus dicapai benda di permukaan Bumi untuk lepas sepenuhnya dari gravitasi Bumi?",
+      "choices": [
+        "7,9 kilometer per detik",
+        "3 kilometer per detik",
+        "42 kilometer per detik",
+        "11,2 kilometer per detik"
+      ],
+      "answer": "11,2 kilometer per detik",
+      "aliases": [
+        "11,2 kilometer per detik"
+      ],
+      "explanation": "Kecepatan lepas Bumi di permukaan sekitar 11,2 km/detik."
+    },
+    {
+      "id": "TSPACE-0137",
+      "no": 137,
+      "concept": "space:iss-altitude-400-km",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "spaceflight",
+        "stations"
+      ],
+      "prompt": "Kira-kira seberapa tinggi Stasiun Antariksa Internasional mengorbit di atas Bumi?",
+      "choices": [
+        "Sekitar 400 kilometer",
+        "Sekitar 100 kilometer",
+        "Sekitar 2.000 kilometer",
+        "Sekitar 36.000 kilometer"
+      ],
+      "answer": "Sekitar 400 kilometer",
+      "aliases": [
+        "sekitar 400 kilometer"
+      ],
+      "explanation": "ISS mengorbit pada ketinggian kira-kira 400 km."
+    },
+    {
+      "id": "TSPACE-0138",
+      "no": 138,
+      "concept": "space:geostationary-altitude",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight",
+        "satellites"
+      ],
+      "prompt": "Satelit geostasioner mengorbit pada ketinggian kira-kira berapa di atas khatulistiwa?",
+      "choices": [
+        "Sekitar 400 kilometer",
+        "Sekitar 35.786 kilometer",
+        "Sekitar 2.000 kilometer",
+        "Sekitar 100.000 kilometer"
+      ],
+      "answer": "Sekitar 35.786 kilometer",
+      "aliases": [
+        "sekitar 35.786 kilometer"
+      ],
+      "explanation": "Pada 35.786 km, periode satelit sama dengan rotasi Bumi."
+    },
+    {
+      "id": "TSPACE-0139",
+      "no": 139,
+      "concept": "space:tsiolkovsky-rocket-equation",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "spaceflight",
+        "history"
+      ],
+      "prompt": "Persamaan roket yang menghubungkan massa, kecepatan buang, dan perubahan kecepatan dinamai menurut siapa?",
+      "choices": [
+        "Robert Goddard",
+        "Wernher von Braun",
+        "Konstantin Tsiolkovsky",
+        "Sergei Korolev"
+      ],
+      "answer": "Konstantin Tsiolkovsky",
+      "aliases": [
+        "konstantin tsiolkovsky"
+      ],
+      "explanation": "Tsiolkovsky menurunkan persamaan roket pada 1903."
+    },
+    {
+      "id": "TSPACE-0140",
+      "no": 140,
+      "concept": "space:gravity-assist-maneuver",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "spaceflight"
+      ],
+      "prompt": "Apa fungsi manuver bantuan gravitasi bagi wahana antariksa?",
+      "choices": [
+        "Mematikan gravitasi",
+        "Menggandakan bahan bakarnya",
+        "Menghentikannya di antariksa dalam",
+        "Memakai gravitasi planet untuk mengubah kecepatan dan arah"
+      ],
+      "answer": "Memakai gravitasi planet untuk mengubah kecepatan dan arah",
+      "aliases": [
+        "memakai gravitasi planet untuk mengubah kecepatan dan arah"
+      ],
+      "explanation": "Bantuan gravitasi memungkinkan wahana memperoleh atau kehilangan energi dari gerak planet."
+    },
+    {
+      "id": "TSPACE-0141",
+      "no": 141,
+      "concept": "space:lagrange-point-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "astronomy",
+        "spaceflight"
+      ],
+      "prompt": "Titik Lagrange adalah posisi tempat apa yang benar?",
+      "choices": [
+        "Gaya gravitasi dan gerak orbit seimbang sehingga wahana dapat tetap pada posisi yang sama relatif terhadap dua benda",
+        "Gravitasi paling kuat",
+        "Sinar matahari tidak pernah mencapai",
+        "Waktu berhenti"
+      ],
+      "answer": "Gaya gravitasi dan gerak orbit seimbang sehingga wahana dapat tetap pada posisi yang sama relatif terhadap dua benda",
+      "aliases": [
+        "gaya gravitasi dan gerak orbit seimbang sehingga wahana dapat tetap pada posisi yang sama relatif terhadap dua benda"
+      ],
+      "explanation": "Teleskop seperti Webb memakai titik Lagrange L2 Matahari-Bumi."
+    },
+    {
+      "id": "TSPACE-0142",
+      "no": 142,
+      "concept": "space:hohmann-transfer-orbit",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 5,
+      "tags": [
+        "spaceflight"
+      ],
+      "prompt": "Untuk apa orbit transfer Hohmann digunakan?",
+      "choices": [
+        "Keluar dari galaksi",
+        "Berpindah secara efisien antara dua orbit melingkar",
+        "Mendarat tanpa bahan bakar",
+        "Menyamai rotasi Matahari"
+      ],
+      "answer": "Berpindah secara efisien antara dua orbit melingkar",
+      "aliases": [
+        "berpindah secara efisien antara dua orbit melingkar"
+      ],
+      "explanation": "Transfer Hohmann adalah perubahan orbit klasik yang hemat bahan bakar dengan dua kali penyalaan mesin."
+    },
+    {
+      "id": "TSPACE-0143",
+      "no": 143,
+      "concept": "space:sun-corona-temperature",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "sun"
+      ],
+      "prompt": "Dibandingkan permukaan tampak Matahari, koronanya bagaimana?",
+      "choices": [
+        "Jauh lebih dingin",
+        "Suhunya persis sama",
+        "Jauh lebih panas, lebih dari satu juta derajat Celsius",
+        "Terbuat dari es"
+      ],
+      "answer": "Jauh lebih panas, lebih dari satu juta derajat Celsius",
+      "aliases": [
+        "jauh lebih panas, lebih dari satu juta derajat celsius"
+      ],
+      "explanation": "Korona mencapai jutaan derajat sedangkan permukaannya sekitar 5.500 C."
+    },
+    {
+      "id": "TSPACE-0144",
+      "no": 144,
+      "concept": "space:sun-core-fusion-temp",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "sun"
+      ],
+      "prompt": "Berapa panas kira-kira inti Matahari?",
+      "choices": [
+        "Sekitar 5.500 derajat Celsius",
+        "Sekitar 100.000 derajat Celsius",
+        "Sekitar 1 miliar derajat Celsius",
+        "Sekitar 15 juta derajat Celsius"
+      ],
+      "answer": "Sekitar 15 juta derajat Celsius",
+      "aliases": [
+        "sekitar 15 juta derajat celsius"
+      ],
+      "explanation": "Fusi di inti Matahari bersuhu 15 juta derajat memberi tenaga cahayanya."
+    },
+    {
+      "id": "TSPACE-0145",
+      "no": 145,
+      "concept": "space:solar-wind-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sun",
+        "space-weather"
+      ],
+      "prompt": "Apa itu angin matahari?",
+      "choices": [
+        "Aliran partikel bermuatan yang mengalir dari Matahari",
+        "Angin akibat rotasi Bumi",
+        "Udara panas naik dari gurun",
+        "Gelombang bunyi dari Matahari"
+      ],
+      "answer": "Aliran partikel bermuatan yang mengalir dari Matahari",
+      "aliases": [
+        "aliran partikel bermuatan yang mengalir dari matahari"
+      ],
+      "explanation": "Angin matahari mengisi heliosfer dan dapat memicu aurora."
+    },
+    {
+      "id": "TSPACE-0146",
+      "no": 146,
+      "concept": "space:sunspot-definition",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "sun"
+      ],
+      "prompt": "Apa itu bintik matahari?",
+      "choices": [
+        "Lubang menembus Matahari",
+        "Bercak lebih dingin dan gelap di permukaan Matahari",
+        "Planet yang melintasi Matahari",
+        "Letusan terang saja"
+      ],
+      "answer": "Bercak lebih dingin dan gelap di permukaan Matahari",
+      "aliases": [
+        "bercak lebih dingin dan gelap di permukaan matahari"
+      ],
+      "explanation": "Bintik matahari adalah wilayah fotosfer yang aktif magnetik dan lebih dingin."
+    },
+    {
+      "id": "TSPACE-0147",
+      "no": 147,
+      "concept": "space:bepicolombo-mercury-esa-jaxa",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "agencies"
+      ],
+      "prompt": "BepiColombo, misi bersama ESA dan JAXA yang diluncurkan pada 2018, ditujukan ke planet apa?",
+      "choices": [
+        "Venus",
+        "Mars",
+        "Merkurius",
+        "Jupiter"
+      ],
+      "answer": "Merkurius",
+      "aliases": [
+        "merkurius"
+      ],
+      "explanation": "BepiColombo membawa dua pengorbit untuk mempelajari Merkurius."
+    },
+    {
+      "id": "TSPACE-0148",
+      "no": 148,
+      "concept": "space:europa-clipper-launched-2024",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "missions",
+        "moons"
+      ],
+      "prompt": "Europa Clipper NASA yang diluncurkan pada 2024 akan mempelajari bulan apa?",
+      "choices": [
+        "Titan",
+        "Triton",
+        "Charon",
+        "Europa"
+      ],
+      "answer": "Europa",
+      "aliases": [
+        "europa"
+      ],
+      "explanation": "Europa Clipper akan terbang melewati Europa puluhan kali untuk menyelidiki lautannya."
+    },
+    {
+      "id": "TSPACE-0149",
+      "no": 149,
+      "concept": "space:dragonfly-titan-rotorcraft",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "moons"
+      ],
+      "prompt": "Misi Dragonfly NASA dirancang terbang seperti drone di bulan mana?",
+      "choices": [
+        "Titan",
+        "Europa",
+        "Enceladus",
+        "Io"
+      ],
+      "answer": "Titan",
+      "aliases": [
+        "titan"
+      ],
+      "explanation": "Dragonfly adalah wahana berotor yang menuju bulan Saturnus, Titan."
+    },
+    {
+      "id": "TSPACE-0150",
+      "no": 150,
+      "concept": "space:lucy-trojan-asteroids",
+      "category": "trivia-space",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "missions",
+        "asteroids"
+      ],
+      "prompt": "Wahana Lucy NASA yang diluncurkan pada 2021 terutama mengunjungi kelompok asteroid apa?",
+      "choices": [
+        "Hanya asteroid dekat Bumi",
+        "Asteroid Trojan Jupiter",
+        "Objek Sabuk Kuiper",
+        "Partikel cincin Saturnus"
+      ],
+      "answer": "Asteroid Trojan Jupiter",
+      "aliases": [
+        "asteroid trojan jupiter"
+      ],
+      "explanation": "Lucy mengunjungi Trojan yang berbagi orbit Jupiter mengelilingi Matahari."
+    }
+  ]
+}

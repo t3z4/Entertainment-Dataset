@@ -1,0 +1,2208 @@
+{
+  "locale": "id",
+  "category": "guess-instrument",
+  "version": "1.0.0",
+  "count": 100,
+  "items": [
+    {
+      "id": "GINST-0001",
+      "no": 1,
+      "concept": "instrument:guitar",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Jenis standarnya memiliki enam dawai dan dimainkan dengan dipetik atau digenjreng.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸"
+      },
+      "answer": "Gitar",
+      "aliases": [
+        "gitar"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Gitar: Jenis standarnya memiliki enam dawai dan dimainkan dengan dipetik atau digenjreng."
+    },
+    {
+      "id": "GINST-0002",
+      "no": 2,
+      "concept": "instrument:piano",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tuts hitam putihnya menggerakkan palu kecil yang memukul dawai di dalam kotak besar.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎹"
+      },
+      "answer": "Piano",
+      "aliases": [
+        "piano"
+      ],
+      "hint": "Namanya diawali huruf P.",
+      "explanation": "Piano: Tuts hitam putihnya menggerakkan palu kecil yang memukul dawai di dalam kotak besar."
+    },
+    {
+      "id": "GINST-0003",
+      "no": 3,
+      "concept": "instrument:violin",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Anggota terkecil keluarga dawai gesek orkestra, digesek busur sambil diletakkan di bawah dagu.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎻"
+      },
+      "answer": "Biola",
+      "aliases": [
+        "biola"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Biola: Anggota terkecil keluarga dawai gesek orkestra, digesek busur sambil diletakkan di bawah dagu."
+    },
+    {
+      "id": "GINST-0004",
+      "no": 4,
+      "concept": "instrument:cello",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Badannya besar dan dimainkan tegak di antara lutut dengan busur.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎻"
+      },
+      "answer": "Selo",
+      "aliases": [
+        "selo"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Selo: Badannya besar dan dimainkan tegak di antara lutut dengan busur."
+    },
+    {
+      "id": "GINST-0005",
+      "no": 5,
+      "concept": "instrument:viola",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Ukurannya sedikit lebih besar dari biola dan suaranya lebih rendah serta hangat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎻"
+      },
+      "answer": "Viola",
+      "aliases": [
+        "viola"
+      ],
+      "hint": "Namanya diawali huruf V.",
+      "explanation": "Viola: Ukurannya sedikit lebih besar dari biola dan suaranya lebih rendah serta hangat."
+    },
+    {
+      "id": "GINST-0006",
+      "no": 6,
+      "concept": "instrument:double-bass",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai gesek terbesar dalam orkestra dan sering dimainkan sambil berdiri.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎻"
+      },
+      "answer": "Kontrabas",
+      "aliases": [
+        "kontrabas"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kontrabas: Dawai gesek terbesar dalam orkestra dan sering dimainkan sambil berdiri."
+    },
+    {
+      "id": "GINST-0007",
+      "no": 7,
+      "concept": "instrument:transverse-flute",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Ditiup menyamping melalui lubang embouchure dan jari menekan kunci logamnya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Seruling",
+      "aliases": [
+        "seruling"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Seruling: Ditiup menyamping melalui lubang embouchure dan jari menekan kunci logamnya."
+    },
+    {
+      "id": "GINST-0008",
+      "no": 8,
+      "concept": "instrument:clarinet",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Memakai reed tunggal dan badan panjang yang biasanya hitam dengan banyak kunci logam.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Klarinet",
+      "aliases": [
+        "klarinet"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Klarinet: Memakai reed tunggal dan badan panjang yang biasanya hitam dengan banyak kunci logam."
+    },
+    {
+      "id": "GINST-0009",
+      "no": 9,
+      "concept": "instrument:oboe",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Reed ganda kecilnya dan badan kayu ramping berujung corong logam kecil menghasilkan bunyi tajam yang menembus orkestra.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Obo",
+      "aliases": [
+        "obo"
+      ],
+      "hint": "Namanya diawali huruf O.",
+      "explanation": "Obo: Reed ganda kecilnya dan badan kayu ramping berujung corong logam kecil menghasilkan bunyi tajam yang menembus orkestra."
+    },
+    {
+      "id": "GINST-0010",
+      "no": 10,
+      "concept": "instrument:bassoon",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Reed gandanya terhubung pipa melengkung dan badannya panjang terlipat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Fagot",
+      "aliases": [
+        "fagot"
+      ],
+      "hint": "Namanya diawali huruf F.",
+      "explanation": "Fagot: Reed gandanya terhubung pipa melengkung dan badannya panjang terlipat."
+    },
+    {
+      "id": "GINST-0011",
+      "no": 11,
+      "concept": "instrument:saxophone",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Badan kuningan yang biasanya melengkung memakai reed tunggal seperti klarinet.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎷"
+      },
+      "answer": "Saksofon",
+      "aliases": [
+        "saksofon"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Saksofon: Badan kuningan yang biasanya melengkung memakai reed tunggal seperti klarinet."
+    },
+    {
+      "id": "GINST-0012",
+      "no": 12,
+      "concept": "instrument:trumpet",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tiga katup pada pipa kuningan yang kebanyakan lurus menghasilkan bunyi terang dari corongnya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎺"
+      },
+      "answer": "Trompet",
+      "aliases": [
+        "trompet"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Trompet: Tiga katup pada pipa kuningan yang kebanyakan lurus menghasilkan bunyi terang dari corongnya."
+    },
+    {
+      "id": "GINST-0013",
+      "no": 13,
+      "concept": "instrument:trombone",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Pipa gesernya digerakkan maju mundur untuk mengubah nada.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎺"
+      },
+      "answer": "Trombon",
+      "aliases": [
+        "trombon"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Trombon: Pipa gesernya digerakkan maju mundur untuk mengubah nada."
+    },
+    {
+      "id": "GINST-0014",
+      "no": 14,
+      "concept": "instrument:french-horn",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Pipa kuningannya melingkar dan pemain memasukkan tangan ke corong besar.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📯"
+      },
+      "answer": "Horn Prancis",
+      "aliases": [
+        "horn prancis"
+      ],
+      "hint": "Namanya diawali huruf H.",
+      "explanation": "Horn Prancis: Pipa kuningannya melingkar dan pemain memasukkan tangan ke corong besar."
+    },
+    {
+      "id": "GINST-0015",
+      "no": 15,
+      "concept": "instrument:tuba",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Alat tiup kuningan terbesar dengan suara paling rendah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎺"
+      },
+      "answer": "Tuba",
+      "aliases": [
+        "tuba"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Tuba: Alat tiup kuningan terbesar dengan suara paling rendah."
+    },
+    {
+      "id": "GINST-0016",
+      "no": 16,
+      "concept": "instrument:drum-kit",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Gabungan beberapa membran pukul dan simbal dimainkan satu orang dengan stik dan pedal.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Set Drum",
+      "aliases": [
+        "set drum"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Set Drum: Gabungan beberapa membran pukul dan simbal dimainkan satu orang dengan stik dan pedal."
+    },
+    {
+      "id": "GINST-0017",
+      "no": 17,
+      "concept": "instrument:snare-drum",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Membrannya bergetar dengan kawat logam di sisi bawah sehingga bunyinya tajam.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Drum Snar",
+      "aliases": [
+        "drum snar"
+      ],
+      "hint": "Namanya diawali huruf D.",
+      "explanation": "Drum Snar: Membrannya bergetar dengan kawat logam di sisi bawah sehingga bunyinya tajam."
+    },
+    {
+      "id": "GINST-0018",
+      "no": 18,
+      "concept": "instrument:bass-drum",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Membran terbesar dalam set perkusi dipukul pedal atau mallet dan memberi dentuman rendah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Drum Bas",
+      "aliases": [
+        "drum bas"
+      ],
+      "hint": "Namanya diawali huruf D.",
+      "explanation": "Drum Bas: Membran terbesar dalam set perkusi dipukul pedal atau mallet dan memberi dentuman rendah."
+    },
+    {
+      "id": "GINST-0019",
+      "no": 19,
+      "concept": "instrument:timpani",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Mangkuk tembaga besar bermembran yang nadanya bisa diubah dengan pedal.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Timpani",
+      "aliases": [
+        "timpani"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Timpani: Mangkuk tembaga besar bermembran yang nadanya bisa diubah dengan pedal."
+    },
+    {
+      "id": "GINST-0020",
+      "no": 20,
+      "concept": "instrument:xylophone",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah kayunya lebih kecil dan bernada lebih tinggi dari marimba, dipukul mallet dengan bunyi kering cerah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Xilofon",
+      "aliases": [
+        "xilofon"
+      ],
+      "hint": "Namanya diawali huruf X.",
+      "explanation": "Xilofon: Bilah kayunya lebih kecil dan bernada lebih tinggi dari marimba, dipukul mallet dengan bunyi kering cerah."
+    },
+    {
+      "id": "GINST-0021",
+      "no": 21,
+      "concept": "instrument:marimba",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah kayu besarnya dipukul mallet dan tabung resonator di bawah tiap bilah memberi suara hangat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Marimba",
+      "aliases": [
+        "marimba"
+      ],
+      "hint": "Namanya diawali huruf M.",
+      "explanation": "Marimba: Bilah kayu besarnya dipukul mallet dan tabung resonator di bawah tiap bilah memberi suara hangat."
+    },
+    {
+      "id": "GINST-0022",
+      "no": 22,
+      "concept": "instrument:vibraphone",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah logamnya dipukul mallet, cakram berputar bermotor di tabung resonator membuat vibrato, dan pedal sustain memperpanjang bunyi.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Vibrafon",
+      "aliases": [
+        "vibrafon"
+      ],
+      "hint": "Namanya diawali huruf V.",
+      "explanation": "Vibrafon: Bilah logamnya dipukul mallet, cakram berputar bermotor di tabung resonator membuat vibrato, dan pedal sustain memperpanjang bunyi."
+    },
+    {
+      "id": "GINST-0023",
+      "no": 23,
+      "concept": "instrument:glockenspiel",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah baja kecilnya dipukul dan bunyinya tinggi seperti lonceng mungil.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Glockenspiel",
+      "aliases": [
+        "glockenspiel"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Glockenspiel: Bilah baja kecilnya dipukul dan bunyinya tinggi seperti lonceng mungil."
+    },
+    {
+      "id": "GINST-0024",
+      "no": 24,
+      "concept": "instrument:harp",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai vertikalnya dipetik di dalam rangka segitiga besar.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Harpa",
+      "aliases": [
+        "harpa"
+      ],
+      "hint": "Namanya diawali huruf H.",
+      "explanation": "Harpa: Dawai vertikalnya dipetik di dalam rangka segitiga besar."
+    },
+    {
+      "id": "GINST-0025",
+      "no": 25,
+      "concept": "instrument:ukulele",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Empat dawainya dipetik pada badan kayu kecil mirip gitar mini dari Hawaii.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸"
+      },
+      "answer": "Ukulele",
+      "aliases": [
+        "ukulele"
+      ],
+      "hint": "Namanya diawali huruf U.",
+      "explanation": "Ukulele: Empat dawainya dipetik pada badan kayu kecil mirip gitar mini dari Hawaii."
+    },
+    {
+      "id": "GINST-0026",
+      "no": 26,
+      "concept": "instrument:banjo",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Badannya bulat bermembran dan dawainya dipetik dengan bunyi cerah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪕"
+      },
+      "answer": "Banjo",
+      "aliases": [
+        "banjo"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Banjo: Badannya bulat bermembran dan dawainya dipetik dengan bunyi cerah."
+    },
+    {
+      "id": "GINST-0027",
+      "no": 27,
+      "concept": "instrument:mandolin",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Delapan dawai berpasangannya dipetik cepat dengan plektrum di atas badan kecil berbentuk pir.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸"
+      },
+      "answer": "Mandolin",
+      "aliases": [
+        "mandolin"
+      ],
+      "hint": "Namanya diawali huruf M.",
+      "explanation": "Mandolin: Delapan dawai berpasangannya dipetik cepat dengan plektrum di atas badan kecil berbentuk pir."
+    },
+    {
+      "id": "GINST-0028",
+      "no": 28,
+      "concept": "instrument:accordion",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bellow-nya ditarik dan didorong sambil menekan tuts atau tombol melodi serta tombol bas.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪗"
+      },
+      "answer": "Akordeon",
+      "aliases": [
+        "akordeon"
+      ],
+      "hint": "Namanya diawali huruf A.",
+      "explanation": "Akordeon: Bellow-nya ditarik dan didorong sambil menekan tuts atau tombol melodi serta tombol bas."
+    },
+    {
+      "id": "GINST-0029",
+      "no": 29,
+      "concept": "instrument:harmonica",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Ditiup dan diisap melalui lubang kecil untuk menggetarkan reed logam.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Harmonika",
+      "aliases": [
+        "harmonika"
+      ],
+      "hint": "Namanya diawali huruf H.",
+      "explanation": "Harmonika: Ditiup dan diisap melalui lubang kecil untuk menggetarkan reed logam."
+    },
+    {
+      "id": "GINST-0030",
+      "no": 30,
+      "concept": "instrument:pipe-organ",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Udara melewati banyak tabung besar dan dimainkan dengan tuts serta pedal kaki.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎹"
+      },
+      "answer": "Organ Pipa",
+      "aliases": [
+        "organ pipa"
+      ],
+      "hint": "Namanya diawali huruf O.",
+      "explanation": "Organ Pipa: Udara melewati banyak tabung besar dan dimainkan dengan tuts serta pedal kaki."
+    },
+    {
+      "id": "GINST-0031",
+      "no": 31,
+      "concept": "instrument:synthesizer",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bunyi elektroniknya dibentuk osilator dan filter, sering dimainkan dengan tuts.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎹"
+      },
+      "answer": "Synthesizer",
+      "aliases": [
+        "synthesizer"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Synthesizer: Bunyi elektroniknya dibentuk osilator dan filter, sering dimainkan dengan tuts."
+    },
+    {
+      "id": "GINST-0032",
+      "no": 32,
+      "concept": "instrument:electric-guitar",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Pickup magnetik mengubah getaran enam dawainya menjadi sinyal untuk amplifier.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸"
+      },
+      "answer": "Gitar Listrik",
+      "aliases": [
+        "gitar listrik"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Gitar Listrik: Pickup magnetik mengubah getaran enam dawainya menjadi sinyal untuk amplifier."
+    },
+    {
+      "id": "GINST-0033",
+      "no": 33,
+      "concept": "instrument:bass-guitar",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Empat dawai tebalnya biasanya dimainkan lewat pickup untuk garis nada rendah dalam band.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸"
+      },
+      "answer": "Gitar Bas",
+      "aliases": [
+        "gitar bas"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Gitar Bas: Empat dawai tebalnya biasanya dimainkan lewat pickup untuk garis nada rendah dalam band."
+    },
+    {
+      "id": "GINST-0034",
+      "no": 34,
+      "concept": "instrument:angklung",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tabung bambu Sunda digoyangkan sehingga berbunyi bergetar.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎋"
+      },
+      "answer": "Angklung",
+      "aliases": [
+        "angklung"
+      ],
+      "hint": "Namanya diawali huruf A.",
+      "explanation": "Angklung: Tabung bambu Sunda digoyangkan sehingga berbunyi bergetar."
+    },
+    {
+      "id": "GINST-0035",
+      "no": 35,
+      "concept": "instrument:kolintang",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah kayu Minahasa disusun di atas kotak resonator dan dipukul mallet.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Kolintang",
+      "aliases": [
+        "kolintang"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kolintang: Bilah kayu Minahasa disusun di atas kotak resonator dan dipukul mallet."
+    },
+    {
+      "id": "GINST-0036",
+      "no": 36,
+      "concept": "instrument:sasando",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai melingkari tabung bambu Rote dan daun lontar menjadi resonatornya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Sasando",
+      "aliases": [
+        "sasando"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Sasando: Dawai melingkari tabung bambu Rote dan daun lontar menjadi resonatornya."
+    },
+    {
+      "id": "GINST-0037",
+      "no": 37,
+      "concept": "instrument:kendang",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Drum dua sisi yang dipukul tangan untuk memimpin irama gamelan Jawa dan Sunda.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Kendang",
+      "aliases": [
+        "kendang"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kendang: Drum dua sisi yang dipukul tangan untuk memimpin irama gamelan Jawa dan Sunda."
+    },
+    {
+      "id": "GINST-0038",
+      "no": 38,
+      "concept": "instrument:rebana",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bingkai kayu dangkal bermembran satu sisi dipukul dalam musik Melayu.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Rebana",
+      "aliases": [
+        "rebana"
+      ],
+      "hint": "Namanya diawali huruf R.",
+      "explanation": "Rebana: Bingkai kayu dangkal bermembran satu sisi dipukul dalam musik Melayu."
+    },
+    {
+      "id": "GINST-0039",
+      "no": 39,
+      "concept": "instrument:gong",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Jenis berbenjolnya berupa cakram logam besar dengan benjolan di tengah, dipukul mallet dan bergema lama.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Gong",
+      "aliases": [
+        "gong"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Gong: Jenis berbenjolnya berupa cakram logam besar dengan benjolan di tengah, dipukul mallet dan bergema lama."
+    },
+    {
+      "id": "GINST-0040",
+      "no": 40,
+      "concept": "instrument:bonang",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Deretan kenong kecil gamelan di atas tali dipukul dua mallet berlapis.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Bonang",
+      "aliases": [
+        "bonang"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Bonang: Deretan kenong kecil gamelan di atas tali dipukul dua mallet berlapis."
+    },
+    {
+      "id": "GINST-0041",
+      "no": 41,
+      "concept": "instrument:saron",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah logam tebal gamelan dipukul mallet dan diredam tangan satunya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Saron",
+      "aliases": [
+        "saron"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Saron: Bilah logam tebal gamelan dipukul mallet dan diredam tangan satunya."
+    },
+    {
+      "id": "GINST-0042",
+      "no": 42,
+      "concept": "instrument:gender",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah logam tipis gamelan di atas tabung resonator dipukul dua mallet lunak.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Gender",
+      "aliases": [
+        "gender"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Gender: Bilah logam tipis gamelan di atas tabung resonator dipukul dua mallet lunak."
+    },
+    {
+      "id": "GINST-0043",
+      "no": 43,
+      "concept": "instrument:gambang",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah kayu gamelan di atas kotak resonator dipukul dua mallet.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Gambang",
+      "aliases": [
+        "gambang"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Gambang: Bilah kayu gamelan di atas kotak resonator dipukul dua mallet."
+    },
+    {
+      "id": "GINST-0044",
+      "no": 44,
+      "concept": "instrument:kecapi",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai Sunda dipetik di atas badan kayu berongga untuk mengiringi tembang.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Kecapi",
+      "aliases": [
+        "kecapi"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kecapi: Dawai Sunda dipetik di atas badan kayu berongga untuk mengiringi tembang."
+    },
+    {
+      "id": "GINST-0045",
+      "no": 45,
+      "concept": "instrument:suling-bambu",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Alat tiup tradisional Indonesia dari tabung tanaman berongga, ditiup dari ujung dengan lubang jari untuk melodi lembut.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Suling Bambu",
+      "aliases": [
+        "suling bambu"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Suling Bambu: Alat tiup tradisional Indonesia dari tabung tanaman berongga, ditiup dari ujung dengan lubang jari untuk melodi lembut."
+    },
+    {
+      "id": "GINST-0046",
+      "no": 46,
+      "concept": "instrument:tarawangsa",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai gesek Sunda dua dawai berbadan kotak dipasangkan dengan jentreng dalam upacara.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎻"
+      },
+      "answer": "Tarawangsa",
+      "aliases": [
+        "tarawangsa"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Tarawangsa: Dawai gesek Sunda dua dawai berbadan kotak dipasangkan dengan jentreng dalam upacara."
+    },
+    {
+      "id": "GINST-0047",
+      "no": 47,
+      "concept": "instrument:talempong",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Kenong kecil Minangkabau diletakkan di rak dan dipukul stik kayu.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Talempong",
+      "aliases": [
+        "talempong"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Talempong: Kenong kecil Minangkabau diletakkan di rak dan dipukul stik kayu."
+    },
+    {
+      "id": "GINST-0048",
+      "no": 48,
+      "concept": "instrument:saluang",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tabung bambu tipis Minangkabau ditiup dengan napas sirkular tanpa putus.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Saluang",
+      "aliases": [
+        "saluang"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Saluang: Tabung bambu tipis Minangkabau ditiup dengan napas sirkular tanpa putus."
+    },
+    {
+      "id": "GINST-0049",
+      "no": 49,
+      "concept": "instrument:bansi",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Alat tiup bambu Minangkabau dengan tujuh lubang nada di atas dan satu lubang ibu jari di bawah, ditiup dari ujung sambil dimiringkan ke bawah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Bansi",
+      "aliases": [
+        "bansi"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Bansi: Alat tiup bambu Minangkabau dengan tujuh lubang nada di atas dan satu lubang ibu jari di bawah, ditiup dari ujung sambil dimiringkan ke bawah."
+    },
+    {
+      "id": "GINST-0050",
+      "no": 50,
+      "concept": "instrument:serunai",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Alat tiup reed ganda Melayu dengan corong lebar dan bunyi nyaring.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Serunai",
+      "aliases": [
+        "serunai"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Serunai: Alat tiup reed ganda Melayu dengan corong lebar dan bunyi nyaring."
+    },
+    {
+      "id": "GINST-0051",
+      "no": 51,
+      "concept": "instrument:gondang",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Ansambel seremonial Batak Toba dengan drum bernada, gong, dan alat tiup reed ganda untuk upacara adat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Gondang",
+      "aliases": [
+        "gondang"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Gondang: Ansambel seremonial Batak Toba dengan drum bernada, gong, dan alat tiup reed ganda untuk upacara adat."
+    },
+    {
+      "id": "GINST-0052",
+      "no": 52,
+      "concept": "instrument:hasapi",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dua dawai petik Batak berbadan perahu kecil dimainkan untuk melodi.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Hasapi",
+      "aliases": [
+        "hasapi"
+      ],
+      "hint": "Namanya diawali huruf H.",
+      "explanation": "Hasapi: Dua dawai petik Batak berbadan perahu kecil dimainkan untuk melodi."
+    },
+    {
+      "id": "GINST-0053",
+      "no": 53,
+      "concept": "instrument:jungga",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik Sumba berbadan kayu berongga berukir untuk mengiringi nyanyian Kambera.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Jungga",
+      "aliases": [
+        "jungga"
+      ],
+      "hint": "Namanya diawali huruf J.",
+      "explanation": "Jungga: Dawai petik Sumba berbadan kayu berongga berukir untuk mengiringi nyanyian Kambera."
+    },
+    {
+      "id": "GINST-0054",
+      "no": 54,
+      "concept": "instrument:sape",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik Dayak berbadan kayu panjang berukir dari Kalimantan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Sape",
+      "aliases": [
+        "sape"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Sape: Dawai petik Dayak berbadan kayu panjang berukir dari Kalimantan."
+    },
+    {
+      "id": "GINST-0055",
+      "no": 55,
+      "concept": "instrument:tifa",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Drum tangan Maluku dan Papua berbadan kayu berukir.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Tifa",
+      "aliases": [
+        "tifa"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Tifa: Drum tangan Maluku dan Papua berbadan kayu berukir."
+    },
+    {
+      "id": "GINST-0056",
+      "no": 56,
+      "concept": "instrument:kulintang",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Deretan gong kecil berbenjol dipukul mallet dalam musik Filipina selatan dan Sulawesi.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Kulintang",
+      "aliases": [
+        "kulintang"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kulintang: Deretan gong kecil berbenjol dipukul mallet dalam musik Filipina selatan dan Sulawesi."
+    },
+    {
+      "id": "GINST-0057",
+      "no": 57,
+      "concept": "instrument:tambourine",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bingkai yang biasanya bermembran dengan keping logam kecil digoyang atau dipukul.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Tamborin",
+      "aliases": [
+        "tamborin"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Tamborin: Bingkai yang biasanya bermembran dengan keping logam kecil digoyang atau dipukul."
+    },
+    {
+      "id": "GINST-0058",
+      "no": 58,
+      "concept": "instrument:triangle",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Batang baja berbentuk tiga sisi dipukul stik logam dan berdenting tinggi.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔺"
+      },
+      "answer": "Segitiga",
+      "aliases": [
+        "segitiga"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Segitiga: Batang baja berbentuk tiga sisi dipukul stik logam dan berdenting tinggi."
+    },
+    {
+      "id": "GINST-0059",
+      "no": 59,
+      "concept": "instrument:castanets",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Sepasang keping kayu diklik jari untuk ritme tari Spanyol.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Kastanyet",
+      "aliases": [
+        "kastanyet"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kastanyet: Sepasang keping kayu diklik jari untuk ritme tari Spanyol."
+    },
+    {
+      "id": "GINST-0060",
+      "no": 60,
+      "concept": "instrument:maracas",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Labu berongga tradisional berisi biji digoyangkan untuk ritme Latin.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪇"
+      },
+      "answer": "Marakas",
+      "aliases": [
+        "marakas"
+      ],
+      "hint": "Namanya diawali huruf M.",
+      "explanation": "Marakas: Labu berongga tradisional berisi biji digoyangkan untuk ritme Latin."
+    },
+    {
+      "id": "GINST-0061",
+      "no": 61,
+      "concept": "instrument:conga",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Drum tangan tinggi Afro-Kuba dimainkan sendiri atau berkelompok dengan telapak dan jari.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪘"
+      },
+      "answer": "Konga",
+      "aliases": [
+        "konga"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Konga: Drum tangan tinggi Afro-Kuba dimainkan sendiri atau berkelompok dengan telapak dan jari."
+    },
+    {
+      "id": "GINST-0062",
+      "no": 62,
+      "concept": "instrument:bongo",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Sepasang drum kecil Kuba disatukan dan dipukul tangan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪘"
+      },
+      "answer": "Bongo",
+      "aliases": [
+        "bongo"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Bongo: Sepasang drum kecil Kuba disatukan dan dipukul tangan."
+    },
+    {
+      "id": "GINST-0063",
+      "no": 63,
+      "concept": "instrument:djembe",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Drum tangan Afrika Barat berbentuk piala dengan membran kulit kambing.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪘"
+      },
+      "answer": "Jembe",
+      "aliases": [
+        "jembe"
+      ],
+      "hint": "Namanya diawali huruf J.",
+      "explanation": "Jembe: Drum tangan Afrika Barat berbentuk piala dengan membran kulit kambing."
+    },
+    {
+      "id": "GINST-0064",
+      "no": 64,
+      "concept": "instrument:cajon",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Kotak kayu dari Peru diduduki dan permukaan depannya dipukul tangan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📦"
+      },
+      "answer": "Kajon",
+      "aliases": [
+        "kajon"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kajon: Kotak kayu dari Peru diduduki dan permukaan depannya dipukul tangan."
+    },
+    {
+      "id": "GINST-0065",
+      "no": 65,
+      "concept": "instrument:tabla",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Sepasang drum tangan India dimainkan jari untuk pola ritme kompleks.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪘"
+      },
+      "answer": "Tabla",
+      "aliases": [
+        "tabla"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Tabla: Sepasang drum tangan India dimainkan jari untuk pola ritme kompleks."
+    },
+    {
+      "id": "GINST-0066",
+      "no": 66,
+      "concept": "instrument:sitar",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik India berlengan panjang dengan dawai resonansi bergetar simpatik.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Sitar",
+      "aliases": [
+        "sitar"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Sitar: Dawai petik India berlengan panjang dengan dawai resonansi bergetar simpatik."
+    },
+    {
+      "id": "GINST-0067",
+      "no": 67,
+      "concept": "instrument:veena",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik India kuno dengan resonator labu dan fret melengkung.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Vina",
+      "aliases": [
+        "vina"
+      ],
+      "hint": "Namanya diawali huruf V.",
+      "explanation": "Vina: Dawai petik India kuno dengan resonator labu dan fret melengkung."
+    },
+    {
+      "id": "GINST-0068",
+      "no": 68,
+      "concept": "instrument:erhu",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dua dawai Tiongkok digesek busur yang terjepit di antara dawai.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎻"
+      },
+      "answer": "Erhu",
+      "aliases": [
+        "erhu"
+      ],
+      "hint": "Namanya diawali huruf E.",
+      "explanation": "Erhu: Dua dawai Tiongkok digesek busur yang terjepit di antara dawai."
+    },
+    {
+      "id": "GINST-0069",
+      "no": 69,
+      "concept": "instrument:pipa",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik Tiongkok berbentuk buah pir dimainkan tegak dengan kuku buatan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Pipa",
+      "aliases": [
+        "pipa"
+      ],
+      "hint": "Namanya diawali huruf P.",
+      "explanation": "Pipa: Dawai petik Tiongkok berbentuk buah pir dimainkan tegak dengan kuku buatan."
+    },
+    {
+      "id": "GINST-0070",
+      "no": 70,
+      "concept": "instrument:guzheng",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai panjang Tiongkok dipetik di atas papan kayu dengan jembatan bergerak.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Guzheng",
+      "aliases": [
+        "guzheng"
+      ],
+      "hint": "Namanya diawali huruf G.",
+      "explanation": "Guzheng: Dawai panjang Tiongkok dipetik di atas papan kayu dengan jembatan bergerak."
+    },
+    {
+      "id": "GINST-0071",
+      "no": 71,
+      "concept": "instrument:koto",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai Jepang dipetik di atas badan kayu panjang dengan jembatan bisa digeser.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Koto",
+      "aliases": [
+        "koto"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Koto: Dawai Jepang dipetik di atas badan kayu panjang dengan jembatan bisa digeser."
+    },
+    {
+      "id": "GINST-0072",
+      "no": 72,
+      "concept": "instrument:shamisen",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tiga dawai Jepang dipukul dan dipetik dengan plektrum besar di atas badan bermembran.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪕"
+      },
+      "answer": "Shamisen",
+      "aliases": [
+        "shamisen"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Shamisen: Tiga dawai Jepang dipukul dan dipetik dengan plektrum besar di atas badan bermembran."
+    },
+    {
+      "id": "GINST-0073",
+      "no": 73,
+      "concept": "instrument:shakuhachi",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Seruling bambu Jepang ditiup dari ujung untuk bunyi napas meditatif.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Shakuhachi",
+      "aliases": [
+        "shakuhachi"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Shakuhachi: Seruling bambu Jepang ditiup dari ujung untuk bunyi napas meditatif."
+    },
+    {
+      "id": "GINST-0074",
+      "no": 74,
+      "concept": "instrument:taiko",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Drum besar Jepang dipukul stik kayu tebal dalam pertunjukan energik.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥁"
+      },
+      "answer": "Taiko",
+      "aliases": [
+        "taiko"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Taiko: Drum besar Jepang dipukul stik kayu tebal dalam pertunjukan energik."
+    },
+    {
+      "id": "GINST-0075",
+      "no": 75,
+      "concept": "instrument:didgeridoo",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tabung kayu panjang Aborigin Australia ditiup bibir bergetar menghasilkan dengung rendah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Didgeridu",
+      "aliases": [
+        "didgeridu"
+      ],
+      "hint": "Namanya diawali huruf D.",
+      "explanation": "Didgeridu: Tabung kayu panjang Aborigin Australia ditiup bibir bergetar menghasilkan dengung rendah."
+    },
+    {
+      "id": "GINST-0076",
+      "no": 76,
+      "concept": "instrument:bagpipes",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Kantong udara ditekan lengan sambil melodi dimainkan pada pipa berlubang dan pipa drone berbunyi terus.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Bagpipe",
+      "aliases": [
+        "bagpipe"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Bagpipe: Kantong udara ditekan lengan sambil melodi dimainkan pada pipa berlubang dan pipa drone berbunyi terus."
+    },
+    {
+      "id": "GINST-0077",
+      "no": 77,
+      "concept": "instrument:pan-flute",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Deretan tabung bambu atau buluh berbagai panjang ditiup melintasi ujungnya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Seruling Pan",
+      "aliases": [
+        "seruling pan"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Seruling Pan: Deretan tabung bambu atau buluh berbagai panjang ditiup melintasi ujungnya."
+    },
+    {
+      "id": "GINST-0078",
+      "no": 78,
+      "concept": "instrument:ocarina",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Badan berongga yang tradisionalnya dari tanah liat ditiup dan lubang jari mengatur nada lembut.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Okarina",
+      "aliases": [
+        "okarina"
+      ],
+      "hint": "Namanya diawali huruf O.",
+      "explanation": "Okarina: Badan berongga yang tradisionalnya dari tanah liat ditiup dan lubang jari mengatur nada lembut."
+    },
+    {
+      "id": "GINST-0079",
+      "no": 79,
+      "concept": "instrument:recorder",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Alat tiup kayu atau plastik bercorong tiup seperti peluit dan berlubang jari dengan bunyi jernih.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Rekorder",
+      "aliases": [
+        "rekorder"
+      ],
+      "hint": "Namanya diawali huruf R.",
+      "explanation": "Rekorder: Alat tiup kayu atau plastik bercorong tiup seperti peluit dan berlubang jari dengan bunyi jernih."
+    },
+    {
+      "id": "GINST-0080",
+      "no": 80,
+      "concept": "instrument:dulcimer",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Keluarga dawai di atas kotak datar: jenis Appalachia dipetik di pangkuan, jenis hammered dipukul mallet kecil.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Dulcimer",
+      "aliases": [
+        "dulcimer"
+      ],
+      "hint": "Namanya diawali huruf D.",
+      "explanation": "Dulcimer: Keluarga dawai di atas kotak datar: jenis Appalachia dipetik di pangkuan, jenis hammered dipukul mallet kecil."
+    },
+    {
+      "id": "GINST-0081",
+      "no": 81,
+      "concept": "instrument:hurdy-gurdy",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Roda yang diputar engkol menggesek dawai seperti busur mekanis.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Hurdy-Gurdy",
+      "aliases": [
+        "hurdy-gurdy"
+      ],
+      "hint": "Namanya diawali huruf H.",
+      "explanation": "Hurdy-Gurdy: Roda yang diputar engkol menggesek dawai seperti busur mekanis."
+    },
+    {
+      "id": "GINST-0082",
+      "no": 82,
+      "concept": "instrument:theremin",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dimainkan tanpa disentuh, tangan bergerak dekat dua antena elektronik.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Theremin",
+      "aliases": [
+        "theremin"
+      ],
+      "hint": "Namanya diawali huruf T.",
+      "explanation": "Theremin: Dimainkan tanpa disentuh, tangan bergerak dekat dua antena elektronik."
+    },
+    {
+      "id": "GINST-0083",
+      "no": 83,
+      "concept": "instrument:kalimba",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah logam kecil Afrika di atas kotak kayu berlubang suara dipetik ibu jari.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Kalimba",
+      "aliases": [
+        "kalimba"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kalimba: Bilah logam kecil Afrika di atas kotak kayu berlubang suara dipetik ibu jari."
+    },
+    {
+      "id": "GINST-0084",
+      "no": 84,
+      "concept": "instrument:steelpan",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Permukaan tong baja dari Trinidad di Karibia dipukul mallet berlapis karet.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🛢️"
+      },
+      "answer": "Steelpan",
+      "aliases": [
+        "steelpan"
+      ],
+      "hint": "Namanya diawali huruf S.",
+      "explanation": "Steelpan: Permukaan tong baja dari Trinidad di Karibia dipukul mallet berlapis karet."
+    },
+    {
+      "id": "GINST-0085",
+      "no": 85,
+      "concept": "instrument:balalaika",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Badan segitiga Rusia dengan tiga dawai dipetik atau digenjreng.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Balalaika",
+      "aliases": [
+        "balalaika"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Balalaika: Badan segitiga Rusia dengan tiga dawai dipetik atau digenjreng."
+    },
+    {
+      "id": "GINST-0086",
+      "no": 86,
+      "concept": "instrument:bouzouki",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik Yunani berlengan panjang dan badan berbentuk tetes air.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Bouzouki",
+      "aliases": [
+        "bouzouki"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Bouzouki: Dawai petik Yunani berlengan panjang dan badan berbentuk tetes air."
+    },
+    {
+      "id": "GINST-0087",
+      "no": 87,
+      "concept": "instrument:oud",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik Timur Tengah berbadan pir tanpa fret.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Ud",
+      "aliases": [
+        "ud"
+      ],
+      "hint": "Namanya diawali huruf U.",
+      "explanation": "Ud: Dawai petik Timur Tengah berbadan pir tanpa fret."
+    },
+    {
+      "id": "GINST-0088",
+      "no": 88,
+      "concept": "instrument:qanun",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik trapesium Timur Tengah dimainkan dengan plektrum jari.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Qanun",
+      "aliases": [
+        "qanun"
+      ],
+      "hint": "Namanya diawali huruf Q.",
+      "explanation": "Qanun: Dawai petik trapesium Timur Tengah dimainkan dengan plektrum jari."
+    },
+    {
+      "id": "GINST-0089",
+      "no": 89,
+      "concept": "instrument:ney",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Seruling buluh Timur Tengah ditiup miring untuk bunyi napas lembut.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Ney",
+      "aliases": [
+        "ney"
+      ],
+      "hint": "Namanya diawali huruf N.",
+      "explanation": "Ney: Seruling buluh Timur Tengah ditiup miring untuk bunyi napas lembut."
+    },
+    {
+      "id": "GINST-0090",
+      "no": 90,
+      "concept": "instrument:duduk",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Alat tiup reed ganda Armenia berbadan kayu aprikot dengan bunyi hangat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Duduk",
+      "aliases": [
+        "duduk"
+      ],
+      "hint": "Namanya diawali huruf D.",
+      "explanation": "Duduk: Alat tiup reed ganda Armenia berbadan kayu aprikot dengan bunyi hangat."
+    },
+    {
+      "id": "GINST-0091",
+      "no": 91,
+      "concept": "instrument:kora",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai Afrika Barat dipetik di atas resonator labu besar berlengan panjang.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Kora",
+      "aliases": [
+        "kora"
+      ],
+      "hint": "Namanya diawali huruf K.",
+      "explanation": "Kora: Dawai Afrika Barat dipetik di atas resonator labu besar berlengan panjang."
+    },
+    {
+      "id": "GINST-0092",
+      "no": 92,
+      "concept": "instrument:mbira",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Bilah logam Zimbabwe dipetik ibu jari di atas papan kayu.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Mbira",
+      "aliases": [
+        "mbira"
+      ],
+      "hint": "Namanya diawali huruf M.",
+      "explanation": "Mbira: Bilah logam Zimbabwe dipetik ibu jari di atas papan kayu."
+    },
+    {
+      "id": "GINST-0093",
+      "no": 93,
+      "concept": "instrument:berimbau",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Busur musik Brasil dengan labu resonator dipukul stik dalam capoeira.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Berimbau",
+      "aliases": [
+        "berimbau"
+      ],
+      "hint": "Namanya diawali huruf B.",
+      "explanation": "Berimbau: Busur musik Brasil dengan labu resonator dipukul stik dalam capoeira."
+    },
+    {
+      "id": "GINST-0094",
+      "no": 94,
+      "concept": "instrument:charango",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Sepuluh dawai petik kecil Andes berbadan kayu, tradisionalnya tempurung armadillo.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸"
+      },
+      "answer": "Charango",
+      "aliases": [
+        "charango"
+      ],
+      "hint": "Namanya diawali huruf C.",
+      "explanation": "Charango: Sepuluh dawai petik kecil Andes berbadan kayu, tradisionalnya tempurung armadillo."
+    },
+    {
+      "id": "GINST-0095",
+      "no": 95,
+      "concept": "instrument:quena",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Seruling Andes bertakik di ujung ditiup untuk melodi pegunungan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪈"
+      },
+      "answer": "Quena",
+      "aliases": [
+        "quena"
+      ],
+      "hint": "Namanya diawali huruf Q.",
+      "explanation": "Quena: Seruling Andes bertakik di ujung ditiup untuk melodi pegunungan."
+    },
+    {
+      "id": "GINST-0096",
+      "no": 96,
+      "concept": "instrument:alphorn",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tabung kayu sangat panjang Alpen ditiup untuk sinyal dan melodi gunung.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📯"
+      },
+      "answer": "Alphorn",
+      "aliases": [
+        "alphorn"
+      ],
+      "hint": "Namanya diawali huruf A.",
+      "explanation": "Alphorn: Tabung kayu sangat panjang Alpen ditiup untuk sinyal dan melodi gunung."
+    },
+    {
+      "id": "GINST-0097",
+      "no": 97,
+      "concept": "instrument:lute",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai petik Eropa historis berbadan pir dan leher menekuk ke belakang.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Lut",
+      "aliases": [
+        "lut"
+      ],
+      "hint": "Namanya diawali huruf L.",
+      "explanation": "Lut: Dawai petik Eropa historis berbadan pir dan leher menekuk ke belakang."
+    },
+    {
+      "id": "GINST-0098",
+      "no": 98,
+      "concept": "instrument:lyre",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Dawai kuno dipetik dalam rangka berbentuk U dengan palang atas.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎵"
+      },
+      "answer": "Lira",
+      "aliases": [
+        "lira"
+      ],
+      "hint": "Namanya diawali huruf L.",
+      "explanation": "Lira: Dawai kuno dipetik dalam rangka berbentuk U dengan palang atas."
+    },
+    {
+      "id": "GINST-0099",
+      "no": 99,
+      "concept": "instrument:harpsichord",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tutsnya memetik dawai dengan plektrum kecil, pendahulu piano.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎹"
+      },
+      "answer": "Harpsikord",
+      "aliases": [
+        "harpsikord"
+      ],
+      "hint": "Namanya diawali huruf H.",
+      "explanation": "Harpsikord: Tutsnya memetik dawai dengan plektrum kecil, pendahulu piano."
+    },
+    {
+      "id": "GINST-0100",
+      "no": 100,
+      "concept": "instrument:celesta",
+      "category": "guess-instrument",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "music"
+      ],
+      "prompt": "Tebak alat musik ini: Tutsnya memukul pelat logam sehingga berbunyi seperti lonceng lembut.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎹"
+      },
+      "answer": "Celesta",
+      "aliases": [
+        "celesta"
+      ],
+      "hint": "Namanya diawali huruf C.",
+      "explanation": "Celesta: Tutsnya memukul pelat logam sehingga berbunyi seperti lonceng lembut."
+    }
+  ]
+}

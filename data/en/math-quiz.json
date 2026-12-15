@@ -1,0 +1,7108 @@
+{
+  "locale": "en",
+  "category": "math-quiz",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "MATH-0001",
+      "no": 1,
+      "concept": "math:discount-25-percent-of-200000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A bag costs 200,000 rupiah and is discounted by 25%. How much do you pay?",
+      "choices": [
+        "160,000 rupiah",
+        "130,000 rupiah",
+        "150,000 rupiah",
+        "140,000 rupiah"
+      ],
+      "answer": "150,000 rupiah",
+      "aliases": [
+        "150,000 rupiah"
+      ],
+      "explanation": "The discount is 50,000 rupiah, so you pay 200,000 - 50,000 = 150,000 rupiah."
+    },
+    {
+      "id": "MATH-0002",
+      "no": 2,
+      "concept": "math:discount-20-percent-of-150000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A bag costs 150,000 rupiah and is discounted by 20%. How much do you pay?",
+      "choices": [
+        "120,000 rupiah",
+        "100,000 rupiah",
+        "130,000 rupiah",
+        "110,000 rupiah"
+      ],
+      "answer": "120,000 rupiah",
+      "aliases": [
+        "120,000 rupiah"
+      ],
+      "explanation": "The discount is 30,000 rupiah, so you pay 150,000 - 30,000 = 120,000 rupiah."
+    },
+    {
+      "id": "MATH-0003",
+      "no": 3,
+      "concept": "math:discount-15-percent-of-80000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A bag costs 80,000 rupiah and is discounted by 15%. How much do you pay?",
+      "choices": [
+        "78,000 rupiah",
+        "58,000 rupiah",
+        "68,000 rupiah",
+        "48,000 rupiah"
+      ],
+      "answer": "68,000 rupiah",
+      "aliases": [
+        "68,000 rupiah"
+      ],
+      "explanation": "The discount is 12,000 rupiah, so you pay 80,000 - 12,000 = 68,000 rupiah."
+    },
+    {
+      "id": "MATH-0004",
+      "no": 4,
+      "concept": "math:discount-30-percent-of-120000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A bag costs 120,000 rupiah and is discounted by 30%. How much do you pay?",
+      "choices": [
+        "94,000 rupiah",
+        "64,000 rupiah",
+        "84,000 rupiah",
+        "74,000 rupiah"
+      ],
+      "answer": "84,000 rupiah",
+      "aliases": [
+        "84,000 rupiah"
+      ],
+      "explanation": "The discount is 36,000 rupiah, so you pay 120,000 - 36,000 = 84,000 rupiah."
+    },
+    {
+      "id": "MATH-0005",
+      "no": 5,
+      "concept": "math:discount-10-percent-of-500000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A bag costs 500,000 rupiah and is discounted by 10%. How much do you pay?",
+      "choices": [
+        "430,000 rupiah",
+        "440,000 rupiah",
+        "460,000 rupiah",
+        "450,000 rupiah"
+      ],
+      "answer": "450,000 rupiah",
+      "aliases": [
+        "450,000 rupiah"
+      ],
+      "explanation": "The discount is 50,000 rupiah, so you pay 500,000 - 50,000 = 450,000 rupiah."
+    },
+    {
+      "id": "MATH-0006",
+      "no": 6,
+      "concept": "math:change-buy-3-at-7000-pay-50000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You buy 3 books at 7,000 rupiah each and pay with 50,000 rupiah. How much change do you get?",
+      "choices": [
+        "34,000 rupiah",
+        "29,000 rupiah",
+        "24,000 rupiah",
+        "39,000 rupiah"
+      ],
+      "answer": "29,000 rupiah",
+      "aliases": [
+        "29,000 rupiah"
+      ],
+      "explanation": "The total is 3 x 7,000 = 21,000 rupiah, so the change is 50,000 - 21,000 = 29,000 rupiah."
+    },
+    {
+      "id": "MATH-0007",
+      "no": 7,
+      "concept": "math:change-buy-4-at-12000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You buy 4 books at 12,000 rupiah each and pay with 100,000 rupiah. How much change do you get?",
+      "choices": [
+        "52,000 rupiah",
+        "57,000 rupiah",
+        "47,000 rupiah",
+        "62,000 rupiah"
+      ],
+      "answer": "52,000 rupiah",
+      "aliases": [
+        "52,000 rupiah"
+      ],
+      "explanation": "The total is 4 x 12,000 = 48,000 rupiah, so the change is 100,000 - 48,000 = 52,000 rupiah."
+    },
+    {
+      "id": "MATH-0008",
+      "no": 8,
+      "concept": "math:change-buy-5-at-9000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You buy 5 books at 9,000 rupiah each and pay with 100,000 rupiah. How much change do you get?",
+      "choices": [
+        "50,000 rupiah",
+        "65,000 rupiah",
+        "60,000 rupiah",
+        "55,000 rupiah"
+      ],
+      "answer": "55,000 rupiah",
+      "aliases": [
+        "55,000 rupiah"
+      ],
+      "explanation": "The total is 5 x 9,000 = 45,000 rupiah, so the change is 100,000 - 45,000 = 55,000 rupiah."
+    },
+    {
+      "id": "MATH-0009",
+      "no": 9,
+      "concept": "math:change-buy-2-at-35000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You buy 2 books at 35,000 rupiah each and pay with 100,000 rupiah. How much change do you get?",
+      "choices": [
+        "30,000 rupiah",
+        "35,000 rupiah",
+        "40,000 rupiah",
+        "25,000 rupiah"
+      ],
+      "answer": "30,000 rupiah",
+      "aliases": [
+        "30,000 rupiah"
+      ],
+      "explanation": "The total is 2 x 35,000 = 70,000 rupiah, so the change is 100,000 - 70,000 = 30,000 rupiah."
+    },
+    {
+      "id": "MATH-0010",
+      "no": 10,
+      "concept": "math:change-buy-6-at-8000-pay-100000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You buy 6 books at 8,000 rupiah each and pay with 100,000 rupiah. How much change do you get?",
+      "choices": [
+        "47,000 rupiah",
+        "52,000 rupiah",
+        "57,000 rupiah",
+        "62,000 rupiah"
+      ],
+      "answer": "52,000 rupiah",
+      "aliases": [
+        "52,000 rupiah"
+      ],
+      "explanation": "The total is 6 x 8,000 = 48,000 rupiah, so the change is 100,000 - 48,000 = 52,000 rupiah."
+    },
+    {
+      "id": "MATH-0011",
+      "no": 11,
+      "concept": "math:unit-price-4-16000-vs-6-27000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pack A has 4 pencils for 16,000 rupiah. Pack B has 6 pencils for 27,000 rupiah. Which pack is cheaper per pencil?",
+      "choices": [
+        "They cost the same",
+        "Pack A",
+        "Pack B",
+        "It cannot be determined"
+      ],
+      "answer": "Pack A",
+      "aliases": [
+        "pack a"
+      ],
+      "explanation": "Pack A costs 4,000 rupiah per pencil and pack B costs 4,500 rupiah, so pack A is cheaper."
+    },
+    {
+      "id": "MATH-0012",
+      "no": 12,
+      "concept": "math:unit-price-3-18000-vs-5-25000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pack A has 3 pencils for 18,000 rupiah. Pack B has 5 pencils for 25,000 rupiah. Which pack is cheaper per pencil?",
+      "choices": [
+        "Pack B",
+        "Pack A",
+        "They cost the same",
+        "It cannot be determined"
+      ],
+      "answer": "Pack B",
+      "aliases": [
+        "pack b"
+      ],
+      "explanation": "Pack A costs 6,000 rupiah per pencil and pack B costs 5,000 rupiah, so pack B is cheaper."
+    },
+    {
+      "id": "MATH-0013",
+      "no": 13,
+      "concept": "math:unit-price-2-12000-vs-4-28000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pack A has 2 pencils for 12,000 rupiah. Pack B has 4 pencils for 28,000 rupiah. Which pack is cheaper per pencil?",
+      "choices": [
+        "It cannot be determined",
+        "Pack A",
+        "They cost the same",
+        "Pack B"
+      ],
+      "answer": "Pack A",
+      "aliases": [
+        "pack a"
+      ],
+      "explanation": "Pack A costs 6,000 rupiah per pencil and pack B costs 7,000 rupiah, so pack A is cheaper."
+    },
+    {
+      "id": "MATH-0014",
+      "no": 14,
+      "concept": "math:unit-price-5-40000-vs-8-56000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pack A has 5 pencils for 40,000 rupiah. Pack B has 8 pencils for 56,000 rupiah. Which pack is cheaper per pencil?",
+      "choices": [
+        "They cost the same",
+        "Pack A",
+        "It cannot be determined",
+        "Pack B"
+      ],
+      "answer": "Pack B",
+      "aliases": [
+        "pack b"
+      ],
+      "explanation": "Pack A costs 8,000 rupiah per pencil and pack B costs 7,000 rupiah, so pack B is cheaper."
+    },
+    {
+      "id": "MATH-0015",
+      "no": 15,
+      "concept": "math:unit-price-6-24000-vs-10-45000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "Pack A has 6 pencils for 24,000 rupiah. Pack B has 10 pencils for 45,000 rupiah. Which pack is cheaper per pencil?",
+      "choices": [
+        "Pack A",
+        "They cost the same",
+        "Pack B",
+        "It cannot be determined"
+      ],
+      "answer": "Pack A",
+      "aliases": [
+        "pack a"
+      ],
+      "explanation": "Pack A costs 4,000 rupiah per pencil and pack B costs 4,500 rupiah, so pack A is cheaper."
+    },
+    {
+      "id": "MATH-0016",
+      "no": 16,
+      "concept": "math:fraction-remaining-3-of-8-from-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "A cake is cut into 24 equal slices. 3/8 of the cake is eaten. How many slices remain?",
+      "choices": [
+        "19 slices",
+        "13 slices",
+        "17 slices",
+        "15 slices"
+      ],
+      "answer": "15 slices",
+      "aliases": [
+        "15 slices"
+      ],
+      "explanation": "3/8 x 24 = 9 slices are eaten, leaving 24 - 9 = 15 slices."
+    },
+    {
+      "id": "MATH-0017",
+      "no": 17,
+      "concept": "math:fraction-remaining-2-of-5-from-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "A cake is cut into 30 equal slices. 2/5 of the cake is eaten. How many slices remain?",
+      "choices": [
+        "20 slices",
+        "16 slices",
+        "22 slices",
+        "18 slices"
+      ],
+      "answer": "18 slices",
+      "aliases": [
+        "18 slices"
+      ],
+      "explanation": "2/5 x 30 = 12 slices are eaten, leaving 30 - 12 = 18 slices."
+    },
+    {
+      "id": "MATH-0018",
+      "no": 18,
+      "concept": "math:fraction-remaining-5-of-6-from-36",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "A cake is cut into 36 equal slices. 5/6 of the cake is eaten. How many slices remain?",
+      "choices": [
+        "4 slices",
+        "6 slices",
+        "10 slices",
+        "8 slices"
+      ],
+      "answer": "6 slices",
+      "aliases": [
+        "6 slices"
+      ],
+      "explanation": "5/6 x 36 = 30 slices are eaten, leaving 36 - 30 = 6 slices."
+    },
+    {
+      "id": "MATH-0019",
+      "no": 19,
+      "concept": "math:fraction-remaining-1-of-4-from-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "A cake is cut into 20 equal slices. 1/4 of the cake is eaten. How many slices remain?",
+      "choices": [
+        "19 slices",
+        "13 slices",
+        "15 slices",
+        "17 slices"
+      ],
+      "answer": "15 slices",
+      "aliases": [
+        "15 slices"
+      ],
+      "explanation": "1/4 x 20 = 5 slices are eaten, leaving 20 - 5 = 15 slices."
+    },
+    {
+      "id": "MATH-0020",
+      "no": 20,
+      "concept": "math:fraction-remaining-4-of-9-from-45",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "fractions"
+      ],
+      "prompt": "A cake is cut into 45 equal slices. 4/9 of the cake is eaten. How many slices remain?",
+      "choices": [
+        "29 slices",
+        "25 slices",
+        "23 slices",
+        "27 slices"
+      ],
+      "answer": "25 slices",
+      "aliases": [
+        "25 slices"
+      ],
+      "explanation": "4/9 x 45 = 20 slices are eaten, leaving 45 - 20 = 25 slices."
+    },
+    {
+      "id": "MATH-0021",
+      "no": 21,
+      "concept": "math:percent-increase-80-by-25",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A club's membership rises by 25% from 80 people. How many members are there now?",
+      "choices": [
+        "90 people",
+        "95 people",
+        "100 people",
+        "105 people"
+      ],
+      "answer": "100 people",
+      "aliases": [
+        "100 people"
+      ],
+      "explanation": "The increase is 25% of 80, which is 20, so the new total is 80 + 20 = 100."
+    },
+    {
+      "id": "MATH-0022",
+      "no": 22,
+      "concept": "math:percent-increase-120-by-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A club's membership rises by 10% from 120 people. How many members are there now?",
+      "choices": [
+        "132 people",
+        "122 people",
+        "127 people",
+        "137 people"
+      ],
+      "answer": "132 people",
+      "aliases": [
+        "132 people"
+      ],
+      "explanation": "The increase is 10% of 120, which is 12, so the new total is 120 + 12 = 132."
+    },
+    {
+      "id": "MATH-0023",
+      "no": 23,
+      "concept": "math:percent-increase-200-by-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A club's membership rises by 15% from 200 people. How many members are there now?",
+      "choices": [
+        "235 people",
+        "220 people",
+        "230 people",
+        "225 people"
+      ],
+      "answer": "230 people",
+      "aliases": [
+        "230 people"
+      ],
+      "explanation": "The increase is 15% of 200, which is 30, so the new total is 200 + 30 = 230."
+    },
+    {
+      "id": "MATH-0024",
+      "no": 24,
+      "concept": "math:percent-increase-60-by-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A club's membership rises by 50% from 60 people. How many members are there now?",
+      "choices": [
+        "95 people",
+        "90 people",
+        "80 people",
+        "85 people"
+      ],
+      "answer": "90 people",
+      "aliases": [
+        "90 people"
+      ],
+      "explanation": "The increase is 50% of 60, which is 30, so the new total is 60 + 30 = 90."
+    },
+    {
+      "id": "MATH-0025",
+      "no": 25,
+      "concept": "math:percent-increase-150-by-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A club's membership rises by 20% from 150 people. How many members are there now?",
+      "choices": [
+        "185 people",
+        "170 people",
+        "180 people",
+        "175 people"
+      ],
+      "answer": "180 people",
+      "aliases": [
+        "180 people"
+      ],
+      "explanation": "The increase is 20% of 150, which is 30, so the new total is 150 + 30 = 180."
+    },
+    {
+      "id": "MATH-0026",
+      "no": 26,
+      "concept": "math:speed-120-km-in-2-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A bus travels 120 km in 2 hours at a constant speed. What is its speed?",
+      "choices": [
+        "65 km/h",
+        "50 km/h",
+        "55 km/h",
+        "60 km/h"
+      ],
+      "answer": "60 km/h",
+      "aliases": [
+        "60 km/h"
+      ],
+      "explanation": "Speed is distance divided by time: 120 / 2 = 60 km/h."
+    },
+    {
+      "id": "MATH-0027",
+      "no": 27,
+      "concept": "math:speed-150-km-in-3-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A bus travels 150 km in 3 hours at a constant speed. What is its speed?",
+      "choices": [
+        "50 km/h",
+        "55 km/h",
+        "45 km/h",
+        "40 km/h"
+      ],
+      "answer": "50 km/h",
+      "aliases": [
+        "50 km/h"
+      ],
+      "explanation": "Speed is distance divided by time: 150 / 3 = 50 km/h."
+    },
+    {
+      "id": "MATH-0028",
+      "no": 28,
+      "concept": "math:speed-90-km-in-1.5-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A bus travels 90 km in 1.5 hours at a constant speed. What is its speed?",
+      "choices": [
+        "55 km/h",
+        "60 km/h",
+        "50 km/h",
+        "65 km/h"
+      ],
+      "answer": "60 km/h",
+      "aliases": [
+        "60 km/h"
+      ],
+      "explanation": "Speed is distance divided by time: 90 / 1.5 = 60 km/h."
+    },
+    {
+      "id": "MATH-0029",
+      "no": 29,
+      "concept": "math:speed-280-km-in-4-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A bus travels 280 km in 4 hours at a constant speed. What is its speed?",
+      "choices": [
+        "65 km/h",
+        "70 km/h",
+        "75 km/h",
+        "60 km/h"
+      ],
+      "answer": "70 km/h",
+      "aliases": [
+        "70 km/h"
+      ],
+      "explanation": "Speed is distance divided by time: 280 / 4 = 70 km/h."
+    },
+    {
+      "id": "MATH-0030",
+      "no": 30,
+      "concept": "math:speed-100-km-in-1.25-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A bus travels 100 km in 1.25 hours at a constant speed. What is its speed?",
+      "choices": [
+        "70 km/h",
+        "80 km/h",
+        "75 km/h",
+        "85 km/h"
+      ],
+      "answer": "80 km/h",
+      "aliases": [
+        "80 km/h"
+      ],
+      "explanation": "Speed is distance divided by time: 100 / 1.25 = 80 km/h."
+    },
+    {
+      "id": "MATH-0031",
+      "no": 31,
+      "concept": "math:round-trip-average-speed-40-60",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A person travels out at 40 km/h and returns by the same route at 60 km/h. What is the average speed for the whole trip?",
+      "choices": [
+        "52 km/h",
+        "44 km/h",
+        "48 km/h",
+        "40 km/h"
+      ],
+      "answer": "48 km/h",
+      "aliases": [
+        "48 km/h"
+      ],
+      "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 40 x 60 / (40 + 60) = 48 km/h."
+    },
+    {
+      "id": "MATH-0032",
+      "no": 32,
+      "concept": "math:round-trip-average-speed-30-60",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A person travels out at 30 km/h and returns by the same route at 60 km/h. What is the average speed for the whole trip?",
+      "choices": [
+        "32 km/h",
+        "40 km/h",
+        "36 km/h",
+        "44 km/h"
+      ],
+      "answer": "40 km/h",
+      "aliases": [
+        "40 km/h"
+      ],
+      "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 30 x 60 / (30 + 60) = 40 km/h."
+    },
+    {
+      "id": "MATH-0033",
+      "no": 33,
+      "concept": "math:round-trip-average-speed-20-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A person travels out at 20 km/h and returns by the same route at 30 km/h. What is the average speed for the whole trip?",
+      "choices": [
+        "24 km/h",
+        "20 km/h",
+        "16 km/h",
+        "28 km/h"
+      ],
+      "answer": "24 km/h",
+      "aliases": [
+        "24 km/h"
+      ],
+      "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 20 x 30 / (20 + 30) = 24 km/h."
+    },
+    {
+      "id": "MATH-0034",
+      "no": 34,
+      "concept": "math:round-trip-average-speed-25-100",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A person travels out at 25 km/h and returns by the same route at 100 km/h. What is the average speed for the whole trip?",
+      "choices": [
+        "36 km/h",
+        "32 km/h",
+        "44 km/h",
+        "40 km/h"
+      ],
+      "answer": "40 km/h",
+      "aliases": [
+        "40 km/h"
+      ],
+      "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 25 x 100 / (25 + 100) = 40 km/h."
+    },
+    {
+      "id": "MATH-0035",
+      "no": 35,
+      "concept": "math:round-trip-average-speed-60-120",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "A person travels out at 60 km/h and returns by the same route at 120 km/h. What is the average speed for the whole trip?",
+      "choices": [
+        "80 km/h",
+        "84 km/h",
+        "76 km/h",
+        "72 km/h"
+      ],
+      "answer": "80 km/h",
+      "aliases": [
+        "80 km/h"
+      ],
+      "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 60 x 120 / (60 + 120) = 80 km/h."
+    },
+    {
+      "id": "MATH-0036",
+      "no": 36,
+      "concept": "math:work-together-6-and-3-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi can paint a room in 6 hours and Budi in 3 hours. Working together at constant rates, how long will they take?",
+      "choices": [
+        "4 hours",
+        "3 hours",
+        "1 hour",
+        "2 hours"
+      ],
+      "answer": "2 hours",
+      "aliases": [
+        "2 hours"
+      ],
+      "explanation": "In 1 hour they finish 1/6 + 1/3 = 1/2 of the room, so the whole room takes 2 hours."
+    },
+    {
+      "id": "MATH-0037",
+      "no": 37,
+      "concept": "math:work-together-4-and-12-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi can paint a room in 4 hours and Budi in 12 hours. Working together at constant rates, how long will they take?",
+      "choices": [
+        "3 hours",
+        "5 hours",
+        "4 hours",
+        "2 hours"
+      ],
+      "answer": "3 hours",
+      "aliases": [
+        "3 hours"
+      ],
+      "explanation": "In 1 hour they finish 1/4 + 1/12 = 1/3 of the room, so the whole room takes 3 hours."
+    },
+    {
+      "id": "MATH-0038",
+      "no": 38,
+      "concept": "math:work-together-5-and-20-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi can paint a room in 5 hours and Budi in 20 hours. Working together at constant rates, how long will they take?",
+      "choices": [
+        "4 hours",
+        "3 hours",
+        "5 hours",
+        "6 hours"
+      ],
+      "answer": "4 hours",
+      "aliases": [
+        "4 hours"
+      ],
+      "explanation": "In 1 hour they finish 1/5 + 1/20 = 1/4 of the room, so the whole room takes 4 hours."
+    },
+    {
+      "id": "MATH-0039",
+      "no": 39,
+      "concept": "math:work-together-8-and-8-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi can paint a room in 8 hours and Budi in 8 hours. Working together at constant rates, how long will they take?",
+      "choices": [
+        "6 hours",
+        "3 hours",
+        "4 hours",
+        "5 hours"
+      ],
+      "answer": "4 hours",
+      "aliases": [
+        "4 hours"
+      ],
+      "explanation": "In 1 hour they finish 1/8 + 1/8 = 1/4 of the room, so the whole room takes 4 hours."
+    },
+    {
+      "id": "MATH-0040",
+      "no": 40,
+      "concept": "math:work-together-10-and-15-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "Andi can paint a room in 10 hours and Budi in 15 hours. Working together at constant rates, how long will they take?",
+      "choices": [
+        "5 hours",
+        "7 hours",
+        "6 hours",
+        "8 hours"
+      ],
+      "answer": "6 hours",
+      "aliases": [
+        "6 hours"
+      ],
+      "explanation": "In 1 hour they finish 1/10 + 1/15 = 1/6 of the room, so the whole room takes 6 hours."
+    },
+    {
+      "id": "MATH-0041",
+      "no": 41,
+      "concept": "math:age-parent-40-child-10-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "A child is now 10 years old and the father is 40. In how many years will the father be exactly twice the child's age?",
+      "choices": [
+        "22 years",
+        "20 years",
+        "18 years",
+        "16 years"
+      ],
+      "answer": "20 years",
+      "aliases": [
+        "20 years"
+      ],
+      "explanation": "After 20 years the child will be 30 and the father 60, exactly twice as old."
+    },
+    {
+      "id": "MATH-0042",
+      "no": 42,
+      "concept": "math:age-parent-36-child-12-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "A child is now 12 years old and the father is 36. In how many years will the father be exactly twice the child's age?",
+      "choices": [
+        "10 years",
+        "8 years",
+        "14 years",
+        "12 years"
+      ],
+      "answer": "12 years",
+      "aliases": [
+        "12 years"
+      ],
+      "explanation": "After 12 years the child will be 24 and the father 48, exactly twice as old."
+    },
+    {
+      "id": "MATH-0043",
+      "no": 43,
+      "concept": "math:age-parent-32-child-8-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "A child is now 8 years old and the father is 32. In how many years will the father be exactly twice the child's age?",
+      "choices": [
+        "14 years",
+        "16 years",
+        "12 years",
+        "18 years"
+      ],
+      "answer": "16 years",
+      "aliases": [
+        "16 years"
+      ],
+      "explanation": "After 16 years the child will be 24 and the father 48, exactly twice as old."
+    },
+    {
+      "id": "MATH-0044",
+      "no": 44,
+      "concept": "math:age-parent-45-child-15-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "A child is now 15 years old and the father is 45. In how many years will the father be exactly twice the child's age?",
+      "choices": [
+        "13 years",
+        "11 years",
+        "15 years",
+        "17 years"
+      ],
+      "answer": "15 years",
+      "aliases": [
+        "15 years"
+      ],
+      "explanation": "After 15 years the child will be 30 and the father 60, exactly twice as old."
+    },
+    {
+      "id": "MATH-0045",
+      "no": 45,
+      "concept": "math:age-parent-39-child-9-twice",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "age"
+      ],
+      "prompt": "A child is now 9 years old and the father is 39. In how many years will the father be exactly twice the child's age?",
+      "choices": [
+        "23 years",
+        "21 years",
+        "17 years",
+        "19 years"
+      ],
+      "answer": "21 years",
+      "aliases": [
+        "21 years"
+      ],
+      "explanation": "After 21 years the child will be 30 and the father 60, exactly twice as old."
+    },
+    {
+      "id": "MATH-0046",
+      "no": 46,
+      "concept": "math:fence-perimeter-12-by-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A rectangular garden measuring 12 m by 8 m will be fenced on all sides. How much fencing is needed?",
+      "choices": [
+        "44 m",
+        "30 m",
+        "40 m",
+        "36 m"
+      ],
+      "answer": "40 m",
+      "aliases": [
+        "40 m"
+      ],
+      "explanation": "The perimeter is 2 x (12 + 8) = 40 m."
+    },
+    {
+      "id": "MATH-0047",
+      "no": 47,
+      "concept": "math:fence-perimeter-15-by-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A rectangular garden measuring 15 m by 10 m will be fenced on all sides. How much fencing is needed?",
+      "choices": [
+        "40 m",
+        "54 m",
+        "46 m",
+        "50 m"
+      ],
+      "answer": "50 m",
+      "aliases": [
+        "50 m"
+      ],
+      "explanation": "The perimeter is 2 x (15 + 10) = 50 m."
+    },
+    {
+      "id": "MATH-0048",
+      "no": 48,
+      "concept": "math:fence-perimeter-20-by-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A rectangular garden measuring 20 m by 6 m will be fenced on all sides. How much fencing is needed?",
+      "choices": [
+        "48 m",
+        "52 m",
+        "56 m",
+        "42 m"
+      ],
+      "answer": "52 m",
+      "aliases": [
+        "52 m"
+      ],
+      "explanation": "The perimeter is 2 x (20 + 6) = 52 m."
+    },
+    {
+      "id": "MATH-0049",
+      "no": 49,
+      "concept": "math:fence-perimeter-9-by-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A rectangular garden measuring 9 m by 7 m will be fenced on all sides. How much fencing is needed?",
+      "choices": [
+        "22 m",
+        "32 m",
+        "36 m",
+        "28 m"
+      ],
+      "answer": "32 m",
+      "aliases": [
+        "32 m"
+      ],
+      "explanation": "The perimeter is 2 x (9 + 7) = 32 m."
+    },
+    {
+      "id": "MATH-0050",
+      "no": 50,
+      "concept": "math:fence-perimeter-25-by-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A rectangular garden measuring 25 m by 15 m will be fenced on all sides. How much fencing is needed?",
+      "choices": [
+        "80 m",
+        "84 m",
+        "70 m",
+        "76 m"
+      ],
+      "answer": "80 m",
+      "aliases": [
+        "80 m"
+      ],
+      "explanation": "The perimeter is 2 x (25 + 15) = 80 m."
+    },
+    {
+      "id": "MATH-0051",
+      "no": 51,
+      "concept": "math:tiles-area-6-by-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A floor measuring 6 m by 4 m will be covered with 1 m by 1 m tiles. How many tiles are needed?",
+      "choices": [
+        "24 tiles",
+        "30 tiles",
+        "18 tiles",
+        "22 tiles"
+      ],
+      "answer": "24 tiles",
+      "aliases": [
+        "24 tiles"
+      ],
+      "explanation": "The floor area is 6 x 4 = 24 square metres, so 24 tiles are needed."
+    },
+    {
+      "id": "MATH-0052",
+      "no": 52,
+      "concept": "math:tiles-area-8-by-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A floor measuring 8 m by 5 m will be covered with 1 m by 1 m tiles. How many tiles are needed?",
+      "choices": [
+        "38 tiles",
+        "46 tiles",
+        "34 tiles",
+        "40 tiles"
+      ],
+      "answer": "40 tiles",
+      "aliases": [
+        "40 tiles"
+      ],
+      "explanation": "The floor area is 8 x 5 = 40 square metres, so 40 tiles are needed."
+    },
+    {
+      "id": "MATH-0053",
+      "no": 53,
+      "concept": "math:tiles-area-10-by-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A floor measuring 10 m by 3 m will be covered with 1 m by 1 m tiles. How many tiles are needed?",
+      "choices": [
+        "28 tiles",
+        "36 tiles",
+        "30 tiles",
+        "24 tiles"
+      ],
+      "answer": "30 tiles",
+      "aliases": [
+        "30 tiles"
+      ],
+      "explanation": "The floor area is 10 x 3 = 30 square metres, so 30 tiles are needed."
+    },
+    {
+      "id": "MATH-0054",
+      "no": 54,
+      "concept": "math:tiles-area-7-by-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A floor measuring 7 m by 7 m will be covered with 1 m by 1 m tiles. How many tiles are needed?",
+      "choices": [
+        "55 tiles",
+        "47 tiles",
+        "49 tiles",
+        "43 tiles"
+      ],
+      "answer": "49 tiles",
+      "aliases": [
+        "49 tiles"
+      ],
+      "explanation": "The floor area is 7 x 7 = 49 square metres, so 49 tiles are needed."
+    },
+    {
+      "id": "MATH-0055",
+      "no": 55,
+      "concept": "math:tiles-area-12-by-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A floor measuring 12 m by 4 m will be covered with 1 m by 1 m tiles. How many tiles are needed?",
+      "choices": [
+        "54 tiles",
+        "46 tiles",
+        "48 tiles",
+        "42 tiles"
+      ],
+      "answer": "48 tiles",
+      "aliases": [
+        "48 tiles"
+      ],
+      "explanation": "The floor area is 12 x 4 = 48 square metres, so 48 tiles are needed."
+    },
+    {
+      "id": "MATH-0056",
+      "no": 56,
+      "concept": "math:triangle-third-angle-50-60",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Two angles of a triangle measure 50 degrees and 60 degrees. What is the third angle?",
+      "choices": [
+        "65 degrees",
+        "60 degrees",
+        "75 degrees",
+        "70 degrees"
+      ],
+      "answer": "70 degrees",
+      "aliases": [
+        "70 degrees"
+      ],
+      "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 50 - 60 = 70 degrees."
+    },
+    {
+      "id": "MATH-0057",
+      "no": 57,
+      "concept": "math:triangle-third-angle-35-85",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Two angles of a triangle measure 35 degrees and 85 degrees. What is the third angle?",
+      "choices": [
+        "55 degrees",
+        "60 degrees",
+        "50 degrees",
+        "65 degrees"
+      ],
+      "answer": "60 degrees",
+      "aliases": [
+        "60 degrees"
+      ],
+      "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 35 - 85 = 60 degrees."
+    },
+    {
+      "id": "MATH-0058",
+      "no": 58,
+      "concept": "math:triangle-third-angle-90-40",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Two angles of a triangle measure 90 degrees and 40 degrees. What is the third angle?",
+      "choices": [
+        "50 degrees",
+        "55 degrees",
+        "40 degrees",
+        "45 degrees"
+      ],
+      "answer": "50 degrees",
+      "aliases": [
+        "50 degrees"
+      ],
+      "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 90 - 40 = 50 degrees."
+    },
+    {
+      "id": "MATH-0059",
+      "no": 59,
+      "concept": "math:triangle-third-angle-65-65",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Two angles of a triangle measure 65 degrees and 65 degrees. What is the third angle?",
+      "choices": [
+        "40 degrees",
+        "55 degrees",
+        "45 degrees",
+        "50 degrees"
+      ],
+      "answer": "50 degrees",
+      "aliases": [
+        "50 degrees"
+      ],
+      "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 65 - 65 = 50 degrees."
+    },
+    {
+      "id": "MATH-0060",
+      "no": 60,
+      "concept": "math:triangle-third-angle-45-75",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "Two angles of a triangle measure 45 degrees and 75 degrees. What is the third angle?",
+      "choices": [
+        "55 degrees",
+        "60 degrees",
+        "65 degrees",
+        "50 degrees"
+      ],
+      "answer": "60 degrees",
+      "aliases": [
+        "60 degrees"
+      ],
+      "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 45 - 75 = 60 degrees."
+    },
+    {
+      "id": "MATH-0061",
+      "no": 61,
+      "concept": "math:circle-circumference-diameter-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "A wheel has a diameter of 10 cm. Using pi = 3.14, what is its circumference?",
+      "choices": [
+        "34.54 cm",
+        "25.12 cm",
+        "31.4 cm",
+        "28.26 cm"
+      ],
+      "answer": "31.4 cm",
+      "aliases": [
+        "31.4 cm"
+      ],
+      "explanation": "Circumference is pi times diameter: 3.14 x 10 = 31.4 cm."
+    },
+    {
+      "id": "MATH-0062",
+      "no": 62,
+      "concept": "math:circle-circumference-diameter-14",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "A wheel has a diameter of 14 cm. Using pi = 3.14, what is its circumference?",
+      "choices": [
+        "37.68 cm",
+        "43.96 cm",
+        "40.82 cm",
+        "47.1 cm"
+      ],
+      "answer": "43.96 cm",
+      "aliases": [
+        "43.96 cm"
+      ],
+      "explanation": "Circumference is pi times diameter: 3.14 x 14 = 43.96 cm."
+    },
+    {
+      "id": "MATH-0063",
+      "no": 63,
+      "concept": "math:circle-circumference-diameter-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "A wheel has a diameter of 20 cm. Using pi = 3.14, what is its circumference?",
+      "choices": [
+        "65.94 cm",
+        "56.52 cm",
+        "59.66 cm",
+        "62.8 cm"
+      ],
+      "answer": "62.8 cm",
+      "aliases": [
+        "62.8 cm"
+      ],
+      "explanation": "Circumference is pi times diameter: 3.14 x 20 = 62.8 cm."
+    },
+    {
+      "id": "MATH-0064",
+      "no": 64,
+      "concept": "math:circle-circumference-diameter-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "A wheel has a diameter of 7 cm. Using pi = 3.14, what is its circumference?",
+      "choices": [
+        "21.98 cm",
+        "25.12 cm",
+        "15.7 cm",
+        "18.84 cm"
+      ],
+      "answer": "21.98 cm",
+      "aliases": [
+        "21.98 cm"
+      ],
+      "explanation": "Circumference is pi times diameter: 3.14 x 7 = 21.98 cm."
+    },
+    {
+      "id": "MATH-0065",
+      "no": 65,
+      "concept": "math:circle-circumference-diameter-28",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "A wheel has a diameter of 28 cm. Using pi = 3.14, what is its circumference?",
+      "choices": [
+        "91.06 cm",
+        "87.92 cm",
+        "84.78 cm",
+        "81.64 cm"
+      ],
+      "answer": "87.92 cm",
+      "aliases": [
+        "87.92 cm"
+      ],
+      "explanation": "Circumference is pi times diameter: 3.14 x 28 = 87.92 cm."
+    },
+    {
+      "id": "MATH-0066",
+      "no": 66,
+      "concept": "math:dice-probability-sum-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Two fair dice are rolled. What is the probability that the sum is exactly 7?",
+      "choices": [
+        "1/9",
+        "1/12",
+        "5/36",
+        "1/6"
+      ],
+      "answer": "1/6",
+      "aliases": [
+        "1/6"
+      ],
+      "explanation": "There are 6 pairs out of 36 possible outcomes summing to 7, so the probability is 6/36 = 1/6."
+    },
+    {
+      "id": "MATH-0067",
+      "no": 67,
+      "concept": "math:dice-probability-sum-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Two fair dice are rolled. What is the probability that the sum is exactly 6?",
+      "choices": [
+        "1/12",
+        "1/6",
+        "1/9",
+        "5/36"
+      ],
+      "answer": "5/36",
+      "aliases": [
+        "5/36"
+      ],
+      "explanation": "There are 5 pairs out of 36 possible outcomes summing to 6, so the probability is 5/36."
+    },
+    {
+      "id": "MATH-0068",
+      "no": 68,
+      "concept": "math:dice-probability-sum-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Two fair dice are rolled. What is the probability that the sum is exactly 8?",
+      "choices": [
+        "1/9",
+        "5/36",
+        "1/6",
+        "1/12"
+      ],
+      "answer": "5/36",
+      "aliases": [
+        "5/36"
+      ],
+      "explanation": "There are 5 pairs out of 36 possible outcomes summing to 8, so the probability is 5/36."
+    },
+    {
+      "id": "MATH-0069",
+      "no": 69,
+      "concept": "math:dice-probability-sum-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Two fair dice are rolled. What is the probability that the sum is exactly 5?",
+      "choices": [
+        "1/12",
+        "5/36",
+        "1/9",
+        "1/6"
+      ],
+      "answer": "1/9",
+      "aliases": [
+        "1/9"
+      ],
+      "explanation": "There are 4 pairs out of 36 possible outcomes summing to 5, so the probability is 4/36 = 1/9."
+    },
+    {
+      "id": "MATH-0070",
+      "no": 70,
+      "concept": "math:dice-probability-sum-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "Two fair dice are rolled. What is the probability that the sum is exactly 9?",
+      "choices": [
+        "1/9",
+        "1/12",
+        "1/6",
+        "5/36"
+      ],
+      "answer": "1/9",
+      "aliases": [
+        "1/9"
+      ],
+      "explanation": "There are 4 pairs out of 36 possible outcomes summing to 9, so the probability is 4/36 = 1/9."
+    },
+    {
+      "id": "MATH-0071",
+      "no": 71,
+      "concept": "math:marble-probability-3-red-5-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "A bag contains 3 red marbles and 5 blue marbles. One marble is drawn at random. What is the probability it is red?",
+      "choices": [
+        "1/3",
+        "2/5",
+        "3/8",
+        "1/2"
+      ],
+      "answer": "3/8",
+      "aliases": [
+        "3/8"
+      ],
+      "explanation": "There are 3 red marbles out of 8 in total, so the probability is 3/8."
+    },
+    {
+      "id": "MATH-0072",
+      "no": 72,
+      "concept": "math:marble-probability-4-red-6-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "A bag contains 4 red marbles and 6 blue marbles. One marble is drawn at random. What is the probability it is red?",
+      "choices": [
+        "3/10",
+        "1/2",
+        "1/3",
+        "2/5"
+      ],
+      "answer": "2/5",
+      "aliases": [
+        "2/5"
+      ],
+      "explanation": "There are 4 red marbles out of 10 in total, so the probability is 4/10 = 2/5."
+    },
+    {
+      "id": "MATH-0073",
+      "no": 73,
+      "concept": "math:marble-probability-2-red-8-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "A bag contains 2 red marbles and 8 blue marbles. One marble is drawn at random. What is the probability it is red?",
+      "choices": [
+        "2/5",
+        "1/5",
+        "1/3",
+        "1/2"
+      ],
+      "answer": "1/5",
+      "aliases": [
+        "1/5"
+      ],
+      "explanation": "There are 2 red marbles out of 10 in total, so the probability is 2/10 = 1/5."
+    },
+    {
+      "id": "MATH-0074",
+      "no": 74,
+      "concept": "math:marble-probability-5-red-5-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "A bag contains 5 red marbles and 5 blue marbles. One marble is drawn at random. What is the probability it is red?",
+      "choices": [
+        "1/3",
+        "3/10",
+        "1/2",
+        "2/5"
+      ],
+      "answer": "1/2",
+      "aliases": [
+        "1/2"
+      ],
+      "explanation": "There are 5 red marbles out of 10 in total, so the probability is 5/10 = 1/2."
+    },
+    {
+      "id": "MATH-0075",
+      "no": 75,
+      "concept": "math:marble-probability-6-red-9-blue",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "A bag contains 6 red marbles and 9 blue marbles. One marble is drawn at random. What is the probability it is red?",
+      "choices": [
+        "1/2",
+        "1/3",
+        "2/5",
+        "3/10"
+      ],
+      "answer": "2/5",
+      "aliases": [
+        "2/5"
+      ],
+      "explanation": "There are 6 red marbles out of 15 in total, so the probability is 6/15 = 2/5."
+    },
+    {
+      "id": "MATH-0076",
+      "no": 76,
+      "concept": "math:handshakes-5-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "At a meeting, 5 people each shake hands exactly once with every other person. How many handshakes happen?",
+      "choices": [
+        "12 handshakes",
+        "8 handshakes",
+        "10 handshakes",
+        "5 handshakes"
+      ],
+      "answer": "10 handshakes",
+      "aliases": [
+        "10 handshakes"
+      ],
+      "explanation": "Each pair shakes hands once, and there are 5 x 4 / 2 = 10 pairs."
+    },
+    {
+      "id": "MATH-0077",
+      "no": 77,
+      "concept": "math:handshakes-6-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "At a meeting, 6 people each shake hands exactly once with every other person. How many handshakes happen?",
+      "choices": [
+        "13 handshakes",
+        "15 handshakes",
+        "9 handshakes",
+        "17 handshakes"
+      ],
+      "answer": "15 handshakes",
+      "aliases": [
+        "15 handshakes"
+      ],
+      "explanation": "Each pair shakes hands once, and there are 6 x 5 / 2 = 15 pairs."
+    },
+    {
+      "id": "MATH-0078",
+      "no": 78,
+      "concept": "math:handshakes-8-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "At a meeting, 8 people each shake hands exactly once with every other person. How many handshakes happen?",
+      "choices": [
+        "30 handshakes",
+        "20 handshakes",
+        "26 handshakes",
+        "28 handshakes"
+      ],
+      "answer": "28 handshakes",
+      "aliases": [
+        "28 handshakes"
+      ],
+      "explanation": "Each pair shakes hands once, and there are 8 x 7 / 2 = 28 pairs."
+    },
+    {
+      "id": "MATH-0079",
+      "no": 79,
+      "concept": "math:handshakes-10-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "At a meeting, 10 people each shake hands exactly once with every other person. How many handshakes happen?",
+      "choices": [
+        "47 handshakes",
+        "45 handshakes",
+        "43 handshakes",
+        "35 handshakes"
+      ],
+      "answer": "45 handshakes",
+      "aliases": [
+        "45 handshakes"
+      ],
+      "explanation": "Each pair shakes hands once, and there are 10 x 9 / 2 = 45 pairs."
+    },
+    {
+      "id": "MATH-0080",
+      "no": 80,
+      "concept": "math:handshakes-12-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "At a meeting, 12 people each shake hands exactly once with every other person. How many handshakes happen?",
+      "choices": [
+        "66 handshakes",
+        "68 handshakes",
+        "64 handshakes",
+        "54 handshakes"
+      ],
+      "answer": "66 handshakes",
+      "aliases": [
+        "66 handshakes"
+      ],
+      "explanation": "Each pair shakes hands once, and there are 12 x 11 / 2 = 66 pairs."
+    },
+    {
+      "id": "MATH-0081",
+      "no": 81,
+      "concept": "math:outfits-3-2-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "You have 3 shirts, 2 pairs of trousers, and 2 pairs of shoes. How many different outfits can you make?",
+      "choices": [
+        "18 outfits",
+        "12 outfits",
+        "10 outfits",
+        "6 outfits"
+      ],
+      "answer": "12 outfits",
+      "aliases": [
+        "12 outfits"
+      ],
+      "explanation": "Multiply the choices: 3 x 2 x 2 = 12 outfits."
+    },
+    {
+      "id": "MATH-0082",
+      "no": 82,
+      "concept": "math:outfits-4-3-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "You have 4 shirts, 3 pairs of trousers, and 2 pairs of shoes. How many different outfits can you make?",
+      "choices": [
+        "18 outfits",
+        "30 outfits",
+        "24 outfits",
+        "22 outfits"
+      ],
+      "answer": "24 outfits",
+      "aliases": [
+        "24 outfits"
+      ],
+      "explanation": "Multiply the choices: 4 x 3 x 2 = 24 outfits."
+    },
+    {
+      "id": "MATH-0083",
+      "no": 83,
+      "concept": "math:outfits-5-2-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "You have 5 shirts, 2 pairs of trousers, and 3 pairs of shoes. How many different outfits can you make?",
+      "choices": [
+        "36 outfits",
+        "28 outfits",
+        "30 outfits",
+        "24 outfits"
+      ],
+      "answer": "30 outfits",
+      "aliases": [
+        "30 outfits"
+      ],
+      "explanation": "Multiply the choices: 5 x 2 x 3 = 30 outfits."
+    },
+    {
+      "id": "MATH-0084",
+      "no": 84,
+      "concept": "math:outfits-3-3-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "You have 3 shirts, 3 pairs of trousers, and 3 pairs of shoes. How many different outfits can you make?",
+      "choices": [
+        "21 outfits",
+        "27 outfits",
+        "25 outfits",
+        "33 outfits"
+      ],
+      "answer": "27 outfits",
+      "aliases": [
+        "27 outfits"
+      ],
+      "explanation": "Multiply the choices: 3 x 3 x 3 = 27 outfits."
+    },
+    {
+      "id": "MATH-0085",
+      "no": 85,
+      "concept": "math:outfits-6-4-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "You have 6 shirts, 4 pairs of trousers, and 2 pairs of shoes. How many different outfits can you make?",
+      "choices": [
+        "48 outfits",
+        "42 outfits",
+        "54 outfits",
+        "46 outfits"
+      ],
+      "answer": "48 outfits",
+      "aliases": [
+        "48 outfits"
+      ],
+      "explanation": "Multiply the choices: 6 x 4 x 2 = 48 outfits."
+    },
+    {
+      "id": "MATH-0086",
+      "no": 86,
+      "concept": "math:seating-arrangements-4-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "In how many ways can 4 people sit in a row of chairs?",
+      "choices": [
+        "12 ways",
+        "0 ways",
+        "48 ways",
+        "24 ways"
+      ],
+      "answer": "24 ways",
+      "aliases": [
+        "24 ways"
+      ],
+      "explanation": "The first chair has 4 choices, the next 3, and so on, giving 4! = 24 ways."
+    },
+    {
+      "id": "MATH-0087",
+      "no": 87,
+      "concept": "math:seating-arrangements-5-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "In how many ways can 5 people sit in a row of chairs?",
+      "choices": [
+        "108 ways",
+        "96 ways",
+        "144 ways",
+        "120 ways"
+      ],
+      "answer": "120 ways",
+      "aliases": [
+        "120 ways"
+      ],
+      "explanation": "The first chair has 5 choices, the next 4, and so on, giving 5! = 120 ways."
+    },
+    {
+      "id": "MATH-0088",
+      "no": 88,
+      "concept": "math:seating-arrangements-6-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "In how many ways can 6 people sit in a row of chairs?",
+      "choices": [
+        "720 ways",
+        "708 ways",
+        "696 ways",
+        "744 ways"
+      ],
+      "answer": "720 ways",
+      "aliases": [
+        "720 ways"
+      ],
+      "explanation": "The first chair has 6 choices, the next 5, and so on, giving 6! = 720 ways."
+    },
+    {
+      "id": "MATH-0089",
+      "no": 89,
+      "concept": "math:seating-arrangements-3-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "In how many ways can 3 people sit in a row of chairs?",
+      "choices": [
+        "8 ways",
+        "30 ways",
+        "6 ways",
+        "7 ways"
+      ],
+      "answer": "6 ways",
+      "aliases": [
+        "6 ways"
+      ],
+      "explanation": "The first chair has 3 choices, the next 2, and so on, giving 3! = 6 ways."
+    },
+    {
+      "id": "MATH-0090",
+      "no": 90,
+      "concept": "math:seating-arrangements-7-people",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "combinatorics"
+      ],
+      "prompt": "In how many ways can 7 people sit in a row of chairs?",
+      "choices": [
+        "5,016 ways",
+        "5,064 ways",
+        "5,040 ways",
+        "5,028 ways"
+      ],
+      "answer": "5,040 ways",
+      "aliases": [
+        "5,040 ways"
+      ],
+      "explanation": "The first chair has 7 choices, the next 6, and so on, giving 7! = 5040 ways."
+    },
+    {
+      "id": "MATH-0091",
+      "no": 91,
+      "concept": "math:savings-sequence-start-10000-step-5000-weeks-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina saves 10,000 rupiah in the first week, then increases her weekly saving by 5,000 rupiah each week. How much has she saved after 6 weeks?",
+      "choices": [
+        "145,000 rupiah",
+        "115,000 rupiah",
+        "125,000 rupiah",
+        "135,000 rupiah"
+      ],
+      "answer": "135,000 rupiah",
+      "aliases": [
+        "135,000 rupiah"
+      ],
+      "explanation": "Her weekly savings add up as 10,000 + 15,000 + 20,000 + 25,000 + 30,000 + 35,000 = 135,000 rupiah."
+    },
+    {
+      "id": "MATH-0092",
+      "no": 92,
+      "concept": "math:savings-sequence-start-20000-step-10000-weeks-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina saves 20,000 rupiah in the first week, then increases her weekly saving by 10,000 rupiah each week. How much has she saved after 5 weeks?",
+      "choices": [
+        "190,000 rupiah",
+        "210,000 rupiah",
+        "180,000 rupiah",
+        "200,000 rupiah"
+      ],
+      "answer": "200,000 rupiah",
+      "aliases": [
+        "200,000 rupiah"
+      ],
+      "explanation": "Her weekly savings add up as 20,000 + 30,000 + 40,000 + 50,000 + 60,000 = 200,000 rupiah."
+    },
+    {
+      "id": "MATH-0093",
+      "no": 93,
+      "concept": "math:savings-sequence-start-5000-step-5000-weeks-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina saves 5,000 rupiah in the first week, then increases her weekly saving by 5,000 rupiah each week. How much has she saved after 8 weeks?",
+      "choices": [
+        "190,000 rupiah",
+        "180,000 rupiah",
+        "170,000 rupiah",
+        "160,000 rupiah"
+      ],
+      "answer": "180,000 rupiah",
+      "aliases": [
+        "180,000 rupiah"
+      ],
+      "explanation": "Her weekly savings add up as 5,000 + 10,000 + 15,000 + 20,000 + 25,000 + 30,000 + 35,000 + 40,000 = 180,000 rupiah."
+    },
+    {
+      "id": "MATH-0094",
+      "no": 94,
+      "concept": "math:savings-sequence-start-15000-step-5000-weeks-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina saves 15,000 rupiah in the first week, then increases her weekly saving by 5,000 rupiah each week. How much has she saved after 7 weeks?",
+      "choices": [
+        "200,000 rupiah",
+        "210,000 rupiah",
+        "190,000 rupiah",
+        "220,000 rupiah"
+      ],
+      "answer": "210,000 rupiah",
+      "aliases": [
+        "210,000 rupiah"
+      ],
+      "explanation": "Her weekly savings add up as 15,000 + 20,000 + 25,000 + 30,000 + 35,000 + 40,000 + 45,000 = 210,000 rupiah."
+    },
+    {
+      "id": "MATH-0095",
+      "no": 95,
+      "concept": "math:savings-sequence-start-30000-step-10000-weeks-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "patterns"
+      ],
+      "prompt": "Rina saves 30,000 rupiah in the first week, then increases her weekly saving by 10,000 rupiah each week. How much has she saved after 4 weeks?",
+      "choices": [
+        "160,000 rupiah",
+        "190,000 rupiah",
+        "170,000 rupiah",
+        "180,000 rupiah"
+      ],
+      "answer": "180,000 rupiah",
+      "aliases": [
+        "180,000 rupiah"
+      ],
+      "explanation": "Her weekly savings add up as 30,000 + 40,000 + 50,000 + 60,000 = 180,000 rupiah."
+    },
+    {
+      "id": "MATH-0096",
+      "no": 96,
+      "concept": "math:bacteria-doubling-100-for-5-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A bacteria colony starts with 100 cells and doubles every hour. How many cells are there after 5 hours?",
+      "choices": [
+        "3,100 cells",
+        "3,200 cells",
+        "3,400 cells",
+        "3,000 cells"
+      ],
+      "answer": "3,200 cells",
+      "aliases": [
+        "3,200 cells"
+      ],
+      "explanation": "It multiplies by 2 each hour, so after 5 hours there are 100 x 2^5 = 3,200 cells."
+    },
+    {
+      "id": "MATH-0097",
+      "no": 97,
+      "concept": "math:bacteria-doubling-50-for-6-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A bacteria colony starts with 50 cells and doubles every hour. How many cells are there after 6 hours?",
+      "choices": [
+        "3,150 cells",
+        "3,200 cells",
+        "3,100 cells",
+        "3,300 cells"
+      ],
+      "answer": "3,200 cells",
+      "aliases": [
+        "3,200 cells"
+      ],
+      "explanation": "It multiplies by 2 each hour, so after 6 hours there are 50 x 2^6 = 3,200 cells."
+    },
+    {
+      "id": "MATH-0098",
+      "no": 98,
+      "concept": "math:bacteria-doubling-200-for-5-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A bacteria colony starts with 200 cells and doubles every hour. How many cells are there after 5 hours?",
+      "choices": [
+        "6,800 cells",
+        "6,000 cells",
+        "6,400 cells",
+        "6,200 cells"
+      ],
+      "answer": "6,400 cells",
+      "aliases": [
+        "6,400 cells"
+      ],
+      "explanation": "It multiplies by 2 each hour, so after 5 hours there are 200 x 2^5 = 6,400 cells."
+    },
+    {
+      "id": "MATH-0099",
+      "no": 99,
+      "concept": "math:bacteria-doubling-10-for-7-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A bacteria colony starts with 10 cells and doubles every hour. How many cells are there after 7 hours?",
+      "choices": [
+        "1,270 cells",
+        "1,280 cells",
+        "1,260 cells",
+        "1,300 cells"
+      ],
+      "answer": "1,280 cells",
+      "aliases": [
+        "1,280 cells"
+      ],
+      "explanation": "It multiplies by 2 each hour, so after 7 hours there are 10 x 2^7 = 1,280 cells."
+    },
+    {
+      "id": "MATH-0100",
+      "no": 100,
+      "concept": "math:bacteria-doubling-1000-for-4-hours",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A bacteria colony starts with 1,000 cells and doubles every hour. How many cells are there after 4 hours?",
+      "choices": [
+        "16,000 cells",
+        "15,000 cells",
+        "14,000 cells",
+        "18,000 cells"
+      ],
+      "answer": "16,000 cells",
+      "aliases": [
+        "16,000 cells"
+      ],
+      "explanation": "It multiplies by 2 each hour, so after 4 hours there are 1,000 x 2^4 = 16,000 cells."
+    },
+    {
+      "id": "MATH-0101",
+      "no": 101,
+      "concept": "math:which-is-prime-21-29-33-39",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Which of these numbers is prime: 21, 29, 33, 39?",
+      "choices": [
+        "33",
+        "39",
+        "21",
+        "29"
+      ],
+      "answer": "29",
+      "aliases": [
+        "29"
+      ],
+      "explanation": "21 = 3 x 7, 33 = 3 x 11, 39 = 3 x 13, while 29 is divisible only by 1 and itself, so 29 is the prime."
+    },
+    {
+      "id": "MATH-0102",
+      "no": 102,
+      "concept": "math:which-is-prime-49-51-53-57",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Which of these numbers is prime: 49, 51, 53, 57?",
+      "choices": [
+        "51",
+        "49",
+        "53",
+        "57"
+      ],
+      "answer": "53",
+      "aliases": [
+        "53"
+      ],
+      "explanation": "49 = 7 x 7, 51 = 3 x 17, 57 = 3 x 19, while 53 is divisible only by 1 and itself, so 53 is the prime."
+    },
+    {
+      "id": "MATH-0103",
+      "no": 103,
+      "concept": "math:which-is-prime-63-65-67-69",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Which of these numbers is prime: 63, 65, 67, 69?",
+      "choices": [
+        "65",
+        "69",
+        "67",
+        "63"
+      ],
+      "answer": "67",
+      "aliases": [
+        "67"
+      ],
+      "explanation": "63 = 3 x 21, 65 = 5 x 13, 69 = 3 x 23, while 67 is divisible only by 1 and itself, so 67 is the prime."
+    },
+    {
+      "id": "MATH-0104",
+      "no": 104,
+      "concept": "math:which-is-prime-77-79-81-85",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Which of these numbers is prime: 77, 79, 81, 85?",
+      "choices": [
+        "85",
+        "79",
+        "77",
+        "81"
+      ],
+      "answer": "79",
+      "aliases": [
+        "79"
+      ],
+      "explanation": "77 = 7 x 11, 81 = 3 x 27, 85 = 5 x 17, while 79 is divisible only by 1 and itself, so 79 is the prime."
+    },
+    {
+      "id": "MATH-0105",
+      "no": 105,
+      "concept": "math:which-is-prime-87-89-91-95",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Which of these numbers is prime: 87, 89, 91, 95?",
+      "choices": [
+        "95",
+        "89",
+        "91",
+        "87"
+      ],
+      "answer": "89",
+      "aliases": [
+        "89"
+      ],
+      "explanation": "87 = 3 x 29, 91 = 7 x 13, 95 = 5 x 19, while 89 is divisible only by 1 and itself, so 89 is the prime."
+    },
+    {
+      "id": "MATH-0106",
+      "no": 106,
+      "concept": "math:number-of-factors-of-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "How many positive factors does the number 12 have?",
+      "choices": [
+        "5 factors",
+        "4 factors",
+        "6 factors",
+        "7 factors"
+      ],
+      "answer": "6 factors",
+      "aliases": [
+        "6 factors"
+      ],
+      "explanation": "The positive factors of 12 are 1, 2, 3, 4, 6, 12, which is 6 numbers."
+    },
+    {
+      "id": "MATH-0107",
+      "no": 107,
+      "concept": "math:number-of-factors-of-18",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "How many positive factors does the number 18 have?",
+      "choices": [
+        "5 factors",
+        "6 factors",
+        "4 factors",
+        "7 factors"
+      ],
+      "answer": "6 factors",
+      "aliases": [
+        "6 factors"
+      ],
+      "explanation": "The positive factors of 18 are 1, 2, 3, 6, 9, 18, which is 6 numbers."
+    },
+    {
+      "id": "MATH-0108",
+      "no": 108,
+      "concept": "math:number-of-factors-of-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "How many positive factors does the number 24 have?",
+      "choices": [
+        "7 factors",
+        "6 factors",
+        "9 factors",
+        "8 factors"
+      ],
+      "answer": "8 factors",
+      "aliases": [
+        "8 factors"
+      ],
+      "explanation": "The positive factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24, which is 8 numbers."
+    },
+    {
+      "id": "MATH-0109",
+      "no": 109,
+      "concept": "math:number-of-factors-of-36",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "How many positive factors does the number 36 have?",
+      "choices": [
+        "7 factors",
+        "8 factors",
+        "9 factors",
+        "10 factors"
+      ],
+      "answer": "9 factors",
+      "aliases": [
+        "9 factors"
+      ],
+      "explanation": "The positive factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36, which is 9 numbers."
+    },
+    {
+      "id": "MATH-0110",
+      "no": 110,
+      "concept": "math:number-of-factors-of-48",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "How many positive factors does the number 48 have?",
+      "choices": [
+        "10 factors",
+        "9 factors",
+        "11 factors",
+        "8 factors"
+      ],
+      "answer": "10 factors",
+      "aliases": [
+        "10 factors"
+      ],
+      "explanation": "The positive factors of 48 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, which is 10 numbers."
+    },
+    {
+      "id": "MATH-0111",
+      "no": 111,
+      "concept": "math:lcm-bells-6-and-8-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Bell A rings every 6 minutes and bell B every 8 minutes. They have just rung together. In how many minutes will they ring together again?",
+      "choices": [
+        "18 minutes",
+        "30 minutes",
+        "24 minutes",
+        "22 minutes"
+      ],
+      "answer": "24 minutes",
+      "aliases": [
+        "24 minutes"
+      ],
+      "explanation": "Multiples of 6: 6, 12, 18, 24. Multiples of 8: 8, 16, 24. The least common multiple is 24, so they ring together again after 24 minutes."
+    },
+    {
+      "id": "MATH-0112",
+      "no": 112,
+      "concept": "math:lcm-bells-4-and-10-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Bell A rings every 4 minutes and bell B every 10 minutes. They have just rung together. In how many minutes will they ring together again?",
+      "choices": [
+        "18 minutes",
+        "20 minutes",
+        "14 minutes",
+        "26 minutes"
+      ],
+      "answer": "20 minutes",
+      "aliases": [
+        "20 minutes"
+      ],
+      "explanation": "Multiples of 4: 4, 8, 12, 16, 20. Multiples of 10: 10, 20. The least common multiple is 20, so they ring together again after 20 minutes."
+    },
+    {
+      "id": "MATH-0113",
+      "no": 113,
+      "concept": "math:lcm-bells-9-and-12-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Bell A rings every 9 minutes and bell B every 12 minutes. They have just rung together. In how many minutes will they ring together again?",
+      "choices": [
+        "30 minutes",
+        "42 minutes",
+        "34 minutes",
+        "36 minutes"
+      ],
+      "answer": "36 minutes",
+      "aliases": [
+        "36 minutes"
+      ],
+      "explanation": "Multiples of 9: 9, 18, 27, 36. Multiples of 12: 12, 24, 36. The least common multiple is 36, so they ring together again after 36 minutes."
+    },
+    {
+      "id": "MATH-0114",
+      "no": 114,
+      "concept": "math:lcm-bells-15-and-20-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Bell A rings every 15 minutes and bell B every 20 minutes. They have just rung together. In how many minutes will they ring together again?",
+      "choices": [
+        "60 minutes",
+        "58 minutes",
+        "54 minutes",
+        "66 minutes"
+      ],
+      "answer": "60 minutes",
+      "aliases": [
+        "60 minutes"
+      ],
+      "explanation": "Multiples of 15: 15, 30, 45, 60. Multiples of 20: 20, 40, 60. The least common multiple is 60, so they ring together again after 60 minutes."
+    },
+    {
+      "id": "MATH-0115",
+      "no": 115,
+      "concept": "math:lcm-bells-8-and-12-minutes",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "multiples"
+      ],
+      "prompt": "Bell A rings every 8 minutes and bell B every 12 minutes. They have just rung together. In how many minutes will they ring together again?",
+      "choices": [
+        "18 minutes",
+        "22 minutes",
+        "24 minutes",
+        "30 minutes"
+      ],
+      "answer": "24 minutes",
+      "aliases": [
+        "24 minutes"
+      ],
+      "explanation": "Multiples of 8: 8, 16, 24. Multiples of 12: 12, 24. The least common multiple is 24, so they ring together again after 24 minutes."
+    },
+    {
+      "id": "MATH-0116",
+      "no": 116,
+      "concept": "math:gcd-ribbon-24-and-36-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Two ribbons of 24 cm and 36 cm are cut into equal pieces with nothing left over, as long as possible. How long is each piece?",
+      "choices": [
+        "12 cm",
+        "10 cm",
+        "14 cm",
+        "8 cm"
+      ],
+      "answer": "12 cm",
+      "aliases": [
+        "12 cm"
+      ],
+      "explanation": "24 = 12 x 2 and 36 = 12 x 3, with no larger common divisor, so each piece is 12 cm."
+    },
+    {
+      "id": "MATH-0117",
+      "no": 117,
+      "concept": "math:gcd-ribbon-18-and-30-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Two ribbons of 18 cm and 30 cm are cut into equal pieces with nothing left over, as long as possible. How long is each piece?",
+      "choices": [
+        "2 cm",
+        "6 cm",
+        "4 cm",
+        "8 cm"
+      ],
+      "answer": "6 cm",
+      "aliases": [
+        "6 cm"
+      ],
+      "explanation": "18 = 6 x 3 and 30 = 6 x 5, with no larger common divisor, so each piece is 6 cm."
+    },
+    {
+      "id": "MATH-0118",
+      "no": 118,
+      "concept": "math:gcd-ribbon-40-and-60-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Two ribbons of 40 cm and 60 cm are cut into equal pieces with nothing left over, as long as possible. How long is each piece?",
+      "choices": [
+        "18 cm",
+        "16 cm",
+        "22 cm",
+        "20 cm"
+      ],
+      "answer": "20 cm",
+      "aliases": [
+        "20 cm"
+      ],
+      "explanation": "40 = 20 x 2 and 60 = 20 x 3, with no larger common divisor, so each piece is 20 cm."
+    },
+    {
+      "id": "MATH-0119",
+      "no": 119,
+      "concept": "math:gcd-ribbon-27-and-45-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Two ribbons of 27 cm and 45 cm are cut into equal pieces with nothing left over, as long as possible. How long is each piece?",
+      "choices": [
+        "7 cm",
+        "5 cm",
+        "11 cm",
+        "9 cm"
+      ],
+      "answer": "9 cm",
+      "aliases": [
+        "9 cm"
+      ],
+      "explanation": "27 = 9 x 3 and 45 = 9 x 5, with no larger common divisor, so each piece is 9 cm."
+    },
+    {
+      "id": "MATH-0120",
+      "no": 120,
+      "concept": "math:gcd-ribbon-56-and-84-cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "factors"
+      ],
+      "prompt": "Two ribbons of 56 cm and 84 cm are cut into equal pieces with nothing left over, as long as possible. How long is each piece?",
+      "choices": [
+        "30 cm",
+        "24 cm",
+        "26 cm",
+        "28 cm"
+      ],
+      "answer": "28 cm",
+      "aliases": [
+        "28 cm"
+      ],
+      "explanation": "56 = 28 x 2 and 84 = 28 x 3, with no larger common divisor, so each piece is 28 cm."
+    },
+    {
+      "id": "MATH-0121",
+      "no": 121,
+      "concept": "math:parity-case-1",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Without calculating, the product of two odd numbers is always what kind of number?",
+      "choices": [
+        "even",
+        "prime",
+        "negative",
+        "odd"
+      ],
+      "answer": "odd",
+      "aliases": [
+        "odd"
+      ],
+      "explanation": "Odd times odd is always odd, for example 3 x 5 = 15."
+    },
+    {
+      "id": "MATH-0122",
+      "no": 122,
+      "concept": "math:parity-case-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Without calculating, the sum of two odd numbers is always what kind of number?",
+      "choices": [
+        "prime",
+        "odd",
+        "negative",
+        "even"
+      ],
+      "answer": "even",
+      "aliases": [
+        "even"
+      ],
+      "explanation": "Odd plus odd is always even, for example 3 + 5 = 8."
+    },
+    {
+      "id": "MATH-0123",
+      "no": 123,
+      "concept": "math:parity-case-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Without calculating, the sum of an even number and an odd number is always what kind of number?",
+      "choices": [
+        "odd",
+        "even",
+        "negative",
+        "prime"
+      ],
+      "answer": "odd",
+      "aliases": [
+        "odd"
+      ],
+      "explanation": "Even plus odd is always odd, for example 4 + 5 = 9."
+    },
+    {
+      "id": "MATH-0124",
+      "no": 124,
+      "concept": "math:parity-case-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Without calculating, the product of an even number and any integer is always what kind of number?",
+      "choices": [
+        "prime",
+        "odd",
+        "even",
+        "negative"
+      ],
+      "answer": "even",
+      "aliases": [
+        "even"
+      ],
+      "explanation": "An even number contains a factor of 2, so the product is always even."
+    },
+    {
+      "id": "MATH-0125",
+      "no": 125,
+      "concept": "math:parity-case-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "number-properties"
+      ],
+      "prompt": "Without calculating, the difference of two even numbers is always what kind of number?",
+      "choices": [
+        "negative",
+        "odd",
+        "prime",
+        "even"
+      ],
+      "answer": "even",
+      "aliases": [
+        "even"
+      ],
+      "explanation": "Even minus even is always even, for example 10 - 4 = 6."
+    },
+    {
+      "id": "MATH-0126",
+      "no": 126,
+      "concept": "math:paper-folding-5-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A sheet of paper is folded in half 5 times. How many layers are formed?",
+      "choices": [
+        "16 layers",
+        "48 layers",
+        "32 layers",
+        "24 layers"
+      ],
+      "answer": "32 layers",
+      "aliases": [
+        "32 layers"
+      ],
+      "explanation": "Each fold doubles the layers, so there are 2^5 = 32 layers."
+    },
+    {
+      "id": "MATH-0127",
+      "no": 127,
+      "concept": "math:paper-folding-6-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A sheet of paper is folded in half 6 times. How many layers are formed?",
+      "choices": [
+        "64 layers",
+        "56 layers",
+        "48 layers",
+        "80 layers"
+      ],
+      "answer": "64 layers",
+      "aliases": [
+        "64 layers"
+      ],
+      "explanation": "Each fold doubles the layers, so there are 2^6 = 64 layers."
+    },
+    {
+      "id": "MATH-0128",
+      "no": 128,
+      "concept": "math:paper-folding-7-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A sheet of paper is folded in half 7 times. How many layers are formed?",
+      "choices": [
+        "128 layers",
+        "120 layers",
+        "144 layers",
+        "112 layers"
+      ],
+      "answer": "128 layers",
+      "aliases": [
+        "128 layers"
+      ],
+      "explanation": "Each fold doubles the layers, so there are 2^7 = 128 layers."
+    },
+    {
+      "id": "MATH-0129",
+      "no": 129,
+      "concept": "math:paper-folding-8-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A sheet of paper is folded in half 8 times. How many layers are formed?",
+      "choices": [
+        "248 layers",
+        "272 layers",
+        "256 layers",
+        "240 layers"
+      ],
+      "answer": "256 layers",
+      "aliases": [
+        "256 layers"
+      ],
+      "explanation": "Each fold doubles the layers, so there are 2^8 = 256 layers."
+    },
+    {
+      "id": "MATH-0130",
+      "no": 130,
+      "concept": "math:paper-folding-10-times",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "exponents"
+      ],
+      "prompt": "A sheet of paper is folded in half 10 times. How many layers are formed?",
+      "choices": [
+        "1,024 layers",
+        "1,016 layers",
+        "1,008 layers",
+        "1,040 layers"
+      ],
+      "answer": "1,024 layers",
+      "aliases": [
+        "1,024 layers"
+      ],
+      "explanation": "Each fold doubles the layers, so there are 2^10 = 1024 layers."
+    },
+    {
+      "id": "MATH-0131",
+      "no": 131,
+      "concept": "math:square-garden-side-area-81",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A square garden has an area of 81 square metres. How long is each side?",
+      "choices": [
+        "9 m",
+        "8 m",
+        "6 m",
+        "12 m"
+      ],
+      "answer": "9 m",
+      "aliases": [
+        "9 m"
+      ],
+      "explanation": "The side is the square root of the area: the square root of 81 is 9 m."
+    },
+    {
+      "id": "MATH-0132",
+      "no": 132,
+      "concept": "math:square-garden-side-area-144",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A square garden has an area of 144 square metres. How long is each side?",
+      "choices": [
+        "15 m",
+        "11 m",
+        "12 m",
+        "9 m"
+      ],
+      "answer": "12 m",
+      "aliases": [
+        "12 m"
+      ],
+      "explanation": "The side is the square root of the area: the square root of 144 is 12 m."
+    },
+    {
+      "id": "MATH-0133",
+      "no": 133,
+      "concept": "math:square-garden-side-area-225",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A square garden has an area of 225 square metres. How long is each side?",
+      "choices": [
+        "15 m",
+        "18 m",
+        "14 m",
+        "12 m"
+      ],
+      "answer": "15 m",
+      "aliases": [
+        "15 m"
+      ],
+      "explanation": "The side is the square root of the area: the square root of 225 is 15 m."
+    },
+    {
+      "id": "MATH-0134",
+      "no": 134,
+      "concept": "math:square-garden-side-area-400",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A square garden has an area of 400 square metres. How long is each side?",
+      "choices": [
+        "23 m",
+        "20 m",
+        "17 m",
+        "19 m"
+      ],
+      "answer": "20 m",
+      "aliases": [
+        "20 m"
+      ],
+      "explanation": "The side is the square root of the area: the square root of 400 is 20 m."
+    },
+    {
+      "id": "MATH-0135",
+      "no": 135,
+      "concept": "math:square-garden-side-area-625",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A square garden has an area of 625 square metres. How long is each side?",
+      "choices": [
+        "24 m",
+        "28 m",
+        "22 m",
+        "25 m"
+      ],
+      "answer": "25 m",
+      "aliases": [
+        "25 m"
+      ],
+      "explanation": "The side is the square root of the area: the square root of 625 is 25 m."
+    },
+    {
+      "id": "MATH-0136",
+      "no": 136,
+      "concept": "math:recipe-scale-200g-for-4-to-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "A recipe for 4 people needs 200 grams of flour. How much flour is needed for 10 people?",
+      "choices": [
+        "450 grams",
+        "500 grams",
+        "400 grams",
+        "550 grams"
+      ],
+      "answer": "500 grams",
+      "aliases": [
+        "500 grams"
+      ],
+      "explanation": "Each person needs 50 grams, so 10 people need 10 x 50 = 500 grams."
+    },
+    {
+      "id": "MATH-0137",
+      "no": 137,
+      "concept": "math:recipe-scale-150g-for-2-to-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "A recipe for 2 people needs 150 grams of flour. How much flour is needed for 6 people?",
+      "choices": [
+        "350 grams",
+        "400 grams",
+        "500 grams",
+        "450 grams"
+      ],
+      "answer": "450 grams",
+      "aliases": [
+        "450 grams"
+      ],
+      "explanation": "Each person needs 75 grams, so 6 people need 6 x 75 = 450 grams."
+    },
+    {
+      "id": "MATH-0138",
+      "no": 138,
+      "concept": "math:recipe-scale-300g-for-6-to-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "A recipe for 6 people needs 300 grams of flour. How much flour is needed for 9 people?",
+      "choices": [
+        "450 grams",
+        "400 grams",
+        "500 grams",
+        "350 grams"
+      ],
+      "answer": "450 grams",
+      "aliases": [
+        "450 grams"
+      ],
+      "explanation": "Each person needs 50 grams, so 9 people need 9 x 50 = 450 grams."
+    },
+    {
+      "id": "MATH-0139",
+      "no": 139,
+      "concept": "math:recipe-scale-400g-for-8-to-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "A recipe for 8 people needs 400 grams of flour. How much flour is needed for 6 people?",
+      "choices": [
+        "350 grams",
+        "250 grams",
+        "300 grams",
+        "200 grams"
+      ],
+      "answer": "300 grams",
+      "aliases": [
+        "300 grams"
+      ],
+      "explanation": "Each person needs 50 grams, so 6 people need 6 x 50 = 300 grams."
+    },
+    {
+      "id": "MATH-0140",
+      "no": 140,
+      "concept": "math:recipe-scale-250g-for-5-to-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "A recipe for 5 people needs 250 grams of flour. How much flour is needed for 12 people?",
+      "choices": [
+        "500 grams",
+        "650 grams",
+        "550 grams",
+        "600 grams"
+      ],
+      "answer": "600 grams",
+      "aliases": [
+        "600 grams"
+      ],
+      "explanation": "Each person needs 50 grams, so 12 people need 12 x 50 = 600 grams."
+    },
+    {
+      "id": "MATH-0141",
+      "no": 141,
+      "concept": "math:map-scale-1cm-5km-distance-4cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "On a map, 1 cm represents 5 km. Two towns are 4 cm apart on the map. What is the real distance?",
+      "choices": [
+        "25 km",
+        "10 km",
+        "15 km",
+        "20 km"
+      ],
+      "answer": "20 km",
+      "aliases": [
+        "20 km"
+      ],
+      "explanation": "The real distance is 4 x 5 = 20 km."
+    },
+    {
+      "id": "MATH-0142",
+      "no": 142,
+      "concept": "math:map-scale-1cm-2km-distance-7cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "On a map, 1 cm represents 2 km. Two towns are 7 cm apart on the map. What is the real distance?",
+      "choices": [
+        "4 km",
+        "19 km",
+        "9 km",
+        "14 km"
+      ],
+      "answer": "14 km",
+      "aliases": [
+        "14 km"
+      ],
+      "explanation": "The real distance is 7 x 2 = 14 km."
+    },
+    {
+      "id": "MATH-0143",
+      "no": 143,
+      "concept": "math:map-scale-1cm-10km-distance-3cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "On a map, 1 cm represents 10 km. Two towns are 3 cm apart on the map. What is the real distance?",
+      "choices": [
+        "35 km",
+        "30 km",
+        "20 km",
+        "25 km"
+      ],
+      "answer": "30 km",
+      "aliases": [
+        "30 km"
+      ],
+      "explanation": "The real distance is 3 x 10 = 30 km."
+    },
+    {
+      "id": "MATH-0144",
+      "no": 144,
+      "concept": "math:map-scale-1cm-4km-distance-6cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "On a map, 1 cm represents 4 km. Two towns are 6 cm apart on the map. What is the real distance?",
+      "choices": [
+        "24 km",
+        "14 km",
+        "29 km",
+        "19 km"
+      ],
+      "answer": "24 km",
+      "aliases": [
+        "24 km"
+      ],
+      "explanation": "The real distance is 6 x 4 = 24 km."
+    },
+    {
+      "id": "MATH-0145",
+      "no": 145,
+      "concept": "math:map-scale-1cm-8km-distance-5cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "On a map, 1 cm represents 8 km. Two towns are 5 cm apart on the map. What is the real distance?",
+      "choices": [
+        "40 km",
+        "45 km",
+        "30 km",
+        "35 km"
+      ],
+      "answer": "40 km",
+      "aliases": [
+        "40 km"
+      ],
+      "explanation": "The real distance is 5 x 8 = 40 km."
+    },
+    {
+      "id": "MATH-0146",
+      "no": 146,
+      "concept": "math:ribbon-3m-minus-120cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "A ribbon 3 metres long has 120 cm cut off. How many centimetres remain?",
+      "choices": [
+        "140 cm",
+        "200 cm",
+        "160 cm",
+        "180 cm"
+      ],
+      "answer": "180 cm",
+      "aliases": [
+        "180 cm"
+      ],
+      "explanation": "3 metres is 300 cm, leaving 300 - 120 = 180 cm."
+    },
+    {
+      "id": "MATH-0147",
+      "no": 147,
+      "concept": "math:ribbon-5m-minus-275cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "A ribbon 5 metres long has 275 cm cut off. How many centimetres remain?",
+      "choices": [
+        "205 cm",
+        "245 cm",
+        "225 cm",
+        "185 cm"
+      ],
+      "answer": "225 cm",
+      "aliases": [
+        "225 cm"
+      ],
+      "explanation": "5 metres is 500 cm, leaving 500 - 275 = 225 cm."
+    },
+    {
+      "id": "MATH-0148",
+      "no": 148,
+      "concept": "math:ribbon-2m-minus-85cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "A ribbon 2 metres long has 85 cm cut off. How many centimetres remain?",
+      "choices": [
+        "135 cm",
+        "115 cm",
+        "75 cm",
+        "95 cm"
+      ],
+      "answer": "115 cm",
+      "aliases": [
+        "115 cm"
+      ],
+      "explanation": "2 metres is 200 cm, leaving 200 - 85 = 115 cm."
+    },
+    {
+      "id": "MATH-0149",
+      "no": 149,
+      "concept": "math:ribbon-4m-minus-160cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "A ribbon 4 metres long has 160 cm cut off. How many centimetres remain?",
+      "choices": [
+        "240 cm",
+        "220 cm",
+        "260 cm",
+        "200 cm"
+      ],
+      "answer": "240 cm",
+      "aliases": [
+        "240 cm"
+      ],
+      "explanation": "4 metres is 400 cm, leaving 400 - 160 = 240 cm."
+    },
+    {
+      "id": "MATH-0150",
+      "no": 150,
+      "concept": "math:ribbon-6m-minus-340cm",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "units"
+      ],
+      "prompt": "A ribbon 6 metres long has 340 cm cut off. How many centimetres remain?",
+      "choices": [
+        "240 cm",
+        "220 cm",
+        "260 cm",
+        "280 cm"
+      ],
+      "answer": "260 cm",
+      "aliases": [
+        "260 cm"
+      ],
+      "explanation": "6 metres is 600 cm, leaving 600 - 340 = 260 cm."
+    },
+    {
+      "id": "MATH-0151",
+      "no": 151,
+      "concept": "math:estimate-product-49-times-21",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Without a calculator, what is the closest estimate for 49 x 21?",
+      "choices": [
+        "500",
+        "1,000",
+        "1,500",
+        "800"
+      ],
+      "answer": "1,000",
+      "aliases": [
+        "1,000"
+      ],
+      "explanation": "49 is about 50 and 21 is about 20, so the product is about 1,000."
+    },
+    {
+      "id": "MATH-0152",
+      "no": 152,
+      "concept": "math:estimate-product-198-times-51",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Without a calculator, what is the closest estimate for 198 x 51?",
+      "choices": [
+        "10,500",
+        "9,800",
+        "9,500",
+        "10,000"
+      ],
+      "answer": "10,000",
+      "aliases": [
+        "10,000"
+      ],
+      "explanation": "198 is about 200 and 51 is about 50, so the product is about 10,000."
+    },
+    {
+      "id": "MATH-0153",
+      "no": 153,
+      "concept": "math:estimate-product-79-times-32",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Without a calculator, what is the closest estimate for 79 x 32?",
+      "choices": [
+        "1,900",
+        "2,400",
+        "2,200",
+        "2,900"
+      ],
+      "answer": "2,400",
+      "aliases": [
+        "2,400"
+      ],
+      "explanation": "79 is about 80 and 32 is about 30, so the product is about 2,400."
+    },
+    {
+      "id": "MATH-0154",
+      "no": 154,
+      "concept": "math:estimate-product-305-times-19",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Without a calculator, what is the closest estimate for 305 x 19?",
+      "choices": [
+        "6,000",
+        "5,200",
+        "6,500",
+        "5,500"
+      ],
+      "answer": "6,000",
+      "aliases": [
+        "6,000"
+      ],
+      "explanation": "305 is about 300 and 19 is about 20, so the product is about 6,000."
+    },
+    {
+      "id": "MATH-0155",
+      "no": 155,
+      "concept": "math:estimate-product-62-times-48",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "estimation"
+      ],
+      "prompt": "Without a calculator, what is the closest estimate for 62 x 48?",
+      "choices": [
+        "2,800",
+        "3,000",
+        "3,500",
+        "2,500"
+      ],
+      "answer": "3,000",
+      "aliases": [
+        "3,000"
+      ],
+      "explanation": "62 is about 60 and 48 is about 50, so the product is about 3,000."
+    },
+    {
+      "id": "MATH-0156",
+      "no": 156,
+      "concept": "math:unknown-number-3x-plus-5-equals-26",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "A number is multiplied by 3 and then increased by 5, giving 26. What is the number?",
+      "choices": [
+        "10",
+        "6",
+        "4",
+        "7"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Undo the operations: (26 - 5) / 3 = 7."
+    },
+    {
+      "id": "MATH-0157",
+      "no": 157,
+      "concept": "math:unknown-number-4x-plus-7-equals-39",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "A number is multiplied by 4 and then increased by 7, giving 39. What is the number?",
+      "choices": [
+        "5",
+        "7",
+        "8",
+        "11"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Undo the operations: (39 - 7) / 4 = 8."
+    },
+    {
+      "id": "MATH-0158",
+      "no": 158,
+      "concept": "math:unknown-number-5x-plus-4-equals-44",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "A number is multiplied by 5 and then increased by 4, giving 44. What is the number?",
+      "choices": [
+        "11",
+        "8",
+        "5",
+        "7"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Undo the operations: (44 - 4) / 5 = 8."
+    },
+    {
+      "id": "MATH-0159",
+      "no": 159,
+      "concept": "math:unknown-number-2x-plus-13-equals-41",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "A number is multiplied by 2 and then increased by 13, giving 41. What is the number?",
+      "choices": [
+        "14",
+        "11",
+        "13",
+        "17"
+      ],
+      "answer": "14",
+      "aliases": [
+        "14"
+      ],
+      "explanation": "Undo the operations: (41 - 13) / 2 = 14."
+    },
+    {
+      "id": "MATH-0160",
+      "no": 160,
+      "concept": "math:unknown-number-6x-plus-3-equals-51",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "algebra"
+      ],
+      "prompt": "A number is multiplied by 6 and then increased by 3, giving 51. What is the number?",
+      "choices": [
+        "7",
+        "8",
+        "5",
+        "11"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "Undo the operations: (51 - 3) / 6 = 8."
+    },
+    {
+      "id": "MATH-0161",
+      "no": 161,
+      "concept": "math:budget-max-items-100000-at-12000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You have 100,000 rupiah and one book costs 12,000 rupiah. What is the most books you can buy?",
+      "choices": [
+        "8 books",
+        "9 books",
+        "7 books",
+        "6 books"
+      ],
+      "answer": "8 books",
+      "aliases": [
+        "8 books"
+      ],
+      "explanation": "8 books cost 96,000 rupiah, while 9 books would exceed your money, so the maximum is 8."
+    },
+    {
+      "id": "MATH-0162",
+      "no": 162,
+      "concept": "math:budget-max-items-75000-at-11000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You have 75,000 rupiah and one book costs 11,000 rupiah. What is the most books you can buy?",
+      "choices": [
+        "4 books",
+        "6 books",
+        "5 books",
+        "7 books"
+      ],
+      "answer": "6 books",
+      "aliases": [
+        "6 books"
+      ],
+      "explanation": "6 books cost 66,000 rupiah, while 7 books would exceed your money, so the maximum is 6."
+    },
+    {
+      "id": "MATH-0163",
+      "no": 163,
+      "concept": "math:budget-max-items-200000-at-30000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You have 200,000 rupiah and one book costs 30,000 rupiah. What is the most books you can buy?",
+      "choices": [
+        "6 books",
+        "4 books",
+        "7 books",
+        "5 books"
+      ],
+      "answer": "6 books",
+      "aliases": [
+        "6 books"
+      ],
+      "explanation": "6 books cost 180,000 rupiah, while 7 books would exceed your money, so the maximum is 6."
+    },
+    {
+      "id": "MATH-0164",
+      "no": 164,
+      "concept": "math:budget-max-items-50000-at-7000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You have 50,000 rupiah and one book costs 7,000 rupiah. What is the most books you can buy?",
+      "choices": [
+        "5 books",
+        "6 books",
+        "8 books",
+        "7 books"
+      ],
+      "answer": "7 books",
+      "aliases": [
+        "7 books"
+      ],
+      "explanation": "7 books cost 49,000 rupiah, while 8 books would exceed your money, so the maximum is 7."
+    },
+    {
+      "id": "MATH-0165",
+      "no": 165,
+      "concept": "math:budget-max-items-150000-at-22000",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "money"
+      ],
+      "prompt": "You have 150,000 rupiah and one book costs 22,000 rupiah. What is the most books you can buy?",
+      "choices": [
+        "7 books",
+        "6 books",
+        "4 books",
+        "5 books"
+      ],
+      "answer": "6 books",
+      "aliases": [
+        "6 books"
+      ],
+      "explanation": "6 books cost 132,000 rupiah, while 7 books would exceed your money, so the maximum is 6."
+    },
+    {
+      "id": "MATH-0166",
+      "no": 166,
+      "concept": "math:compare-fractions-3-4-vs-5-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Which fraction is larger, 3/4 or 5/8?",
+      "choices": [
+        "They cannot be compared",
+        "They are equal",
+        "5/8",
+        "3/4"
+      ],
+      "answer": "3/4",
+      "aliases": [
+        "3/4"
+      ],
+      "explanation": "With a common denominator, 3/4 = 24/32 and 5/8 = 20/32, so 3/4 is larger."
+    },
+    {
+      "id": "MATH-0167",
+      "no": 167,
+      "concept": "math:compare-fractions-2-3-vs-3-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Which fraction is larger, 2/3 or 3/5?",
+      "choices": [
+        "They are equal",
+        "They cannot be compared",
+        "2/3",
+        "3/5"
+      ],
+      "answer": "2/3",
+      "aliases": [
+        "2/3"
+      ],
+      "explanation": "With a common denominator, 2/3 = 10/15 and 3/5 = 9/15, so 2/3 is larger."
+    },
+    {
+      "id": "MATH-0168",
+      "no": 168,
+      "concept": "math:compare-fractions-5-6-vs-7-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Which fraction is larger, 5/6 or 7/9?",
+      "choices": [
+        "7/9",
+        "They cannot be compared",
+        "5/6",
+        "They are equal"
+      ],
+      "answer": "5/6",
+      "aliases": [
+        "5/6"
+      ],
+      "explanation": "With a common denominator, 5/6 = 45/54 and 7/9 = 42/54, so 5/6 is larger."
+    },
+    {
+      "id": "MATH-0169",
+      "no": 169,
+      "concept": "math:compare-fractions-4-7-vs-3-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Which fraction is larger, 4/7 or 3/5?",
+      "choices": [
+        "They are equal",
+        "They cannot be compared",
+        "4/7",
+        "3/5"
+      ],
+      "answer": "3/5",
+      "aliases": [
+        "3/5"
+      ],
+      "explanation": "With a common denominator, 4/7 = 20/35 and 3/5 = 21/35, so 3/5 is larger."
+    },
+    {
+      "id": "MATH-0170",
+      "no": 170,
+      "concept": "math:compare-fractions-7-10-vs-2-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "Which fraction is larger, 7/10 or 2/3?",
+      "choices": [
+        "They are equal",
+        "2/3",
+        "7/10",
+        "They cannot be compared"
+      ],
+      "answer": "7/10",
+      "aliases": [
+        "7/10"
+      ],
+      "explanation": "With a common denominator, 7/10 = 21/30 and 2/3 = 20/30, so 7/10 is larger."
+    },
+    {
+      "id": "MATH-0171",
+      "no": 171,
+      "concept": "math:equivalent-fraction-2-3-denominator-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "The fraction 2/3 equals how many 12ths? Fill in the missing numerator.",
+      "choices": [
+        "6",
+        "10",
+        "4",
+        "8"
+      ],
+      "answer": "8",
+      "aliases": [
+        "8"
+      ],
+      "explanation": "The denominator is multiplied by 4, so the numerator is also multiplied by 4: 2 x 4 = 8."
+    },
+    {
+      "id": "MATH-0172",
+      "no": 172,
+      "concept": "math:equivalent-fraction-3-5-denominator-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "The fraction 3/5 equals how many 15ths? Fill in the missing numerator.",
+      "choices": [
+        "9",
+        "11",
+        "5",
+        "7"
+      ],
+      "answer": "9",
+      "aliases": [
+        "9"
+      ],
+      "explanation": "The denominator is multiplied by 3, so the numerator is also multiplied by 3: 3 x 3 = 9."
+    },
+    {
+      "id": "MATH-0173",
+      "no": 173,
+      "concept": "math:equivalent-fraction-4-7-denominator-35",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "The fraction 4/7 equals how many 35ths? Fill in the missing numerator.",
+      "choices": [
+        "18",
+        "16",
+        "22",
+        "20"
+      ],
+      "answer": "20",
+      "aliases": [
+        "20"
+      ],
+      "explanation": "The denominator is multiplied by 5, so the numerator is also multiplied by 5: 4 x 5 = 20."
+    },
+    {
+      "id": "MATH-0174",
+      "no": 174,
+      "concept": "math:equivalent-fraction-5-8-denominator-32",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "The fraction 5/8 equals how many 32ths? Fill in the missing numerator.",
+      "choices": [
+        "20",
+        "22",
+        "16",
+        "18"
+      ],
+      "answer": "20",
+      "aliases": [
+        "20"
+      ],
+      "explanation": "The denominator is multiplied by 4, so the numerator is also multiplied by 4: 5 x 4 = 20."
+    },
+    {
+      "id": "MATH-0175",
+      "no": 175,
+      "concept": "math:equivalent-fraction-3-4-denominator-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "fractions"
+      ],
+      "prompt": "The fraction 3/4 equals how many 24ths? Fill in the missing numerator.",
+      "choices": [
+        "14",
+        "18",
+        "16",
+        "20"
+      ],
+      "answer": "18",
+      "aliases": [
+        "18"
+      ],
+      "explanation": "The denominator is multiplied by 6, so the numerator is also multiplied by 6: 3 x 6 = 18."
+    },
+    {
+      "id": "MATH-0176",
+      "no": 176,
+      "concept": "math:mean-of-70-80-90-100",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "A student's test scores are 70, 80, 90, 100. What is the mean score?",
+      "choices": [
+        "85",
+        "83",
+        "80",
+        "87"
+      ],
+      "answer": "85",
+      "aliases": [
+        "85"
+      ],
+      "explanation": "The total is 340, divided by 4 tests gives 85."
+    },
+    {
+      "id": "MATH-0177",
+      "no": 177,
+      "concept": "math:mean-of-60-75-85-80",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "A student's test scores are 60, 75, 85, 80. What is the mean score?",
+      "choices": [
+        "77",
+        "70",
+        "75",
+        "73"
+      ],
+      "answer": "75",
+      "aliases": [
+        "75"
+      ],
+      "explanation": "The total is 300, divided by 4 tests gives 75."
+    },
+    {
+      "id": "MATH-0178",
+      "no": 178,
+      "concept": "math:mean-of-90-85-95-80-100",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "A student's test scores are 90, 85, 95, 80, 100. What is the mean score?",
+      "choices": [
+        "90",
+        "85",
+        "88",
+        "92"
+      ],
+      "answer": "90",
+      "aliases": [
+        "90"
+      ],
+      "explanation": "The total is 450, divided by 5 tests gives 90."
+    },
+    {
+      "id": "MATH-0179",
+      "no": 179,
+      "concept": "math:mean-of-72-84-90-78",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "A student's test scores are 72, 84, 90, 78. What is the mean score?",
+      "choices": [
+        "76",
+        "83",
+        "79",
+        "81"
+      ],
+      "answer": "81",
+      "aliases": [
+        "81"
+      ],
+      "explanation": "The total is 324, divided by 4 tests gives 81."
+    },
+    {
+      "id": "MATH-0180",
+      "no": 180,
+      "concept": "math:mean-of-88-92-84-96-90",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "A student's test scores are 88, 92, 84, 96, 90. What is the mean score?",
+      "choices": [
+        "85",
+        "92",
+        "88",
+        "90"
+      ],
+      "answer": "90",
+      "aliases": [
+        "90"
+      ],
+      "explanation": "The total is 450, divided by 5 tests gives 90."
+    },
+    {
+      "id": "MATH-0181",
+      "no": 181,
+      "concept": "math:median-of-12-7-20-15-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the median of the data 12, 7, 20, 15, 9?",
+      "choices": [
+        "10",
+        "12",
+        "8",
+        "14"
+      ],
+      "answer": "12",
+      "aliases": [
+        "12"
+      ],
+      "explanation": "Sorted, the data are 7, 9, 12, 15, 20, so the middle value is 12."
+    },
+    {
+      "id": "MATH-0182",
+      "no": 182,
+      "concept": "math:median-of-30-18-25-40-22",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the median of the data 30, 18, 25, 40, 22?",
+      "choices": [
+        "25",
+        "23",
+        "27",
+        "21"
+      ],
+      "answer": "25",
+      "aliases": [
+        "25"
+      ],
+      "explanation": "Sorted, the data are 18, 22, 25, 30, 40, so the middle value is 25."
+    },
+    {
+      "id": "MATH-0183",
+      "no": 183,
+      "concept": "math:median-of-5-9-3-11-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the median of the data 5, 9, 3, 11, 7?",
+      "choices": [
+        "5",
+        "7",
+        "3",
+        "9"
+      ],
+      "answer": "7",
+      "aliases": [
+        "7"
+      ],
+      "explanation": "Sorted, the data are 3, 5, 7, 9, 11, so the middle value is 7."
+    },
+    {
+      "id": "MATH-0184",
+      "no": 184,
+      "concept": "math:median-of-100-80-90-70-110",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the median of the data 100, 80, 90, 70, 110?",
+      "choices": [
+        "92",
+        "88",
+        "86",
+        "90"
+      ],
+      "answer": "90",
+      "aliases": [
+        "90"
+      ],
+      "explanation": "Sorted, the data are 70, 80, 90, 100, 110, so the middle value is 90."
+    },
+    {
+      "id": "MATH-0185",
+      "no": 185,
+      "concept": "math:median-of-14-6-18-10-22-16",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the median of the data 14, 6, 18, 10, 22, 16?",
+      "choices": [
+        "15",
+        "11",
+        "17",
+        "13"
+      ],
+      "answer": "15",
+      "aliases": [
+        "15"
+      ],
+      "explanation": "Sorted, the data are 6, 10, 14, 16, 18, 22, so the two middle values are 14 and 16 and the median is (14 + 16) / 2 = 15."
+    },
+    {
+      "id": "MATH-0186",
+      "no": 186,
+      "concept": "math:range-of-45-78-62-90",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the range of the data 45, 78, 62, 90?",
+      "choices": [
+        "40",
+        "50",
+        "35",
+        "45"
+      ],
+      "answer": "45",
+      "aliases": [
+        "45"
+      ],
+      "explanation": "The range is the largest minus the smallest: 90 - 45 = 45."
+    },
+    {
+      "id": "MATH-0187",
+      "no": 187,
+      "concept": "math:range-of-120-85-200-160",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the range of the data 120, 85, 200, 160?",
+      "choices": [
+        "105",
+        "120",
+        "110",
+        "115"
+      ],
+      "answer": "115",
+      "aliases": [
+        "115"
+      ],
+      "explanation": "The range is the largest minus the smallest: 200 - 85 = 115."
+    },
+    {
+      "id": "MATH-0188",
+      "no": 188,
+      "concept": "math:range-of-7-19-3-25",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the range of the data 7, 19, 3, 25?",
+      "choices": [
+        "27",
+        "17",
+        "12",
+        "22"
+      ],
+      "answer": "22",
+      "aliases": [
+        "22"
+      ],
+      "explanation": "The range is the largest minus the smallest: 25 - 3 = 22."
+    },
+    {
+      "id": "MATH-0189",
+      "no": 189,
+      "concept": "math:range-of-340-290-410-365",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the range of the data 340, 290, 410, 365?",
+      "choices": [
+        "120",
+        "110",
+        "115",
+        "125"
+      ],
+      "answer": "120",
+      "aliases": [
+        "120"
+      ],
+      "explanation": "The range is the largest minus the smallest: 410 - 290 = 120."
+    },
+    {
+      "id": "MATH-0190",
+      "no": 190,
+      "concept": "math:range-of-58-73-49-96-81",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "statistics"
+      ],
+      "prompt": "What is the range of the data 58, 73, 49, 96, 81?",
+      "choices": [
+        "52",
+        "37",
+        "47",
+        "42"
+      ],
+      "answer": "47",
+      "aliases": [
+        "47"
+      ],
+      "explanation": "The range is the largest minus the smallest: 96 - 49 = 47."
+    },
+    {
+      "id": "MATH-0191",
+      "no": 191,
+      "concept": "math:pi-concept-1",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Pi is the ratio of what in a circle?",
+      "choices": [
+        "Circumference to diameter",
+        "Circumference to area",
+        "Diameter to radius",
+        "Area to radius"
+      ],
+      "answer": "Circumference to diameter",
+      "aliases": [
+        "circumference to diameter"
+      ],
+      "explanation": "For any circle, circumference divided by diameter always equals pi."
+    },
+    {
+      "id": "MATH-0192",
+      "no": 192,
+      "concept": "math:pi-concept-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "Approximately what is the value of pi?",
+      "choices": [
+        "2.71",
+        "3.14",
+        "4.13",
+        "1.61"
+      ],
+      "answer": "3.14",
+      "aliases": [
+        "3.14"
+      ],
+      "explanation": "Pi is about 3.14159, usually rounded to 3.14."
+    },
+    {
+      "id": "MATH-0193",
+      "no": 193,
+      "concept": "math:pi-concept-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "If a circle's diameter is doubled, what happens to its circumference?",
+      "choices": [
+        "It quadruples",
+        "It doubles",
+        "It stays the same",
+        "It halves"
+      ],
+      "answer": "It doubles",
+      "aliases": [
+        "it doubles"
+      ],
+      "explanation": "Circumference is pi times diameter, so doubling the diameter doubles the circumference."
+    },
+    {
+      "id": "MATH-0194",
+      "no": 194,
+      "concept": "math:pi-concept-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "If a circle's radius is doubled, what happens to its area?",
+      "choices": [
+        "It quadruples",
+        "It becomes eight times as large",
+        "It doubles",
+        "It stays the same"
+      ],
+      "answer": "It quadruples",
+      "aliases": [
+        "it quadruples"
+      ],
+      "explanation": "Area is pi times radius squared, so doubling the radius quadruples the area."
+    },
+    {
+      "id": "MATH-0195",
+      "no": 195,
+      "concept": "math:pi-concept-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "geometry",
+        "pi"
+      ],
+      "prompt": "What kind of number is pi?",
+      "choices": [
+        "Whole",
+        "Irrational",
+        "Rational",
+        "Prime"
+      ],
+      "answer": "Irrational",
+      "aliases": [
+        "irrational"
+      ],
+      "explanation": "Pi's decimal never ends or repeats, so pi is irrational."
+    },
+    {
+      "id": "MATH-0196",
+      "no": 196,
+      "concept": "math:pythagoras-ladder-3-and-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A ladder leans against a wall. Its foot is 3 m from the wall and it reaches 4 m up the wall. How long is the ladder?",
+      "choices": [
+        "2 m",
+        "4 m",
+        "8 m",
+        "5 m"
+      ],
+      "answer": "5 m",
+      "aliases": [
+        "5 m"
+      ],
+      "explanation": "By Pythagoras, the ladder length is the square root of 3 squared plus 4 squared, which is 5 m."
+    },
+    {
+      "id": "MATH-0197",
+      "no": 197,
+      "concept": "math:pythagoras-ladder-6-and-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A ladder leans against a wall. Its foot is 6 m from the wall and it reaches 8 m up the wall. How long is the ladder?",
+      "choices": [
+        "9 m",
+        "10 m",
+        "13 m",
+        "7 m"
+      ],
+      "answer": "10 m",
+      "aliases": [
+        "10 m"
+      ],
+      "explanation": "By Pythagoras, the ladder length is the square root of 6 squared plus 8 squared, which is 10 m."
+    },
+    {
+      "id": "MATH-0198",
+      "no": 198,
+      "concept": "math:pythagoras-ladder-5-and-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A ladder leans against a wall. Its foot is 5 m from the wall and it reaches 12 m up the wall. How long is the ladder?",
+      "choices": [
+        "10 m",
+        "12 m",
+        "13 m",
+        "16 m"
+      ],
+      "answer": "13 m",
+      "aliases": [
+        "13 m"
+      ],
+      "explanation": "By Pythagoras, the ladder length is the square root of 5 squared plus 12 squared, which is 13 m."
+    },
+    {
+      "id": "MATH-0199",
+      "no": 199,
+      "concept": "math:pythagoras-ladder-9-and-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A ladder leans against a wall. Its foot is 9 m from the wall and it reaches 12 m up the wall. How long is the ladder?",
+      "choices": [
+        "18 m",
+        "15 m",
+        "12 m",
+        "14 m"
+      ],
+      "answer": "15 m",
+      "aliases": [
+        "15 m"
+      ],
+      "explanation": "By Pythagoras, the ladder length is the square root of 9 squared plus 12 squared, which is 15 m."
+    },
+    {
+      "id": "MATH-0200",
+      "no": 200,
+      "concept": "math:pythagoras-ladder-8-and-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A ladder leans against a wall. Its foot is 8 m from the wall and it reaches 15 m up the wall. How long is the ladder?",
+      "choices": [
+        "17 m",
+        "14 m",
+        "20 m",
+        "16 m"
+      ],
+      "answer": "17 m",
+      "aliases": [
+        "17 m"
+      ],
+      "explanation": "By Pythagoras, the ladder length is the square root of 8 squared plus 15 squared, which is 17 m."
+    },
+    {
+      "id": "MATH-0201",
+      "no": 201,
+      "concept": "math:mathematician-1",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Which mathematician is famous for the theorem about the sides of a right triangle?",
+      "choices": [
+        "Gauss",
+        "Euclid",
+        "Pythagoras",
+        "Euler"
+      ],
+      "answer": "Pythagoras",
+      "aliases": [
+        "pythagoras"
+      ],
+      "explanation": "The Pythagorean theorem relates the squares of the sides of a right triangle."
+    },
+    {
+      "id": "MATH-0202",
+      "no": 202,
+      "concept": "math:mathematician-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "The word 'algebra' comes from the work of which mathematician?",
+      "choices": [
+        "Descartes",
+        "Al-Khwarizmi",
+        "Archimedes",
+        "Newton"
+      ],
+      "answer": "Al-Khwarizmi",
+      "aliases": [
+        "al-khwarizmi"
+      ],
+      "explanation": "Al-Khwarizmi wrote the book al-jabr, the source of the words algebra and algorithm."
+    },
+    {
+      "id": "MATH-0203",
+      "no": 203,
+      "concept": "math:mathematician-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Who was nicknamed the Prince of Mathematicians and reportedly summed 1 to 100 quickly as a child?",
+      "choices": [
+        "Leonhard Euler",
+        "Blaise Pascal",
+        "Isaac Newton",
+        "Carl Friedrich Gauss"
+      ],
+      "answer": "Carl Friedrich Gauss",
+      "aliases": [
+        "carl friedrich gauss"
+      ],
+      "explanation": "Gauss paired 1 + 100, 2 + 99, and so on into 50 pairs each summing to 101, giving 50 x 101 = 5050."
+    },
+    {
+      "id": "MATH-0204",
+      "no": 204,
+      "concept": "math:mathematician-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Who wrote Elements, the classic geometry book from ancient Greece?",
+      "choices": [
+        "Euclid",
+        "Aristotle",
+        "Thales",
+        "Plato"
+      ],
+      "answer": "Euclid",
+      "aliases": [
+        "euclid"
+      ],
+      "explanation": "Euclid's Elements was the foundation of geometry for over two thousand years."
+    },
+    {
+      "id": "MATH-0205",
+      "no": 205,
+      "concept": "math:mathematician-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "math-history"
+      ],
+      "prompt": "Who shouted 'Eureka' after finding a way to measure the volume of an irregular object?",
+      "choices": [
+        "Pythagoras",
+        "Archimedes",
+        "Heron",
+        "Euclid"
+      ],
+      "answer": "Archimedes",
+      "aliases": [
+        "archimedes"
+      ],
+      "explanation": "Archimedes realized the displaced water equals the volume of the submerged object."
+    },
+    {
+      "id": "MATH-0206",
+      "no": 206,
+      "concept": "math:order-operations-3-packs-4-plus-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "You buy 3 packs of 4 candies, then a friend gives you 5 more. How many candies do you have now?",
+      "choices": [
+        "20 candies",
+        "14 candies",
+        "17 candies",
+        "11 candies"
+      ],
+      "answer": "17 candies",
+      "aliases": [
+        "17 candies"
+      ],
+      "explanation": "Count the packs first: 3 x 4 = 12, then add 5 to get 17."
+    },
+    {
+      "id": "MATH-0207",
+      "no": 207,
+      "concept": "math:order-operations-5-packs-6-plus-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "You buy 5 packs of 6 candies, then a friend gives you 7 more. How many candies do you have now?",
+      "choices": [
+        "40 candies",
+        "37 candies",
+        "34 candies",
+        "31 candies"
+      ],
+      "answer": "37 candies",
+      "aliases": [
+        "37 candies"
+      ],
+      "explanation": "Count the packs first: 5 x 6 = 30, then add 7 to get 37."
+    },
+    {
+      "id": "MATH-0208",
+      "no": 208,
+      "concept": "math:order-operations-2-packs-9-plus-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "You buy 2 packs of 9 candies, then a friend gives you 4 more. How many candies do you have now?",
+      "choices": [
+        "22 candies",
+        "16 candies",
+        "25 candies",
+        "19 candies"
+      ],
+      "answer": "22 candies",
+      "aliases": [
+        "22 candies"
+      ],
+      "explanation": "Count the packs first: 2 x 9 = 18, then add 4 to get 22."
+    },
+    {
+      "id": "MATH-0209",
+      "no": 209,
+      "concept": "math:order-operations-7-packs-3-plus-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "You buy 7 packs of 3 candies, then a friend gives you 6 more. How many candies do you have now?",
+      "choices": [
+        "24 candies",
+        "30 candies",
+        "27 candies",
+        "21 candies"
+      ],
+      "answer": "27 candies",
+      "aliases": [
+        "27 candies"
+      ],
+      "explanation": "Count the packs first: 7 x 3 = 21, then add 6 to get 27."
+    },
+    {
+      "id": "MATH-0210",
+      "no": 210,
+      "concept": "math:order-operations-4-packs-8-plus-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "operations"
+      ],
+      "prompt": "You buy 4 packs of 8 candies, then a friend gives you 3 more. How many candies do you have now?",
+      "choices": [
+        "29 candies",
+        "32 candies",
+        "35 candies",
+        "38 candies"
+      ],
+      "answer": "35 candies",
+      "aliases": [
+        "35 candies"
+      ],
+      "explanation": "Count the packs first: 4 x 8 = 32, then add 3 to get 35."
+    },
+    {
+      "id": "MATH-0211",
+      "no": 211,
+      "concept": "math:temperature-from--5-change-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "The morning temperature is -5 degrees Celsius, then it rises by 12 degrees. What is the temperature now?",
+      "choices": [
+        "7 degrees",
+        "2 degrees",
+        "12 degrees",
+        "9 degrees"
+      ],
+      "answer": "7 degrees",
+      "aliases": [
+        "7 degrees"
+      ],
+      "explanation": "Starting at -5 and moving 12 on the number line gives 7 degrees."
+    },
+    {
+      "id": "MATH-0212",
+      "no": 212,
+      "concept": "math:temperature-from-3-change--9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "The morning temperature is 3 degrees Celsius, then it falls by 9 degrees. What is the temperature now?",
+      "choices": [
+        "-6 degrees",
+        "-1 degrees",
+        "-4 degrees",
+        "-11 degrees"
+      ],
+      "answer": "-6 degrees",
+      "aliases": [
+        "-6 degrees"
+      ],
+      "explanation": "Starting at 3 and moving -9 on the number line gives -6 degrees."
+    },
+    {
+      "id": "MATH-0213",
+      "no": 213,
+      "concept": "math:temperature-from--12-change-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "The morning temperature is -12 degrees Celsius, then it rises by 20 degrees. What is the temperature now?",
+      "choices": [
+        "3 degrees",
+        "10 degrees",
+        "8 degrees",
+        "13 degrees"
+      ],
+      "answer": "8 degrees",
+      "aliases": [
+        "8 degrees"
+      ],
+      "explanation": "Starting at -12 and moving 20 on the number line gives 8 degrees."
+    },
+    {
+      "id": "MATH-0214",
+      "no": 214,
+      "concept": "math:temperature-from-8-change--15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "The morning temperature is 8 degrees Celsius, then it falls by 15 degrees. What is the temperature now?",
+      "choices": [
+        "-5 degrees",
+        "-7 degrees",
+        "-12 degrees",
+        "-2 degrees"
+      ],
+      "answer": "-7 degrees",
+      "aliases": [
+        "-7 degrees"
+      ],
+      "explanation": "Starting at 8 and moving -15 on the number line gives -7 degrees."
+    },
+    {
+      "id": "MATH-0215",
+      "no": 215,
+      "concept": "math:temperature-from--2-change--7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "negative-numbers"
+      ],
+      "prompt": "The morning temperature is -2 degrees Celsius, then it falls by 7 degrees. What is the temperature now?",
+      "choices": [
+        "-7 degrees",
+        "-9 degrees",
+        "-14 degrees",
+        "-4 degrees"
+      ],
+      "answer": "-9 degrees",
+      "aliases": [
+        "-9 degrees"
+      ],
+      "explanation": "Starting at -2 and moving -7 on the number line gives -9 degrees."
+    },
+    {
+      "id": "MATH-0216",
+      "no": 216,
+      "concept": "math:clock-duration-9-45-plus-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "A film starts at 09:45 and runs for 50 minutes with no break. When does it end?",
+      "choices": [
+        "10:20",
+        "10:50",
+        "10:35",
+        "11:05"
+      ],
+      "answer": "10:35",
+      "aliases": [
+        "10:35"
+      ],
+      "explanation": "15 minutes reach 10:00, then 35 more minutes, so it ends at 10:35."
+    },
+    {
+      "id": "MATH-0217",
+      "no": 217,
+      "concept": "math:clock-duration-13-20-plus-75",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "A film starts at 13:20 and runs for 75 minutes with no break. When does it end?",
+      "choices": [
+        "15:05",
+        "14:50",
+        "14:35",
+        "14:20"
+      ],
+      "answer": "14:35",
+      "aliases": [
+        "14:35"
+      ],
+      "explanation": "40 minutes reach 14:00, then 35 more minutes, so it ends at 14:35."
+    },
+    {
+      "id": "MATH-0218",
+      "no": 218,
+      "concept": "math:clock-duration-7-50-plus-35",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "A film starts at 07:50 and runs for 35 minutes with no break. When does it end?",
+      "choices": [
+        "08:10",
+        "08:25",
+        "08:55",
+        "08:40"
+      ],
+      "answer": "08:25",
+      "aliases": [
+        "08:25"
+      ],
+      "explanation": "10 minutes reach 08:00, then 25 more minutes, so it ends at 08:25."
+    },
+    {
+      "id": "MATH-0219",
+      "no": 219,
+      "concept": "math:clock-duration-16-40-plus-95",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "A film starts at 16:40 and runs for 95 minutes with no break. When does it end?",
+      "choices": [
+        "18:45",
+        "18:00",
+        "18:15",
+        "18:30"
+      ],
+      "answer": "18:15",
+      "aliases": [
+        "18:15"
+      ],
+      "explanation": "20 minutes reach 17:00, and the remaining 75 minutes are 1 hour 15 minutes, so it ends at 18:15."
+    },
+    {
+      "id": "MATH-0220",
+      "no": 220,
+      "concept": "math:clock-duration-11-15-plus-130",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "time"
+      ],
+      "prompt": "A film starts at 11:15 and runs for 130 minutes with no break. When does it end?",
+      "choices": [
+        "13:55",
+        "13:40",
+        "13:10",
+        "13:25"
+      ],
+      "answer": "13:25",
+      "aliases": [
+        "13:25"
+      ],
+      "explanation": "45 minutes reach 12:00, and the remaining 85 minutes are 1 hour 25 minutes, so it ends at 13:25."
+    },
+    {
+      "id": "MATH-0221",
+      "no": 221,
+      "concept": "math:remainder-50-grouped-by-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "50 eggs are packed into boxes of 6. After filling as many boxes as possible, how many eggs are left over?",
+      "choices": [
+        "1 egg",
+        "2 eggs",
+        "3 eggs",
+        "0 eggs"
+      ],
+      "answer": "2 eggs",
+      "aliases": [
+        "2 eggs"
+      ],
+      "explanation": "50 divided by 6 is 8 remainder 2, so 2 eggs are left over."
+    },
+    {
+      "id": "MATH-0222",
+      "no": 222,
+      "concept": "math:remainder-74-grouped-by-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "74 eggs are packed into boxes of 8. After filling as many boxes as possible, how many eggs are left over?",
+      "choices": [
+        "3 eggs",
+        "2 eggs",
+        "0 eggs",
+        "1 egg"
+      ],
+      "answer": "2 eggs",
+      "aliases": [
+        "2 eggs"
+      ],
+      "explanation": "74 divided by 8 is 9 remainder 2, so 2 eggs are left over."
+    },
+    {
+      "id": "MATH-0223",
+      "no": 223,
+      "concept": "math:remainder-95-grouped-by-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "95 eggs are packed into boxes of 12. After filling as many boxes as possible, how many eggs are left over?",
+      "choices": [
+        "10 eggs",
+        "11 eggs",
+        "12 eggs",
+        "9 eggs"
+      ],
+      "answer": "11 eggs",
+      "aliases": [
+        "11 eggs"
+      ],
+      "explanation": "95 divided by 12 is 7 remainder 11, so 11 eggs are left over."
+    },
+    {
+      "id": "MATH-0224",
+      "no": 224,
+      "concept": "math:remainder-65-grouped-by-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "65 eggs are packed into boxes of 9. After filling as many boxes as possible, how many eggs are left over?",
+      "choices": [
+        "3 eggs",
+        "2 eggs",
+        "0 eggs",
+        "1 egg"
+      ],
+      "answer": "2 eggs",
+      "aliases": [
+        "2 eggs"
+      ],
+      "explanation": "65 divided by 9 is 7 remainder 2, so 2 eggs are left over."
+    },
+    {
+      "id": "MATH-0225",
+      "no": 225,
+      "concept": "math:remainder-118-grouped-by-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "division"
+      ],
+      "prompt": "118 eggs are packed into boxes of 15. After filling as many boxes as possible, how many eggs are left over?",
+      "choices": [
+        "12 eggs",
+        "14 eggs",
+        "13 eggs",
+        "11 eggs"
+      ],
+      "answer": "13 eggs",
+      "aliases": [
+        "13 eggs"
+      ],
+      "explanation": "118 divided by 15 is 7 remainder 13, so 13 eggs are left over."
+    },
+    {
+      "id": "MATH-0226",
+      "no": 226,
+      "concept": "math:ratio-share-50000-in-2-to-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "50,000 rupiah is shared between Ana and Budi in the ratio 2 : 3. How much does Ana get?",
+      "choices": [
+        "25,000 rupiah",
+        "15,000 rupiah",
+        "20,000 rupiah",
+        "10,000 rupiah"
+      ],
+      "answer": "20,000 rupiah",
+      "aliases": [
+        "20,000 rupiah"
+      ],
+      "explanation": "There are 5 parts worth 10,000 rupiah each, so Ana gets 2 parts = 20,000 rupiah."
+    },
+    {
+      "id": "MATH-0227",
+      "no": 227,
+      "concept": "math:ratio-share-90000-in-4-to-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "90,000 rupiah is shared between Ana and Budi in the ratio 4 : 5. How much does Ana get?",
+      "choices": [
+        "35,000 rupiah",
+        "45,000 rupiah",
+        "40,000 rupiah",
+        "30,000 rupiah"
+      ],
+      "answer": "40,000 rupiah",
+      "aliases": [
+        "40,000 rupiah"
+      ],
+      "explanation": "There are 9 parts worth 10,000 rupiah each, so Ana gets 4 parts = 40,000 rupiah."
+    },
+    {
+      "id": "MATH-0228",
+      "no": 228,
+      "concept": "math:ratio-share-120000-in-3-to-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "120,000 rupiah is shared between Ana and Budi in the ratio 3 : 5. How much does Ana get?",
+      "choices": [
+        "50,000 rupiah",
+        "35,000 rupiah",
+        "45,000 rupiah",
+        "40,000 rupiah"
+      ],
+      "answer": "45,000 rupiah",
+      "aliases": [
+        "45,000 rupiah"
+      ],
+      "explanation": "There are 8 parts worth 15,000 rupiah each, so Ana gets 3 parts = 45,000 rupiah."
+    },
+    {
+      "id": "MATH-0229",
+      "no": 229,
+      "concept": "math:ratio-share-70000-in-3-to-4",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "70,000 rupiah is shared between Ana and Budi in the ratio 3 : 4. How much does Ana get?",
+      "choices": [
+        "20,000 rupiah",
+        "35,000 rupiah",
+        "30,000 rupiah",
+        "25,000 rupiah"
+      ],
+      "answer": "30,000 rupiah",
+      "aliases": [
+        "30,000 rupiah"
+      ],
+      "explanation": "There are 7 parts worth 10,000 rupiah each, so Ana gets 3 parts = 30,000 rupiah."
+    },
+    {
+      "id": "MATH-0230",
+      "no": 230,
+      "concept": "math:ratio-share-160000-in-5-to-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "ratio"
+      ],
+      "prompt": "160,000 rupiah is shared between Ana and Budi in the ratio 5 : 3. How much does Ana get?",
+      "choices": [
+        "100,000 rupiah",
+        "105,000 rupiah",
+        "90,000 rupiah",
+        "95,000 rupiah"
+      ],
+      "answer": "100,000 rupiah",
+      "aliases": [
+        "100,000 rupiah"
+      ],
+      "explanation": "There are 8 parts worth 20,000 rupiah each, so Ana gets 5 parts = 100,000 rupiah."
+    },
+    {
+      "id": "MATH-0231",
+      "no": 231,
+      "concept": "math:simple-interest-1000000-5pct-2years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A saving of 1,000,000 rupiah earns simple interest of 5% per year. How much interest is earned after 2 years?",
+      "choices": [
+        "150,000 rupiah",
+        "50,000 rupiah",
+        "100,000 rupiah",
+        "75,000 rupiah"
+      ],
+      "answer": "100,000 rupiah",
+      "aliases": [
+        "100,000 rupiah"
+      ],
+      "explanation": "Interest per year is 50,000 rupiah, so over 2 years it is 100,000 rupiah."
+    },
+    {
+      "id": "MATH-0232",
+      "no": 232,
+      "concept": "math:simple-interest-2000000-4pct-3years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A saving of 2,000,000 rupiah earns simple interest of 4% per year. How much interest is earned after 3 years?",
+      "choices": [
+        "290,000 rupiah",
+        "215,000 rupiah",
+        "190,000 rupiah",
+        "240,000 rupiah"
+      ],
+      "answer": "240,000 rupiah",
+      "aliases": [
+        "240,000 rupiah"
+      ],
+      "explanation": "Interest per year is 80,000 rupiah, so over 3 years it is 240,000 rupiah."
+    },
+    {
+      "id": "MATH-0233",
+      "no": 233,
+      "concept": "math:simple-interest-500000-6pct-2years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A saving of 500,000 rupiah earns simple interest of 6% per year. How much interest is earned after 2 years?",
+      "choices": [
+        "35,000 rupiah",
+        "110,000 rupiah",
+        "10,000 rupiah",
+        "60,000 rupiah"
+      ],
+      "answer": "60,000 rupiah",
+      "aliases": [
+        "60,000 rupiah"
+      ],
+      "explanation": "Interest per year is 30,000 rupiah, so over 2 years it is 60,000 rupiah."
+    },
+    {
+      "id": "MATH-0234",
+      "no": 234,
+      "concept": "math:simple-interest-3000000-3pct-2years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A saving of 3,000,000 rupiah earns simple interest of 3% per year. How much interest is earned after 2 years?",
+      "choices": [
+        "155,000 rupiah",
+        "230,000 rupiah",
+        "130,000 rupiah",
+        "180,000 rupiah"
+      ],
+      "answer": "180,000 rupiah",
+      "aliases": [
+        "180,000 rupiah"
+      ],
+      "explanation": "Interest per year is 90,000 rupiah, so over 2 years it is 180,000 rupiah."
+    },
+    {
+      "id": "MATH-0235",
+      "no": 235,
+      "concept": "math:simple-interest-800000-5pct-3years",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A saving of 800,000 rupiah earns simple interest of 5% per year. How much interest is earned after 3 years?",
+      "choices": [
+        "95,000 rupiah",
+        "70,000 rupiah",
+        "170,000 rupiah",
+        "120,000 rupiah"
+      ],
+      "answer": "120,000 rupiah",
+      "aliases": [
+        "120,000 rupiah"
+      ],
+      "explanation": "Interest per year is 40,000 rupiah, so over 3 years it is 120,000 rupiah."
+    },
+    {
+      "id": "MATH-0236",
+      "no": 236,
+      "concept": "math:mixture-20g-salt-in-180g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "20 grams of salt are dissolved in 180 grams of water. What is the salt percentage of the solution?",
+      "choices": [
+        "10%",
+        "13%",
+        "9%",
+        "7%"
+      ],
+      "answer": "10%",
+      "aliases": [
+        "10%"
+      ],
+      "explanation": "The solution weighs 200 grams in total, so the salt percentage is 20/200 x 100% = 10%."
+    },
+    {
+      "id": "MATH-0237",
+      "no": 237,
+      "concept": "math:mixture-45g-salt-in-255g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "45 grams of salt are dissolved in 255 grams of water. What is the salt percentage of the solution?",
+      "choices": [
+        "12%",
+        "14%",
+        "18%",
+        "15%"
+      ],
+      "answer": "15%",
+      "aliases": [
+        "15%"
+      ],
+      "explanation": "The solution weighs 300 grams in total, so the salt percentage is 45/300 x 100% = 15%."
+    },
+    {
+      "id": "MATH-0238",
+      "no": 238,
+      "concept": "math:mixture-50g-salt-in-200g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "50 grams of salt are dissolved in 200 grams of water. What is the salt percentage of the solution?",
+      "choices": [
+        "19%",
+        "23%",
+        "17%",
+        "20%"
+      ],
+      "answer": "20%",
+      "aliases": [
+        "20%"
+      ],
+      "explanation": "The solution weighs 250 grams in total, so the salt percentage is 50/250 x 100% = 20%."
+    },
+    {
+      "id": "MATH-0239",
+      "no": 239,
+      "concept": "math:mixture-15g-salt-in-285g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "15 grams of salt are dissolved in 285 grams of water. What is the salt percentage of the solution?",
+      "choices": [
+        "4%",
+        "2%",
+        "5%",
+        "8%"
+      ],
+      "answer": "5%",
+      "aliases": [
+        "5%"
+      ],
+      "explanation": "The solution weighs 300 grams in total, so the salt percentage is 15/300 x 100% = 5%."
+    },
+    {
+      "id": "MATH-0240",
+      "no": 240,
+      "concept": "math:mixture-90g-salt-in-210g-water",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "90 grams of salt are dissolved in 210 grams of water. What is the salt percentage of the solution?",
+      "choices": [
+        "27%",
+        "30%",
+        "29%",
+        "33%"
+      ],
+      "answer": "30%",
+      "aliases": [
+        "30%"
+      ],
+      "explanation": "The solution weighs 300 grams in total, so the salt percentage is 90/300 x 100% = 30%."
+    },
+    {
+      "id": "MATH-0241",
+      "no": 241,
+      "concept": "math:meeting-trains-500km-60-and-40",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Two trains set out at the same time toward each other from towns 500 km apart, at 60 km/h and 40 km/h. How many hours until they meet?",
+      "choices": [
+        "5 hours",
+        "4 hours",
+        "5.5 hours",
+        "4.5 hours"
+      ],
+      "answer": "5 hours",
+      "aliases": [
+        "5 hours"
+      ],
+      "explanation": "The gap closes by 60 + 40 = 100 km per hour, so they meet after 500 / 100 = 5 hours."
+    },
+    {
+      "id": "MATH-0242",
+      "no": 242,
+      "concept": "math:meeting-trains-240km-50-and-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Two trains set out at the same time toward each other from towns 240 km apart, at 50 km/h and 30 km/h. How many hours until they meet?",
+      "choices": [
+        "3 hours",
+        "2.5 hours",
+        "3.5 hours",
+        "2 hours"
+      ],
+      "answer": "3 hours",
+      "aliases": [
+        "3 hours"
+      ],
+      "explanation": "The gap closes by 50 + 30 = 80 km per hour, so they meet after 240 / 80 = 3 hours."
+    },
+    {
+      "id": "MATH-0243",
+      "no": 243,
+      "concept": "math:meeting-trains-300km-80-and-70",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Two trains set out at the same time toward each other from towns 300 km apart, at 80 km/h and 70 km/h. How many hours until they meet?",
+      "choices": [
+        "2.5 hours",
+        "1.5 hours",
+        "1 hour",
+        "2 hours"
+      ],
+      "answer": "2 hours",
+      "aliases": [
+        "2 hours"
+      ],
+      "explanation": "The gap closes by 80 + 70 = 150 km per hour, so they meet after 300 / 150 = 2 hours."
+    },
+    {
+      "id": "MATH-0244",
+      "no": 244,
+      "concept": "math:meeting-trains-180km-45-and-45",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Two trains set out at the same time toward each other from towns 180 km apart, at 45 km/h and 45 km/h. How many hours until they meet?",
+      "choices": [
+        "2.5 hours",
+        "1.5 hours",
+        "1 hour",
+        "2 hours"
+      ],
+      "answer": "2 hours",
+      "aliases": [
+        "2 hours"
+      ],
+      "explanation": "The gap closes by 45 + 45 = 90 km per hour, so they meet after 180 / 90 = 2 hours."
+    },
+    {
+      "id": "MATH-0245",
+      "no": 245,
+      "concept": "math:meeting-trains-480km-70-and-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "speed"
+      ],
+      "prompt": "Two trains set out at the same time toward each other from towns 480 km apart, at 70 km/h and 50 km/h. How many hours until they meet?",
+      "choices": [
+        "3 hours",
+        "4 hours",
+        "3.5 hours",
+        "4.5 hours"
+      ],
+      "answer": "4 hours",
+      "aliases": [
+        "4 hours"
+      ],
+      "explanation": "The gap closes by 70 + 50 = 120 km per hour, so they meet after 480 / 120 = 4 hours."
+    },
+    {
+      "id": "MATH-0246",
+      "no": 246,
+      "concept": "math:tank-600l-fill-50-drain-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "A 600-litre tank is filled at 50 litres per minute while leaking 20 litres per minute. How many minutes until it is full from empty?",
+      "choices": [
+        "15 minutes",
+        "25 minutes",
+        "18 minutes",
+        "20 minutes"
+      ],
+      "answer": "20 minutes",
+      "aliases": [
+        "20 minutes"
+      ],
+      "explanation": "The water rises by a net 50 - 20 = 30 litres per minute, so it takes 600 / 30 = 20 minutes."
+    },
+    {
+      "id": "MATH-0247",
+      "no": 247,
+      "concept": "math:tank-900l-fill-60-drain-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "A 900-litre tank is filled at 60 litres per minute while leaking 30 litres per minute. How many minutes until it is full from empty?",
+      "choices": [
+        "30 minutes",
+        "25 minutes",
+        "28 minutes",
+        "35 minutes"
+      ],
+      "answer": "30 minutes",
+      "aliases": [
+        "30 minutes"
+      ],
+      "explanation": "The water rises by a net 60 - 30 = 30 litres per minute, so it takes 900 / 30 = 30 minutes."
+    },
+    {
+      "id": "MATH-0248",
+      "no": 248,
+      "concept": "math:tank-480l-fill-40-drain-16",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "A 480-litre tank is filled at 40 litres per minute while leaking 16 litres per minute. How many minutes until it is full from empty?",
+      "choices": [
+        "20 minutes",
+        "25 minutes",
+        "18 minutes",
+        "15 minutes"
+      ],
+      "answer": "20 minutes",
+      "aliases": [
+        "20 minutes"
+      ],
+      "explanation": "The water rises by a net 40 - 16 = 24 litres per minute, so it takes 480 / 24 = 20 minutes."
+    },
+    {
+      "id": "MATH-0249",
+      "no": 249,
+      "concept": "math:tank-1000l-fill-80-drain-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "A 1,000-litre tank is filled at 80 litres per minute while leaking 30 litres per minute. How many minutes until it is full from empty?",
+      "choices": [
+        "18 minutes",
+        "15 minutes",
+        "25 minutes",
+        "20 minutes"
+      ],
+      "answer": "20 minutes",
+      "aliases": [
+        "20 minutes"
+      ],
+      "explanation": "The water rises by a net 80 - 30 = 50 litres per minute, so it takes 1,000 / 50 = 20 minutes."
+    },
+    {
+      "id": "MATH-0250",
+      "no": 250,
+      "concept": "math:tank-720l-fill-45-drain-15",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "rates"
+      ],
+      "prompt": "A 720-litre tank is filled at 45 litres per minute while leaking 15 litres per minute. How many minutes until it is full from empty?",
+      "choices": [
+        "22 minutes",
+        "19 minutes",
+        "29 minutes",
+        "24 minutes"
+      ],
+      "answer": "24 minutes",
+      "aliases": [
+        "24 minutes"
+      ],
+      "explanation": "The water rises by a net 45 - 15 = 30 litres per minute, so it takes 720 / 30 = 24 minutes."
+    },
+    {
+      "id": "MATH-0251",
+      "no": 251,
+      "concept": "math:packing-cubes-4-by-3-by-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A box measuring 4 by 3 by 2 units will be filled with unit cubes. How many cubes fit?",
+      "choices": [
+        "36 cubes",
+        "18 cubes",
+        "12 cubes",
+        "24 cubes"
+      ],
+      "answer": "24 cubes",
+      "aliases": [
+        "24 cubes"
+      ],
+      "explanation": "One layer holds 4 x 3 = 12 cubes and there are 2 layers, giving 24 cubes in total."
+    },
+    {
+      "id": "MATH-0252",
+      "no": 252,
+      "concept": "math:packing-cubes-5-by-4-by-3",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A box measuring 5 by 4 by 3 units will be filled with unit cubes. How many cubes fit?",
+      "choices": [
+        "72 cubes",
+        "54 cubes",
+        "48 cubes",
+        "60 cubes"
+      ],
+      "answer": "60 cubes",
+      "aliases": [
+        "60 cubes"
+      ],
+      "explanation": "One layer holds 5 x 4 = 20 cubes and there are 3 layers, giving 60 cubes in total."
+    },
+    {
+      "id": "MATH-0253",
+      "no": 253,
+      "concept": "math:packing-cubes-6-by-2-by-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A box measuring 6 by 2 by 2 units will be filled with unit cubes. How many cubes fit?",
+      "choices": [
+        "36 cubes",
+        "18 cubes",
+        "12 cubes",
+        "24 cubes"
+      ],
+      "answer": "24 cubes",
+      "aliases": [
+        "24 cubes"
+      ],
+      "explanation": "One layer holds 6 x 2 = 12 cubes and there are 2 layers, giving 24 cubes in total."
+    },
+    {
+      "id": "MATH-0254",
+      "no": 254,
+      "concept": "math:packing-cubes-8-by-5-by-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A box measuring 8 by 5 by 2 units will be filled with unit cubes. How many cubes fit?",
+      "choices": [
+        "92 cubes",
+        "80 cubes",
+        "68 cubes",
+        "74 cubes"
+      ],
+      "answer": "80 cubes",
+      "aliases": [
+        "80 cubes"
+      ],
+      "explanation": "One layer holds 8 x 5 = 40 cubes and there are 2 layers, giving 80 cubes in total."
+    },
+    {
+      "id": "MATH-0255",
+      "no": 255,
+      "concept": "math:packing-cubes-10-by-4-by-5",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A box measuring 10 by 4 by 5 units will be filled with unit cubes. How many cubes fit?",
+      "choices": [
+        "212 cubes",
+        "194 cubes",
+        "200 cubes",
+        "188 cubes"
+      ],
+      "answer": "200 cubes",
+      "aliases": [
+        "200 cubes"
+      ],
+      "explanation": "One layer holds 10 x 4 = 40 cubes and there are 5 layers, giving 200 cubes in total."
+    },
+    {
+      "id": "MATH-0256",
+      "no": 256,
+      "concept": "math:shadow-height-stick-2-shadow-3-tree-shadow-18",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A 2 m stick casts a 3 m shadow. At the same time, a tree casts an 18 m shadow. How tall is the tree?",
+      "choices": [
+        "11 m",
+        "15 m",
+        "12 m",
+        "9 m"
+      ],
+      "answer": "12 m",
+      "aliases": [
+        "12 m"
+      ],
+      "explanation": "Height and shadow are in the same ratio, so the tree is 2 x 18 / 3 = 12 m tall."
+    },
+    {
+      "id": "MATH-0257",
+      "no": 257,
+      "concept": "math:shadow-height-stick-1-shadow-2-tree-shadow-14",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A 1 m stick casts a 2 m shadow. At the same time, a tree casts a 14 m shadow. How tall is the tree?",
+      "choices": [
+        "10 m",
+        "4 m",
+        "7 m",
+        "6 m"
+      ],
+      "answer": "7 m",
+      "aliases": [
+        "7 m"
+      ],
+      "explanation": "Height and shadow are in the same ratio, so the tree is 1 x 14 / 2 = 7 m tall."
+    },
+    {
+      "id": "MATH-0258",
+      "no": 258,
+      "concept": "math:shadow-height-stick-3-shadow-4-tree-shadow-24",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A 3 m stick casts a 4 m shadow. At the same time, a tree casts a 24 m shadow. How tall is the tree?",
+      "choices": [
+        "21 m",
+        "15 m",
+        "18 m",
+        "17 m"
+      ],
+      "answer": "18 m",
+      "aliases": [
+        "18 m"
+      ],
+      "explanation": "Height and shadow are in the same ratio, so the tree is 3 x 24 / 4 = 18 m tall."
+    },
+    {
+      "id": "MATH-0259",
+      "no": 259,
+      "concept": "math:shadow-height-stick-2-shadow-5-tree-shadow-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A 2 m stick casts a 5 m shadow. At the same time, a tree casts a 30 m shadow. How tall is the tree?",
+      "choices": [
+        "9 m",
+        "15 m",
+        "12 m",
+        "11 m"
+      ],
+      "answer": "12 m",
+      "aliases": [
+        "12 m"
+      ],
+      "explanation": "Height and shadow are in the same ratio, so the tree is 2 x 30 / 5 = 12 m tall."
+    },
+    {
+      "id": "MATH-0260",
+      "no": 260,
+      "concept": "math:shadow-height-stick-4-shadow-6-tree-shadow-21",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "word-problem",
+        "geometry"
+      ],
+      "prompt": "A 4 m stick casts a 6 m shadow. At the same time, a tree casts a 21 m shadow. How tall is the tree?",
+      "choices": [
+        "13 m",
+        "14 m",
+        "11 m",
+        "17 m"
+      ],
+      "answer": "14 m",
+      "aliases": [
+        "14 m"
+      ],
+      "explanation": "Height and shadow are in the same ratio, so the tree is 4 x 21 / 6 = 14 m tall."
+    },
+    {
+      "id": "MATH-0261",
+      "no": 261,
+      "concept": "math:complement-probability-rain-30",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "The probability of rain tomorrow is 30%. What is the probability it does not rain?",
+      "choices": [
+        "65%",
+        "70%",
+        "55%",
+        "85%"
+      ],
+      "answer": "70%",
+      "aliases": [
+        "70%"
+      ],
+      "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 30% = 70%."
+    },
+    {
+      "id": "MATH-0262",
+      "no": 262,
+      "concept": "math:complement-probability-rain-45",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "The probability of rain tomorrow is 45%. What is the probability it does not rain?",
+      "choices": [
+        "55%",
+        "70%",
+        "40%",
+        "50%"
+      ],
+      "answer": "55%",
+      "aliases": [
+        "55%"
+      ],
+      "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 45% = 55%."
+    },
+    {
+      "id": "MATH-0263",
+      "no": 263,
+      "concept": "math:complement-probability-rain-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "The probability of rain tomorrow is 20%. What is the probability it does not rain?",
+      "choices": [
+        "65%",
+        "80%",
+        "95%",
+        "75%"
+      ],
+      "answer": "80%",
+      "aliases": [
+        "80%"
+      ],
+      "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 20% = 80%."
+    },
+    {
+      "id": "MATH-0264",
+      "no": 264,
+      "concept": "math:complement-probability-rain-65",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "The probability of rain tomorrow is 65%. What is the probability it does not rain?",
+      "choices": [
+        "30%",
+        "35%",
+        "20%",
+        "50%"
+      ],
+      "answer": "35%",
+      "aliases": [
+        "35%"
+      ],
+      "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 65% = 35%."
+    },
+    {
+      "id": "MATH-0265",
+      "no": 265,
+      "concept": "math:complement-probability-rain-80",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "probability"
+      ],
+      "prompt": "The probability of rain tomorrow is 80%. What is the probability it does not rain?",
+      "choices": [
+        "35%",
+        "5%",
+        "20%",
+        "15%"
+      ],
+      "answer": "20%",
+      "aliases": [
+        "20%"
+      ],
+      "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 80% = 20%."
+    },
+    {
+      "id": "MATH-0266",
+      "no": 266,
+      "concept": "math:pigeonhole-socks-2-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "A drawer contains many socks in 2 different colours, all mixed. What is the smallest number you must take in the dark to guarantee a matching pair?",
+      "choices": [
+        "2 socks",
+        "3 socks",
+        "5 socks",
+        "4 socks"
+      ],
+      "answer": "3 socks",
+      "aliases": [
+        "3 socks"
+      ],
+      "explanation": "Taking 2 socks could give all different colours, but sock number 3 must repeat a colour."
+    },
+    {
+      "id": "MATH-0267",
+      "no": 267,
+      "concept": "math:pigeonhole-socks-3-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "A drawer contains many socks in 3 different colours, all mixed. What is the smallest number you must take in the dark to guarantee a matching pair?",
+      "choices": [
+        "6 socks",
+        "4 socks",
+        "5 socks",
+        "3 socks"
+      ],
+      "answer": "4 socks",
+      "aliases": [
+        "4 socks"
+      ],
+      "explanation": "Taking 3 socks could give all different colours, but sock number 4 must repeat a colour."
+    },
+    {
+      "id": "MATH-0268",
+      "no": 268,
+      "concept": "math:pigeonhole-socks-4-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "A drawer contains many socks in 4 different colours, all mixed. What is the smallest number you must take in the dark to guarantee a matching pair?",
+      "choices": [
+        "4 socks",
+        "6 socks",
+        "5 socks",
+        "7 socks"
+      ],
+      "answer": "5 socks",
+      "aliases": [
+        "5 socks"
+      ],
+      "explanation": "Taking 4 socks could give all different colours, but sock number 5 must repeat a colour."
+    },
+    {
+      "id": "MATH-0269",
+      "no": 269,
+      "concept": "math:pigeonhole-socks-5-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "A drawer contains many socks in 5 different colours, all mixed. What is the smallest number you must take in the dark to guarantee a matching pair?",
+      "choices": [
+        "6 socks",
+        "5 socks",
+        "7 socks",
+        "8 socks"
+      ],
+      "answer": "6 socks",
+      "aliases": [
+        "6 socks"
+      ],
+      "explanation": "Taking 5 socks could give all different colours, but sock number 6 must repeat a colour."
+    },
+    {
+      "id": "MATH-0270",
+      "no": 270,
+      "concept": "math:pigeonhole-socks-6-colors",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "logic"
+      ],
+      "prompt": "A drawer contains many socks in 6 different colours, all mixed. What is the smallest number you must take in the dark to guarantee a matching pair?",
+      "choices": [
+        "9 socks",
+        "6 socks",
+        "8 socks",
+        "7 socks"
+      ],
+      "answer": "7 socks",
+      "aliases": [
+        "7 socks"
+      ],
+      "explanation": "Taking 6 socks could give all different colours, but sock number 7 must repeat a colour."
+    },
+    {
+      "id": "MATH-0271",
+      "no": 271,
+      "concept": "math:binary-101-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "The binary number 101 equals which decimal number?",
+      "choices": [
+        "5",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": "5",
+      "aliases": [
+        "5"
+      ],
+      "explanation": "Add the place values of the 1 bits: 4 + 1 = 5."
+    },
+    {
+      "id": "MATH-0272",
+      "no": 272,
+      "concept": "math:binary-1101-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "The binary number 1101 equals which decimal number?",
+      "choices": [
+        "16",
+        "10",
+        "13",
+        "12"
+      ],
+      "answer": "13",
+      "aliases": [
+        "13"
+      ],
+      "explanation": "Add the place values of the 1 bits: 8 + 4 + 1 = 13."
+    },
+    {
+      "id": "MATH-0273",
+      "no": 273,
+      "concept": "math:binary-1001-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "The binary number 1001 equals which decimal number?",
+      "choices": [
+        "12",
+        "6",
+        "9",
+        "8"
+      ],
+      "answer": "9",
+      "aliases": [
+        "9"
+      ],
+      "explanation": "Add the place values of the 1 bits: 8 + 1 = 9."
+    },
+    {
+      "id": "MATH-0274",
+      "no": 274,
+      "concept": "math:binary-1110-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "The binary number 1110 equals which decimal number?",
+      "choices": [
+        "11",
+        "14",
+        "17",
+        "13"
+      ],
+      "answer": "14",
+      "aliases": [
+        "14"
+      ],
+      "explanation": "Add the place values of the 1 bits: 8 + 4 + 2 = 14."
+    },
+    {
+      "id": "MATH-0275",
+      "no": 275,
+      "concept": "math:binary-10101-to-decimal",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "number-systems"
+      ],
+      "prompt": "The binary number 10101 equals which decimal number?",
+      "choices": [
+        "18",
+        "24",
+        "21",
+        "20"
+      ],
+      "answer": "21",
+      "aliases": [
+        "21"
+      ],
+      "explanation": "Add the place values of the 1 bits: 16 + 4 + 1 = 21."
+    },
+    {
+      "id": "MATH-0276",
+      "no": 276,
+      "concept": "math:polygon-angle-sum-5-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "What is the sum of the interior angles of a 5-sided polygon?",
+      "choices": [
+        "450 degrees",
+        "720 degrees",
+        "360 degrees",
+        "540 degrees"
+      ],
+      "answer": "540 degrees",
+      "aliases": [
+        "540 degrees"
+      ],
+      "explanation": "A 5-sided polygon splits into 3 triangles, so its angles sum to 3 x 180 = 540 degrees."
+    },
+    {
+      "id": "MATH-0277",
+      "no": 277,
+      "concept": "math:polygon-angle-sum-6-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "What is the sum of the interior angles of a 6-sided polygon?",
+      "choices": [
+        "630 degrees",
+        "540 degrees",
+        "900 degrees",
+        "720 degrees"
+      ],
+      "answer": "720 degrees",
+      "aliases": [
+        "720 degrees"
+      ],
+      "explanation": "A 6-sided polygon splits into 4 triangles, so its angles sum to 4 x 180 = 720 degrees."
+    },
+    {
+      "id": "MATH-0278",
+      "no": 278,
+      "concept": "math:polygon-angle-sum-8-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "What is the sum of the interior angles of an 8-sided polygon?",
+      "choices": [
+        "1,260 degrees",
+        "1,080 degrees",
+        "900 degrees",
+        "990 degrees"
+      ],
+      "answer": "1,080 degrees",
+      "aliases": [
+        "1,080 degrees"
+      ],
+      "explanation": "A 8-sided polygon splits into 6 triangles, so its angles sum to 6 x 180 = 1,080 degrees."
+    },
+    {
+      "id": "MATH-0279",
+      "no": 279,
+      "concept": "math:polygon-angle-sum-10-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "What is the sum of the interior angles of a 10-sided polygon?",
+      "choices": [
+        "1,620 degrees",
+        "1,440 degrees",
+        "1,350 degrees",
+        "1,260 degrees"
+      ],
+      "answer": "1,440 degrees",
+      "aliases": [
+        "1,440 degrees"
+      ],
+      "explanation": "A 10-sided polygon splits into 8 triangles, so its angles sum to 8 x 180 = 1,440 degrees."
+    },
+    {
+      "id": "MATH-0280",
+      "no": 280,
+      "concept": "math:polygon-angle-sum-12-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "prompt": "What is the sum of the interior angles of a 12-sided polygon?",
+      "choices": [
+        "1,620 degrees",
+        "1,710 degrees",
+        "1,800 degrees",
+        "1,980 degrees"
+      ],
+      "answer": "1,800 degrees",
+      "aliases": [
+        "1,800 degrees"
+      ],
+      "explanation": "A 12-sided polygon splits into 10 triangles, so its angles sum to 10 x 180 = 1,800 degrees."
+    },
+    {
+      "id": "MATH-0281",
+      "no": 281,
+      "concept": "math:polygon-diagonals-5-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "How many diagonals does a 5-sided polygon have?",
+      "choices": [
+        "10 diagonals",
+        "5 diagonals",
+        "0 diagonals",
+        "3 diagonals"
+      ],
+      "answer": "5 diagonals",
+      "aliases": [
+        "5 diagonals"
+      ],
+      "explanation": "Each vertex has 2 diagonals, giving 5 x 2 / 2 = 5 diagonals in total."
+    },
+    {
+      "id": "MATH-0282",
+      "no": 282,
+      "concept": "math:polygon-diagonals-6-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "How many diagonals does a 6-sided polygon have?",
+      "choices": [
+        "9 diagonals",
+        "4 diagonals",
+        "7 diagonals",
+        "14 diagonals"
+      ],
+      "answer": "9 diagonals",
+      "aliases": [
+        "9 diagonals"
+      ],
+      "explanation": "Each vertex has 3 diagonals, giving 6 x 3 / 2 = 9 diagonals in total."
+    },
+    {
+      "id": "MATH-0283",
+      "no": 283,
+      "concept": "math:polygon-diagonals-7-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "How many diagonals does a 7-sided polygon have?",
+      "choices": [
+        "14 diagonals",
+        "9 diagonals",
+        "12 diagonals",
+        "19 diagonals"
+      ],
+      "answer": "14 diagonals",
+      "aliases": [
+        "14 diagonals"
+      ],
+      "explanation": "Each vertex has 4 diagonals, giving 7 x 4 / 2 = 14 diagonals in total."
+    },
+    {
+      "id": "MATH-0284",
+      "no": 284,
+      "concept": "math:polygon-diagonals-8-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "How many diagonals does an 8-sided polygon have?",
+      "choices": [
+        "25 diagonals",
+        "18 diagonals",
+        "20 diagonals",
+        "15 diagonals"
+      ],
+      "answer": "20 diagonals",
+      "aliases": [
+        "20 diagonals"
+      ],
+      "explanation": "Each vertex has 5 diagonals, giving 8 x 5 / 2 = 20 diagonals in total."
+    },
+    {
+      "id": "MATH-0285",
+      "no": 285,
+      "concept": "math:polygon-diagonals-10-sides",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry"
+      ],
+      "prompt": "How many diagonals does a 10-sided polygon have?",
+      "choices": [
+        "30 diagonals",
+        "33 diagonals",
+        "35 diagonals",
+        "40 diagonals"
+      ],
+      "answer": "35 diagonals",
+      "aliases": [
+        "35 diagonals"
+      ],
+      "explanation": "Each vertex has 7 diagonals, giving 10 x 7 / 2 = 35 diagonals in total."
+    },
+    {
+      "id": "MATH-0286",
+      "no": 286,
+      "concept": "math:midpoint-2-4-to-8-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "What is the midpoint of the segment from (2, 4) to (8, 10)?",
+      "choices": [
+        "(5, 9)",
+        "(5, 7)",
+        "(6, 7)",
+        "(6, 6)"
+      ],
+      "answer": "(5, 7)",
+      "aliases": [
+        "(5, 7)"
+      ],
+      "explanation": "Average the coordinates: ((2+8)/2, (4+10)/2) = (5, 7)."
+    },
+    {
+      "id": "MATH-0287",
+      "no": 287,
+      "concept": "math:midpoint-0-0-to-6-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "What is the midpoint of the segment from (0, 0) to (6, 8)?",
+      "choices": [
+        "(3, 4)",
+        "(6, 8)",
+        "(4, 4)",
+        "(3, 6)"
+      ],
+      "answer": "(3, 4)",
+      "aliases": [
+        "(3, 4)"
+      ],
+      "explanation": "Average the coordinates: ((0+6)/2, (0+8)/2) = (3, 4)."
+    },
+    {
+      "id": "MATH-0288",
+      "no": 288,
+      "concept": "math:midpoint--2-3-to-4-9",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "What is the midpoint of the segment from (-2, 3) to (4, 9)?",
+      "choices": [
+        "(1, 6)",
+        "(6, 6)",
+        "(1, 8)",
+        "(2, 6)"
+      ],
+      "answer": "(1, 6)",
+      "aliases": [
+        "(1, 6)"
+      ],
+      "explanation": "Average the coordinates: ((-2+4)/2, (3+9)/2) = (1, 6)."
+    },
+    {
+      "id": "MATH-0289",
+      "no": 289,
+      "concept": "math:midpoint-5-1-to-11-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "What is the midpoint of the segment from (5, 1) to (11, 7)?",
+      "choices": [
+        "(8, 4)",
+        "(9, 4)",
+        "(8, 6)",
+        "(6, 6)"
+      ],
+      "answer": "(8, 4)",
+      "aliases": [
+        "(8, 4)"
+      ],
+      "explanation": "Average the coordinates: ((5+11)/2, (1+7)/2) = (8, 4)."
+    },
+    {
+      "id": "MATH-0290",
+      "no": 290,
+      "concept": "math:midpoint-3-8-to-9-2",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "tags": [
+        "geometry",
+        "coordinates"
+      ],
+      "prompt": "What is the midpoint of the segment from (3, 8) to (9, 2)?",
+      "choices": [
+        "(6, -6)",
+        "(6, 5)",
+        "(6, 7)",
+        "(7, 5)"
+      ],
+      "answer": "(6, 5)",
+      "aliases": [
+        "(6, 5)"
+      ],
+      "explanation": "Average the coordinates: ((3+9)/2, (8+2)/2) = (6, 5)."
+    },
+    {
+      "id": "MATH-0291",
+      "no": 291,
+      "concept": "math:taxi-fare-base-10000-per-km-4000-distance-7",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "A taxi charges 10,000 rupiah to start, plus 4,000 rupiah per km. What is the fare for a 7 km trip?",
+      "choices": [
+        "43,000 rupiah",
+        "33,000 rupiah",
+        "38,000 rupiah",
+        "28,000 rupiah"
+      ],
+      "answer": "38,000 rupiah",
+      "aliases": [
+        "38,000 rupiah"
+      ],
+      "explanation": "The fare is 10,000 + 7 x 4,000 = 38,000 rupiah."
+    },
+    {
+      "id": "MATH-0292",
+      "no": 292,
+      "concept": "math:taxi-fare-base-8000-per-km-3500-distance-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "A taxi charges 8,000 rupiah to start, plus 3,500 rupiah per km. What is the fare for a 10 km trip?",
+      "choices": [
+        "43,000 rupiah",
+        "38,000 rupiah",
+        "33,000 rupiah",
+        "48,000 rupiah"
+      ],
+      "answer": "43,000 rupiah",
+      "aliases": [
+        "43,000 rupiah"
+      ],
+      "explanation": "The fare is 8,000 + 10 x 3,500 = 43,000 rupiah."
+    },
+    {
+      "id": "MATH-0293",
+      "no": 293,
+      "concept": "math:taxi-fare-base-12000-per-km-5000-distance-6",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "A taxi charges 12,000 rupiah to start, plus 5,000 rupiah per km. What is the fare for a 6 km trip?",
+      "choices": [
+        "37,000 rupiah",
+        "47,000 rupiah",
+        "42,000 rupiah",
+        "32,000 rupiah"
+      ],
+      "answer": "42,000 rupiah",
+      "aliases": [
+        "42,000 rupiah"
+      ],
+      "explanation": "The fare is 12,000 + 6 x 5,000 = 42,000 rupiah."
+    },
+    {
+      "id": "MATH-0294",
+      "no": 294,
+      "concept": "math:taxi-fare-base-9000-per-km-3000-distance-12",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "A taxi charges 9,000 rupiah to start, plus 3,000 rupiah per km. What is the fare for a 12 km trip?",
+      "choices": [
+        "45,000 rupiah",
+        "35,000 rupiah",
+        "40,000 rupiah",
+        "50,000 rupiah"
+      ],
+      "answer": "45,000 rupiah",
+      "aliases": [
+        "45,000 rupiah"
+      ],
+      "explanation": "The fare is 9,000 + 12 x 3,000 = 45,000 rupiah."
+    },
+    {
+      "id": "MATH-0295",
+      "no": 295,
+      "concept": "math:taxi-fare-base-15000-per-km-4500-distance-8",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "tags": [
+        "word-problem",
+        "algebra"
+      ],
+      "prompt": "A taxi charges 15,000 rupiah to start, plus 4,500 rupiah per km. What is the fare for an 8 km trip?",
+      "choices": [
+        "41,000 rupiah",
+        "56,000 rupiah",
+        "46,000 rupiah",
+        "51,000 rupiah"
+      ],
+      "answer": "51,000 rupiah",
+      "aliases": [
+        "51,000 rupiah"
+      ],
+      "explanation": "The fare is 15,000 + 8 x 4,500 = 51,000 rupiah."
+    },
+    {
+      "id": "MATH-0296",
+      "no": 296,
+      "concept": "math:successive-discounts-200000-50-then-50",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A price of 200,000 rupiah is discounted by 50%, then the result is discounted by another 50%. What is the final price?",
+      "choices": [
+        "40,000 rupiah",
+        "50,000 rupiah",
+        "60,000 rupiah",
+        "30,000 rupiah"
+      ],
+      "answer": "50,000 rupiah",
+      "aliases": [
+        "50,000 rupiah"
+      ],
+      "explanation": "After the first discount the price is 100,000 rupiah; the second discount applies to that, giving 50,000 rupiah."
+    },
+    {
+      "id": "MATH-0297",
+      "no": 297,
+      "concept": "math:successive-discounts-100000-20-then-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A price of 100,000 rupiah is discounted by 20%, then the result is discounted by another 10%. What is the final price?",
+      "choices": [
+        "62,000 rupiah",
+        "72,000 rupiah",
+        "52,000 rupiah",
+        "82,000 rupiah"
+      ],
+      "answer": "72,000 rupiah",
+      "aliases": [
+        "72,000 rupiah"
+      ],
+      "explanation": "After the first discount the price is 80,000 rupiah; the second discount applies to that, giving 72,000 rupiah."
+    },
+    {
+      "id": "MATH-0298",
+      "no": 298,
+      "concept": "math:successive-discounts-400000-25-then-20",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A price of 400,000 rupiah is discounted by 25%, then the result is discounted by another 20%. What is the final price?",
+      "choices": [
+        "250,000 rupiah",
+        "230,000 rupiah",
+        "240,000 rupiah",
+        "220,000 rupiah"
+      ],
+      "answer": "240,000 rupiah",
+      "aliases": [
+        "240,000 rupiah"
+      ],
+      "explanation": "After the first discount the price is 300,000 rupiah; the second discount applies to that, giving 240,000 rupiah."
+    },
+    {
+      "id": "MATH-0299",
+      "no": 299,
+      "concept": "math:successive-discounts-80000-10-then-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A price of 80,000 rupiah is discounted by 10%, then the result is discounted by another 10%. What is the final price?",
+      "choices": [
+        "44,800 rupiah",
+        "64,800 rupiah",
+        "74,800 rupiah",
+        "54,800 rupiah"
+      ],
+      "answer": "64,800 rupiah",
+      "aliases": [
+        "64,800 rupiah"
+      ],
+      "explanation": "After the first discount the price is 72,000 rupiah; the second discount applies to that, giving 64,800 rupiah."
+    },
+    {
+      "id": "MATH-0300",
+      "no": 300,
+      "concept": "math:successive-discounts-250000-40-then-10",
+      "category": "math-quiz",
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "tags": [
+        "word-problem",
+        "percent"
+      ],
+      "prompt": "A price of 250,000 rupiah is discounted by 40%, then the result is discounted by another 10%. What is the final price?",
+      "choices": [
+        "115,000 rupiah",
+        "135,000 rupiah",
+        "125,000 rupiah",
+        "145,000 rupiah"
+      ],
+      "answer": "135,000 rupiah",
+      "aliases": [
+        "135,000 rupiah"
+      ],
+      "explanation": "After the first discount the price is 150,000 rupiah; the second discount applies to that, giving 135,000 rupiah."
+    }
+  ]
+}

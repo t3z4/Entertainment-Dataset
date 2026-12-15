@@ -1,0 +1,5377 @@
+{
+  "locale": "en",
+  "category": "fun-facts",
+  "version": "1.0.0",
+  "count": 400,
+  "items": [
+    {
+      "id": "FACT-0001",
+      "no": 1,
+      "concept": "fact:octopus-three-hearts",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "An octopus has three hearts.",
+      "explanation": "Two hearts pump blood to the gills and one pumps blood to the body."
+    },
+    {
+      "id": "FACT-0002",
+      "no": 2,
+      "concept": "fact:giraffe-only-seven-neck-vertebrae-same",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "mammal"
+      ],
+      "prompt": "A giraffe has only seven neck vertebrae, the same number as a human.",
+      "explanation": "Its neck bones are much longer, but the number of vertebrae is the same."
+    },
+    {
+      "id": "FACT-0003",
+      "no": 3,
+      "concept": "fact:penguins-flightless-birds-swim-very-well",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "bird"
+      ],
+      "prompt": "Penguins are flightless birds that swim very well.",
+      "explanation": "Their wings are shaped like flippers for moving through water."
+    },
+    {
+      "id": "FACT-0004",
+      "no": 4,
+      "concept": "fact:koala-fingerprints-very-similar-human-fingerprints",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "animal",
+        "mammal"
+      ],
+      "prompt": "Koala fingerprints are very similar to human fingerprints.",
+      "explanation": "The similarity can confuse fingerprint examination in some conditions."
+    },
+    {
+      "id": "FACT-0005",
+      "no": 5,
+      "concept": "fact:cow-stomach-four-compartments",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "mammal"
+      ],
+      "prompt": "A cow stomach has four compartments.",
+      "explanation": "The compartments help cows digest grass and fibrous plants."
+    },
+    {
+      "id": "FACT-0006",
+      "no": 6,
+      "concept": "fact:bats-only-mammals-capable-sustained-flight",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "mammal"
+      ],
+      "prompt": "Bats are the only mammals capable of sustained flight.",
+      "explanation": "Some other mammals glide, but they do not truly fly like bats."
+    },
+    {
+      "id": "FACT-0007",
+      "no": 7,
+      "concept": "fact:shark-skeleton-made-cartilage-not-hard",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "A shark skeleton is made of cartilage, not hard bone.",
+      "explanation": "Cartilage is lighter and more flexible than bone."
+    },
+    {
+      "id": "FACT-0008",
+      "no": 8,
+      "concept": "fact:elephant-trunk-contains-thousands-muscles",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "mammal"
+      ],
+      "prompt": "An elephant trunk contains thousands of muscles.",
+      "explanation": "Those muscles make the trunk strong while still able to pick up small objects."
+    },
+    {
+      "id": "FACT-0009",
+      "no": 9,
+      "concept": "fact:snails-thousands-microscopic-teeth-rough-tongue",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "animal",
+        "invertebrate"
+      ],
+      "prompt": "Snails have thousands of microscopic teeth on a rough tongue-like organ called a radula.",
+      "explanation": "The radula is used to scrape food from surfaces."
+    },
+    {
+      "id": "FACT-0010",
+      "no": 10,
+      "concept": "fact:chameleon-move-eyes-independently-different-directions",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "reptile"
+      ],
+      "prompt": "A chameleon can move its eyes independently in different directions.",
+      "explanation": "This helps it watch its surroundings and its prey."
+    },
+    {
+      "id": "FACT-0011",
+      "no": 11,
+      "concept": "fact:frogs-absorb-water-through-skin-instead",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "amphibian"
+      ],
+      "prompt": "Frogs absorb water through their skin instead of drinking with their mouths like humans.",
+      "explanation": "Their moist skin also helps with part of their breathing."
+    },
+    {
+      "id": "FACT-0012",
+      "no": 12,
+      "concept": "fact:spiders-not-insects-because-eight-legs",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "invertebrate"
+      ],
+      "prompt": "Spiders are not insects because they have eight legs.",
+      "explanation": "Adult insects usually have six legs and three main body parts."
+    },
+    {
+      "id": "FACT-0013",
+      "no": 13,
+      "concept": "fact:worker-bees-communicate-direction-distance-food",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "insect"
+      ],
+      "prompt": "Worker bees can communicate the direction and distance of food through body movements.",
+      "explanation": "This behavior is often called the bee dance."
+    },
+    {
+      "id": "FACT-0014",
+      "no": 14,
+      "concept": "fact:owl-tube-shaped-eyeballs-barely-move",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "bird"
+      ],
+      "prompt": "An owl has tube-shaped eyeballs that can barely move in their sockets.",
+      "explanation": "That is why an owl turns its head to look in another direction."
+    },
+    {
+      "id": "FACT-0015",
+      "no": 15,
+      "concept": "fact:newborn-kangaroo-very-small-continues-growing",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "mammal"
+      ],
+      "prompt": "A newborn kangaroo is very small and continues growing in its mother's pouch.",
+      "explanation": "Inside the pouch, the joey nurses and stays protected."
+    },
+    {
+      "id": "FACT-0016",
+      "no": 16,
+      "concept": "fact:polar-bear-black-skin-under-fur",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "mammal"
+      ],
+      "prompt": "A polar bear has black skin under its fur.",
+      "explanation": "Its fur looks white because it reflects and scatters light."
+    },
+    {
+      "id": "FACT-0017",
+      "no": 17,
+      "concept": "fact:hummingbirds-fly-backward",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "bird"
+      ],
+      "prompt": "Hummingbirds can fly backward.",
+      "explanation": "Their wings beat rapidly and rotate to change the direction of thrust."
+    },
+    {
+      "id": "FACT-0018",
+      "no": 18,
+      "concept": "fact:octopus-blood-blue",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 5,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "Octopus blood is blue.",
+      "explanation": "The color comes from hemocyanin, a copper-containing protein that carries oxygen."
+    },
+    {
+      "id": "FACT-0019",
+      "no": 19,
+      "concept": "fact:flamingo-gets-pink-color-carotenoid-pigments",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "bird"
+      ],
+      "prompt": "A flamingo gets its pink color from carotenoid pigments in its food.",
+      "explanation": "Young flamingos hatch with gray or white feathers."
+    },
+    {
+      "id": "FACT-0020",
+      "no": 20,
+      "concept": "fact:dolphins-sleep-one-half-brain-remaining",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "Dolphins can sleep with one half of the brain remaining active.",
+      "explanation": "This helps them keep breathing and stay alert."
+    },
+    {
+      "id": "FACT-0021",
+      "no": 21,
+      "concept": "fact:sun-star",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space",
+        "sun"
+      ],
+      "prompt": "The Sun is a star.",
+      "explanation": "It looks much larger than other stars because it is the closest star to Earth."
+    },
+    {
+      "id": "FACT-0022",
+      "no": 22,
+      "concept": "fact:moon-not-produce-own-light",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space",
+        "moon"
+      ],
+      "prompt": "The Moon does not produce its own light.",
+      "explanation": "Moonlight is sunlight reflected from its surface."
+    },
+    {
+      "id": "FACT-0023",
+      "no": 23,
+      "concept": "fact:day-night-happen-because-earth-rotates",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space",
+        "earth"
+      ],
+      "prompt": "Day and night happen because Earth rotates on its axis.",
+      "explanation": "The side of Earth facing the Sun experiences daytime."
+    },
+    {
+      "id": "FACT-0024",
+      "no": 24,
+      "concept": "fact:jupiter-largest-planet-solar-system",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space",
+        "planet"
+      ],
+      "prompt": "Jupiter is the largest planet in the solar system.",
+      "explanation": "It is made mostly of hydrogen and helium."
+    },
+    {
+      "id": "FACT-0025",
+      "no": 25,
+      "concept": "fact:saturn-s-rings-made-mostly-pieces",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "planet"
+      ],
+      "prompt": "Saturn's rings are made mostly of pieces of ice and rock.",
+      "explanation": "The pieces orbit Saturn in a very wide, thin system."
+    },
+    {
+      "id": "FACT-0026",
+      "no": 26,
+      "concept": "fact:group-of-jellyfish-smack",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "A group of jellyfish is called a smack.",
+      "explanation": "Smack is a traditional collective noun for jellyfish."
+    },
+    {
+      "id": "FACT-0027",
+      "no": 27,
+      "concept": "fact:mars-looks-reddish-because-dust-contains",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "planet"
+      ],
+      "prompt": "Mars looks reddish because its dust contains iron oxide.",
+      "explanation": "Iron oxide is also the material that gives rust its reddish brown color."
+    },
+    {
+      "id": "FACT-0028",
+      "no": 28,
+      "concept": "fact:sunlight-takes-about-eight-minutes-reach",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space",
+        "light"
+      ],
+      "prompt": "Sunlight takes about eight minutes to reach Earth.",
+      "explanation": "So the sunlight we see did not leave the Sun at the same moment."
+    },
+    {
+      "id": "FACT-0029",
+      "no": 29,
+      "concept": "fact:earth-milky-way-galaxy",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "galaxy"
+      ],
+      "prompt": "Earth is in the Milky Way galaxy.",
+      "explanation": "Our solar system is a small part of that spiral galaxy."
+    },
+    {
+      "id": "FACT-0030",
+      "no": 30,
+      "concept": "fact:neptune-farthest-known-planet-sun-solar",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "planet"
+      ],
+      "prompt": "Neptune is the farthest known planet from the Sun in our solar system.",
+      "explanation": "It is blue and has extremely strong winds."
+    },
+    {
+      "id": "FACT-0031",
+      "no": 31,
+      "concept": "fact:mercury-smallest-planet-solar-system",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "planet"
+      ],
+      "prompt": "Mercury is the smallest planet in the solar system.",
+      "explanation": "Its diameter is about 40 percent wider than the Moon's diameter."
+    },
+    {
+      "id": "FACT-0032",
+      "no": 32,
+      "concept": "fact:international-space-station-orbits-earth-about",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space",
+        "station"
+      ],
+      "prompt": "The International Space Station orbits Earth about every 90 minutes.",
+      "explanation": "Because of that, its crew sees about 16 sunrises and sunsets every day."
+    },
+    {
+      "id": "FACT-0033",
+      "no": 33,
+      "concept": "fact:black-hole-boundary-called-event-horizon",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 5,
+      "tags": [
+        "space",
+        "black-hole"
+      ],
+      "prompt": "A black hole has a boundary called the event horizon.",
+      "explanation": "Beyond that boundary, even light cannot escape."
+    },
+    {
+      "id": "FACT-0034",
+      "no": 34,
+      "concept": "fact:comet-tail-always-points-away-sun",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "space",
+        "comet"
+      ],
+      "prompt": "A comet tail always points away from the Sun.",
+      "explanation": "Solar radiation and the solar wind push its gas and dust in the opposite direction."
+    },
+    {
+      "id": "FACT-0035",
+      "no": 35,
+      "concept": "fact:seasons-happen-mainly-because-earth-s",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space",
+        "earth"
+      ],
+      "prompt": "Seasons happen mainly because Earth's axis is tilted relative to its orbit.",
+      "explanation": "The tilt changes the angle and duration of sunlight in each hemisphere."
+    },
+    {
+      "id": "FACT-0036",
+      "no": 36,
+      "concept": "fact:heart-pumps-blood-throughout-body",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body",
+        "heart"
+      ],
+      "prompt": "The heart pumps blood throughout the body.",
+      "explanation": "Blood carries oxygen and nutrients to body cells."
+    },
+    {
+      "id": "FACT-0037",
+      "no": 37,
+      "concept": "fact:square-watermelons-grown-in-boxes",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "japan"
+      ],
+      "prompt": "Square watermelons are grown inside box-shaped moulds in Japan.",
+      "explanation": "They are mainly ornamental and easier to stack than round melons."
+    },
+    {
+      "id": "FACT-0038",
+      "no": 38,
+      "concept": "fact:group-of-ferrets-business",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of ferrets is called a business.",
+      "explanation": "It is one of the traditional collective nouns for animals in English."
+    },
+    {
+      "id": "FACT-0039",
+      "no": 39,
+      "concept": "fact:nerve-cells-communicate-through-electrical-chemical",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "human-body",
+        "brain"
+      ],
+      "prompt": "Nerve cells communicate through electrical and chemical signals.",
+      "explanation": "Those signals allow us to think, move, and sense things."
+    },
+    {
+      "id": "FACT-0040",
+      "no": 40,
+      "concept": "fact:oxygen-carbon-dioxide-exchanged-tiny-lung",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body",
+        "lung"
+      ],
+      "prompt": "Oxygen and carbon dioxide are exchanged in tiny lung air sacs called alveoli.",
+      "explanation": "Their walls are very thin, so gases can pass through easily."
+    },
+    {
+      "id": "FACT-0041",
+      "no": 41,
+      "concept": "fact:red-blood-cells-carry-oxygen-help",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "human-body",
+        "blood"
+      ],
+      "prompt": "Red blood cells carry oxygen with the help of hemoglobin.",
+      "explanation": "Hemoglobin also gives blood its red color."
+    },
+    {
+      "id": "FACT-0042",
+      "no": 42,
+      "concept": "fact:taste-buds-tongue-replaced-regularly",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "human-body",
+        "taste"
+      ],
+      "prompt": "Taste buds on the tongue are replaced regularly.",
+      "explanation": "This replacement keeps the sense of taste working after cells are damaged."
+    },
+    {
+      "id": "FACT-0043",
+      "no": 43,
+      "concept": "fact:every-person-different-fingerprints-including-identical",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "human-body",
+        "fingerprint"
+      ],
+      "prompt": "Every person has different fingerprints, including identical twins.",
+      "explanation": "Fingerprint patterns form before birth and are influenced by many small factors."
+    },
+    {
+      "id": "FACT-0044",
+      "no": 44,
+      "concept": "fact:most-human-body-made-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body",
+        "water"
+      ],
+      "prompt": "Most of the human body is made of water.",
+      "explanation": "Water is important for blood, digestion, and temperature control."
+    },
+    {
+      "id": "FACT-0045",
+      "no": 45,
+      "concept": "fact:liver-regrow-part-tissue-after-damage",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "human-body",
+        "liver"
+      ],
+      "prompt": "The liver can regrow part of its tissue after damage or partial removal.",
+      "explanation": "Not every organ has this ability in the same way."
+    },
+    {
+      "id": "FACT-0046",
+      "no": 46,
+      "concept": "fact:sneezing-reflex-clears-irritants-nose",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body",
+        "reflex"
+      ],
+      "prompt": "Sneezing is a reflex that clears irritants from the nose.",
+      "explanation": "Dust, pollen, and infections can trigger sneezing."
+    },
+    {
+      "id": "FACT-0047",
+      "no": 47,
+      "concept": "fact:pupil-grows-larger-darkness-smaller-bright",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body",
+        "eye"
+      ],
+      "prompt": "The pupil grows larger in darkness and smaller in bright light.",
+      "explanation": "This change controls how much light enters the eye."
+    },
+    {
+      "id": "FACT-0048",
+      "no": 48,
+      "concept": "fact:tendons-connect-muscle-bone-while-ligaments",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "human-body",
+        "muscle"
+      ],
+      "prompt": "Tendons connect muscle to bone, while ligaments connect bone to bone.",
+      "explanation": "Both help the body move and keep joints stable."
+    },
+    {
+      "id": "FACT-0049",
+      "no": 49,
+      "concept": "fact:dna-stores-instructions-building-operating-cells",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "human-body",
+        "dna"
+      ],
+      "prompt": "DNA stores instructions for building and operating cells.",
+      "explanation": "Those instructions are inherited from parents by their children."
+    },
+    {
+      "id": "FACT-0050",
+      "no": 50,
+      "concept": "fact:sleep-helps-brain-strengthen-some-memories",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "human-body",
+        "sleep"
+      ],
+      "prompt": "Sleep helps the brain strengthen some memories.",
+      "explanation": "That is why getting enough sleep can help learning."
+    },
+    {
+      "id": "FACT-0051",
+      "no": 51,
+      "concept": "fact:botanically-bananas-berries-while-strawberries-not",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "fruit"
+      ],
+      "prompt": "Botanically, bananas are berries, while strawberries are not true berries.",
+      "explanation": "Botanical classification differs from everyday naming."
+    },
+    {
+      "id": "FACT-0052",
+      "no": 52,
+      "concept": "fact:peanuts-legumes-not-true-nuts-botanical",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "legume"
+      ],
+      "prompt": "Peanuts are legumes, not true nuts in botanical terms.",
+      "explanation": "Peanuts are related to soybeans and beans."
+    },
+    {
+      "id": "FACT-0053",
+      "no": 53,
+      "concept": "fact:properly-stored-honey-last-very-long",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "honey"
+      ],
+      "prompt": "Properly stored honey can last for a very long time.",
+      "explanation": "Its low water content and acidity make it hard for microbes to grow."
+    },
+    {
+      "id": "FACT-0054",
+      "no": 54,
+      "concept": "fact:tomato-botanically-fruit-even-though-often",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "fruit"
+      ],
+      "prompt": "A tomato is botanically a fruit, even though it is often used like a vegetable in cooking.",
+      "explanation": "It develops from a flower and contains seeds."
+    },
+    {
+      "id": "FACT-0055",
+      "no": 55,
+      "concept": "fact:carrots-not-always-orange-purple-yellow",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "vegetable"
+      ],
+      "prompt": "Carrots are not always orange; they can be purple, yellow, white, or red.",
+      "explanation": "The different colors come from different natural pigments."
+    },
+    {
+      "id": "FACT-0056",
+      "no": 56,
+      "concept": "fact:potatoes-originated-andes-region-south-america",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "history"
+      ],
+      "prompt": "Potatoes originated in the Andes region of South America.",
+      "explanation": "The crop later spread to many parts of the world."
+    },
+    {
+      "id": "FACT-0057",
+      "no": 57,
+      "concept": "fact:chocolate-made-cacao-seeds-fermented-dried",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "chocolate"
+      ],
+      "prompt": "Chocolate is made from cacao seeds that are fermented, dried, and roasted.",
+      "explanation": "That process develops the familiar chocolate flavor."
+    },
+    {
+      "id": "FACT-0058",
+      "no": 58,
+      "concept": "fact:brown-rice-still-bran-germ-while",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "rice"
+      ],
+      "prompt": "Brown rice still has its bran and germ, while white rice is milled further.",
+      "explanation": "That is why their texture and fiber content differ."
+    },
+    {
+      "id": "FACT-0059",
+      "no": 59,
+      "concept": "fact:apples-float-because-contain-many-small",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "fruit"
+      ],
+      "prompt": "Apples can float because they contain many small air pockets.",
+      "explanation": "The air makes an apple less dense than water."
+    },
+    {
+      "id": "FACT-0060",
+      "no": 60,
+      "concept": "fact:cucumber-botanically-fruit",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "fruit"
+      ],
+      "prompt": "A cucumber is botanically a fruit.",
+      "explanation": "It develops from a flower and has seeds inside."
+    },
+    {
+      "id": "FACT-0061",
+      "no": 61,
+      "concept": "fact:heat-chili-peppers-mainly-comes-compound",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "food",
+        "chili"
+      ],
+      "prompt": "The heat of chili peppers mainly comes from a compound called capsaicin.",
+      "explanation": "Birds are much less sensitive to capsaicin than mammals."
+    },
+    {
+      "id": "FACT-0062",
+      "no": 62,
+      "concept": "fact:vanilla-comes-pods-orchid-plant",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "food",
+        "vanilla"
+      ],
+      "prompt": "Vanilla comes from the pods of an orchid plant.",
+      "explanation": "The pods must be cured and dried to develop vanilla flavor."
+    },
+    {
+      "id": "FACT-0063",
+      "no": 63,
+      "concept": "fact:mpemba-effect-hot-water-freezes-faster",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "science",
+        "physics"
+      ],
+      "prompt": "Under some conditions, warm water can freeze faster than cold water, an effect called the Mpemba effect.",
+      "explanation": "Evaporation, convection, and dissolved gases can all play a role, so it does not happen every time."
+    },
+    {
+      "id": "FACT-0064",
+      "no": 64,
+      "concept": "fact:amazon-rainforest-spans-several-south-american",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "forest"
+      ],
+      "prompt": "The Amazon rainforest spans several South American countries.",
+      "explanation": "Most of it is in Brazil."
+    },
+    {
+      "id": "FACT-0065",
+      "no": 65,
+      "concept": "fact:mount-everest-himalayas-border-nepal-china",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "mountain"
+      ],
+      "prompt": "Mount Everest is in the Himalayas on the border of Nepal and China.",
+      "explanation": "Everest is the highest mountain above sea level."
+    },
+    {
+      "id": "FACT-0066",
+      "no": 66,
+      "concept": "fact:iceland-many-volcanoes-geothermal-sources",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "island"
+      ],
+      "prompt": "Iceland has many volcanoes and geothermal sources.",
+      "explanation": "Geothermal energy is used for heating and electricity, among other things."
+    },
+    {
+      "id": "FACT-0067",
+      "no": 67,
+      "concept": "fact:australia-both-country-continent",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "country"
+      ],
+      "prompt": "Australia is both a country and a continent.",
+      "explanation": "It is surrounded by the Indian Ocean and the Pacific Ocean."
+    },
+    {
+      "id": "FACT-0068",
+      "no": 68,
+      "concept": "fact:shrimp-heart-in-cephalothorax",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "A shrimp's heart sits in its cephalothorax, the fused head and thorax section.",
+      "explanation": "That is why a shrimp's heart looks as if it is in its head."
+    },
+    {
+      "id": "FACT-0069",
+      "no": 69,
+      "concept": "fact:sea-otters-hold-paws-sleeping",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "Sea otters sometimes hold paws while sleeping on the water.",
+      "explanation": "Holding on helps them stay together and avoid drifting apart."
+    },
+    {
+      "id": "FACT-0070",
+      "no": 70,
+      "concept": "fact:dead-sea-actually-very-salty-lake",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "lake"
+      ],
+      "prompt": "The Dead Sea is actually a very salty lake.",
+      "explanation": "Its high salt content makes people float more easily."
+    },
+    {
+      "id": "FACT-0071",
+      "no": 71,
+      "concept": "fact:kilimanjaro-tanzania-dormant-volcano",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "mountain"
+      ],
+      "prompt": "Kilimanjaro in Tanzania is a dormant volcano.",
+      "explanation": "Its summit can be covered with snow even though it is near the equator."
+    },
+    {
+      "id": "FACT-0072",
+      "no": 72,
+      "concept": "fact:grand-canyon-formed-mainly-erosion-colorado",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "canyon"
+      ],
+      "prompt": "The Grand Canyon was formed mainly by erosion from the Colorado River over a very long time.",
+      "explanation": "Water and weather slowly wore away layers of rock."
+    },
+    {
+      "id": "FACT-0073",
+      "no": 73,
+      "concept": "fact:japan-archipelago-country-east-asia",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "island"
+      ],
+      "prompt": "Japan is an archipelago country in East Asia.",
+      "explanation": "Its main islands include Honshu, Hokkaido, Kyushu, and Shikoku."
+    },
+    {
+      "id": "FACT-0074",
+      "no": 74,
+      "concept": "fact:indonesia-archipelago-country-crossed-equator",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "island"
+      ],
+      "prompt": "Indonesia is an archipelago country crossed by the equator.",
+      "explanation": "Its territory stretches between the Indian Ocean and the Pacific Ocean."
+    },
+    {
+      "id": "FACT-0075",
+      "no": 75,
+      "concept": "fact:danube-river-flows-through-many-european",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "geography",
+        "river"
+      ],
+      "prompt": "The Danube River flows through many European countries.",
+      "explanation": "It ends at the Black Sea."
+    },
+    {
+      "id": "FACT-0076",
+      "no": 76,
+      "concept": "fact:antarctica-no-permanent-native-human-population",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "continent"
+      ],
+      "prompt": "Antarctica has no permanent native human population.",
+      "explanation": "People who live there are usually researchers and support staff for limited periods."
+    },
+    {
+      "id": "FACT-0077",
+      "no": 77,
+      "concept": "fact:great-barrier-reef-australia-very-large",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "reef"
+      ],
+      "prompt": "The Great Barrier Reef in Australia is a very large coral reef system.",
+      "explanation": "It was built by many small coral colonies over a long time."
+    },
+    {
+      "id": "FACT-0078",
+      "no": 78,
+      "concept": "fact:johannes-gutenberg-developed-movable-type-printing",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "printing"
+      ],
+      "prompt": "Johannes Gutenberg developed a movable-type printing system that had a major influence in Europe.",
+      "explanation": "Printing technology was already known in Asia before Gutenberg's time."
+    },
+    {
+      "id": "FACT-0079",
+      "no": 79,
+      "concept": "fact:group-of-porcupines-prickle",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of porcupines is called a prickle.",
+      "explanation": "The name refers to the porcupine's sharp quills."
+    },
+    {
+      "id": "FACT-0080",
+      "no": 80,
+      "concept": "fact:latin-influenced-spanish-portuguese-french-italian",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "language"
+      ],
+      "prompt": "Latin influenced Spanish, Portuguese, French, Italian, and Romanian.",
+      "explanation": "Those languages are called Romance languages because they developed from Latin."
+    },
+    {
+      "id": "FACT-0081",
+      "no": 81,
+      "concept": "fact:great-wall-china-built-repaired-over",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "china"
+      ],
+      "prompt": "The Great Wall of China was built and repaired over centuries by several dynasties.",
+      "explanation": "So it was not the result of a single construction project."
+    },
+    {
+      "id": "FACT-0082",
+      "no": 82,
+      "concept": "fact:ancient-olympic-games-originated-olympia-greece",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "sport"
+      ],
+      "prompt": "The ancient Olympic Games originated in Olympia, Greece.",
+      "explanation": "The modern games were inspired by that ancient tradition."
+    },
+    {
+      "id": "FACT-0083",
+      "no": 83,
+      "concept": "fact:papermaking-developed-ancient-china-cai-lun",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "paper"
+      ],
+      "prompt": "Papermaking developed in ancient China, and Cai Lun improved the process.",
+      "explanation": "Paper later spread to many parts of the world."
+    },
+    {
+      "id": "FACT-0084",
+      "no": 84,
+      "concept": "fact:early-magnetic-compasses-developed-china-later",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "navigation"
+      ],
+      "prompt": "Early magnetic compasses developed in China and later spread for navigation.",
+      "explanation": "A compass needle points roughly toward magnetic north."
+    },
+    {
+      "id": "FACT-0085",
+      "no": 85,
+      "concept": "fact:wright-brothers-made-first-recognized-powered",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "aviation"
+      ],
+      "prompt": "The Wright brothers made the first recognized powered and controlled airplane flight in 1903.",
+      "explanation": "The flight took place at Kitty Hawk in the United States."
+    },
+    {
+      "id": "FACT-0086",
+      "no": 86,
+      "concept": "fact:apollo-11-landed-first-humans-moon",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "space"
+      ],
+      "prompt": "Apollo 11 landed the first humans on the Moon in 1969.",
+      "explanation": "Neil Armstrong and Buzz Aldrin landed, while Michael Collins remained in lunar orbit."
+    },
+    {
+      "id": "FACT-0087",
+      "no": 87,
+      "concept": "fact:berlin-wall-fell-1989",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "europe"
+      ],
+      "prompt": "The Berlin Wall fell in 1989.",
+      "explanation": "The event was an important step toward German reunification."
+    },
+    {
+      "id": "FACT-0088",
+      "no": 88,
+      "concept": "fact:internet-grew-partly-research-networks-such",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "internet"
+      ],
+      "prompt": "The internet grew partly from research networks such as ARPANET in the late 1960s.",
+      "explanation": "Those early networks connected computers at research institutions and universities."
+    },
+    {
+      "id": "FACT-0089",
+      "no": 89,
+      "concept": "fact:library-alexandria-ancient-egypt-famous-center",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "history",
+        "library"
+      ],
+      "prompt": "The Library of Alexandria in ancient Egypt was a famous center of learning.",
+      "explanation": "Scholars there studied many fields of knowledge."
+    },
+    {
+      "id": "FACT-0090",
+      "no": 90,
+      "concept": "fact:leap-years-help-calendar-stay-aligned",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "calendar"
+      ],
+      "prompt": "Leap years help the calendar stay aligned with Earth's orbit around the Sun.",
+      "explanation": "Earth takes a little more than 365 days to complete one orbit."
+    },
+    {
+      "id": "FACT-0091",
+      "no": 91,
+      "concept": "fact:water-expands-freezes-into-ice",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "science",
+        "water"
+      ],
+      "prompt": "Water expands when it freezes into ice.",
+      "explanation": "That makes ice less dense than liquid water, so it can float."
+    },
+    {
+      "id": "FACT-0092",
+      "no": 92,
+      "concept": "fact:sound-needs-medium-such-air-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "science",
+        "sound"
+      ],
+      "prompt": "Sound needs a medium such as air, water, or a solid to travel.",
+      "explanation": "Sound cannot travel through a vacuum."
+    },
+    {
+      "id": "FACT-0093",
+      "no": 93,
+      "concept": "fact:light-travels-much-faster-sound",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "science",
+        "light"
+      ],
+      "prompt": "Light travels much faster than sound.",
+      "explanation": "That is why lightning is seen before thunder is heard."
+    },
+    {
+      "id": "FACT-0094",
+      "no": 94,
+      "concept": "fact:gravity-attractive-force-between-objects-mass",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "science",
+        "gravity"
+      ],
+      "prompt": "Gravity is an attractive force between objects with mass.",
+      "explanation": "Earth's gravity pulls objects toward the center of Earth."
+    },
+    {
+      "id": "FACT-0095",
+      "no": 95,
+      "concept": "fact:atom-usually-nucleus-protons-neutrons-surrounded",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "science",
+        "atom"
+      ],
+      "prompt": "An atom usually has a nucleus of protons and neutrons, surrounded by electrons. The main exception is hydrogen-1, whose nucleus is a single proton with no neutrons.",
+      "explanation": "The number of protons determines the chemical element."
+    },
+    {
+      "id": "FACT-0096",
+      "no": 96,
+      "concept": "fact:photosynthesis-uses-light-water-carbon-dioxide",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "science",
+        "plant"
+      ],
+      "prompt": "Photosynthesis uses light, water, and carbon dioxide to make sugar for plants.",
+      "explanation": "The process also releases oxygen."
+    },
+    {
+      "id": "FACT-0097",
+      "no": 97,
+      "concept": "fact:water-earth-keeps-moving-through-evaporation",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "science",
+        "water"
+      ],
+      "prompt": "Water on Earth keeps moving through evaporation, condensation, rain, and flow back to bodies of water.",
+      "explanation": "That cycle is called the water cycle."
+    },
+    {
+      "id": "FACT-0098",
+      "no": 98,
+      "concept": "fact:opposite-magnetic-poles-attract-while-like",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "science",
+        "magnet"
+      ],
+      "prompt": "Opposite magnetic poles attract, while like poles repel.",
+      "explanation": "Magnetic poles are called north and south poles."
+    },
+    {
+      "id": "FACT-0099",
+      "no": 99,
+      "concept": "fact:electric-current-flow-electric-charge",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "science",
+        "electricity"
+      ],
+      "prompt": "Electric current is a flow of electric charge.",
+      "explanation": "In metal wires, that charge is carried mainly by electrons."
+    },
+    {
+      "id": "FACT-0100",
+      "no": 100,
+      "concept": "fact:water-boils-lower-temperature-high-altitude",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "science",
+        "pressure"
+      ],
+      "prompt": "Water boils at a lower temperature at high altitude.",
+      "explanation": "The reason is lower air pressure at higher elevation."
+    },
+    {
+      "id": "FACT-0101",
+      "no": 101,
+      "concept": "fact:diamond-graphite-both-made-carbon",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "science",
+        "carbon"
+      ],
+      "prompt": "Diamond and graphite are both made of carbon.",
+      "explanation": "Their different atomic structures give them very different properties."
+    },
+    {
+      "id": "FACT-0102",
+      "no": 102,
+      "concept": "fact:rust-forms-iron-reacts-oxygen-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "science",
+        "rust"
+      ],
+      "prompt": "Rust forms when iron reacts with oxygen and water.",
+      "explanation": "Paint can help protect iron from rust."
+    },
+    {
+      "id": "FACT-0103",
+      "no": 103,
+      "concept": "fact:rainbow-forms-sunlight-refracted-reflected-dispersed",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "science",
+        "rainbow"
+      ],
+      "prompt": "A rainbow forms when sunlight is refracted, reflected, and dispersed inside water droplets.",
+      "explanation": "The result is a band of colors in the sky."
+    },
+    {
+      "id": "FACT-0104",
+      "no": 104,
+      "concept": "fact:friction-opposes-relative-motion-tendency-slip",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "science",
+        "friction"
+      ],
+      "prompt": "Friction opposes relative motion, or the tendency to slip, between surfaces that touch.",
+      "explanation": "Friction can turn kinetic energy into heat."
+    },
+    {
+      "id": "FACT-0105",
+      "no": 105,
+      "concept": "fact:ph-scale-shows-acidic-basic-solution",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 5,
+      "tags": [
+        "science",
+        "chemistry"
+      ],
+      "prompt": "The pH scale shows how acidic or basic a solution is.",
+      "explanation": "Values below 7 are acidic and values above 7 are basic at ordinary room temperature."
+    },
+    {
+      "id": "FACT-0106",
+      "no": 106,
+      "concept": "fact:english-alphabet-26-letters",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "english"
+      ],
+      "prompt": "The English alphabet has 26 letters.",
+      "explanation": "Those letters come from the Latin alphabet."
+    },
+    {
+      "id": "FACT-0107",
+      "no": 107,
+      "concept": "fact:spanish-uses-inverted-question-mark-beginning",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "spanish"
+      ],
+      "prompt": "Spanish uses an inverted question mark at the beginning of a question.",
+      "explanation": "It helps readers know from the start that the sentence is a question."
+    },
+    {
+      "id": "FACT-0108",
+      "no": 108,
+      "concept": "fact:japanese-uses-three-main-writing-systems",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "japanese"
+      ],
+      "prompt": "Japanese uses three main writing systems: hiragana, katakana, and kanji.",
+      "explanation": "All three often appear together in one text."
+    },
+    {
+      "id": "FACT-0109",
+      "no": 109,
+      "concept": "fact:arabic-written-right-left",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "arabic"
+      ],
+      "prompt": "Arabic is written from right to left.",
+      "explanation": "Numbers in many Arabic texts are still read by their place value order."
+    },
+    {
+      "id": "FACT-0110",
+      "no": 110,
+      "concept": "fact:sign-languages-full-languages-own-grammar",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "language",
+        "sign"
+      ],
+      "prompt": "Sign languages are full languages with their own grammar.",
+      "explanation": "Sign languages differ across countries and communities."
+    },
+    {
+      "id": "FACT-0111",
+      "no": 111,
+      "concept": "fact:indonesian-written-latin-alphabet",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "indonesian"
+      ],
+      "prompt": "Indonesian is written with the Latin alphabet.",
+      "explanation": "It has also adopted many words from regional and foreign languages."
+    },
+    {
+      "id": "FACT-0112",
+      "no": 112,
+      "concept": "fact:braille-read-feeling-patterns-raised-dots",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "braille"
+      ],
+      "prompt": "Braille is read by feeling patterns of raised dots.",
+      "explanation": "The dot patterns represent letters, numbers, and punctuation."
+    },
+    {
+      "id": "FACT-0113",
+      "no": 113,
+      "concept": "fact:word-robot-comes-czech-word-robota",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 5,
+      "tags": [
+        "language",
+        "etymology"
+      ],
+      "prompt": "The word robot comes from the Czech word robota, related to forced labor.",
+      "explanation": "The word was popularized through literature in the early 20th century."
+    },
+    {
+      "id": "FACT-0114",
+      "no": 114,
+      "concept": "fact:computers-store-information-bits-values-0",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "computer"
+      ],
+      "prompt": "Computers store information as bits with values of 0 or 1.",
+      "explanation": "Combinations of bits can represent numbers, text, images, and sound."
+    },
+    {
+      "id": "FACT-0115",
+      "no": 115,
+      "concept": "fact:qr-code-stores-information-pattern-black",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "technology",
+        "qr-code"
+      ],
+      "prompt": "A QR code stores information in a pattern of black and white squares.",
+      "explanation": "QR codes have error correction, so they can sometimes still be read when partly damaged."
+    },
+    {
+      "id": "FACT-0116",
+      "no": 116,
+      "concept": "fact:gps-determines-position-using-timing-signals",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 5,
+      "tags": [
+        "technology",
+        "gps"
+      ],
+      "prompt": "GPS determines position using timing signals from several satellites.",
+      "explanation": "Differences in signal arrival times help calculate the receiver location."
+    },
+    {
+      "id": "FACT-0117",
+      "no": 117,
+      "concept": "fact:barcode-stores-data-pattern-lines-different",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "barcode"
+      ],
+      "prompt": "A barcode stores data in a pattern of lines with different widths.",
+      "explanation": "A scanner reads the pattern and converts it into data."
+    },
+    {
+      "id": "FACT-0118",
+      "no": 118,
+      "concept": "fact:wi-fi-sends-data-through-radio",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "wifi"
+      ],
+      "prompt": "Wi-Fi sends data through radio waves.",
+      "explanation": "Devices and access points exchange signals without a data cable."
+    },
+    {
+      "id": "FACT-0119",
+      "no": 119,
+      "concept": "fact:many-modern-touchscreens-detect-changes-electrical",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "technology",
+        "touchscreen"
+      ],
+      "prompt": "Many modern touchscreens detect changes in electrical properties when a finger touches them.",
+      "explanation": "This is called a capacitive touchscreen."
+    },
+    {
+      "id": "FACT-0120",
+      "no": 120,
+      "concept": "fact:secure-password-system-stores-password-hash",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 5,
+      "tags": [
+        "technology",
+        "security"
+      ],
+      "prompt": "A secure password system stores a password hash, not the original password.",
+      "explanation": "A hash is designed so the original password is hard to recover from the result."
+    },
+    {
+      "id": "FACT-0121",
+      "no": 121,
+      "concept": "fact:reindeer-eyes-change-color-season",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "arctic"
+      ],
+      "prompt": "A reindeer's eyes change color with the seasons, from gold in summer to blue in winter.",
+      "explanation": "The change helps its eyes work in bright summer light and dark winter months."
+    },
+    {
+      "id": "FACT-0122",
+      "no": 122,
+      "concept": "fact:greenland-shark-lives-centuries",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "Greenland sharks can live for several centuries, making them among the longest-lived vertebrates known.",
+      "explanation": "They grow very slowly in cold Arctic and North Atlantic waters."
+    },
+    {
+      "id": "FACT-0123",
+      "no": 123,
+      "concept": "fact:mantis-shrimp-club-strike",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "A mantis shrimp can strike with club-like arms fast enough to crack hard shells.",
+      "explanation": "The blow is powered by a spring-like mechanism in its arms."
+    },
+    {
+      "id": "FACT-0124",
+      "no": 124,
+      "concept": "fact:sea-otters-anchor-kelp",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "Sea otters often wrap themselves in kelp so they do not drift away while resting.",
+      "explanation": "Mothers may also hold pups close while floating on their backs."
+    },
+    {
+      "id": "FACT-0125",
+      "no": 125,
+      "concept": "fact:sea-stars-no-brain-blood",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "Sea stars have no brain and no blood.",
+      "explanation": "They move water through a special vascular system to operate their tube feet."
+    },
+    {
+      "id": "FACT-0126",
+      "no": 126,
+      "concept": "fact:bananas-slightly-radioactive-potassium",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "science"
+      ],
+      "prompt": "Bananas are very slightly radioactive because they contain a tiny amount of potassium-40.",
+      "explanation": "The amount is far too small to harm a person who eats them."
+    },
+    {
+      "id": "FACT-0127",
+      "no": 127,
+      "concept": "fact:cashew-nut-below-fruit",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "A cashew nut grows below a fleshy cashew apple, not inside it.",
+      "explanation": "The nut sits inside a hard shell attached to the bottom of the fruit."
+    },
+    {
+      "id": "FACT-0128",
+      "no": 128,
+      "concept": "fact:saturn-density-lower-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space",
+        "planet"
+      ],
+      "prompt": "Saturn's average density is lower than water's.",
+      "explanation": "In a large enough ocean, the giant planet would float, at least in principle."
+    },
+    {
+      "id": "FACT-0129",
+      "no": 129,
+      "concept": "fact:neutron-star-extreme-density",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 4,
+      "tags": [
+        "space",
+        "star"
+      ],
+      "prompt": "A neutron star packs more mass than the Sun into a ball only about as wide as a city.",
+      "explanation": "It is the collapsed core left after some massive stars explode."
+    },
+    {
+      "id": "FACT-0130",
+      "no": 130,
+      "concept": "fact:trees-connected-fungal-networks",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "plant",
+        "forest"
+      ],
+      "prompt": "Many trees are connected underground by fungal networks around their roots.",
+      "explanation": "These partnerships help trees and fungi exchange water and nutrients."
+    },
+    {
+      "id": "FACT-0131",
+      "no": 131,
+      "concept": "fact:bamboo-is-fast-growing-grass",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Some bamboo species are among the fastest-growing plants in the world.",
+      "explanation": "Bamboo is a grass, even though some kinds grow as tall as trees."
+    },
+    {
+      "id": "FACT-0132",
+      "no": 132,
+      "concept": "fact:sloth-fur-algae-camouflage",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "forest"
+      ],
+      "prompt": "Algae can grow in a sloth's fur and give it a greenish tint.",
+      "explanation": "The tint helps the slow animal blend into the trees."
+    },
+    {
+      "id": "FACT-0133",
+      "no": 133,
+      "concept": "fact:pufferfish-inflate-body",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "A pufferfish can inflate its body by swallowing water or air.",
+      "explanation": "The sudden larger, spiny shape makes it harder for predators to eat."
+    },
+    {
+      "id": "FACT-0134",
+      "no": 134,
+      "concept": "fact:coral-reefs-built-polyps",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "ocean",
+        "animal"
+      ],
+      "prompt": "Coral reefs are built by tiny animals called polyps.",
+      "explanation": "Over long periods, their limestone skeletons pile up into reef structures."
+    },
+    {
+      "id": "FACT-0135",
+      "no": 135,
+      "concept": "fact:mangroves-protect-coasts",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant",
+        "coast"
+      ],
+      "prompt": "Mangrove roots trap sediment and soften waves along tropical coasts.",
+      "explanation": "Their forests also shelter young fish and store carbon."
+    },
+    {
+      "id": "FACT-0136",
+      "no": 136,
+      "concept": "fact:moon-drifting-away-earth",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space",
+        "moon"
+      ],
+      "prompt": "The Moon is slowly drifting away from Earth, by a few centimetres each year.",
+      "explanation": "Laser reflectors left on the Moon let scientists measure the change."
+    },
+    {
+      "id": "FACT-0137",
+      "no": 137,
+      "concept": "fact:tides-mainly-moon-gravity",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "ocean"
+      ],
+      "prompt": "Ocean tides are driven mainly by the Moon's gravity.",
+      "explanation": "The Sun also affects tides, but its effect is smaller."
+    },
+    {
+      "id": "FACT-0138",
+      "no": 138,
+      "concept": "fact:earth-inner-core-solid",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "geology"
+      ],
+      "prompt": "Earth's inner core is solid iron and nickel, even though it is extremely hot.",
+      "explanation": "Immense pressure keeps the metal solid."
+    },
+    {
+      "id": "FACT-0139",
+      "no": 139,
+      "concept": "fact:magnetic-north-pole-moves",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "earth",
+        "magnetism"
+      ],
+      "prompt": "Earth's magnetic north pole moves over time.",
+      "explanation": "Its position shifts as molten material moves inside Earth."
+    },
+    {
+      "id": "FACT-0140",
+      "no": 140,
+      "concept": "fact:aurora-charged-particles-gases",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "earth"
+      ],
+      "prompt": "Auroras happen when charged particles from space collide with gases high in Earth's atmosphere.",
+      "explanation": "Different gases produce different colors of light."
+    },
+    {
+      "id": "FACT-0141",
+      "no": 141,
+      "concept": "fact:wombat-cube-droppings",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Wombats produce cube-shaped droppings.",
+      "explanation": "Sections of differing stiffness in the final part of the intestine mould the droppings into cubes."
+    },
+    {
+      "id": "FACT-0142",
+      "no": 142,
+      "concept": "fact:narwhal-tusk-tooth",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A narwhal's long tusk is actually an elongated tooth.",
+      "explanation": "It usually grows from the left upper jaw and spirals as it lengthens."
+    },
+    {
+      "id": "FACT-0143",
+      "no": 143,
+      "concept": "fact:archerfish-spit-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Archerfish can spit jets of water to knock insects into the water.",
+      "explanation": "They aim at prey sitting on plants above the surface."
+    },
+    {
+      "id": "FACT-0144",
+      "no": 144,
+      "concept": "fact:leafcutter-ants-farm-fungus",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Leafcutter ants farm fungus for food.",
+      "explanation": "They carry leaf pieces underground to feed the fungus they eat."
+    },
+    {
+      "id": "FACT-0145",
+      "no": 145,
+      "concept": "fact:penguins-have-hidden-knees",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "bird"
+      ],
+      "prompt": "Penguins have knees, hidden under their feathers.",
+      "explanation": "Their short legs and long bodies make the knees hard to see."
+    },
+    {
+      "id": "FACT-0146",
+      "no": 146,
+      "concept": "fact:three-banded-armadillo-ball",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A three-banded armadillo can roll into a complete ball.",
+      "explanation": "Its armor closes around its body when it feels threatened."
+    },
+    {
+      "id": "FACT-0147",
+      "no": 147,
+      "concept": "fact:porcupine-quills-modified-hair",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Porcupine quills are modified hairs.",
+      "explanation": "The keratin quills detach easily but porcupines cannot shoot them."
+    },
+    {
+      "id": "FACT-0148",
+      "no": 148,
+      "concept": "fact:beaver-orange-teeth",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Beavers have orange front teeth.",
+      "explanation": "Iron in the enamel makes the teeth orange and helps strengthen them."
+    },
+    {
+      "id": "FACT-0149",
+      "no": 149,
+      "concept": "fact:red-panda-false-thumb",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A red panda has a false thumb formed from a wrist bone.",
+      "explanation": "The enlarged bone helps it grip bamboo stems."
+    },
+    {
+      "id": "FACT-0150",
+      "no": 150,
+      "concept": "fact:okapi-giraffe-relative",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "The okapi is the giraffe's closest living relative.",
+      "explanation": "Its striped legs help break up its outline in forest light."
+    },
+    {
+      "id": "FACT-0151",
+      "no": 151,
+      "concept": "fact:tapir-flexible-snout",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A tapir has a short, flexible trunk-like snout.",
+      "explanation": "It uses the snout to grab leaves and fruit."
+    },
+    {
+      "id": "FACT-0152",
+      "no": 152,
+      "concept": "fact:camel-hump-fat",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A camel's hump stores fat, not water.",
+      "explanation": "The fat provides energy when food is scarce."
+    },
+    {
+      "id": "FACT-0153",
+      "no": 153,
+      "concept": "fact:horse-sleep-standing",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Horses can rest while standing up.",
+      "explanation": "A system of tendons and ligaments helps lock their legs with little muscle effort."
+    },
+    {
+      "id": "FACT-0154",
+      "no": 154,
+      "concept": "fact:goat-rectangular-pupils",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Goats have horizontal, rectangular pupils.",
+      "explanation": "This pupil shape supports a wide field of view."
+    },
+    {
+      "id": "FACT-0155",
+      "no": 155,
+      "concept": "fact:pig-mud-cooling",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Pigs roll in mud partly to cool down.",
+      "explanation": "They have few sweat glands, and mud also helps protect their skin from the sun."
+    },
+    {
+      "id": "FACT-0156",
+      "no": 156,
+      "concept": "fact:duck-waterproof-feathers",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Ducks keep their feathers water-resistant with preen oil.",
+      "explanation": "They spread oil from a gland near the tail while grooming."
+    },
+    {
+      "id": "FACT-0157",
+      "no": 157,
+      "concept": "fact:peacock-train-eyespots",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A peacock's showy train is made of long upper tail feathers.",
+      "explanation": "The iridescent eyespots are displayed to attract peahens."
+    },
+    {
+      "id": "FACT-0158",
+      "no": 158,
+      "concept": "fact:ostrich-two-toes",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "An ostrich has only two toes on each foot.",
+      "explanation": "The larger inner toe bears most of its weight while running."
+    },
+    {
+      "id": "FACT-0159",
+      "no": 159,
+      "concept": "fact:group-of-hawks-in-flight-kettle",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of hawks circling in flight is called a kettle.",
+      "explanation": "The birds circle rising warm air in a swirling shape."
+    },
+    {
+      "id": "FACT-0160",
+      "no": 160,
+      "concept": "fact:puffin-bill-shedding",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "An Atlantic puffin sheds the colorful outer plates of its bill after breeding season.",
+      "explanation": "Its bill becomes smaller and duller during winter."
+    },
+    {
+      "id": "FACT-0161",
+      "no": 161,
+      "concept": "fact:toucan-light-beak",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A toucan's large beak is surprisingly light.",
+      "explanation": "It is made of keratin over a spongy, honeycomb-like bone structure."
+    },
+    {
+      "id": "FACT-0162",
+      "no": 162,
+      "concept": "fact:woodpecker-tongue-skull",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A woodpecker's long tongue is anchored by bones that curve around its skull.",
+      "explanation": "This arrangement lets the tongue extend far to reach insects in wood."
+    },
+    {
+      "id": "FACT-0163",
+      "no": 163,
+      "concept": "fact:new-caledonian-crow-tools",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "New Caledonian crows make hooked tools.",
+      "explanation": "They shape plant material to pull insects and larvae from holes."
+    },
+    {
+      "id": "FACT-0164",
+      "no": 164,
+      "concept": "fact:parrot-two-toes-each-way",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Parrots have two toes pointing forward and two pointing backward.",
+      "explanation": "This foot arrangement helps them grip branches and hold food."
+    },
+    {
+      "id": "FACT-0165",
+      "no": 165,
+      "concept": "fact:albatross-dynamic-soaring",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Albatrosses can glide for long distances with little flapping.",
+      "explanation": "They gain energy from wind differences above ocean waves."
+    },
+    {
+      "id": "FACT-0166",
+      "no": 166,
+      "concept": "fact:common-swift-months-airborne",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Common swifts can stay airborne for months at a time.",
+      "explanation": "Outside the breeding season, they feed and sleep while flying."
+    },
+    {
+      "id": "FACT-0167",
+      "no": 167,
+      "concept": "fact:star-nosed-mole-tentacles",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A star-nosed mole has fleshy tentacles around its nose.",
+      "explanation": "The sensitive tentacles help it explore its surroundings by touch."
+    },
+    {
+      "id": "FACT-0168",
+      "no": 168,
+      "concept": "fact:heart-beats-about-100000-times-day",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "body"
+      ],
+      "prompt": "A human heart beats about 100,000 times a day.",
+      "explanation": "At roughly 70 beats per minute, that adds up to around one hundred thousand daily beats."
+    },
+    {
+      "id": "FACT-0169",
+      "no": 169,
+      "concept": "fact:rabbit-wide-vision",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A rabbit's eyes give it a nearly panoramic view.",
+      "explanation": "It has a small blind spot directly in front of its nose."
+    },
+    {
+      "id": "FACT-0170",
+      "no": 170,
+      "concept": "fact:red-fox-hear-under-snow",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Red foxes can locate small prey hidden under snow by sound.",
+      "explanation": "They often pounce through the snow to catch it."
+    },
+    {
+      "id": "FACT-0171",
+      "no": 171,
+      "concept": "fact:cat-retractable-claws",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Most cats can retract their claws.",
+      "explanation": "Keeping the claws sheathed helps them stay sharp."
+    },
+    {
+      "id": "FACT-0172",
+      "no": 172,
+      "concept": "fact:tiger-striped-skin",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A tiger's skin is striped beneath its fur.",
+      "explanation": "The dark markings continue from the coat onto the skin."
+    },
+    {
+      "id": "FACT-0173",
+      "no": 173,
+      "concept": "fact:snow-leopard-long-tail",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A snow leopard's long, thick tail helps it balance on rocky slopes.",
+      "explanation": "It can also wrap the tail around its body for warmth."
+    },
+    {
+      "id": "FACT-0174",
+      "no": 174,
+      "concept": "fact:humpback-baleen-plates",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Humpback whales filter food through baleen plates instead of teeth.",
+      "explanation": "The keratin plates strain krill and small fish from seawater."
+    },
+    {
+      "id": "FACT-0175",
+      "no": 175,
+      "concept": "fact:orca-pod-dialects",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Different orca pods can have distinct call dialects.",
+      "explanation": "Young orcas learn the calls used by their group."
+    },
+    {
+      "id": "FACT-0176",
+      "no": 176,
+      "concept": "fact:beluga-melon-sound",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A beluga whale has a fatty melon on its forehead.",
+      "explanation": "The melon helps focus the clicks it uses for echolocation."
+    },
+    {
+      "id": "FACT-0177",
+      "no": 177,
+      "concept": "fact:manatee-flipper-nails",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Manatees have nails on their flippers.",
+      "explanation": "The nails are a reminder of their land-mammal ancestry."
+    },
+    {
+      "id": "FACT-0178",
+      "no": 178,
+      "concept": "fact:walrus-tusks-canine-teeth",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A walrus's tusks are elongated upper canine teeth.",
+      "explanation": "Walruses use them to haul themselves onto ice and in social displays."
+    },
+    {
+      "id": "FACT-0179",
+      "no": 179,
+      "concept": "fact:sea-lion-ear-flaps",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Sea lions have visible external ear flaps.",
+      "explanation": "They can also rotate their hind flippers forward to walk on land."
+    },
+    {
+      "id": "FACT-0180",
+      "no": 180,
+      "concept": "fact:turtle-shell-skeleton",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A turtle's shell is part of its skeleton.",
+      "explanation": "Its ribs and spine are fused to the upper shell."
+    },
+    {
+      "id": "FACT-0181",
+      "no": 181,
+      "concept": "fact:sea-turtle-natal-beaches",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Many female sea turtles return to nest in the region where they hatched.",
+      "explanation": "This behavior is called natal homing."
+    },
+    {
+      "id": "FACT-0182",
+      "no": 182,
+      "concept": "fact:gecko-toe-setae",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Geckos climb smooth surfaces using millions of tiny hairs on their toes.",
+      "explanation": "The split tips of these setae create weak attractions that add up to strong grip."
+    },
+    {
+      "id": "FACT-0183",
+      "no": 183,
+      "concept": "fact:iguana-parietal-eye",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A green iguana has a light-sensitive parietal eye on top of its head.",
+      "explanation": "It can detect changes in light and shadow but does not form detailed images."
+    },
+    {
+      "id": "FACT-0184",
+      "no": 184,
+      "concept": "fact:komodo-tongue-smell",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A Komodo dragon smells with its forked tongue.",
+      "explanation": "The tongue collects scent particles and delivers them to a sensory organ in the mouth."
+    },
+    {
+      "id": "FACT-0185",
+      "no": 185,
+      "concept": "fact:alligator-nest-temperature-sex",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "The temperature of an American alligator's nest influences the sex of its hatchlings.",
+      "explanation": "Warmer and cooler nests produce different proportions of males and females."
+    },
+    {
+      "id": "FACT-0186",
+      "no": 186,
+      "concept": "fact:snake-no-eyelids",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Snakes have no eyelids.",
+      "explanation": "A clear protective scale covers each eye and is shed with the skin."
+    },
+    {
+      "id": "FACT-0187",
+      "no": 187,
+      "concept": "fact:poison-dart-frog-diet-toxins",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Poison dart frogs obtain many of their skin toxins from their food.",
+      "explanation": "Frogs raised on a different diet in captivity are usually far less toxic."
+    },
+    {
+      "id": "FACT-0188",
+      "no": 188,
+      "concept": "fact:clownfish-sex-change",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "In a clownfish group, the largest fish is female.",
+      "explanation": "If she dies, the dominant male can change sex and take her place."
+    },
+    {
+      "id": "FACT-0189",
+      "no": 189,
+      "concept": "fact:anglerfish-glowing-lure",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Many deep-sea female anglerfish have a glowing lure.",
+      "explanation": "In many species, bioluminescent bacteria in the lure help attract prey in darkness."
+    },
+    {
+      "id": "FACT-0190",
+      "no": 190,
+      "concept": "fact:hammerhead-wide-eyes",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A hammerhead shark's eyes are set at the ends of its wide head.",
+      "explanation": "This placement gives it a broad field of view."
+    },
+    {
+      "id": "FACT-0191",
+      "no": 191,
+      "concept": "fact:electric-eel-discharge",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "An electric eel can generate strong electric discharges.",
+      "explanation": "Specialized cells called electrocytes produce the electricity used for defense and hunting."
+    },
+    {
+      "id": "FACT-0192",
+      "no": 192,
+      "concept": "fact:salmon-freshwater-ocean-cycle",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Many salmon hatch in freshwater, grow in the ocean, and return to freshwater to spawn.",
+      "explanation": "Their bodies adjust to both freshwater and saltwater during the journey."
+    },
+    {
+      "id": "FACT-0193",
+      "no": 193,
+      "concept": "fact:tuna-warm-muscles",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Tuna can keep their swimming muscles warmer than the surrounding water.",
+      "explanation": "Retaining metabolic heat helps power sustained, fast swimming."
+    },
+    {
+      "id": "FACT-0194",
+      "no": 194,
+      "concept": "fact:catfish-barbels-taste",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A catfish's whisker-like barbels help it find food.",
+      "explanation": "They carry taste and touch receptors useful in murky water."
+    },
+    {
+      "id": "FACT-0195",
+      "no": 195,
+      "concept": "fact:cuttlefish-w-pupils",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Cuttlefish have W-shaped pupils.",
+      "explanation": "The pupils change shape as light levels change."
+    },
+    {
+      "id": "FACT-0196",
+      "no": 196,
+      "concept": "fact:jellyfish-no-brain-heart",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Jellyfish have no brain, heart, or bones.",
+      "explanation": "A network of nerves helps coordinate their movements."
+    },
+    {
+      "id": "FACT-0197",
+      "no": 197,
+      "concept": "fact:horseshoe-crab-book-gills",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Horseshoe crabs breathe through book gills.",
+      "explanation": "The layered gill pages extract oxygen from water."
+    },
+    {
+      "id": "FACT-0198",
+      "no": 198,
+      "concept": "fact:oyster-pearl-nacre",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A pearl oyster forms a pearl by coating an irritant with layers of nacre.",
+      "explanation": "Nacre is the same shiny material that lines the inside of its shell."
+    },
+    {
+      "id": "FACT-0199",
+      "no": 199,
+      "concept": "fact:earthworm-aortic-arches",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A common earthworm has five pairs of aortic arches that pump blood.",
+      "explanation": "These muscular vessels are often described as its hearts."
+    },
+    {
+      "id": "FACT-0200",
+      "no": 200,
+      "concept": "fact:scorpion-uv-fluorescence",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Many scorpions glow blue-green under ultraviolet light.",
+      "explanation": "Compounds in their outer shell fluoresce when exposed to UV light."
+    },
+    {
+      "id": "FACT-0201",
+      "no": 201,
+      "concept": "fact:butterfly-taste-feet",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Butterflies taste with sensors on their feet.",
+      "explanation": "The sensors help them identify suitable plants for laying eggs."
+    },
+    {
+      "id": "FACT-0202",
+      "no": 202,
+      "concept": "fact:firefly-luciferin-light",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Fireflies produce light through a chemical reaction involving luciferin.",
+      "explanation": "They use the flashes to communicate, often to find mates."
+    },
+    {
+      "id": "FACT-0203",
+      "no": 203,
+      "concept": "fact:dragonfly-nymph-gills",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Dragonfly nymphs live in water and breathe through rectal gills.",
+      "explanation": "They later climb out of the water and emerge as flying adults."
+    },
+    {
+      "id": "FACT-0204",
+      "no": 204,
+      "concept": "fact:grasshopper-ears-abdomen",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "A grasshopper's hearing organs are on the sides of its abdomen.",
+      "explanation": "These membranes vibrate in response to sound."
+    },
+    {
+      "id": "FACT-0205",
+      "no": 205,
+      "concept": "fact:periodical-cicada-underground-years",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Periodical cicadas spend 13 or 17 years underground as nymphs.",
+      "explanation": "They emerge in large groups to molt, mate, and lay eggs."
+    },
+    {
+      "id": "FACT-0206",
+      "no": 206,
+      "concept": "fact:bumblebee-buzz-pollination",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Bumblebees can shake pollen loose by vibrating their flight muscles.",
+      "explanation": "This buzz pollination helps some flowers release pollen."
+    },
+    {
+      "id": "FACT-0207",
+      "no": 207,
+      "concept": "fact:paper-wasp-wood-nest",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Paper wasps make nests from chewed wood fibers mixed with saliva.",
+      "explanation": "The dried material resembles gray paper."
+    },
+    {
+      "id": "FACT-0208",
+      "no": 208,
+      "concept": "fact:female-mosquito-blood-eggs",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "In many mosquito species, only females take blood meals.",
+      "explanation": "The protein in blood helps females develop their eggs."
+    },
+    {
+      "id": "FACT-0209",
+      "no": 209,
+      "concept": "fact:dung-beetle-star-navigation",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Some dung beetles use the Milky Way to navigate at night.",
+      "explanation": "Celestial cues help them roll dung balls in a straight line."
+    },
+    {
+      "id": "FACT-0210",
+      "no": 210,
+      "concept": "fact:centipede-millipede-legs",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Centipedes have one pair of legs per body segment, while millipedes usually have two pairs.",
+      "explanation": "Millipedes are generally slow plant-matter eaters, unlike predatory centipedes."
+    },
+    {
+      "id": "FACT-0211",
+      "no": 211,
+      "concept": "fact:young-sunflower-track-sun",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Young sunflower heads track the Sun across the sky during the day.",
+      "explanation": "Mature flower heads often end up facing east."
+    },
+    {
+      "id": "FACT-0212",
+      "no": 212,
+      "concept": "fact:venus-flytrap-trigger-hairs",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A Venus flytrap usually snaps shut after its trigger hairs are touched twice in quick succession.",
+      "explanation": "Requiring two touches reduces closures caused by debris."
+    },
+    {
+      "id": "FACT-0213",
+      "no": 213,
+      "concept": "fact:pitcher-plant-pitfall-trap",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A pitcher plant's leaves form pitfall traps for insects.",
+      "explanation": "Slippery walls guide prey into digestive fluid at the bottom."
+    },
+    {
+      "id": "FACT-0214",
+      "no": 214,
+      "concept": "fact:rafflesia-parasitic-plant",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Rafflesia is a parasitic plant with no visible leaves, stems, or roots.",
+      "explanation": "It lives inside a host vine and emerges mainly as a flower."
+    },
+    {
+      "id": "FACT-0215",
+      "no": 215,
+      "concept": "fact:baobab-trunk-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A baobab's thick, spongy trunk can store large amounts of water.",
+      "explanation": "The stored water helps the tree survive long dry seasons."
+    },
+    {
+      "id": "FACT-0216",
+      "no": 216,
+      "concept": "fact:lodgepole-pine-fire-cones",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Some lodgepole pine cones stay sealed with resin until heated by fire.",
+      "explanation": "The heat opens the cones and releases seeds onto cleared ground."
+    },
+    {
+      "id": "FACT-0217",
+      "no": 217,
+      "concept": "fact:willow-bark-salicin",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Willow bark contains salicin.",
+      "explanation": "The body converts salicin into salicylic acid, a compound related to aspirin."
+    },
+    {
+      "id": "FACT-0218",
+      "no": 218,
+      "concept": "fact:mint-square-stems",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Many plants in the mint family have square stems.",
+      "explanation": "They also commonly have opposite leaves and aromatic oils."
+    },
+    {
+      "id": "FACT-0219",
+      "no": 219,
+      "concept": "fact:cactus-spines-modified-leaves",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Cactus spines are modified leaves.",
+      "explanation": "They reduce water loss and protect the water-storing stem."
+    },
+    {
+      "id": "FACT-0220",
+      "no": 220,
+      "concept": "fact:agave-flower-once",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Many agave plants flower only once and then die.",
+      "explanation": "They may grow for years before sending up a tall flowering stalk."
+    },
+    {
+      "id": "FACT-0221",
+      "no": 221,
+      "concept": "fact:grass-grows-from-base",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Grass leaves grow from near the base of the plant.",
+      "explanation": "This lets grass keep growing after grazing or mowing removes the tips."
+    },
+    {
+      "id": "FACT-0222",
+      "no": 222,
+      "concept": "fact:corn-silk-kernels",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Each strand of corn silk is connected to a potential kernel.",
+      "explanation": "A pollen grain must land on the silk for that kernel to develop."
+    },
+    {
+      "id": "FACT-0223",
+      "no": 223,
+      "concept": "fact:pineapple-fused-fruitlets",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A pineapple develops from many fruitlets fused around a central core.",
+      "explanation": "Each visible section on the surface comes from one small fruitlet."
+    },
+    {
+      "id": "FACT-0224",
+      "no": 224,
+      "concept": "fact:strawberry-achenes-surface",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "The tiny specks on a strawberry are its true fruits, called achenes.",
+      "explanation": "The red fleshy part is the swollen flower receptacle."
+    },
+    {
+      "id": "FACT-0225",
+      "no": 225,
+      "concept": "fact:fig-flowers-inside",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A fig's flowers are hidden inside a hollow structure called a syconium.",
+      "explanation": "Tiny fig wasps pollinate many fig species."
+    },
+    {
+      "id": "FACT-0226",
+      "no": 226,
+      "concept": "fact:kiwifruit-male-female-vines",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Kiwifruit vines are usually either male or female.",
+      "explanation": "For most varieties, both sexes are needed nearby for female vines to produce fruit."
+    },
+    {
+      "id": "FACT-0227",
+      "no": 227,
+      "concept": "fact:coconut-ocean-dispersal",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A coconut's fibrous husk helps it float.",
+      "explanation": "This buoyancy lets coconuts disperse across ocean water to new shores."
+    },
+    {
+      "id": "FACT-0228",
+      "no": 228,
+      "concept": "fact:onion-bulb-modified-leaves",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "An onion bulb is made of fleshy modified leaves.",
+      "explanation": "These layers store food for the plant."
+    },
+    {
+      "id": "FACT-0229",
+      "no": 229,
+      "concept": "fact:ginger-rhizome-stem",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Ginger is an underground stem called a rhizome, not a root.",
+      "explanation": "It has nodes and buds like other stems."
+    },
+    {
+      "id": "FACT-0230",
+      "no": 230,
+      "concept": "fact:sweet-potato-storage-root",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A sweet potato is a storage root and is not closely related to the potato.",
+      "explanation": "Sweet potatoes belong to the morning glory family, while potatoes are in the nightshade family."
+    },
+    {
+      "id": "FACT-0231",
+      "no": 231,
+      "concept": "fact:beet-betalain-pigment",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Beetroot gets its red color from betalain pigments.",
+      "explanation": "Many other red plants instead use pigments called anthocyanins."
+    },
+    {
+      "id": "FACT-0232",
+      "no": 232,
+      "concept": "fact:brassica-oleracea-cultivars",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Cabbage, kale, broccoli, and cauliflower are all cultivars of the same species.",
+      "explanation": "Selective breeding emphasized different parts of Brassica oleracea."
+    },
+    {
+      "id": "FACT-0233",
+      "no": 233,
+      "concept": "fact:broccoli-immature-flower-buds",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "A broccoli head is a cluster of immature flower buds.",
+      "explanation": "It is harvested before the buds open into yellow flowers."
+    },
+    {
+      "id": "FACT-0234",
+      "no": 234,
+      "concept": "fact:mushroom-fungus-not-plant",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Mushrooms are the fruiting bodies of fungi, not plants.",
+      "explanation": "Fungi do not photosynthesize and instead absorb nutrients from their surroundings."
+    },
+    {
+      "id": "FACT-0235",
+      "no": 235,
+      "concept": "fact:lichen-symbiosis",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "A lichen is a partnership between a fungus and a photosynthetic partner.",
+      "explanation": "The partner is usually an alga or cyanobacterium that makes sugars."
+    },
+    {
+      "id": "FACT-0236",
+      "no": 236,
+      "concept": "fact:moss-no-true-roots",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Mosses have no true roots or vascular tissue.",
+      "explanation": "They absorb water over their surfaces and anchor with tiny rhizoids."
+    },
+    {
+      "id": "FACT-0237",
+      "no": 237,
+      "concept": "fact:fern-spores-no-seeds",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Ferns reproduce with spores instead of flowers and seeds.",
+      "explanation": "The spores often form in clusters on the undersides of fronds."
+    },
+    {
+      "id": "FACT-0238",
+      "no": 238,
+      "concept": "fact:seagrass-flowering-underwater",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Seagrasses are flowering plants that live underwater.",
+      "explanation": "They have roots and leaves and release pollen into the water."
+    },
+    {
+      "id": "FACT-0239",
+      "no": 239,
+      "concept": "fact:tree-rings-yearly-growth",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "In temperate climates, a tree usually adds one growth ring each year.",
+      "explanation": "Ring width reflects growing conditions during that year."
+    },
+    {
+      "id": "FACT-0240",
+      "no": 240,
+      "concept": "fact:autumn-leaves-chlorophyll-breakdown",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Autumn leaves turn yellow and orange as green chlorophyll breaks down.",
+      "explanation": "The change reveals carotenoid pigments that were already in the leaf."
+    },
+    {
+      "id": "FACT-0241",
+      "no": 241,
+      "concept": "fact:great-red-spot-jupiter-storm",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Jupiter's Great Red Spot is a giant storm that is still wider than Earth.",
+      "explanation": "Astronomers have tracked it continuously since the 1830s."
+    },
+    {
+      "id": "FACT-0242",
+      "no": 242,
+      "concept": "fact:m-and-ms-named-mars-murrie",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "history"
+      ],
+      "prompt": "M&M's are named after Mars and Murrie, the two men behind the candy.",
+      "explanation": "Forrest Mars Sr. and Bruce Murrie gave the candy their initials."
+    },
+    {
+      "id": "FACT-0243",
+      "no": 243,
+      "concept": "fact:titan-thick-nitrogen-atmosphere",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Saturn's moon Titan has a thick atmosphere made mostly of nitrogen.",
+      "explanation": "Its orange haze hides much of the surface from visible-light cameras."
+    },
+    {
+      "id": "FACT-0244",
+      "no": 244,
+      "concept": "fact:europa-subsurface-ocean",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Jupiter's moon Europa likely hides a salty ocean beneath its icy crust.",
+      "explanation": "Spacecraft measurements of its magnetic field support the presence of liquid water below."
+    },
+    {
+      "id": "FACT-0245",
+      "no": 245,
+      "concept": "fact:io-most-volcanic-body",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Jupiter's moon Io is the most volcanically active body known in the solar system.",
+      "explanation": "Jupiter's gravity repeatedly flexes Io and heats its interior."
+    },
+    {
+      "id": "FACT-0246",
+      "no": 246,
+      "concept": "fact:olympus-mons-mars-volcano",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Olympus Mons on Mars is the tallest known volcano in the solar system.",
+      "explanation": "It rises about two and a half times as high as Mount Everest above its surroundings."
+    },
+    {
+      "id": "FACT-0247",
+      "no": 247,
+      "concept": "fact:venus-day-longer-year",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A single rotation of Venus takes longer than one orbit of Venus around the Sun.",
+      "explanation": "Its sidereal rotation lasts about 243 Earth days, while its year lasts about 225 Earth days."
+    },
+    {
+      "id": "FACT-0248",
+      "no": 248,
+      "concept": "fact:sea-cucumber-breathes-through-rear",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "ocean"
+      ],
+      "prompt": "Some sea cucumbers breathe through branching organs in their rear end.",
+      "explanation": "They pump water in through the cloaca to respiratory trees that extract oxygen."
+    },
+    {
+      "id": "FACT-0249",
+      "no": 249,
+      "concept": "fact:pluto-nitrogen-glacier-heart",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Pluto's bright heart-shaped region contains a vast glacier of nitrogen ice.",
+      "explanation": "The glacier slowly flows and renews parts of the surface."
+    },
+    {
+      "id": "FACT-0250",
+      "no": 250,
+      "concept": "fact:kuiper-belt-icy-bodies",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "The Kuiper Belt is a ring of icy bodies beyond Neptune's orbit.",
+      "explanation": "Pluto is one of its best-known members."
+    },
+    {
+      "id": "FACT-0251",
+      "no": 251,
+      "concept": "fact:meteor-meteorite-difference",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A meteor is the streak of light made when a space rock heats up and vaporises in the atmosphere, while a meteorite is a fragment that reaches the ground.",
+      "explanation": "The rock itself while still in space is called a meteoroid."
+    },
+    {
+      "id": "FACT-0252",
+      "no": 252,
+      "concept": "fact:solar-eclipse-moon-between",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A solar eclipse happens when the Moon passes between the Sun and Earth.",
+      "explanation": "The Moon's shadow then falls on part of Earth's surface."
+    },
+    {
+      "id": "FACT-0253",
+      "no": 253,
+      "concept": "fact:iceland-very-few-mosquitoes",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "animal"
+      ],
+      "prompt": "Iceland has very few mosquitoes.",
+      "explanation": "Its rapidly changing freeze and thaw cycles make it hard for mosquitoes to complete their life cycle."
+    },
+    {
+      "id": "FACT-0254",
+      "no": 254,
+      "concept": "fact:blue-stars-hotter-red",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Blue stars are generally hotter than red stars.",
+      "explanation": "A star's colour reveals the temperature of its visible surface."
+    },
+    {
+      "id": "FACT-0255",
+      "no": 255,
+      "concept": "fact:sun-core-hydrogen-fusion",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "The Sun produces energy by fusing hydrogen into helium in its core.",
+      "explanation": "This nuclear fusion releases enormous amounts of light and heat."
+    },
+    {
+      "id": "FACT-0256",
+      "no": 256,
+      "concept": "fact:sunspots-cooler-regions",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Sunspots look dark because they are cooler than the Sun's surrounding surface.",
+      "explanation": "Strong magnetic fields in those regions slow the rise of hot gas."
+    },
+    {
+      "id": "FACT-0257",
+      "no": 257,
+      "concept": "fact:russia-larger-surface-than-pluto",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "space"
+      ],
+      "prompt": "Russia has a larger surface area than Pluto.",
+      "explanation": "Russia covers about 17.1 million square kilometres, while Pluto's surface is about 16.7 million."
+    },
+    {
+      "id": "FACT-0258",
+      "no": 258,
+      "concept": "fact:group-of-rhinoceroses-crash",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of rhinoceroses is called a crash.",
+      "explanation": "The name suits such large animals moving together."
+    },
+    {
+      "id": "FACT-0259",
+      "no": 259,
+      "concept": "fact:exoplanet-outside-solar-system",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "An exoplanet is a planet beyond our solar system, usually orbiting another star.",
+      "explanation": "Astronomers often find them by watching for tiny dips in starlight."
+    },
+    {
+      "id": "FACT-0260",
+      "no": 260,
+      "concept": "fact:white-dwarf-stellar-remnant",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A white dwarf is the dense leftover core of a star like the Sun.",
+      "explanation": "It slowly cools over billions of years without ongoing fusion in its core."
+    },
+    {
+      "id": "FACT-0261",
+      "no": 261,
+      "concept": "fact:supernova-massive-star-explosion",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A supernova can mark the explosive death of a massive star.",
+      "explanation": "The blast spreads heavy elements into space."
+    },
+    {
+      "id": "FACT-0262",
+      "no": 262,
+      "concept": "fact:pulsar-rotating-neutron-star",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "A pulsar is a rotating neutron star that sweeps beams of radiation through space.",
+      "explanation": "We detect pulses when a beam points toward Earth."
+    },
+    {
+      "id": "FACT-0263",
+      "no": 263,
+      "concept": "fact:moon-same-face-earth",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "The Moon always shows nearly the same face to Earth.",
+      "explanation": "Its rotation period matches the time it takes to orbit Earth."
+    },
+    {
+      "id": "FACT-0264",
+      "no": 264,
+      "concept": "fact:polaris-not-brightest-star",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Polaris, the North Star, is not the brightest star in the night sky.",
+      "explanation": "It is useful for navigation because it lies almost above Earth's north pole."
+    },
+    {
+      "id": "FACT-0265",
+      "no": 265,
+      "concept": "fact:cosmic-microwave-background",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "The cosmic microwave background is faint leftover radiation from the early universe.",
+      "explanation": "It fills space in every direction at a temperature of about 2.7 kelvin."
+    },
+    {
+      "id": "FACT-0266",
+      "no": 266,
+      "concept": "fact:tectonic-plates-move-slowly",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Earth's tectonic plates move a few centimetres per year on average.",
+      "explanation": "Their slow motion builds mountains and opens ocean basins over geological time."
+    },
+    {
+      "id": "FACT-0267",
+      "no": 267,
+      "concept": "fact:subduction-plate-sinks",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "In subduction, one tectonic plate sinks beneath another into Earth's mantle.",
+      "explanation": "This process often creates deep ocean trenches and volcanic arcs."
+    },
+    {
+      "id": "FACT-0268",
+      "no": 268,
+      "concept": "fact:mid-ocean-ridge-new-crust",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "New oceanic crust forms where plates pull apart at mid-ocean ridges.",
+      "explanation": "Magma rises into the gap and cools into rock."
+    },
+    {
+      "id": "FACT-0269",
+      "no": 269,
+      "concept": "fact:pangaea-ancient-supercontinent",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Pangaea was an ancient supercontinent that included most of Earth's land.",
+      "explanation": "It began breaking apart about 200 million years ago."
+    },
+    {
+      "id": "FACT-0270",
+      "no": 270,
+      "concept": "fact:metamorphic-rock-heat-pressure",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Metamorphic rock forms when existing rock is changed by heat and pressure.",
+      "explanation": "Marble, for example, forms from limestone."
+    },
+    {
+      "id": "FACT-0271",
+      "no": 271,
+      "concept": "fact:igneous-rock-cooled-magma",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Igneous rock forms when magma or lava cools and solidifies.",
+      "explanation": "Granite cools slowly underground, while basalt usually cools at the surface."
+    },
+    {
+      "id": "FACT-0272",
+      "no": 272,
+      "concept": "fact:aquifer-underground-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "An aquifer is underground rock or sediment that stores and transmits groundwater.",
+      "explanation": "Wells draw water from these saturated layers."
+    },
+    {
+      "id": "FACT-0273",
+      "no": 273,
+      "concept": "fact:stalactites-hang-cave-ceiling",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Stalactites hang from cave ceilings, while stalagmites rise from cave floors.",
+      "explanation": "Both can grow as mineral-rich water drips and leaves deposits behind."
+    },
+    {
+      "id": "FACT-0274",
+      "no": 274,
+      "concept": "fact:earthquakes-fault-slip",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Most earthquakes happen when rock suddenly slips along a fault.",
+      "explanation": "The released energy travels through Earth as seismic waves."
+    },
+    {
+      "id": "FACT-0275",
+      "no": 275,
+      "concept": "fact:tsunami-seafloor-displacement",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A tsunami is usually caused by sudden displacement of the seafloor.",
+      "explanation": "It is not caused by tides, despite the old name tidal wave."
+    },
+    {
+      "id": "FACT-0276",
+      "no": 276,
+      "concept": "fact:ring-of-fire-pacific",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The Ring of Fire is a belt of volcanoes and earthquakes around the Pacific Ocean.",
+      "explanation": "It follows many boundaries where tectonic plates meet."
+    },
+    {
+      "id": "FACT-0277",
+      "no": 277,
+      "concept": "fact:mariana-trench-deepest-ocean",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The Mariana Trench contains the deepest known point in Earth's oceans.",
+      "explanation": "Its Challenger Deep lies nearly 11 kilometres below the sea surface."
+    },
+    {
+      "id": "FACT-0278",
+      "no": 278,
+      "concept": "fact:continental-shelf-shallow-margin",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A continental shelf is the shallow submerged edge of a continent.",
+      "explanation": "It usually ends where the seafloor drops more steeply toward the deep ocean."
+    },
+    {
+      "id": "FACT-0279",
+      "no": 279,
+      "concept": "fact:group-of-giraffes-tower",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of giraffes is called a tower.",
+      "explanation": "The name reflects how tall giraffes stand."
+    },
+    {
+      "id": "FACT-0280",
+      "no": 280,
+      "concept": "fact:hurricane-eye-calm",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "The eye at a hurricane's centre is usually calmer than the storm around it.",
+      "explanation": "The strongest winds are typically in the eyewall surrounding the eye."
+    },
+    {
+      "id": "FACT-0281",
+      "no": 281,
+      "concept": "fact:thunder-heated-air",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Thunder is caused by air expanding rapidly after lightning heats it.",
+      "explanation": "The sudden expansion creates a shock wave that we hear as sound."
+    },
+    {
+      "id": "FACT-0282",
+      "no": 282,
+      "concept": "fact:rain-shadow-dry-leeward",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A rain shadow is a dry area on the sheltered side of a mountain range.",
+      "explanation": "Air loses much of its moisture as it rises over the windward side."
+    },
+    {
+      "id": "FACT-0283",
+      "no": 283,
+      "concept": "fact:monsoon-seasonal-wind-reversal",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A monsoon is a seasonal reversal of prevailing winds.",
+      "explanation": "It often brings a distinct wet season to parts of Asia."
+    },
+    {
+      "id": "FACT-0284",
+      "no": 284,
+      "concept": "fact:hail-layered-ice-updrafts",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Hailstones grow in layers as strong updrafts carry them through supercooled water in storm clouds.",
+      "explanation": "They fall when they become too heavy for the updraft to support."
+    },
+    {
+      "id": "FACT-0285",
+      "no": 285,
+      "concept": "fact:snowflakes-six-sided-crystals",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Snowflakes typically have six-sided symmetry because of the structure of ice crystals.",
+      "explanation": "Temperature and humidity shape the detailed pattern as each flake grows."
+    },
+    {
+      "id": "FACT-0286",
+      "no": 286,
+      "concept": "fact:air-pressure-decreases-altitude",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Air pressure decreases as altitude increases.",
+      "explanation": "There is less air above pressing down at higher elevations."
+    },
+    {
+      "id": "FACT-0287",
+      "no": 287,
+      "concept": "fact:coriolis-deflects-winds",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Earth's rotation deflects moving air through the Coriolis effect.",
+      "explanation": "The deflection is to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+    },
+    {
+      "id": "FACT-0288",
+      "no": 288,
+      "concept": "fact:jet-stream-fast-high-winds",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Jet streams are narrow bands of fast-moving air high in the atmosphere.",
+      "explanation": "They help steer many weather systems."
+    },
+    {
+      "id": "FACT-0289",
+      "no": 289,
+      "concept": "fact:group-of-hippopotamuses-bloat",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of hippopotamuses is called a bloat.",
+      "explanation": "It is a traditional collective noun in English."
+    },
+    {
+      "id": "FACT-0290",
+      "no": 290,
+      "concept": "fact:glacier-flowing-ice",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "A glacier is a large mass of ice that flows slowly under its own weight.",
+      "explanation": "Moving glaciers can carve valleys and carry rocks far from their source."
+    },
+    {
+      "id": "FACT-0291",
+      "no": 291,
+      "concept": "fact:cornea-no-blood-vessels",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The cornea at the front of the eye has no blood vessels.",
+      "explanation": "It receives oxygen largely from the air and tears."
+    },
+    {
+      "id": "FACT-0292",
+      "no": 292,
+      "concept": "fact:rods-cones-retina",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Rods in the retina help vision in dim light, while cones help colour vision.",
+      "explanation": "Cones are concentrated near the centre of the retina."
+    },
+    {
+      "id": "FACT-0293",
+      "no": 293,
+      "concept": "fact:blind-spot-optic-nerve",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Each eye has a blind spot where the optic nerve leaves the retina.",
+      "explanation": "The brain fills in the missing part of the visual scene."
+    },
+    {
+      "id": "FACT-0294",
+      "no": 294,
+      "concept": "fact:stapes-smallest-bone",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The stapes in the middle ear is the smallest bone in the human body.",
+      "explanation": "It passes sound vibrations toward the inner ear."
+    },
+    {
+      "id": "FACT-0295",
+      "no": 295,
+      "concept": "fact:enamel-hardest-body-substance",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Tooth enamel is the hardest substance in the human body.",
+      "explanation": "Unlike bone, enamel has no living cells to regrow it once it has formed."
+    },
+    {
+      "id": "FACT-0296",
+      "no": 296,
+      "concept": "fact:saliva-starch-digestion",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Saliva begins breaking down starch in food.",
+      "explanation": "An enzyme called amylase starts this digestion in the mouth."
+    },
+    {
+      "id": "FACT-0297",
+      "no": 297,
+      "concept": "fact:stomach-acid-mucus",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The stomach lining produces mucus that protects it from its own acid.",
+      "explanation": "Stomach acid helps kill many microbes and begin protein digestion."
+    },
+    {
+      "id": "FACT-0298",
+      "no": 298,
+      "concept": "fact:villi-small-intestine-absorption",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Tiny finger-like villi greatly increase the small intestine's surface for absorbing nutrients.",
+      "explanation": "Most nutrient absorption happens in the small intestine."
+    },
+    {
+      "id": "FACT-0299",
+      "no": 299,
+      "concept": "fact:large-intestine-absorbs-water",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The large intestine absorbs much of the water left after digestion.",
+      "explanation": "This helps turn liquid waste into more solid stool."
+    },
+    {
+      "id": "FACT-0300",
+      "no": 300,
+      "concept": "fact:diaphragm-main-breathing-muscle",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The diaphragm is the main muscle used for breathing.",
+      "explanation": "It flattens when it contracts, drawing air into the lungs."
+    },
+    {
+      "id": "FACT-0301",
+      "no": 301,
+      "concept": "fact:epiglottis-protects-airway",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The epiglottis helps cover the airway when a person swallows.",
+      "explanation": "This reduces the chance of food entering the windpipe."
+    },
+    {
+      "id": "FACT-0302",
+      "no": 302,
+      "concept": "fact:white-blood-cells-defence",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "White blood cells help defend the body against infection.",
+      "explanation": "Different types engulf microbes, make antibodies, or coordinate immune responses."
+    },
+    {
+      "id": "FACT-0303",
+      "no": 303,
+      "concept": "fact:antibodies-bind-antigens",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Antibodies are proteins that bind to specific antigens.",
+      "explanation": "This binding helps the immune system identify and neutralise threats."
+    },
+    {
+      "id": "FACT-0304",
+      "no": 304,
+      "concept": "fact:bone-marrow-makes-blood-cells",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Bone marrow produces red blood cells, white blood cells, and platelets.",
+      "explanation": "This blood-forming tissue lies inside many bones."
+    },
+    {
+      "id": "FACT-0305",
+      "no": 305,
+      "concept": "fact:cartilage-cushions-joints",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Cartilage cushions the ends of bones in many joints.",
+      "explanation": "Its smooth surface helps bones glide with less friction."
+    },
+    {
+      "id": "FACT-0306",
+      "no": 306,
+      "concept": "fact:myelin-speeds-nerve-signals",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Myelin wraps many nerve fibres and helps signals travel faster.",
+      "explanation": "Gaps between myelin segments let the signal jump along the fibre."
+    },
+    {
+      "id": "FACT-0307",
+      "no": 307,
+      "concept": "fact:cerebellum-balance-coordination",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The cerebellum helps coordinate movement and balance.",
+      "explanation": "It fine-tunes actions such as walking, writing, and catching."
+    },
+    {
+      "id": "FACT-0308",
+      "no": 308,
+      "concept": "fact:hypothalamus-regulates-temperature",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The hypothalamus helps regulate body temperature, hunger, and thirst.",
+      "explanation": "It links the nervous system with hormone control."
+    },
+    {
+      "id": "FACT-0309",
+      "no": 309,
+      "concept": "fact:melatonin-darkness-sleep-cycle",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The pineal gland releases more melatonin in darkness.",
+      "explanation": "Melatonin helps signal the body's daily sleep-wake cycle."
+    },
+    {
+      "id": "FACT-0310",
+      "no": 310,
+      "concept": "fact:capillaries-exchange-tissues",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Capillaries are tiny blood vessels where substances exchange with body tissues.",
+      "explanation": "Oxygen and nutrients leave the blood while wastes enter it."
+    },
+    {
+      "id": "FACT-0311",
+      "no": 311,
+      "concept": "fact:lymph-nodes-filter-lymph",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Lymph nodes filter lymph fluid and contain many immune cells.",
+      "explanation": "They can swell when the body is fighting an infection."
+    },
+    {
+      "id": "FACT-0312",
+      "no": 312,
+      "concept": "fact:vocal-folds-vibrate",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "The voice is produced when air makes the vocal folds in the larynx vibrate.",
+      "explanation": "The mouth, tongue, and lips then shape the sound into speech."
+    },
+    {
+      "id": "FACT-0313",
+      "no": 313,
+      "concept": "fact:blinking-spreads-tears",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Blinking spreads tears across the surface of the eye.",
+      "explanation": "Tears keep the eye moist and wash away small particles."
+    },
+    {
+      "id": "FACT-0314",
+      "no": 314,
+      "concept": "fact:shivering-generates-heat",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Shivering generates heat through rapid muscle contractions.",
+      "explanation": "It is one way the body responds to cold."
+    },
+    {
+      "id": "FACT-0315",
+      "no": 315,
+      "concept": "fact:rem-sleep-rapid-eye-movements",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "During REM sleep, the eyes move rapidly behind closed eyelids.",
+      "explanation": "Vivid dreaming most often occurs in this sleep stage."
+    },
+    {
+      "id": "FACT-0316",
+      "no": 316,
+      "concept": "fact:buoyancy-displaced-fluid",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Buoyancy is the upward force on an object in a fluid, equal to the weight of the fluid it displaces.",
+      "explanation": "An object floats when buoyancy balances its weight."
+    },
+    {
+      "id": "FACT-0317",
+      "no": 317,
+      "concept": "fact:pressure-force-over-area",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Pressure is force spread over an area.",
+      "explanation": "A sharp knife cuts easily because its edge concentrates force on a tiny area."
+    },
+    {
+      "id": "FACT-0318",
+      "no": 318,
+      "concept": "fact:ramp-reduces-force",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "A ramp lets a load be raised with less force over a longer distance.",
+      "explanation": "In an ideal ramp without friction, the total work is not reduced by the ramp itself."
+    },
+    {
+      "id": "FACT-0319",
+      "no": 319,
+      "concept": "fact:energy-transforms-not-destroyed",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Energy can change form but is not created or destroyed in ordinary processes.",
+      "explanation": "A falling object turns gravitational potential energy into kinetic energy."
+    },
+    {
+      "id": "FACT-0320",
+      "no": 320,
+      "concept": "fact:momentum-mass-velocity",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Momentum depends on both an object's mass and its velocity.",
+      "explanation": "A heavy truck moving slowly can have more momentum than a light ball moving fast."
+    },
+    {
+      "id": "FACT-0321",
+      "no": 321,
+      "concept": "fact:action-reaction-different-objects",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Newton's third law says forces come in action-reaction pairs on different objects.",
+      "explanation": "A swimmer pushes water backward and the water pushes the swimmer forward."
+    },
+    {
+      "id": "FACT-0322",
+      "no": 322,
+      "concept": "fact:reflection-angle-equal",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "When light reflects from a smooth surface, the angle of reflection equals the angle of incidence.",
+      "explanation": "This rule explains how mirrors form images."
+    },
+    {
+      "id": "FACT-0323",
+      "no": 323,
+      "concept": "fact:object-colour-reflected-light",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "An object's colour depends mainly on which wavelengths of light it reflects.",
+      "explanation": "A red apple absorbs much of the other visible light and reflects red light."
+    },
+    {
+      "id": "FACT-0324",
+      "no": 324,
+      "concept": "fact:ultraviolet-beyond-violet",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Ultraviolet light has shorter wavelengths than violet visible light.",
+      "explanation": "Too much ultraviolet exposure can sunburn skin."
+    },
+    {
+      "id": "FACT-0325",
+      "no": 325,
+      "concept": "fact:pitch-frequency-sound",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "The pitch of a sound depends mainly on its frequency.",
+      "explanation": "Higher-frequency vibrations are heard as higher-pitched sounds."
+    },
+    {
+      "id": "FACT-0326",
+      "no": 326,
+      "concept": "fact:doppler-effect-moving-source",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "The Doppler effect changes the pitch heard from a moving sound source.",
+      "explanation": "An ambulance siren sounds higher as it approaches and lower as it moves away."
+    },
+    {
+      "id": "FACT-0327",
+      "no": 327,
+      "concept": "fact:static-electricity-electron-transfer",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Static electricity can build up when electrons transfer between materials that touch or rub together.",
+      "explanation": "A charged balloon can then attract small pieces of paper."
+    },
+    {
+      "id": "FACT-0328",
+      "no": 328,
+      "concept": "fact:insulators-resist-electron-flow",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Electrical insulators resist the flow of electric charge.",
+      "explanation": "Rubber and plastic are commonly used to coat wires for safety."
+    },
+    {
+      "id": "FACT-0329",
+      "no": 329,
+      "concept": "fact:parallel-circuit-independent-branches",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "In a parallel circuit, each branch has its own path for current.",
+      "explanation": "One bulb can stay lit if another bulb in a different branch burns out."
+    },
+    {
+      "id": "FACT-0330",
+      "no": 330,
+      "concept": "fact:electromagnet-coil-current",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "An electromagnet is made by passing electric current through a coil of wire.",
+      "explanation": "Wrapping the coil around an iron core makes the magnet stronger."
+    },
+    {
+      "id": "FACT-0331",
+      "no": 331,
+      "concept": "fact:generator-motion-to-electricity",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "A generator converts motion into electrical energy.",
+      "explanation": "An electric motor does the reverse conversion."
+    },
+    {
+      "id": "FACT-0332",
+      "no": 332,
+      "concept": "fact:convection-heat-fluid-currents",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Convection transfers heat through currents in a fluid.",
+      "explanation": "Warm air rising above a heater is an everyday example."
+    },
+    {
+      "id": "FACT-0333",
+      "no": 333,
+      "concept": "fact:radiation-heat-no-medium",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Thermal radiation can transfer heat without a material medium.",
+      "explanation": "Heat from the Sun reaches Earth mainly by radiation."
+    },
+    {
+      "id": "FACT-0334",
+      "no": 334,
+      "concept": "fact:water-high-specific-heat",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "physics"
+      ],
+      "prompt": "Water has a high specific heat, so it warms and cools relatively slowly.",
+      "explanation": "This helps oceans moderate temperatures in coastal areas."
+    },
+    {
+      "id": "FACT-0335",
+      "no": 335,
+      "concept": "fact:acid-base-neutralisation",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "An acid and a base can neutralise each other to form water and a salt.",
+      "explanation": "The exact salt depends on the acid and base used."
+    },
+    {
+      "id": "FACT-0336",
+      "no": 336,
+      "concept": "fact:baking-soda-vinegar-carbon-dioxide",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Mixing baking soda with vinegar releases carbon dioxide gas.",
+      "explanation": "The bubbles come from an acid-base reaction."
+    },
+    {
+      "id": "FACT-0337",
+      "no": 337,
+      "concept": "fact:soap-surfactant-grease",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Soap helps water remove grease because soap molecules have water-attracting and oil-attracting ends.",
+      "explanation": "They can surround oily dirt so it rinses away."
+    },
+    {
+      "id": "FACT-0338",
+      "no": 338,
+      "concept": "fact:surface-tension-water-beads",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Surface tension makes water form beads on many surfaces.",
+      "explanation": "Water molecules attract one another strongly at the surface."
+    },
+    {
+      "id": "FACT-0339",
+      "no": 339,
+      "concept": "fact:catalyst-speeds-reaction",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "A catalyst speeds up a chemical reaction without being used up overall.",
+      "explanation": "Enzymes are biological catalysts in living cells."
+    },
+    {
+      "id": "FACT-0340",
+      "no": 340,
+      "concept": "fact:diffusion-high-to-low-concentration",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "chemistry"
+      ],
+      "prompt": "Diffusion spreads particles from higher concentration to lower concentration.",
+      "explanation": "This is why a drop of dye gradually spreads through still water."
+    },
+    {
+      "id": "FACT-0341",
+      "no": 341,
+      "concept": "fact:pompeii-buried-vesuvius-79",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Pompeii was buried by an eruption of Mount Vesuvius in 79 CE.",
+      "explanation": "Volcanic ash preserved many buildings and objects in the ancient Roman city."
+    },
+    {
+      "id": "FACT-0342",
+      "no": 342,
+      "concept": "fact:althing-iceland-founded-930",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The Althing, Iceland's parliament, was founded in 930 CE.",
+      "explanation": "It is among the world's oldest parliamentary institutions, although it was suspended from 1800 to 1845."
+    },
+    {
+      "id": "FACT-0343",
+      "no": 343,
+      "concept": "fact:hagia-sophia-completed-537",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Hagia Sophia in Istanbul was completed in 537 CE under Emperor Justinian I.",
+      "explanation": "The building began as a Byzantine cathedral in Constantinople."
+    },
+    {
+      "id": "FACT-0344",
+      "no": 344,
+      "concept": "fact:penny-black-first-postage-stamp-1840",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The Penny Black, the world's first adhesive postage stamp, was issued in Britain in 1840.",
+      "explanation": "The stamp carried a portrait of Queen Victoria."
+    },
+    {
+      "id": "FACT-0345",
+      "no": 345,
+      "concept": "fact:stonehenge-built-in-stages",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Stonehenge in England was built in stages roughly between 3000 and 2000 BCE.",
+      "explanation": "The stone monument was built long before the Roman Empire existed."
+    },
+    {
+      "id": "FACT-0346",
+      "no": 346,
+      "concept": "fact:moai-carved-rapa-nui",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The moai statues on Easter Island were carved by the Rapa Nui people centuries ago.",
+      "explanation": "Most moai were carved from compressed volcanic rock."
+    },
+    {
+      "id": "FACT-0347",
+      "no": 347,
+      "concept": "fact:qhapaq-nan-inca-road-network",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The Qhapaq Nan was an Inca road network that stretched across the Andes Mountains.",
+      "explanation": "The network connected the far-flung territory of the Inca Empire."
+    },
+    {
+      "id": "FACT-0348",
+      "no": 348,
+      "concept": "fact:dead-sea-scrolls-found-qumran",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The Dead Sea Scrolls were discovered in caves near Qumran beginning in 1946-47.",
+      "explanation": "The scrolls are among the most important ancient manuscripts ever found."
+    },
+    {
+      "id": "FACT-0349",
+      "no": 349,
+      "concept": "fact:zheng-he-seven-voyages",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Zheng He led seven great voyages into the Indian Ocean for Ming China in the early 1400s.",
+      "explanation": "His fleets reached Southeast Asia, India, and East Africa."
+    },
+    {
+      "id": "FACT-0350",
+      "no": 350,
+      "concept": "fact:trans-siberian-railway-completed-1916",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "The final link of the Trans-Siberian Railway connecting Moscow and Vladivostok was completed in 1916.",
+      "explanation": "The line is among the longest railway routes in the world."
+    },
+    {
+      "id": "FACT-0351",
+      "no": 351,
+      "concept": "fact:fleming-penicillin-mold-1928",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "In 1928, Alexander Fleming noticed Penicillium mold killing bacteria in his laboratory dish.",
+      "explanation": "The observation led to penicillin becoming an antibiotic medicine."
+    },
+    {
+      "id": "FACT-0352",
+      "no": 352,
+      "concept": "fact:rontgen-discovered-x-rays-1895",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "Wilhelm Röntgen discovered X-rays in 1895.",
+      "explanation": "He received the first Nobel Prize in Physics for the discovery."
+    },
+    {
+      "id": "FACT-0353",
+      "no": 353,
+      "concept": "fact:transistor-bell-labs-1947",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "The first working transistor was demonstrated at Bell Labs in 1947.",
+      "explanation": "Transistors later became a basic component of modern electronics."
+    },
+    {
+      "id": "FACT-0354",
+      "no": 354,
+      "concept": "fact:first-laser-maiman-1960",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "The first working laser was operated by Theodore Maiman in 1960.",
+      "explanation": "That laser used a synthetic ruby crystal."
+    },
+    {
+      "id": "FACT-0355",
+      "no": 355,
+      "concept": "fact:first-computer-mouse-wooden-1964",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "The first computer mouse prototype built by Douglas Engelbart's team in 1964 was made of wood.",
+      "explanation": "The mouse had two metal wheels to track movement."
+    },
+    {
+      "id": "FACT-0356",
+      "no": 356,
+      "concept": "fact:at-sign-email-tomlinson-1971",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "Ray Tomlinson chose the @ sign for email addresses in 1971.",
+      "explanation": "The sign separates the user's name from the destination computer's name."
+    },
+    {
+      "id": "FACT-0357",
+      "no": 357,
+      "concept": "fact:velcro-inspired-by-burrs",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "Velcro hook-and-loop fasteners were inspired by small burrs that stuck to clothing and dog fur.",
+      "explanation": "Its inventor, George de Mestral, examined the tiny hooks on the burrs under a microscope."
+    },
+    {
+      "id": "FACT-0358",
+      "no": 358,
+      "concept": "fact:first-atm-london-1967",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "The machine widely regarded as the first modern ATM was installed at a bank branch in London in 1967.",
+      "explanation": "The machine dispensed cash using special paper vouchers."
+    },
+    {
+      "id": "FACT-0359",
+      "no": 359,
+      "concept": "fact:carrier-air-conditioning-1902",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "Willis Carrier installed his first modern air conditioning system in a printing plant in 1902.",
+      "explanation": "The system was designed to control humidity so the paper would not warp."
+    },
+    {
+      "id": "FACT-0360",
+      "no": 360,
+      "concept": "fact:biro-ballpoint-pen-1930s",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "invention",
+        "technology"
+      ],
+      "prompt": "László Bíró developed a practical ballpoint pen in the 1930s with a small rolling ball at its tip.",
+      "explanation": "The ball delivers quick-drying ink onto the paper."
+    },
+    {
+      "id": "FACT-0361",
+      "no": 361,
+      "concept": "fact:alphabet-from-alpha-beta",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "The word alphabet comes from alpha and beta, the first two letters of the Greek alphabet.",
+      "explanation": "The word passed into other languages through Latin."
+    },
+    {
+      "id": "FACT-0362",
+      "no": 362,
+      "concept": "fact:serendipity-coined-walpole-1754",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 3,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Horace Walpole coined the English word serendipity in 1754.",
+      "explanation": "He took it from a Persian tale about the Three Princes of Serendip."
+    },
+    {
+      "id": "FACT-0363",
+      "no": 363,
+      "concept": "fact:tsunami-means-harbor-wave",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "The word tsunami comes from Japanese words meaning harbor wave.",
+      "explanation": "It combines tsu, meaning harbor, with nami, meaning wave."
+    },
+    {
+      "id": "FACT-0364",
+      "no": 364,
+      "concept": "fact:kindergarten-means-childrens-garden",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "The word kindergarten comes from German words meaning children's garden.",
+      "explanation": "Friedrich Fröbel used the name for the early childhood education he pioneered."
+    },
+    {
+      "id": "FACT-0365",
+      "no": 365,
+      "concept": "fact:karaoke-means-empty-orchestra",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "language"
+      ],
+      "prompt": "The word karaoke comes from Japanese words meaning empty orchestra.",
+      "explanation": "It combines kara, meaning empty, with oke, short for orchestra."
+    },
+    {
+      "id": "FACT-0366",
+      "no": 366,
+      "concept": "fact:algebra-from-arabic-al-jabr",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "The word algebra comes from the Arabic word al-jabr.",
+      "explanation": "The word appears in the title of a mathematics book by al-Khwarizmi."
+    },
+    {
+      "id": "FACT-0367",
+      "no": 367,
+      "concept": "fact:esperanto-published-1887",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "The Esperanto language was published by L. L. Zamenhof in 1887.",
+      "explanation": "He designed it as an easy-to-learn international language."
+    },
+    {
+      "id": "FACT-0368",
+      "no": 368,
+      "concept": "fact:basque-language-isolate",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Basque is a language isolate with no demonstrated relationship to any other living language.",
+      "explanation": "It is spoken in the border region of Spain and France."
+    },
+    {
+      "id": "FACT-0369",
+      "no": 369,
+      "concept": "fact:icelandic-patronymic-surnames",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "Icelandic surnames are often patronymics formed from a parent's first name plus son or dóttir.",
+      "explanation": "Son means son and dóttir means daughter."
+    },
+    {
+      "id": "FACT-0370",
+      "no": 370,
+      "concept": "fact:hawaiian-alphabet-thirteen-letters",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "language"
+      ],
+      "prompt": "The Hawaiian alphabet is usually counted as having 13 letters including the ʻokina.",
+      "explanation": "The ʻokina marks a glottal stop sound in a word."
+    },
+    {
+      "id": "FACT-0371",
+      "no": 371,
+      "concept": "fact:tea-originated-in-china",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Tea was first cultivated and drunk in China.",
+      "explanation": "All true tea comes from the plant Camellia sinensis."
+    },
+    {
+      "id": "FACT-0372",
+      "no": 372,
+      "concept": "fact:maize-domesticated-from-teosinte-mexico",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Maize was domesticated in Mexico from a wild grass called teosinte.",
+      "explanation": "Ancient farmers selected for larger kernels over thousands of years."
+    },
+    {
+      "id": "FACT-0373",
+      "no": 373,
+      "concept": "fact:rice-domesticated-yangtze-valley",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Asian rice was first domesticated thousands of years ago in the Yangtze River valley of China.",
+      "explanation": "From there rice cultivation spread across Asia."
+    },
+    {
+      "id": "FACT-0374",
+      "no": 374,
+      "concept": "fact:wheat-domesticated-fertile-crescent",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Wheat was domesticated in the Fertile Crescent of western Asia.",
+      "explanation": "Barley and early legumes were also domesticated in that region."
+    },
+    {
+      "id": "FACT-0375",
+      "no": 375,
+      "concept": "fact:mangoes-originated-south-asia",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Mangoes originated in South Asia.",
+      "explanation": "Mangoes have been cultivated in India for thousands of years."
+    },
+    {
+      "id": "FACT-0376",
+      "no": 376,
+      "concept": "fact:peaches-originated-in-china",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Peaches originated in China.",
+      "explanation": "Peaches spread westward along ancient trade routes."
+    },
+    {
+      "id": "FACT-0377",
+      "no": 377,
+      "concept": "fact:sweet-orange-pomelo-mandarin-hybrid",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "The sweet orange is a hybrid of pomelo and mandarin.",
+      "explanation": "That cross happened in Asia thousands of years ago."
+    },
+    {
+      "id": "FACT-0378",
+      "no": 378,
+      "concept": "fact:nutmeg-native-banda-islands",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Nutmeg is native to the Banda Islands of Indonesia.",
+      "explanation": "Banda nutmeg was once extremely valuable in the world spice trade."
+    },
+    {
+      "id": "FACT-0379",
+      "no": 379,
+      "concept": "fact:cloves-native-maluku-islands",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Cloves are native to the Maluku Islands of Indonesia.",
+      "explanation": "Cloves are the dried flower buds of the clove tree."
+    },
+    {
+      "id": "FACT-0380",
+      "no": 380,
+      "concept": "fact:tempura-introduced-portuguese-japan",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Tempura was introduced to Japan by Portuguese traders and missionaries in the 16th century.",
+      "explanation": "Japan then developed its own style of light batter frying."
+    },
+    {
+      "id": "FACT-0381",
+      "no": 381,
+      "concept": "fact:lake-baikal-deepest-lake",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Lake Baikal in Siberia is the deepest lake in the world by maximum depth.",
+      "explanation": "It holds about a fifth of the world's unfrozen surface fresh water."
+    },
+    {
+      "id": "FACT-0382",
+      "no": 382,
+      "concept": "fact:lake-hillier-pink-australia",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Lake Hillier in Australia is naturally pink.",
+      "explanation": "Its pink colour remains even when the water is taken out in a container."
+    },
+    {
+      "id": "FACT-0383",
+      "no": 383,
+      "concept": "fact:atacama-desert-among-driest",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "The Atacama Desert in Chile is among the driest places on Earth.",
+      "explanation": "Some parts of it almost never receive rain."
+    },
+    {
+      "id": "FACT-0384",
+      "no": 384,
+      "concept": "fact:salar-de-uyuni-largest-salt-flat",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Salar de Uyuni in Bolivia is the largest salt flat in the world by area.",
+      "explanation": "Its flat white surface stretches over more than ten thousand square kilometers."
+    },
+    {
+      "id": "FACT-0385",
+      "no": 385,
+      "concept": "fact:group-of-crows-murder",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "A group of crows is called a murder.",
+      "explanation": "The name comes from old folklore about crows."
+    },
+    {
+      "id": "FACT-0386",
+      "no": 386,
+      "concept": "fact:angel-falls-tallest-waterfall-venezuela",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Angel Falls in Venezuela is the tallest waterfall in the world by total drop.",
+      "explanation": "Its water drops from the cliff of the Auyán-tepui table mountain."
+    },
+    {
+      "id": "FACT-0387",
+      "no": 387,
+      "concept": "fact:bosphorus-separates-europe-asia-istanbul",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "The Bosphorus strait in Istanbul separates the European and Asian sides of the city.",
+      "explanation": "The strait connects the Black Sea with the Sea of Marmara."
+    },
+    {
+      "id": "FACT-0388",
+      "no": 388,
+      "concept": "fact:madagascar-wildlife-mostly-endemic",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Most of Madagascar's wildlife is found naturally nowhere else in the world.",
+      "explanation": "The island has been separated from other landmasses for millions of years."
+    },
+    {
+      "id": "FACT-0389",
+      "no": 389,
+      "concept": "fact:socotra-dragon-blood-trees",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "The island of Socotra in Yemen is known for umbrella-shaped dragon blood trees.",
+      "explanation": "The tree's red sap is the source of its name."
+    },
+    {
+      "id": "FACT-0390",
+      "no": 390,
+      "concept": "fact:giants-causeway-basalt-columns",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "The Giant's Causeway in Northern Ireland is made of interlocking basalt columns.",
+      "explanation": "The columns formed as ancient lava cooled and cracked."
+    },
+    {
+      "id": "FACT-0391",
+      "no": 391,
+      "concept": "fact:opera-emerged-florence-1600",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "Opera emerged in Florence, Italy, around the year 1600.",
+      "explanation": "Its creators were trying to revive ancient Greek drama."
+    },
+    {
+      "id": "FACT-0392",
+      "no": 392,
+      "concept": "fact:haiku-five-seven-five",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "A Japanese haiku traditionally follows a sound pattern of 5, 7, then 5.",
+      "explanation": "The short poem often captures a single moment from nature."
+    },
+    {
+      "id": "FACT-0393",
+      "no": 393,
+      "concept": "fact:gamelan-ensemble-indonesia",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "Gamelan is a traditional Indonesian music ensemble dominated by gongs and struck metal instruments.",
+      "explanation": "Gamelan developed mainly in Java and Bali."
+    },
+    {
+      "id": "FACT-0394",
+      "no": 394,
+      "concept": "fact:wayang-kulit-shadow-puppets",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "Wayang kulit is a leather shadow puppet performance played behind a lit screen.",
+      "explanation": "The dalang moves the puppets and performs all the voices."
+    },
+    {
+      "id": "FACT-0395",
+      "no": 395,
+      "concept": "fact:flamenco-from-andalusia",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "Flamenco comes from Andalusia in southern Spain.",
+      "explanation": "The art form combines singing, dancing, and guitar playing."
+    },
+    {
+      "id": "FACT-0396",
+      "no": 396,
+      "concept": "fact:tango-rio-de-la-plata",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "Tango developed in the Río de la Plata region between Argentina and Uruguay.",
+      "explanation": "Its music and dance were born in port cities such as Buenos Aires and Montevideo."
+    },
+    {
+      "id": "FACT-0397",
+      "no": 397,
+      "concept": "fact:jazz-originated-new-orleans",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "Jazz music originated in African American communities in New Orleans.",
+      "explanation": "Jazz blends elements of blues, ragtime, and brass band music."
+    },
+    {
+      "id": "FACT-0398",
+      "no": 398,
+      "concept": "fact:fresco-painted-wet-plaster",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "A fresco painting is made with pigment applied onto wet lime plaster.",
+      "explanation": "The pigment bonds with the plaster as it dries."
+    },
+    {
+      "id": "FACT-0399",
+      "no": 399,
+      "concept": "fact:bauhaus-founded-weimar-1919",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "The Bauhaus design school was founded in Weimar, Germany, in 1919.",
+      "explanation": "Walter Gropius founded it to unite art, craft, and technology."
+    },
+    {
+      "id": "FACT-0400",
+      "no": 400,
+      "concept": "fact:first-crossword-published-1913",
+      "category": "fun-facts",
+      "type": "fact",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "culture"
+      ],
+      "prompt": "The first modern crossword puzzle was published in the New York World newspaper in 1913.",
+      "explanation": "Arthur Wynne arranged it in a diamond shape."
+    }
+  ]
+}

@@ -1,0 +1,5527 @@
+{
+  "locale": "id",
+  "category": "would-you-rather",
+  "version": "1.0.0",
+  "count": 330,
+  "items": [
+    {
+      "id": "WYR-0001",
+      "no": 1,
+      "concept": "wyr:sweet-or-savory-breakfast",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "breakfast"
+      ],
+      "prompt": "Kamu lebih memilih sarapan manis atau sarapan gurih?",
+      "choices": [
+        "Sarapan manis",
+        "Sarapan gurih"
+      ]
+    },
+    {
+      "id": "WYR-0002",
+      "no": 2,
+      "concept": "wyr:coffee-or-tea-in-the-morning",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "drinks",
+        "morning"
+      ],
+      "prompt": "Di pagi hari, kamu lebih memilih kopi atau teh?",
+      "choices": [
+        "Kopi",
+        "Teh"
+      ]
+    },
+    {
+      "id": "WYR-0003",
+      "no": 3,
+      "concept": "wyr:rice-or-noodles-for-dinner",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "dinner"
+      ],
+      "prompt": "Untuk makan malam, kamu lebih memilih nasi atau mi?",
+      "choices": [
+        "Nasi",
+        "Mi"
+      ]
+    },
+    {
+      "id": "WYR-0004",
+      "no": 4,
+      "concept": "wyr:spicy-or-sweet-food",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "taste"
+      ],
+      "prompt": "Kamu lebih suka makanan pedas atau makanan manis?",
+      "choices": [
+        "Makanan pedas",
+        "Makanan manis"
+      ]
+    },
+    {
+      "id": "WYR-0005",
+      "no": 5,
+      "concept": "wyr:cook-at-home-or-eat-out",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "home"
+      ],
+      "prompt": "Kamu lebih memilih masak di rumah atau makan di luar?",
+      "choices": [
+        "Masak di rumah",
+        "Makan di luar"
+      ]
+    },
+    {
+      "id": "WYR-0006",
+      "no": 6,
+      "concept": "wyr:big-breakfast-or-big-dinner",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "habits"
+      ],
+      "prompt": "Kamu lebih memilih sarapan besar dan makan malam kecil, atau sarapan kecil dan makan malam besar?",
+      "choices": [
+        "Sarapan besar, makan malam kecil",
+        "Sarapan kecil, makan malam besar"
+      ]
+    },
+    {
+      "id": "WYR-0007",
+      "no": 7,
+      "concept": "wyr:fruit-or-crackers-for-a-snack",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "snack"
+      ],
+      "prompt": "Untuk camilan, kamu lebih memilih buah atau kerupuk?",
+      "choices": [
+        "Buah",
+        "Kerupuk"
+      ]
+    },
+    {
+      "id": "WYR-0008",
+      "no": 8,
+      "concept": "wyr:soup-or-salad",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kamu lebih memilih semangkuk sup hangat atau salad segar?",
+      "choices": [
+        "Sup hangat",
+        "Salad segar"
+      ]
+    },
+    {
+      "id": "WYR-0009",
+      "no": 9,
+      "concept": "wyr:fried-egg-or-boiled-egg",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "breakfast"
+      ],
+      "prompt": "Kamu lebih suka telur goreng atau telur rebus?",
+      "choices": [
+        "Telur goreng",
+        "Telur rebus"
+      ]
+    },
+    {
+      "id": "WYR-0010",
+      "no": 10,
+      "concept": "wyr:chocolate-or-vanilla-ice-cream",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "dessert"
+      ],
+      "prompt": "Kamu lebih memilih es krim cokelat atau es krim vanila?",
+      "choices": [
+        "Es krim cokelat",
+        "Es krim vanila"
+      ]
+    },
+    {
+      "id": "WYR-0011",
+      "no": 11,
+      "concept": "wyr:same-lunch-or-new-dish-daily",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "habits"
+      ],
+      "prompt": "Kamu lebih memilih makan siang favorit yang sama setiap hari atau mencoba menu baru setiap hari?",
+      "choices": [
+        "Menu favorit yang sama",
+        "Menu baru setiap hari"
+      ]
+    },
+    {
+      "id": "WYR-0012",
+      "no": 12,
+      "concept": "wyr:cook-for-friends-or-wash-dishes",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "home",
+        "friends"
+      ],
+      "prompt": "Saat kumpul dengan teman, kamu lebih memilih memasak untuk mereka atau mencuci piring setelahnya?",
+      "choices": [
+        "Memasak untuk teman",
+        "Mencuci piring"
+      ]
+    },
+    {
+      "id": "WYR-0013",
+      "no": 13,
+      "concept": "wyr:sambal-every-meal-or-no-spice",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "taste"
+      ],
+      "prompt": "Kamu lebih memilih sambal di setiap makanan atau tidak makan pedas sama sekali?",
+      "choices": [
+        "Sambal di setiap makanan",
+        "Tanpa pedas sama sekali"
+      ]
+    },
+    {
+      "id": "WYR-0014",
+      "no": 14,
+      "concept": "wyr:plain-water-or-infused-water",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "drinks"
+      ],
+      "prompt": "Kamu lebih suka air putih biasa atau air infused buah?",
+      "choices": [
+        "Air putih biasa",
+        "Air infused buah"
+      ]
+    },
+    {
+      "id": "WYR-0015",
+      "no": 15,
+      "concept": "wyr:bake-a-cake-or-make-a-smoothie",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "home"
+      ],
+      "prompt": "Di akhir pekan, kamu lebih memilih memanggang kue atau membuat smoothie?",
+      "choices": [
+        "Memanggang kue",
+        "Membuat smoothie"
+      ]
+    },
+    {
+      "id": "WYR-0016",
+      "no": 16,
+      "concept": "wyr:traditional-market-or-supermarket",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "shopping"
+      ],
+      "prompt": "Kamu lebih suka belanja bahan makanan di pasar tradisional atau supermarket?",
+      "choices": [
+        "Pasar tradisional",
+        "Supermarket"
+      ]
+    },
+    {
+      "id": "WYR-0017",
+      "no": 17,
+      "concept": "wyr:early-breakfast-or-late-brunch",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "morning"
+      ],
+      "prompt": "Kamu lebih memilih sarapan pagi-pagi atau brunch menjelang siang?",
+      "choices": [
+        "Sarapan pagi-pagi",
+        "Brunch menjelang siang"
+      ]
+    },
+    {
+      "id": "WYR-0018",
+      "no": 18,
+      "concept": "wyr:sandwich-or-burger",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kamu lebih memilih sandwich atau burger?",
+      "choices": [
+        "Sandwich",
+        "Burger"
+      ]
+    },
+    {
+      "id": "WYR-0019",
+      "no": 19,
+      "concept": "wyr:noodle-soup-or-dry-noodles",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kamu lebih suka mi kuah atau mi goreng kering?",
+      "choices": [
+        "Mi kuah",
+        "Mi goreng kering"
+      ]
+    },
+    {
+      "id": "WYR-0020",
+      "no": 20,
+      "concept": "wyr:sweet-drink-or-sour-drink",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "drinks"
+      ],
+      "prompt": "Kamu lebih memilih minuman manis atau minuman asam segar?",
+      "choices": [
+        "Minuman manis",
+        "Minuman asam segar"
+      ]
+    },
+    {
+      "id": "WYR-0021",
+      "no": 21,
+      "concept": "wyr:quick-meal-or-slow-weekend-recipe",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "cooking"
+      ],
+      "prompt": "Kamu lebih memilih masakan cepat 15 menit atau resep akhir pekan yang dimasak pelan-pelan?",
+      "choices": [
+        "Masakan cepat 15 menit",
+        "Resep pelan di akhir pekan"
+      ]
+    },
+    {
+      "id": "WYR-0022",
+      "no": 22,
+      "concept": "wyr:share-dessert-or-own-dessert",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "dessert"
+      ],
+      "prompt": "Kamu lebih memilih berbagi satu hidangan penutup atau punya hidangan penutup sendiri?",
+      "choices": [
+        "Berbagi satu hidangan penutup",
+        "Hidangan penutup sendiri"
+      ]
+    },
+    {
+      "id": "WYR-0023",
+      "no": 23,
+      "concept": "wyr:rice-with-hands-or-spoon",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "habits"
+      ],
+      "prompt": "Makan nasi, kamu lebih suka pakai tangan atau sendok?",
+      "choices": [
+        "Pakai tangan",
+        "Pakai sendok"
+      ]
+    },
+    {
+      "id": "WYR-0024",
+      "no": 24,
+      "concept": "wyr:grocery-list-or-improvise",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "shopping",
+        "habits"
+      ],
+      "prompt": "Saat belanja, kamu lebih memilih membawa daftar belanja atau improvisasi di tempat?",
+      "choices": [
+        "Membawa daftar belanja",
+        "Improvisasi di tempat"
+      ]
+    },
+    {
+      "id": "WYR-0025",
+      "no": 25,
+      "concept": "wyr:grilled-or-steamed-food",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kamu lebih memilih makanan yang dipanggang atau makanan yang dikukus?",
+      "choices": [
+        "Makanan panggang",
+        "Makanan kukus"
+      ]
+    },
+    {
+      "id": "WYR-0026",
+      "no": 26,
+      "concept": "wyr:tidy-desk-or-cozy-messy-desk",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "habits"
+      ],
+      "prompt": "Kamu lebih suka meja yang selalu rapi atau meja yang agak berantakan tapi nyaman?",
+      "choices": [
+        "Meja selalu rapi",
+        "Meja agak berantakan tapi nyaman"
+      ]
+    },
+    {
+      "id": "WYR-0027",
+      "no": 27,
+      "concept": "wyr:small-cozy-home-or-big-spacious-home",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Kamu lebih memilih rumah kecil yang hangat atau rumah besar yang lapang?",
+      "choices": [
+        "Rumah kecil yang hangat",
+        "Rumah besar yang lapang"
+      ]
+    },
+    {
+      "id": "WYR-0028",
+      "no": 28,
+      "concept": "wyr:live-near-market-or-near-park",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "neighborhood"
+      ],
+      "prompt": "Kamu lebih memilih tinggal dekat pasar atau dekat taman?",
+      "choices": [
+        "Dekat pasar",
+        "Dekat taman"
+      ]
+    },
+    {
+      "id": "WYR-0029",
+      "no": 29,
+      "concept": "wyr:balcony-plants-or-indoor-plants",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "plants"
+      ],
+      "prompt": "Kamu lebih suka tanaman di balkon atau tanaman di dalam ruangan?",
+      "choices": [
+        "Tanaman di balkon",
+        "Tanaman di dalam ruangan"
+      ]
+    },
+    {
+      "id": "WYR-0030",
+      "no": 30,
+      "concept": "wyr:wash-dishes-now-or-soak-first",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "chores"
+      ],
+      "prompt": "Setelah makan, kamu lebih memilih langsung mencuci piring atau merendamnya dulu?",
+      "choices": [
+        "Langsung mencuci piring",
+        "Merendamnya dulu"
+      ]
+    },
+    {
+      "id": "WYR-0031",
+      "no": 31,
+      "concept": "wyr:fold-laundry-or-hang-everything",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "chores"
+      ],
+      "prompt": "Kamu lebih suka melipat pakaian atau menggantung semuanya di lemari?",
+      "choices": [
+        "Melipat pakaian",
+        "Menggantung semuanya"
+      ]
+    },
+    {
+      "id": "WYR-0032",
+      "no": 32,
+      "concept": "wyr:bright-lights-or-warm-dim-lights",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Di rumah pada malam hari, kamu lebih suka lampu terang atau lampu hangat yang redup?",
+      "choices": [
+        "Lampu terang",
+        "Lampu hangat yang redup"
+      ]
+    },
+    {
+      "id": "WYR-0033",
+      "no": 33,
+      "concept": "wyr:wooden-furniture-or-modern-furniture",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "design"
+      ],
+      "prompt": "Kamu lebih suka perabot kayu atau perabot modern yang simpel?",
+      "choices": [
+        "Perabot kayu",
+        "Perabot modern yang simpel"
+      ]
+    },
+    {
+      "id": "WYR-0034",
+      "no": 34,
+      "concept": "wyr:one-big-room-or-many-small-rooms",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Kamu lebih memilih satu ruangan besar atau banyak ruangan kecil?",
+      "choices": [
+        "Satu ruangan besar",
+        "Banyak ruangan kecil"
+      ]
+    },
+    {
+      "id": "WYR-0035",
+      "no": 35,
+      "concept": "wyr:garden-yard-or-rooftop-terrace",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "outdoors"
+      ],
+      "prompt": "Kamu lebih memilih halaman taman atau teras di atap?",
+      "choices": [
+        "Halaman taman",
+        "Teras di atap"
+      ]
+    },
+    {
+      "id": "WYR-0036",
+      "no": 36,
+      "concept": "wyr:vacuum-or-sweep-the-floor",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "chores"
+      ],
+      "prompt": "Membersihkan lantai, kamu lebih memilih menyedot debu dengan suara bising atau menyapu dengan tenang?",
+      "choices": [
+        "Menyedot debu",
+        "Menyapu dengan tenang"
+      ]
+    },
+    {
+      "id": "WYR-0037",
+      "no": 37,
+      "concept": "wyr:fan-or-air-conditioner-to-sleep",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "sleep"
+      ],
+      "prompt": "Tidur malam, kamu lebih suka kipas angin atau AC?",
+      "choices": [
+        "Kipas angin",
+        "AC"
+      ]
+    },
+    {
+      "id": "WYR-0038",
+      "no": 38,
+      "concept": "wyr:thick-blanket-or-thin-blanket",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "sleep"
+      ],
+      "prompt": "Kamu lebih suka selimut tebal atau selimut tipis?",
+      "choices": [
+        "Selimut tebal",
+        "Selimut tipis"
+      ]
+    },
+    {
+      "id": "WYR-0039",
+      "no": 39,
+      "concept": "wyr:one-pillow-or-many-pillows",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "sleep"
+      ],
+      "prompt": "Tidur, kamu lebih suka satu bantal atau banyak bantal?",
+      "choices": [
+        "Satu bantal",
+        "Banyak bantal"
+      ]
+    },
+    {
+      "id": "WYR-0040",
+      "no": 40,
+      "concept": "wyr:quiet-home-or-music-at-home",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "music"
+      ],
+      "prompt": "Di rumah, kamu lebih suka suasana tenang seperti perpustakaan atau musik yang selalu menyala?",
+      "choices": [
+        "Suasana tenang",
+        "Musik selalu menyala"
+      ]
+    },
+    {
+      "id": "WYR-0041",
+      "no": 41,
+      "concept": "wyr:photos-or-paintings-on-walls",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "design"
+      ],
+      "prompt": "Dinding rumahmu lebih suka dihias foto atau lukisan?",
+      "choices": [
+        "Foto",
+        "Lukisan"
+      ]
+    },
+    {
+      "id": "WYR-0042",
+      "no": 42,
+      "concept": "wyr:fix-it-yourself-or-call-for-help",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "skills"
+      ],
+      "prompt": "Ada barang rusak di rumah, kamu lebih memilih memperbaikinya sendiri atau memanggil bantuan?",
+      "choices": [
+        "Memperbaiki sendiri",
+        "Memanggil bantuan"
+      ]
+    },
+    {
+      "id": "WYR-0043",
+      "no": 43,
+      "concept": "wyr:weekly-shopping-or-monthly-bulk",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "shopping"
+      ],
+      "prompt": "Belanja kebutuhan rumah, kamu lebih suka tiap minggu atau belanja besar sebulan sekali?",
+      "choices": [
+        "Tiap minggu",
+        "Belanja besar sebulan sekali"
+      ]
+    },
+    {
+      "id": "WYR-0044",
+      "no": 44,
+      "concept": "wyr:slippers-or-barefoot-at-home",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "habits"
+      ],
+      "prompt": "Di rumah, kamu lebih suka pakai sandal rumah atau bertelanjang kaki?",
+      "choices": [
+        "Sandal rumah",
+        "Bertelanjang kaki"
+      ]
+    },
+    {
+      "id": "WYR-0045",
+      "no": 45,
+      "concept": "wyr:laundry-on-weekend-or-a-little-daily",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "chores"
+      ],
+      "prompt": "Mencuci pakaian, kamu lebih suka sekaligus di akhir pekan atau sedikit-sedikit tiap hari?",
+      "choices": [
+        "Sekaligus di akhir pekan",
+        "Sedikit-sedikit tiap hari"
+      ]
+    },
+    {
+      "id": "WYR-0046",
+      "no": 46,
+      "concept": "wyr:big-kitchen-or-big-bedroom",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Kamu lebih memilih dapur yang besar atau kamar tidur yang besar?",
+      "choices": [
+        "Dapur besar",
+        "Kamar tidur besar"
+      ]
+    },
+    {
+      "id": "WYR-0047",
+      "no": 47,
+      "concept": "wyr:high-apartment-or-ground-floor-house",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Kamu lebih memilih apartemen di lantai tinggi atau rumah di lantai dasar?",
+      "choices": [
+        "Apartemen lantai tinggi",
+        "Rumah lantai dasar"
+      ]
+    },
+    {
+      "id": "WYR-0048",
+      "no": 48,
+      "concept": "wyr:clean-a-little-daily-or-deep-clean-weekly",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "home",
+        "chores"
+      ],
+      "prompt": "Bersih-bersih rumah, kamu lebih suka sedikit tiap hari atau bersih total seminggu sekali?",
+      "choices": [
+        "Sedikit tiap hari",
+        "Bersih total seminggu sekali"
+      ]
+    },
+    {
+      "id": "WYR-0049",
+      "no": 49,
+      "concept": "wyr:window-seat-nook-or-big-sofa",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Untuk bersantai di rumah, kamu lebih memilih sudut dekat jendela atau sofa besar?",
+      "choices": [
+        "Sudut dekat jendela",
+        "Sofa besar"
+      ]
+    },
+    {
+      "id": "WYR-0050",
+      "no": 50,
+      "concept": "wyr:morning-shower-or-evening-shower",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "habits",
+        "body"
+      ],
+      "prompt": "Kamu lebih suka mandi pagi atau mandi sore menjelang malam?",
+      "choices": [
+        "Mandi pagi",
+        "Mandi sore"
+      ]
+    },
+    {
+      "id": "WYR-0051",
+      "no": 51,
+      "concept": "wyr:study-in-morning-or-at-night",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "study"
+      ],
+      "prompt": "Belajar, kamu lebih suka pagi hari atau malam hari?",
+      "choices": [
+        "Pagi hari",
+        "Malam hari"
+      ]
+    },
+    {
+      "id": "WYR-0052",
+      "no": 52,
+      "concept": "wyr:handwritten-or-typed-notes",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "work",
+        "notes"
+      ],
+      "prompt": "Mencatat, kamu lebih suka tulisan tangan atau ketikan di laptop?",
+      "choices": [
+        "Tulisan tangan",
+        "Ketikan di laptop"
+      ]
+    },
+    {
+      "id": "WYR-0053",
+      "no": 53,
+      "concept": "wyr:group-project-or-solo-project",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "school",
+        "work"
+      ],
+      "prompt": "Kamu lebih memilih proyek kelompok atau proyek sendiri?",
+      "choices": [
+        "Proyek kelompok",
+        "Proyek sendiri"
+      ]
+    },
+    {
+      "id": "WYR-0054",
+      "no": 54,
+      "concept": "wyr:present-first-or-present-last",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "school",
+        "work"
+      ],
+      "prompt": "Saat presentasi bergiliran, kamu lebih memilih tampil pertama atau terakhir?",
+      "choices": [
+        "Tampil pertama",
+        "Tampil terakhir"
+      ]
+    },
+    {
+      "id": "WYR-0055",
+      "no": 55,
+      "concept": "wyr:homework-now-or-after-a-break",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "habits"
+      ],
+      "prompt": "Pulang sekolah, kamu lebih memilih langsung mengerjakan PR atau istirahat dulu?",
+      "choices": [
+        "Langsung mengerjakan PR",
+        "Istirahat dulu"
+      ]
+    },
+    {
+      "id": "WYR-0056",
+      "no": 56,
+      "concept": "wyr:work-from-home-or-work-in-office",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "work",
+        "home"
+      ],
+      "prompt": "Kerja, kamu lebih memilih dari rumah atau di kantor?",
+      "choices": [
+        "Dari rumah",
+        "Di kantor"
+      ]
+    },
+    {
+      "id": "WYR-0057",
+      "no": 57,
+      "concept": "wyr:short-daily-meeting-or-long-weekly-meeting",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "work"
+      ],
+      "prompt": "Kamu lebih memilih rapat singkat tiap hari atau rapat panjang seminggu sekali?",
+      "choices": [
+        "Rapat singkat tiap hari",
+        "Rapat panjang seminggu sekali"
+      ]
+    },
+    {
+      "id": "WYR-0058",
+      "no": 58,
+      "concept": "wyr:desk-near-window-or-near-door",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "work"
+      ],
+      "prompt": "Meja belajarmu lebih suka dekat jendela atau dekat pintu?",
+      "choices": [
+        "Dekat jendela",
+        "Dekat pintu"
+      ]
+    },
+    {
+      "id": "WYR-0059",
+      "no": 59,
+      "concept": "wyr:learn-from-video-or-from-book",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "learning"
+      ],
+      "prompt": "Belajar hal baru, kamu lebih suka lewat video atau lewat buku?",
+      "choices": [
+        "Lewat video",
+        "Lewat buku"
+      ]
+    },
+    {
+      "id": "WYR-0060",
+      "no": 60,
+      "concept": "wyr:ask-right-away-or-research-first",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "school",
+        "work"
+      ],
+      "prompt": "Kalau bingung, kamu lebih memilih langsung bertanya atau mencari tahu sendiri dulu?",
+      "choices": [
+        "Langsung bertanya",
+        "Mencari tahu sendiri dulu"
+      ]
+    },
+    {
+      "id": "WYR-0061",
+      "no": 61,
+      "concept": "wyr:arrive-early-or-just-on-time",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "work",
+        "habits"
+      ],
+      "prompt": "Ke kelas atau kantor, kamu lebih suka datang lebih awal atau tepat waktu saja?",
+      "choices": [
+        "Datang lebih awal",
+        "Tepat waktu saja"
+      ]
+    },
+    {
+      "id": "WYR-0062",
+      "no": 62,
+      "concept": "wyr:backpack-or-tote-bag",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "everyday"
+      ],
+      "prompt": "Kamu lebih suka membawa ransel atau tas jinjing?",
+      "choices": [
+        "Ransel",
+        "Tas jinjing"
+      ]
+    },
+    {
+      "id": "WYR-0063",
+      "no": 63,
+      "concept": "wyr:pencil-or-pen-for-notes",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "notes"
+      ],
+      "prompt": "Mencatat, kamu lebih suka pensil atau pulpen?",
+      "choices": [
+        "Pensil",
+        "Pulpen"
+      ]
+    },
+    {
+      "id": "WYR-0064",
+      "no": 64,
+      "concept": "wyr:study-with-music-or-in-silence",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "school",
+        "study",
+        "music"
+      ],
+      "prompt": "Belajar, kamu lebih suka ditemani musik atau dalam keheningan?",
+      "choices": [
+        "Ditemani musik",
+        "Dalam keheningan"
+      ]
+    },
+    {
+      "id": "WYR-0065",
+      "no": 65,
+      "concept": "wyr:finish-early-or-work-close-to-deadline",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "school",
+        "work",
+        "habits"
+      ],
+      "prompt": "Tugas, kamu lebih suka selesai jauh sebelum tenggat atau mengerjakan mendekati tenggat?",
+      "choices": [
+        "Selesai jauh sebelum tenggat",
+        "Mendekati tenggat"
+      ]
+    },
+    {
+      "id": "WYR-0066",
+      "no": 66,
+      "concept": "wyr:lunch-with-team-or-solo-lunch-break",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "work",
+        "food"
+      ],
+      "prompt": "Istirahat makan siang, kamu lebih suka bareng teman atau sendiri dengan tenang?",
+      "choices": [
+        "Bareng teman",
+        "Sendiri dengan tenang"
+      ]
+    },
+    {
+      "id": "WYR-0067",
+      "no": 67,
+      "concept": "wyr:walk-or-bus-for-commute",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "work",
+        "school",
+        "transport"
+      ],
+      "prompt": "Untuk perjalanan 15 menit, kamu lebih memilih jalan kaki atau naik bus?",
+      "choices": [
+        "Jalan kaki",
+        "Naik bus"
+      ]
+    },
+    {
+      "id": "WYR-0068",
+      "no": 68,
+      "concept": "wyr:packed-schedule-or-flexible-schedule",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "work",
+        "school",
+        "habits"
+      ],
+      "prompt": "Kamu lebih suka jadwal yang padat dan jelas atau jadwal yang fleksibel?",
+      "choices": [
+        "Jadwal padat dan jelas",
+        "Jadwal fleksibel"
+      ]
+    },
+    {
+      "id": "WYR-0069",
+      "no": 69,
+      "concept": "wyr:teach-others-or-learn-a-new-skill",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "school",
+        "work",
+        "learning"
+      ],
+      "prompt": "Di akhir pekan, kamu lebih memilih mengajari orang lain atau mempelajari keterampilan baru?",
+      "choices": [
+        "Mengajari orang lain",
+        "Mempelajari keterampilan baru"
+      ]
+    },
+    {
+      "id": "WYR-0070",
+      "no": 70,
+      "concept": "wyr:project-or-exam-assessment",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "school"
+      ],
+      "prompt": "Dinilai, kamu lebih memilih lewat proyek atau lewat ujian?",
+      "choices": [
+        "Lewat proyek",
+        "Lewat ujian"
+      ]
+    },
+    {
+      "id": "WYR-0071",
+      "no": 71,
+      "concept": "wyr:rainy-day-at-home-or-sunny-picnic",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "home"
+      ],
+      "prompt": "Kamu lebih memilih hari hujan yang santai di rumah atau piknik di hari cerah?",
+      "choices": [
+        "Hari hujan di rumah",
+        "Piknik di hari cerah"
+      ]
+    },
+    {
+      "id": "WYR-0072",
+      "no": 72,
+      "concept": "wyr:umbrella-or-raincoat",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "rain"
+      ],
+      "prompt": "Saat hujan, kamu lebih suka pakai payung atau jas hujan?",
+      "choices": [
+        "Payung",
+        "Jas hujan"
+      ]
+    },
+    {
+      "id": "WYR-0073",
+      "no": 73,
+      "concept": "wyr:hot-sunny-or-cool-cloudy",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kamu lebih suka hari panas yang cerah atau hari sejuk yang berawan?",
+      "choices": [
+        "Panas dan cerah",
+        "Sejuk dan berawan"
+      ]
+    },
+    {
+      "id": "WYR-0074",
+      "no": 74,
+      "concept": "wyr:swim-on-hot-day-or-hot-drink-on-cold-day",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "body"
+      ],
+      "prompt": "Kamu lebih memilih berenang di hari panas atau minum minuman hangat di hari dingin?",
+      "choices": [
+        "Berenang di hari panas",
+        "Minuman hangat di hari dingin"
+      ]
+    },
+    {
+      "id": "WYR-0075",
+      "no": 75,
+      "concept": "wyr:gentle-breeze-or-still-air",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kamu lebih suka angin sepoi-sepoi atau udara yang tenang tanpa angin?",
+      "choices": [
+        "Angin sepoi-sepoi",
+        "Udara tenang tanpa angin"
+      ]
+    },
+    {
+      "id": "WYR-0076",
+      "no": 76,
+      "concept": "wyr:rain-on-roof-or-wind-in-trees",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "sleep"
+      ],
+      "prompt": "Untuk tidur, kamu lebih suka suara hujan di atap atau suara angin di pepohonan?",
+      "choices": [
+        "Hujan di atap",
+        "Angin di pepohonan"
+      ]
+    },
+    {
+      "id": "WYR-0077",
+      "no": 77,
+      "concept": "wyr:rainy-season-or-dry-season",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "seasons"
+      ],
+      "prompt": "Kamu lebih suka musim hujan atau musim kemarau?",
+      "choices": [
+        "Musim hujan",
+        "Musim kemarau"
+      ]
+    },
+    {
+      "id": "WYR-0078",
+      "no": 78,
+      "concept": "wyr:walk-in-light-rain-or-wait-for-it-to-stop",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "rain"
+      ],
+      "prompt": "Hujan gerimis, kamu lebih memilih tetap jalan atau menunggu sampai reda?",
+      "choices": [
+        "Tetap jalan",
+        "Menunggu sampai reda"
+      ]
+    },
+    {
+      "id": "WYR-0079",
+      "no": 79,
+      "concept": "wyr:hear-thunder-or-see-lightning",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kamu lebih suka mendengar suara guntur dari jauh atau melihat kilat di langit?",
+      "choices": [
+        "Suara guntur dari jauh",
+        "Kilat di langit"
+      ]
+    },
+    {
+      "id": "WYR-0080",
+      "no": 80,
+      "concept": "wyr:sweater-or-hoodie",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "clothes"
+      ],
+      "prompt": "Saat cuaca sejuk, kamu lebih suka sweter atau hoodie?",
+      "choices": [
+        "Sweter",
+        "Hoodie"
+      ]
+    },
+    {
+      "id": "WYR-0081",
+      "no": 81,
+      "concept": "wyr:morning-fog-or-clear-sunrise",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "morning"
+      ],
+      "prompt": "Pagi hari, kamu lebih suka kabut tipis atau matahari terbit yang cerah?",
+      "choices": [
+        "Kabut tipis",
+        "Matahari terbit cerah"
+      ]
+    },
+    {
+      "id": "WYR-0082",
+      "no": 82,
+      "concept": "wyr:jump-in-puddles-or-step-around-them",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "rain",
+        "fun"
+      ],
+      "prompt": "Ada genangan air, kamu lebih suka melompatinya sekalian main atau menghindarinya?",
+      "choices": [
+        "Melompat dan main",
+        "Menghindarinya"
+      ]
+    },
+    {
+      "id": "WYR-0083",
+      "no": 83,
+      "concept": "wyr:ice-water-or-shade-and-fan",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "body"
+      ],
+      "prompt": "Di hari yang sangat panas, kamu lebih memilih air es atau berteduh sambil kipas-kipas?",
+      "choices": [
+        "Air es",
+        "Berteduh sambil kipas-kipas"
+      ]
+    },
+    {
+      "id": "WYR-0084",
+      "no": 84,
+      "concept": "wyr:cloudy-or-sunny-for-photos",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "photos"
+      ],
+      "prompt": "Foto di luar ruangan, kamu lebih suka langit berawan atau cerah?",
+      "choices": [
+        "Langit berawan",
+        "Langit cerah"
+      ]
+    },
+    {
+      "id": "WYR-0085",
+      "no": 85,
+      "concept": "wyr:read-or-bake-during-rain",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "home"
+      ],
+      "prompt": "Saat hujan di rumah, kamu lebih memilih membaca buku atau memanggang camilan?",
+      "choices": [
+        "Membaca buku",
+        "Memanggang camilan"
+      ]
+    },
+    {
+      "id": "WYR-0086",
+      "no": 86,
+      "concept": "wyr:wake-naturally-or-with-alarm",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "body",
+        "habits",
+        "sleep"
+      ],
+      "prompt": "Bangun pagi, kamu lebih suka bangun sendiri dengan waktu yang berubah-ubah atau dibangunkan alarm tepat waktu?",
+      "choices": [
+        "Bangun sendiri, waktunya berubah-ubah",
+        "Dibangunkan alarm tepat waktu"
+      ]
+    },
+    {
+      "id": "WYR-0087",
+      "no": 87,
+      "concept": "wyr:exercise-in-morning-or-evening",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "body",
+        "habits"
+      ],
+      "prompt": "Olahraga, kamu lebih suka pagi hari atau sore hari?",
+      "choices": [
+        "Pagi hari",
+        "Sore hari"
+      ]
+    },
+    {
+      "id": "WYR-0088",
+      "no": 88,
+      "concept": "wyr:stairs-or-elevator",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "body",
+        "habits"
+      ],
+      "prompt": "Naik dua lantai, kamu lebih memilih tangga atau lift?",
+      "choices": [
+        "Tangga",
+        "Lift"
+      ]
+    },
+    {
+      "id": "WYR-0089",
+      "no": 89,
+      "concept": "wyr:stretch-ten-minutes-or-walk-thirty",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "body",
+        "habits"
+      ],
+      "prompt": "Kamu lebih memilih peregangan 10 menit atau jalan santai 30 menit?",
+      "choices": [
+        "Peregangan 10 menit",
+        "Jalan santai 30 menit"
+      ]
+    },
+    {
+      "id": "WYR-0090",
+      "no": 90,
+      "concept": "wyr:sleep-early-or-sleep-late",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "body",
+        "sleep",
+        "habits"
+      ],
+      "prompt": "Kamu lebih suka tidur dan bangun lebih awal, atau tidur dan bangun lebih larut?",
+      "choices": [
+        "Tidur dan bangun awal",
+        "Tidur dan bangun larut"
+      ]
+    },
+    {
+      "id": "WYR-0091",
+      "no": 91,
+      "concept": "wyr:water-before-or-after-breakfast",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "body",
+        "habits",
+        "food"
+      ],
+      "prompt": "Minum air putih, kamu lebih suka sebelum sarapan atau sesudah sarapan?",
+      "choices": [
+        "Sebelum sarapan",
+        "Sesudah sarapan"
+      ]
+    },
+    {
+      "id": "WYR-0092",
+      "no": 92,
+      "concept": "wyr:short-nap-or-no-nap-early-bed",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "body",
+        "sleep"
+      ],
+      "prompt": "Kamu lebih memilih tidur siang sebentar atau tidak tidur siang lalu tidur malam lebih awal?",
+      "choices": [
+        "Tidur siang sebentar",
+        "Tidur malam lebih awal"
+      ]
+    },
+    {
+      "id": "WYR-0093",
+      "no": 93,
+      "concept": "wyr:stand-or-sit-while-working",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "body",
+        "work"
+      ],
+      "prompt": "Kerja atau belajar, kamu lebih suka sambil berdiri atau duduk?",
+      "choices": [
+        "Sambil berdiri",
+        "Sambil duduk"
+      ]
+    },
+    {
+      "id": "WYR-0094",
+      "no": 94,
+      "concept": "wyr:screen-break-window-or-water",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "health",
+        "screen-break"
+      ],
+      "prompt": "Istirahat dari layar, kamu lebih memilih melihat jauh ke luar jendela atau minum air putih?",
+      "choices": [
+        "Melihat jauh ke luar jendela",
+        "Minum air putih"
+      ]
+    },
+    {
+      "id": "WYR-0095",
+      "no": 95,
+      "concept": "wyr:journal-in-morning-or-at-night",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "habits",
+        "mind"
+      ],
+      "prompt": "Menulis jurnal, kamu lebih suka pagi hari atau malam hari?",
+      "choices": [
+        "Pagi hari",
+        "Malam hari"
+      ]
+    },
+    {
+      "id": "WYR-0096",
+      "no": 96,
+      "concept": "wyr:plan-the-day-or-go-with-the-flow",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "habits",
+        "everyday"
+      ],
+      "prompt": "Menjalani hari, kamu lebih suka direncanakan dari pagi atau mengalir saja?",
+      "choices": [
+        "Direncanakan dari pagi",
+        "Mengalir saja"
+      ]
+    },
+    {
+      "id": "WYR-0097",
+      "no": 97,
+      "concept": "wyr:sing-in-shower-or-hum-while-cooking",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "habits",
+        "fun",
+        "home"
+      ],
+      "prompt": "Kamu lebih suka menyanyi saat mandi atau bersenandung saat masak?",
+      "choices": [
+        "Menyanyi saat mandi",
+        "Bersenandung saat masak"
+      ]
+    },
+    {
+      "id": "WYR-0098",
+      "no": 98,
+      "concept": "wyr:carry-water-bottle-or-buy-drinks",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "habits",
+        "body",
+        "everyday"
+      ],
+      "prompt": "Pergi keluar, kamu lebih suka membawa botol minum sendiri atau membeli minuman di jalan?",
+      "choices": [
+        "Membawa botol sendiri",
+        "Membeli minuman di jalan"
+      ]
+    },
+    {
+      "id": "WYR-0099",
+      "no": 99,
+      "concept": "wyr:active-weekend-or-restful-weekend",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "habits",
+        "weekend",
+        "body"
+      ],
+      "prompt": "Akhir pekan, kamu lebih suka aktif di luar ruangan atau istirahat santai di rumah?",
+      "choices": [
+        "Aktif di luar ruangan",
+        "Istirahat di rumah"
+      ]
+    },
+    {
+      "id": "WYR-0100",
+      "no": 100,
+      "concept": "wyr:greet-neighbors-or-quiet-nod",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "everyday",
+        "habits"
+      ],
+      "prompt": "Bertemu tetangga, kamu lebih suka menyapa dengan obrolan singkat atau cukup anggukan ramah?",
+      "choices": [
+        "Obrolan singkat",
+        "Anggukan ramah"
+      ]
+    },
+    {
+      "id": "WYR-0101",
+      "no": 101,
+      "concept": "wyr:fly-or-invisible",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa terbang atau menjadi tidak terlihat?",
+      "choices": [
+        "Bisa terbang",
+        "Menjadi tidak terlihat"
+      ]
+    },
+    {
+      "id": "WYR-0102",
+      "no": 102,
+      "concept": "wyr:super-strength-or-speed",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih punya kekuatan super atau kecepatan super?",
+      "choices": [
+        "Kekuatan super",
+        "Kecepatan super"
+      ]
+    },
+    {
+      "id": "WYR-0103",
+      "no": 103,
+      "concept": "wyr:read-minds-or-see-future",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa membaca pikiran atau melihat masa depan?",
+      "choices": [
+        "Membaca pikiran",
+        "Melihat masa depan"
+      ]
+    },
+    {
+      "id": "WYR-0104",
+      "no": 104,
+      "concept": "wyr:teleport-or-time-travel",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih bisa teleportasi atau menjelajah waktu?",
+      "choices": [
+        "Teleportasi",
+        "Menjelajah waktu"
+      ]
+    },
+    {
+      "id": "WYR-0105",
+      "no": 105,
+      "concept": "wyr:breathe-underwater-or-fly",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa bernapas di bawah air atau terbang di langit?",
+      "choices": [
+        "Bernapas di bawah air",
+        "Terbang di langit"
+      ]
+    },
+    {
+      "id": "WYR-0106",
+      "no": 106,
+      "concept": "wyr:pet-dragon-or-unicorn",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih memelihara naga atau unicorn?",
+      "choices": [
+        "Naga",
+        "Unicorn"
+      ]
+    },
+    {
+      "id": "WYR-0107",
+      "no": 107,
+      "concept": "wyr:wizard-school-or-knight-academy",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih belajar di sekolah penyihir atau akademi kesatria?",
+      "choices": [
+        "Sekolah penyihir",
+        "Akademi kesatria"
+      ]
+    },
+    {
+      "id": "WYR-0108",
+      "no": 108,
+      "concept": "wyr:magic-wand-or-magic-carpet",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih tongkat sihir untuk mantra kecil sehari-hari atau karpet terbang untuk bepergian?",
+      "choices": [
+        "Tongkat sihir mantra kecil",
+        "Karpet terbang"
+      ]
+    },
+    {
+      "id": "WYR-0109",
+      "no": 109,
+      "concept": "wyr:castle-or-enchanted-treehouse",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih tinggal di kastel atau rumah pohon di hutan ajaib?",
+      "choices": [
+        "Kastel",
+        "Rumah pohon di hutan ajaib"
+      ]
+    },
+    {
+      "id": "WYR-0110",
+      "no": 110,
+      "concept": "wyr:control-fire-or-water",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih bisa mengendalikan api atau air?",
+      "choices": [
+        "Mengendalikan api",
+        "Mengendalikan air"
+      ]
+    },
+    {
+      "id": "WYR-0111",
+      "no": 111,
+      "concept": "wyr:control-earth-or-air",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih bisa mengendalikan tanah atau udara?",
+      "choices": [
+        "Mengendalikan tanah",
+        "Mengendalikan udara"
+      ]
+    },
+    {
+      "id": "WYR-0112",
+      "no": 112,
+      "concept": "wyr:talk-to-animals-or-all-languages",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa berbicara dengan hewan atau menguasai semua bahasa manusia?",
+      "choices": [
+        "Berbicara dengan hewan",
+        "Menguasai semua bahasa manusia"
+      ]
+    },
+    {
+      "id": "WYR-0113",
+      "no": 113,
+      "concept": "wyr:visit-past-or-future",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih mengunjungi masa lalu atau masa depan?",
+      "choices": [
+        "Masa lalu",
+        "Masa depan"
+      ]
+    },
+    {
+      "id": "WYR-0114",
+      "no": 114,
+      "concept": "wyr:live-on-mars-or-moon",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih tinggal di Mars atau di Bulan?",
+      "choices": [
+        "Mars",
+        "Bulan"
+      ]
+    },
+    {
+      "id": "WYR-0115",
+      "no": 115,
+      "concept": "wyr:spaceship-or-time-machine",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi",
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih punya pesawat luar angkasa atau mesin waktu?",
+      "choices": [
+        "Pesawat luar angkasa",
+        "Mesin waktu"
+      ]
+    },
+    {
+      "id": "WYR-0116",
+      "no": 116,
+      "concept": "wyr:alien-friend-or-robot-friend",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi",
+        "space"
+      ],
+      "prompt": "Kamu lebih memilih berteman dengan alien atau robot?",
+      "choices": [
+        "Alien",
+        "Robot"
+      ]
+    },
+    {
+      "id": "WYR-0117",
+      "no": 117,
+      "concept": "wyr:energy-sword-or-magic-staff",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih punya pedang energi atau tongkat sihir kuno?",
+      "choices": [
+        "Pedang energi",
+        "Tongkat sihir kuno"
+      ]
+    },
+    {
+      "id": "WYR-0118",
+      "no": 118,
+      "concept": "wyr:boots-that-jump-high-or-gloves-that-stick-to-walls",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers",
+        "gadgets"
+      ],
+      "prompt": "Kamu lebih memilih sepatu yang bisa melompat sangat tinggi atau sarung tangan yang menempel di dinding?",
+      "choices": [
+        "Sepatu lompat tinggi",
+        "Sarung tangan penempel dinding"
+      ]
+    },
+    {
+      "id": "WYR-0119",
+      "no": 119,
+      "concept": "wyr:shrink-or-grow-giant",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa mengecil seukuran semut atau membesar setinggi gedung?",
+      "choices": [
+        "Mengecil seukuran semut",
+        "Membesar setinggi gedung"
+      ]
+    },
+    {
+      "id": "WYR-0120",
+      "no": 120,
+      "concept": "wyr:heal-others-or-never-sick",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa menyembuhkan orang lain atau tidak pernah sakit?",
+      "choices": [
+        "Menyembuhkan orang lain",
+        "Tidak pernah sakit"
+      ]
+    },
+    {
+      "id": "WYR-0121",
+      "no": 121,
+      "concept": "wyr:freeze-time-or-rewind-ten-seconds",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih membekukan waktu selama satu menit sekali sehari atau memutar balik waktu sepuluh detik kapan pun?",
+      "choices": [
+        "Bekukan waktu 1 menit sehari",
+        "Putar balik 10 detik kapan pun"
+      ]
+    },
+    {
+      "id": "WYR-0122",
+      "no": 122,
+      "concept": "wyr:duplicate-yourself-or-summon-clone-helper",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih menggandakan diri tetapi berbagi tenaga yang sama, atau memanggil klon pembantu bertenaga sendiri yang hanya mengikuti perintahmu?",
+      "choices": [
+        "Menggandakan diri, berbagi tenaga",
+        "Klon pembantu yang mengikuti perintah"
+      ]
+    },
+    {
+      "id": "WYR-0123",
+      "no": 123,
+      "concept": "wyr:super-hearing-or-super-vision",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih punya pendengaran super atau penglihatan super?",
+      "choices": [
+        "Pendengaran super",
+        "Penglihatan super"
+      ]
+    },
+    {
+      "id": "WYR-0124",
+      "no": 124,
+      "concept": "wyr:walk-through-walls-or-on-water",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih bisa menembus dinding atau berjalan di atas air?",
+      "choices": [
+        "Menembus dinding",
+        "Berjalan di atas air"
+      ]
+    },
+    {
+      "id": "WYR-0125",
+      "no": 125,
+      "concept": "wyr:control-weather-or-plants",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih mengendalikan cuaca di sekitarmu atau membuat tumbuhan tumbuh seketika di mana pun?",
+      "choices": [
+        "Mengendalikan cuaca di sekitar",
+        "Tumbuhan tumbuh seketika"
+      ]
+    },
+    {
+      "id": "WYR-0126",
+      "no": 126,
+      "concept": "wyr:shapeshift-animal-or-mist",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih berubah menjadi hewan apa pun selama satu jam sehari atau menjadi kabut kapan pun?",
+      "choices": [
+        "Menjadi hewan 1 jam sehari",
+        "Menjadi kabut kapan pun"
+      ]
+    },
+    {
+      "id": "WYR-0127",
+      "no": 127,
+      "concept": "wyr:floating-island-academy-or-underwater-city",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fantasy",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih belajar dan tinggal di akademi pulau melayang atau tinggal di kota bawah laut?",
+      "choices": [
+        "Akademi pulau melayang",
+        "Kota bawah laut"
+      ]
+    },
+    {
+      "id": "WYR-0128",
+      "no": 128,
+      "concept": "wyr:meet-dinosaur-or-dragon",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "time-travel",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih bertemu dinosaurus lewat perjalanan waktu atau bertemu naga sungguhan?",
+      "choices": [
+        "Dinosaurus",
+        "Naga"
+      ]
+    },
+    {
+      "id": "WYR-0129",
+      "no": 129,
+      "concept": "wyr:ride-dragon-or-griffin",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih menunggangi naga atau griffin?",
+      "choices": [
+        "Naga",
+        "Griffin"
+      ]
+    },
+    {
+      "id": "WYR-0130",
+      "no": 130,
+      "concept": "wyr:phoenix-feather-or-mermaid-pearl",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fantasy",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih menemukan bulu phoenix atau mutiara putri duyung?",
+      "choices": [
+        "Bulu phoenix",
+        "Mutiara putri duyung"
+      ]
+    },
+    {
+      "id": "WYR-0131",
+      "no": 131,
+      "concept": "wyr:explore-black-hole-or-earth-core",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih menjelajahi lubang hitam dengan aman atau inti Bumi dengan aman?",
+      "choices": [
+        "Lubang hitam",
+        "Inti Bumi"
+      ]
+    },
+    {
+      "id": "WYR-0132",
+      "no": 132,
+      "concept": "wyr:mars-colony-or-jupiter-station",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih tinggal di koloni Mars atau stasiun luar angkasa yang mengorbit Jupiter?",
+      "choices": [
+        "Koloni Mars",
+        "Stasiun orbit Jupiter"
+      ]
+    },
+    {
+      "id": "WYR-0133",
+      "no": 133,
+      "concept": "wyr:robot-butler-or-self-cleaning-magic-house",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih punya robot pelayan atau rumah ajaib yang membersihkan dirinya sendiri dan memasak makananmu?",
+      "choices": [
+        "Robot pelayan",
+        "Rumah ajaib pembersih dan pemasak"
+      ]
+    },
+    {
+      "id": "WYR-0134",
+      "no": 134,
+      "concept": "wyr:xray-vision-or-night-vision",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih punya penglihatan sinar-X atau penglihatan malam?",
+      "choices": [
+        "Penglihatan sinar-X",
+        "Penglihatan malam"
+      ]
+    },
+    {
+      "id": "WYR-0135",
+      "no": 135,
+      "concept": "wyr:jump-super-high-or-bounce-like-rubber",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa melompat sangat tinggi atau memantul seperti karet?",
+      "choices": [
+        "Melompat sangat tinggi",
+        "Memantul seperti karet"
+      ]
+    },
+    {
+      "id": "WYR-0136",
+      "no": 136,
+      "concept": "wyr:perfect-memory-or-instant-skill",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih punya ingatan sempurna atau menguasai satu keterampilan baru seketika setiap tahun?",
+      "choices": [
+        "Ingatan sempurna",
+        "Satu keterampilan baru seketika tiap tahun"
+      ]
+    },
+    {
+      "id": "WYR-0137",
+      "no": 137,
+      "concept": "wyr:control-dreams-or-never-need-sleep",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih bisa mengendalikan mimpi atau tidak perlu tidur tetapi tidak pernah bermimpi?",
+      "choices": [
+        "Mengendalikan mimpi",
+        "Tidak perlu tidur, tanpa mimpi"
+      ]
+    },
+    {
+      "id": "WYR-0138",
+      "no": 138,
+      "concept": "wyr:control-gravity-or-magnetism",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih bisa mengendalikan gravitasi atau magnet?",
+      "choices": [
+        "Mengendalikan gravitasi",
+        "Mengendalikan magnet"
+      ]
+    },
+    {
+      "id": "WYR-0139",
+      "no": 139,
+      "concept": "wyr:ice-powers-or-lightning-powers",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih punya kekuatan es atau kekuatan petir?",
+      "choices": [
+        "Kekuatan es",
+        "Kekuatan petir"
+      ]
+    },
+    {
+      "id": "WYR-0140",
+      "no": 140,
+      "concept": "wyr:light-powers-or-shadow-powers",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih punya kekuatan cahaya atau kekuatan bayangan?",
+      "choices": [
+        "Kekuatan cahaya",
+        "Kekuatan bayangan"
+      ]
+    },
+    {
+      "id": "WYR-0141",
+      "no": 141,
+      "concept": "wyr:portal-anywhere-or-starship",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih membuka portal ke tempat yang pernah kamu kunjungi atau mengemudikan kapal bintang ke planet baru?",
+      "choices": [
+        "Portal ke tempat yang pernah dikunjungi",
+        "Kapal bintang ke planet baru"
+      ]
+    },
+    {
+      "id": "WYR-0142",
+      "no": 142,
+      "concept": "wyr:live-500-years-ago-or-ahead",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih hidup 500 tahun di masa lalu atau 500 tahun di masa depan?",
+      "choices": [
+        "500 tahun lalu",
+        "500 tahun mendatang"
+      ]
+    },
+    {
+      "id": "WYR-0143",
+      "no": 143,
+      "concept": "wyr:meet-past-inventor-or-future-scientist",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "time-travel",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih bertemu penemu hebat dari masa lalu atau ilmuwan dari masa depan?",
+      "choices": [
+        "Penemu dari masa lalu",
+        "Ilmuwan dari masa depan"
+      ]
+    },
+    {
+      "id": "WYR-0144",
+      "no": 144,
+      "concept": "wyr:potion-strength-or-wisdom",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih meminum ramuan kekuatan atau ramuan kebijaksanaan?",
+      "choices": [
+        "Ramuan kekuatan",
+        "Ramuan kebijaksanaan"
+      ]
+    },
+    {
+      "id": "WYR-0145",
+      "no": 145,
+      "concept": "wyr:invisible-when-sneezing-or-glow-when-happy",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih menjadi tidak terlihat setiap bersin atau bercahaya setiap merasa senang?",
+      "choices": [
+        "Tidak terlihat saat bersin",
+        "Bercahaya saat senang"
+      ]
+    },
+    {
+      "id": "WYR-0146",
+      "no": 146,
+      "concept": "wyr:speak-dragon-or-fairy-language",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fantasy",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih bisa berbahasa naga atau berbahasa peri?",
+      "choices": [
+        "Bahasa naga",
+        "Bahasa peri"
+      ]
+    },
+    {
+      "id": "WYR-0147",
+      "no": 147,
+      "concept": "wyr:fairy-wings-or-mermaid-tail",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih punya sayap peri atau ekor putri duyung?",
+      "choices": [
+        "Sayap peri",
+        "Ekor putri duyung"
+      ]
+    },
+    {
+      "id": "WYR-0148",
+      "no": 148,
+      "concept": "wyr:be-centaur-or-merperson",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "mythical-creatures",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih menjadi centaur atau manusia duyung?",
+      "choices": [
+        "Centaur",
+        "Manusia duyung"
+      ]
+    },
+    {
+      "id": "WYR-0149",
+      "no": 149,
+      "concept": "wyr:elf-long-life-or-dwarf-craftsmanship",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fantasy",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih hidup panjang seperti elf atau punya keahlian membuat kerajinan seperti dwarf?",
+      "choices": [
+        "Hidup panjang seperti elf",
+        "Keahlian kerajinan dwarf"
+      ]
+    },
+    {
+      "id": "WYR-0150",
+      "no": 150,
+      "concept": "wyr:goblin-treasure-map-or-fairy-dust",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih menemukan peta harta goblin atau sekantong debu peri?",
+      "choices": [
+        "Peta harta goblin",
+        "Sekantong debu peri"
+      ]
+    },
+    {
+      "id": "WYR-0151",
+      "no": 151,
+      "concept": "wyr:crystal-ball-or-magic-mirror",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih punya bola kristal untuk melihat tempat jauh atau cermin ajaib untuk berbicara dengan teman jauh?",
+      "choices": [
+        "Bola kristal",
+        "Cermin ajaib"
+      ]
+    },
+    {
+      "id": "WYR-0152",
+      "no": 152,
+      "concept": "wyr:glowing-sword-or-magic-shield",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih pedang yang bercahaya dalam gelap dan tidak pernah tumpul atau perisai yang menangkal sihir?",
+      "choices": [
+        "Pedang bercahaya yang tidak pernah tumpul",
+        "Perisai penangkal sihir"
+      ]
+    },
+    {
+      "id": "WYR-0153",
+      "no": 153,
+      "concept": "wyr:spell-clean-room-or-cook-meal",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih punya mantra membersihkan kamar seketika atau mantra memasak makanan favorit?",
+      "choices": [
+        "Mantra membersihkan kamar",
+        "Mantra memasak makanan favorit"
+      ]
+    },
+    {
+      "id": "WYR-0154",
+      "no": 154,
+      "concept": "wyr:teleport-to-school-or-summon-homework-helper",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa teleportasi ke sekolah atau memanggil pembantu ajaib yang membantumu mengatur jadwal belajar tanpa memberi jawaban?",
+      "choices": [
+        "Teleportasi ke sekolah",
+        "Pembantu ajaib pengatur jadwal belajar"
+      ]
+    },
+    {
+      "id": "WYR-0155",
+      "no": 155,
+      "concept": "wyr:starship-home-or-dragon-castle",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih tinggal di kapal bintang yang menjelajahi galaksi atau kastel bersama naga?",
+      "choices": [
+        "Kapal bintang",
+        "Kastel bersama naga"
+      ]
+    },
+    {
+      "id": "WYR-0156",
+      "no": 156,
+      "concept": "wyr:first-on-new-planet-or-find-magic-temple",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih menjadi orang pertama di planet baru atau menemukan kuil sihir kuno?",
+      "choices": [
+        "Orang pertama di planet baru",
+        "Menemukan kuil sihir kuno"
+      ]
+    },
+    {
+      "id": "WYR-0157",
+      "no": 157,
+      "concept": "wyr:translator-implant-or-translator-necklace",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih alat di telinga yang menerjemahkan bahasa alien atau kalung ajaib yang menerjemahkan bahasa kuno dan bahasa sihir?",
+      "choices": [
+        "Penerjemah bahasa alien",
+        "Penerjemah bahasa kuno dan sihir"
+      ]
+    },
+    {
+      "id": "WYR-0158",
+      "no": 158,
+      "concept": "wyr:gravity-boots-or-jetpack",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi",
+        "space"
+      ],
+      "prompt": "Kamu lebih memilih sepatu gravitasi untuk berjalan di dinding dan langit-langit atau jetpack untuk terbang?",
+      "choices": [
+        "Sepatu gravitasi di dinding",
+        "Jetpack untuk terbang"
+      ]
+    },
+    {
+      "id": "WYR-0159",
+      "no": 159,
+      "concept": "wyr:control-robots-or-animals-with-mind",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa meminta bantuan robot dengan pikiran atau meminta bantuan hewan dengan pikiran?",
+      "choices": [
+        "Meminta bantuan robot",
+        "Meminta bantuan hewan"
+      ]
+    },
+    {
+      "id": "WYR-0160",
+      "no": 160,
+      "concept": "wyr:see-through-walls-or-glimpse-tomorrow",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih bisa melihat menembus dinding atau mengintip kejadian besok?",
+      "choices": [
+        "Melihat menembus dinding",
+        "Mengintip kejadian besok"
+      ]
+    },
+    {
+      "id": "WYR-0161",
+      "no": 161,
+      "concept": "wyr:invent-anything-or-discover-alien-life",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "sci-fi",
+        "space"
+      ],
+      "prompt": "Kamu lebih memilih bisa menciptakan alat apa pun dari bahan sehari-hari atau menjadi orang pertama yang menemukan kehidupan alien?",
+      "choices": [
+        "Menciptakan alat dari bahan sehari-hari",
+        "Menemukan kehidupan alien pertama"
+      ]
+    },
+    {
+      "id": "WYR-0162",
+      "no": 162,
+      "concept": "wyr:umbrella-that-blocks-wind-or-coat-that-adjusts-temperature",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "gadgets",
+        "weather"
+      ],
+      "prompt": "Kamu lebih memilih payung yang juga menahan angin kencang atau mantel yang menyesuaikan suhunya dengan cuaca?",
+      "choices": [
+        "Payung penahan angin",
+        "Mantel penyesuai suhu"
+      ]
+    },
+    {
+      "id": "WYR-0163",
+      "no": 163,
+      "concept": "wyr:visit-dinosaurs-or-ice-age-mammoths",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih mengunjungi zaman dinosaurus atau zaman es bersama mammoth?",
+      "choices": [
+        "Zaman dinosaurus",
+        "Zaman es bersama mammoth"
+      ]
+    },
+    {
+      "id": "WYR-0164",
+      "no": 164,
+      "concept": "wyr:medieval-magic-kingdom-or-future-robot-city",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fantasy",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih hidup di kerajaan abad pertengahan penuh sihir atau kota masa depan penuh robot?",
+      "choices": [
+        "Kerajaan penuh sihir",
+        "Kota masa depan penuh robot"
+      ]
+    },
+    {
+      "id": "WYR-0165",
+      "no": 165,
+      "concept": "wyr:wand-chooses-you-or-dragon-chooses-you",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih dipilih tongkat sihir untuk belajar sihir atau dipilih naga sebagai sahabatnya?",
+      "choices": [
+        "Dipilih tongkat sihir untuk belajar sihir",
+        "Dipilih naga sebagai sahabat"
+      ]
+    },
+    {
+      "id": "WYR-0166",
+      "no": 166,
+      "concept": "wyr:talking-books-or-talking-plants",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih punya perpustakaan dengan buku yang bisa bicara atau taman dengan tanaman yang bisa bicara?",
+      "choices": [
+        "Buku yang bisa bicara",
+        "Tanaman yang bisa bicara"
+      ]
+    },
+    {
+      "id": "WYR-0167",
+      "no": 167,
+      "concept": "wyr:home-inside-giant-mushroom-or-home-on-giant-turtle",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "home"
+      ],
+      "prompt": "Kamu lebih memilih rumah di dalam jamur raksasa atau rumah di punggung kura-kura raksasa?",
+      "choices": [
+        "Rumah di dalam jamur raksasa",
+        "Rumah di punggung kura-kura raksasa"
+      ]
+    },
+    {
+      "id": "WYR-0168",
+      "no": 168,
+      "concept": "wyr:starship-captain-or-wizard-leader",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sci-fi",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih menjadi kapten kapal bintang atau pemimpin perkumpulan penyihir?",
+      "choices": [
+        "Kapten kapal bintang",
+        "Pemimpin perkumpulan penyihir"
+      ]
+    },
+    {
+      "id": "WYR-0169",
+      "no": 169,
+      "concept": "wyr:explore-nebula-or-enchanted-forest",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "space",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih menjelajahi nebula atau hutan ajaib?",
+      "choices": [
+        "Nebula",
+        "Hutan ajaib"
+      ]
+    },
+    {
+      "id": "WYR-0170",
+      "no": 170,
+      "concept": "wyr:meet-friendly-alien-or-friendly-ghost",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sci-fi",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih bertemu alien ramah atau hantu ramah?",
+      "choices": [
+        "Alien ramah",
+        "Hantu ramah"
+      ]
+    },
+    {
+      "id": "WYR-0171",
+      "no": 171,
+      "concept": "wyr:small-antlers-or-cat-ears",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih punya tanduk kecil atau telinga kucing?",
+      "choices": [
+        "Tanduk kecil",
+        "Telinga kucing"
+      ]
+    },
+    {
+      "id": "WYR-0172",
+      "no": 172,
+      "concept": "wyr:breathe-small-fire-or-freezing-breath",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "superpowers",
+        "mythical-creatures"
+      ],
+      "prompt": "Kamu lebih memilih bisa menyemburkan api kecil untuk api unggun atau napas beku untuk membuat es krim?",
+      "choices": [
+        "Api kecil untuk api unggun",
+        "Napas beku untuk es krim"
+      ]
+    },
+    {
+      "id": "WYR-0173",
+      "no": 173,
+      "concept": "wyr:touch-makes-flowers-bloom-or-stones-gems",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih sentuhanmu membuat bunga mekar di mana pun atau mengubah satu kerikil menjadi permata kecil setiap hari?",
+      "choices": [
+        "Bunga mekar di mana pun",
+        "Satu permata kecil setiap hari"
+      ]
+    },
+    {
+      "id": "WYR-0174",
+      "no": 174,
+      "concept": "wyr:always-lucky-or-always-know-trivia",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih selalu beruntung dalam hal-hal kecil atau selalu tahu jawaban kuis apa pun?",
+      "choices": [
+        "Selalu beruntung dalam hal kecil",
+        "Selalu tahu jawaban kuis"
+      ]
+    },
+    {
+      "id": "WYR-0175",
+      "no": 175,
+      "concept": "wyr:pause-time-or-slow-motion-perception",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih menghentikan waktu selama lima detik sekali sehari atau melihat dunia dalam gerak lambat kapan pun?",
+      "choices": [
+        "Hentikan waktu 5 detik sehari",
+        "Gerak lambat kapan pun"
+      ]
+    },
+    {
+      "id": "WYR-0176",
+      "no": 176,
+      "concept": "wyr:short-teleport-unlimited-or-long-portal-daily",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih teleportasi jarak pendek tanpa batas atau portal jarak jauh sekali sehari?",
+      "choices": [
+        "Teleportasi pendek tanpa batas",
+        "Portal jauh sekali sehari"
+      ]
+    },
+    {
+      "id": "WYR-0177",
+      "no": 177,
+      "concept": "wyr:summon-rain-or-sunshine",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa memanggil hujan atau memanggil sinar matahari?",
+      "choices": [
+        "Memanggil hujan",
+        "Memanggil sinar matahari"
+      ]
+    },
+    {
+      "id": "WYR-0178",
+      "no": 178,
+      "concept": "wyr:talk-to-trees-or-stars",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih bisa berbicara dengan pohon atau dengan bintang?",
+      "choices": [
+        "Berbicara dengan pohon",
+        "Berbicara dengan bintang"
+      ]
+    },
+    {
+      "id": "WYR-0179",
+      "no": 179,
+      "concept": "wyr:unicorn-rainbow-or-pegasus-clouds",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "mythical-creatures",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih menunggangi unicorn melintasi pelangi atau pegasus melintasi awan?",
+      "choices": [
+        "Unicorn melintasi pelangi",
+        "Pegasus melintasi awan"
+      ]
+    },
+    {
+      "id": "WYR-0180",
+      "no": 180,
+      "concept": "wyr:baby-dragon-or-talking-robot-dog",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "mythical-creatures",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih memelihara bayi naga atau anjing robot yang bisa bicara?",
+      "choices": [
+        "Bayi naga",
+        "Anjing robot yang bisa bicara"
+      ]
+    },
+    {
+      "id": "WYR-0181",
+      "no": 181,
+      "concept": "wyr:endless-backpack-or-bigger-inside-tent",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih ransel ajaib berkapasitas tanpa batas tetapi seberat isinya, atau tenda yang di dalamnya ada tempat tidur dan dapur kecil?",
+      "choices": [
+        "Ransel tanpa batas, seberat isinya",
+        "Tenda berisi tempat tidur dan dapur"
+      ]
+    },
+    {
+      "id": "WYR-0182",
+      "no": 182,
+      "concept": "wyr:shoes-walk-on-water-or-climb-walls",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih sepatu untuk berjalan di atas air atau sepatu untuk memanjat dinding?",
+      "choices": [
+        "Berjalan di atas air",
+        "Memanjat dinding"
+      ]
+    },
+    {
+      "id": "WYR-0183",
+      "no": 183,
+      "concept": "wyr:thought-reading-hat-or-invisible-seeing-glasses",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih topi yang membaca pikiran orang yang sedang berbicara denganmu atau kacamata yang memperlihatkan benda tak terlihat dan pintu tersembunyi?",
+      "choices": [
+        "Topi pembaca pikiran lawan bicara",
+        "Kacamata penlihat benda tak terlihat dan pintu tersembunyi"
+      ]
+    },
+    {
+      "id": "WYR-0184",
+      "no": 184,
+      "concept": "wyr:float-without-gravity-or-live-underwater",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "space",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih melayang tanpa gravitasi atau hidup bernapas di bawah air?",
+      "choices": [
+        "Melayang tanpa gravitasi",
+        "Hidup di bawah air"
+      ]
+    },
+    {
+      "id": "WYR-0185",
+      "no": 185,
+      "concept": "wyr:discover-magic-crystal-or-new-planet",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "space"
+      ],
+      "prompt": "Kamu lebih memilih menemukan kristal sihir bercahaya yang menenangkan atau menemukan planet baru?",
+      "choices": [
+        "Kristal sihir bercahaya yang menenangkan",
+        "Planet baru"
+      ]
+    },
+    {
+      "id": "WYR-0186",
+      "no": 186,
+      "concept": "wyr:race-dragons-or-race-spaceships",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih ikut balapan naga atau balapan pesawat luar angkasa?",
+      "choices": [
+        "Balapan naga",
+        "Balapan pesawat luar angkasa"
+      ]
+    },
+    {
+      "id": "WYR-0187",
+      "no": 187,
+      "concept": "wyr:song-grows-plants-or-dance-brings-rain",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih lagu yang membuat tanaman tumbuh atau tarian yang mendatangkan hujan?",
+      "choices": [
+        "Lagu penumbuh tanaman",
+        "Tarian pendatang hujan"
+      ]
+    },
+    {
+      "id": "WYR-0188",
+      "no": 188,
+      "concept": "wyr:painting-comes-alive-or-story-comes-alive",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "magic",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih lukisanmu menjadi hidup setiap kali atau satu cerita pendekmu menjadi nyata?",
+      "choices": [
+        "Lukisan menjadi hidup setiap kali",
+        "Satu cerita pendek menjadi nyata"
+      ]
+    },
+    {
+      "id": "WYR-0189",
+      "no": 189,
+      "concept": "wyr:swap-day-with-wizard-or-astronaut",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "space"
+      ],
+      "prompt": "Kamu lebih memilih bertukar hidup sehari dengan penyihir atau astronaut?",
+      "choices": [
+        "Penyihir sehari",
+        "Astronaut sehari"
+      ]
+    },
+    {
+      "id": "WYR-0190",
+      "no": 190,
+      "concept": "wyr:door-to-fictional-world-or-ship-to-real-planet",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "fantasy",
+        "space"
+      ],
+      "prompt": "Kamu lebih memilih pintu ajaib ke satu dunia fiksi pilihanmu atau pesawat yang bisa berulang kali pergi ke planet nyata mana pun?",
+      "choices": [
+        "Pintu ke satu dunia fiksi",
+        "Pesawat ke planet nyata mana pun berulang kali"
+      ]
+    },
+    {
+      "id": "WYR-0191",
+      "no": 191,
+      "concept": "wyr:eternal-spring-valley-or-eternal-autumn-forest",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "fantasy",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih tinggal di lembah musim semi abadi atau hutan musim gugur abadi?",
+      "choices": [
+        "Musim semi abadi",
+        "Musim gugur abadi"
+      ]
+    },
+    {
+      "id": "WYR-0192",
+      "no": 192,
+      "concept": "wyr:moon-garden-or-mars-greenhouse",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "space",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih berkebun di Bulan atau mengelola rumah kaca di Mars?",
+      "choices": [
+        "Berkebun di Bulan",
+        "Rumah kaca di Mars"
+      ]
+    },
+    {
+      "id": "WYR-0193",
+      "no": 193,
+      "concept": "wyr:phoenix-companion-or-time-owl",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "mythical-creatures",
+        "time-travel"
+      ],
+      "prompt": "Kamu lebih memilih ditemani phoenix yang air matanya menenangkan atau burung hantu waktu yang bisa melihat masa lalu?",
+      "choices": [
+        "Phoenix penenang",
+        "Burung hantu waktu"
+      ]
+    },
+    {
+      "id": "WYR-0194",
+      "no": 194,
+      "concept": "wyr:pumpkin-carriage-spell-or-flying-ship-spell",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih mantra mengubah labu menjadi kereta yang sampai ke mana pun di darat dalam sekejap atau mantra membuat kapal terbang?",
+      "choices": [
+        "Kereta labu secepat kilat di darat",
+        "Kapal terbang"
+      ]
+    },
+    {
+      "id": "WYR-0195",
+      "no": 195,
+      "concept": "wyr:galaxy-treasure-map-or-ancient-spellbook",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih menemukan peta menuju harta karun galaksi yang nyata atau buku mantra kuno berisi beberapa mantra penolong?",
+      "choices": [
+        "Peta harta karun galaksi nyata",
+        "Buku mantra berisi mantra penolong"
+      ]
+    },
+    {
+      "id": "WYR-0196",
+      "no": 196,
+      "concept": "wyr:save-magic-forest-or-space-colony",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "fantasy",
+        "space"
+      ],
+      "prompt": "Kamu lebih memilih menyelamatkan hutan ajaib atau koloni luar angkasa?",
+      "choices": [
+        "Hutan ajaib",
+        "Koloni luar angkasa"
+      ]
+    },
+    {
+      "id": "WYR-0197",
+      "no": 197,
+      "concept": "wyr:breathe-in-space-or-deep-sea",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "space",
+        "superpowers"
+      ],
+      "prompt": "Kamu lebih memilih bisa bernapas di luar angkasa atau bertahan di laut paling dalam?",
+      "choices": [
+        "Bernapas di luar angkasa",
+        "Bertahan di laut paling dalam"
+      ]
+    },
+    {
+      "id": "WYR-0198",
+      "no": 198,
+      "concept": "wyr:magic-seed-treehouse-or-robot-seed-helper",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "magic",
+        "sci-fi"
+      ],
+      "prompt": "Kamu lebih memilih menanam benih ajaib yang tumbuh menjadi rumah pohon atau benih robot yang tumbuh menjadi pembantu?",
+      "choices": [
+        "Benih rumah pohon",
+        "Benih robot pembantu"
+      ]
+    },
+    {
+      "id": "WYR-0199",
+      "no": 199,
+      "concept": "wyr:meet-mermaid-or-centaur",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "mythical-creatures",
+        "fantasy"
+      ],
+      "prompt": "Kamu lebih memilih bertemu putri duyung atau centaur?",
+      "choices": [
+        "Putri duyung",
+        "Centaur"
+      ]
+    },
+    {
+      "id": "WYR-0200",
+      "no": 200,
+      "concept": "wyr:levitate-objects-or-teleport-objects",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "superpowers",
+        "magic"
+      ],
+      "prompt": "Kamu lebih memilih mengangkat benda berat dengan pikiran atau memindahkan benda kecil ke tanganmu seketika dengan pikiran?",
+      "choices": [
+        "Mengangkat benda berat dengan pikiran",
+        "Memindahkan benda kecil ke tangan seketika"
+      ]
+    },
+    {
+      "id": "WYR-0201",
+      "no": 201,
+      "concept": "wyr:travel-train-or-plane",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Bepergian jauh, kamu lebih memilih kereta dengan pemandangan indah atau pesawat yang cepat sampai?",
+      "choices": [
+        "Kereta dengan pemandangan indah",
+        "Pesawat yang cepat sampai"
+      ]
+    },
+    {
+      "id": "WYR-0202",
+      "no": 202,
+      "concept": "wyr:beach-or-mountain-trip",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel",
+        "nature"
+      ],
+      "prompt": "Liburan impianmu lebih ke mana?",
+      "choices": [
+        "Pantai berpasir putih",
+        "Pegunungan yang sejuk"
+      ]
+    },
+    {
+      "id": "WYR-0203",
+      "no": 203,
+      "concept": "wyr:backpack-or-suitcase",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Saat bepergian, kamu lebih suka membawa apa?",
+      "choices": [
+        "Ransel ringan",
+        "Koper besar"
+      ]
+    },
+    {
+      "id": "WYR-0204",
+      "no": 204,
+      "concept": "wyr:road-trip-or-cruise",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Kamu lebih memilih perjalanan seperti apa?",
+      "choices": [
+        "Road trip melewati kota-kota kecil",
+        "Pelayaran dengan kapal besar"
+      ]
+    },
+    {
+      "id": "WYR-0205",
+      "no": 205,
+      "concept": "wyr:visit-past-or-future-city",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Kalau bisa mengunjungi satu kota, kamu pilih mana?",
+      "choices": [
+        "Kota bersejarah yang kuno",
+        "Kota futuristik yang modern"
+      ]
+    },
+    {
+      "id": "WYR-0206",
+      "no": 206,
+      "concept": "wyr:travel-alone-or-friends",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Bepergian lebih seru bagaimana?",
+      "choices": [
+        "Sendirian dengan bebas",
+        "Bersama teman-teman"
+      ]
+    },
+    {
+      "id": "WYR-0207",
+      "no": 207,
+      "concept": "wyr:hotel-or-camping-tent",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel",
+        "nature"
+      ],
+      "prompt": "Saat liburan, kamu lebih suka menginap di mana?",
+      "choices": [
+        "Hotel yang nyaman",
+        "Tenda di alam terbuka"
+      ]
+    },
+    {
+      "id": "WYR-0208",
+      "no": 208,
+      "concept": "wyr:map-or-explore-freely",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Di tempat baru, kamu lebih suka bagaimana?",
+      "choices": [
+        "Mengikuti peta dengan rapi",
+        "Menjelajah bebas tanpa rencana"
+      ]
+    },
+    {
+      "id": "WYR-0209",
+      "no": 209,
+      "concept": "wyr:sunrise-or-sunset-view",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel",
+        "nature"
+      ],
+      "prompt": "Kamu lebih suka melihat apa saat liburan?",
+      "choices": [
+        "Matahari terbit di pagi hari",
+        "Matahari terbenam di sore hari"
+      ]
+    },
+    {
+      "id": "WYR-0210",
+      "no": 210,
+      "concept": "wyr:island-or-desert-trip",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "nature"
+      ],
+      "prompt": "Perjalanan seminggu mana yang lebih menarik?",
+      "choices": [
+        "Seminggu di pulau tropis",
+        "Seminggu di gurun dengan oasis dan langit berbintang"
+      ]
+    },
+    {
+      "id": "WYR-0211",
+      "no": 211,
+      "concept": "wyr:fly-balloon-or-helicopter",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "travel",
+        "adventure"
+      ],
+      "prompt": "Kamu lebih ingin terbang dengan apa?",
+      "choices": [
+        "Balon udara yang santai",
+        "Helikopter yang cepat"
+      ]
+    },
+    {
+      "id": "WYR-0212",
+      "no": 212,
+      "concept": "wyr:visit-zoo-or-aquarium",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel",
+        "animals"
+      ],
+      "prompt": "Kamu lebih suka berkunjung ke mana?",
+      "choices": [
+        "Kebun binatang",
+        "Akuarium raksasa"
+      ]
+    },
+    {
+      "id": "WYR-0213",
+      "no": 213,
+      "concept": "wyr:travel-rainy-or-sunny",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "travel",
+        "seasons"
+      ],
+      "prompt": "Cuaca apa yang kamu pilih untuk liburan?",
+      "choices": [
+        "Cerah dan hangat",
+        "Sejuk dan sedikit hujan"
+      ]
+    },
+    {
+      "id": "WYR-0214",
+      "no": 214,
+      "concept": "wyr:one-long-or-many-short-trips",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Dengan jumlah hari libur yang sama, kamu lebih memilih pola liburan seperti apa?",
+      "choices": [
+        "Satu liburan panjang setahun",
+        "Banyak liburan singkat"
+      ]
+    },
+    {
+      "id": "WYR-0215",
+      "no": 215,
+      "concept": "wyr:learn-language-or-cooking-travel",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "travel"
+      ],
+      "prompt": "Saat ke negara lain, kamu lebih ingin belajar apa?",
+      "choices": [
+        "Bahasa setempat",
+        "Masakan setempat"
+      ]
+    },
+    {
+      "id": "WYR-0216",
+      "no": 216,
+      "concept": "wyr:forest-or-meadow-walk",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Jalan santai di mana yang lebih kamu suka?",
+      "choices": [
+        "Hutan yang rindang",
+        "Padang rumput yang luas"
+      ]
+    },
+    {
+      "id": "WYR-0217",
+      "no": 217,
+      "concept": "wyr:waterfall-or-lake-view",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Pemandangan mana yang lebih indah menurutmu?",
+      "choices": [
+        "Air terjun yang deras",
+        "Danau yang tenang"
+      ]
+    },
+    {
+      "id": "WYR-0218",
+      "no": 218,
+      "concept": "wyr:plant-tree-or-flower-garden",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Kamu lebih suka menanam apa?",
+      "choices": [
+        "Pohon besar yang rindang",
+        "Taman bunga warna-warni"
+      ]
+    },
+    {
+      "id": "WYR-0219",
+      "no": 219,
+      "concept": "wyr:climb-tree-or-build-treehouse",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "nature",
+        "adventure"
+      ],
+      "prompt": "Kamu lebih ingin melakukan apa di pohon besar?",
+      "choices": [
+        "Memanjat sampai ke atas",
+        "Membangun rumah pohon"
+      ]
+    },
+    {
+      "id": "WYR-0220",
+      "no": 220,
+      "concept": "wyr:rain-sound-or-bird-song",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Suara alam mana yang lebih menenangkan?",
+      "choices": [
+        "Suara hujan di atap",
+        "Kicau burung di pagi hari"
+      ]
+    },
+    {
+      "id": "WYR-0221",
+      "no": 221,
+      "concept": "wyr:picnic-park-or-beach",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Piknik di mana yang lebih seru?",
+      "choices": [
+        "Taman kota yang hijau",
+        "Pinggir pantai berangin"
+      ]
+    },
+    {
+      "id": "WYR-0222",
+      "no": 222,
+      "concept": "wyr:see-rainbow-or-aurora",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Kamu lebih ingin melihat apa di langit?",
+      "choices": [
+        "Pelangi besar setelah hujan",
+        "Aurora warna-warni di malam hari"
+      ]
+    },
+    {
+      "id": "WYR-0223",
+      "no": 223,
+      "concept": "wyr:garden-vegetables-or-fruits",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Kebun impianmu ditanami apa?",
+      "choices": [
+        "Sayuran segar",
+        "Buah-buahan manis"
+      ]
+    },
+    {
+      "id": "WYR-0224",
+      "no": 224,
+      "concept": "wyr:river-or-lake-swim",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Berenang di alam, kamu pilih mana?",
+      "choices": [
+        "Sungai yang jernih",
+        "Danau yang luas"
+      ]
+    },
+    {
+      "id": "WYR-0225",
+      "no": 225,
+      "concept": "wyr:watch-stars-or-clouds",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Kamu lebih suka menatap langit kapan?",
+      "choices": [
+        "Bintang di malam cerah",
+        "Awan berbentuk lucu di siang hari"
+      ]
+    },
+    {
+      "id": "WYR-0226",
+      "no": 226,
+      "concept": "wyr:save-forest-or-ocean",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "nature",
+        "ocean"
+      ],
+      "prompt": "Kalau harus memilih satu untuk dilindungi lebih dulu, mana?",
+      "choices": [
+        "Hutan hujan",
+        "Lautan"
+      ]
+    },
+    {
+      "id": "WYR-0227",
+      "no": 227,
+      "concept": "wyr:walk-barefoot-grass-or-sand",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Berjalan tanpa alas kaki lebih enak di mana?",
+      "choices": [
+        "Rumput lembut",
+        "Pasir pantai hangat"
+      ]
+    },
+    {
+      "id": "WYR-0228",
+      "no": 228,
+      "concept": "wyr:hear-wind-or-stream",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Suara mana yang lebih kamu sukai?",
+      "choices": [
+        "Angin di antara pepohonan",
+        "Air sungai yang mengalir"
+      ]
+    },
+    {
+      "id": "WYR-0229",
+      "no": 229,
+      "concept": "wyr:big-tree-or-many-small-plants",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Di halaman rumah, kamu lebih ingin punya apa?",
+      "choices": [
+        "Satu pohon sangat besar",
+        "Banyak tanaman kecil"
+      ]
+    },
+    {
+      "id": "WYR-0230",
+      "no": 230,
+      "concept": "wyr:visit-cave-or-canyon",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "nature",
+        "adventure"
+      ],
+      "prompt": "Tempat alam mana yang lebih ingin kamu jelajahi?",
+      "choices": [
+        "Gua yang dalam",
+        "Ngarai yang luas"
+      ]
+    },
+    {
+      "id": "WYR-0231",
+      "no": 231,
+      "concept": "wyr:pet-dog-or-cat",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Hewan peliharaan mana yang kamu pilih?",
+      "choices": [
+        "Anjing yang setia",
+        "Kucing yang mandiri"
+      ]
+    },
+    {
+      "id": "WYR-0232",
+      "no": 232,
+      "concept": "wyr:ride-horse-or-elephant",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kamu lebih ingin menunggangi apa?",
+      "choices": [
+        "Kuda yang cepat",
+        "Gajah yang besar"
+      ]
+    },
+    {
+      "id": "WYR-0233",
+      "no": 233,
+      "concept": "wyr:talk-to-birds-or-fish",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kalau bisa bicara dengan hewan, kamu pilih mana?",
+      "choices": [
+        "Burung",
+        "Ikan"
+      ]
+    },
+    {
+      "id": "WYR-0234",
+      "no": 234,
+      "concept": "wyr:be-panda-or-koala",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kamu lebih ingin jadi hewan apa sehari?",
+      "choices": [
+        "Panda yang santai",
+        "Koala yang mengantuk"
+      ]
+    },
+    {
+      "id": "WYR-0235",
+      "no": 235,
+      "concept": "wyr:see-lion-or-tiger",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Di alam liar dari jauh, kamu ingin melihat apa?",
+      "choices": [
+        "Singa",
+        "Harimau"
+      ]
+    },
+    {
+      "id": "WYR-0236",
+      "no": 236,
+      "concept": "wyr:pet-rabbit-or-hamster",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Hewan kecil mana yang lebih lucu menurutmu?",
+      "choices": [
+        "Kelinci bertelinga panjang",
+        "Hamster berpipi gembung"
+      ]
+    },
+    {
+      "id": "WYR-0237",
+      "no": 237,
+      "concept": "wyr:fly-like-eagle-or-swim-dolphin",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kamu lebih ingin bisa apa?",
+      "choices": [
+        "Terbang seperti elang",
+        "Berenang seperti lumba-lumba"
+      ]
+    },
+    {
+      "id": "WYR-0238",
+      "no": 238,
+      "concept": "wyr:feed-giraffe-or-penguin",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Di kebun binatang, kamu ingin memberi makan apa?",
+      "choices": [
+        "Jerapah yang tinggi",
+        "Penguin yang lucu"
+      ]
+    },
+    {
+      "id": "WYR-0239",
+      "no": 239,
+      "concept": "wyr:have-parrot-or-goldfish",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Di rumah, kamu lebih suka memelihara apa?",
+      "choices": [
+        "Burung beo yang bisa meniru suara",
+        "Ikan mas di akuarium"
+      ]
+    },
+    {
+      "id": "WYR-0240",
+      "no": 240,
+      "concept": "wyr:watch-butterflies-or-fireflies",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "animals",
+        "nature"
+      ],
+      "prompt": "Hewan mana yang ingin kamu lihat?",
+      "choices": [
+        "Kupu-kupu di taman bunga",
+        "Kunang-kunang di malam hari"
+      ]
+    },
+    {
+      "id": "WYR-0241",
+      "no": 241,
+      "concept": "wyr:be-fast-cheetah-or-strong-bear",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kekuatan hewan mana yang kamu inginkan?",
+      "choices": [
+        "Kecepatan cheetah",
+        "Kekuatan beruang"
+      ]
+    },
+    {
+      "id": "WYR-0242",
+      "no": 242,
+      "concept": "wyr:see-whale-or-shark",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals",
+        "ocean"
+      ],
+      "prompt": "Dari perahu, kamu ingin melihat apa?",
+      "choices": [
+        "Paus besar yang muncul",
+        "Hiu yang berenang lewat"
+      ]
+    },
+    {
+      "id": "WYR-0243",
+      "no": 243,
+      "concept": "wyr:help-turtle-or-bird",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kamu lebih ingin menolong hewan apa?",
+      "choices": [
+        "Membantu penyu kembali ke laut",
+        "Membantu burung belajar terbang"
+      ]
+    },
+    {
+      "id": "WYR-0244",
+      "no": 244,
+      "concept": "wyr:live-with-monkeys-or-penguins",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Seminggu tinggal dekat hewan mana yang lebih seru?",
+      "choices": [
+        "Monyet di hutan",
+        "Penguin di salju"
+      ]
+    },
+    {
+      "id": "WYR-0245",
+      "no": 245,
+      "concept": "wyr:hear-owl-or-wolf",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Suara malam mana yang lebih menarik?",
+      "choices": [
+        "Burung hantu berbunyi",
+        "Serigala melolong jauh"
+      ]
+    },
+    {
+      "id": "WYR-0246",
+      "no": 246,
+      "concept": "wyr:swim-ocean-or-pool",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Berenang lebih seru di mana?",
+      "choices": [
+        "Laut dengan ombak",
+        "Kolam renang yang tenang"
+      ]
+    },
+    {
+      "id": "WYR-0247",
+      "no": 247,
+      "concept": "wyr:build-sandcastle-or-collect-shells",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Di pantai, kamu lebih suka melakukan apa?",
+      "choices": [
+        "Membangun istana pasir",
+        "Mengumpulkan kerang"
+      ]
+    },
+    {
+      "id": "WYR-0248",
+      "no": 248,
+      "concept": "wyr:surf-or-snorkel",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "ocean",
+        "sports"
+      ],
+      "prompt": "Di laut, kamu lebih ingin mencoba apa?",
+      "choices": [
+        "Berselancar di ombak",
+        "Snorkeling melihat ikan"
+      ]
+    },
+    {
+      "id": "WYR-0249",
+      "no": 249,
+      "concept": "wyr:sail-boat-or-row-boat",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Kamu lebih suka berperahu dengan apa?",
+      "choices": [
+        "Perahu layar tertiup angin",
+        "Perahu dayung yang santai"
+      ]
+    },
+    {
+      "id": "WYR-0250",
+      "no": 250,
+      "concept": "wyr:see-coral-or-seaweed-forest",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Di bawah laut, kamu ingin melihat apa?",
+      "choices": [
+        "Terumbu karang warna-warni",
+        "Hutan rumput laut yang tinggi"
+      ]
+    },
+    {
+      "id": "WYR-0251",
+      "no": 251,
+      "concept": "wyr:live-lighthouse-or-beach-house",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "ocean",
+        "places"
+      ],
+      "prompt": "Tinggal di mana yang lebih menarik?",
+      "choices": [
+        "Mercusuar di tepi laut",
+        "Rumah pantai berpasir"
+      ]
+    },
+    {
+      "id": "WYR-0252",
+      "no": 252,
+      "concept": "wyr:deep-sea-or-shallow-reef",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Penjelajahan laut mana yang kamu pilih?",
+      "choices": [
+        "Laut dalam yang misterius",
+        "Terumbu dangkal yang cerah"
+      ]
+    },
+    {
+      "id": "WYR-0253",
+      "no": 253,
+      "concept": "wyr:find-pearl-or-message-bottle",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Di pantai, kamu lebih ingin menemukan apa?",
+      "choices": [
+        "Mutiara di dalam kerang",
+        "Botol berisi pesan lama"
+      ]
+    },
+    {
+      "id": "WYR-0254",
+      "no": 254,
+      "concept": "wyr:watch-waves-or-tide-pools",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Di tepi laut, kamu lebih suka mengamati apa?",
+      "choices": [
+        "Ombak besar bergulung",
+        "Kolam kecil di batu karang"
+      ]
+    },
+    {
+      "id": "WYR-0255",
+      "no": 255,
+      "concept": "wyr:swim-with-dolphins-or-turtles",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "ocean",
+        "animals"
+      ],
+      "prompt": "Berenang bersama hewan apa yang lebih seru?",
+      "choices": [
+        "Lumba-lumba yang lincah",
+        "Penyu yang tenang"
+      ]
+    },
+    {
+      "id": "WYR-0256",
+      "no": 256,
+      "concept": "wyr:fishing-boat-or-pier",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Memancing lebih enak dari mana?",
+      "choices": [
+        "Perahu di tengah laut",
+        "Dermaga di pinggir pantai"
+      ]
+    },
+    {
+      "id": "WYR-0257",
+      "no": 257,
+      "concept": "wyr:ocean-sunrise-or-moonlight",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "ocean"
+      ],
+      "prompt": "Laut terlihat lebih indah kapan?",
+      "choices": [
+        "Saat matahari terbit",
+        "Saat cahaya bulan memantul"
+      ]
+    },
+    {
+      "id": "WYR-0258",
+      "no": 258,
+      "concept": "wyr:summer-or-winter",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "seasons"
+      ],
+      "prompt": "Musim mana yang lebih kamu sukai?",
+      "choices": [
+        "Musim panas yang cerah",
+        "Musim dingin bersalju"
+      ]
+    },
+    {
+      "id": "WYR-0259",
+      "no": 259,
+      "concept": "wyr:spring-flowers-or-autumn-leaves",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "seasons"
+      ],
+      "prompt": "Pemandangan musim mana yang lebih indah?",
+      "choices": [
+        "Bunga musim semi bermekaran",
+        "Daun musim gugur warna-warni"
+      ]
+    },
+    {
+      "id": "WYR-0260",
+      "no": 260,
+      "concept": "wyr:play-snow-or-splash-rain",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "seasons"
+      ],
+      "prompt": "Bermain di luar lebih seru bagaimana?",
+      "choices": [
+        "Membuat manusia salju",
+        "Bermain cipratan air hujan"
+      ]
+    },
+    {
+      "id": "WYR-0261",
+      "no": 261,
+      "concept": "wyr:hot-chocolate-winter-or-lemonade-summer",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "seasons"
+      ],
+      "prompt": "Minuman musim mana yang kamu pilih?",
+      "choices": [
+        "Cokelat hangat di musim dingin",
+        "Es limun di musim panas"
+      ]
+    },
+    {
+      "id": "WYR-0262",
+      "no": 262,
+      "concept": "wyr:fly-kite-in-spring-or-collect-leaves-in-autumn",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "seasons",
+        "activities"
+      ],
+      "prompt": "Kegiatan musim mana yang lebih kamu sukai?",
+      "choices": [
+        "Menerbangkan layang-layang di musim semi",
+        "Mengumpulkan daun warna-warni di musim gugur"
+      ]
+    },
+    {
+      "id": "WYR-0263",
+      "no": 263,
+      "concept": "wyr:ski-or-ice-skate",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "seasons",
+        "sports"
+      ],
+      "prompt": "Olahraga musim dingin mana yang kamu coba?",
+      "choices": [
+        "Ski menuruni bukit salju",
+        "Seluncur es di danau beku"
+      ]
+    },
+    {
+      "id": "WYR-0264",
+      "no": 264,
+      "concept": "wyr:plant-flowers-in-spring-or-carve-pumpkin-in-autumn",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "seasons",
+        "activities"
+      ],
+      "prompt": "Kegiatan mana yang lebih seru menurutmu?",
+      "choices": [
+        "Menanam bunga di musim semi",
+        "Mengukir labu di musim gugur"
+      ]
+    },
+    {
+      "id": "WYR-0265",
+      "no": 265,
+      "concept": "wyr:wear-coat-or-tshirt-all-year",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "seasons"
+      ],
+      "prompt": "Kamu lebih memilih memakai apa sepanjang tahun?",
+      "choices": [
+        "Mantel tebal yang hangat",
+        "Kaos ringan yang sejuk"
+      ]
+    },
+    {
+      "id": "WYR-0266",
+      "no": 266,
+      "concept": "wyr:harvest-fruit-or-plant-seeds",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "seasons",
+        "nature"
+      ],
+      "prompt": "Kegiatan kebun mana yang lebih memuaskan?",
+      "choices": [
+        "Memanen buah matang",
+        "Menanam benih baru"
+      ]
+    },
+    {
+      "id": "WYR-0267",
+      "no": 267,
+      "concept": "wyr:long-day-or-long-night",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "seasons"
+      ],
+      "prompt": "Kamu lebih suka hari yang bagaimana?",
+      "choices": [
+        "Siang sangat panjang",
+        "Malam sangat panjang"
+      ]
+    },
+    {
+      "id": "WYR-0268",
+      "no": 268,
+      "concept": "wyr:first-snow-or-first-flower",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "seasons"
+      ],
+      "prompt": "Momen mana yang lebih membahagiakan?",
+      "choices": [
+        "Salju pertama turun",
+        "Bunga pertama mekar"
+      ]
+    },
+    {
+      "id": "WYR-0269",
+      "no": 269,
+      "concept": "wyr:play-soccer-or-basketball",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Olahraga bola mana yang kamu pilih?",
+      "choices": [
+        "Sepak bola",
+        "Bola basket"
+      ]
+    },
+    {
+      "id": "WYR-0270",
+      "no": 270,
+      "concept": "wyr:run-fast-or-jump-high",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Kemampuan olahraga mana yang kamu inginkan?",
+      "choices": [
+        "Lari sangat cepat",
+        "Melompat sangat tinggi"
+      ]
+    },
+    {
+      "id": "WYR-0271",
+      "no": 271,
+      "concept": "wyr:swim-race-or-bike-race",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Lomba mana yang lebih ingin kamu ikuti?",
+      "choices": [
+        "Lomba renang",
+        "Lomba sepeda"
+      ]
+    },
+    {
+      "id": "WYR-0272",
+      "no": 272,
+      "concept": "wyr:play-tennis-or-badminton",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Kamu lebih suka bermain apa?",
+      "choices": [
+        "Tenis",
+        "Bulu tangkis"
+      ]
+    },
+    {
+      "id": "WYR-0273",
+      "no": 273,
+      "concept": "wyr:team-sport-or-solo-sport",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Kamu lebih suka olahraga seperti apa?",
+      "choices": [
+        "Bersama tim",
+        "Sendirian"
+      ]
+    },
+    {
+      "id": "WYR-0274",
+      "no": 274,
+      "concept": "wyr:climb-mountain-or-run-marathon",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "sports",
+        "adventure"
+      ],
+      "prompt": "Tantangan mana yang lebih ingin kamu selesaikan?",
+      "choices": [
+        "Mendaki gunung tinggi",
+        "Berlari maraton jauh"
+      ]
+    },
+    {
+      "id": "WYR-0275",
+      "no": 275,
+      "concept": "wyr:skateboard-or-roller-skates",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Kamu lebih ingin belajar apa?",
+      "choices": [
+        "Skateboard",
+        "Sepatu roda"
+      ]
+    },
+    {
+      "id": "WYR-0276",
+      "no": 276,
+      "concept": "wyr:watch-olympics-summer-or-winter",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "seasons"
+      ],
+      "prompt": "Olimpiade musim apa yang lebih suka kamu tonton?",
+      "choices": [
+        "Olimpiade musim panas",
+        "Olimpiade musim dingin"
+      ]
+    },
+    {
+      "id": "WYR-0277",
+      "no": 277,
+      "concept": "wyr:play-volleyball-beach-or-indoor",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "ocean"
+      ],
+      "prompt": "Bermain voli lebih seru di mana?",
+      "choices": [
+        "Pantai berpasir",
+        "Lapangan dalam ruangan"
+      ]
+    },
+    {
+      "id": "WYR-0278",
+      "no": 278,
+      "concept": "wyr:archery-or-fencing",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Olahraga mana yang terlihat lebih keren?",
+      "choices": [
+        "Memanah",
+        "Anggar"
+      ]
+    },
+    {
+      "id": "WYR-0279",
+      "no": 279,
+      "concept": "wyr:yoga-sunrise-or-dance-music",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Gerakan pagi mana yang kamu pilih?",
+      "choices": [
+        "Yoga saat matahari terbit",
+        "Menari mengikuti musik"
+      ]
+    },
+    {
+      "id": "WYR-0280",
+      "no": 280,
+      "concept": "wyr:win-gold-medal-or-break-record",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Prestasi mana yang lebih membanggakan?",
+      "choices": [
+        "Memenangkan medali emas",
+        "Memecahkan rekor dunia"
+      ]
+    },
+    {
+      "id": "WYR-0281",
+      "no": 281,
+      "concept": "wyr:ride-bike-hill-or-flat",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Bersepeda lebih seru di mana?",
+      "choices": [
+        "Jalan berbukit menantang",
+        "Jalan datar yang santai"
+      ]
+    },
+    {
+      "id": "WYR-0282",
+      "no": 282,
+      "concept": "wyr:gymnastics-or-martial-arts",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "sports"
+      ],
+      "prompt": "Kamu lebih ingin mahir apa?",
+      "choices": [
+        "Senam yang lentur",
+        "Bela diri yang disiplin"
+      ]
+    },
+    {
+      "id": "WYR-0283",
+      "no": 283,
+      "concept": "wyr:treasure-map-or-secret-cave",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Misi petualangan mana yang lebih menarik?",
+      "choices": [
+        "Mengikuti peta harta karun",
+        "Menemukan gua rahasia"
+      ]
+    },
+    {
+      "id": "WYR-0284",
+      "no": 284,
+      "concept": "wyr:zip-line-or-bridge-crossing",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Kamu lebih berani mencoba apa?",
+      "choices": [
+        "Meluncur dengan zip line",
+        "Menyeberangi jembatan gantung"
+      ]
+    },
+    {
+      "id": "WYR-0285",
+      "no": 285,
+      "concept": "wyr:camp-forest-or-desert-night",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "adventure",
+        "nature"
+      ],
+      "prompt": "Berkemah semalam lebih seru di mana?",
+      "choices": [
+        "Hutan yang rindang",
+        "Gurun di bawah bintang"
+      ]
+    },
+    {
+      "id": "WYR-0286",
+      "no": 286,
+      "concept": "wyr:explore-jungle-or-iceberg",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Lanskap ekstrem mana yang lebih ingin kamu jelajahi?",
+      "choices": [
+        "Hutan rimba yang lebat",
+        "Gunung es besar bersama penguin"
+      ]
+    },
+    {
+      "id": "WYR-0287",
+      "no": 287,
+      "concept": "wyr:rafting-river-or-kayak-lake",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "adventure",
+        "sports"
+      ],
+      "prompt": "Kamu lebih ingin mencoba apa?",
+      "choices": [
+        "Arung jeram di sungai deras",
+        "Kayak santai di danau"
+      ]
+    },
+    {
+      "id": "WYR-0288",
+      "no": 288,
+      "concept": "wyr:find-waterfall-or-hidden-beach",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "adventure",
+        "nature"
+      ],
+      "prompt": "Penemuan mana yang lebih menyenangkan?",
+      "choices": [
+        "Air terjun tersembunyi",
+        "Pantai tersembunyi"
+      ]
+    },
+    {
+      "id": "WYR-0289",
+      "no": 289,
+      "concept": "wyr:climb-volcano-or-dive-reef",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Petualangan besar mana yang kamu pilih?",
+      "choices": [
+        "Mendaki gunung berapi",
+        "Menyelam di terumbu karang"
+      ]
+    },
+    {
+      "id": "WYR-0290",
+      "no": 290,
+      "concept": "wyr:sleep-under-stars-or-in-treehouse",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Tidur di mana yang lebih seru?",
+      "choices": [
+        "Di bawah bintang-bintang",
+        "Di rumah pohon"
+      ]
+    },
+    {
+      "id": "WYR-0291",
+      "no": 291,
+      "concept": "wyr:hot-air-desert-or-cold-mountain-adventure",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "adventure"
+      ],
+      "prompt": "Petualangan ekstrem mana yang kamu pilih?",
+      "choices": [
+        "Panas di gurun pasir",
+        "Dingin di puncak gunung"
+      ]
+    },
+    {
+      "id": "WYR-0292",
+      "no": 292,
+      "concept": "wyr:live-big-city-or-small-village",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "places"
+      ],
+      "prompt": "Kamu lebih suka tinggal di kota atau desa?",
+      "choices": [
+        "Kota besar yang ramai",
+        "Desa kecil yang tenang"
+      ]
+    },
+    {
+      "id": "WYR-0293",
+      "no": 293,
+      "concept": "wyr:house-by-lake-or-on-hill",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "places"
+      ],
+      "prompt": "Rumah impianmu terletak di mana?",
+      "choices": [
+        "Di tepi danau",
+        "Di atas bukit"
+      ]
+    },
+    {
+      "id": "WYR-0294",
+      "no": 294,
+      "concept": "wyr:reading-corner-or-game-room",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Di rumah, kamu lebih memilih punya apa?",
+      "choices": [
+        "Sudut membaca yang tenang",
+        "Ruang bermain yang seru"
+      ]
+    },
+    {
+      "id": "WYR-0295",
+      "no": 295,
+      "concept": "wyr:house-with-fireplace-or-house-with-pool",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "home"
+      ],
+      "prompt": "Rumah impianmu punya apa?",
+      "choices": [
+        "Perapian yang hangat",
+        "Kolam renang kecil"
+      ]
+    },
+    {
+      "id": "WYR-0296",
+      "no": 296,
+      "concept": "wyr:live-near-library-or-near-sports-field",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "location"
+      ],
+      "prompt": "Rumahmu lebih dekat ke mana?",
+      "choices": [
+        "Perpustakaan yang tenang",
+        "Lapangan olahraga yang ramai"
+      ]
+    },
+    {
+      "id": "WYR-0297",
+      "no": 297,
+      "concept": "wyr:live-island-or-mainland",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "places",
+        "ocean"
+      ],
+      "prompt": "Kamu lebih suka tinggal di pulau atau daratan?",
+      "choices": [
+        "Pulau kecil yang tenang dikelilingi laut",
+        "Daratan luas yang terhubung ke mana-mana"
+      ]
+    },
+    {
+      "id": "WYR-0298",
+      "no": 298,
+      "concept": "wyr:cabin-woods-or-cottage-garden",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "places",
+        "nature"
+      ],
+      "prompt": "Tempat tinggal mana yang lebih nyaman?",
+      "choices": [
+        "Kabin kayu di hutan",
+        "Pondok kecil di tengah taman"
+      ]
+    },
+    {
+      "id": "WYR-0299",
+      "no": 299,
+      "concept": "wyr:live-near-school-or-near-beach",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "places"
+      ],
+      "prompt": "Kamu lebih ingin rumah dekat apa?",
+      "choices": [
+        "Sekolah atau tempat kerja",
+        "Pantai untuk bersantai"
+      ]
+    },
+    {
+      "id": "WYR-0300",
+      "no": 300,
+      "concept": "wyr:house-windows-sea-or-mountain",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "places"
+      ],
+      "prompt": "Dari jendela rumah, kamu ingin melihat apa?",
+      "choices": [
+        "Laut yang luas",
+        "Gunung yang megah"
+      ]
+    },
+    {
+      "id": "WYR-0301",
+      "no": 301,
+      "concept": "wyr:money-now-or-double-later",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "money",
+        "choice"
+      ],
+      "prompt": "Mending dapat Rp50 juta sekarang atau Rp100 juta lima tahun lagi?",
+      "choices": [
+        "Rp50 juta sekarang",
+        "Rp100 juta lima tahun lagi"
+      ]
+    },
+    {
+      "id": "WYR-0302",
+      "no": 302,
+      "concept": "wyr:free-phone-or-free-internet",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "technology",
+        "phone",
+        "internet"
+      ],
+      "prompt": "Mending dapat ponsel flagship gratis tiap tahun atau internet super cepat gratis seumur hidup?",
+      "choices": [
+        "Ponsel flagship gratis tiap tahun",
+        "Internet super cepat gratis seumur hidup"
+      ]
+    },
+    {
+      "id": "WYR-0303",
+      "no": 303,
+      "concept": "wyr:famous-online-or-rich-private",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fame",
+        "money"
+      ],
+      "prompt": "Mending terkenal di internet dengan penghasilan yang nyaman atau kaya raya tapi tidak ada yang kenal?",
+      "choices": [
+        "Terkenal dengan penghasilan nyaman",
+        "Kaya tapi tidak dikenal"
+      ]
+    },
+    {
+      "id": "WYR-0304",
+      "no": 304,
+      "concept": "wyr:master-instrument-or-language",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "talent",
+        "skill"
+      ],
+      "prompt": "Mending langsung mahir memainkan alat musik apa pun atau lancar bicara lima bahasa?",
+      "choices": [
+        "Mahir alat musik apa pun",
+        "Lancar lima bahasa"
+      ]
+    },
+    {
+      "id": "WYR-0305",
+      "no": 305,
+      "concept": "wyr:no-phone-week-or-no-internet-month",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "phone",
+        "internet"
+      ],
+      "prompt": "Mending tidak pakai ponsel selama seminggu tetapi boleh internetan di komputer, atau ponsel hanya untuk telepon dan pesan tanpa internet selama sebulan?",
+      "choices": [
+        "Tanpa ponsel seminggu, internet di komputer boleh",
+        "Ponsel tanpa internet sebulan"
+      ]
+    },
+    {
+      "id": "WYR-0306",
+      "no": 306,
+      "concept": "wyr:always-lucky-small-or-rare-big-win",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "luck",
+        "money"
+      ],
+      "prompt": "Mending selalu beruntung dalam hal kecil atau sekali menang hadiah Rp1 miliar lalu biasa saja?",
+      "choices": [
+        "Selalu beruntung hal kecil",
+        "Sekali menang Rp1 miliar"
+      ]
+    },
+    {
+      "id": "WYR-0307",
+      "no": 307,
+      "concept": "wyr:sing-beautifully-or-dance-amazingly",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "talent",
+        "skill"
+      ],
+      "prompt": "Mending punya suara menyanyi yang indah atau kemampuan menari yang luar biasa?",
+      "choices": [
+        "Suara menyanyi indah",
+        "Menari luar biasa"
+      ]
+    },
+    {
+      "id": "WYR-0308",
+      "no": 308,
+      "concept": "wyr:unlimited-data-or-unlimited-battery",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "technology",
+        "phone"
+      ],
+      "prompt": "Mending ponselmu punya kuota tanpa batas atau baterai yang tidak pernah habis?",
+      "choices": [
+        "Kuota tanpa batas",
+        "Baterai tidak pernah habis"
+      ]
+    },
+    {
+      "id": "WYR-0309",
+      "no": 309,
+      "concept": "wyr:talk-to-strangers-or-perform-crowd",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "social",
+        "fame"
+      ],
+      "prompt": "Mending ngobrol dengan orang asing tiap hari atau tampil di depan seribu orang sekali?",
+      "choices": [
+        "Ngobrol orang asing tiap hari",
+        "Tampil di depan seribu orang"
+      ]
+    },
+    {
+      "id": "WYR-0310",
+      "no": 310,
+      "concept": "wyr:win-lottery-share-or-earn-alone",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "money",
+        "social"
+      ],
+      "prompt": "Mending menang undian Rp500 juta yang dibagi rata dengan sembilan kerabat atau dapat Rp100 juta untuk dirimu sendiri?",
+      "choices": [
+        "Menang Rp500 juta dibagi rata",
+        "Rp100 juta untuk sendiri"
+      ]
+    },
+    {
+      "id": "WYR-0311",
+      "no": 311,
+      "concept": "wyr:know-exact-time-or-exact-direction",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "skill",
+        "everyday"
+      ],
+      "prompt": "Mending selalu tahu jam tepat tanpa melihat jam atau selalu tahu arah mata angin tanpa kompas?",
+      "choices": [
+        "Selalu tahu jam tepat",
+        "Selalu tahu arah mata angin"
+      ]
+    },
+    {
+      "id": "WYR-0312",
+      "no": 312,
+      "concept": "wyr:viral-video-or-best-selling-book",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fame",
+        "internet"
+      ],
+      "prompt": "Mending membuat satu video yang viral di seluruh dunia atau menulis buku yang jadi best seller?",
+      "choices": [
+        "Video viral dunia",
+        "Buku best seller"
+      ]
+    },
+    {
+      "id": "WYR-0313",
+      "no": 313,
+      "concept": "wyr:personal-chef-or-personal-driver",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "home",
+        "choice"
+      ],
+      "prompt": "Mending punya koki pribadi di rumah atau sopir pribadi yang siap mengantar ke mana pun?",
+      "choices": [
+        "Koki pribadi",
+        "Sopir pribadi"
+      ]
+    },
+    {
+      "id": "WYR-0314",
+      "no": 314,
+      "concept": "wyr:always-find-money-or-always-find-parking",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "luck",
+        "money"
+      ],
+      "prompt": "Mending menemukan uang Rp20 ribu di jalan setiap hari atau selalu dapat tempat parkir paling dekat?",
+      "choices": [
+        "Menemukan Rp20 ribu setiap hari",
+        "Selalu dapat parkir terdekat"
+      ]
+    },
+    {
+      "id": "WYR-0315",
+      "no": 315,
+      "concept": "wyr:best-friend-rich-or-many-friends",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "social",
+        "money"
+      ],
+      "prompt": "Mending punya satu sahabat yang sangat kaya dan royal atau banyak teman yang selalu siap membantu?",
+      "choices": [
+        "Satu sahabat kaya dan royal",
+        "Banyak teman siap membantu"
+      ]
+    },
+    {
+      "id": "WYR-0316",
+      "no": 316,
+      "concept": "wyr:code-any-app-or-fix-any-gadget",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "skill"
+      ],
+      "prompt": "Mending bisa membuat aplikasi apa pun atau bisa memperbaiki gadget apa pun?",
+      "choices": [
+        "Membuat aplikasi apa pun",
+        "Memperbaiki gadget apa pun"
+      ]
+    },
+    {
+      "id": "WYR-0317",
+      "no": 317,
+      "concept": "wyr:double-salary-or-half-work-hours",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "money",
+        "social"
+      ],
+      "prompt": "Mending gaji dua kali lipat dengan jam kerja sama atau gaji sama tapi jam kerja setengahnya?",
+      "choices": [
+        "Gaji dua kali lipat",
+        "Jam kerja setengahnya"
+      ]
+    },
+    {
+      "id": "WYR-0318",
+      "no": 318,
+      "concept": "wyr:know-everyones-name-or-never-forget-face",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "social",
+        "skill"
+      ],
+      "prompt": "Mending selalu ingat nama semua orang atau tidak pernah lupa wajah seseorang?",
+      "choices": [
+        "Selalu ingat nama",
+        "Tidak pernah lupa wajah"
+      ]
+    },
+    {
+      "id": "WYR-0319",
+      "no": 319,
+      "concept": "wyr:phone-controls-everything-or-voice-controls-phone",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "technology",
+        "phone"
+      ],
+      "prompt": "Mending ponselmu bisa mengendalikan semua alat di rumah saat kamu di rumah, atau ponselmu bisa dikendalikan dengan suara dari mana pun tanpa tangan?",
+      "choices": [
+        "Ponsel kendalikan semua alat di rumah",
+        "Ponsel dikendalikan suara dari mana pun"
+      ]
+    },
+    {
+      "id": "WYR-0320",
+      "no": 320,
+      "concept": "wyr:lucky-dice-or-lucky-coin",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "luck"
+      ],
+      "prompt": "Mending punya dadu keberuntungan yang selalu memberi hasil bagus dalam permainan atau koin keberuntungan yang selalu menunjukkan pilihan lebih baik untuk keputusan sulit?",
+      "choices": [
+        "Dadu keberuntungan untuk permainan",
+        "Koin penunjuk pilihan lebih baik"
+      ]
+    },
+    {
+      "id": "WYR-0321",
+      "no": 321,
+      "concept": "wyr:draw-perfectly-or-write-beautifully",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "talent",
+        "skill"
+      ],
+      "prompt": "Mending bisa menggambar apa pun dengan sempurna atau menulis cerita yang sangat indah?",
+      "choices": [
+        "Menggambar sempurna",
+        "Menulis cerita indah"
+      ]
+    },
+    {
+      "id": "WYR-0322",
+      "no": 322,
+      "concept": "wyr:meet-celebrity-or-become-celebrity-friend",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "fame",
+        "social"
+      ],
+      "prompt": "Mending menghabiskan sehari penuh bersama idola favoritmu atau berteman dekat dengan selebritas yang tinggal jauh dan jarang bertemu?",
+      "choices": [
+        "Sehari penuh bersama idola favorit",
+        "Berteman dengan selebritas yang tinggal jauh"
+      ]
+    },
+    {
+      "id": "WYR-0323",
+      "no": 323,
+      "concept": "wyr:free-shopping-spree-or-free-travel-year",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "money",
+        "luck"
+      ],
+      "prompt": "Mending belanja gratis senilai Rp100 juta dalam satu jam atau jalan-jalan gratis selama setahun dengan anggaran sederhana?",
+      "choices": [
+        "Belanja gratis Rp100 juta satu jam",
+        "Jalan-jalan gratis setahun anggaran sederhana"
+      ]
+    },
+    {
+      "id": "WYR-0324",
+      "no": 324,
+      "concept": "wyr:group-chat-admin-or-party-host",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "social",
+        "internet"
+      ],
+      "prompt": "Mending jadi admin grup chat ramai yang bisa mengatur aturan, atau jadi tuan rumah pesta seru yang menanggung biaya dan bersih-bersihnya?",
+      "choices": [
+        "Admin grup chat yang mengatur aturan",
+        "Tuan rumah pesta yang menanggung biaya"
+      ]
+    },
+    {
+      "id": "WYR-0325",
+      "no": 325,
+      "concept": "wyr:instant-translate-or-instant-directions",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "technology",
+        "skill"
+      ],
+      "prompt": "Mending ponselmu menerjemahkan semua bahasa secara langsung atau selalu menunjukkan jalan tercepat ke mana pun?",
+      "choices": [
+        "Terjemahan langsung semua bahasa",
+        "Jalan tercepat ke mana pun"
+      ]
+    },
+    {
+      "id": "WYR-0326",
+      "no": 326,
+      "concept": "wyr:win-contest-skill-or-win-raffle-luck",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "luck",
+        "talent"
+      ],
+      "prompt": "Dengan hadiah yang sama, mending menang lomba karena kemampuanmu atau menang undian karena keberuntungan?",
+      "choices": [
+        "Menang lomba karena kemampuan",
+        "Menang undian karena keberuntungan"
+      ]
+    },
+    {
+      "id": "WYR-0327",
+      "no": 327,
+      "concept": "wyr:save-all-money-or-invest-all-money",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 3,
+      "tags": [
+        "money"
+      ],
+      "prompt": "Mending menabung semua uang tambahanmu dengan aman atau menginvestasikan semuanya untuk peluang hasil besar?",
+      "choices": [
+        "Menabung dengan aman",
+        "Investasi peluang besar"
+      ]
+    },
+    {
+      "id": "WYR-0328",
+      "no": 328,
+      "concept": "wyr:know-all-song-lyrics-or-all-movie-quotes",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 2,
+      "tags": [
+        "memory",
+        "entertainment"
+      ],
+      "prompt": "Mending hafal lirik semua lagu yang pernah kamu dengar atau hafal semua kutipan film yang pernah kamu tonton?",
+      "choices": [
+        "Hafal semua lirik lagu",
+        "Hafal semua kutipan film"
+      ]
+    },
+    {
+      "id": "WYR-0329",
+      "no": 329,
+      "concept": "wyr:perfect-typing-or-perfect-listening",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "skill",
+        "technology"
+      ],
+      "prompt": "Mending mengetik secepat pikiranmu tanpa salah atau selalu mendengarkan orang lain dengan sangat baik?",
+      "choices": [
+        "Mengetik secepat pikiran tanpa salah",
+        "Mendengarkan dengan sangat baik"
+      ]
+    },
+    {
+      "id": "WYR-0330",
+      "no": 330,
+      "concept": "wyr:always-on-time-or-always-first-in-line",
+      "category": "would-you-rather",
+      "type": "poll",
+      "difficulty": 1,
+      "tags": [
+        "luck",
+        "social"
+      ],
+      "prompt": "Mending selalu datang tepat waktu atau selalu jadi orang pertama dalam antrean apa pun?",
+      "choices": [
+        "Selalu tepat waktu",
+        "Selalu pertama dalam antrean apa pun"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6438 @@
+{
+  "locale": "id",
+  "category": "true-or-false",
+  "version": "1.0.0",
+  "count": 300,
+  "items": [
+    {
+      "id": "TOF-0001",
+      "no": 1,
+      "concept": "statement:water-boils-100-degrees-celsius-sea-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Air mendidih pada 100 derajat Celsius di permukaan laut.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Itu titik didih air di permukaan laut."
+    },
+    {
+      "id": "TOF-0002",
+      "no": 2,
+      "concept": "statement:ice-heavier-same-volume-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Es lebih berat daripada air dengan volume sama.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Es lebih ringan sehingga mengapung."
+    },
+    {
+      "id": "TOF-0003",
+      "no": 3,
+      "concept": "statement:earth-orbits-sun-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Bumi mengelilingi Matahari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Satu putaran memakan waktu sekitar satu tahun."
+    },
+    {
+      "id": "TOF-0004",
+      "no": 4,
+      "concept": "statement:moon-planet-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Bulan adalah sebuah planet.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bulan adalah satelit alami Bumi."
+    },
+    {
+      "id": "TOF-0005",
+      "no": 5,
+      "concept": "statement:group-wolves-called-pack-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Sekelompok serigala disebut kawanan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Serigala biasanya hidup dan berburu dalam kawanan."
+    },
+    {
+      "id": "TOF-0006",
+      "no": 6,
+      "concept": "statement:bats-blind-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Kelelawar itu buta.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kelelawar bisa melihat, dan banyak kelelawar juga memakai ekolokasi untuk bernavigasi dan berburu."
+    },
+    {
+      "id": "TOF-0007",
+      "no": 7,
+      "concept": "statement:amazon-rainforest-south-america-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Hutan hujan Amazon berada di Amerika Selatan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Sebagian besar wilayahnya berada di Brasil."
+    },
+    {
+      "id": "TOF-0008",
+      "no": 8,
+      "concept": "statement:nile-river-south-america-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Sungai Nil berada di Amerika Selatan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sungai Nil berada di Afrika."
+    },
+    {
+      "id": "TOF-0009",
+      "no": 9,
+      "concept": "statement:femur-longest-human-bone-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Tulang paha adalah tulang terpanjang manusia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Tulang paha disebut femur."
+    },
+    {
+      "id": "TOF-0010",
+      "no": 10,
+      "concept": "statement:humans-only-use-ten-percent-brains-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Manusia hanya memakai sepuluh persen otaknya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Itu mitos, hampir semua bagian otak aktif."
+    },
+    {
+      "id": "TOF-0011",
+      "no": 11,
+      "concept": "statement:potatoes-originated-andes-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kentang berasal dari Pegunungan Andes.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kentang pertama kali dibudidayakan di Amerika Selatan."
+    },
+    {
+      "id": "TOF-0012",
+      "no": 12,
+      "concept": "statement:strawberries-grow-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Stroberi tumbuh di pohon.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Stroberi tumbuh pada tanaman rendah dekat tanah."
+    },
+    {
+      "id": "TOF-0013",
+      "no": 13,
+      "concept": "statement:roman-empire-once-ruled-lands-around-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Kekaisaran Romawi pernah menguasai wilayah di sekitar Laut Mediterania.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Wilayahnya mengelilingi sebagian besar laut itu."
+    },
+    {
+      "id": "TOF-0014",
+      "no": 14,
+      "concept": "statement:pyramids-giza-built-during-roman-empire-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Piramida Giza dibangun pada masa Kekaisaran Romawi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Piramida Giza dibangun sekitar 4.500 tahun lalu."
+    },
+    {
+      "id": "TOF-0015",
+      "no": 15,
+      "concept": "statement:salt-dissolves-faster-warm-water-cold-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Garam larut lebih cepat di air hangat daripada di air dingin.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Panas mempercepat proses pelarutan."
+    },
+    {
+      "id": "TOF-0016",
+      "no": 16,
+      "concept": "statement:lightning-never-strikes-same-place-twice-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Petir tidak pernah menyambar tempat yang sama dua kali.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Petir bisa menyambar tempat sama berulang kali."
+    },
+    {
+      "id": "TOF-0017",
+      "no": 17,
+      "concept": "statement:elephants-pick-up-objects-trunks-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Gajah dapat mengambil benda dengan belalainya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Belalai bekerja seperti tangan yang menggenggam."
+    },
+    {
+      "id": "TOF-0018",
+      "no": 18,
+      "concept": "statement:sharks-mammals-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Ikan hiu adalah mamalia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Hiu adalah ikan bertulang rawan."
+    },
+    {
+      "id": "TOF-0019",
+      "no": 19,
+      "concept": "statement:saturn-prominent-rings-made-mostly-ice-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Saturnus memiliki cincin mencolok yang sebagian besar terbuat dari partikel es.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Cincin itu juga mengandung batuan dan debu."
+    },
+    {
+      "id": "TOF-0020",
+      "no": 20,
+      "concept": "statement:sun-orbits-earth-every-day-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Matahari mengelilingi Bumi setiap hari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Rotasi Bumi membuat Matahari tampak bergerak."
+    },
+    {
+      "id": "TOF-0021",
+      "no": 21,
+      "concept": "statement:mount-bromo-east-java-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Gunung Bromo berada di Jawa Timur.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Gunung itu berada di kawasan Tengger."
+    },
+    {
+      "id": "TOF-0022",
+      "no": 22,
+      "concept": "statement:capital-australia-sydney-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Ibu kota Australia adalah Sydney.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Ibu kota Australia adalah Canberra."
+    },
+    {
+      "id": "TOF-0023",
+      "no": 23,
+      "concept": "statement:human-heart-four-chambers-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Jantung manusia memiliki empat ruang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Dua serambi dan dua bilik."
+    },
+    {
+      "id": "TOF-0024",
+      "no": 24,
+      "concept": "statement:hair-keeps-growing-after-person-dies-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Rambut terus tumbuh setelah seseorang meninggal.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kulit menyusut sehingga rambut tampak lebih panjang."
+    },
+    {
+      "id": "TOF-0025",
+      "no": 25,
+      "concept": "statement:www-stands-world-wide-web-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "WWW adalah singkatan dari World Wide Web.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Itu kepanjangan resminya."
+    },
+    {
+      "id": "TOF-0026",
+      "no": 26,
+      "concept": "statement:internet-world-wide-web-exactly-same-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Internet dan World Wide Web persis sama.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Web adalah layanan di atas internet."
+    },
+    {
+      "id": "TOF-0027",
+      "no": 27,
+      "concept": "statement:soccer-team-fields-eleven-players-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "Tim sepak bola menurunkan sebelas pemain.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Termasuk penjaga gawang."
+    },
+    {
+      "id": "TOF-0028",
+      "no": 28,
+      "concept": "statement:first-modern-olympics-held-rome-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "Olimpiade modern pertama diadakan di Roma.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Olimpiade modern pertama di Athena pada 1896."
+    },
+    {
+      "id": "TOF-0029",
+      "no": 29,
+      "concept": "statement:chemical-symbol-gold-au-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Simbol kimia emas adalah Au.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Au berasal dari aurum, kata Latin untuk emas."
+    },
+    {
+      "id": "TOF-0030",
+      "no": 30,
+      "concept": "statement:pure-water-excellent-conductor-electricity-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Air murni adalah penghantar listrik yang sangat baik.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Zat terlarut yang membuat air menghantar."
+    },
+    {
+      "id": "TOF-0031",
+      "no": 31,
+      "concept": "statement:male-seahorses-carry-babies-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Kuda laut jantan yang mengandung anaknya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Jantan menyimpan telur di kantong khusus."
+    },
+    {
+      "id": "TOF-0032",
+      "no": 32,
+      "concept": "statement:frogs-reptiles-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Katak adalah reptil.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Katak adalah amfibi."
+    },
+    {
+      "id": "TOF-0033",
+      "no": 33,
+      "concept": "statement:tofu-made-soybeans-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Tahu dibuat dari kedelai.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Tahu adalah susu kedelai yang digumpalkan lalu dicetak."
+    },
+    {
+      "id": "TOF-0034",
+      "no": 34,
+      "concept": "statement:sushi-always-means-raw-fish-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Sushi selalu berarti ikan mentah.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sushi adalah nasi berbumbu cuka, isiannya bisa matang."
+    },
+    {
+      "id": "TOF-0035",
+      "no": 35,
+      "concept": "statement:first-human-moon-landing-1969-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Pendaratan manusia pertama di Bulan terjadi pada 1969.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Apollo 11 mendarat pada 20 Juli 1969."
+    },
+    {
+      "id": "TOF-0036",
+      "no": 36,
+      "concept": "statement:world-war-ii-ended-1940-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Perang Dunia II berakhir pada 1940.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Perang Dunia II berakhir pada 1945."
+    },
+    {
+      "id": "TOF-0037",
+      "no": 37,
+      "concept": "statement:group-of-owls-parliament-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal",
+        "language"
+      ],
+      "prompt": "Sekelompok burung hantu disebut parliament dalam bahasa Inggris.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Parliament adalah kata benda kolektif tradisional untuk burung hantu."
+    },
+    {
+      "id": "TOF-0038",
+      "no": 38,
+      "concept": "statement:africa-smallest-continent-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Afrika adalah benua terkecil di dunia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Afrika benua terbesar kedua setelah Asia."
+    },
+    {
+      "id": "TOF-0039",
+      "no": 39,
+      "concept": "statement:estimated-number-stars-observable-universe-outnumbers-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Perkiraan jumlah bintang di alam semesta teramati melebihi butiran pasir di pantai Bumi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Perkiraan jumlah bintang di alam semesta teramati jauh lebih banyak daripada butiran pasir di pantai Bumi."
+    },
+    {
+      "id": "TOF-0040",
+      "no": 40,
+      "concept": "statement:venus-closest-sun-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Venus adalah planet terdekat dengan Matahari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Merkurius yang terdekat dengan Matahari."
+    },
+    {
+      "id": "TOF-0041",
+      "no": 41,
+      "concept": "statement:tongue-taste-umami-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Lidah dapat merasakan umami.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Umami adalah rasa dasar kelima."
+    },
+    {
+      "id": "TOF-0042",
+      "no": 42,
+      "concept": "statement:humans-exactly-five-senses-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Manusia hanya memiliki tepat lima indra.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Ada indra keseimbangan dan posisi tubuh juga."
+    },
+    {
+      "id": "TOF-0043",
+      "no": 43,
+      "concept": "statement:diamond-form-carbon-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Intan adalah salah satu bentuk karbon.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Atom karbonnya membentuk kristal yang keras."
+    },
+    {
+      "id": "TOF-0044",
+      "no": 44,
+      "concept": "statement:all-metals-magnetic-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Semua logam bersifat magnetis.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Banyak logam, seperti tembaga dan aluminium, tidak tertarik oleh magnet biasa."
+    },
+    {
+      "id": "TOF-0045",
+      "no": 45,
+      "concept": "statement:some-tortoises-live-over-hundred-years-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Beberapa kura-kura hidup lebih dari seratus tahun.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kura-kura raksasa berumur sangat panjang."
+    },
+    {
+      "id": "TOF-0046",
+      "no": 46,
+      "concept": "statement:koalas-bears-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Koala adalah beruang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Koala adalah marsupial."
+    },
+    {
+      "id": "TOF-0047",
+      "no": 47,
+      "concept": "statement:qr-codes-store-web-addresses-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Kode QR dapat menyimpan alamat web.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Memindainya dapat membuka halaman yang ditautkan."
+    },
+    {
+      "id": "TOF-0048",
+      "no": 48,
+      "concept": "statement:airplane-mode-turns-phone-off-forever-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Mode pesawat mematikan ponsel selamanya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Mode pesawat hanya mematikan radio nirkabel sementara."
+    },
+    {
+      "id": "TOF-0049",
+      "no": 49,
+      "concept": "statement:marathon-about-42-kilometers-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "Maraton berjarak sekitar 42 kilometer.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Jarak resminya 42,195 kilometer."
+    },
+    {
+      "id": "TOF-0050",
+      "no": 50,
+      "concept": "statement:chess-king-moves-like-knight-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "sport"
+      ],
+      "prompt": "Dalam catur, raja bergerak seperti kuda.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Raja bergerak satu petak ke segala arah, kecuali saat rokade, ketika raja bergerak dua petak ke samping."
+    },
+    {
+      "id": "TOF-0051",
+      "no": 51,
+      "concept": "statement:bamboo-is-a-grass-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plant"
+      ],
+      "prompt": "Bambu adalah jenis rumput.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Meskipun batangnya berkayu, bambu termasuk keluarga rumput."
+    },
+    {
+      "id": "TOF-0052",
+      "no": 52,
+      "concept": "statement:borobudur-built-under-dutch-colonial-rule-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Borobudur dibangun pada masa penjajahan Belanda.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Borobudur dibangun abad ke-8 sampai ke-9."
+    },
+    {
+      "id": "TOF-0053",
+      "no": 53,
+      "concept": "statement:lake-toba-north-sumatra-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Danau Toba berada di Sumatera Utara.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Danau Toba danau vulkanik besar."
+    },
+    {
+      "id": "TOF-0054",
+      "no": 54,
+      "concept": "statement:java-indonesia-s-largest-island-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Jawa adalah pulau terbesar di Indonesia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kalimantan dan Papua lebih besar dari Jawa."
+    },
+    {
+      "id": "TOF-0055",
+      "no": 55,
+      "concept": "statement:dna-double-helix-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "science"
+      ],
+      "prompt": "DNA berbentuk heliks ganda.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Strukturnya seperti tangga berpilin."
+    },
+    {
+      "id": "TOF-0056",
+      "no": 56,
+      "concept": "statement:atoms-mostly-solid-matter-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Atom sebagian besar berisi materi padat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Atom sebagian besar ruang kosong."
+    },
+    {
+      "id": "TOF-0057",
+      "no": 57,
+      "concept": "statement:cheetah-fastest-land-animal-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Cheetah adalah hewan darat tercepat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Cheetah sangat cepat jarak pendek."
+    },
+    {
+      "id": "TOF-0058",
+      "no": 58,
+      "concept": "statement:ostriches-fly-long-distances-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Burung unta bisa terbang jarak jauh.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Burung unta tidak bisa terbang."
+    },
+    {
+      "id": "TOF-0059",
+      "no": 59,
+      "concept": "statement:coffee-comes-coffee-fruit-seeds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kopi berasal dari biji buah kopi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Biji kopi di dalam buah ceri kopi."
+    },
+    {
+      "id": "TOF-0060",
+      "no": 60,
+      "concept": "statement:peanuts-grow-peanut-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food"
+      ],
+      "prompt": "Kacang tanah tumbuh di pohon kacang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Polong kacang tanah berkembang di bawah tanah."
+    },
+    {
+      "id": "TOF-0061",
+      "no": 61,
+      "concept": "statement:mercury-year-shorter-earth-year-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Satu tahun Merkurius lebih pendek dari satu tahun Bumi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Merkurius mengelilingi Matahari sekitar 88 hari."
+    },
+    {
+      "id": "TOF-0062",
+      "no": 62,
+      "concept": "statement:shooting-stars-real-falling-stars-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Bintang jatuh adalah bintang sungguhan yang jatuh.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bintang jatuh adalah meteor yang terbakar."
+    },
+    {
+      "id": "TOF-0063",
+      "no": 63,
+      "concept": "statement:human-brain-mostly-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Otak manusia sebagian besar air.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Sekitar tiga perempat otak adalah air."
+    },
+    {
+      "id": "TOF-0064",
+      "no": 64,
+      "concept": "statement:human-blood-blue-before-meeting-oxygen-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "body"
+      ],
+      "prompt": "Darah manusia berwarna biru sebelum terkena oksigen.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Darah selalu merah."
+    },
+    {
+      "id": "TOF-0065",
+      "no": 65,
+      "concept": "statement:long-unique-passwords-safer-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Kata sandi panjang dan unik lebih aman.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Panjang dan unik sulit ditebak."
+    },
+    {
+      "id": "TOF-0066",
+      "no": 66,
+      "concept": "statement:emptying-trash-always-erases-data-forever-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "tech"
+      ],
+      "prompt": "Mengosongkan keranjang sampah selalu menghapus data selamanya saat itu juga.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Data bisa dipulihkan sampai ditimpa."
+    },
+    {
+      "id": "TOF-0067",
+      "no": 67,
+      "concept": "statement:helium-lighter-air-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Helium lebih ringan daripada udara.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Itulah sebabnya balon helium melayang ke atas."
+    },
+    {
+      "id": "TOF-0068",
+      "no": 68,
+      "concept": "statement:glass-liquid-flowing-old-windows-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Kaca adalah cairan yang mengalir di jendela tua.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kaca padatan amorf."
+    },
+    {
+      "id": "TOF-0069",
+      "no": 69,
+      "concept": "statement:axolotls-regrow-body-parts-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Axolotl dapat menumbuhkan kembali bagian tubuh.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Axolotl meregenerasi kaki dan ekor."
+    },
+    {
+      "id": "TOF-0070",
+      "no": 70,
+      "concept": "statement:bats-closely-related-house-mice-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "animal"
+      ],
+      "prompt": "Kelelawar berkerabat dekat dengan tikus rumah.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kelelawar bukan pengerat."
+    },
+    {
+      "id": "TOF-0071",
+      "no": 71,
+      "concept": "statement:sumerian-cuneiform-among-oldest-writing-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Tulisan paku Sumeria termasuk tulisan tertua.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Berasal dari Mesopotamia kuno."
+    },
+    {
+      "id": "TOF-0072",
+      "no": 72,
+      "concept": "statement:cleopatra-lived-closer-pyramids-building-today-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Kleopatra hidup lebih dekat ke pembangunan piramida daripada ke masa kini.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Piramida dibangun jauh sebelum masa Kleopatra."
+    },
+    {
+      "id": "TOF-0073",
+      "no": 73,
+      "concept": "statement:russia-spans-europe-asia-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Rusia membentang di Eropa dan Asia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Rusia melewati Pegunungan Ural."
+    },
+    {
+      "id": "TOF-0074",
+      "no": 74,
+      "concept": "statement:all-iceland-ice-covered-all-year-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Seluruh Islandia tertutup es sepanjang tahun.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Islandia punya musim panas hijau."
+    },
+    {
+      "id": "TOF-0075",
+      "no": 75,
+      "concept": "statement:light-year-unit-distance-not-time-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Tahun cahaya adalah satuan jarak, bukan waktu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Itu adalah jarak yang ditempuh cahaya dalam satu tahun."
+    },
+    {
+      "id": "TOF-0076",
+      "no": 76,
+      "concept": "statement:mars-thicker-atmosphere-earth-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "space"
+      ],
+      "prompt": "Mars memiliki atmosfer yang lebih tebal daripada Bumi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Atmosfer Mars jauh lebih tipis daripada atmosfer Bumi."
+    },
+    {
+      "id": "TOF-0077",
+      "no": 77,
+      "concept": "statement:water-triple-point-three-states-balance-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Air punya titik tripel tempat tiga wujud seimbang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Padat, cair, dan gas seimbang di titik itu."
+    },
+    {
+      "id": "TOF-0078",
+      "no": 78,
+      "concept": "statement:vacuum-heavy-objects-always-fall-faster-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 5,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Di ruang hampa benda berat selalu jatuh lebih cepat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Percepatan jatuhnya sama tanpa hambatan udara."
+    },
+    {
+      "id": "TOF-0079",
+      "no": 79,
+      "concept": "statement:evaporation-happens-liquid-water-becomes-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Penguapan terjadi ketika air cair menjadi uap air.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Uap itu lalu bercampur ke udara."
+    },
+    {
+      "id": "TOF-0080",
+      "no": 80,
+      "concept": "statement:bacteria-larger-human-cells-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "science"
+      ],
+      "prompt": "Bakteri lebih besar daripada sel manusia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bakteri jauh lebih kecil daripada sel manusia."
+    },
+    {
+      "id": "TOF-0081",
+      "no": 81,
+      "concept": "statement:venus-spins-backward-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Venus berputar berlawanan arah dengan kebanyakan planet.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Putarannya retrograde dibandingkan kebanyakan planet lain."
+    },
+    {
+      "id": "TOF-0082",
+      "no": 82,
+      "concept": "statement:bamboo-is-grass-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Bambu adalah sejenis rumput.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Sebagian bambu tumbuh tinggi dan berkayu, tetapi termasuk keluarga rumput."
+    },
+    {
+      "id": "TOF-0083",
+      "no": 83,
+      "concept": "statement:antarctica-is-desert-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Antarktika dianggap sebagai gurun.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Curah hujannya sangat sedikit, meskipun tertutup es."
+    },
+    {
+      "id": "TOF-0084",
+      "no": 84,
+      "concept": "statement:moon-has-moonquakes-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Bulan mengalami gempa bulan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Instrumen yang ditinggalkan misi Apollo mendeteksi guncangan di dalam Bulan."
+    },
+    {
+      "id": "TOF-0085",
+      "no": 85,
+      "concept": "statement:sharks-older-than-trees-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Hiu muncul di Bumi sebelum pohon.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Nenek moyang hiu hidup ratusan juta tahun lalu, sebelum hutan pertama."
+    },
+    {
+      "id": "TOF-0086",
+      "no": 86,
+      "concept": "statement:flamingo-group-flamboyance-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Sekelompok flamingo dapat disebut flamboyance.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Itu adalah salah satu nama kolektif tradisional untuk burung tersebut."
+    },
+    {
+      "id": "TOF-0087",
+      "no": 87,
+      "concept": "statement:scotland-national-animal-unicorn-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Hewan nasional Skotlandia adalah unicorn.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Makhluk mitologis itu telah lama muncul dalam lambang Skotlandia."
+    },
+    {
+      "id": "TOF-0088",
+      "no": 88,
+      "concept": "statement:oxford-older-than-aztec-empire-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Pengajaran di Oxford dimulai sebelum Kekaisaran Aztek didirikan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pengajaran di sana tercatat sejak 1096, sedangkan Kekaisaran Aztek terbentuk pada 1428."
+    },
+    {
+      "id": "TOF-0089",
+      "no": 89,
+      "concept": "statement:nintendo-founded-1889-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Nintendo didirikan pada tahun 1889.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Awalnya perusahaan itu membuat kartu remi buatan tangan, jauh sebelum permainan video."
+    },
+    {
+      "id": "TOF-0090",
+      "no": 90,
+      "concept": "statement:eiffel-tower-grows-summer-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Menara Eiffel dapat menjadi sedikit lebih tinggi pada panas musim panas.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Besinya memuai saat menghangat, menambah beberapa sentimeter."
+    },
+    {
+      "id": "TOF-0091",
+      "no": 91,
+      "concept": "statement:goldfish-three-second-memory-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Ikan mas hanya memiliki ingatan tiga detik.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Ikan mas dapat mengingat sesuatu selama berminggu-minggu atau lebih lama."
+    },
+    {
+      "id": "TOF-0092",
+      "no": 92,
+      "concept": "statement:bulls-angered-by-red-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Banteng menjadi marah karena membenci warna merah.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Banteng terutama bereaksi terhadap gerakan; warna merah bukan pemicunya."
+    },
+    {
+      "id": "TOF-0093",
+      "no": 93,
+      "concept": "statement:swallow-spiders-sleep-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Orang secara rutin menelan laba-laba saat tidur.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Tidak ada bukti untuk klaim populer ini."
+    },
+    {
+      "id": "TOF-0094",
+      "no": 94,
+      "concept": "statement:einstein-failed-school-math-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Albert Einstein gagal dalam matematika di sekolah.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Ia unggul dalam matematika sejak usia muda."
+    },
+    {
+      "id": "TOF-0095",
+      "no": 95,
+      "concept": "statement:chameleon-mainly-camouflage-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Bunglon berubah warna terutama untuk menyatu dengan latar apa pun.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bunglon tidak bisa menyamai latar apa pun; perubahan warnanya terutama untuk komunikasi dan mengatur suhu, sedangkan kamuflasenya terbatas."
+    },
+    {
+      "id": "TOF-0096",
+      "no": 96,
+      "concept": "statement:ostrich-buries-head-sand-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Burung unta mengubur kepalanya di pasir saat ketakutan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Burung unta mungkin merendahkan kepala atau merawat telur di sarang tanah, tetapi tidak mengubur kepalanya."
+    },
+    {
+      "id": "TOF-0097",
+      "no": 97,
+      "concept": "statement:bananas-grow-on-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Pisang tumbuh di pohon.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Tanaman pisang adalah herba raksasa, bukan pohon."
+    },
+    {
+      "id": "TOF-0098",
+      "no": 98,
+      "concept": "statement:carrots-give-night-vision-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Makan wortel memberi manusia penglihatan malam yang luar biasa kuat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Vitamin A membantu penglihatan normal, tetapi wortel tambahan tidak menciptakan penglihatan super."
+    },
+    {
+      "id": "TOF-0099",
+      "no": 99,
+      "concept": "statement:sharks-never-get-cancer-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Hiu tidak pernah terkena kanker.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Tumor telah didokumentasikan pada hiu."
+    },
+    {
+      "id": "TOF-0100",
+      "no": 100,
+      "concept": "statement:houseflies-live-one-day-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "statement"
+      ],
+      "prompt": "Lalat rumah hanya hidup selama satu hari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Lalat rumah dewasa biasanya hidup selama beberapa minggu."
+    },
+    {
+      "id": "TOF-0101",
+      "no": 101,
+      "concept": "statement:komodo-dragons-native-indonesia-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Komodo berasal dari Indonesia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Di alam liar, komodo hanya ditemukan di beberapa pulau di Indonesia, seperti Komodo, Rinca, dan Flores."
+    },
+    {
+      "id": "TOF-0102",
+      "no": 102,
+      "concept": "statement:polar-bears-live-antarctica-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals",
+        "earth"
+      ],
+      "prompt": "Beruang kutub liar hidup di Antarktika.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Beruang kutub hidup di Arktik di utara, sedangkan Antarktika tidak memiliki beruang kutub."
+    },
+    {
+      "id": "TOF-0103",
+      "no": 103,
+      "concept": "statement:cats-five-front-toes-four-back-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kebanyakan kucing memiliki lima jari di tiap kaki depan dan empat jari di tiap kaki belakang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Itu pola jari yang umum pada kucing, meski kucing polidaktil bisa memiliki jari tambahan."
+    },
+    {
+      "id": "TOF-0104",
+      "no": 104,
+      "concept": "statement:dogs-see-only-black-white-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Anjing hanya bisa melihat warna hitam dan putih.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Anjing bisa melihat beberapa warna, terutama biru dan kuning, tetapi tidak sebanyak manusia."
+    },
+    {
+      "id": "TOF-0105",
+      "no": 105,
+      "concept": "statement:sesame-seeds-grow-in-pods-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Biji wijen tumbuh di dalam polong tanaman wijen.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Polong biji tanaman itu terbuka saat matang dan melepaskan bijinya."
+    },
+    {
+      "id": "TOF-0106",
+      "no": 106,
+      "concept": "statement:all-snakes-venomous-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Semua ular berbisa.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kebanyakan spesies ular tidak berbisa."
+    },
+    {
+      "id": "TOF-0107",
+      "no": 107,
+      "concept": "statement:horses-cannot-vomit-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kuda umumnya tidak bisa muntah.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Anatomi saluran pencernaan kuda membuat muntah hampir mustahil."
+    },
+    {
+      "id": "TOF-0108",
+      "no": 108,
+      "concept": "statement:tigers-native-africa-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Harimau secara alami hidup di Afrika.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Harimau liar berasal dari Asia, bukan Afrika."
+    },
+    {
+      "id": "TOF-0109",
+      "no": 109,
+      "concept": "statement:group-zebras-dazzle-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Dalam bahasa Inggris, sekelompok zebra dapat disebut dazzle.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Dazzle adalah salah satu kata kolektif bahasa Inggris untuk sekelompok zebra."
+    },
+    {
+      "id": "TOF-0110",
+      "no": 110,
+      "concept": "statement:camel-humps-store-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Punuk unta menyimpan air.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Punuk unta menyimpan lemak, bukan air."
+    },
+    {
+      "id": "TOF-0111",
+      "no": 111,
+      "concept": "statement:aye-aye-long-middle-finger-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Aye-aye memakai jari tengahnya yang sangat panjang untuk mengeluarkan serangga dari kayu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Jari tengah aye-aye yang ramping membantunya mencongkel larva dan serangga dari lubang kayu."
+    },
+    {
+      "id": "TOF-0112",
+      "no": 112,
+      "concept": "statement:centipedes-exactly-100-legs-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Lipan selalu memiliki tepat 100 kaki.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Jumlah kaki lipan berbeda-beda menurut spesies dan tidak selalu 100."
+    },
+    {
+      "id": "TOF-0113",
+      "no": 113,
+      "concept": "statement:butterflies-taste-feet-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kupu-kupu merasakan rasa dengan kakinya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Sensor rasa di kaki membantu kupu-kupu mengenali tanaman."
+    },
+    {
+      "id": "TOF-0114",
+      "no": 114,
+      "concept": "statement:fireflies-are-flies-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kunang-kunang adalah lalat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kunang-kunang adalah kumbang, bukan lalat sejati."
+    },
+    {
+      "id": "TOF-0115",
+      "no": 115,
+      "concept": "statement:snow-leopards-cannot-roar-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Macan tutul salju tidak bisa mengaum.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Macan tutul salju bisa mendengkur dan mengeluarkan suara lain, tetapi tidak mengaum."
+    },
+    {
+      "id": "TOF-0116",
+      "no": 116,
+      "concept": "statement:female-peafowl-larger-tail-fans-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Burung merak betina memiliki kipas ekor yang lebih besar dan berwarna-warni daripada jantan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Jantanlah yang memiliki kipas ekor besar berwarna-warni; betina lebih kusam."
+    },
+    {
+      "id": "TOF-0117",
+      "no": 117,
+      "concept": "statement:raspberry-many-drupelets-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Raspberry tersusun dari banyak drupelet kecil yang menyatu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Setiap butir kecilnya adalah drupelet dengan biji mungil di dalamnya."
+    },
+    {
+      "id": "TOF-0118",
+      "no": 118,
+      "concept": "statement:turtles-leave-shells-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Kura-kura bisa keluar dari cangkangnya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Cangkang kura-kura menyatu dengan tulang rusuk dan tulang belakangnya."
+    },
+    {
+      "id": "TOF-0119",
+      "no": 119,
+      "concept": "statement:earthworms-breathe-skin-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Cacing tanah bernapas melalui kulitnya yang lembap.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Oksigen masuk melalui kulit cacing tanah yang lembap."
+    },
+    {
+      "id": "TOF-0120",
+      "no": 120,
+      "concept": "statement:hedgehogs-shoot-quills-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "animals"
+      ],
+      "prompt": "Landak susu menembakkan durinya ke penyerang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Duri landak susu tetap menempel dan tidak bisa ditembakkan."
+    },
+    {
+      "id": "TOF-0121",
+      "no": 121,
+      "concept": "statement:venus-flytrap-traps-insects-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Tanaman perangkap lalat Venus menjebak serangga.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Daunnya menutup menjebak serangga yang menyentuh rambut pemicu di dalamnya."
+    },
+    {
+      "id": "TOF-0122",
+      "no": 122,
+      "concept": "statement:mushrooms-are-plants-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "nature",
+        "food-science"
+      ],
+      "prompt": "Jamur adalah tumbuhan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Jamur termasuk fungi, bukan tumbuhan."
+    },
+    {
+      "id": "TOF-0123",
+      "no": 123,
+      "concept": "statement:some-bamboo-flower-after-decades-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Beberapa jenis bambu baru berbunga setelah puluhan tahun.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Beberapa spesies bambu menunggu puluhan tahun sebelum berbunga untuk pertama dan satu-satunya kalinya."
+    },
+    {
+      "id": "TOF-0124",
+      "no": 124,
+      "concept": "statement:pine-cones-are-fruits-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Kerucut pinus adalah buah.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Pinus adalah tumbuhan berbiji terbuka dan tidak menghasilkan buah sejati; bijinya ada di kerucut."
+    },
+    {
+      "id": "TOF-0125",
+      "no": 125,
+      "concept": "statement:cacti-store-water-stems-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Kaktus menyimpan air terutama di batangnya yang tebal.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Batang kaktus yang tebal menyimpan air untuk masa kering."
+    },
+    {
+      "id": "TOF-0126",
+      "no": 126,
+      "concept": "statement:adult-sunflowers-follow-sun-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Bunga matahari dewasa mengikuti Matahari melintasi langit setiap hari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Tanaman muda mengikuti Matahari, tetapi bunga dewasa biasanya menghadap ke timur."
+    },
+    {
+      "id": "TOF-0127",
+      "no": 127,
+      "concept": "statement:rafflesia-parasite-host-vine-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Tanaman rafflesia hidup sebagai parasit pada tanaman merambat inangnya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Rafflesia mengambil nutrisi dari tanaman merambat inangnya dan tidak membuat makanannya sendiri."
+    },
+    {
+      "id": "TOF-0128",
+      "no": 128,
+      "concept": "statement:mosses-produce-flowers-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants"
+      ],
+      "prompt": "Lumut menghasilkan bunga.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Lumut tidak berbunga atau berbiji; lumut berkembang biak dengan spora."
+    },
+    {
+      "id": "TOF-0129",
+      "no": 129,
+      "concept": "statement:giant-sequoias-largest-volume-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "nature"
+      ],
+      "prompt": "Pohon sequoia raksasa termasuk pohon terbesar di dunia menurut volume batangnya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Sequoia raksasa bisa memiliki volume batang terbesar di antara pohon yang hidup."
+    },
+    {
+      "id": "TOF-0130",
+      "no": 130,
+      "concept": "statement:seaweed-flowering-plant-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "nature"
+      ],
+      "prompt": "Rumput laut adalah tumbuhan berbunga.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Rumput laut adalah alga dan tidak menghasilkan bunga."
+    },
+    {
+      "id": "TOF-0131",
+      "no": 131,
+      "concept": "statement:cinnamon-inner-bark-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Kayu manis berasal dari kulit bagian dalam batang pohon.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Rempah kayu manis dibuat dari kulit dalam yang dikeringkan dan menggulung."
+    },
+    {
+      "id": "TOF-0132",
+      "no": 132,
+      "concept": "statement:saffron-from-roots-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Safron berasal dari akar bunga krokus.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Safron berasal dari kepala putik bunga krokus, bukan akarnya."
+    },
+    {
+      "id": "TOF-0133",
+      "no": 133,
+      "concept": "statement:cloves-dried-flower-buds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Cengkih adalah kuncup bunga yang dikeringkan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Cengkih dipanen sebagai kuncup bunga lalu dikeringkan."
+    },
+    {
+      "id": "TOF-0134",
+      "no": 134,
+      "concept": "statement:ginger-is-root-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Jahe adalah akar.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bagian jahe yang dimakan adalah rimpang, yaitu batang bawah tanah, bukan akar sejati."
+    },
+    {
+      "id": "TOF-0135",
+      "no": 135,
+      "concept": "statement:pineapple-many-flowers-fused-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Buah nanas terbentuk dari banyak bunga yang menyatu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Nanas adalah buah majemuk yang terbentuk dari banyak bunga yang menyatu."
+    },
+    {
+      "id": "TOF-0136",
+      "no": 136,
+      "concept": "statement:pineapples-grow-trees-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "plants",
+        "food-science"
+      ],
+      "prompt": "Nanas tumbuh di pohon.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Nanas tumbuh pada tanaman rendah di tanah, bukan di pohon."
+    },
+    {
+      "id": "TOF-0137",
+      "no": 137,
+      "concept": "statement:popcorn-steam-pressure-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Berondong jagung meletus karena tekanan uap di dalam biji jagung.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Air di dalam biji berubah menjadi uap dan tekanannya membuat biji meletus."
+    },
+    {
+      "id": "TOF-0138",
+      "no": 138,
+      "concept": "statement:five-second-rule-safe-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Makanan yang jatuh aman dimakan jika diambil dalam lima detik.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bakteri dapat berpindah ke makanan yang jatuh dengan segera, jadi mengambilnya dengan cepat tidak membuatnya aman."
+    },
+    {
+      "id": "TOF-0139",
+      "no": 139,
+      "concept": "statement:yeast-fungus-bread-rise-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Ragi adalah fungi yang membantu adonan roti mengembang dengan menghasilkan karbon dioksida.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Ragi adalah fungi; ragi menghasilkan gelembung karbon dioksida yang membuat adonan mengembang."
+    },
+    {
+      "id": "TOF-0140",
+      "no": 140,
+      "concept": "statement:searing-meat-seals-juices-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Memanggang permukaan daging dengan panas tinggi menyegel cairannya di dalam.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Memanggang memberi rasa gurih kecokelatan, tetapi tidak menyegel cairan."
+    },
+    {
+      "id": "TOF-0141",
+      "no": 141,
+      "concept": "statement:lecithin-mayonnaise-emulsifier-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Lesitin dalam kuning telur membantu minyak dan air tetap tercampur dalam mayones.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Lesitin bekerja sebagai pengemulsi yang membantu minyak dan air tetap tercampur dalam mayones."
+    },
+    {
+      "id": "TOF-0142",
+      "no": 142,
+      "concept": "statement:microwaves-make-food-radioactive-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Oven gelombang mikro membuat makanan menjadi radioaktif.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Gelombang mikro adalah radiasi nonpengion dan tidak membuat makanan radioaktif."
+    },
+    {
+      "id": "TOF-0143",
+      "no": 143,
+      "concept": "statement:baking-soda-acid-carbon-dioxide-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Soda kue yang bertemu asam melepaskan karbon dioksida.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Saat soda kue bertemu asam, soda kue melepaskan karbon dioksida, dan gas itu membantu adonan mengembang."
+    },
+    {
+      "id": "TOF-0144",
+      "no": 144,
+      "concept": "statement:baking-soda-powder-same-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Soda kue dan baking powder adalah bahan yang persis sama.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Baking powder sudah mengandung asam, sedangkan soda kue memerlukan bahan asam lain."
+    },
+    {
+      "id": "TOF-0145",
+      "no": 145,
+      "concept": "statement:agar-from-seaweed-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Agar-agar dibuat dari rumput laut.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Agar-agar diekstrak dari alga merah."
+    },
+    {
+      "id": "TOF-0146",
+      "no": 146,
+      "concept": "statement:gelatin-made-plants-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Gelatin dibuat dari tumbuhan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Gelatin dibuat dari kolagen hewan."
+    },
+    {
+      "id": "TOF-0147",
+      "no": 147,
+      "concept": "statement:papaya-papain-tenderizes-meat-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food-science",
+        "plants"
+      ],
+      "prompt": "Pepaya mengandung enzim papain yang dapat mengempukkan daging.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pepaya mengandung papain, enzim yang memecah sebagian protein daging dan mengempukkannya."
+    },
+    {
+      "id": "TOF-0148",
+      "no": 148,
+      "concept": "statement:brown-eggs-more-nutritious-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Telur berkulit cokelat selalu lebih bergizi daripada telur berkulit putih.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Warna kulit telur terutama ditentukan ras ayam; gizinya lebih dipengaruhi pakan."
+    },
+    {
+      "id": "TOF-0149",
+      "no": 149,
+      "concept": "statement:salt-preserves-drawing-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Garam dapat mengawetkan makanan dengan menarik air keluar.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Garam menarik air keluar dari makanan dan membuat air kurang tersedia bagi banyak mikroba, sehingga membantu mengawetkannya."
+    },
+    {
+      "id": "TOF-0150",
+      "no": 150,
+      "concept": "statement:alcohol-cooks-off-completely-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food-science"
+      ],
+      "prompt": "Alkohol selalu hilang sepenuhnya saat dimasak.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sebagian alkohol bisa tetap ada, tergantung waktu dan cara memasak."
+    },
+    {
+      "id": "TOF-0151",
+      "no": 151,
+      "concept": "statement:adult-humans-32-teeth-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Orang dewasa biasanya memiliki 32 gigi, termasuk gigi bungsu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Jumlah itu termasuk empat gigi bungsu, jika semuanya tumbuh."
+    },
+    {
+      "id": "TOF-0152",
+      "no": 152,
+      "concept": "statement:tongue-separate-taste-zones-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Lidah memiliki zona terpisah yang masing-masing hanya bisa merasakan satu rasa.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Semua bagian lidah yang memiliki kuncup pengecap dapat merasakan rasa-rasa dasar."
+    },
+    {
+      "id": "TOF-0153",
+      "no": 153,
+      "concept": "statement:peanuts-are-legumes-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Kacang tanah adalah legum, bukan kacang sejati.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kacang tanah tumbuh dalam polong dan termasuk keluarga legum bersama buncis dan kacang polong."
+    },
+    {
+      "id": "TOF-0154",
+      "no": 154,
+      "concept": "statement:shaving-hair-thicker-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Mencukur rambut membuatnya tumbuh kembali lebih tebal.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Ujung rambut yang terpotong terasa lebih kasar, tetapi ketebalan rambut tidak berubah."
+    },
+    {
+      "id": "TOF-0155",
+      "no": 155,
+      "concept": "statement:babies-born-more-bones-than-adults-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Bayi lahir dengan tulang yang lebih banyak daripada orang dewasa.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Bayi lahir dengan sekitar 300 tulang, dan banyak di antaranya menyatu saat tumbuh dewasa."
+    },
+    {
+      "id": "TOF-0156",
+      "no": 156,
+      "concept": "statement:most-heat-lost-through-head-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Manusia kehilangan sebagian besar panas tubuh melalui kepala.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kehilangan panas sebanding dengan permukaan kulit yang terbuka; kepala tidak istimewa dalam hal itu."
+    },
+    {
+      "id": "TOF-0157",
+      "no": 157,
+      "concept": "statement:tongue-print-unique-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Penelitian menunjukkan sidik lidah berbeda-beda pada setiap orang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Penelitian tentang bentuk dan pola permukaan lidah menemukan perbedaan antarindividu."
+    },
+    {
+      "id": "TOF-0158",
+      "no": 158,
+      "concept": "statement:knuckle-cracking-causes-arthritis-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Membunyikan buku jari terbukti menyebabkan radang sendi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Penelitian tidak menemukan hubungan sebab-akibat antara membunyikan buku jari dan radang sendi."
+    },
+    {
+      "id": "TOF-0159",
+      "no": 159,
+      "concept": "statement:gallbladder-stores-bile-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Kantong empedu menyimpan empedu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Empedu dibuat di hati dan disimpan di kantong empedu."
+    },
+    {
+      "id": "TOF-0160",
+      "no": 160,
+      "concept": "statement:antibiotics-cure-viruses-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Antibiotik menyembuhkan infeksi virus.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Antibiotik melawan bakteri, bukan virus."
+    },
+    {
+      "id": "TOF-0161",
+      "no": 161,
+      "concept": "statement:left-lung-smaller-than-right-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Paru-paru kiri manusia sedikit lebih kecil daripada paru-paru kanan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Paru-paru kiri sedikit lebih kecil daripada paru-paru kanan karena memberi ruang bagi jantung di sisi kiri dada."
+    },
+    {
+      "id": "TOF-0162",
+      "no": 162,
+      "concept": "statement:swallowed-gum-seven-years-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body",
+        "food-science"
+      ],
+      "prompt": "Permen karet yang tertelan tinggal di lambung selama tujuh tahun.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Permen karet tidak dicerna, tetapi biasanya melewati saluran pencernaan dan keluar bersama kotoran."
+    },
+    {
+      "id": "TOF-0163",
+      "no": 163,
+      "concept": "statement:saliva-amylase-breaks-starch-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body",
+        "food-science"
+      ],
+      "prompt": "Air liur mengandung amilase yang mulai memecah pati.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Air liur mengandung amilase, sehingga pencernaan pati sudah dimulai di mulut."
+    },
+    {
+      "id": "TOF-0164",
+      "no": 164,
+      "concept": "statement:left-brained-logical-right-creative-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Orang yang dominan otak kiri bersifat logis, sedangkan yang dominan otak kanan bersifat kreatif.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kedua belahan otak bekerja sama; kepribadian tidak terbagi sesederhana itu."
+    },
+    {
+      "id": "TOF-0165",
+      "no": 165,
+      "concept": "statement:right-lung-three-lobes-left-two-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Paru-paru kanan memiliki tiga lobus dan paru-paru kiri memiliki dua lobus.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Paru-paru kanan memiliki tiga lobus, sedangkan paru-paru kiri yang lebih kecil memiliki dua lobus."
+    },
+    {
+      "id": "TOF-0166",
+      "no": 166,
+      "concept": "statement:heart-entirely-left-chest-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Jantung terletak sepenuhnya di sisi kiri dada.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Jantung berada di tengah dada dan miring ke kiri."
+    },
+    {
+      "id": "TOF-0167",
+      "no": 167,
+      "concept": "statement:avocado-botanically-berry-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Secara botani, alpukat adalah buah beri berbiji satu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Buah berdagingnya berkembang dari satu bakal buah dan berisi satu biji besar."
+    },
+    {
+      "id": "TOF-0168",
+      "no": 168,
+      "concept": "statement:pores-open-close-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Pori-pori kulit membuka dan menutup saat terkena air panas atau dingin.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Pori-pori tidak memiliki otot untuk membuka dan menutup."
+    },
+    {
+      "id": "TOF-0169",
+      "no": 169,
+      "concept": "statement:fingernails-grow-faster-toenails-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Kuku jari tangan biasanya tumbuh lebih cepat daripada kuku jari kaki.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kuku tangan umumnya tumbuh sekitar dua kali lebih cepat daripada kuku kaki."
+    },
+    {
+      "id": "TOF-0170",
+      "no": 170,
+      "concept": "statement:teeth-are-bones-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "human-body"
+      ],
+      "prompt": "Gigi adalah tulang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Gigi terbuat dari enamel, dentin, dan pulpa, bukan jaringan tulang."
+    },
+    {
+      "id": "TOF-0171",
+      "no": 171,
+      "concept": "statement:tectonic-plates-move-slowly-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Lempeng tektonik Bumi bergerak perlahan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Lempeng tektonik Bumi bergerak hanya beberapa sentimeter per tahun, tetapi gerakannya dapat menyebabkan gempa dan membentuk pegunungan selama waktu yang sangat lama."
+    },
+    {
+      "id": "TOF-0172",
+      "no": 172,
+      "concept": "statement:arctic-is-continent-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Arktik adalah sebuah benua.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Arktik adalah samudra yang sebagian tertutup es laut dan dikelilingi daratan."
+    },
+    {
+      "id": "TOF-0173",
+      "no": 173,
+      "concept": "statement:magma-called-lava-surface-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Magma disebut lava setelah mencapai permukaan Bumi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Magma berada di bawah tanah, sedangkan lava adalah magma yang keluar ke permukaan."
+    },
+    {
+      "id": "TOF-0174",
+      "no": 174,
+      "concept": "statement:icebergs-mostly-above-water-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Sebagian besar gunung es berada di atas permukaan air.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sekitar sembilan persepuluh volume gunung es berada di bawah air."
+    },
+    {
+      "id": "TOF-0175",
+      "no": 175,
+      "concept": "statement:fog-cloud-near-ground-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Kabut adalah awan yang berada di dekat permukaan tanah.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kabut terbentuk dari tetesan air kecil yang melayang dekat tanah."
+    },
+    {
+      "id": "TOF-0176",
+      "no": 176,
+      "concept": "statement:raindrops-tear-shaped-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Tetesan hujan berbentuk seperti air mata.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Tetesan hujan kecil hampir bulat dan yang besar menjadi pipih di bagian bawah."
+    },
+    {
+      "id": "TOF-0177",
+      "no": 177,
+      "concept": "statement:hail-layers-thunderstorm-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Batu hujan es membesar saat lapisan es bertambah di dalam awan badai petir.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Arus udara naik yang kuat dapat membawa batu es naik turun sambil menambah lapisan es."
+    },
+    {
+      "id": "TOF-0178",
+      "no": 178,
+      "concept": "statement:clouds-weigh-almost-nothing-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Awan hampir tidak memiliki berat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Tetesan air dalam satu awan kumulus dapat berjumlah ratusan ton."
+    },
+    {
+      "id": "TOF-0179",
+      "no": 179,
+      "concept": "statement:petrichor-smell-after-rain-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Bau tanah setelah hujan punya nama khusus, yaitu petrichor.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Petrichor adalah nama untuk aroma khas yang muncul saat hujan membasahi tanah kering."
+    },
+    {
+      "id": "TOF-0180",
+      "no": 180,
+      "concept": "statement:rubber-tires-protect-lightning-car-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Ban karet adalah pelindung utama penumpang mobil dari petir.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bodi logam mobil menghantarkan arus petir mengelilingi penumpang."
+    },
+    {
+      "id": "TOF-0181",
+      "no": 181,
+      "concept": "statement:hurricanes-warm-ocean-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "earth"
+      ],
+      "prompt": "Badai hurikan terbentuk di atas air laut yang hangat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Badai hurikan terbentuk di atas air laut hangat, yang memberi energinya."
+    },
+    {
+      "id": "TOF-0182",
+      "no": 182,
+      "concept": "statement:open-windows-safest-tornado-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Saat tornado datang, membuka semua jendela adalah cara paling aman.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Berlindung di ruangan kecil di bagian dalam bangunan jauh lebih aman."
+    },
+    {
+      "id": "TOF-0183",
+      "no": 183,
+      "concept": "statement:ozone-absorbs-ultraviolet-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "weather"
+      ],
+      "prompt": "Lapisan ozon menyerap sebagian besar sinar ultraviolet Matahari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Ozon di atmosfer atas menyerap banyak sinar ultraviolet yang berbahaya."
+    },
+    {
+      "id": "TOF-0184",
+      "no": 184,
+      "concept": "statement:sky-blue-reflects-ocean-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "weather"
+      ],
+      "prompt": "Langit berwarna biru terutama karena memantulkan warna samudra.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Molekul udara menghamburkan cahaya biru Matahari lebih kuat daripada warna lain."
+    },
+    {
+      "id": "TOF-0185",
+      "no": 185,
+      "concept": "statement:hot-air-rises-less-dense-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "weather",
+        "earth"
+      ],
+      "prompt": "Udara panas naik karena lebih ringan daripada udara dingin di sekitarnya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Udara yang dipanaskan mengembang dan menjadi kurang padat, sehingga naik."
+    },
+    {
+      "id": "TOF-0186",
+      "no": 186,
+      "concept": "statement:sea-level-same-everywhere-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Permukaan laut memiliki ketinggian yang persis sama di seluruh Bumi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Ketinggian permukaan laut berbeda-beda karena arus, angin, dan gravitasi."
+    },
+    {
+      "id": "TOF-0187",
+      "no": 187,
+      "concept": "statement:coffee-beans-are-seeds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Biji kopi adalah biji dari buah ceri kopi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Biji di dalam buah ceri itu disangrai untuk membuat kopi."
+    },
+    {
+      "id": "TOF-0188",
+      "no": 188,
+      "concept": "statement:solar-eclipse-every-month-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Gerhana Matahari terjadi setiap bulan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Orbit Bulan miring, sehingga kesejajaran yang tepat untuk gerhana tidak terjadi setiap bulan."
+    },
+    {
+      "id": "TOF-0189",
+      "no": 189,
+      "concept": "statement:oceans-cover-71-percent-earth-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Samudra menutupi sekitar 71 persen permukaan Bumi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Samudra menutupi sekitar 71 persen permukaan Bumi, jadi sebagian besar permukaan Bumi tertutup air."
+    },
+    {
+      "id": "TOF-0190",
+      "no": 190,
+      "concept": "statement:fossil-fuels-mainly-dinosaurs-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Bahan bakar fosil terutama terbentuk dari dinosaurus.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Batu bara terutama berasal dari tumbuhan kuno, sedangkan minyak dan gas terutama berasal dari organisme laut kecil kuno."
+    },
+    {
+      "id": "TOF-0191",
+      "no": 191,
+      "concept": "statement:stalactites-hang-cave-ceilings-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Stalaktit menggantung dari langit-langit gua.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Stalaktit terbentuk dari mineral yang menetes dari langit-langit gua."
+    },
+    {
+      "id": "TOF-0192",
+      "no": 192,
+      "concept": "statement:glaciers-do-not-move-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "earth",
+        "nature"
+      ],
+      "prompt": "Gletser tidak bergerak.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Gletser mengalir perlahan karena gravitasi."
+    },
+    {
+      "id": "TOF-0193",
+      "no": 193,
+      "concept": "statement:birds-living-dinosaurs-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animals",
+        "nature"
+      ],
+      "prompt": "Burung adalah dinosaurus yang masih hidup.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Burung adalah keturunan dinosaurus theropoda."
+    },
+    {
+      "id": "TOF-0194",
+      "no": 194,
+      "concept": "statement:pterosaurs-were-dinosaurs-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "animals",
+        "nature"
+      ],
+      "prompt": "Pterosaurus adalah dinosaurus.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Pterosaurus adalah reptil terbang yang berkerabat dekat dengan dinosaurus, tetapi bukan dinosaurus."
+    },
+    {
+      "id": "TOF-0195",
+      "no": 195,
+      "concept": "statement:hydrothermal-vent-life-no-sunlight-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 4,
+      "tags": [
+        "nature",
+        "earth"
+      ],
+      "prompt": "Komunitas makhluk di sekitar lubang hidrotermal laut dalam dapat hidup tanpa sinar Matahari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Banyak makhluk di sana bergantung pada energi kimia dari lubang hidrotermal."
+    },
+    {
+      "id": "TOF-0196",
+      "no": 196,
+      "concept": "statement:plankton-only-tiny-plants-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "nature"
+      ],
+      "prompt": "Plankton hanya terdiri dari tumbuhan kecil.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Plankton juga mencakup hewan kecil dan mikroba."
+    },
+    {
+      "id": "TOF-0197",
+      "no": 197,
+      "concept": "statement:wetlands-filter-water-reduce-floods-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "nature",
+        "earth"
+      ],
+      "prompt": "Lahan basah dapat menyaring air dan mengurangi banjir.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Lahan basah memperlambat dan menyimpan air serta menjebak sebagian kotoran."
+    },
+    {
+      "id": "TOF-0198",
+      "no": 198,
+      "concept": "statement:earthquakes-predicted-exactly-days-ahead-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "earth"
+      ],
+      "prompt": "Gempa bumi dapat diprediksi secara tepat beberapa hari sebelumnya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Ilmuwan dapat memperkirakan risiko gempa, tetapi tidak dapat memprediksi waktu tepatnya beberapa hari sebelumnya."
+    },
+    {
+      "id": "TOF-0199",
+      "no": 199,
+      "concept": "statement:snowflakes-six-sided-symmetry-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather",
+        "nature"
+      ],
+      "prompt": "Kepingan salju biasanya memiliki simetri bersisi enam.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Struktur kristal es memberi kepingan salju pola enam sisi."
+    },
+    {
+      "id": "TOF-0200",
+      "no": 200,
+      "concept": "statement:snow-only-below-freezing-ground-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "weather"
+      ],
+      "prompt": "Salju hanya dapat turun saat suhu di tanah di bawah titik beku.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Salju dapat turun saat suhu permukaan sedikit di atas titik beku jika udara di atasnya cukup dingin."
+    },
+    {
+      "id": "TOF-0201",
+      "no": 201,
+      "concept": "statement:great-fire-london-1666",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "london"
+      ],
+      "prompt": "Kebakaran Besar London dimulai pada tahun 1666.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kebakaran itu mulai pada September 1666 dan menghancurkan sebagian besar Kota London."
+    },
+    {
+      "id": "TOF-0202",
+      "no": 202,
+      "concept": "statement:eiffel-tower-completed-1800",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "paris"
+      ],
+      "prompt": "Menara Eiffel selesai dibangun pada tahun 1800.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Menara itu selesai pada 1889 untuk Pameran Dunia di Paris."
+    },
+    {
+      "id": "TOF-0203",
+      "no": 203,
+      "concept": "statement:ancient-vending-machine-holy-water-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "inventions"
+      ],
+      "prompt": "Hero dari Aleksandria menggambarkan mesin kuno di Mesir yang mengeluarkan air suci saat koin dimasukkan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Hero dari Aleksandria menggambarkan mesin koin yang mengeluarkan air suci di kuil Mesir kuno."
+    },
+    {
+      "id": "TOF-0204",
+      "no": 204,
+      "concept": "statement:stonehenge-ireland",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "landmarks"
+      ],
+      "prompt": "Stonehenge terletak di Irlandia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Stonehenge berdiri di Dataran Salisbury, Wiltshire, Inggris."
+    },
+    {
+      "id": "TOF-0205",
+      "no": 205,
+      "concept": "statement:einstein-offered-israel-presidency-1952-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history"
+      ],
+      "prompt": "Albert Einstein pernah ditawari jabatan presiden Israel pada tahun 1952.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pada 1952 Einstein ditawari jabatan presiden Israel, tetapi ia menolaknya dengan sopan karena merasa tidak berpengalaman dalam urusan pemerintahan."
+    },
+    {
+      "id": "TOF-0206",
+      "no": 206,
+      "concept": "statement:korean-war-began-1970",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "korea"
+      ],
+      "prompt": "Perang Korea dimulai pada tahun 1970.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Perang Korea dimulai pada 1950 dan berakhir dengan gencatan senjata pada 1953."
+    },
+    {
+      "id": "TOF-0207",
+      "no": 207,
+      "concept": "statement:cuban-missile-crisis-1962",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "cold-war"
+      ],
+      "prompt": "Krisis Rudal Kuba terjadi pada tahun 1962.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Krisis antara Amerika Serikat dan Uni Soviet itu terjadi pada Oktober 1962."
+    },
+    {
+      "id": "TOF-0208",
+      "no": 208,
+      "concept": "statement:vietnam-war-ended-1954",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "vietnam"
+      ],
+      "prompt": "Perang Vietnam berakhir pada tahun 1954.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Perang itu berakhir pada 1975; tahun 1954 adalah tahun Perjanjian Jenewa."
+    },
+    {
+      "id": "TOF-0209",
+      "no": 209,
+      "concept": "statement:moon-footprints-last-millions-years-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "space"
+      ],
+      "prompt": "Jejak kaki astronaut di Bulan bisa bertahan jutaan tahun.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Bulan tidak punya angin dan air yang mengikis jejak, jadi jejak itu awet sangat lama."
+    },
+    {
+      "id": "TOF-0210",
+      "no": 210,
+      "concept": "statement:marco-polo-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "explorers"
+      ],
+      "prompt": "Marco Polo berasal dari Spanyol.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Marco Polo adalah pedagang Venesia yang pergi ke Tiongkok pada abad ke-13."
+    },
+    {
+      "id": "TOF-0211",
+      "no": 211,
+      "concept": "statement:ibn-battuta-moroccan-traveller",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "explorers"
+      ],
+      "prompt": "Ibnu Batutah adalah penjelajah Maroko dari abad ke-14.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Ibnu Batutah adalah penjelajah Maroko abad ke-14 yang menjelajahi Afrika, Timur Tengah, India, dan Tiongkok selama sekitar tiga puluh tahun."
+    },
+    {
+      "id": "TOF-0212",
+      "no": 212,
+      "concept": "statement:zheng-he-nineteenth-century",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "china"
+      ],
+      "prompt": "Pelayaran Zheng He berlangsung pada abad ke-19.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Laksamana Dinasti Ming itu berlayar pada awal abad ke-15."
+    },
+    {
+      "id": "TOF-0213",
+      "no": 213,
+      "concept": "statement:hadrians-wall-northern-britain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "rome"
+      ],
+      "prompt": "Tembok Hadrianus dibangun melintasi Britania utara pada zaman Romawi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Tentara Romawi membangun tembok itu melintasi Britania utara pada abad ke-2 M, di dekat perbatasan Skotlandia."
+    },
+    {
+      "id": "TOF-0214",
+      "no": 214,
+      "concept": "statement:aksum-south-america",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "africa"
+      ],
+      "prompt": "Kerajaan Aksum terletak di Amerika Selatan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Aksum adalah kerajaan di Afrika timur laut, di wilayah Ethiopia dan Eritrea sekarang."
+    },
+    {
+      "id": "TOF-0215",
+      "no": 215,
+      "concept": "statement:indus-valley-mohenjo-daro",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "indus"
+      ],
+      "prompt": "Peradaban Lembah Indus membangun kota seperti Mohenjo-daro.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Mohenjo-daro adalah kota peradaban Lembah Indus, di Pakistan sekarang, dengan jalan terencana dan saluran air."
+    },
+    {
+      "id": "TOF-0216",
+      "no": 216,
+      "concept": "statement:maya-ancient-egypt",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "maya"
+      ],
+      "prompt": "Peradaban Maya berpusat di Mesir kuno.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bangsa Maya hidup di Mesoamerika, di Meksiko dan Amerika Tengah sekarang."
+    },
+    {
+      "id": "TOF-0217",
+      "no": 217,
+      "concept": "statement:south-africa-election-1994",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "south-africa"
+      ],
+      "prompt": "Afrika Selatan mengadakan pemilihan pertama yang terbuka bagi semua warga dewasa pada tahun 1994.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pemilihan 1994 adalah pemilihan pertama Afrika Selatan yang terbuka bagi semua warga dewasa dan menandai berakhirnya era apartheid."
+    },
+    {
+      "id": "TOF-0218",
+      "no": 218,
+      "concept": "statement:edison-telephone-patent-1876",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "history",
+        "inventions"
+      ],
+      "prompt": "Thomas Edison menerima paten telepon pertama pada tahun 1876.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Alexander Graham Bell, bukan Edison, yang menerima paten telepon pertama pada 1876."
+    },
+    {
+      "id": "TOF-0219",
+      "no": 219,
+      "concept": "statement:antarctic-treaty-1959",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "history",
+        "antarctica"
+      ],
+      "prompt": "Traktat Antarktika ditandatangani pada tahun 1959.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Traktat Antarktika ditandatangani pada 1959 dan menetapkan Antarktika untuk penelitian ilmiah yang damai."
+    },
+    {
+      "id": "TOF-0220",
+      "no": 220,
+      "concept": "statement:world-war-one-began-1939",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "history",
+        "world-war"
+      ],
+      "prompt": "Perang Dunia I dimulai pada tahun 1939.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Perang Dunia I dimulai pada 1914; tahun 1939 adalah awal Perang Dunia II."
+    },
+    {
+      "id": "TOF-0221",
+      "no": 221,
+      "concept": "statement:crete-belongs-greece",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "greece"
+      ],
+      "prompt": "Pulau Kreta adalah milik Yunani.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kreta adalah pulau terbesar Yunani, di Laut Mediterania."
+    },
+    {
+      "id": "TOF-0222",
+      "no": 222,
+      "concept": "statement:corsica-belongs-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "france"
+      ],
+      "prompt": "Pulau Korsika adalah milik Spanyol.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Korsika adalah pulau Prancis di Laut Mediterania."
+    },
+    {
+      "id": "TOF-0223",
+      "no": 223,
+      "concept": "statement:hudson-bay-canada",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "canada"
+      ],
+      "prompt": "Teluk Hudson berada di Kanada.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Teluk besar di Kanada timur laut itu dinamai menurut penjelajah Henry Hudson."
+    },
+    {
+      "id": "TOF-0224",
+      "no": 224,
+      "concept": "statement:yukon-river-florida",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "rivers"
+      ],
+      "prompt": "Sungai Yukon mengalir melalui Florida.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sungai Yukon mengalir melalui Yukon di Kanada dan negara bagian Alaska di AS."
+    },
+    {
+      "id": "TOF-0225",
+      "no": 225,
+      "concept": "statement:hokkaido-northernmost-main-island",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "japan"
+      ],
+      "prompt": "Hokkaido adalah pulau utama Jepang yang paling utara.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pulau utama Jepang dari utara ke selatan adalah Hokkaido, Honshu, Shikoku, dan Kyushu."
+    },
+    {
+      "id": "TOF-0226",
+      "no": 226,
+      "concept": "statement:okinawa-northern-japan",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "japan"
+      ],
+      "prompt": "Kepulauan Okinawa berada di Jepang utara.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Okinawa terletak di bagian barat daya Jepang, antara Kyushu dan Taiwan."
+    },
+    {
+      "id": "TOF-0227",
+      "no": 227,
+      "concept": "statement:sri-lanka-southeast-india",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "sri-lanka"
+      ],
+      "prompt": "Sri Lanka adalah pulau di lepas pantai tenggara India.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Sri Lanka terletak di Samudra Hindia di lepas pantai tenggara India, dipisahkan dari India oleh Selat Palk."
+    },
+    {
+      "id": "TOF-0228",
+      "no": 228,
+      "concept": "statement:nepal-coastline-indian-ocean",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "nepal"
+      ],
+      "prompt": "Nepal memiliki garis pantai di Samudra Hindia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Nepal adalah negara terkurung daratan, di antara India dan Tiongkok di Himalaya."
+    },
+    {
+      "id": "TOF-0229",
+      "no": 229,
+      "concept": "statement:bhutan-landlocked-himalayas",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "bhutan"
+      ],
+      "prompt": "Bhutan adalah negara terkurung daratan di Himalaya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Bhutan adalah negara Himalaya yang terkurung daratan di antara India dan Tiongkok, tanpa pantai laut."
+    },
+    {
+      "id": "TOF-0230",
+      "no": 230,
+      "concept": "statement:mongolia-borders-india",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "mongolia"
+      ],
+      "prompt": "Mongolia berbatasan dengan India.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Mongolia hanya berbatasan dengan Rusia dan Tiongkok."
+    },
+    {
+      "id": "TOF-0231",
+      "no": 231,
+      "concept": "statement:liechtenstein-doubly-landlocked",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "geography",
+        "liechtenstein"
+      ],
+      "prompt": "Liechtenstein adalah negara yang terkurung daratan ganda.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Negara itu terkurung daratan dan hanya dikelilingi negara terkurung daratan lain, Swiss dan Austria."
+    },
+    {
+      "id": "TOF-0232",
+      "no": 232,
+      "concept": "statement:switzerland-sea-coast",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "switzerland"
+      ],
+      "prompt": "Swiss memiliki garis pantai di laut.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Swiss terkurung daratan, meskipun memiliki banyak danau besar."
+    },
+    {
+      "id": "TOF-0233",
+      "no": 233,
+      "concept": "statement:cricket-century-hundred-runs",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "cricket"
+      ],
+      "prompt": "Dalam kriket, pemukul yang mencetak 100 run dalam satu innings telah mencetak century.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Skor 100 run atau lebih oleh satu pemukul dalam satu innings disebut century."
+    },
+    {
+      "id": "TOF-0234",
+      "no": 234,
+      "concept": "statement:olympic-flag-six-rings-false",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "olympics"
+      ],
+      "prompt": "Bendera Olimpiade memiliki enam cincin.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bendera Olimpiade memiliki lima cincin yang saling terkait."
+    },
+    {
+      "id": "TOF-0235",
+      "no": 235,
+      "concept": "statement:cyprus-mediterranean-sea",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "cyprus"
+      ],
+      "prompt": "Siprus adalah pulau di Laut Mediterania.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Siprus terletak di Mediterania timur, di selatan Turki."
+    },
+    {
+      "id": "TOF-0236",
+      "no": 236,
+      "concept": "statement:malta-pacific-ocean",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "geography",
+        "malta"
+      ],
+      "prompt": "Malta adalah pulau di Samudra Pasifik.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Malta adalah pulau Mediterania di selatan Sisilia."
+    },
+    {
+      "id": "TOF-0237",
+      "no": 237,
+      "concept": "statement:azores-belong-portugal",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "portugal"
+      ],
+      "prompt": "Kepulauan Azores adalah milik Portugal.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Azores adalah daerah otonom Portugal di Samudra Atlantik."
+    },
+    {
+      "id": "TOF-0238",
+      "no": 238,
+      "concept": "statement:canary-islands-morocco",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "spain"
+      ],
+      "prompt": "Kepulauan Canary adalah milik Maroko.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kepulauan Canary adalah milik Spanyol, meskipun letaknya dekat pantai Maroko."
+    },
+    {
+      "id": "TOF-0239",
+      "no": 239,
+      "concept": "statement:africa-four-hemispheres-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography"
+      ],
+      "prompt": "Afrika adalah satu-satunya benua yang berada di empat belahan Bumi sekaligus.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Afrika dilintasi khatulistiwa dan meridian utama, sehingga menjadi satu-satunya benua yang berada di belahan utara, selatan, timur, dan barat sekaligus."
+    },
+    {
+      "id": "TOF-0240",
+      "no": 240,
+      "concept": "statement:lake-geneva-france-italy",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "geography",
+        "lakes"
+      ],
+      "prompt": "Danau Jenewa berbatasan dengan Prancis dan Italia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Danau Jenewa hanya berbatasan dengan Prancis dan Swiss."
+    },
+    {
+      "id": "TOF-0241",
+      "no": 241,
+      "concept": "statement:haiku-five-seven-five",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "poetry"
+      ],
+      "prompt": "Haiku tradisional Jepang memiliki baris lima, tujuh, dan lima satuan bunyi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pola 5-7-5 adalah bentuk klasik haiku."
+    },
+    {
+      "id": "TOF-0242",
+      "no": 242,
+      "concept": "statement:sonnet-twenty-lines",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "poetry"
+      ],
+      "prompt": "Soneta secara tradisional memiliki dua puluh baris.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Soneta secara tradisional memiliki empat belas baris."
+    },
+    {
+      "id": "TOF-0243",
+      "no": 243,
+      "concept": "statement:origami-paper-folding",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "japan"
+      ],
+      "prompt": "Origami adalah seni melipat kertas dari Jepang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Origami adalah seni Jepang melipat selembar kertas menjadi bentuk seperti burung jenjang."
+    },
+    {
+      "id": "TOF-0244",
+      "no": 244,
+      "concept": "statement:reggae-originated-brazil",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "prompt": "Musik reggae berasal dari Brasil.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Reggae berkembang di Jamaika pada akhir 1960-an."
+    },
+    {
+      "id": "TOF-0245",
+      "no": 245,
+      "concept": "statement:flamenco-andalusia-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Flamenco dikaitkan dengan Andalusia di Spanyol.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Flamenco, yang memadukan nyanyian, gitar, dan tarian, dikaitkan dengan Andalusia di Spanyol selatan."
+    },
+    {
+      "id": "TOF-0246",
+      "no": 246,
+      "concept": "statement:tango-originated-spain",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "dance"
+      ],
+      "prompt": "Tango berasal dari Spanyol.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Tango berkembang di sekitar Rio de la Plata, di Argentina dan Uruguay."
+    },
+    {
+      "id": "TOF-0247",
+      "no": 247,
+      "concept": "statement:kimono-traditional-japanese",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Kimono adalah pakaian tradisional Jepang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kimono adalah jubah panjang tradisional Jepang yang dipakai dengan ikat lebar bernama obi."
+    },
+    {
+      "id": "TOF-0248",
+      "no": 248,
+      "concept": "statement:sari-traditional-japan",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Sari adalah pakaian tradisional dari Jepang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sari adalah pakaian tradisional dari Asia Selatan, terutama India, bukan dari Jepang."
+    },
+    {
+      "id": "TOF-0249",
+      "no": 249,
+      "concept": "statement:prime-number-greater-than-two-odd-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "mathematics"
+      ],
+      "prompt": "Bilangan prima yang lebih besar dari 2 selalu ganjil.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Bilangan genap yang lebih besar dari 2 habis dibagi 2, jadi bilangan itu bukan prima."
+    },
+    {
+      "id": "TOF-0250",
+      "no": 250,
+      "concept": "statement:kilt-traditional-greece",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "clothing"
+      ],
+      "prompt": "Kilt adalah pakaian tradisional dari Yunani.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Kilt adalah pakaian tradisional dari Skotlandia."
+    },
+    {
+      "id": "TOF-0251",
+      "no": 251,
+      "concept": "statement:finnish-hungarian-uralic",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "uralic"
+      ],
+      "prompt": "Bahasa Finlandia dan Hungaria adalah bahasa Uralik yang berkerabat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Keduanya termasuk rumpun bahasa Uralik, berbeda dari kebanyakan bahasa Eropa."
+    },
+    {
+      "id": "TOF-0252",
+      "no": 252,
+      "concept": "statement:basque-romance-language",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "basque"
+      ],
+      "prompt": "Bahasa Basque adalah bahasa Roman.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bahasa Basque adalah bahasa isolat, tidak berkerabat dengan Spanyol atau Prancis."
+    },
+    {
+      "id": "TOF-0253",
+      "no": 253,
+      "concept": "statement:welsh-celtic-language",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "welsh"
+      ],
+      "prompt": "Bahasa Wales adalah bahasa Keltik.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Bahasa Wales adalah bahasa Keltik yang berkerabat dengan bahasa Irlandia dan Gaelik Skotlandia."
+    },
+    {
+      "id": "TOF-0254",
+      "no": 254,
+      "concept": "statement:hangul-logographic",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "korean"
+      ],
+      "prompt": "Hangul adalah aksara logografis yang setiap simbolnya berarti satu kata utuh.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Hangul adalah alfabet; huruf-hurufnya bergabung menjadi blok suku kata."
+    },
+    {
+      "id": "TOF-0255",
+      "no": 255,
+      "concept": "statement:mandarin-tones-meaning",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "language",
+        "mandarin"
+      ],
+      "prompt": "Dalam bahasa Mandarin, nada dapat mengubah arti suku kata.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Suku kata yang sama dengan nada berbeda bisa berarti berbeda."
+    },
+    {
+      "id": "TOF-0256",
+      "no": 256,
+      "concept": "statement:hebrew-left-to-right",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "hebrew"
+      ],
+      "prompt": "Bahasa Ibrani ditulis dari kiri ke kanan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bahasa Ibrani ditulis dari kanan ke kiri."
+    },
+    {
+      "id": "TOF-0257",
+      "no": 257,
+      "concept": "statement:ice-hockey-hat-trick",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "ice-hockey"
+      ],
+      "prompt": "Dalam hoki es, hat trick adalah tiga gol oleh satu pemain dalam satu pertandingan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Hat trick adalah tiga gol oleh satu pemain dalam satu pertandingan, dan penggemar kadang melempar topi ke es untuk merayakannya."
+    },
+    {
+      "id": "TOF-0258",
+      "no": 258,
+      "concept": "statement:ice-hockey-puck-spherical",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "ice-hockey"
+      ],
+      "prompt": "Puck hoki es adalah bola berbentuk bulat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Puck adalah cakram pipih dari karet keras."
+    },
+    {
+      "id": "TOF-0259",
+      "no": 259,
+      "concept": "statement:esperanto-created-nineteenth-century",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "esperanto"
+      ],
+      "prompt": "Esperanto diciptakan pada abad ke-19 sebagai bahasa internasional.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "L. L. Zamenhof menerbitkan Esperanto pada 1887, menciptakannya sebagai bahasa internasional."
+    },
+    {
+      "id": "TOF-0260",
+      "no": 260,
+      "concept": "statement:swahili-southeast-asia",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "swahili"
+      ],
+      "prompt": "Bahasa Swahili berasal dari Asia Tenggara.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bahasa Swahili berkembang di pantai Afrika Timur."
+    },
+    {
+      "id": "TOF-0261",
+      "no": 261,
+      "concept": "statement:quechua-andes-language",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "language",
+        "quechua"
+      ],
+      "prompt": "Quechua adalah bahasa asli masyarakat Andes.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Quechua adalah bahasa Kekaisaran Inca dan masih dituturkan di Andes."
+    },
+    {
+      "id": "TOF-0262",
+      "no": 262,
+      "concept": "statement:maori-indigenous-australia",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "language",
+        "maori"
+      ],
+      "prompt": "Bahasa Maori adalah bahasa asli Australia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Te reo Maori adalah bahasa asli Selandia Baru."
+    },
+    {
+      "id": "TOF-0263",
+      "no": 263,
+      "concept": "statement:swan-lake-tchaikovsky",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "ballet"
+      ],
+      "prompt": "Musik balet Swan Lake digubah oleh Tchaikovsky.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pyotr Ilyich Tchaikovsky menggubah Swan Lake pada 1870-an."
+    },
+    {
+      "id": "TOF-0264",
+      "no": 264,
+      "concept": "statement:chopin-mainly-operas",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "music"
+      ],
+      "prompt": "Chopin terutama dikenal karena opera-operanya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Chopin terutama dikenal karena musik piano dan tidak menulis opera."
+    },
+    {
+      "id": "TOF-0265",
+      "no": 265,
+      "concept": "statement:kabuki-japanese-theatre",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "theatre"
+      ],
+      "prompt": "Kabuki adalah bentuk teater Jepang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kabuki adalah bentuk teater Jepang yang dikenal dengan akting bergaya, riasan rumit, dan kostumnya."
+    },
+    {
+      "id": "TOF-0266",
+      "no": 266,
+      "concept": "statement:opera-originated-japan",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "opera"
+      ],
+      "prompt": "Opera berasal dari Jepang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Opera berasal dari Italia sekitar tahun 1600."
+    },
+    {
+      "id": "TOF-0267",
+      "no": 267,
+      "concept": "statement:frida-kahlo-mexican-artist",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "arts",
+        "painting"
+      ],
+      "prompt": "Frida Kahlo adalah seniman Meksiko.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Frida Kahlo adalah seniman Meksiko yang terkenal dengan potret diri yang mengambil inspirasi seni rakyat Meksiko."
+    },
+    {
+      "id": "TOF-0268",
+      "no": 268,
+      "concept": "statement:picasso-born-france",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "arts",
+        "painting"
+      ],
+      "prompt": "Pablo Picasso lahir di Prancis.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Picasso lahir di Malaga, Spanyol, dan kemudian tinggal di Prancis."
+    },
+    {
+      "id": "TOF-0269",
+      "no": 269,
+      "concept": "statement:table-tennis-serve-both-sides",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "table-tennis"
+      ],
+      "prompt": "Dalam tenis meja, servis harus memantul di kedua sisi meja.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Bola memantul dulu di sisi penyervis, lalu di sisi penerima."
+    },
+    {
+      "id": "TOF-0270",
+      "no": 270,
+      "concept": "statement:table-tennis-ball-solid-wood",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "table-tennis"
+      ],
+      "prompt": "Bola tenis meja terbuat dari kayu padat.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Bola itu berongga dan terbuat dari plastik ringan."
+    },
+    {
+      "id": "TOF-0271",
+      "no": 271,
+      "concept": "statement:kimchi-fermented-vegetables-korea",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "korea"
+      ],
+      "prompt": "Kimchi adalah hidangan Korea dari sayuran fermentasi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kimchi adalah hidangan Korea dari sayuran fermentasi, sering dibuat dari kubis, cabai, bawang putih, dan jahe."
+    },
+    {
+      "id": "TOF-0272",
+      "no": 272,
+      "concept": "statement:sauerkraut-fermented-rice",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "germany"
+      ],
+      "prompt": "Sauerkraut secara tradisional dibuat dari beras fermentasi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sauerkraut adalah kubis fermentasi."
+    },
+    {
+      "id": "TOF-0273",
+      "no": 273,
+      "concept": "statement:couscous-semolina-grains",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "north-africa"
+      ],
+      "prompt": "Kuskus dibuat dari butiran kecil semolina.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Kuskus dibuat dari butiran kecil semolina dan merupakan makanan pokok di banyak wilayah Afrika Utara."
+    },
+    {
+      "id": "TOF-0274",
+      "no": 274,
+      "concept": "statement:falafel-mainly-beef",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "middle-east"
+      ],
+      "prompt": "Falafel secara tradisional dibuat terutama dari daging sapi.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Falafel dibuat dari kacang arab giling, kacang fava, atau keduanya."
+    },
+    {
+      "id": "TOF-0275",
+      "no": 275,
+      "concept": "statement:miso-fermented-soybean-paste",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "japan"
+      ],
+      "prompt": "Miso adalah pasta kedelai fermentasi yang dipakai dalam masakan Jepang.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Miso adalah pasta kedelai fermentasi yang dipakai dalam masakan Jepang, biasanya untuk membuat sup miso."
+    },
+    {
+      "id": "TOF-0276",
+      "no": 276,
+      "concept": "statement:chopsticks-originated-italy",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "food",
+        "customs"
+      ],
+      "prompt": "Sumpit berasal dari Italia.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sumpit berasal dari Tiongkok kuno."
+    },
+    {
+      "id": "TOF-0277",
+      "no": 277,
+      "concept": "statement:injera-ethiopian-flatbread",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 3,
+      "tags": [
+        "food",
+        "ethiopia"
+      ],
+      "prompt": "Injera adalah roti pipih berongga dari Ethiopia untuk mengambil makanan.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Injera adalah roti pipih berongga dari Ethiopia; orang menyobeknya untuk mengambil semur dan sayuran."
+    },
+    {
+      "id": "TOF-0278",
+      "no": 278,
+      "concept": "statement:hanukkah-thirty-days",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Hanukkah berlangsung selama tiga puluh hari.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Hanukkah dirayakan selama delapan malam."
+    },
+    {
+      "id": "TOF-0279",
+      "no": 279,
+      "concept": "statement:holi-coloured-powder-festival-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Holi dirayakan dengan saling melempar bubuk berwarna.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Festival Holi di India dan sekitarnya terkenal dengan orang-orang yang saling melempar bubuk dan air berwarna-warni."
+    },
+    {
+      "id": "TOF-0280",
+      "no": 280,
+      "concept": "statement:christmas-all-traditions-december-25",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Semua tradisi Kristen merayakan Natal pada 25 Desember.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Beberapa gereja Ortodoks merayakan Natal pada 7 Januari dalam kalender Gregorian."
+    },
+    {
+      "id": "TOF-0281",
+      "no": 281,
+      "concept": "statement:bakers-dozen-thirteen",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "everyday-life",
+        "words"
+      ],
+      "prompt": "Baker's dozen berarti tiga belas.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Ungkapan itu secara tradisional berarti tiga belas barang, bukan dua belas."
+    },
+    {
+      "id": "TOF-0282",
+      "no": 282,
+      "concept": "statement:fortnight-three-weeks",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "everyday-life",
+        "words"
+      ],
+      "prompt": "Fortnight adalah jangka waktu tiga minggu.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Fortnight adalah dua minggu, atau empat belas malam."
+    },
+    {
+      "id": "TOF-0283",
+      "no": 283,
+      "concept": "statement:fencing-foil-weapon",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "fencing"
+      ],
+      "prompt": "Foil adalah salah satu senjata yang dipakai dalam anggar.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Tiga senjata anggar adalah foil, epee, dan sabre."
+    },
+    {
+      "id": "TOF-0284",
+      "no": 284,
+      "concept": "statement:sumo-originated-china",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "sumo"
+      ],
+      "prompt": "Gulat sumo berasal dari Tiongkok.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sumo berasal dari Jepang, tempat sumo menjadi olahraga tradisional."
+    },
+    {
+      "id": "TOF-0285",
+      "no": 285,
+      "concept": "statement:euro-used-in-germany",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "everyday-life",
+        "money"
+      ],
+      "prompt": "Jerman memakai euro sebagai mata uangnya.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Jerman memakai euro pada 1999 untuk perbankan dan 2002 sebagai uang tunai."
+    },
+    {
+      "id": "TOF-0286",
+      "no": 286,
+      "concept": "statement:pound-currency-of-france",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "everyday-life",
+        "money"
+      ],
+      "prompt": "Pound adalah mata uang Prancis.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Prancis memakai euro; pound dipakai di Britania Raya."
+    },
+    {
+      "id": "TOF-0287",
+      "no": 287,
+      "concept": "statement:chess-queen-moves-diagonally",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "chess"
+      ],
+      "prompt": "Dalam catur, menteri dapat bergerak diagonal, horizontal, dan vertikal.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Menteri menggabungkan gerakan horizontal dan vertikal benteng dengan gerakan diagonal gajah."
+    },
+    {
+      "id": "TOF-0288",
+      "no": 288,
+      "concept": "statement:chess-pawns-move-backward",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "chess"
+      ],
+      "prompt": "Dalam catur, pion biasanya bergerak mundur.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Pion bergerak maju dan menangkap secara diagonal ke depan."
+    },
+    {
+      "id": "TOF-0289",
+      "no": 289,
+      "concept": "statement:us-thanksgiving-fourth-thursday",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Thanksgiving di Amerika Serikat jatuh pada Kamis keempat bulan November.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Undang-undang federal menetapkan Thanksgiving di Amerika Serikat pada Kamis keempat bulan November."
+    },
+    {
+      "id": "TOF-0290",
+      "no": 290,
+      "concept": "statement:halloween-31-november",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "culture",
+        "festivals"
+      ],
+      "prompt": "Halloween jatuh pada 31 November.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Halloween adalah 31 Oktober, dan November hanya memiliki tiga puluh hari."
+    },
+    {
+      "id": "TOF-0291",
+      "no": 291,
+      "concept": "statement:soccer-two-halves",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "soccer"
+      ],
+      "prompt": "Pertandingan sepak bola standar dimainkan dalam dua babak.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pertandingan standar memiliki dua babak, masing-masing biasanya berlangsung 45 menit, ditambah waktu tambahan."
+    },
+    {
+      "id": "TOF-0292",
+      "no": 292,
+      "concept": "statement:soccer-match-sixty-minutes",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "soccer"
+      ],
+      "prompt": "Pertandingan sepak bola standar berlangsung 60 menit.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Pertandingan standar berlangsung 90 menit waktu bermain, dalam dua babak."
+    },
+    {
+      "id": "TOF-0293",
+      "no": 293,
+      "concept": "statement:basketball-travelling-violation",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "basketball"
+      ],
+      "prompt": "Dalam basket, travelling adalah pelanggaran karena bergerak tidak sah sambil membawa bola.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Travelling adalah pelanggaran yang dipanggil saat pemain menggerakkan kakinya secara tidak sah sambil membawa bola tanpa mendribel."
+    },
+    {
+      "id": "TOF-0294",
+      "no": 294,
+      "concept": "statement:basketball-kicking-legal-pass",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "basketball"
+      ],
+      "prompt": "Dalam basket, menendang bola adalah cara yang sah untuk mengoper.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Sengaja menendang bola adalah pelanggaran dalam basket."
+    },
+    {
+      "id": "TOF-0295",
+      "no": 295,
+      "concept": "statement:mustard-from-ground-seeds-true",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "food",
+        "plant"
+      ],
+      "prompt": "Mostar dibuat dari biji mostar yang digiling.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Mostar siap pakai dibuat dengan menggiling biji mostar dan mencampurnya dengan cairan."
+    },
+    {
+      "id": "TOF-0296",
+      "no": 296,
+      "concept": "statement:tennis-change-ends-every-point",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "tennis"
+      ],
+      "prompt": "Pemain tenis berganti sisi setelah setiap poin.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Pemain berganti sisi setelah game bernomor ganjil dalam satu set."
+    },
+    {
+      "id": "TOF-0297",
+      "no": 297,
+      "concept": "statement:golf-birdie-under-par",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "golf"
+      ],
+      "prompt": "Dalam golf, birdie adalah satu pukulan di bawah par pada satu hole.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Birdie adalah satu pukulan di bawah par, yaitu jumlah pukulan yang diharapkan untuk satu hole."
+    },
+    {
+      "id": "TOF-0298",
+      "no": 298,
+      "concept": "statement:golf-eagle-over-par",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "golf"
+      ],
+      "prompt": "Dalam golf, eagle adalah satu pukulan di atas par pada satu hole.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Eagle adalah dua pukulan di bawah par; satu di atas par adalah bogey."
+    },
+    {
+      "id": "TOF-0299",
+      "no": 299,
+      "concept": "statement:baseball-three-strikes-out",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 1,
+      "tags": [
+        "sports",
+        "baseball"
+      ],
+      "prompt": "Dalam bisbol, pemukul biasanya keluar setelah tiga strike.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Benar",
+      "aliases": [
+        "benar"
+      ],
+      "explanation": "Pemukul dengan tiga strike keluar, kecuali strike ketiga terlepas dalam kondisi tertentu."
+    },
+    {
+      "id": "TOF-0300",
+      "no": 300,
+      "concept": "statement:baseball-home-run-always-one-run",
+      "category": "true-or-false",
+      "type": "true_false",
+      "difficulty": 2,
+      "tags": [
+        "sports",
+        "baseball"
+      ],
+      "prompt": "Home run dalam bisbol selalu menghasilkan tepat satu run.",
+      "choices": [
+        "Benar",
+        "Salah"
+      ],
+      "answer": "Salah",
+      "aliases": [
+        "salah"
+      ],
+      "explanation": "Home run juga mencetak pelari yang sudah di base, hingga total empat run."
+    }
+  ]
+}

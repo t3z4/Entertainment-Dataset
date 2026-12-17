@@ -1,7 +1,7 @@
 {
   "locale": "id",
   "category": "math-quiz",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "count": 300,
   "items": [
     {
@@ -26,6 +26,7 @@
       "aliases": [
         "rp150.000"
       ],
+      "hint": "Diskon 25% berarti yang dibayar tinggal 75% dari Rp200.000, jadi hitung 3/4 kali harga awalnya.",
       "explanation": "Diskonnya Rp50.000, jadi yang dibayar Rp200.000 - Rp50.000 = Rp150.000."
     },
     {
@@ -50,6 +51,7 @@
       "aliases": [
         "rp120.000"
       ],
+      "hint": "Setelah potongan 20%, bagian yang dibayar adalah 80% dari Rp150.000.",
       "explanation": "Diskonnya Rp30.000, jadi yang dibayar Rp150.000 - Rp30.000 = Rp120.000."
     },
     {
@@ -74,6 +76,7 @@
       "aliases": [
         "rp68.000"
       ],
+      "hint": "Cari dulu 15% dari Rp80.000 dengan memecahnya menjadi 10% ditambah 5%, lalu kurangkan dari harga awal.",
       "explanation": "Diskonnya Rp12.000, jadi yang dibayar Rp80.000 - Rp12.000 = Rp68.000."
     },
     {
@@ -98,6 +101,7 @@
       "aliases": [
         "rp84.000"
       ],
+      "hint": "Harga bayarnya adalah 70% dari Rp120.000 karena 30% sudah dipotong.",
       "explanation": "Diskonnya Rp36.000, jadi yang dibayar Rp120.000 - Rp36.000 = Rp84.000."
     },
     {
@@ -122,6 +126,7 @@
       "aliases": [
         "rp450.000"
       ],
+      "hint": "Sepuluh persen dari Rp500.000 mudah didapat dengan menggeser satu nol, lalu kurangkan potongan itu dari harga tas.",
       "explanation": "Diskonnya Rp50.000, jadi yang dibayar Rp500.000 - Rp50.000 = Rp450.000."
     },
     {
@@ -146,6 +151,7 @@
       "aliases": [
         "rp29.000"
       ],
+      "hint": "Jumlahkan harga tiga buku itu lebih dulu, baru kurangkan totalnya dari uang Rp50.000 yang diserahkan.",
       "explanation": "Total belanja 3 x Rp7.000 = Rp21.000, kembaliannya Rp50.000 - Rp21.000 = Rp29.000."
     },
     {
@@ -170,6 +176,7 @@
       "aliases": [
         "rp52.000"
       ],
+      "hint": "Total belanjanya empat kali Rp12.000, dan kembaliannya adalah selisih total itu dengan Rp100.000.",
       "explanation": "Total belanja 4 x Rp12.000 = Rp48.000, kembaliannya Rp100.000 - Rp48.000 = Rp52.000."
     },
     {
@@ -194,6 +201,7 @@
       "aliases": [
         "rp55.000"
       ],
+      "hint": "Lima buku seharga Rp9.000 bisa dihitung sebagai setengah dari sepuluh kali Rp9.000 sebelum dikurangkan dari Rp100.000.",
       "explanation": "Total belanja 5 x Rp9.000 = Rp45.000, kembaliannya Rp100.000 - Rp45.000 = Rp55.000."
     },
     {
@@ -218,6 +226,7 @@
       "aliases": [
         "rp30.000"
       ],
+      "hint": "Gandakan Rp35.000 untuk dua buku, lalu cari sisa uang Rp100.000 setelah total itu dibayar.",
       "explanation": "Total belanja 2 x Rp35.000 = Rp70.000, kembaliannya Rp100.000 - Rp70.000 = Rp30.000."
     },
     {
@@ -242,6 +251,7 @@
       "aliases": [
         "rp52.000"
       ],
+      "hint": "Enam kali Rp8.000 adalah total belanjanya, jadi kurangkan angka itu dari Rp100.000.",
       "explanation": "Total belanja 6 x Rp8.000 = Rp48.000, kembaliannya Rp100.000 - Rp48.000 = Rp52.000."
     },
     {
@@ -266,6 +276,7 @@
       "aliases": [
         "paket a"
       ],
+      "hint": "Bandingkan harga satuan dengan membagi Rp16.000 oleh 4 dan Rp27.000 oleh 6, lalu pilih hasil bagi yang lebih kecil.",
       "explanation": "Harga per pensil A adalah Rp4.000 dan B adalah Rp4.500, jadi paket A lebih murah."
     },
     {
@@ -290,6 +301,7 @@
       "aliases": [
         "paket b"
       ],
+      "hint": "Harga per pensil didapat dari Rp18.000 dibagi 3 berbanding Rp25.000 dibagi 5.",
       "explanation": "Harga per pensil A adalah Rp6.000 dan B adalah Rp5.000, jadi paket B lebih murah."
     },
     {
@@ -314,6 +326,7 @@
       "aliases": [
         "paket a"
       ],
+      "hint": "Samakan jumlah pensilnya dengan membagi dua harga Rp28.000 untuk 4 pensil, lalu bandingkan dengan Rp12.000 untuk 2 pensil.",
       "explanation": "Harga per pensil A adalah Rp6.000 dan B adalah Rp7.000, jadi paket A lebih murah."
     },
     {
@@ -338,6 +351,7 @@
       "aliases": [
         "paket b"
       ],
+      "hint": "Kalikan silang untuk membandingkan 40/5 dengan 56/8 dalam ribuan rupiah, dan pecahan yang lebih kecil menunjukkan harga satuan termurah.",
       "explanation": "Harga per pensil A adalah Rp8.000 dan B adalah Rp7.000, jadi paket B lebih murah."
     },
     {
@@ -362,6 +376,7 @@
       "aliases": [
         "paket a"
       ],
+      "hint": "Hitung Rp24.000 dibagi 6 dan Rp45.000 dibagi 10, lalu lihat mana harga satu pensilnya yang lebih rendah.",
       "explanation": "Harga per pensil A adalah Rp4.000 dan B adalah Rp4.500, jadi paket A lebih murah."
     },
     {
@@ -386,6 +401,7 @@
       "aliases": [
         "15 potong"
       ],
+      "hint": "Bagian yang tersisa adalah 5/8 dari 24 potong, jadi bagi 24 dengan 8 lalu kalikan dengan 5.",
       "explanation": "Yang dimakan 3/8 x 24 = 9 potong, tersisa 24 - 9 = 15 potong."
     },
     {
@@ -410,6 +426,7 @@
       "aliases": [
         "18 potong"
       ],
+      "hint": "Kalau 2/5 dimakan, sisanya 3/5 dari 30 potong.",
       "explanation": "Yang dimakan 2/5 x 30 = 12 potong, tersisa 30 - 12 = 18 potong."
     },
     {
@@ -434,6 +451,7 @@
       "aliases": [
         "6 potong"
       ],
+      "hint": "Sisa kue hanya seperenam dari 36 bagian kue karena lima per enamnya sudah habis dimakan.",
       "explanation": "Yang dimakan 5/6 x 36 = 30 potong, tersisa 36 - 30 = 6 potong."
     },
     {
@@ -458,6 +476,7 @@
       "aliases": [
         "15 potong"
       ],
+      "hint": "Seperempat yang dimakan menyisakan 3/4 dari 20 potong untuk dihitung.",
       "explanation": "Yang dimakan 1/4 x 20 = 5 potong, tersisa 20 - 5 = 15 potong."
     },
     {
@@ -482,6 +501,7 @@
       "aliases": [
         "25 potong"
       ],
+      "hint": "Pecahan sisanya 5/9, jadi hitung lima per sembilan dari 45 potong.",
       "explanation": "Yang dimakan 4/9 x 45 = 20 potong, tersisa 45 - 20 = 25 potong."
     },
     {
@@ -506,6 +526,7 @@
       "aliases": [
         "100 orang"
       ],
+      "hint": "Naik 25% berarti jumlah baru adalah 5/4 kali 80 orang semula.",
       "explanation": "Kenaikannya 25% x 80 = 20 orang, jadi totalnya 80 + 20 = 100 orang."
     },
     {
@@ -530,6 +551,7 @@
       "aliases": [
         "132 orang"
       ],
+      "hint": "Tambahkan sepersepuluh dari 120 orang ke jumlah awal klub itu.",
       "explanation": "Kenaikannya 10% x 120 = 12 orang, jadi totalnya 120 + 12 = 132 orang."
     },
     {
@@ -554,6 +576,7 @@
       "aliases": [
         "230 orang"
       ],
+      "hint": "Kenaikan 15% dari 200 orang bisa dipecah menjadi 10% ditambah 5% sebelum ditambahkan ke 200.",
       "explanation": "Kenaikannya 15% x 200 = 30 orang, jadi totalnya 200 + 30 = 230 orang."
     },
     {
@@ -578,6 +601,7 @@
       "aliases": [
         "90 orang"
       ],
+      "hint": "Naik 50% sama dengan menambah setengah dari 60 orang ke jumlah semula.",
       "explanation": "Kenaikannya 50% x 60 = 30 orang, jadi totalnya 60 + 30 = 90 orang."
     },
     {
@@ -602,6 +626,7 @@
       "aliases": [
         "180 orang"
       ],
+      "hint": "Jumlah barunya adalah 120% dari 150 orang, atau 6/5 kali jumlah awal.",
       "explanation": "Kenaikannya 20% x 150 = 30 orang, jadi totalnya 150 + 30 = 180 orang."
     },
     {
@@ -626,6 +651,7 @@
       "aliases": [
         "60 km/jam"
       ],
+      "hint": "Kecepatan tetap didapat dengan membagi jarak 120 km oleh waktu 2 jam.",
       "explanation": "Kecepatan = jarak dibagi waktu = 120 / 2 = 60 km/jam."
     },
     {
@@ -650,6 +676,7 @@
       "aliases": [
         "50 km/jam"
       ],
+      "hint": "Bagi 150 km menjadi tiga bagian jam yang sama untuk mendapat jarak per jamnya.",
       "explanation": "Kecepatan = jarak dibagi waktu = 150 / 3 = 50 km/jam."
     },
     {
@@ -674,6 +701,7 @@
       "aliases": [
         "60 km/jam"
       ],
+      "hint": "Ubah pembagian 90 dibagi 1,5 menjadi 180 dibagi 3 dengan mengalikan pembilang dan penyebutnya dengan 2.",
       "explanation": "Kecepatan = jarak dibagi waktu = 90 / 1,5 = 60 km/jam."
     },
     {
@@ -698,6 +726,7 @@
       "aliases": [
         "70 km/jam"
       ],
+      "hint": "Empat jam untuk 280 km berarti kecepatan per jamnya adalah seperempat dari 280.",
       "explanation": "Kecepatan = jarak dibagi waktu = 280 / 4 = 70 km/jam."
     },
     {
@@ -722,6 +751,7 @@
       "aliases": [
         "80 km/jam"
       ],
+      "hint": "Tulis 1,25 jam sebagai 5/4, lalu bagi 100 km dengan pecahan itu dengan cara membaliknya.",
       "explanation": "Kecepatan = jarak dibagi waktu = 100 / 1,25 = 80 km/jam."
     },
     {
@@ -746,6 +776,7 @@
       "aliases": [
         "48 km/jam"
       ],
+      "hint": "Jarak pergi dan pulang sama tetapi waktunya beda, jadi pakai rumus 2 kali 40 kali 60 dibagi jumlah 40 dan 60.",
       "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 40 x 60 / (40 + 60) = 48 km/jam."
     },
     {
@@ -770,6 +801,7 @@
       "aliases": [
         "40 km/jam"
       ],
+      "hint": "Bayangkan jarak sekali jalan 60 km, hitung waktu pergi dan pulangnya, lalu bagi jarak total dengan waktu total.",
       "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 30 x 60 / (30 + 60) = 40 km/jam."
     },
     {
@@ -794,6 +826,7 @@
       "aliases": [
         "24 km/jam"
       ],
+      "hint": "Rata-rata harmonik dua kecepatan 20 dan 30 adalah dua kali hasil kali keduanya dibagi jumlah keduanya.",
       "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 20 x 30 / (20 + 30) = 24 km/jam."
     },
     {
@@ -818,6 +851,7 @@
       "aliases": [
         "40 km/jam"
       ],
+      "hint": "Ambil jarak sekali jalan 100 km supaya waktu lambat dan waktu cepatnya mudah dihitung, lalu bandingkan jarak total dengan waktu total.",
       "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 25 x 100 / (25 + 100) = 40 km/jam."
     },
     {
@@ -842,6 +876,7 @@
       "aliases": [
         "80 km/jam"
       ],
+      "hint": "Karena kecepatan pulang dua kali kecepatan pergi, waktu pulangnya setengah waktu pergi, dan rata-ratanya dihitung dari jarak total per waktu total.",
       "explanation": "Rata-rata perjalanan pulang-pergi bukan rata-rata biasa karena waktunya berbeda. Hasilnya 2 x 60 x 120 / (60 + 120) = 80 km/jam."
     },
     {
@@ -866,6 +901,7 @@
       "aliases": [
         "2 jam"
       ],
+      "hint": "Jumlahkan laju kerja per jamnya, yaitu 1/6 ditambah 1/3 ruangan, lalu balik hasilnya untuk mendapat waktu total.",
       "explanation": "Dalam 1 jam mereka menyelesaikan 1/6 + 1/3 = 1/2 ruangan, jadi seluruh ruangan selesai dalam 2 jam."
     },
     {
@@ -890,6 +926,7 @@
       "aliases": [
         "3 jam"
       ],
+      "hint": "Samakan penyebut laju 1/4 dan 1/12 menjadi per duabelas, jumlahkan, lalu ambil kebalikannya.",
       "explanation": "Dalam 1 jam mereka menyelesaikan 1/4 + 1/12 = 1/3 ruangan, jadi seluruh ruangan selesai dalam 3 jam."
     },
     {
@@ -914,6 +951,7 @@
       "aliases": [
         "4 jam"
       ],
+      "hint": "Dalam satu jam bagian ruangan yang selesai adalah 1/5 ditambah 1/20, dan waktu bersama adalah kebalikan jumlah itu.",
       "explanation": "Dalam 1 jam mereka menyelesaikan 1/5 + 1/20 = 1/4 ruangan, jadi seluruh ruangan selesai dalam 4 jam."
     },
     {
@@ -938,6 +976,7 @@
       "aliases": [
         "4 jam"
       ],
+      "hint": "Dua pekerja sama cepat berarti laju gabungannya dua kali laju satu orang yang menyelesaikan 1/8 ruangan per jam.",
       "explanation": "Dalam 1 jam mereka menyelesaikan 1/8 + 1/8 = 1/4 ruangan, jadi seluruh ruangan selesai dalam 4 jam."
     },
     {
@@ -962,6 +1001,7 @@
       "aliases": [
         "6 jam"
       ],
+      "hint": "Ubah laju 1/10 dan 1/15 menjadi per tiga puluh, tambahkan, lalu balik pecahan gabungannya.",
       "explanation": "Dalam 1 jam mereka menyelesaikan 1/10 + 1/15 = 1/6 ruangan, jadi seluruh ruangan selesai dalam 6 jam."
     },
     {
@@ -986,6 +1026,7 @@
       "aliases": [
         "20 tahun"
       ],
+      "hint": "Misalkan x tahun lagi, lalu selesaikan persamaan 40 ditambah x sama dengan dua kali 10 ditambah x.",
       "explanation": "Setelah 20 tahun anak berumur 30 dan ayah 60, tepat dua kalinya."
     },
     {
@@ -1010,6 +1051,7 @@
       "aliases": [
         "12 tahun"
       ],
+      "hint": "Selisih umur mereka tetap 24 tahun, dan ayah dua kali umur anak saat umur anak sama dengan selisih itu.",
       "explanation": "Setelah 12 tahun anak berumur 24 dan ayah 48, tepat dua kalinya."
     },
     {
@@ -1034,6 +1076,7 @@
       "aliases": [
         "16 tahun"
       ],
+      "hint": "Tulis umur nanti sebagai 32 ditambah x untuk ayah dan 8 ditambah x untuk anak, lalu buat yang pertama dua kali yang kedua.",
       "explanation": "Setelah 16 tahun anak berumur 24 dan ayah 48, tepat dua kalinya."
     },
     {
@@ -1058,6 +1101,7 @@
       "aliases": [
         "15 tahun"
       ],
+      "hint": "Selisih umur 30 tidak berubah, jadi cari berapa lama lagi anak yang sekarang berumur lima belas mencapai umur 30.",
       "explanation": "Setelah 15 tahun anak berumur 30 dan ayah 60, tepat dua kalinya."
     },
     {
@@ -1082,6 +1126,7 @@
       "aliases": [
         "21 tahun"
       ],
+      "hint": "Persamaannya 39 ditambah x sama dengan dua kali 9 ditambah x, dengan x sebagai tahun yang dicari.",
       "explanation": "Setelah 21 tahun anak berumur 30 dan ayah 60, tepat dua kalinya."
     },
     {
@@ -1106,6 +1151,7 @@
       "aliases": [
         "40 m"
       ],
+      "hint": "Pagar mengelilingi keempat sisi, jadi jumlahkan 12 dan 8 lalu gandakan hasilnya.",
       "explanation": "Kelilingnya 2 x (12 + 8) = 40 m."
     },
     {
@@ -1130,6 +1176,7 @@
       "aliases": [
         "50 m"
       ],
+      "hint": "Kelilingnya dua kali jumlah panjang dan lebar, yaitu dua kali 15 ditambah 10.",
       "explanation": "Kelilingnya 2 x (15 + 10) = 50 m."
     },
     {
@@ -1154,6 +1201,7 @@
       "aliases": [
         "52 m"
       ],
+      "hint": "Ada dua sisi 20 m dan dua sisi 6 m yang harus dijumlahkan semuanya.",
       "explanation": "Kelilingnya 2 x (20 + 6) = 52 m."
     },
     {
@@ -1178,6 +1226,7 @@
       "aliases": [
         "32 m"
       ],
+      "hint": "Jumlahkan sepasang sisi yang bersebelahan, 9 ditambah 7, lalu kalikan dua untuk sisi seberangnya.",
       "explanation": "Kelilingnya 2 x (9 + 7) = 32 m."
     },
     {
@@ -1202,6 +1251,7 @@
       "aliases": [
         "80 m"
       ],
+      "hint": "Panjang pagar adalah 2 kali 25 ditambah 2 kali 15 karena tiap ukuran muncul dua kali.",
       "explanation": "Kelilingnya 2 x (25 + 15) = 80 m."
     },
     {
@@ -1226,6 +1276,7 @@
       "aliases": [
         "24 ubin"
       ],
+      "hint": "Ubin 1 m kali 1 m menutup satu meter persegi, jadi hitung luas lantai 6 kali 4.",
       "explanation": "Luas lantai 6 x 4 = 24 meter persegi, jadi perlu 24 ubin."
     },
     {
@@ -1250,6 +1301,7 @@
       "aliases": [
         "40 ubin"
       ],
+      "hint": "Bayangkan delapan baris ubin yang masing-masing berisi lima ubin.",
       "explanation": "Luas lantai 8 x 5 = 40 meter persegi, jadi perlu 40 ubin."
     },
     {
@@ -1274,6 +1326,7 @@
       "aliases": [
         "30 ubin"
       ],
+      "hint": "Luas lantainya adalah hasil kali sisi 10 m dan 3 m, dan tiap meter persegi butuh satu ubin.",
       "explanation": "Luas lantai 10 x 3 = 30 meter persegi, jadi perlu 30 ubin."
     },
     {
@@ -1298,6 +1351,7 @@
       "aliases": [
         "49 ubin"
       ],
+      "hint": "Lantai persegi 7 m kali 7 m berisi tujuh baris dengan tujuh ubin per baris.",
       "explanation": "Luas lantai 7 x 7 = 49 meter persegi, jadi perlu 49 ubin."
     },
     {
@@ -1322,6 +1376,7 @@
       "aliases": [
         "48 ubin"
       ],
+      "hint": "Kalikan panjang 12 m dengan lebar 4 m untuk mendapat banyaknya ubin satuan.",
       "explanation": "Luas lantai 12 x 4 = 48 meter persegi, jadi perlu 48 ubin."
     },
     {
@@ -1346,6 +1401,7 @@
       "aliases": [
         "70 derajat"
       ],
+      "hint": "Jumlah ketiga sudut segitiga 180 derajat, jadi kurangkan 50 dan 60 dari 180.",
       "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 50 - 60 = 70 derajat."
     },
     {
@@ -1370,6 +1426,7 @@
       "aliases": [
         "60 derajat"
       ],
+      "hint": "Tambahkan dulu 35 dan 85 derajat, lalu cari sisa menuju 180 derajat.",
       "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 35 - 85 = 60 derajat."
     },
     {
@@ -1394,6 +1451,7 @@
       "aliases": [
         "50 derajat"
       ],
+      "hint": "Sudut siku-siku memakai 90 derajat, sehingga dua sudut lain berbagi sisa 90 derajat dengan yang satu 40 derajat.",
       "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 90 - 40 = 50 derajat."
     },
     {
@@ -1418,6 +1476,7 @@
       "aliases": [
         "50 derajat"
       ],
+      "hint": "Dua sudut sama besar itu jumlahnya dua kali 65 derajat, dan sudut ketiga adalah sisa dari 180 derajat.",
       "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 65 - 65 = 50 derajat."
     },
     {
@@ -1442,6 +1501,7 @@
       "aliases": [
         "60 derajat"
       ],
+      "hint": "Kurangkan jumlah 45 ditambah 75 derajat dari total sudut segitiga 180 derajat.",
       "explanation": "Jumlah sudut segitiga 180 derajat, jadi sudut ketiga 180 - 45 - 75 = 60 derajat."
     },
     {
@@ -1466,6 +1526,7 @@
       "aliases": [
         "31,4 cm"
       ],
+      "hint": "Keliling lingkaran adalah pi kali diameter, jadi kalikan 3,14 dengan 10 cm.",
       "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 10 = 31,4 cm."
     },
     {
@@ -1490,6 +1551,7 @@
       "aliases": [
         "43,96 cm"
       ],
+      "hint": "Gunakan rumus pi kali diameter dengan diameter 14 cm dan pi bernilai 3,14.",
       "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 14 = 43,96 cm."
     },
     {
@@ -1514,6 +1576,7 @@
       "aliases": [
         "62,8 cm"
       ],
+      "hint": "Diameter 20 cm membuat kelilingnya dua puluh kali 3,14 cm.",
       "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 20 = 62,8 cm."
     },
     {
@@ -1538,6 +1601,7 @@
       "aliases": [
         "21,98 cm"
       ],
+      "hint": "Kalikan 3,14 dengan diameter roda 7 cm, bukan dengan jari-jarinya.",
       "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 7 = 21,98 cm."
     },
     {
@@ -1562,6 +1626,7 @@
       "aliases": [
         "87,92 cm"
       ],
+      "hint": "Kelilingnya adalah 3,14 kali 28 cm karena 28 adalah diameter yang diberikan.",
       "explanation": "Keliling lingkaran adalah pi x diameter = 3,14 x 28 = 87,92 cm."
     },
     {
@@ -1585,6 +1650,7 @@
       "aliases": [
         "1/6"
       ],
+      "hint": "Daftar pasangan berurutan yang jumlahnya tujuh, dari 1 dan 6 sampai 6 dan 1, lalu bandingkan banyaknya dengan 36 hasil yang mungkin.",
       "explanation": "Ada 6 pasangan dari 36 kemungkinan yang jumlahnya 7, jadi peluangnya 6/36 = 1/6."
     },
     {
@@ -1608,6 +1674,7 @@
       "aliases": [
         "5/36"
       ],
+      "hint": "Dadu pertama bisa 1 sampai 5 dan mata dadu kedua lalu terpaksa mengikuti agar jumlahnya enam, dari total 36 pasangan berurutan.",
       "explanation": "Ada 5 pasangan dari 36 kemungkinan yang jumlahnya 6, jadi peluangnya 5/36."
     },
     {
@@ -1631,6 +1698,7 @@
       "aliases": [
         "5/36"
       ],
+      "hint": "Hitung pasangan berurutan berjumlah delapan mulai dari 2 dan 6, lalu jadikan 36 sebagai penyebut peluangnya.",
       "explanation": "Ada 5 pasangan dari 36 kemungkinan yang jumlahnya 8, jadi peluangnya 5/36."
     },
     {
@@ -1654,6 +1722,7 @@
       "aliases": [
         "1/9"
       ],
+      "hint": "Pasangan berjumlah lima dimulai dari 1 dan 4 dan berhenti di 4 dan 1, sedangkan semua hasil dua dadu ada 36.",
       "explanation": "Ada 4 pasangan dari 36 kemungkinan yang jumlahnya 5, jadi peluangnya 4/36 = 1/9."
     },
     {
@@ -1677,6 +1746,7 @@
       "aliases": [
         "1/9"
       ],
+      "hint": "Cari pasangan berurutan yang jumlahnya sembilan, dari 3 dan 6 sampai 6 dan 3, lalu bagi dengan 36 hasil yang mungkin.",
       "explanation": "Ada 4 pasangan dari 36 kemungkinan yang jumlahnya 9, jadi peluangnya 4/36 = 1/9."
     },
     {
@@ -1700,6 +1770,7 @@
       "aliases": [
         "3/8"
       ],
+      "hint": "Peluangnya adalah banyak kelereng merah dibagi total kelereng, yaitu 3 dibagi jumlah 3 dan 5.",
       "explanation": "Ada 3 kelereng merah dari total 8, jadi peluangnya 3/8."
     },
     {
@@ -1723,6 +1794,7 @@
       "aliases": [
         "2/5"
       ],
+      "hint": "Tulis peluang merah sebagai 4 per total kelereng dalam kantong, lalu sederhanakan pecahannya.",
       "explanation": "Ada 4 kelereng merah dari total 10, jadi peluangnya 4/10 = 2/5."
     },
     {
@@ -1746,6 +1818,7 @@
       "aliases": [
         "1/5"
       ],
+      "hint": "Ada 2 kelereng merah dari keseluruhan 2 ditambah 8 kelereng, dan pecahan itu masih bisa disederhanakan.",
       "explanation": "Ada 2 kelereng merah dari total 10, jadi peluangnya 2/10 = 1/5."
     },
     {
@@ -1769,6 +1842,7 @@
       "aliases": [
         "1/2"
       ],
+      "hint": "Kelereng merah dan biru sama banyak, jadi peluang merah adalah bagian merah dari total sepuluh kelereng.",
       "explanation": "Ada 5 kelereng merah dari total 10, jadi peluangnya 5/10 = 1/2."
     },
     {
@@ -1792,6 +1866,7 @@
       "aliases": [
         "2/5"
       ],
+      "hint": "Bentuk pecahan 6 per jumlah 6 dan 9, lalu bagi pembilang dan penyebutnya dengan faktor bersama terbesar.",
       "explanation": "Ada 6 kelereng merah dari total 15, jadi peluangnya 6/15 = 2/5."
     },
     {
@@ -1815,6 +1890,7 @@
       "aliases": [
         "10 kali"
       ],
+      "hint": "Tiap dari 5 orang berjabat tangan dengan 4 orang lain, lalu bagi dua karena tiap jabat tangan terhitung dua kali.",
       "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 5 x 4 / 2 = 10."
     },
     {
@@ -1838,6 +1914,7 @@
       "aliases": [
         "15 kali"
       ],
+      "hint": "Gunakan rumus pasangan n kali n kurang 1 dibagi 2 dengan n sama dengan 6 orang.",
       "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 6 x 5 / 2 = 15."
     },
     {
@@ -1861,6 +1938,7 @@
       "aliases": [
         "28 kali"
       ],
+      "hint": "Orang pertama menyumbang 7 jabat tangan baru, berikutnya 6, dan seterusnya sampai tersisa 1.",
       "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 8 x 7 / 2 = 28."
     },
     {
@@ -1884,6 +1962,7 @@
       "aliases": [
         "45 kali"
       ],
+      "hint": "Hitung 10 kali 9 lalu bagi dua supaya pasangan yang sama tidak terhitung ganda.",
       "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 10 x 9 / 2 = 45."
     },
     {
@@ -1907,6 +1986,7 @@
       "aliases": [
         "66 kali"
       ],
+      "hint": "Jumlahkan deret 11 ditambah 10 ditambah seterusnya sampai 1 untuk jabat tangan baru tiap orang.",
       "explanation": "Setiap pasangan orang berjabat tangan sekali, jumlah pasangan adalah 12 x 11 / 2 = 66."
     },
     {
@@ -1930,6 +2010,7 @@
       "aliases": [
         "12 kombinasi"
       ],
+      "hint": "Pilihan kemeja, celana, dan sepatu bebas digabung, jadi kalikan 3 kali 2 kali 2.",
       "explanation": "Setiap pilihan dikalikan: 3 x 2 x 2 = 12 kombinasi."
     },
     {
@@ -1953,6 +2034,7 @@
       "aliases": [
         "24 kombinasi"
       ],
+      "hint": "Untuk tiap dari 4 kemeja ada 3 celana dan 2 sepatu, sehingga totalnya hasil kali ketiganya.",
       "explanation": "Setiap pilihan dikalikan: 4 x 3 x 2 = 24 kombinasi."
     },
     {
@@ -1976,6 +2058,7 @@
       "aliases": [
         "30 kombinasi"
       ],
+      "hint": "Kalikan banyak pilihan pada tiga kategori pakaian itu, yaitu 5, 2, dan 3.",
       "explanation": "Setiap pilihan dikalikan: 5 x 2 x 3 = 30 kombinasi."
     },
     {
@@ -1999,6 +2082,7 @@
       "aliases": [
         "27 kombinasi"
       ],
+      "hint": "Tiga kategori yang masing-masing berisi tiga pilihan menghasilkan 3 pangkat 3 kombinasi.",
       "explanation": "Setiap pilihan dikalikan: 3 x 3 x 3 = 27 kombinasi."
     },
     {
@@ -2022,6 +2106,7 @@
       "aliases": [
         "48 kombinasi"
       ],
+      "hint": "Gabungan pakaiannya adalah 6 kemeja kali 4 celana kali 2 pasang sepatu.",
       "explanation": "Setiap pilihan dikalikan: 6 x 4 x 2 = 48 kombinasi."
     },
     {
@@ -2045,6 +2130,7 @@
       "aliases": [
         "24 cara"
       ],
+      "hint": "Kursi pertama punya 4 pilihan, berikutnya 3, lalu 2, lalu 1, dan semua pilihan itu dikalikan.",
       "explanation": "Kursi pertama punya 4 pilihan, berikutnya 3, dan seterusnya, jadi totalnya 4! = 24 cara."
     },
     {
@@ -2068,6 +2154,7 @@
       "aliases": [
         "120 cara"
       ],
+      "hint": "Susunan lima orang berjajar dihitung dengan faktorial 5, yaitu perkalian menurun dari 5 sampai 1.",
       "explanation": "Kursi pertama punya 5 pilihan, berikutnya 4, dan seterusnya, jadi totalnya 5! = 120 cara."
     },
     {
@@ -2091,6 +2178,7 @@
       "aliases": [
         "720 cara"
       ],
+      "hint": "Kalikan pilihan kursi yang menyusut dari 6 orang sampai orang terakhir yang tinggal satu pilihan.",
       "explanation": "Kursi pertama punya 6 pilihan, berikutnya 5, dan seterusnya, jadi totalnya 6! = 720 cara."
     },
     {
@@ -2114,6 +2202,7 @@
       "aliases": [
         "6 cara"
       ],
+      "hint": "Tiga orang bisa diurutkan dengan memilih pengisi kursi pertama, lalu kedua, lalu terakhir secara berurutan.",
       "explanation": "Kursi pertama punya 3 pilihan, berikutnya 2, dan seterusnya, jadi totalnya 3! = 6 cara."
     },
     {
@@ -2137,6 +2226,7 @@
       "aliases": [
         "5.040 cara"
       ],
+      "hint": "Banyak urutan tujuh orang adalah faktorial 7, perkalian bilangan dari 7 turun sampai 1.",
       "explanation": "Kursi pertama punya 7 pilihan, berikutnya 6, dan seterusnya, jadi totalnya 7! = 5040 cara."
     },
     {
@@ -2161,6 +2251,7 @@
       "aliases": [
         "rp135.000"
       ],
+      "hint": "Tabungan mingguan dalam ribuan membentuk deret 10, 15, 20, 25, 30, 35 yang tinggal dijumlahkan.",
       "explanation": "Tabungan tiap minggunya Rp10.000 + Rp15.000 + Rp20.000 + Rp25.000 + Rp30.000 + Rp35.000 = Rp135.000."
     },
     {
@@ -2185,6 +2276,7 @@
       "aliases": [
         "rp200.000"
       ],
+      "hint": "Lima setoran dalam ribuan adalah 20, 30, 40, 50, 60, jadi jumlahkan kelima suku deret itu.",
       "explanation": "Tabungan tiap minggunya Rp20.000 + Rp30.000 + Rp40.000 + Rp50.000 + Rp60.000 = Rp200.000."
     },
     {
@@ -2209,6 +2301,7 @@
       "aliases": [
         "rp180.000"
       ],
+      "hint": "Pasangkan setoran pertama dan terakhir, kedua dan kedua terakhir, dan seterusnya selama delapan minggu.",
       "explanation": "Tabungan tiap minggunya Rp5.000 + Rp10.000 + Rp15.000 + Rp20.000 + Rp25.000 + Rp30.000 + Rp35.000 + Rp40.000 = Rp180.000."
     },
     {
@@ -2233,6 +2326,7 @@
       "aliases": [
         "rp210.000"
       ],
+      "hint": "Pakai jumlah deret aritmetika dengan suku pertama 15 ribu, beda 5 ribu, dan 7 suku.",
       "explanation": "Tabungan tiap minggunya Rp15.000 + Rp20.000 + Rp25.000 + Rp30.000 + Rp35.000 + Rp40.000 + Rp45.000 = Rp210.000."
     },
     {
@@ -2257,6 +2351,7 @@
       "aliases": [
         "rp180.000"
       ],
+      "hint": "Empat setoran mingguan dalam ribuan adalah 30, 40, 50, dan 60 yang dijumlahkan semuanya.",
       "explanation": "Tabungan tiap minggunya Rp30.000 + Rp40.000 + Rp50.000 + Rp60.000 = Rp180.000."
     },
     {
@@ -2281,6 +2376,7 @@
       "aliases": [
         "3.200 bakteri"
       ],
+      "hint": "Lima kali berlipat ganda berarti jumlah awal 100 dikalikan 2 pangkat 5.",
       "explanation": "Setiap jam dikali 2, jadi setelah 5 jam jumlahnya 100 x 2^5 = 3.200."
     },
     {
@@ -2305,6 +2401,7 @@
       "aliases": [
         "3.200 bakteri"
       ],
+      "hint": "Mulai dari 50 lalu gandakan hasilnya enam kali, sekali untuk tiap jam yang berlalu.",
       "explanation": "Setiap jam dikali 2, jadi setelah 6 jam jumlahnya 50 x 2^6 = 3.200."
     },
     {
@@ -2329,6 +2426,7 @@
       "aliases": [
         "6.400 bakteri"
       ],
+      "hint": "Setelah lima jam faktor pertumbuhannya 2 pangkat 5, jadi kalikan faktor itu dengan 200 bakteri awal.",
       "explanation": "Setiap jam dikali 2, jadi setelah 5 jam jumlahnya 200 x 2^5 = 6.400."
     },
     {
@@ -2353,6 +2451,7 @@
       "aliases": [
         "1.280 bakteri"
       ],
+      "hint": "Tujuh jam pelipatgandaan mengubah 10 bakteri menjadi 10 kali 2 pangkat 7.",
       "explanation": "Setiap jam dikali 2, jadi setelah 7 jam jumlahnya 10 x 2^7 = 1.280."
     },
     {
@@ -2377,6 +2476,7 @@
       "aliases": [
         "16.000 bakteri"
       ],
+      "hint": "Empat kali berlipat ganda sama dengan mengalikan 1.000 bakteri awal dengan 2 pangkat 4.",
       "explanation": "Setiap jam dikali 2, jadi setelah 4 jam jumlahnya 1.000 x 2^4 = 16.000."
     },
     {
@@ -2400,6 +2500,7 @@
       "aliases": [
         "29"
       ],
+      "hint": "Singkirkan 21, 33, dan 39 karena ketiganya kelipatan tiga, lalu periksa bilangan yang tersisa dari pembagi kecilnya.",
       "explanation": "21 = 3 x 7, 33 = 3 x 11, 39 = 3 x 13, sedangkan 29 hanya bisa dibagi 1 dan dirinya sendiri, jadi 29 yang prima."
     },
     {
@@ -2423,6 +2524,7 @@
       "aliases": [
         "53"
       ],
+      "hint": "Bilangan 49 adalah kuadrat tujuh sedangkan 51 dan 57 kelipatan tiga, jadi uji bilangan sisanya terhadap pembagi prima kecil.",
       "explanation": "49 = 7 x 7, 51 = 3 x 17, 57 = 3 x 19, sedangkan 53 hanya bisa dibagi 1 dan dirinya sendiri, jadi 53 yang prima."
     },
     {
@@ -2446,6 +2548,7 @@
       "aliases": [
         "67"
       ],
+      "hint": "Coret 63 dan 69 sebagai kelipatan tiga serta 65 sebagai kelipatan lima, lalu periksa satu bilangan yang belum tercoret.",
       "explanation": "63 = 3 x 21, 65 = 5 x 13, 69 = 3 x 23, sedangkan 67 hanya bisa dibagi 1 dan dirinya sendiri, jadi 67 yang prima."
     },
     {
@@ -2469,6 +2572,7 @@
       "aliases": [
         "79"
       ],
+      "hint": "Faktorkan 77 sebagai tujuh kali sebelas, kenali 81 sebagai kuadrat, dan singkirkan 85 sebagai kelipatan lima.",
       "explanation": "77 = 7 x 11, 81 = 3 x 27, 85 = 5 x 17, sedangkan 79 hanya bisa dibagi 1 dan dirinya sendiri, jadi 79 yang prima."
     },
     {
@@ -2492,6 +2596,7 @@
       "aliases": [
         "89"
       ],
+      "hint": "Bilangan 87 kelipatan tiga, 91 sama dengan tujuh kali tiga belas, dan 95 kelipatan lima, jadi periksa bilangan terakhir yang tersisa.",
       "explanation": "87 = 3 x 29, 91 = 7 x 13, 95 = 5 x 19, sedangkan 89 hanya bisa dibagi 1 dan dirinya sendiri, jadi 89 yang prima."
     },
     {
@@ -2515,6 +2620,7 @@
       "aliases": [
         "6 faktor"
       ],
+      "hint": "Faktorkan 12 menjadi 2 pangkat 2 kali 3, lalu kalikan pangkat yang masing-masing ditambah satu.",
       "explanation": "Faktor positif 12 adalah 1, 2, 3, 4, 6, 12, ada 6 bilangan."
     },
     {
@@ -2538,6 +2644,7 @@
       "aliases": [
         "6 faktor"
       ],
+      "hint": "Pasangkan faktor 18 dari kedua ujung, mulai 1 dengan 18 dan 2 dengan 9, sampai pasangan mulai berbalik.",
       "explanation": "Faktor positif 18 adalah 1, 2, 3, 6, 9, 18, ada 6 bilangan."
     },
     {
@@ -2561,6 +2668,7 @@
       "aliases": [
         "8 faktor"
       ],
+      "hint": "Daftar pembagi 24 yang tidak melebihi akar kuadratnya, lalu gandakan hitungannya karena tiap pembagi punya pasangan.",
       "explanation": "Faktor positif 24 adalah 1, 2, 3, 4, 6, 8, 12, 24, ada 8 bilangan."
     },
     {
@@ -2584,6 +2692,7 @@
       "aliases": [
         "9 faktor"
       ],
+      "hint": "Bilangan 36 adalah kuadrat sempurna, jadi pasangan faktornya bertemu di tengah dan faktor tengah itu hanya dihitung sekali.",
       "explanation": "Faktor positif 36 adalah 1, 2, 3, 4, 6, 9, 12, 18, 36, ada 9 bilangan."
     },
     {
@@ -2607,6 +2716,7 @@
       "aliases": [
         "10 faktor"
       ],
+      "hint": "Tulis 48 sebagai 2 pangkat 4 kali 3, lalu gunakan pangkat ditambah satu untuk menghitung faktor positifnya.",
       "explanation": "Faktor positif 48 adalah 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, ada 10 bilangan."
     },
     {
@@ -2631,6 +2741,7 @@
       "aliases": [
         "24 menit"
       ],
+      "hint": "Cari kelipatan persekutuan terkecil dari 6 dan 8 dengan mendaftar kelipatan 8 sampai ada yang juga kelipatan 6.",
       "explanation": "Kelipatan 6: 6, 12, 18, 24. Kelipatan 8: 8, 16, 24. Kelipatan persekutuan terkecilnya 24, jadi keduanya berbunyi bersama lagi setelah 24 menit."
     },
     {
@@ -2655,6 +2766,7 @@
       "aliases": [
         "20 menit"
       ],
+      "hint": "Kelipatan 10 yang pertama juga habis dibagi 4 adalah waktu bunyi bersama berikutnya.",
       "explanation": "Kelipatan 4: 4, 8, 12, 16, 20. Kelipatan 10: 10, 20. Kelipatan persekutuan terkecilnya 20, jadi keduanya berbunyi bersama lagi setelah 20 menit."
     },
     {
@@ -2679,6 +2791,7 @@
       "aliases": [
         "36 menit"
       ],
+      "hint": "Faktorkan 9 dan 12, lalu ambil pangkat tertinggi tiap prima untuk kelipatan persekutuan terkecilnya.",
       "explanation": "Kelipatan 9: 9, 18, 27, 36. Kelipatan 12: 12, 24, 36. Kelipatan persekutuan terkecilnya 36, jadi keduanya berbunyi bersama lagi setelah 36 menit."
     },
     {
@@ -2703,6 +2816,7 @@
       "aliases": [
         "60 menit"
       ],
+      "hint": "Daftar kelipatan 20 dan berhenti pada kelipatan pertama yang juga merupakan kelipatan 15.",
       "explanation": "Kelipatan 15: 15, 30, 45, 60. Kelipatan 20: 20, 40, 60. Kelipatan persekutuan terkecilnya 60, jadi keduanya berbunyi bersama lagi setelah 60 menit."
     },
     {
@@ -2727,6 +2841,7 @@
       "aliases": [
         "24 menit"
       ],
+      "hint": "Kelipatan persekutuan terkecil 8 dan 12 didapat dari faktor prima 2 pangkat 3 dan 3.",
       "explanation": "Kelipatan 8: 8, 16, 24. Kelipatan 12: 12, 24. Kelipatan persekutuan terkecilnya 24, jadi keduanya berbunyi bersama lagi setelah 24 menit."
     },
     {
@@ -2751,6 +2866,7 @@
       "aliases": [
         "12 cm"
       ],
+      "hint": "Panjang potongan terpanjang adalah faktor persekutuan terbesar dari 24 dan 36.",
       "explanation": "24 = 12 x 2 dan 36 = 12 x 3, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 12 cm."
     },
     {
@@ -2775,6 +2891,7 @@
       "aliases": [
         "6 cm"
       ],
+      "hint": "Cari pembagi bersama terbesar 18 dan 30 dengan memeriksa faktor persekutuan keduanya.",
       "explanation": "18 = 6 x 3 dan 30 = 6 x 5, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 6 cm."
     },
     {
@@ -2799,6 +2916,7 @@
       "aliases": [
         "20 cm"
       ],
+      "hint": "Kedua panjang 40 dan 60 sama-sama kelipatan 20, dan periksa apakah ada pembagi bersama yang lebih besar.",
       "explanation": "40 = 20 x 2 dan 60 = 20 x 3, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 20 cm."
     },
     {
@@ -2823,6 +2941,7 @@
       "aliases": [
         "9 cm"
       ],
+      "hint": "Gunakan selisih 45 kurang 27 untuk mempersempit faktor persekutuan terbesar dari kedua pita itu.",
       "explanation": "27 = 9 x 3 dan 45 = 9 x 5, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 9 cm."
     },
     {
@@ -2847,6 +2966,7 @@
       "aliases": [
         "28 cm"
       ],
+      "hint": "Faktorkan 56 dan 84, lalu ambil pangkat prima terendah yang muncul di kedua faktorisasi.",
       "explanation": "56 = 28 x 2 dan 84 = 28 x 3, dan tidak ada pembagi persekutuan yang lebih besar, jadi tiap potongan 28 cm."
     },
     {
@@ -2870,6 +2990,7 @@
       "aliases": [
         "ganjil"
       ],
+      "hint": "Tulis kedua bilangan sebagai 2a tambah 1 dan 2b tambah 1, lalu perhatikan sisa hasil kalinya saat dibagi dua.",
       "explanation": "Ganjil dikali ganjil selalu ganjil, misalnya 3 x 5 = 15."
     },
     {
@@ -2893,6 +3014,7 @@
       "aliases": [
         "genap"
       ],
+      "hint": "Jumlahkan bentuk 2a tambah 1 dan 2b tambah 1, lalu faktorkan dua dari hasil jumlahnya.",
       "explanation": "Ganjil ditambah ganjil selalu genap, misalnya 3 + 5 = 8."
     },
     {
@@ -2916,6 +3038,7 @@
       "aliases": [
         "ganjil"
       ],
+      "hint": "Bilangan pertama berbentuk 2a dan kedua 2b tambah 1, jadi jumlahnya menyisakan satu setelah dibagi dua.",
       "explanation": "Genap ditambah ganjil selalu ganjil, misalnya 4 + 5 = 9."
     },
     {
@@ -2939,6 +3062,7 @@
       "aliases": [
         "genap"
       ],
+      "hint": "Faktor dua dari bilangan pertama tetap ada pada hasil kali, apa pun bilangan bulat pasangannya.",
       "explanation": "Bilangan genap mengandung faktor 2, jadi hasil kalinya selalu genap."
     },
     {
@@ -2962,6 +3086,7 @@
       "aliases": [
         "genap"
       ],
+      "hint": "Selisih 2a kurang 2b bisa ditulis sebagai dua kali a kurang b.",
       "explanation": "Genap dikurangi genap selalu genap, misalnya 10 - 4 = 6."
     },
     {
@@ -2986,6 +3111,7 @@
       "aliases": [
         "32 lapis"
       ],
+      "hint": "Tiap lipatan menggandakan lapisannya, jadi lima lipatan berarti 2 pangkat 5 lapis.",
       "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^5 = 32 lapis."
     },
     {
@@ -3010,6 +3136,7 @@
       "aliases": [
         "64 lapis"
       ],
+      "hint": "Mulai dari satu lapis lalu gandakan enam kali, sekali untuk tiap lipatan kertasnya.",
       "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^6 = 64 lapis."
     },
     {
@@ -3034,6 +3161,7 @@
       "aliases": [
         "128 lapis"
       ],
+      "hint": "Banyak lapis setelah tujuh lipatan adalah hasil kali tujuh faktor dua.",
       "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^7 = 128 lapis."
     },
     {
@@ -3058,6 +3186,7 @@
       "aliases": [
         "256 lapis"
       ],
+      "hint": "Delapan kali melipat dua sama dengan mengalikan jumlah lapis awal dengan 2 pangkat 8.",
       "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^8 = 256 lapis."
     },
     {
@@ -3082,6 +3211,7 @@
       "aliases": [
         "1.024 lapis"
       ],
+      "hint": "Sepuluh lipatan menggandakan lapisan sepuluh kali berturut-turut dari selembar kertas awal.",
       "explanation": "Setiap lipatan menggandakan lapisan, jadi ada 2^10 = 1024 lapis."
     },
     {
@@ -3106,6 +3236,7 @@
       "aliases": [
         "9 m"
       ],
+      "hint": "Sisi persegi adalah akar kuadrat luasnya, jadi cari bilangan positif yang kuadratnya 81.",
       "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 81 = 9 m."
     },
     {
@@ -3130,6 +3261,7 @@
       "aliases": [
         "12 m"
       ],
+      "hint": "Cari bilangan yang dikalikan dirinya sendiri menghasilkan luas 144 meter persegi.",
       "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 144 = 12 m."
     },
     {
@@ -3154,6 +3286,7 @@
       "aliases": [
         "15 m"
       ],
+      "hint": "Ambil akar kuadrat dari 225 untuk mendapat panjang sisi kebun persegi itu.",
       "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 225 = 15 m."
     },
     {
@@ -3178,6 +3311,7 @@
       "aliases": [
         "20 m"
       ],
+      "hint": "Luas 400 adalah kuadrat sempurna, dan akarnya adalah sisi yang dicari.",
       "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 400 = 20 m."
     },
     {
@@ -3202,6 +3336,7 @@
       "aliases": [
         "25 m"
       ],
+      "hint": "Tentukan bilangan positif yang kuadratnya sama dengan 625.",
       "explanation": "Sisi persegi adalah akar kuadrat luasnya: akar 625 = 25 m."
     },
     {
@@ -3226,6 +3361,7 @@
       "aliases": [
         "500 gram"
       ],
+      "hint": "Cari tepung per orang dari 200 gram dibagi 4, lalu kalikan dengan 10 orang.",
       "explanation": "Per orang perlu 50 gram, jadi untuk 10 orang perlu 10 x 50 = 500 gram."
     },
     {
@@ -3250,6 +3386,7 @@
       "aliases": [
         "450 gram"
       ],
+      "hint": "Enam orang adalah tiga kali dua orang, jadi kebutuhan tepungnya juga dikalikan tiga.",
       "explanation": "Per orang perlu 75 gram, jadi untuk 6 orang perlu 6 x 75 = 450 gram."
     },
     {
@@ -3274,6 +3411,7 @@
       "aliases": [
         "450 gram"
       ],
+      "hint": "Skala resepnya 9 dibagi 6 atau 3/2, jadi kalikan 300 gram dengan faktor skala itu.",
       "explanation": "Per orang perlu 50 gram, jadi untuk 9 orang perlu 9 x 50 = 450 gram."
     },
     {
@@ -3298,6 +3436,7 @@
       "aliases": [
         "300 gram"
       ],
+      "hint": "Turun dari 8 ke 6 orang berarti skala 3/4, sehingga tepung 400 gram dikalikan 3/4.",
       "explanation": "Per orang perlu 50 gram, jadi untuk 6 orang perlu 6 x 50 = 300 gram."
     },
     {
@@ -3322,6 +3461,7 @@
       "aliases": [
         "600 gram"
       ],
+      "hint": "Tepung per orang adalah 250 gram dibagi 5, dan hasil itu dikalikan 12 orang.",
       "explanation": "Per orang perlu 50 gram, jadi untuk 12 orang perlu 12 x 50 = 600 gram."
     },
     {
@@ -3346,6 +3486,7 @@
       "aliases": [
         "20 km"
       ],
+      "hint": "Tiap sentimeter pada peta bernilai 5 km, jadi kalikan jarak peta 4 cm dengan 5.",
       "explanation": "Jarak sebenarnya 4 x 5 = 20 km."
     },
     {
@@ -3370,6 +3511,7 @@
       "aliases": [
         "14 km"
       ],
+      "hint": "Jarak sebenarnya adalah tujuh kali nilai satu sentimeter peta, yaitu 2 km.",
       "explanation": "Jarak sebenarnya 7 x 2 = 14 km."
     },
     {
@@ -3394,6 +3536,7 @@
       "aliases": [
         "30 km"
       ],
+      "hint": "Skala 1 cm mewakili 10 km membuat jarak sebenarnya tiga kali 10 km.",
       "explanation": "Jarak sebenarnya 3 x 10 = 30 km."
     },
     {
@@ -3418,6 +3561,7 @@
       "aliases": [
         "24 km"
       ],
+      "hint": "Kalikan 6 cm pada peta dengan 4 km yang diwakili tiap sentimeternya.",
       "explanation": "Jarak sebenarnya 6 x 4 = 24 km."
     },
     {
@@ -3442,6 +3586,7 @@
       "aliases": [
         "40 km"
       ],
+      "hint": "Lima sentimeter peta masing-masing bernilai 8 km, jadi jumlahkan atau kalikan nilai itu lima kali.",
       "explanation": "Jarak sebenarnya 5 x 8 = 40 km."
     },
     {
@@ -3466,6 +3611,7 @@
       "aliases": [
         "180 cm"
       ],
+      "hint": "Ubah dulu 3 meter menjadi sentimeter, lalu kurangkan potongan 120 cm.",
       "explanation": "3 meter = 300 cm, tersisa 300 - 120 = 180 cm."
     },
     {
@@ -3490,6 +3636,7 @@
       "aliases": [
         "225 cm"
       ],
+      "hint": "Panjang awal 5 meter sama dengan lima ratus sentimeter sebelum dipotong 275 cm.",
       "explanation": "5 meter = 500 cm, tersisa 500 - 275 = 225 cm."
     },
     {
@@ -3514,6 +3661,7 @@
       "aliases": [
         "115 cm"
       ],
+      "hint": "Samakan satuannya dengan mengubah 2 meter ke sentimeter, baru kurangkan 85 cm.",
       "explanation": "2 meter = 200 cm, tersisa 200 - 85 = 115 cm."
     },
     {
@@ -3538,6 +3686,7 @@
       "aliases": [
         "240 cm"
       ],
+      "hint": "Empat meter adalah empat ratus sentimeter, dan sisa pita didapat setelah mengurangi 160 cm.",
       "explanation": "4 meter = 400 cm, tersisa 400 - 160 = 240 cm."
     },
     {
@@ -3562,6 +3711,7 @@
       "aliases": [
         "260 cm"
       ],
+      "hint": "Konversikan 6 meter menjadi sentimeter lebih dulu supaya bisa dikurangi potongan 340 cm.",
       "explanation": "6 meter = 600 cm, tersisa 600 - 340 = 260 cm."
     },
     {
@@ -3585,6 +3735,7 @@
       "aliases": [
         "1.000"
       ],
+      "hint": "Bulatkan 49 menjadi 50 dan 21 menjadi 20, lalu kalikan kedua bilangan bulat itu untuk taksiran kasarnya.",
       "explanation": "49 kira-kira 50 dan 21 kira-kira 20, hasil kalinya sekitar 1.000."
     },
     {
@@ -3608,6 +3759,7 @@
       "aliases": [
         "10.000"
       ],
+      "hint": "Dekatkan 198 ke 200 dan 51 ke 50 sebelum mengalikannya, karena taksiran tidak menuntut hasil eksak.",
       "explanation": "198 kira-kira 200 dan 51 kira-kira 50, hasil kalinya sekitar 10.000."
     },
     {
@@ -3631,6 +3783,7 @@
       "aliases": [
         "2.400"
       ],
+      "hint": "Ganti 79 dengan 80 dan 32 dengan 30, lalu hitung hasil kali pasangan yang lebih ramah itu.",
       "explanation": "79 kira-kira 80 dan 32 kira-kira 30, hasil kalinya sekitar 2.400."
     },
     {
@@ -3654,6 +3807,7 @@
       "aliases": [
         "6.000"
       ],
+      "hint": "Pakai pendekatan 300 untuk 305 dan 20 untuk 19, kemudian kalikan pendekatan tersebut.",
       "explanation": "305 kira-kira 300 dan 19 kira-kira 20, hasil kalinya sekitar 6.000."
     },
     {
@@ -3677,6 +3831,7 @@
       "aliases": [
         "3.000"
       ],
+      "hint": "Turunkan 62 ke 60 dan naikkan 48 ke 50, lalu jadikan hasil kali keduanya sebagai patokan terdekat.",
       "explanation": "62 kira-kira 60 dan 48 kira-kira 50, hasil kalinya sekitar 3.000."
     },
     {
@@ -3700,6 +3855,7 @@
       "aliases": [
         "7"
       ],
+      "hint": "Balik urutan operasinya dengan menghitung (26 - 5) / 3.",
       "explanation": "Balikkan operasinya: (26 - 5) / 3 = 7."
     },
     {
@@ -3723,6 +3879,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "Kurangi dulu 39 dengan 7, sesudah itu bagi sisanya dengan 4.",
       "explanation": "Balikkan operasinya: (39 - 7) / 4 = 8."
     },
     {
@@ -3746,6 +3903,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "Lepaskan tambahan 4 dari 44 sebelum membagi hasilnya dengan pengali 5.",
       "explanation": "Balikkan operasinya: (44 - 4) / 5 = 8."
     },
     {
@@ -3769,6 +3927,7 @@
       "aliases": [
         "14"
       ],
+      "hint": "Hitung selisih 41 dan 13, lalu bagi selisih itu dengan 2.",
       "explanation": "Balikkan operasinya: (41 - 13) / 2 = 14."
     },
     {
@@ -3792,6 +3951,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "Mulai dari 51, kurangi 3, dan terakhir bagi dengan 6 untuk membatalkan kedua operasi.",
       "explanation": "Balikkan operasinya: (51 - 3) / 6 = 8."
     },
     {
@@ -3816,6 +3976,7 @@
       "aliases": [
         "8 buku"
       ],
+      "hint": "Bagi Rp100.000 dengan harga Rp12.000, lalu bulatkan hasilnya ke bawah karena buku tidak bisa dibeli sebagian.",
       "explanation": "8 buku berharga Rp96.000, sedangkan 9 buku melebihi uangmu, jadi maksimum 8 buku."
     },
     {
@@ -3840,6 +4001,7 @@
       "aliases": [
         "6 buku"
       ],
+      "hint": "Coba kalikan harga Rp11.000 dengan bilangan bulat yang masih muat di dalam Rp75.000 dan pilih yang terbesar.",
       "explanation": "6 buku berharga Rp66.000, sedangkan 7 buku melebihi uangmu, jadi maksimum 6 buku."
     },
     {
@@ -3864,6 +4026,7 @@
       "aliases": [
         "6 buku"
       ],
+      "hint": "Sederhanakan perbandingannya menjadi 200 dibagi 30 dalam ribuan rupiah, lalu ambil bagian bilangan bulatnya saja.",
       "explanation": "6 buku berharga Rp180.000, sedangkan 7 buku melebihi uangmu, jadi maksimum 6 buku."
     },
     {
@@ -3888,6 +4051,7 @@
       "aliases": [
         "7 buku"
       ],
+      "hint": "Periksa kelipatan Rp7.000 yang tidak melewati Rp50.000, karena sisa uang tidak cukup untuk satu buku lagi.",
       "explanation": "7 buku berharga Rp49.000, sedangkan 8 buku melebihi uangmu, jadi maksimum 7 buku."
     },
     {
@@ -3912,6 +4076,7 @@
       "aliases": [
         "6 buku"
       ],
+      "hint": "Hitung berapa kali Rp22.000 muat penuh di dalam Rp150.000, abaikan pecahan hasil baginya.",
       "explanation": "6 buku berharga Rp132.000, sedangkan 7 buku melebihi uangmu, jadi maksimum 6 buku."
     },
     {
@@ -3935,6 +4100,7 @@
       "aliases": [
         "3/4"
       ],
+      "hint": "Ubah pecahan pertama menjadi perdelapan dengan mengalikan pembilang dan penyebutnya dengan dua, lalu bandingkan pembilangnya.",
       "explanation": "Samakan penyebutnya: 3/4 = 24/32 dan 5/8 = 20/32, jadi 3/4 lebih besar."
     },
     {
@@ -3958,6 +4124,7 @@
       "aliases": [
         "2/3"
       ],
+      "hint": "Samakan penyebut kedua pecahan menjadi 15, sesudah itu lihat pembilang mana yang lebih tinggi.",
       "explanation": "Samakan penyebutnya: 2/3 = 10/15 dan 3/5 = 9/15, jadi 2/3 lebih besar."
     },
     {
@@ -3981,6 +4148,7 @@
       "aliases": [
         "5/6"
       ],
+      "hint": "Kalikan silang pembilang pertama dengan penyebut kedua dan sebaliknya, lalu bandingkan dua hasil silang itu.",
       "explanation": "Samakan penyebutnya: 5/6 = 45/54 dan 7/9 = 42/54, jadi 5/6 lebih besar."
     },
     {
@@ -4004,6 +4172,7 @@
       "aliases": [
         "3/5"
       ],
+      "hint": "Jadikan penyebutnya sama-sama 35 dengan memperluas kedua pecahan, kemudian urutkan dari pembilangnya.",
       "explanation": "Samakan penyebutnya: 4/7 = 20/35 dan 3/5 = 21/35, jadi 3/5 lebih besar."
     },
     {
@@ -4027,6 +4196,7 @@
       "aliases": [
         "7/10"
       ],
+      "hint": "Ubah keduanya ke per tiga puluh supaya potongan-potongannya berukuran sama sebelum dibandingkan.",
       "explanation": "Samakan penyebutnya: 7/10 = 21/30 dan 2/3 = 20/30, jadi 7/10 lebih besar."
     },
     {
@@ -4050,6 +4220,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "Penyebut 3 menjadi 12 lewat pengali empat, jadi terapkan pengali yang sama pada pembilang 2.",
       "explanation": "Penyebut dikali 4, jadi pembilang juga dikali 4: 2 x 4 = 8."
     },
     {
@@ -4073,6 +4244,7 @@
       "aliases": [
         "9"
       ],
+      "hint": "Cari pengali dari penyebut 5 ke 15, lalu pakai pengali itu juga untuk pembilang 3.",
       "explanation": "Penyebut dikali 3, jadi pembilang juga dikali 3: 3 x 3 = 9."
     },
     {
@@ -4096,6 +4268,7 @@
       "aliases": [
         "20"
       ],
+      "hint": "Karena 35 adalah lima kali penyebut awal 7, pembilang 4 juga harus diperbesar lima kali.",
       "explanation": "Penyebut dikali 5, jadi pembilang juga dikali 5: 4 x 5 = 20."
     },
     {
@@ -4119,6 +4292,7 @@
       "aliases": [
         "20"
       ],
+      "hint": "Penyebutnya naik dari 8 ke 32, jadi kalikan pembilang 5 dengan faktor kenaikan yang sama.",
       "explanation": "Penyebut dikali 4, jadi pembilang juga dikali 4: 5 x 4 = 20."
     },
     {
@@ -4142,6 +4316,7 @@
       "aliases": [
         "18"
       ],
+      "hint": "Tentukan berapa kali 4 muat di dalam 24, lalu gunakan faktor itu pada pembilang 3.",
       "explanation": "Penyebut dikali 6, jadi pembilang juga dikali 6: 3 x 6 = 18."
     },
     {
@@ -4165,6 +4340,7 @@
       "aliases": [
         "85"
       ],
+      "hint": "Jumlahkan keempat nilai ulangan itu, lalu bagi totalnya dengan empat.",
       "explanation": "Jumlah nilainya 340 dibagi 4 ulangan = 85."
     },
     {
@@ -4188,6 +4364,7 @@
       "aliases": [
         "75"
       ],
+      "hint": "Pasangkan nilai yang saling melengkapi saat menjumlah, kemudian bagi jumlah akhirnya dengan banyaknya nilai.",
       "explanation": "Jumlah nilainya 300 dibagi 4 ulangan = 75."
     },
     {
@@ -4211,6 +4388,7 @@
       "aliases": [
         "90"
       ],
+      "hint": "Karena ada lima nilai, rata-ratanya adalah total kelimanya dibagi lima.",
       "explanation": "Jumlah nilainya 450 dibagi 5 ulangan = 90."
     },
     {
@@ -4234,6 +4412,7 @@
       "aliases": [
         "81"
       ],
+      "hint": "Tambahkan 72, 84, 90, dan 78 terlebih dahulu sebelum membagi dengan jumlah ulangan.",
       "explanation": "Jumlah nilainya 324 dibagi 4 ulangan = 81."
     },
     {
@@ -4257,6 +4436,7 @@
       "aliases": [
         "90"
       ],
+      "hint": "Kelompokkan kelima nilai itu untuk menjumlah lebih cepat, lalu bagi totalnya dengan lima.",
       "explanation": "Jumlah nilainya 450 dibagi 5 ulangan = 90."
     },
     {
@@ -4280,6 +4460,7 @@
       "aliases": [
         "12"
       ],
+      "hint": "Urutkan kelima data dari terkecil, lalu ambil nilai yang berada tepat di posisi ketiga.",
       "explanation": "Setelah diurutkan menjadi 7, 9, 12, 15, 20, nilai tengahnya adalah 12."
     },
     {
@@ -4303,6 +4484,7 @@
       "aliases": [
         "25"
       ],
+      "hint": "Susun datanya menaik terlebih dahulu, karena median adalah nilai tengah sesudah pengurutan.",
       "explanation": "Setelah diurutkan menjadi 18, 22, 25, 30, 40, nilai tengahnya adalah 25."
     },
     {
@@ -4326,6 +4508,7 @@
       "aliases": [
         "7"
       ],
+      "hint": "Coret pasangan nilai terkecil dan terbesar bergantian sampai tersisa satu nilai di tengah.",
       "explanation": "Setelah diurutkan menjadi 3, 5, 7, 9, 11, nilai tengahnya adalah 7."
     },
     {
@@ -4349,6 +4532,7 @@
       "aliases": [
         "90"
       ],
+      "hint": "Kelima data itu berjarak sepuluh, jadi urutkan lalu pilih yang ketiga dari bawah.",
       "explanation": "Setelah diurutkan menjadi 70, 80, 90, 100, 110, nilai tengahnya adalah 90."
     },
     {
@@ -4372,6 +4556,7 @@
       "aliases": [
         "15"
       ],
+      "hint": "Dengan enam data, urutkan semuanya lalu rata-ratakan nilai ketiga dan keempat.",
       "explanation": "Setelah diurutkan menjadi 6, 10, 14, 16, 18, 22, dua nilai tengahnya 14 dan 16, jadi mediannya (14 + 16) / 2 = 15."
     },
     {
@@ -4395,6 +4580,7 @@
       "aliases": [
         "45"
       ],
+      "hint": "Dari nilai terbesar 90, kurangi nilai terkecil dalam data itu.",
       "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 90 - 45 = 45."
     },
     {
@@ -4418,6 +4604,7 @@
       "aliases": [
         "115"
       ],
+      "hint": "Jangkauannya adalah selisih antara 200 sebagai nilai maksimum dan 85 sebagai nilai minimum.",
       "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 200 - 85 = 115."
     },
     {
@@ -4441,6 +4628,7 @@
       "aliases": [
         "22"
       ],
+      "hint": "Abaikan nilai tengahnya dan hitung 25 dikurangi 3 dari dua nilai ekstrem data.",
       "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 25 - 3 = 22."
     },
     {
@@ -4464,6 +4652,7 @@
       "aliases": [
         "120"
       ],
+      "hint": "Kurangkan nilai terendah 290 dari nilai tertinggi 410 untuk mendapatkan sebarannya.",
       "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 410 - 290 = 120."
     },
     {
@@ -4487,6 +4676,7 @@
       "aliases": [
         "47"
       ],
+      "hint": "Cari dulu nilai paling besar dan paling kecil di antara kelima data, lalu hitung selisihnya.",
       "explanation": "Jangkauan adalah nilai terbesar dikurangi terkecil: 96 - 49 = 47."
     },
     {
@@ -4511,6 +4701,7 @@
       "aliases": [
         "keliling terhadap diameter"
       ],
+      "hint": "Ingat rumus keliling lingkaran yang memuat pi, lalu perhatikan besaran apa yang dikalikan pi dalam rumus itu.",
       "explanation": "Untuk lingkaran mana pun, keliling dibagi diameter selalu sama dengan pi."
     },
     {
@@ -4535,6 +4726,7 @@
       "aliases": [
         "3,14"
       ],
+      "hint": "Pi terletak sedikit di atas 3,1 dan di bawah 3,2, dengan pendekatan dua desimal yang biasa dipakai di sekolah.",
       "explanation": "Pi kira-kira 3,14159, biasanya dibulatkan menjadi 3,14."
     },
     {
@@ -4559,6 +4751,7 @@
       "aliases": [
         "menjadi dua kali lipat"
       ],
+      "hint": "Keliling sebanding lurus dengan diameter lewat faktor pi, jadi faktor perubahan diameter berlaku sama pada keliling.",
       "explanation": "Keliling = pi x diameter, jadi diameter dua kali lipat membuat keliling dua kali lipat."
     },
     {
@@ -4583,6 +4776,7 @@
       "aliases": [
         "menjadi empat kali lipat"
       ],
+      "hint": "Pada rumus luas, jari-jari dikuadratkan, jadi kuadratkan juga faktor perubahan jari-jarinya.",
       "explanation": "Luas = pi x jari-jari kuadrat, jadi jari-jari dua kali lipat membuat luas empat kali lipat."
     },
     {
@@ -4607,6 +4801,7 @@
       "aliases": [
         "irasional"
       ],
+      "hint": "Desimal pi tidak pernah berhenti dan tidak berulang, sehingga pi tidak dapat ditulis sebagai pecahan dua bilangan bulat.",
       "explanation": "Desimal pi tidak berakhir dan tidak berulang, jadi pi irasional."
     },
     {
@@ -4631,6 +4826,7 @@
       "aliases": [
         "5 m"
       ],
+      "hint": "Tangga itu adalah sisi miring segitiga siku-siku, jadi hitung akar dari 3 kuadrat ditambah 4 kuadrat.",
       "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 3 kuadrat + 4 kuadrat = 5 m."
     },
     {
@@ -4655,6 +4851,7 @@
       "aliases": [
         "10 m"
       ],
+      "hint": "Gunakan teorema Pythagoras pada kaki 6 m dan 8 m, lalu ambil akar kuadrat jumlah kuadratnya.",
       "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 6 kuadrat + 8 kuadrat = 10 m."
     },
     {
@@ -4679,6 +4876,7 @@
       "aliases": [
         "13 m"
       ],
+      "hint": "Kuadratkan jarak 5 m dan ketinggian 12 m, jumlahkan, kemudian akarkan hasilnya.",
       "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 5 kuadrat + 12 kuadrat = 13 m."
     },
     {
@@ -4703,6 +4901,7 @@
       "aliases": [
         "15 m"
       ],
+      "hint": "Sisi miringnya memenuhi hubungan kuadrat sisi miring sama dengan 9 kuadrat ditambah 12 kuadrat.",
       "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 9 kuadrat + 12 kuadrat = 15 m."
     },
     {
@@ -4727,6 +4926,7 @@
       "aliases": [
         "17 m"
       ],
+      "hint": "Hitung akar dari jumlah kuadrat 8 dan 15 karena kedua angka itu adalah kaki segitiga siku-sikunya.",
       "explanation": "Menurut Pythagoras, panjang tangga adalah akar dari 8 kuadrat + 15 kuadrat = 17 m."
     },
     {
@@ -4750,6 +4950,7 @@
       "aliases": [
         "pythagoras"
       ],
+      "hint": "Pikirkan filsuf Yunani kuno dari Samos yang namanya melekat pada hubungan a kuadrat ditambah b kuadrat sama dengan c kuadrat.",
       "explanation": "Teorema Pythagoras menghubungkan kuadrat sisi-sisi segitiga siku-siku."
     },
     {
@@ -4773,6 +4974,7 @@
       "aliases": [
         "al-khwarizmi"
       ],
+      "hint": "Ingat sarjana Persia di Baghdad abad kesembilan yang kitabnya tentang al-jabr menjadi asal nama bidang itu.",
       "explanation": "Al-Khwarizmi menulis kitab al-jabr, asal kata aljabar dan algoritma."
     },
     {
@@ -4796,6 +4998,7 @@
       "aliases": [
         "carl friedrich gauss"
       ],
+      "hint": "Bayangkan matematikawan Jerman yang memasangkan 1 dengan 100, 2 dengan 99, dan seterusnya untuk menjumlah dengan cepat.",
       "explanation": "Gauss memasangkan 1 + 100, 2 + 99, dan seterusnya menjadi 50 pasangan yang masing-masing berjumlah 101, totalnya 50 x 101 = 5050."
     },
     {
@@ -4819,6 +5022,7 @@
       "aliases": [
         "euclid"
       ],
+      "hint": "Cari penulis Aleksandria yang menyusun geometri dari definisi, postulat, dan pembuktian dalam tiga belas buku.",
       "explanation": "Elements karya Euclid menjadi dasar geometri selama lebih dari dua ribu tahun."
     },
     {
@@ -4842,6 +5046,7 @@
       "aliases": [
         "archimedes"
       ],
+      "hint": "Ingat tokoh Sirakusa yang konon berlari dari bak mandi setelah menyadari perpindahan air dapat mengukur volume mahkota.",
       "explanation": "Archimedes menyadari air yang tumpah sama dengan volume benda yang dicelupkan."
     },
     {
@@ -4866,6 +5071,7 @@
       "aliases": [
         "17 permen"
       ],
+      "hint": "Kalikan dulu 3 pak dengan isi 4 permen, baru tambahkan 5 permen pemberian teman.",
       "explanation": "Hitung paknya dulu: 3 x 4 = 12, lalu tambah 5 menjadi 17."
     },
     {
@@ -4890,6 +5096,7 @@
       "aliases": [
         "37 permen"
       ],
+      "hint": "Isi semua pak dihitung lewat 5 kali 6 sebelum 7 permen tambahan ikut dijumlahkan.",
       "explanation": "Hitung paknya dulu: 5 x 6 = 30, lalu tambah 7 menjadi 37."
     },
     {
@@ -4914,6 +5121,7 @@
       "aliases": [
         "22 permen"
       ],
+      "hint": "Mulai dari hasil kali 2 dan 9, lalu tambahkan 4 sebagai langkah terakhir.",
       "explanation": "Hitung paknya dulu: 2 x 9 = 18, lalu tambah 4 menjadi 22."
     },
     {
@@ -4938,6 +5146,7 @@
       "aliases": [
         "27 permen"
       ],
+      "hint": "Tujuh pak berisi tiga berarti perkalian dikerjakan sebelum tambahan enam permen.",
       "explanation": "Hitung paknya dulu: 7 x 3 = 21, lalu tambah 6 menjadi 27."
     },
     {
@@ -4962,6 +5171,7 @@
       "aliases": [
         "35 permen"
       ],
+      "hint": "Hitung 4 kali 8 untuk permen yang dibeli, sesudah itu gabungkan dengan 3 permen lainnya.",
       "explanation": "Hitung paknya dulu: 4 x 8 = 32, lalu tambah 3 menjadi 35."
     },
     {
@@ -4986,6 +5196,7 @@
       "aliases": [
         "7 derajat"
       ],
+      "hint": "Pada garis bilangan, mulai dari -5 lalu geser 12 satuan ke arah positif.",
       "explanation": "Mulai dari -5 lalu bergerak 12 pada garis bilangan, hasilnya 7 derajat."
     },
     {
@@ -5010,6 +5221,7 @@
       "aliases": [
         "-6 derajat"
       ],
+      "hint": "Penurunan berarti pengurangan, jadi hitung 3 dikurangi 9.",
       "explanation": "Mulai dari 3 lalu bergerak -9 pada garis bilangan, hasilnya -6 derajat."
     },
     {
@@ -5034,6 +5246,7 @@
       "aliases": [
         "8 derajat"
       ],
+      "hint": "Kenaikan 20 derajat dari -12 dapat dihitung sebagai -12 ditambah 20.",
       "explanation": "Mulai dari -12 lalu bergerak 20 pada garis bilangan, hasilnya 8 derajat."
     },
     {
@@ -5058,6 +5271,7 @@
       "aliases": [
         "-7 derajat"
       ],
+      "hint": "Mulai dari 8, lalu bergerak 15 satuan ke arah negatif pada garis bilangan.",
       "explanation": "Mulai dari 8 lalu bergerak -15 pada garis bilangan, hasilnya -7 derajat."
     },
     {
@@ -5082,6 +5296,7 @@
       "aliases": [
         "-9 derajat"
       ],
+      "hint": "Karena sudah di bawah nol dan turun lagi, jumlahkan kedua nilai negatif -2 dan -7.",
       "explanation": "Mulai dari -2 lalu bergerak -7 pada garis bilangan, hasilnya -9 derajat."
     },
     {
@@ -5106,6 +5321,7 @@
       "aliases": [
         "10.35"
       ],
+      "hint": "Tambahkan 50 menit ke menit 45, lalu ubah setiap kelebihan 60 menit menjadi satu jam.",
       "explanation": "15 menit mencapai pukul 10.00, lalu 35 menit lagi, jadi selesai pukul 10.35."
     },
     {
@@ -5130,6 +5346,7 @@
       "aliases": [
         "14.35"
       ],
+      "hint": "Pecah 75 menit menjadi satu jam ditambah 15 menit, lalu tambahkan bertahap ke pukul 13.20.",
       "explanation": "40 menit mencapai pukul 14.00, lalu 35 menit lagi, jadi selesai pukul 14.35."
     },
     {
@@ -5154,6 +5371,7 @@
       "aliases": [
         "08.25"
       ],
+      "hint": "Jumlah menitnya adalah 50 ditambah 35, dan 60 menit pertama dari jumlah itu menaikkan jamnya.",
       "explanation": "10 menit mencapai pukul 08.00, lalu 25 menit lagi, jadi selesai pukul 08.25."
     },
     {
@@ -5178,6 +5396,7 @@
       "aliases": [
         "18.15"
       ],
+      "hint": "Ubah 95 menit menjadi satu jam dan 35 menit sebelum menambahkannya ke pukul 16.40.",
       "explanation": "20 menit mencapai pukul 17.00, lalu 75 menit lagi sama dengan 1 jam 15 menit, jadi selesai pukul 18.15."
     },
     {
@@ -5202,6 +5421,7 @@
       "aliases": [
         "13.25"
       ],
+      "hint": "Durasi 130 menit sama dengan dua jam lebih 10 menit, jadi tambahkan jam dan menitnya terpisah.",
       "explanation": "45 menit mencapai pukul 12.00, lalu 85 menit lagi sama dengan 1 jam 25 menit, jadi selesai pukul 13.25."
     },
     {
@@ -5226,6 +5446,7 @@
       "aliases": [
         "2 telur"
       ],
+      "hint": "Cari kelipatan 6 terbesar yang masih di bawah 50, lalu lihat selisihnya dari 50.",
       "explanation": "50 dibagi 6 adalah 8 sisa 2, jadi tersisa 2 telur."
     },
     {
@@ -5250,6 +5471,7 @@
       "aliases": [
         "2 telur"
       ],
+      "hint": "Bagi 74 dengan 8 dan perhatikan sisa pembagiannya, bukan hasil bagi bulatnya.",
       "explanation": "74 dibagi 8 adalah 9 sisa 2, jadi tersisa 2 telur."
     },
     {
@@ -5274,6 +5496,7 @@
       "aliases": [
         "11 telur"
       ],
+      "hint": "Kelipatan 12 yang mendekati 95 dari bawah menentukan berapa telur yang tidak membentuk kotak penuh.",
       "explanation": "95 dibagi 12 adalah 7 sisa 11, jadi tersisa 11 telur."
     },
     {
@@ -5298,6 +5521,7 @@
       "aliases": [
         "2 telur"
       ],
+      "hint": "Hitung berapa kotak isi 9 yang muat dalam 65, lalu kurangkan telur yang sudah terkemas dari totalnya.",
       "explanation": "65 dibagi 9 adalah 7 sisa 2, jadi tersisa 2 telur."
     },
     {
@@ -5322,6 +5546,7 @@
       "aliases": [
         "13 telur"
       ],
+      "hint": "Sisa pembagian 118 oleh 15 adalah yang dicari, jadi abaikan banyaknya kotak penuh.",
       "explanation": "118 dibagi 15 adalah 7 sisa 13, jadi tersisa 13 telur."
     },
     {
@@ -5346,6 +5571,7 @@
       "aliases": [
         "rp20.000"
       ],
+      "hint": "Total perbandingannya 2 ditambah 3 bagian, dan Ana mengambil dua dari total bagian itu.",
       "explanation": "Total ada 5 bagian, tiap bagian Rp10.000, jadi Ana mendapat 2 bagian = Rp20.000."
     },
     {
@@ -5370,6 +5596,7 @@
       "aliases": [
         "rp40.000"
       ],
+      "hint": "Bagi Rp90.000 menjadi 9 bagian sama besar, lalu ambil 4 bagian untuk Ana.",
       "explanation": "Total ada 9 bagian, tiap bagian Rp10.000, jadi Ana mendapat 4 bagian = Rp40.000."
     },
     {
@@ -5394,6 +5621,7 @@
       "aliases": [
         "rp45.000"
       ],
+      "hint": "Ana berhak atas tiga per delapan dari Rp120.000 karena total perbandingannya delapan bagian.",
       "explanation": "Total ada 8 bagian, tiap bagian Rp15.000, jadi Ana mendapat 3 bagian = Rp45.000."
     },
     {
@@ -5418,6 +5646,7 @@
       "aliases": [
         "rp30.000"
       ],
+      "hint": "Hitung nilai satu bagian dari Rp70.000 yang dibagi tujuh, kemudian kalikan dengan bagian Ana.",
       "explanation": "Total ada 7 bagian, tiap bagian Rp10.000, jadi Ana mendapat 3 bagian = Rp30.000."
     },
     {
@@ -5442,6 +5671,7 @@
       "aliases": [
         "rp100.000"
       ],
+      "hint": "Totalnya delapan bagian, jadi bagian Ana adalah lima per delapan dari Rp160.000.",
       "explanation": "Total ada 8 bagian, tiap bagian Rp20.000, jadi Ana mendapat 5 bagian = Rp100.000."
     },
     {
@@ -5466,6 +5696,7 @@
       "aliases": [
         "rp100.000"
       ],
+      "hint": "Bunga sederhana dihitung dari pokok Rp1.000.000 dikali 5% dikali 2 tahun.",
       "explanation": "Bunga per tahun Rp50.000, selama 2 tahun menjadi Rp100.000."
     },
     {
@@ -5490,6 +5721,7 @@
       "aliases": [
         "rp240.000"
       ],
+      "hint": "Kalikan pokok Rp2.000.000 dengan tarif 4% dan lama 3 tahun, tanpa bunga berbunga.",
       "explanation": "Bunga per tahun Rp80.000, selama 3 tahun menjadi Rp240.000."
     },
     {
@@ -5514,6 +5746,7 @@
       "aliases": [
         "rp60.000"
       ],
+      "hint": "Cari dulu bunga satu tahun dari 6% atas Rp500.000, lalu kalikan dengan dua tahunnya.",
       "explanation": "Bunga per tahun Rp30.000, selama 2 tahun menjadi Rp60.000."
     },
     {
@@ -5538,6 +5771,7 @@
       "aliases": [
         "rp180.000"
       ],
+      "hint": "Rumusnya pokok kali tarif kali waktu, jadi masukkan Rp3.000.000, 3%, dan 2 tahun ke rumus itu.",
       "explanation": "Bunga per tahun Rp90.000, selama 2 tahun menjadi Rp180.000."
     },
     {
@@ -5562,6 +5796,7 @@
       "aliases": [
         "rp120.000"
       ],
+      "hint": "Karena bunganya sederhana, bunga tiap tahun atas Rp800.000 pada 5% sama besar selama 3 tahun.",
       "explanation": "Bunga per tahun Rp40.000, selama 3 tahun menjadi Rp120.000."
     },
     {
@@ -5586,6 +5821,7 @@
       "aliases": [
         "10%"
       ],
+      "hint": "Kadar garam adalah massa garam dibagi massa total larutan, yaitu 20 dibagi jumlah 20 dan 180.",
       "explanation": "Total larutan 200 gram, kadar garamnya 20/200 x 100% = 10%."
     },
     {
@@ -5610,6 +5846,7 @@
       "aliases": [
         "15%"
       ],
+      "hint": "Jumlahkan 45 gram garam dengan 255 gram air dulu, lalu jadikan 45 sebagai pembilang persennya.",
       "explanation": "Total larutan 300 gram, kadar garamnya 45/300 x 100% = 15%."
     },
     {
@@ -5634,6 +5871,7 @@
       "aliases": [
         "20%"
       ],
+      "hint": "Penyebutnya bukan hanya airnya, melainkan 50 ditambah 200 gram larutan seluruhnya.",
       "explanation": "Total larutan 250 gram, kadar garamnya 50/250 x 100% = 20%."
     },
     {
@@ -5658,6 +5896,7 @@
       "aliases": [
         "5%"
       ],
+      "hint": "Hitung 15 dibagi total massa 15 dan 285, kemudian ubah pecahan itu menjadi persen.",
       "explanation": "Total larutan 300 gram, kadar garamnya 15/300 x 100% = 5%."
     },
     {
@@ -5682,6 +5921,7 @@
       "aliases": [
         "30%"
       ],
+      "hint": "Bagian garamnya adalah 90 dari total 90 ditambah 210, lalu nyatakan bagian itu dalam persen.",
       "explanation": "Total larutan 300 gram, kadar garamnya 90/300 x 100% = 30%."
     },
     {
@@ -5706,6 +5946,7 @@
       "aliases": [
         "5 jam"
       ],
+      "hint": "Karena saling mendekat, jumlahkan kecepatan 60 dan 40 lalu bagi jarak 500 km dengan jumlah itu.",
       "explanation": "Jarak menutup 60 + 40 = 100 km tiap jam, jadi waktunya 500 / 100 = 5 jam."
     },
     {
@@ -5730,6 +5971,7 @@
       "aliases": [
         "3 jam"
       ],
+      "hint": "Kecepatan mendekat gabungannya adalah 50 ditambah 30 km per jam untuk menutup jarak 240 km.",
       "explanation": "Jarak menutup 50 + 30 = 80 km tiap jam, jadi waktunya 240 / 80 = 3 jam."
     },
     {
@@ -5754,6 +5996,7 @@
       "aliases": [
         "2 jam"
       ],
+      "hint": "Bagi 300 km dengan total kecepatan 80 dan 70 km per jam karena keduanya bergerak saling mendekat.",
       "explanation": "Jarak menutup 80 + 70 = 150 km tiap jam, jadi waktunya 300 / 150 = 2 jam."
     },
     {
@@ -5778,6 +6021,7 @@
       "aliases": [
         "2 jam"
       ],
+      "hint": "Kedua kereta sama cepat, jadi kecepatan gabungannya dua kali 45 km per jam untuk jarak 180 km.",
       "explanation": "Jarak menutup 45 + 45 = 90 km tiap jam, jadi waktunya 180 / 90 = 2 jam."
     },
     {
@@ -5802,6 +6046,7 @@
       "aliases": [
         "4 jam"
       ],
+      "hint": "Waktu bertemu sama dengan 480 km dibagi jumlah kecepatan 70 dan 50 km per jam.",
       "explanation": "Jarak menutup 70 + 50 = 120 km tiap jam, jadi waktunya 480 / 120 = 4 jam."
     },
     {
@@ -5826,6 +6071,7 @@
       "aliases": [
         "20 menit"
       ],
+      "hint": "Laju bersih pengisiannya adalah 50 dikurangi 20 liter per menit, lalu bagi kapasitas 600 liter dengan laju itu.",
       "explanation": "Air bertambah bersih 50 - 20 = 30 liter per menit, jadi perlu 600 / 30 = 20 menit."
     },
     {
@@ -5850,6 +6096,7 @@
       "aliases": [
         "30 menit"
       ],
+      "hint": "Kurangi kebocoran 30 dari aliran masuk 60 untuk mendapat tambahan bersih per menit menuju 900 liter.",
       "explanation": "Air bertambah bersih 60 - 30 = 30 liter per menit, jadi perlu 900 / 30 = 30 menit."
     },
     {
@@ -5874,6 +6121,7 @@
       "aliases": [
         "20 menit"
       ],
+      "hint": "Tangki bertambah sebesar 40 dikurangi 16 liter tiap menit, jadi bagi 480 liter dengan pertambahan bersih itu.",
       "explanation": "Air bertambah bersih 40 - 16 = 24 liter per menit, jadi perlu 480 / 24 = 20 menit."
     },
     {
@@ -5898,6 +6146,7 @@
       "aliases": [
         "20 menit"
       ],
+      "hint": "Hitung dulu selisih aliran 80 dan 30 liter per menit sebelum membagi kapasitas 1.000 liter.",
       "explanation": "Air bertambah bersih 80 - 30 = 50 liter per menit, jadi perlu 1.000 / 50 = 20 menit."
     },
     {
@@ -5922,6 +6171,7 @@
       "aliases": [
         "24 menit"
       ],
+      "hint": "Laju efektifnya 45 dikurangi 15 liter per menit, dan kapasitas 720 liter dibagi laju efektif tersebut.",
       "explanation": "Air bertambah bersih 45 - 15 = 30 liter per menit, jadi perlu 720 / 30 = 24 menit."
     },
     {
@@ -5946,6 +6196,7 @@
       "aliases": [
         "24 kubus"
       ],
+      "hint": "Satu lapis berisi 4 kali 3 kubus dan ada 2 lapis setinggi kotak itu.",
       "explanation": "Satu lapisan berisi 4 x 3 = 12 kubus dan ada 2 lapisan, jadi total 24 kubus."
     },
     {
@@ -5970,6 +6221,7 @@
       "aliases": [
         "60 kubus"
       ],
+      "hint": "Volume kotaknya adalah hasil kali panjang 5, lebar 4, dan tinggi 3 dalam satuan kubus.",
       "explanation": "Satu lapisan berisi 5 x 4 = 20 kubus dan ada 3 lapisan, jadi total 60 kubus."
     },
     {
@@ -5994,6 +6246,7 @@
       "aliases": [
         "24 kubus"
       ],
+      "hint": "Kalikan ketiga ukuran 6, 2, dan 2 karena tiap kubus satuan mengisi satu satuan volume.",
       "explanation": "Satu lapisan berisi 6 x 2 = 12 kubus dan ada 2 lapisan, jadi total 24 kubus."
     },
     {
@@ -6018,6 +6271,7 @@
       "aliases": [
         "80 kubus"
       ],
+      "hint": "Alasnya memuat 8 kali 5 kubus, lalu tumpuk setinggi 2 satuan.",
       "explanation": "Satu lapisan berisi 8 x 5 = 40 kubus dan ada 2 lapisan, jadi total 80 kubus."
     },
     {
@@ -6042,6 +6296,7 @@
       "aliases": [
         "200 kubus"
       ],
+      "hint": "Hitung 10 kali 4 kali 5 untuk seluruh ruang di dalam kotak itu.",
       "explanation": "Satu lapisan berisi 10 x 4 = 40 kubus dan ada 5 lapisan, jadi total 200 kubus."
     },
     {
@@ -6066,6 +6321,7 @@
       "aliases": [
         "12 m"
       ],
+      "hint": "Perbandingan tinggi terhadap bayangan sama untuk tongkat dan pohon, jadi kalikan 2 dengan 18 lalu bagi 3.",
       "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 2 x 18 / 3 = 12 m."
     },
     {
@@ -6090,6 +6346,7 @@
       "aliases": [
         "7 m"
       ],
+      "hint": "Bayangan pohon tujuh kali bayangan tongkat, jadi tinggi pohon juga tujuh kali tinggi tongkatnya.",
       "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 1 x 14 / 2 = 7 m."
     },
     {
@@ -6114,6 +6371,7 @@
       "aliases": [
         "18 m"
       ],
+      "hint": "Gunakan proporsi tinggi pohon per 24 sama dengan 3 per 4 dari tongkatnya.",
       "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 3 x 24 / 4 = 18 m."
     },
     {
@@ -6138,6 +6396,7 @@
       "aliases": [
         "12 m"
       ],
+      "hint": "Faktor skala bayangannya adalah 30 dibagi 5, lalu terapkan faktor itu pada tinggi tongkat 2 m.",
       "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 2 x 30 / 5 = 12 m."
     },
     {
@@ -6162,6 +6421,7 @@
       "aliases": [
         "14 m"
       ],
+      "hint": "Samakan rasio tinggi dan bayangan pohon dengan rasio 4 berbanding 6 milik tongkat.",
       "explanation": "Perbandingan tinggi dan bayangan sama, jadi tinggi pohon 4 x 21 / 6 = 14 m."
     },
     {
@@ -6185,6 +6445,7 @@
       "aliases": [
         "70%"
       ],
+      "hint": "Peluang hujan dan tidak hujan jumlahnya selalu seratus persen, jadi kurangi peluang hujannya dari total itu.",
       "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 30% = 70%."
     },
     {
@@ -6208,6 +6469,7 @@
       "aliases": [
         "55%"
       ],
+      "hint": "Komplemennya dihitung dari total peluang dikurangi 45% kemungkinan hujan.",
       "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 45% = 55%."
     },
     {
@@ -6231,6 +6493,7 @@
       "aliases": [
         "80%"
       ],
+      "hint": "Bayangkan seratus hari serupa, lalu hitung berapa hari yang tidak termasuk kelompok hujan 20%.",
       "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 20% = 80%."
     },
     {
@@ -6254,6 +6517,7 @@
       "aliases": [
         "35%"
       ],
+      "hint": "Kurangkan 65% dari keseluruhan peluang untuk mendapat peluang kejadian sebaliknya.",
       "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 65% = 35%."
     },
     {
@@ -6277,6 +6541,7 @@
       "aliases": [
         "20%"
       ],
+      "hint": "Karena total peluangnya utuh, bagian tidak hujan adalah sisa sesudah 80% peluang hujan diambil.",
       "explanation": "Peluang kejadian dan lawannya berjumlah 100%, jadi peluang tidak hujan 100% - 80% = 20%."
     },
     {
@@ -6300,6 +6565,7 @@
       "aliases": [
         "3 kaus kaki"
       ],
+      "hint": "Skenario terburuknya dua pengambilan pertama berbeda warna, jadi pengambilan berikutnya yang memaksa pasangan.",
       "explanation": "Ambil 2 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-3 pasti mengulang satu warna."
     },
     {
@@ -6323,6 +6589,7 @@
       "aliases": [
         "4 kaus kaki"
       ],
+      "hint": "Ambil satu dari tiap tiga warna dulu dalam skenario terburuk, lalu satu pengambilan lagi pasti mengulang warna.",
       "explanation": "Ambil 3 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-4 pasti mengulang satu warna."
     },
     {
@@ -6346,6 +6613,7 @@
       "aliases": [
         "5 kaus kaki"
       ],
+      "hint": "Empat warna berarti empat pengambilan bisa semuanya berbeda, dan pengambilan sesudahnya menjamin pasangan.",
       "explanation": "Ambil 4 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-5 pasti mengulang satu warna."
     },
     {
@@ -6369,6 +6637,7 @@
       "aliases": [
         "6 kaus kaki"
       ],
+      "hint": "Pikirkan kasus paling sial dengan satu kaus kaki dari masing-masing lima warna sebelum ada yang berpasangan.",
       "explanation": "Ambil 5 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-6 pasti mengulang satu warna."
     },
     {
@@ -6392,6 +6661,7 @@
       "aliases": [
         "7 kaus kaki"
       ],
+      "hint": "Jumlah warna ditambah satu pengambilan ekstra adalah kunci jaminan pasangan pada enam warna ini.",
       "explanation": "Ambil 6 kaus kaki bisa saja semuanya beda warna, kaus kaki ke-7 pasti mengulang satu warna."
     },
     {
@@ -6415,6 +6685,7 @@
       "aliases": [
         "5"
       ],
+      "hint": "Nilai tempat binernya 4, 2, dan 1, dan bit yang menyala ada di tempat 4 dan 1.",
       "explanation": "Nilai tempat bit 1-nya dijumlahkan: 4 + 1 = 5."
     },
     {
@@ -6438,6 +6709,7 @@
       "aliases": [
         "13"
       ],
+      "hint": "Uraikan 1101 menurut nilai tempat 8, 4, 2, dan 1, lalu jumlahkan tempat yang berbit satu.",
       "explanation": "Nilai tempat bit 1-nya dijumlahkan: 8 + 4 + 1 = 13."
     },
     {
@@ -6461,6 +6733,7 @@
       "aliases": [
         "9"
       ],
+      "hint": "Hanya bit paling kiri dan paling kanan yang menyala, dengan nilai tempat 8 dan 1.",
       "explanation": "Nilai tempat bit 1-nya dijumlahkan: 8 + 1 = 9."
     },
     {
@@ -6484,6 +6757,7 @@
       "aliases": [
         "14"
       ],
+      "hint": "Tiga bit pertama menyala pada nilai tempat 8, 4, dan 2, sedangkan bit terakhir mati.",
       "explanation": "Nilai tempat bit 1-nya dijumlahkan: 8 + 4 + 2 = 14."
     },
     {
@@ -6507,6 +6781,7 @@
       "aliases": [
         "21"
       ],
+      "hint": "Nilai tempatnya 16, 8, 4, 2, dan 1, dan bit satu muncul di tempat 16, 4, dan 1.",
       "explanation": "Nilai tempat bit 1-nya dijumlahkan: 16 + 4 + 1 = 21."
     },
     {
@@ -6531,6 +6806,7 @@
       "aliases": [
         "540 derajat"
       ],
+      "hint": "Segi lima dapat dibagi menjadi tiga segitiga dari satu titik sudut, dan tiap segitiga menyumbang 180 derajat.",
       "explanation": "Segi-5 bisa dibagi menjadi 3 segitiga, jadi jumlah sudutnya 3 x 180 = 540 derajat."
     },
     {
@@ -6555,6 +6831,7 @@
       "aliases": [
         "720 derajat"
       ],
+      "hint": "Gunakan rumus (n - 2) kali 180 derajat dengan n sama dengan enam sisi.",
       "explanation": "Segi-6 bisa dibagi menjadi 4 segitiga, jadi jumlah sudutnya 4 x 180 = 720 derajat."
     },
     {
@@ -6579,6 +6856,7 @@
       "aliases": [
         "1.080 derajat"
       ],
+      "hint": "Dari satu titik sudut segi delapan terbentuk enam segitiga, jadi kalikan enam dengan sudut segitiga penuh.",
       "explanation": "Segi-8 bisa dibagi menjadi 6 segitiga, jadi jumlah sudutnya 6 x 180 = 1.080 derajat."
     },
     {
@@ -6603,6 +6881,7 @@
       "aliases": [
         "1.440 derajat"
       ],
+      "hint": "Kurangi jumlah sisi sepuluh dengan dua, lalu kalikan hasilnya dengan 180 derajat.",
       "explanation": "Segi-10 bisa dibagi menjadi 8 segitiga, jadi jumlah sudutnya 8 x 180 = 1.440 derajat."
     },
     {
@@ -6627,6 +6906,7 @@
       "aliases": [
         "1.800 derajat"
       ],
+      "hint": "Rumus jumlah sudut dalamnya adalah (12 - 2) kali 180 derajat.",
       "explanation": "Segi-12 bisa dibagi menjadi 10 segitiga, jadi jumlah sudutnya 10 x 180 = 1.800 derajat."
     },
     {
@@ -6650,6 +6930,7 @@
       "aliases": [
         "5 diagonal"
       ],
+      "hint": "Dari tiap titik sudut segi lima ada dua diagonal, lalu bagi dua karena tiap diagonal terhitung dua kali.",
       "explanation": "Dari tiap titik sudut ada 2 diagonal, total 5 x 2 / 2 = 5 diagonal."
     },
     {
@@ -6673,6 +6954,7 @@
       "aliases": [
         "9 diagonal"
       ],
+      "hint": "Gunakan rumus n kali (n - 3) dibagi dua dengan n sama dengan enam.",
       "explanation": "Dari tiap titik sudut ada 3 diagonal, total 6 x 3 / 2 = 9 diagonal."
     },
     {
@@ -6696,6 +6978,7 @@
       "aliases": [
         "14 diagonal"
       ],
+      "hint": "Tiap titik sudut segi tujuh terhubung diagonal ke empat titik lain, dan totalnya dibagi dua agar tidak dobel.",
       "explanation": "Dari tiap titik sudut ada 4 diagonal, total 7 x 4 / 2 = 14 diagonal."
     },
     {
@@ -6719,6 +7002,7 @@
       "aliases": [
         "20 diagonal"
       ],
+      "hint": "Masukkan delapan sisi ke rumus n(n - 3)/2 untuk diagonal segi delapan.",
       "explanation": "Dari tiap titik sudut ada 5 diagonal, total 8 x 5 / 2 = 20 diagonal."
     },
     {
@@ -6742,6 +7026,7 @@
       "aliases": [
         "35 diagonal"
       ],
+      "hint": "Dari sepuluh titik sudut, tiap titik punya tujuh tujuan diagonal, lalu hasil kalinya dibagi dua.",
       "explanation": "Dari tiap titik sudut ada 7 diagonal, total 10 x 7 / 2 = 35 diagonal."
     },
     {
@@ -6766,6 +7051,7 @@
       "aliases": [
         "(5, 7)"
       ],
+      "hint": "Rata-ratakan koordinat x dari 2 dan 8, lalu rata-ratakan koordinat y dari 4 dan 10 secara terpisah.",
       "explanation": "Rata-ratakan koordinatnya: ((2+8)/2, (4+10)/2) = (5, 7)."
     },
     {
@@ -6790,6 +7076,7 @@
       "aliases": [
         "(3, 4)"
       ],
+      "hint": "Titik tengahnya adalah setengah jalan pada tiap sumbu, jadi bagi jumlah koordinat sejenis dengan dua.",
       "explanation": "Rata-ratakan koordinatnya: ((0+6)/2, (0+8)/2) = (3, 4)."
     },
     {
@@ -6814,6 +7101,7 @@
       "aliases": [
         "(1, 6)"
       ],
+      "hint": "Hitung ((-2 + 4)/2, (3 + 9)/2) dengan merata-ratakan pasangan koordinat yang sejenis.",
       "explanation": "Rata-ratakan koordinatnya: ((-2+4)/2, (3+9)/2) = (1, 6)."
     },
     {
@@ -6838,6 +7126,7 @@
       "aliases": [
         "(8, 4)"
       ],
+      "hint": "Jumlahkan 5 dengan 11 untuk sumbu x dan 1 dengan 7 untuk sumbu y, lalu bagi masing-masing dengan dua.",
       "explanation": "Rata-ratakan koordinatnya: ((5+11)/2, (1+7)/2) = (8, 4)."
     },
     {
@@ -6862,6 +7151,7 @@
       "aliases": [
         "(6, 5)"
       ],
+      "hint": "Pasangkan koordinat x 3 dan 9 serta koordinat y 8 dan 2, kemudian ambil rata-rata tiap pasangan.",
       "explanation": "Rata-ratakan koordinatnya: ((3+9)/2, (8+2)/2) = (6, 5)."
     },
     {
@@ -6886,6 +7176,7 @@
       "aliases": [
         "rp38.000"
       ],
+      "hint": "Ongkosnya adalah tarif awal Rp10.000 ditambah 7 kali tarif per km Rp4.000.",
       "explanation": "Ongkosnya Rp10.000 + 7 x Rp4.000 = Rp38.000."
     },
     {
@@ -6910,6 +7201,7 @@
       "aliases": [
         "rp43.000"
       ],
+      "hint": "Kalikan jarak 10 km dengan Rp3.500 dulu, baru tambahkan biaya buka pintu Rp8.000.",
       "explanation": "Ongkosnya Rp8.000 + 10 x Rp3.500 = Rp43.000."
     },
     {
@@ -6934,6 +7226,7 @@
       "aliases": [
         "rp42.000"
       ],
+      "hint": "Biaya jaraknya enam kali Rp5.000, dan tarif awal Rp12.000 ditambahkan sesudahnya.",
       "explanation": "Ongkosnya Rp12.000 + 6 x Rp5.000 = Rp42.000."
     },
     {
@@ -6958,6 +7251,7 @@
       "aliases": [
         "rp45.000"
       ],
+      "hint": "Hitung Rp9.000 ditambah hasil kali 12 km dan Rp3.000 per km.",
       "explanation": "Ongkosnya Rp9.000 + 12 x Rp3.000 = Rp45.000."
     },
     {
@@ -6982,6 +7276,7 @@
       "aliases": [
         "rp51.000"
       ],
+      "hint": "Pisahkan komponen tetap Rp15.000 dari komponen jarak 8 kali Rp4.500, lalu jumlahkan keduanya.",
       "explanation": "Ongkosnya Rp15.000 + 8 x Rp4.500 = Rp51.000."
     },
     {
@@ -7006,6 +7301,7 @@
       "aliases": [
         "rp50.000"
       ],
+      "hint": "Diskon kedua bekerja pada harga sesudah diskon pertama, jadi kalikan Rp200.000 dengan setengah lalu setengah lagi.",
       "explanation": "Setelah diskon pertama harganya Rp100.000, diskon kedua dihitung dari harga itu, hasilnya Rp50.000."
     },
     {
@@ -7030,6 +7326,7 @@
       "aliases": [
         "rp72.000"
       ],
+      "hint": "Harga akhirnya adalah Rp100.000 dikali sisa 80% lalu dikali sisa 90%.",
       "explanation": "Setelah diskon pertama harganya Rp80.000, diskon kedua dihitung dari harga itu, hasilnya Rp72.000."
     },
     {
@@ -7054,6 +7351,7 @@
       "aliases": [
         "rp240.000"
       ],
+      "hint": "Sesudah potongan pertama tersisa 75% harga, dan potongan kedua menyisakan 80% dari sisa itu.",
       "explanation": "Setelah diskon pertama harganya Rp300.000, diskon kedua dihitung dari harga itu, hasilnya Rp240.000."
     },
     {
@@ -7078,6 +7376,7 @@
       "aliases": [
         "rp64.800"
       ],
+      "hint": "Dua diskon berurutan berarti mengalikan Rp80.000 dengan 90% sebanyak dua kali, bukan menjumlah diskonnya.",
       "explanation": "Setelah diskon pertama harganya Rp72.000, diskon kedua dihitung dari harga itu, hasilnya Rp64.800."
     },
     {
@@ -7102,6 +7401,7 @@
       "aliases": [
         "rp135.000"
       ],
+      "hint": "Mulai dari sisa 60% sesudah diskon 40%, lalu terapkan sisa 90% pada hasil tahap pertama.",
       "explanation": "Setelah diskon pertama harganya Rp150.000, diskon kedua dihitung dari harga itu, hasilnya Rp135.000."
     }
   ]

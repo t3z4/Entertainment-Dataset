@@ -1,7 +1,7 @@
 {
   "locale": "id",
   "category": "trivia-technology",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "count": 200,
   "items": [
     {
@@ -26,6 +26,7 @@
       "aliases": [
         "ada lovelace"
       ],
+      "hint": "Catatan tahun 1843 itu bukan karya perancang mesinnya, melainkan penjelasan algoritme dari kolaboratornya.",
       "explanation": "Ada Lovelace menerbitkan catatan yang menjelaskan algoritme untuk Analytical Engine."
     },
     {
@@ -50,6 +51,7 @@
       "aliases": [
         "charles babbage"
       ],
+      "hint": "Tokoh abad ke-19 ini merancang mesin mekanis serbaguna jauh sebelum komputer elektronik.",
       "explanation": "Charles Babbage merancang Analytical Engine pada abad ke-19."
     },
     {
@@ -74,6 +76,7 @@
         "an early general-purpose electronic digital computer",
         "komputer digital elektronik serbaguna awal"
       ],
+      "hint": "Mesin era awal ini elektronik, digital, dan bisa diprogram untuk beragam tugas, bukan alat hitung mekanis khusus.",
       "explanation": "ENIAC adalah komputer digital elektronik serbaguna awal."
     },
     {
@@ -98,6 +101,7 @@
         "breaking encrypted messages",
         "memecahkan pesan terenkripsi"
       ],
+      "hint": "Pekerjaan rahasia Inggris ini berfokus membaca komunikasi Jerman yang disandikan.",
       "explanation": "Colossus membantu pemecah kode Inggris membaca pesan Jerman yang terenkripsi."
     },
     {
@@ -122,6 +126,7 @@
       "aliases": [
         "charles parsons"
       ],
+      "hint": "Paten 1884 ini datang sesudah era mesin uap klasik dan memakai aliran uap untuk memutar poros.",
       "explanation": "Charles Parsons mematenkan turbin uapnya pada 1884."
     },
     {
@@ -146,6 +151,7 @@
       "aliases": [
         "jack kilby"
       ],
+      "hint": "Demonstrasi 1958 ini menaruh komponen sirkuit pada satu keping semikonduktor.",
       "explanation": "Jack Kilby mendemonstrasikan sirkuit terpadu yang bekerja pada 1958."
     },
     {
@@ -170,6 +176,7 @@
       "aliases": [
         "intel 4004"
       ],
+      "hint": "Chip tahun 1971 ini mendahului prosesor rumahan populer akhir 1970-an dan seri Pentium.",
       "explanation": "Intel 4004, yang dirilis pada 1971, adalah mikroprosesor komersial pertama."
     },
     {
@@ -194,6 +201,7 @@
       "aliases": [
         "douglas engelbart"
       ],
+      "hint": "Pasangan Bill English ini mempresentasikan perangkat penunjuk itu dalam demo komputasi interaktif 1968.",
       "explanation": "Douglas Engelbart dan Bill English mengembangkan mouse komputer pertama."
     },
     {
@@ -218,6 +226,7 @@
       "aliases": [
         "grace hopper"
       ],
+      "hint": "Sistem A-0 ini lahir dari gagasan menerjemahkan instruksi mirip bahasa manusia ke kode mesin.",
       "explanation": "Grace Hopper mengembangkan sistem compiler A-0."
     },
     {
@@ -242,6 +251,7 @@
       "aliases": [
         "ibm"
       ],
+      "hint": "Bahasa hitung ilmiah 1950-an ini lahir di perusahaan mainframe Amerika yang juga membuat RAMAC.",
       "explanation": "Fortran dikembangkan di IBM pada 1950-an."
     },
     {
@@ -266,6 +276,7 @@
         "business data processing",
         "pemrosesan data bisnis"
       ],
+      "hint": "Bahasa ini dibuat untuk catatan perusahaan, transaksi, dan urusan administrasi, bukan simulasi sains.",
       "explanation": "COBOL dibuat untuk pemrosesan data bisnis dan administrasi."
     },
     {
@@ -290,6 +301,7 @@
       "aliases": [
         "dartmouth college"
       ],
+      "hint": "Bahasa pemula tahun 1964 ini lahir di kampus Ivy League di New Hampshire.",
       "explanation": "BASIC dibuat di Dartmouth College pada 1964."
     },
     {
@@ -314,6 +326,7 @@
       "aliases": [
         "bell labs"
       ],
+      "hint": "Sistem operasi 1969 ini lahir di laboratorium riset perusahaan telepon Amerika.",
       "explanation": "Unix dikembangkan di Bell Labs mulai 1969."
     },
     {
@@ -338,6 +351,7 @@
       "aliases": [
         "dennis ritchie"
       ],
+      "hint": "Penciptanya bekerja di laboratorium yang sama dengan tempat Unix lahir.",
       "explanation": "Dennis Ritchie menciptakan C di Bell Labs."
     },
     {
@@ -361,6 +375,7 @@
       "aliases": [
         "1981"
       ],
+      "hint": "Peluncurannya terjadi pada awal dekade 1980-an, sebelum Macintosh.",
       "explanation": "IBM PC pertama diperkenalkan pada 1981."
     },
     {
@@ -385,6 +400,7 @@
       "aliases": [
         "konrad zuse"
       ],
+      "hint": "Mesin elektromekanis 1941 ini dibangun di Jerman oleh insinyur yang namanya mirip nama mesinnya.",
       "explanation": "Konrad Zuse membangun Z3 di Jerman."
     },
     {
@@ -410,6 +426,7 @@
         "tabung vakum",
         "vacuum tubes"
       ],
+      "hint": "Generasi ini mendahului era semikonduktor mini dan mengandalkan komponen elektronik kaca yang besar.",
       "explanation": "Komputer elektronik generasi pertama mengandalkan tabung vakum."
     },
     {
@@ -434,6 +451,7 @@
         "menyimpan dan memasukkan data",
         "storing and entering data"
       ],
+      "hint": "Pola lubangnya mengodekan instruksi dan informasi agar bisa dibaca mesin.",
       "explanation": "Lubang pada kartu berlubang mengodekan data dan instruksi."
     },
     {
@@ -459,6 +477,7 @@
         "cincin magnetik kecil",
         "tiny magnetized rings"
       ],
+      "hint": "Setiap bit disimpan oleh elemen melingkar mungil yang arah magnetnya dapat dibalik.",
       "explanation": "Setiap cincin magnetik kecil menyimpan satu bit."
     },
     {
@@ -484,6 +503,7 @@
         "jumlah transistor pada sirkuit terpadu",
         "the number of transistors on integrated circuits"
       ],
+      "hint": "Trennya soal kepadatan komponen aktif pada chip yang berlipat kira-kira tiap dua tahun.",
       "explanation": "Gordon Moore mengamati jumlah transistor pada chip berlipat ganda kira-kira setiap dua tahun."
     },
     {
@@ -508,6 +528,7 @@
       "aliases": [
         "ibm"
       ],
+      "hint": "RAMAC 305 tahun 1956 ini berasal dari perusahaan mainframe Amerika yang sama dengan pembuat PC awal 1980-an.",
       "explanation": "IBM memperkenalkan RAMAC 305 pada 1956."
     },
     {
@@ -532,6 +553,7 @@
       "aliases": [
         "ibm"
       ],
+      "hint": "Media lentur ini lahir di perusahaan mainframe yang juga memperkenalkan RAMAC.",
       "explanation": "Disket dikembangkan di IBM."
     },
     {
@@ -556,6 +578,7 @@
         "philips dan sony",
         "philips and sony"
       ],
+      "hint": "Format cakram optik audio ini hasil kolaborasi perusahaan elektronik Belanda dan Jepang.",
       "explanation": "Philips dan Sony bersama-sama mengembangkan format CD."
     },
     {
@@ -580,6 +603,7 @@
       "aliases": [
         "norman joseph woodland"
       ],
+      "hint": "Mitra Bernard Silver ini terinspirasi kode Morse yang diperpanjang menjadi garis-garis.",
       "explanation": "Norman Joseph Woodland dan Bernard Silver mematenkan kode batang awal."
     },
     {
@@ -604,6 +628,7 @@
       "aliases": [
         "howard aiken"
       ],
+      "hint": "Pemimpin proyek Mark I ini bekerja sama dengan perusahaan mainframe Amerika.",
       "explanation": "Howard Aiken memimpin proyek Harvard Mark I bersama IBM."
     },
     {
@@ -628,6 +653,7 @@
       "aliases": [
         "arpanet"
       ],
+      "hint": "Nama jaringan 1969 ini mengandung singkatan lembaga riset pertahanan Amerika.",
       "explanation": "ARPANET adalah jaringan packet switching awal yang mendahului internet."
     },
     {
@@ -652,6 +678,7 @@
       "aliases": [
         "vint cerf"
       ],
+      "hint": "Mitra Robert Kahn ini sering disebut salah satu bapak internet.",
       "explanation": "Vint Cerf dan Robert Kahn merancang TCP/IP."
     },
     {
@@ -676,6 +703,7 @@
       "aliases": [
         "tim berners-lee"
       ],
+      "hint": "Penemunya bekerja di CERN ketika mengusulkan sistem dokumen saling terhubung.",
       "explanation": "Tim Berners-Lee menemukan World Wide Web di CERN."
     },
     {
@@ -699,6 +727,7 @@
       "aliases": [
         "hypertext transfer protocol"
       ],
+      "hint": "Singkatannya menyebut dokumen web saling terhubung yang dipertukarkan menurut aturan komunikasi.",
       "explanation": "HTTP adalah HyperText Transfer Protocol."
     },
     {
@@ -722,6 +751,7 @@
       "aliases": [
         "uniform resource locator"
       ],
+      "hint": "Singkatannya menyebut penunjuk seragam untuk menemukan sumber daya di web.",
       "explanation": "URL adalah singkatan dari Uniform Resource Locator."
     },
     {
@@ -746,6 +776,7 @@
         "menerjemahkan nama domain menjadi alamat ip",
         "translates domain names into ip addresses"
       ],
+      "hint": "Sistem ini seperti buku telepon internet yang mengubah nama mudah dibaca menjadi alamat numerik.",
       "explanation": "DNS memetakan nama domain yang mudah dibaca manusia ke alamat IP."
     },
     {
@@ -770,6 +801,7 @@
         "a device or network interface",
         "perangkat atau antarmuka jaringan"
       ],
+      "hint": "Alamat ini menunjuk titik akhir komunikasi di dalam jaringan.",
       "explanation": "Alamat IP mengidentifikasi perangkat atau antarmuka untuk berkomunikasi."
     },
     {
@@ -794,6 +826,7 @@
         "32 bit",
         "32 bits"
       ],
+      "hint": "Alamat versi lama ini terdiri dari empat oktet yang dipisahkan titik.",
       "explanation": "Alamat IPv4 panjangnya 32 bit."
     },
     {
@@ -818,6 +851,7 @@
       "aliases": [
         "alamat mac"
       ],
+      "hint": "Pengenal perangkat keras ini biasanya melekat pada kartu jaringan lokal.",
       "explanation": "Alamat MAC mengidentifikasi antarmuka jaringan pada jaringan lokal."
     },
     {
@@ -842,6 +876,7 @@
       "aliases": [
         "ray tomlinson"
       ],
+      "hint": "Pilihan simbol tahun 1971 ini memisahkan orang dari mesin tujuannya.",
       "explanation": "Ray Tomlinson memilih @ untuk alamat email jaringan pada 1971."
     },
     {
@@ -866,6 +901,7 @@
       "aliases": [
         "hypertext markup language"
       ],
+      "hint": "Singkatannya menyebut bahasa penanda untuk dokumen web saling terhubung.",
       "explanation": "HTML adalah HyperText Markup Language."
     },
     {
@@ -890,6 +926,7 @@
       "aliases": [
         "cascading style sheets"
       ],
+      "hint": "Singkatannya menyebut lembar gaya yang aturan tampilannya bisa saling menimpa berjenjang.",
       "explanation": "CSS adalah singkatan dari Cascading Style Sheets."
     },
     {
@@ -914,6 +951,7 @@
       "aliases": [
         "mosaic"
       ],
+      "hint": "Peramban awal 1990-an ini terkenal karena gambar tampil sebaris, bukan jendela terpisah.",
       "explanation": "Mosaic menampilkan gambar sebaris dan membantu mempopulerkan web."
     },
     {
@@ -939,6 +977,7 @@
         "paket kecil yang dapat menempuh rute berbeda",
         "small packets that can travel by different routes"
       ],
+      "hint": "Data dipecah menjadi potongan-potongan kecil yang dirutekan terpisah lalu disusun ulang.",
       "explanation": "Packet switching membagi data menjadi paket yang diarahkan melalui jaringan."
     },
     {
@@ -964,6 +1003,7 @@
         "forwards data packets between networks",
         "meneruskan paket data antarjaringan"
       ],
+      "hint": "Perangkat ini memilih jalur dan meneruskan paket antarjaringan yang berbeda.",
       "explanation": "Router meneruskan paket antara jaringan yang berbeda."
     },
     {
@@ -989,6 +1029,7 @@
         "memodulasi dan mendemodulasi sinyal untuk transmisi",
         "modulates and demodulates signals for transmission"
       ],
+      "hint": "Namanya gabungan dua proses mengubah data digital menjadi sinyal kirim dan sebaliknya.",
       "explanation": "Modem mengubah data digital menjadi sinyal transmisi dan sebaliknya."
     },
     {
@@ -1013,6 +1054,7 @@
       "aliases": [
         "robert metcalfe"
       ],
+      "hint": "Mitra David Boggs di Xerox PARC ini kemudian merumuskan hukum nilai jaringan.",
       "explanation": "Robert Metcalfe ikut menemukan Ethernet bersama David Boggs."
     },
     {
@@ -1036,6 +1078,7 @@
       "aliases": [
         "ieee 802.11"
       ],
+      "hint": "Keluarga standarnya bernomor seri nirkabel, berbeda dari seri kabel lokal yang berakhiran angka tiga.",
       "explanation": "Wi-Fi didasarkan pada standar nirkabel IEEE 802.11."
     },
     {
@@ -1060,6 +1103,7 @@
       "aliases": [
         "harald bluetooth"
       ],
+      "hint": "Raja Denmark abad ke-10 ini terkenal menyatukan suku-suku, seperti teknologi ini menyatukan perangkat.",
       "explanation": "Bluetooth mengambil nama dari Raja Harald Bluetooth dari Denmark."
     },
     {
@@ -1085,6 +1129,7 @@
         "encryption using tls",
         "enkripsi menggunakan tls"
       ],
+      "hint": "Huruf tambahan terakhir menandakan lalu lintas web yang disandikan dengan TLS.",
       "explanation": "HTTPS mengenkripsi lalu lintas HTTP dengan TLS."
     },
     {
@@ -1109,6 +1154,7 @@
         "memindahkan berkas",
         "transferring files"
       ],
+      "hint": "Nama protokolnya secara harfiah menyebut pemindahan berkas antar komputer.",
       "explanation": "FTP adalah singkatan dari File Transfer Protocol."
     },
     {
@@ -1133,6 +1179,7 @@
         "mengirim email",
         "sending email"
       ],
+      "hint": "Protokol ini menangani pengiriman surat elektronik keluar, bukan membacanya di server.",
       "explanation": "SMTP adalah protokol standar untuk mengirim email."
     },
     {
@@ -1157,6 +1204,7 @@
         "accessing email stored on a server",
         "mengakses email yang tersimpan di server"
       ],
+      "hint": "Protokol ini membiarkan klien membaca dan mengelola surat yang tetap tersimpan di server.",
       "explanation": "IMAP memungkinkan klien mengakses dan mengelola email di server."
     },
     {
@@ -1181,6 +1229,7 @@
       "aliases": [
         "1989"
       ],
+      "hint": "Usulan di CERN ini muncul pada akhir dekade 1980-an, sebelum peramban populer.",
       "explanation": "Berners-Lee mengusulkan web di CERN pada 1989."
     },
     {
@@ -1205,6 +1254,7 @@
         "a named place that stores a value",
         "tempat bernama yang menyimpan nilai"
       ],
+      "hint": "Konsep ini seperti wadah berlabel yang isinya dapat diganti selama program berjalan.",
       "explanation": "Variabel menyimpan nilai dengan sebuah nama."
     },
     {
@@ -1229,6 +1279,7 @@
         "mengulang instruksi",
         "repeats instructions"
       ],
+      "hint": "Struktur ini menjalankan blok yang sama berulang kali selama kondisinya terpenuhi.",
       "explanation": "Loop mengulang blok instruksi."
     },
     {
@@ -1253,6 +1304,7 @@
         "a reusable block of code that performs a task",
         "blok kode yang dapat digunakan ulang untuk melakukan tugas"
       ],
+      "hint": "Blok berkode ini dapat dipanggil berkali-kali untuk tugas yang sama.",
       "explanation": "Fungsi membungkus perilaku yang dapat digunakan ulang."
     },
     {
@@ -1277,6 +1329,7 @@
         "an ordered collection of elements accessed by index",
         "kumpulan elemen berurutan yang diakses dengan indeks"
       ],
+      "hint": "Kumpulan berurutan ini diakses lewat nomor posisi tiap elemennya.",
       "explanation": "Array menyimpan elemen berurutan berdasarkan posisi."
     },
     {
@@ -1301,6 +1354,7 @@
         "benar dan salah",
         "true and false"
       ],
+      "hint": "Tipe logika ini hanya punya dua kemungkinan yang saling berlawanan.",
       "explanation": "Boolean bernilai benar atau salah."
     },
     {
@@ -1326,6 +1380,7 @@
         "base 2",
         "basis 2"
       ],
+      "hint": "Sistem bilangan ini hanya memakai digit nol dan satu.",
       "explanation": "Biner hanya menggunakan digit 0 dan 1."
     },
     {
@@ -1349,6 +1404,7 @@
       "aliases": [
         "bit"
       ],
+      "hint": "Satuan terkecil ini hanya menampung satu nilai biner.",
       "explanation": "Bit menyimpan satu nilai biner."
     },
     {
@@ -1372,6 +1428,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "Kelompok digit biner ini sering disebut oktet dalam jaringan.",
       "explanation": "Satu byte biasanya terdiri dari 8 bit."
     },
     {
@@ -1397,6 +1454,7 @@
         "a step-by-step procedure for solving a problem",
         "prosedur langkah demi langkah untuk menyelesaikan masalah"
       ],
+      "hint": "Konsep ini berupa urutan langkah terdefinisi untuk menyelesaikan persoalan.",
       "explanation": "Algoritme adalah urutan langkah yang terdefinisi."
     },
     {
@@ -1422,6 +1480,7 @@
         "menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain",
         "translates source code into machine code or another lower-level form"
       ],
+      "hint": "Alat ini menerjemahkan kode sumber menjadi bentuk tingkat rendah sebelum dijalankan.",
       "explanation": "Compiler menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain."
     },
     {
@@ -1447,6 +1506,7 @@
         "executes program instructions without first producing a standalone machine-code file",
         "menjalankan instruksi program tanpa terlebih dahulu membuat berkas kode mesin mandiri"
       ],
+      "hint": "Alat ini menjalankan instruksi program tanpa lebih dulu membuat berkas kode mesin mandiri.",
       "explanation": "Interpreter menjalankan kode instruksi demi instruksi atau melalui bentuk perantara."
     },
     {
@@ -1471,6 +1531,7 @@
         "an error or flaw in a program",
         "kesalahan atau cacat dalam program"
       ],
+      "hint": "Istilah ini menyebut cacat yang membuat program berperilaku keliru.",
       "explanation": "Bug adalah cacat yang dapat menyebabkan perilaku salah."
     },
     {
@@ -1495,6 +1556,7 @@
         "finding and fixing errors in code",
         "menemukan dan memperbaiki kesalahan dalam kode"
       ],
+      "hint": "Proses ini melacak sumber perilaku keliru lalu memperbaikinya.",
       "explanation": "Debugging adalah proses menemukan dan memperbaiki cacat."
     },
     {
@@ -1519,6 +1581,7 @@
         "a function calling itself",
         "fungsi yang memanggil dirinya sendiri"
       ],
+      "hint": "Teknik ini memecah persoalan dengan memanggil dirinya pada masukan yang lebih kecil.",
       "explanation": "Fungsi rekursif menyelesaikan masalah dengan memanggil dirinya pada masukan yang lebih kecil."
     },
     {
@@ -1543,6 +1606,7 @@
         "a blueprint for creating objects",
         "cetak biru untuk membuat objek"
       ],
+      "hint": "Konsep berorientasi objek ini mendefinisikan struktur dan perilaku instansnya.",
       "explanation": "Kelas mendefinisikan struktur dan perilaku objeknya."
     },
     {
@@ -1567,6 +1631,7 @@
       "aliases": [
         "guido van rossum"
       ],
+      "hint": "Pencipta bahasa bernama ular ini berasal dari Belanda.",
       "explanation": "Guido van Rossum menciptakan Python."
     },
     {
@@ -1591,6 +1656,7 @@
       "aliases": [
         "james gosling"
       ],
+      "hint": "Tokoh Sun Microsystems ini memimpin bahasa yang namanya diambil dari kopi.",
       "explanation": "James Gosling memimpin penciptaan Java di Sun Microsystems."
     },
     {
@@ -1615,6 +1681,7 @@
       "aliases": [
         "brendan eich"
       ],
+      "hint": "Bahasa peramban ini dibuat di Netscape pada 1995 dalam waktu sangat singkat.",
       "explanation": "Brendan Eich menciptakan JavaScript di Netscape pada 1995."
     },
     {
@@ -1639,6 +1706,7 @@
       "aliases": [
         "bjarne stroustrup"
       ],
+      "hint": "Bahasa ini lahir sebagai pengembangan berorientasi objek dari bahasa C.",
       "explanation": "Bjarne Stroustrup menciptakan C++ sebagai pengembangan C."
     },
     {
@@ -1663,6 +1731,7 @@
       "aliases": [
         "graydon hoare"
       ],
+      "hint": "Bahasa sistem ini awalnya proyek pribadi sebelum didukung Mozilla.",
       "explanation": "Graydon Hoare awalnya menciptakan Rust."
     },
     {
@@ -1686,6 +1755,7 @@
       "aliases": [
         "google"
       ],
+      "hint": "Bahasa ini lahir di perusahaan mesin pencari yang juga membuat Android populer.",
       "explanation": "Go dikembangkan di Google."
     },
     {
@@ -1710,6 +1780,7 @@
       "aliases": [
         "rasmus lerdorf"
       ],
+      "hint": "Versi pertama bahasa web ini dibuat untuk halaman pribadi penciptanya.",
       "explanation": "Rasmus Lerdorf menciptakan versi pertama PHP."
     },
     {
@@ -1734,6 +1805,7 @@
       "aliases": [
         "yukihiro matsumoto"
       ],
+      "hint": "Bahasa permata ini diciptakan di Jepang pada 1990-an.",
       "explanation": "Yukihiro Matsumoto menciptakan Ruby di Jepang."
     },
     {
@@ -1759,6 +1831,7 @@
         "menanyakan dan mengelola basis data relasional",
         "querying and managing relational databases"
       ],
+      "hint": "Bahasa kueri ini menjadi standar untuk tabel relasional.",
       "explanation": "SQL adalah bahasa standar untuk basis data relasional."
     },
     {
@@ -1783,6 +1856,7 @@
       "aliases": [
         "linus torvalds"
       ],
+      "hint": "Sistem kontrol versi 2005 ini dibuat pencipta kernel Linux untuk pengembangan kernel itu.",
       "explanation": "Linus Torvalds menciptakan Git pada 2005."
     },
     {
@@ -1807,6 +1881,7 @@
         "executing program instructions",
         "menjalankan instruksi program"
       ],
+      "hint": "Komponen ini memproses perintah perangkat lunak sebagai otak utama komputer.",
       "explanation": "CPU menjalankan instruksi dari program."
     },
     {
@@ -1831,6 +1906,7 @@
         "kehilangan isinya saat daya dimatikan",
         "loses its contents when power is removed"
       ],
+      "hint": "Memori kerja ini membutuhkan daya terus-menerus agar isinya tidak hilang.",
       "explanation": "RAM membutuhkan daya untuk mempertahankan isinya."
     },
     {
@@ -1855,6 +1931,7 @@
         "firmware that persists without power",
         "firmware yang tetap ada tanpa daya"
       ],
+      "hint": "Memori ini menyimpan perangkat tegar yang tetap ada saat daya mati.",
       "explanation": "ROM mempertahankan firmware yang tersimpan saat daya mati."
     },
     {
@@ -1879,6 +1956,7 @@
         "memproses grafis dan komputasi paralel",
         "process graphics and parallel computations"
       ],
+      "hint": "Prosesor khusus ini menangani banyak hitungan sejajar, terutama untuk gambar.",
       "explanation": "GPU menangani banyak perhitungan paralel, terutama untuk grafis."
     },
     {
@@ -1903,6 +1981,7 @@
         "connects and allows communication between computer components",
         "menghubungkan dan memungkinkan komunikasi antarkomponen komputer"
       ],
+      "hint": "Papan sirkuit utama ini menghubungkan komponen-komponen komputer.",
       "explanation": "Motherboard adalah papan sirkuit utama yang menghubungkan komponen."
     },
     {
@@ -1927,6 +2006,7 @@
         "flash memory with no moving parts",
         "memori flash tanpa bagian bergerak"
       ],
+      "hint": "Penyimpanan ini memakai memori kilat tanpa bagian yang berputar.",
       "explanation": "SSD menggunakan memori flash dan tidak memiliki bagian bergerak."
     },
     {
@@ -1951,6 +2031,7 @@
         "piringan magnetik berputar",
         "spinning magnetic platters"
       ],
+      "hint": "Penyimpanan tradisional ini membaca data dari piringan bermagnet yang berputar.",
       "explanation": "HDD membaca dan menulis data pada piringan magnetik."
     },
     {
@@ -1975,6 +2056,7 @@
         "converts ac power into dc power for components",
         "mengubah daya ac menjadi daya dc untuk komponen"
       ],
+      "hint": "Unit ini mengubah listrik arus bolak-balik dari stopkontak menjadi arus searah.",
       "explanation": "PSU mengubah AC dari listrik utama menjadi tegangan DC yang dibutuhkan komponen."
     },
     {
@@ -1999,6 +2081,7 @@
         "dissipating heat from components",
         "membuang panas dari komponen"
       ],
+      "hint": "Komponen logam bersirip ini menyebarkan panas dari prosesor.",
       "explanation": "Heatsink menyebarkan dan membuang panas."
     },
     {
@@ -2024,6 +2107,7 @@
         "mengalihkan atau memperkuat sinyal listrik",
         "switch or amplify electrical signals"
       ],
+      "hint": "Komponen semikonduktor ini bisa berperan sebagai sakelar atau penguat sinyal.",
       "explanation": "Transistor berfungsi sebagai sakelar dan penguat."
     },
     {
@@ -2048,6 +2132,7 @@
         "electric charge",
         "muatan listrik"
       ],
+      "hint": "Komponen ini menyimpan energi dalam medan listrik di antara pelatnya.",
       "explanation": "Kapasitor menyimpan energi dalam medan listrik."
     },
     {
@@ -2072,6 +2157,7 @@
         "limits electric current",
         "membatasi arus listrik"
       ],
+      "hint": "Komponen ini menahan aliran listrik sesuai nilai ohmnya.",
       "explanation": "Resistor menghambat dan membatasi aliran arus."
     },
     {
@@ -2096,6 +2182,7 @@
         "arus mengalir ke satu arah",
         "current flow in one direction"
       ],
+      "hint": "Komponen semikonduktor ini terutama menghantar ke satu arah saja.",
       "explanation": "Dioda menghantar terutama ke satu arah."
     },
     {
@@ -2119,6 +2206,7 @@
       "aliases": [
         "light-emitting diode"
       ],
+      "hint": "Singkatannya menyebut dioda yang memancarkan cahaya saat dialiri arus.",
       "explanation": "LED adalah singkatan dari light-emitting diode."
     },
     {
@@ -2143,6 +2231,7 @@
         "input device",
         "perangkat masukan"
       ],
+      "hint": "Perangkat ketik ini mengirim masukan ke komputer, bukan menampilkan hasil.",
       "explanation": "Keyboard mengirim masukan ke komputer."
     },
     {
@@ -2167,6 +2256,7 @@
         "output device",
         "perangkat keluaran"
       ],
+      "hint": "Layar ini menampilkan hasil dari komputer, bukan mengirim ketikan.",
       "explanation": "Monitor menampilkan keluaran dari komputer."
     },
     {
@@ -2191,6 +2281,7 @@
         "converts a physical document into a digital image",
         "mengubah dokumen fisik menjadi gambar digital"
       ],
+      "hint": "Alat ini mengubah dokumen dan foto fisik menjadi bentuk digital.",
       "explanation": "Pemindai mendigitalkan dokumen dan foto."
     },
     {
@@ -2215,6 +2306,7 @@
         "an electrical signal",
         "sinyal listrik"
       ],
+      "hint": "Alat ini mengubah gelombang suara menjadi arus listrik yang berubah mengikuti bunyi.",
       "explanation": "Mikrofon mengubah gelombang suara menjadi sinyal listrik."
     },
     {
@@ -2239,6 +2331,7 @@
         "sound",
         "suara"
       ],
+      "hint": "Alat ini mengubah sinyal listrik kembali menjadi bunyi yang terdengar.",
       "explanation": "Pengeras suara mengubah sinyal listrik menjadi suara."
     },
     {
@@ -2262,6 +2355,7 @@
       "aliases": [
         "universal serial bus"
       ],
+      "hint": "Singkatannya menyebut bus serial yang bersifat universal untuk menghubungkan periferal.",
       "explanation": "USB adalah singkatan dari Universal Serial Bus."
     },
     {
@@ -2286,6 +2380,7 @@
         "audio dan video digital",
         "digital audio and video"
       ],
+      "hint": "Kabel ini membawa sinyal gambar dan suara digital ke layar.",
       "explanation": "HDMI membawa sinyal audio dan video digital."
     },
     {
@@ -2311,6 +2406,7 @@
         "jarak sangat pendek, misalnya sentuhan",
         "very short range, such as a tap"
       ],
+      "hint": "Komunikasi medan dekat ini bekerja hanya dalam jarak beberapa sentimeter, seperti saat menempelkan kartu.",
       "explanation": "Komunikasi jarak dekat bekerja dalam jarak beberapa sentimeter."
     },
     {
@@ -2336,6 +2432,7 @@
         "initializes hardware and helps start the operating system",
         "menginisialisasi perangkat keras dan membantu memulai sistem operasi"
       ],
+      "hint": "Perangkat tegar awal ini menyiapkan perangkat keras sebelum sistem operasi dimuat.",
       "explanation": "Firmware menginisialisasi perangkat keras sebelum sistem operasi dimuat."
     },
     {
@@ -2361,6 +2458,7 @@
         "an abstract model of computation",
         "model abstrak komputasi"
       ],
+      "hint": "Model abstrak Alan Turing ini memakai pita teoretis untuk menggambarkan komputasi.",
       "explanation": "Alan Turing mengusulkan mesin Turing sebagai model komputasi."
     },
     {
@@ -2385,6 +2483,7 @@
         "a hard copy on paper or similar material",
         "salinan fisik di kertas atau bahan serupa"
       ],
+      "hint": "Alat ini menghasilkan salinan fisik dari konten digital di atas kertas.",
       "explanation": "Pencetak menghasilkan salinan fisik dari konten digital."
     },
     {
@@ -2409,6 +2508,7 @@
         "gambar video",
         "video images"
       ],
+      "hint": "Kamera kecil ini menangkap gambar bergerak untuk komputer.",
       "explanation": "Webcam menangkap video untuk komputer."
     },
     {
@@ -2433,6 +2533,7 @@
         "managing hardware resources and running applications",
         "mengelola sumber daya perangkat keras dan menjalankan aplikasi"
       ],
+      "hint": "Perangkat lunak sistem ini mengatur sumber daya dan menyediakan layanan bagi aplikasi.",
       "explanation": "Sistem operasi mengelola sumber daya dan menyediakan layanan bagi aplikasi."
     },
     {
@@ -2457,6 +2558,7 @@
         "its core component that manages system resources",
         "komponen intinya yang mengelola sumber daya sistem"
       ],
+      "hint": "Bagian inti ini mengatur sumber daya sistem di bawah antarmuka pengguna.",
       "explanation": "Kernel adalah inti sistem operasi."
     },
     {
@@ -2481,6 +2583,7 @@
       "aliases": [
         "linus torvalds"
       ],
+      "hint": "Kernel 1991 ini dirilis mahasiswa Finlandia yang kemudian juga membuat Git.",
       "explanation": "Linus Torvalds merilis kernel Linux pada 1991."
     },
     {
@@ -2505,6 +2608,7 @@
         "kernel linux",
         "linux kernel"
       ],
+      "hint": "Sistem ponsel ini memakai versi modifikasi dari kernel buatan mahasiswa Finlandia.",
       "explanation": "Android menggunakan kernel Linux yang dimodifikasi."
     },
     {
@@ -2529,6 +2633,7 @@
         "kode sumber",
         "source code"
       ],
+      "hint": "Lisensinya memberi akses untuk melihat dan mengubah kode di balik program.",
       "explanation": "Lisensi sumber terbuka memungkinkan akses ke kode sumber."
     },
     {
@@ -2553,6 +2658,7 @@
         "its source code is not freely available for modification",
         "kode sumbernya tidak bebas tersedia untuk diubah"
       ],
+      "hint": "Model tertutup ini membatasi akses dan perubahan terhadap kode di balik program.",
       "explanation": "Perangkat lunak berpemilik membatasi akses dan perubahan kode sumbernya."
     },
     {
@@ -2577,6 +2683,7 @@
         "melakukan tugas bagi pengguna",
         "perform tasks for users"
       ],
+      "hint": "Program jenis ini membantu pengguna menyelesaikan tugas tertentu.",
       "explanation": "Aplikasi membantu pengguna melakukan tugas tertentu."
     },
     {
@@ -2602,6 +2709,7 @@
         "perangkat lunak yang tertanam dalam perangkat keras untuk mengendalikannya",
         "software embedded in hardware to control it"
       ],
+      "hint": "Perangkat lunak tingkat rendah ini tersimpan di dalam perangkat untuk mengendalikannya.",
       "explanation": "Firmware adalah perangkat lunak tingkat rendah yang tersimpan dalam perangkat."
     },
     {
@@ -2627,6 +2735,7 @@
         "an organized collection of data",
         "kumpulan data yang terorganisasi"
       ],
+      "hint": "Kumpulan informasi ini disimpan secara terstruktur agar mudah dicari dan dikelola.",
       "explanation": "Basis data menyimpan data secara terorganisasi."
     },
     {
@@ -2651,6 +2760,7 @@
         "tabel dengan baris dan kolom",
         "tables with rows and columns"
       ],
+      "hint": "Model relasional ini menyimpan datanya dalam tabel-tabel yang saling berhubungan.",
       "explanation": "Data relasional disimpan dalam tabel."
     },
     {
@@ -2675,6 +2785,7 @@
         "mengidentifikasi setiap baris secara unik",
         "uniquely identifies each row"
       ],
+      "hint": "Kunci ini memberi identitas unik pada tiap baris tabel.",
       "explanation": "Kunci utama memberi setiap baris identitas unik."
     },
     {
@@ -2699,6 +2810,7 @@
         "cells arranged in rows and columns",
         "sel yang tersusun dalam baris dan kolom"
       ],
+      "hint": "Nilai pada lembar kerja ini disusun dalam kisi sel baris dan kolom.",
       "explanation": "Lembar bentang mengorganisasi nilai dalam kisi sel."
     },
     {
@@ -2722,6 +2834,7 @@
       "aliases": [
         "portable document format"
       ],
+      "hint": "Singkatannya menyebut format dokumen yang mudah dibawa antarperangkat.",
       "explanation": "PDF adalah singkatan dari Portable Document Format."
     },
     {
@@ -2747,6 +2860,7 @@
         "discards some image data to reduce file size",
         "membuang sebagian data gambar untuk mengurangi ukuran berkas"
       ],
+      "hint": "Kompresi foto ini membuang sebagian detail yang sulit disadari mata demi ukuran lebih kecil.",
       "explanation": "JPEG membuang sebagian detail yang sulit disadari."
     },
     {
@@ -2771,6 +2885,7 @@
       "aliases": [
         "png"
       ],
+      "hint": "Format gambar ini menjaga kualitas persis dan mendukung latar transparan.",
       "explanation": "PNG menggunakan kompresi lossless dan mendukung transparansi."
     },
     {
@@ -2796,6 +2911,7 @@
         "audio digital terkompresi",
         "compressed digital audio"
       ],
+      "hint": "Format musik ini memampatkan suara digital dengan membuang sebagian data.",
       "explanation": "MP3 memampatkan audio digital dengan sebagian data hilang."
     },
     {
@@ -2820,6 +2936,7 @@
         "compressing and archiving files",
         "memampatkan dan mengarsipkan berkas"
       ],
+      "hint": "Arsip ini memampatkan satu atau beberapa berkas menjadi satu paket.",
       "explanation": "Arsip ZIP memampatkan satu atau lebih berkas."
     },
     {
@@ -2843,6 +2960,7 @@
       "aliases": [
         "ciphertext"
       ],
+      "hint": "Proses penyandian mengubah teks terbaca menjadi bentuk yang tidak terbaca tanpa kunci.",
       "explanation": "Enkripsi mengubah plaintext menjadi ciphertext."
     },
     {
@@ -2866,6 +2984,7 @@
       "aliases": [
         "memberikan alamat ip secara otomatis"
       ],
+      "hint": "Layanan jaringan ini memberi konfigurasi alamat kepada perangkat secara otomatis.",
       "explanation": "DHCP memberikan konfigurasi alamat IP secara otomatis kepada perangkat."
     },
     {
@@ -2890,6 +3009,7 @@
         "dua bentuk verifikasi yang berbeda",
         "two different forms of verification"
       ],
+      "hint": "Keamanan masuk ini menggabungkan dua bukti berbeda, misalnya kata sandi dan kode ponsel.",
       "explanation": "Metode ini menggabungkan dua faktor verifikasi berbeda."
     },
     {
@@ -2914,6 +3034,7 @@
         "filters network traffic according to security rules",
         "menyaring lalu lintas jaringan menurut aturan keamanan"
       ],
+      "hint": "Penjaga jaringan ini mengizinkan atau memblokir lalu lintas berdasarkan aturan keamanan.",
       "explanation": "Firewall mengizinkan atau memblokir lalu lintas berdasarkan aturan."
     },
     {
@@ -2938,6 +3059,7 @@
         "perangkat lunak yang dirancang untuk merusak atau mengeksploitasi sistem",
         "software designed to harm or exploit a system"
       ],
+      "hint": "Istilah ini gabungan kata untuk perangkat lunak yang berniat jahat.",
       "explanation": "Malware adalah perangkat lunak berbahaya."
     },
     {
@@ -2963,6 +3085,7 @@
         "detect and remove or block malware",
         "mendeteksi dan menghapus atau memblokir malware"
       ],
+      "hint": "Alat keamanan ini mendeteksi dan memblokir program berbahaya.",
       "explanation": "Alat antivirus melindungi dari perangkat lunak berbahaya."
     },
     {
@@ -2988,6 +3111,7 @@
         "on demand over a network such as the internet",
         "sesuai permintaan melalui jaringan seperti internet"
       ],
+      "hint": "Layanan komputasi ini disediakan sesuai permintaan lewat jaringan, bukan hanya mesin lokal.",
       "explanation": "Layanan awan diberikan sesuai permintaan melalui jaringan."
     },
     {
@@ -3013,6 +3137,7 @@
         "menjalankan beberapa mesin virtual",
         "run multiple virtual machines"
       ],
+      "hint": "Teknologi ini membuat beberapa komputer semu berjalan di atas satu perangkat keras fisik.",
       "explanation": "Virtualisasi membuat komputer virtual pada perangkat keras fisik."
     },
     {
@@ -3036,6 +3161,7 @@
       "aliases": [
         "1975"
       ],
+      "hint": "Perusahaan perangkat lunak ini berdiri pada pertengahan dekade 1970-an.",
       "explanation": "Microsoft didirikan pada 1975."
     },
     {
@@ -3060,6 +3186,7 @@
       "aliases": [
         "bill gates"
       ],
+      "hint": "Mitra Paul Allen ini kemudian terkenal lewat Windows dan kegiatan filantropi.",
       "explanation": "Bill Gates dan Paul Allen mendirikan Microsoft."
     },
     {
@@ -3083,6 +3210,7 @@
       "aliases": [
         "1976"
       ],
+      "hint": "Perusahaan garasi ini berdiri setahun sesudah Microsoft.",
       "explanation": "Apple didirikan pada 1976."
     },
     {
@@ -3108,6 +3236,7 @@
         "steve jobs, steve wozniak, dan ronald wayne",
         "steve jobs, steve wozniak, and ronald wayne"
       ],
+      "hint": "Trio garasi 1976 ini mencakup dua orang bernama depan sama dan satu mitra yang cepat keluar.",
       "explanation": "Jobs, Wozniak, dan Wayne mendirikan Apple pada 1976."
     },
     {
@@ -3131,6 +3260,7 @@
       "aliases": [
         "1998"
       ],
+      "hint": "Mesin pencari ini berdiri menjelang akhir abad ke-20.",
       "explanation": "Google didirikan pada 1998."
     },
     {
@@ -3155,6 +3285,7 @@
       "aliases": [
         "larry page"
       ],
+      "hint": "Mitra Sergey Brin ini ikut mengembangkan algoritme peringkat tautan mesin pencari.",
       "explanation": "Larry Page dan Sergey Brin mendirikan Google."
     },
     {
@@ -3179,6 +3310,7 @@
       "aliases": [
         "jeff bezos"
       ],
+      "hint": "Pendiri toko buku daring ini kemudian membangun raksasa e-commerce dan roket Blue Origin.",
       "explanation": "Jeff Bezos mendirikan Amazon."
     },
     {
@@ -3202,6 +3334,7 @@
       "aliases": [
         "1994"
       ],
+      "hint": "Toko buku daring ini berdiri pada pertengahan dekade 1990-an.",
       "explanation": "Amazon didirikan pada 1994."
     },
     {
@@ -3225,6 +3358,7 @@
       "aliases": [
         "2004"
       ],
+      "hint": "Jejaring sosial kampus ini meluncur beberapa tahun sesudah pergantian milenium.",
       "explanation": "Facebook diluncurkan pada 2004."
     },
     {
@@ -3249,6 +3383,7 @@
       "aliases": [
         "reed hastings"
       ],
+      "hint": "Mitra Marc Randolph ini memimpin layanan rental DVD yang berubah menjadi streaming.",
       "explanation": "Reed Hastings dan Marc Randolph mendirikan Netflix pada 1997."
     },
     {
@@ -3272,6 +3407,7 @@
       "aliases": [
         "1968"
       ],
+      "hint": "Perusahaan chip ini berdiri pada akhir dekade 1960-an.",
       "explanation": "Intel didirikan pada 1968."
     },
     {
@@ -3296,6 +3432,7 @@
       "aliases": [
         "robert noyce"
       ],
+      "hint": "Mitra Gordon Moore ini sebelumnya ikut menemukan sirkuit terpadu di Fairchild.",
       "explanation": "Robert Noyce dan Gordon Moore mendirikan Intel."
     },
     {
@@ -3319,6 +3456,7 @@
       "aliases": [
         "computing-tabulating-recording company"
       ],
+      "hint": "Nama awal 1911 ini berupa tiga kata bertanda hubung dari usaha mesin kantornya.",
       "explanation": "IBM bermula sebagai Computing-Tabulating-Recording Company."
     },
     {
@@ -3342,6 +3480,7 @@
       "aliases": [
         "1938"
       ],
+      "hint": "Konglomerat Korea ini berdiri jauh sebelum era elektronik, pada akhir dekade 1930-an.",
       "explanation": "Samsung didirikan pada 1938."
     },
     {
@@ -3366,6 +3505,7 @@
       "aliases": [
         "masaru ibuka"
       ],
+      "hint": "Mitra Akio Morita ini ikut mendirikan perusahaan yang kelak menjadi raksasa elektronik Jepang.",
       "explanation": "Masaru Ibuka dan Akio Morita mendirikan perusahaan yang menjadi Sony."
     },
     {
@@ -3390,6 +3530,7 @@
         "handmade playing cards",
         "kartu permainan buatan tangan"
       ],
+      "hint": "Usaha 1889 ini bermula dari kartu permainan hanafuda buatan tangan.",
       "explanation": "Nintendo bermula dengan membuat kartu permainan hanafuda."
     },
     {
@@ -3414,6 +3555,7 @@
         "pulp and paper",
         "pulp dan kertas"
       ],
+      "hint": "Perusahaan Finlandia 1865 ini bermula sebagai pabrik bubur kayu.",
       "explanation": "Nokia bermula sebagai pabrik pulp."
     },
     {
@@ -3438,6 +3580,7 @@
       "aliases": [
         "william hewlett"
       ],
+      "hint": "Mitra David Packard ini namanya menjadi nama depan perusahaan garasi 1939 itu.",
       "explanation": "William Hewlett dan David Packard mendirikan HP pada 1939."
     },
     {
@@ -3462,6 +3605,7 @@
       "aliases": [
         "michael dell"
       ],
+      "hint": "Mahasiswa Texas ini menjual komputer rakitan dari kamar asramanya pada 1984.",
       "explanation": "Michael Dell mendirikan PC's Limited pada 1984."
     },
     {
@@ -3486,6 +3630,7 @@
       "aliases": [
         "john warnock"
       ],
+      "hint": "Mitra Charles Geschke ini ikut mengembangkan bahasa PostScript.",
       "explanation": "John Warnock dan Charles Geschke mendirikan Adobe pada 1982."
     },
     {
@@ -3510,6 +3655,7 @@
       "aliases": [
         "pierre omidyar"
       ],
+      "hint": "Pendiri AuctionWeb 1995 ini memulai situs lelang daring dari rumahnya.",
       "explanation": "Pierre Omidyar mendirikan AuctionWeb pada 1995."
     },
     {
@@ -3534,6 +3680,7 @@
       "aliases": [
         "jack ma"
       ],
+      "hint": "Pemimpin kelompok pendiri 1999 ini mantan guru bahasa Inggris dari Hangzhou.",
       "explanation": "Jack Ma memimpin kelompok pendiri Alibaba."
     },
     {
@@ -3557,6 +3704,7 @@
       "aliases": [
         "1998"
       ],
+      "hint": "Perusahaan internet Tiongkok ini berdiri pada tahun yang sama dengan Google.",
       "explanation": "Tencent didirikan pada 1998."
     },
     {
@@ -3580,6 +3728,7 @@
       "aliases": [
         "2002"
       ],
+      "hint": "Perusahaan roket ini berdiri pada awal dekade 2000-an, sesudah era dot-com.",
       "explanation": "SpaceX didirikan pada 2002."
     },
     {
@@ -3604,6 +3753,7 @@
       "aliases": [
         "martin eberhard"
       ],
+      "hint": "Mitra Marc Tarpenning ini mendirikan perusahaan mobil listrik sebelum tokoh roket terkenal bergabung.",
       "explanation": "Martin Eberhard dan Marc Tarpenning mendirikan Tesla pada 2003."
     },
     {
@@ -3628,6 +3778,7 @@
       "aliases": [
         "wallace carothers"
       ],
+      "hint": "Kimiawan DuPont ini memimpin tim serat sintetis untuk stoking dan parasut.",
       "explanation": "Wallace Carothers memimpin tim DuPont yang mengembangkan nilon."
     },
     {
@@ -3652,6 +3803,7 @@
       "aliases": [
         "thomas edison"
       ],
+      "hint": "Penemu 1877 ini merekam suara pada silinder berlapis timah.",
       "explanation": "Thomas Edison menemukan fonograf pada 1877."
     },
     {
@@ -3677,6 +3829,7 @@
         "saudara lumière",
         "the lumière brothers"
       ],
+      "hint": "Dua bersaudara Prancis ini memutar film pendek kereta tiba di stasiun.",
       "explanation": "Auguste dan Louis Lumière mengembangkan Cinématographe."
     },
     {
@@ -3702,6 +3855,7 @@
         "long-distance wireless telegraphy",
         "telegrafi nirkabel jarak jauh"
       ],
+      "hint": "Perintis Italia ini mengirim sinyal radio melintasi Atlantik tanpa kabel.",
       "explanation": "Marconi mempelopori transmisi radio jarak jauh."
     },
     {
@@ -3726,6 +3880,7 @@
       "aliases": [
         "philo farnsworth"
       ],
+      "hint": "Penemu muda Amerika ini memindai gambar secara elektronik, bukan dengan cakram mekanis.",
       "explanation": "Philo Farnsworth mengembangkan sistem televisi serba elektronik."
     },
     {
@@ -3750,6 +3905,7 @@
       "aliases": [
         "roy plunkett"
       ],
+      "hint": "Penemuan 1938 ini terjadi saat tabung gas pendingin ternyata menghasilkan serbuk putih licin.",
       "explanation": "Roy Plunkett menemukan polimer yang kemudian dikenal sebagai Teflon pada 1938."
     },
     {
@@ -3774,6 +3930,7 @@
       "aliases": [
         "charles goodyear"
       ],
+      "hint": "Proses 1839 ini memakai belerang dan panas agar karet tidak lengket.",
       "explanation": "Charles Goodyear mengembangkan proses vulkanisasi karet pada 1839."
     },
     {
@@ -3798,6 +3955,7 @@
       "aliases": [
         "rudolf diesel"
       ],
+      "hint": "Nama mesin ini berasal dari insinyur Jerman penemu mesin pembakaran kompresi.",
       "explanation": "Rudolf Diesel menemukan mesin diesel."
     },
     {
@@ -3823,6 +3981,7 @@
         "greatly improving its efficiency",
         "meningkatkan efisiensinya secara besar"
       ],
+      "hint": "Perbaikan Skotlandia ini menambah kondensor terpisah sehingga bahan bakar jauh lebih hemat.",
       "explanation": "Penyempurnaan Watt membuat mesin uap jauh lebih efisien."
     },
     {
@@ -3847,6 +4006,7 @@
       "aliases": [
         "nicéphore niépce"
       ],
+      "hint": "Foto tertua yang bertahan ini dibuat di Prancis pada 1820-an dengan paparan sangat lama.",
       "explanation": "Nicéphore Niépce membuat foto tertua yang masih ada pada 1820-an."
     },
     {
@@ -3871,6 +4031,7 @@
       "aliases": [
         "wilson greatbatch"
       ],
+      "hint": "Alat jantung tanam akhir 1950-an ini lahir setelah resistor yang salah pasang memicu pulsa.",
       "explanation": "Wilson Greatbatch membuat alat pacu jantung implan yang praktis pada akhir 1950-an."
     },
     {
@@ -3895,6 +4056,7 @@
       "aliases": [
         "alexander fleming"
       ],
+      "hint": "Pengamatan 1928 ini bermula dari jamur yang mencemari cawan bakteri.",
       "explanation": "Alexander Fleming mengamati efek penisilin pada 1928."
     },
     {
@@ -3919,6 +4081,7 @@
       "aliases": [
         "edward jenner"
       ],
+      "hint": "Vaksin 1796 ini memakai cacar sapi untuk melindungi dari penyakit yang lebih mematikan.",
       "explanation": "Edward Jenner mengembangkan vaksinasi cacar pada 1796."
     },
     {
@@ -3943,6 +4106,7 @@
       "aliases": [
         "percy spencer"
       ],
+      "hint": "Insinyur radar ini menyadari cokelat di sakunya meleleh dekat tabung magnetron.",
       "explanation": "Percy Spencer menyadari pemanasan gelombang mikro saat bekerja pada radar."
     },
     {
@@ -3966,6 +4130,7 @@
       "aliases": [
         "light amplification by stimulated emission of radiation"
       ],
+      "hint": "Akronimnya berkaitan cahaya yang diperkuat lewat emisi terstimulasi.",
       "explanation": "Laser adalah akronim untuk light amplification by stimulated emission of radiation."
     },
     {
@@ -3990,6 +4155,7 @@
       "aliases": [
         "denso wave"
       ],
+      "hint": "Kode kotak 1994 ini dikembangkan anak perusahaan Toyota untuk melacak suku cadang.",
       "explanation": "Denso Wave mengembangkan kode QR pada 1994."
     },
     {
@@ -4014,6 +4180,7 @@
       "aliases": [
         "charles kao"
       ],
+      "hint": "Usulan serat optik rendah rugi ini membuka jalan jaringan cahaya jarak jauh.",
       "explanation": "Charles Kao mengusulkan serat optik rendah rugi untuk komunikasi."
     },
     {
@@ -4038,6 +4205,7 @@
       "aliases": [
         "nick holonyak jr."
       ],
+      "hint": "LED tampak 1962 ini memancarkan cahaya merah dari semikonduktor.",
       "explanation": "Nick Holonyak Jr. mengembangkan LED tampak praktis pertama."
     },
     {
@@ -4061,6 +4229,7 @@
       "aliases": [
         "global positioning system"
       ],
+      "hint": "Singkatannya menyebut sistem penentuan posisi yang bersifat global.",
       "explanation": "GPS adalah singkatan dari Global Positioning System."
     },
     {
@@ -4085,6 +4254,7 @@
       "aliases": [
         "alessandro volta"
       ],
+      "hint": "Tumpukan cakram logam dan kain basah garam ini menjadi baterai awal sekitar 1800.",
       "explanation": "Alessandro Volta menemukan tumpukan volta sekitar 1800."
     },
     {
@@ -4109,6 +4279,7 @@
       "aliases": [
         "michael faraday"
       ],
+      "hint": "Penemuan 1831 ini menunjukkan magnet bergerak dapat membangkitkan arus listrik.",
       "explanation": "Michael Faraday menemukan induksi elektromagnetik pada 1831."
     },
     {
@@ -4134,6 +4305,7 @@
         "telegraf listrik",
         "the electric telegraph"
       ],
+      "hint": "Sistem komunikasi kabel ini memakai kode titik dan garis.",
       "explanation": "Morse membantu mengembangkan telegraf listrik dan kode Morse."
     },
     {
@@ -4158,6 +4330,7 @@
       "aliases": [
         "louis braille"
       ],
+      "hint": "Sistem baca titik timbul ini dikembangkan remaja Prancis yang kehilangan penglihatan.",
       "explanation": "Louis Braille mengembangkan sistem itu saat remaja."
     },
     {
@@ -4182,6 +4355,7 @@
         "enam huruf pertama pada baris huruf atasnya",
         "the first six letters on its top letter row"
       ],
+      "hint": "Namanya diambil dari enam huruf pertama baris huruf teratas papan ketik.",
       "explanation": "Q, W, E, R, T, dan Y mengawali baris huruf atas."
     },
     {
@@ -4207,6 +4381,7 @@
         "a safety brake for elevators",
         "rem pengaman untuk lift"
       ],
+      "hint": "Rem pengaman ini mencegah kabin jatuh bila kabel pengangkat putus.",
       "explanation": "Rem pengaman Otis membuat lift jauh lebih aman."
     },
     {
@@ -4232,6 +4407,7 @@
         "learn patterns from data",
         "mempelajari pola dari data"
       ],
+      "hint": "Metode ini membiarkan komputer menemukan pola dari contoh data.",
       "explanation": "Sistem pembelajaran mesin membaik menggunakan data."
     },
     {
@@ -4257,6 +4433,7 @@
         "jaringan neuron di otak",
         "networks of neurons in the brain"
       ],
+      "hint": "Model ini memakai unit-unit terhubung yang meniru sel saraf otak.",
       "explanation": "Jaringan saraf menggunakan unit terhubung yang terinspirasi neuron."
     },
     {
@@ -4281,6 +4458,7 @@
         "perangkat fisik yang terhubung ke jaringan dan bertukar data",
         "physical devices connected to networks and exchanging data"
       ],
+      "hint": "Konsep ini menghubungkan benda fisik sehari-hari ke jaringan untuk bertukar data.",
       "explanation": "IoT menghubungkan perangkat fisik sehari-hari ke jaringan."
     },
     {
@@ -4306,6 +4484,7 @@
         "dependensinya",
         "its dependencies"
       ],
+      "hint": "Paket perangkat lunak ini membundel kode beserta pustaka dan pengaturan yang dibutuhkannya.",
       "explanation": "Kontainer menggabungkan kode dengan pustaka dan pengaturan yang dibutuhkannya."
     },
     {
@@ -4331,6 +4510,7 @@
         "an interface that lets software components communicate",
         "antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi"
       ],
+      "hint": "Antarmuka pemrograman ini menentukan cara komponen perangkat lunak saling berinteraksi.",
       "explanation": "Antarmuka pemrograman aplikasi mendefinisikan cara perangkat lunak berinteraksi."
     },
     {
@@ -4355,6 +4535,7 @@
         "a distributed ledger of linked records",
         "buku besar terdistribusi berisi catatan yang saling terhubung"
       ],
+      "hint": "Catatan terdistribusi ini mengaitkan blok-blok data satu sama lain.",
       "explanation": "Blockchain menghubungkan catatan dalam blok di buku besar terdistribusi."
     },
     {
@@ -4379,6 +4560,7 @@
         "an immersive simulated environment",
         "lingkungan simulasi yang imersif"
       ],
+      "hint": "Teknologi headset ini menempatkan pengguna di dunia buatan yang mengelilinginya.",
       "explanation": "VR menempatkan pengguna di dalam lingkungan simulasi."
     },
     {
@@ -4403,6 +4585,7 @@
         "menumpangkan konten digital pada dunia nyata",
         "overlays digital content on the real world"
       ],
+      "hint": "Teknologi ini menambahkan elemen digital ke pandangan dunia nyata.",
       "explanation": "AR menambahkan elemen digital ke tampilan dunia nyata."
     },
     {
@@ -4428,6 +4611,7 @@
         "builds objects layer by layer",
         "membangun objek lapis demi lapis"
       ],
+      "hint": "Manufaktur aditif ini menambahkan bahan selapis demi selapis.",
       "explanation": "Pencetak 3D menambahkan bahan lapis demi lapis."
     },
     {
@@ -4451,6 +4635,7 @@
       "aliases": [
         "unmanned aerial vehicle"
       ],
+      "hint": "Singkatannya menyebut kendaraan udara tanpa awak di dalamnya.",
       "explanation": "UAV adalah singkatan dari unmanned aerial vehicle."
     },
     {
@@ -4476,6 +4661,7 @@
         "detects or measures a physical property",
         "mendeteksi atau mengukur sifat fisik"
       ],
+      "hint": "Alat ini mengubah sifat fisik seperti suhu menjadi sinyal.",
       "explanation": "Sensor mengubah sifat fisik menjadi sinyal."
     },
     {
@@ -4501,6 +4687,7 @@
         "converts a signal into motion or action",
         "mengubah sinyal menjadi gerakan atau tindakan"
       ],
+      "hint": "Alat ini mengubah sinyal kendali menjadi gerakan fisik.",
       "explanation": "Aktuator menghasilkan tindakan fisik dari sinyal kendali."
     },
     {
@@ -4526,6 +4713,7 @@
         "melakukan fungsi khusus di dalam perangkat yang lebih besar",
         "perform a dedicated function within a larger device"
       ],
+      "hint": "Sistem komputer ini mengendalikan fungsi khusus di dalam perangkat yang lebih besar.",
       "explanation": "Sistem tertanam mengendalikan fungsi tertentu dalam perangkat."
     },
     {
@@ -4550,6 +4738,7 @@
         "memori dan antarmuka masukan/keluaran",
         "memory and input/output interfaces"
       ],
+      "hint": "Chip kecil ini menggabungkan prosesor, memori, dan masukan keluaran.",
       "explanation": "Mikrokontroler menggabungkan CPU, memori, dan I/O."
     },
     {
@@ -4575,6 +4764,7 @@
         "antara konduktor dan isolator",
         "between that of a conductor and an insulator"
       ],
+      "hint": "Bahan ini menghantar listrik dalam kondisi terkendali, di antara logam dan isolator.",
       "explanation": "Semikonduktor menghantar dalam kondisi terkendali."
     },
     {
@@ -4599,6 +4789,7 @@
         "silicon",
         "silikon"
       ],
+      "hint": "Unsur dari pasir ini menjadi bahan utama sirkuit terpadu.",
       "explanation": "Silikon adalah bahan utama sirkuit terpadu."
     },
     {
@@ -4623,6 +4814,7 @@
         "satuan dasar informasi kuantum",
         "the basic unit of quantum information"
       ],
+      "hint": "Satuan kuantum ini adalah padanan bit dalam komputasi kuantum.",
       "explanation": "Qubit adalah padanan kuantum dari bit."
     },
     {
@@ -4647,6 +4839,7 @@
         "fraudulent messages that try to steal information",
         "pesan penipuan yang mencoba mencuri informasi"
       ],
+      "hint": "Penipuan pesan ini memancing orang membocorkan informasi sensitif.",
       "explanation": "Phishing menipu orang agar mengungkapkan informasi sensitif."
     },
     {
@@ -4671,6 +4864,7 @@
         "encrypts them and demands payment",
         "mengenkripsinya dan menuntut pembayaran"
       ],
+      "hint": "Program jahat ini menyandikan berkas korban lalu meminta tebusan.",
       "explanation": "Ransomware menyandera berkas dengan mengenkripsinya."
     },
     {
@@ -4695,6 +4889,7 @@
         "memantau aktivitas pengguna secara diam-diam",
         "secretly monitors user activity"
       ],
+      "hint": "Program ini mengumpulkan informasi pengguna tanpa persetujuan yang layak.",
       "explanation": "Spyware mengumpulkan informasi tanpa persetujuan yang layak."
     },
     {
@@ -4720,6 +4915,7 @@
         "pesan massal yang tidak diminta",
         "unsolicited bulk messages"
       ],
+      "hint": "Pesan massal ini datang tanpa diminta dan biasanya tidak diinginkan.",
       "explanation": "Spam adalah pesan massal yang tidak diinginkan."
     },
     {
@@ -4744,6 +4940,7 @@
         "data kecil yang disimpan situs web di peramban",
         "small data stored by a website in the browser"
       ],
+      "hint": "Data kecil situs web ini disimpan di peramban pengguna.",
       "explanation": "Cookie menyimpan potongan kecil data situs web."
     },
     {
@@ -4769,6 +4966,7 @@
         "menyimpan data sementara untuk akses lebih cepat",
         "storing data temporarily for faster access"
       ],
+      "hint": "Penyimpanan sementara ini menaruh data yang sering dipakai agar cepat diakses.",
       "explanation": "Cache menyimpan data yang sering digunakan agar mudah diakses."
     },
     {
@@ -4794,6 +4992,7 @@
         "laju maksimum pemindahan data",
         "the maximum rate of data transfer"
       ],
+      "hint": "Ukuran jaringan ini menunjukkan kapasitas pemindahan data per satuan waktu.",
       "explanation": "Bandwidth mengukur kapasitas pemindahan data per satuan waktu."
     },
     {
@@ -4819,6 +5018,7 @@
         "penundaan sebelum data mulai tiba",
         "the delay before data begins to arrive"
       ],
+      "hint": "Ukuran jaringan ini adalah waktu tunda komunikasi sebelum data tiba.",
       "explanation": "Latensi adalah penundaan waktu dalam komunikasi."
     }
   ]

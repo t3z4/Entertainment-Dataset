@@ -1,8 +1,8 @@
 {
   "locale": "en",
   "category": "guess-actor",
-  "version": "1.0.0",
-  "count": 100,
+  "version": "1.1.0",
+  "count": 150,
   "items": [
     {
       "id": "GACT-0001",
@@ -12,7 +12,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing B.J. Habibie in Habibie & Ainun, the eccentric boss in My Stupid Boss, and Dika in Imperfect. Who is it?",
       "media": {
@@ -23,8 +25,13 @@
       "aliases": [
         "reza rahadian"
       ],
-      "hint": "Hint: Indonesian actor active since the 2000s.",
-      "explanation": "Reza Rahadian is known for playing B.J. Habibie in Habibie & Ainun, the eccentric boss in My Stupid Boss, and Dika in Imperfect."
+      "hint": "This Bogor-born actor from 1987 started as an extra in teen soap operas, then collected Citra Awards through extreme physical transformations from one role to the next.",
+      "explanation": "He is one of the most respected Indonesian actors of his generation, known for serious character research and for taking on biographical and social drama roles that demand changes in body and accent.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GACT-0002",
@@ -34,7 +41,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Cinta in What's Up with Love?, the emancipation figure in Kartini, and Daya in Whispering Sands. Who is it?",
       "media": {
@@ -45,8 +54,13 @@
       "aliases": [
         "dian sastrowardoyo"
       ],
-      "hint": "Hint: Indonesian actress active since the 2000s.",
-      "explanation": "Dian Sastrowardoyo is known for playing Cinta in What's Up with Love?, the emancipation figure in Kartini, and Daya in Whispering Sands."
+      "hint": "This Jakarta actress won the 1996 Gadis Sampul cover contest and became a face of the early 2000s Indonesian film revival through a hugely popular teen drama.",
+      "explanation": "Her career spans from 2000s generation icon to producer and production house founder, with role choices that often lift up strong and independent Indonesian women.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GACT-0003",
@@ -56,7 +70,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Rangga in What's Up with Love?, a film courier in Joni's Promise, and Yusuf in 3 Days to Forever. Who is it?",
       "media": {
@@ -67,8 +83,13 @@
       "aliases": [
         "nicholas saputra"
       ],
-      "hint": "Hint: Indonesian actor active since the 2000s.",
-      "explanation": "Nicholas Saputra is known for playing Rangga in What's Up with Love?, a film courier in Joni's Promise, and Yusuf in 3 Days to Forever."
+      "hint": "This Jakarta-born actor of German descent is famously selective about films, to the point that gaps of years between projects are considered his trademark.",
+      "explanation": "Since his teen debut he has been associated with poetic and understated Indonesian cinema, and his selective reputation makes each new appearance feel like a cultural event.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0004",
@@ -78,7 +99,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Ben in Filosofi Kopi, Alek in A Copy of My Mind, and Jaya in Letters from Prague. Who is it?",
       "media": {
@@ -89,8 +112,13 @@
       "aliases": [
         "chicco jerikho"
       ],
-      "hint": "Hint: Indonesian actor active since the 2010s.",
-      "explanation": "Chicco Jerikho is known for playing Ben in Filosofi Kopi, Alek in A Copy of My Mind, and Jaya in Letters from Prague."
+      "hint": "This performer of Minangkabau and German descent spent a decade in daily soap operas before critics recognized him through a sports drama and a coffee film.",
+      "explanation": "His move from soap opera star to Citra Award winning film actor and producer is a rare example of career mobility in the Indonesian entertainment industry.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GACT-0005",
@@ -100,7 +128,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Rini in Satan's Slaves, Maya in Impetigore, and Wulan in Gundala. Who is it?",
       "media": {
@@ -111,8 +141,13 @@
       "aliases": [
         "tara basro"
       ],
-      "hint": "Hint: Indonesian actress active since the 2010s.",
-      "explanation": "Tara Basro is known for playing Rini in Satan's Slaves, Maya in Impetigore, and Wulan in Gundala."
+      "hint": "This actress of Batak descent became a face of modern Indonesian horror through repeated collaborations with director Joko Anwar.",
+      "explanation": "She is known for daring roles as pressured and morally ambivalent women, and her presence helped Indonesian horror reach festivals and global platforms.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GACT-0006",
@@ -122,7 +157,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Jaka in The Raid, Jah in Fast & Furious 6, and Sub-Zero in Mortal Kombat. Who is it?",
       "media": {
@@ -133,8 +170,13 @@
       "aliases": [
         "joe taslim"
       ],
-      "hint": "Hint: Indonesian action actor who reached Hollywood.",
-      "explanation": "Joe Taslim is known for playing Jaka in The Raid, Jah in Fast & Furious 6, and Sub-Zero in Mortal Kombat."
+      "hint": "This former judo athlete and SEA Games medalist switched to acting and became one of the Indonesian actors most often seen in Hollywood productions.",
+      "explanation": "His martial arts background gives physical credibility to action roles, while his American crime series role shows he is also strong in English-language character drama.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GACT-0007",
@@ -144,7 +186,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Rama in The Raid, Li Noor in Mile 22, and Kai in the series Wu Assassins. Who is it?",
       "media": {
@@ -155,8 +199,13 @@
       "aliases": [
         "iko uwais"
       ],
-      "hint": "Hint: Indonesian action actor and martial arts choreographer.",
-      "explanation": "Iko Uwais is known for playing Rama in The Raid, Li Noor in Mile 22, and Kai in the series Wu Assassins."
+      "hint": "This silat practitioner from Jakarta was discovered by director Gareth Evans and brought pencak silat to the world action film stage.",
+      "explanation": "His fast fighting style and close-quarters choreography changed how international action cinema views Indonesian martial arts, then opened his path to American series and films.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GACT-0008",
@@ -166,7 +215,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Ilona in Rudy Habibie, Alfie in May the Devil Take You, and Bebe in Three Sassy Sisters. Who is it?",
       "media": {
@@ -177,8 +228,13 @@
       "aliases": [
         "chelsea islan"
       ],
-      "hint": "Hint: Indonesian actress active since the 2010s.",
-      "explanation": "Chelsea Islan is known for playing Ilona in Rudy Habibie, Alfie in May the Devil Take You, and Bebe in Three Sassy Sisters."
+      "hint": "This actress of American and Javanese descent rose through a neighbor sitcom on NET before becoming a regular in horror films and teen dramas.",
+      "explanation": "She represents a generation of Indonesian actresses who grew up with modern private television and streaming, with a public image also strong on environmental and mental health issues.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GACT-0009",
@@ -188,7 +244,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Kugy in Paper Boat, Jeng Sri in Losmen Bu Broto, and Trinity in Trinity, The Nekad Traveler. Who is it?",
       "media": {
@@ -199,8 +257,13 @@
       "aliases": [
         "maudy ayunda"
       ],
-      "hint": "Hint: Indonesian actress and singer.",
-      "explanation": "Maudy Ayunda is known for playing Kugy in Paper Boat, Jeng Sri in Losmen Bu Broto, and Trinity in Trinity, The Nekad Traveler."
+      "hint": "This actress and singer debuted as a child actress, then studied at Oxford and Stanford between her film and music career.",
+      "explanation": "The combination of academic achievement and an entertainment career makes her a unique public figure in Indonesia, and her adult roles show acting maturity far from her early teen image.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GACT-0010",
@@ -210,7 +273,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Kasino in Warkop DKI Reborn, the great scholar in Buya Hamka, and Ale in The Last Wolf. Who is it?",
       "media": {
@@ -221,8 +286,13 @@
       "aliases": [
         "vino g bastian"
       ],
-      "hint": "Hint: Indonesian actor active since the 2000s.",
-      "explanation": "Vino G. Bastian is known for playing Kasino in Warkop DKI Reborn, the great scholar in Buya Hamka, and Ale in The Last Wolf."
+      "hint": "This son of writer Bastian Tito often plays real figures, from a great scholar to a legendary comedian, with serious character research.",
+      "explanation": "He is among the most productive Indonesian actors in mainstream film, and his success playing icons across generations shows a wide comedy and drama range.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GACT-0011",
@@ -232,7 +302,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing the horror queen in Suzzanna: Buried Alive, Nadia in The Doll 2, and the legend in Suzzanna: Kliwon Friday Night. Who is it?",
       "media": {
@@ -243,8 +315,13 @@
       "aliases": [
         "luna maya"
       ],
-      "hint": "Hint: Indonesian actress active since the 2000s.",
-      "explanation": "Luna Maya is known for playing the horror queen in Suzzanna: Buried Alive, Nadia in The Doll 2, and the legend in Suzzanna: Kliwon Friday Night."
+      "hint": "This Denpasar model of Austrian descent rose again as an Indonesian horror queen after her career had stalled for years.",
+      "explanation": "Her comeback through a classic horror icon role shows rare career endurance, and she remains one of the most recognized Indonesian celebrities across generations.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GACT-0012",
@@ -254,7 +331,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing the Acehnese fighter in Tjoet Nja' Dhien, Wayan in Eat Pray Love, and Asih in Leaf on a Pillow. Who is it?",
       "media": {
@@ -265,8 +344,13 @@
       "aliases": [
         "christine hakim"
       ],
-      "hint": "Hint: Legendary Indonesian actress since the 1970s.",
-      "explanation": "Christine Hakim is known for playing the Acehnese fighter in Tjoet Nja' Dhien, Wayan in Eat Pray Love, and Asih in Leaf on a Pillow."
+      "hint": "This legendary actress won her first Citra Award in 1974 for her debut film, released in 1973, and once served as a Cannes Film Festival juror.",
+      "explanation": "She is the gold standard of Indonesian acting for five decades, with roles connecting the classic studio era, auteur cinema, and contemporary Indonesian film.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
     },
     {
       "id": "GACT-0013",
@@ -276,7 +360,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Leo in The Storm Will Surely Pass, Madrim in A Threatening Prayer, and Bastian opposite Christine Hakim in First Love. Who is it?",
       "media": {
@@ -287,8 +373,13 @@
       "aliases": [
         "slamet rahardjo"
       ],
-      "hint": "Hint: Senior Indonesian actor since the 1970s.",
-      "explanation": "Slamet Rahardjo is known for playing Leo in The Storm Will Surely Pass, Madrim in A Threatening Prayer, and Bastian opposite Christine Hakim in First Love."
+      "hint": "This actor and director began with Teguh Karya and the Teater Populer troupe and became part of the most iconic Indonesian screen pairing of the 1970s.",
+      "explanation": "His career covers acting, directing, and writing, and a film he directed once represented Indonesia at the Academy Awards, making him a central figure in national cinema history.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
     },
     {
       "id": "GACT-0014",
@@ -298,7 +389,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Karmen in What's Up with Love?, Anya in Critical Eleven, and Ayu in Check the Store Next Door. Who is it?",
       "media": {
@@ -309,8 +402,13 @@
       "aliases": [
         "adinia wirasti"
       ],
-      "hint": "Hint: Indonesian actress active since the 2000s.",
-      "explanation": "Adinia Wirasti is known for playing Karmen in What's Up with Love?, Anya in Critical Eleven, and Ayu in Check the Store Next Door."
+      "hint": "This actress debuted as the best friend of the lead in a 2002 teen drama, then won a supporting Citra Award only three years later.",
+      "explanation": "She is known for consistently choosing complex adult women in romantic dramas and auteur films, without ever being trapped by her teen debut image.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0015",
@@ -320,7 +418,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing the widowed killer in Marlina the Murderer in Four Acts, Bidadari Angin Timur in Wiro Sableng, and Nada in Nada untuk Asa. Who is it?",
       "media": {
@@ -331,8 +431,13 @@
       "aliases": [
         "marsha timothy"
       ],
-      "hint": "Hint: Indonesian actress active since the 2000s.",
-      "explanation": "Marsha Timothy is known for playing the widowed killer in Marlina the Murderer in Four Acts, Bidadari Angin Timur in Wiro Sableng, and Nada in Nada untuk Asa."
+      "hint": "This actress of Batak and German descent won a Citra Award through a feminist western screened at Cannes.",
+      "explanation": "Her roles often give a face to women resisting violence and norms, and international festival recognition raised her name far beyond the domestic market.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0016",
@@ -342,7 +447,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Lala in Posesif, Arini in Love for Sale, and Dina in The Big 4. Who is it?",
       "media": {
@@ -353,8 +460,13 @@
       "aliases": [
         "putri marino"
       ],
-      "hint": "Hint: Indonesian actress active since the 2010s.",
-      "explanation": "Putri Marino is known for playing Lala in Posesif, Arini in Love for Sale, and Dina in The Big 4."
+      "hint": "This former travel show presenter of Balinese and Italian descent won a Citra Award straight from her debut film.",
+      "explanation": "That rare debut was followed by a nationally viral series role, making her one of the most talked-about Indonesian actresses of the streaming era.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GACT-0017",
@@ -364,7 +476,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Nathan in Dear Nathan, Dom in Jakarta vs Everybody, and Elzan in The Big Bet. Who is it?",
       "media": {
@@ -375,8 +489,13 @@
       "aliases": [
         "jefri nichol"
       ],
-      "hint": "Hint: Young-generation Indonesian actor.",
-      "explanation": "Jefri Nichol is known for playing Nathan in Dear Nathan, Dom in Jakarta vs Everybody, and Elzan in The Big Bet."
+      "hint": "This actor of Minangkabau descent debuted in a teen television miniseries, then became a face of late 2010s Indonesian teen films.",
+      "explanation": "He later moved to darker and more political adult roles, showing a conscious effort to escape the teen idol image that made him famous.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GACT-0018",
@@ -386,7 +505,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Dilan in Dilan 1990, Minke in This Earth of Mankind, and Piko in Stealing Raden Saleh. Who is it?",
       "media": {
@@ -397,8 +518,13 @@
       "aliases": [
         "iqbaal ramadhan"
       ],
-      "hint": "Hint: Young Indonesian actor and musician.",
-      "explanation": "Iqbaal Ramadhan is known for playing Dilan in Dilan 1990, Minke in This Earth of Mankind, and Piko in Stealing Raden Saleh."
+      "hint": "This former child boyband member began on the Laskar Pelangi musical stage before becoming an Indonesian teen romance icon.",
+      "explanation": "His transition from child singer to hit film actor and producer shows how the current Indonesian entertainment generation is built across music, film, and social media.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GACT-0019",
@@ -408,7 +534,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Bima in Two Blue Stripes, Iqbal in Mariposa, and Muklas in Andragogy. Who is it?",
       "media": {
@@ -419,8 +547,13 @@
       "aliases": [
         "angga yunanda"
       ],
-      "hint": "Hint: Young-generation Indonesian actor.",
-      "explanation": "Angga Yunanda is known for playing Bima in Two Blue Stripes, Iqbal in Mariposa, and Muklas in Andragogy."
+      "hint": "This actor from Lombok rose through a mermaid teen soap opera, then won critical recognition through a teen pregnancy drama.",
+      "explanation": "The path from daily soap operas to festival films shows the career pattern of the new Indonesian generation, and he is now a regular lead in mainstream romantic dramas.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GACT-0020",
@@ -430,7 +563,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Risa in Danur, Niskala in Kukira Kau Rumah, and Tita in Andragogy. Who is it?",
       "media": {
@@ -441,8 +576,13 @@
       "aliases": [
         "prilly latuconsina"
       ],
-      "hint": "Hint: Young-generation Indonesian actress.",
-      "explanation": "Prilly Latuconsina is known for playing Risa in Danur, Niskala in Kukira Kau Rumah, and Tita in Andragogy."
+      "hint": "This actress of Maluku descent became famous through a teen vampire soap opera, then built her own production house and horror film career.",
+      "explanation": "She is an example of an Indonesian social media era celebrity who turned soap opera popularity into creative control as a producer and horror franchise star.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GACT-0021",
@@ -452,7 +592,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Hayati in The Sinking of the Van der Wijck, Alana in Sri Asih, and Kiona in Buffalo Boys. Who is it?",
       "media": {
@@ -463,8 +605,13 @@
       "aliases": [
         "pevita pearce"
       ],
-      "hint": "Hint: Indonesian actress active since the 2010s.",
-      "explanation": "Pevita Pearce is known for playing Hayati in The Sinking of the Van der Wijck, Alana in Sri Asih, and Kiona in Buffalo Boys."
+      "hint": "This actress of English descent became the youngest nominee in Indonesian Film Festival history while still a teenager.",
+      "explanation": "From a children's drama to an Indonesian superhero, her career shows the endurance of a star who grew up on camera without losing adult relevance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0022",
@@ -474,7 +621,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Sakti in The Gathering, Indro in Warkop DKI Reborn, and Bonaga in Nagabonar Jadi 2. Who is it?",
       "media": {
@@ -485,8 +634,13 @@
       "aliases": [
         "tora sudiro"
       ],
-      "hint": "Hint: Indonesian comedy actor active since the 2000s.",
-      "explanation": "Tora Sudiro is known for playing Sakti in The Gathering, Indro in Warkop DKI Reborn, and Bonaga in Nagabonar Jadi 2."
+      "hint": "This comedian won the Citra Award for best actor playing a gay man in Arisan!, long before his television comedy image stuck.",
+      "explanation": "He moves freely between prestige drama, television comedy, and hit films, making him one of the most versatile Indonesian entertainers of his generation.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GACT-0023",
@@ -496,7 +650,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Agus in Jomblo, Abah in Cemara's Family, and Rendi in Get Married. Who is it?",
       "media": {
@@ -507,8 +663,13 @@
       "aliases": [
         "ringgo agus rahman"
       ],
-      "hint": "Hint: Indonesian actor active since the 2000s.",
-      "explanation": "Ringgo Agus Rahman is known for playing Agus in Jomblo, Abah in Cemara's Family, and Rendi in Get Married."
+      "hint": "This former Bandung radio broadcaster was offered his first film role after interviewing the director at a promotional event.",
+      "explanation": "His natural comedy style developed into Citra Award recognized dramatic acting, proving Indonesian comedians can fully transition into family drama.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0024",
@@ -518,7 +679,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Zhongwen in Assalamualaikum Beijing, Nick in Arini, and Rama in Koki-Koki Cilik. Who is it?",
       "media": {
@@ -529,8 +692,13 @@
       "aliases": [
         "morgan oey"
       ],
-      "hint": "Hint: Indonesian actor and singer.",
-      "explanation": "Morgan Oey is known for playing Zhongwen in Assalamualaikum Beijing, Nick in Arini, and Rama in Koki-Koki Cilik."
+      "hint": "This former SM*SH boyband member of Dayak and Chinese descent left his group to focus fully on film acting.",
+      "explanation": "His decision to leave at the peak of boyband popularity to build acting credibility makes him a case study of 2010s Indonesian entertainment career transitions.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GACT-0025",
@@ -540,7 +708,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "This performer is known for playing Chow Mo-wan in In the Mood for Love, Broken Sword in Hero, and Mr. Yee in Lust, Caution. Who is it?",
       "media": {
@@ -551,8 +721,13 @@
       "aliases": [
         "tony leung chiu wai"
       ],
-      "hint": "Hint: Award-winning Hong Kong actor.",
-      "explanation": "Tony Leung Chiu-wai is known for playing Chow Mo-wan in In the Mood for Love, Broken Sword in Hero, and Mr. Yee in Lust, Caution."
+      "hint": "This Hong Kong actor graduated from the 1982 TVB acting class and won best actor at Cannes through his collaboration with Wong Kar-wai.",
+      "explanation": "His dialogue-sparing, gaze-driven acting made him an icon of Asian arthouse cinema, with a career connecting Hong Kong television, auteurs, and Marvel.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0026",
@@ -562,7 +737,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Su Li-zhen in In the Mood for Love, Flying Snow in Hero, and a film star in Center Stage. Who is it?",
       "media": {
@@ -573,8 +750,13 @@
       "aliases": [
         "maggie cheung"
       ],
-      "hint": "Hint: Hong Kong actress of the 1980s to 2000s.",
-      "explanation": "Maggie Cheung is known for playing Su Li-zhen in In the Mood for Love, Flying Snow in Hero, and a film star in Center Stage."
+      "hint": "This Hong Kong actress who grew up in England was the first Asian actress to win best actress at Cannes.",
+      "explanation": "From Shaw Brothers comedies to masterpieces by Wong Kar-wai and Olivier Assayas, she is the face of Hong Kong cinema transforming toward global arthouse recognition.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0027",
@@ -584,7 +766,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "This performer is known for playing Mark in A Better Tomorrow, Li Mu Bai in Crouching Tiger, Hidden Dragon, and the legendary gambler in God of Gamblers. Who is it?",
       "media": {
@@ -595,8 +779,13 @@
       "aliases": [
         "chow yun fat"
       ],
-      "hint": "Hint: Hong Kong star of action and drama films.",
-      "explanation": "Chow Yun-fat is known for playing Mark in A Better Tomorrow, Li Mu Bai in Crouching Tiger, Hidden Dragon, and the legendary gambler in God of Gamblers."
+      "hint": "This star from Lamma Island rose through the series The Bund, then became an icon of heroic bloodshed action cinema with John Woo.",
+      "explanation": "His relaxed charisma in a suit with two pistols defined the 1980s Hong Kong star style and influenced action films around the world.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1974
+      }
     },
     {
       "id": "GACT-0028",
@@ -606,7 +795,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing a policeman in Police Story, Lee in Rush Hour, and a kung fu student in Drunken Master. Who is it?",
       "media": {
@@ -617,8 +808,13 @@
       "aliases": [
         "jackie chan"
       ],
-      "hint": "Hint: Hong Kong action and comedy star.",
-      "explanation": "Jackie Chan is known for playing a policeman in Police Story, Lee in Rush Hour, and a kung fu student in Drunken Master."
+      "hint": "This Hong Kong star began his career as a child actor in 1962 and is famous for doing his own dangerous stunts that broke many of his bones.",
+      "explanation": "His acrobatic action comedy brought Hong Kong cinema to global audiences and made him one of the most recognized film stars on the planet.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1962
+      }
     },
     {
       "id": "GACT-0029",
@@ -628,7 +824,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Nameless in Hero, Wong Fei-hung in Once Upon a Time in China, and Huo Yuanjia in Fearless. Who is it?",
       "media": {
@@ -639,8 +837,13 @@
       "aliases": [
         "jet li"
       ],
-      "hint": "Hint: Chinese wushu and action film star.",
-      "explanation": "Jet Li is known for playing Nameless in Hero, Wong Fei-hung in Once Upon a Time in China, and Huo Yuanjia in Fearless."
+      "hint": "This Chinese national wushu champion debuted as a Shaolin monk and became the mainland face of kung fu film to the world.",
+      "explanation": "The speed and precision of his movement set modern wushu style apart from Hong Kong kung fu, and he later turned to major philanthropy in China.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0030",
@@ -650,7 +853,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Yu Shu Lien in Crouching Tiger, Hidden Dragon, Evelyn in Everything Everywhere All at Once, and Eleanor in Crazy Rich Asians. Who is it?",
       "media": {
@@ -661,8 +866,13 @@
       "aliases": [
         "michelle yeoh"
       ],
-      "hint": "Hint: Malaysian Oscar-winning actress.",
-      "explanation": "Michelle Yeoh is known for playing Yu Shu Lien in Crouching Tiger, Hidden Dragon, Evelyn in Everything Everywhere All at Once, and Eleanor in Crazy Rich Asians."
+      "hint": "This former Miss Malaysia did her own action stunts in Hong Kong and finally won an Oscar in her sixties.",
+      "explanation": "Her career is a rare bridge between Hong Kong action cinema, mainstream Hollywood, and best actress recognition, opening paths for Asian actresses in the global industry.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0031",
@@ -672,7 +882,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing the Wing Chun master in Ip Man, Chirrut in Rogue One, and Caine in John Wick: Chapter 4. Who is it?",
       "media": {
@@ -683,8 +895,13 @@
       "aliases": [
         "donnie yen"
       ],
-      "hint": "Hint: Hong Kong action star.",
-      "explanation": "Donnie Yen is known for playing the Wing Chun master in Ip Man, Chirrut in Rogue One, and Caine in John Wick: Chapter 4."
+      "hint": "This Guangzhou-born, Boston-raised actor repopularized Wing Chun through a biopic film series about Bruce Lee's teacher.",
+      "explanation": "He combines traditional martial arts with modern MMA on screen, and became one of the most durable Asian action stars across four decades.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0032",
@@ -694,7 +911,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Songlian in Raise the Red Lantern, Juxian in Farewell My Concubine, and Hatsumomo in Memoirs of a Geisha. Who is it?",
       "media": {
@@ -705,8 +924,13 @@
       "aliases": [
         "gong li"
       ],
-      "hint": "Hint: Chinese actress active since the 1980s.",
-      "explanation": "Gong Li is known for playing Songlian in Raise the Red Lantern, Juxian in Farewell My Concubine, and Hatsumomo in Memoirs of a Geisha."
+      "hint": "This Chinese actress debuted in Zhang Yimou's Red Sorghum and became the face of China's fifth generation cinema at world festivals.",
+      "explanation": "Her collaborations with Zhang Yimou and Chen Kaige introduced post-Cultural Revolution Chinese cinema to global audiences through oppressed yet powerful women.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0033",
@@ -716,7 +940,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Jen in Crouching Tiger, Hidden Dragon, Moon in Hero, and Sayuri in Memoirs of a Geisha. Who is it?",
       "media": {
@@ -727,8 +953,13 @@
       "aliases": [
         "zhang ziyi"
       ],
-      "hint": "Hint: Chinese actress active since the 2000s.",
-      "explanation": "Zhang Ziyi is known for playing Jen in Crouching Tiger, Hidden Dragon, Moon in Hero, and Sayuri in Memoirs of a Geisha."
+      "hint": "This trained dancer from Beijing shot to global fame as a rebellious young swordswoman while still a drama academy student.",
+      "explanation": "She was the first Chinese star to truly break into mainstream Hollywood in the 2000s, though her career later centered mostly in China.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1999
+      }
     },
     {
       "id": "GACT-0034",
@@ -738,7 +969,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Kikuchiyo in Seven Samurai, the ronin in Yojimbo, and Tajomaru in Rashomon. Who is it?",
       "media": {
@@ -749,8 +982,13 @@
       "aliases": [
         "toshiro mifune"
       ],
-      "hint": "Hint: Legendary Japanese actor of the classic era.",
-      "explanation": "Toshiro Mifune is known for playing Kikuchiyo in Seven Samurai, the ronin in Yojimbo, and Tajomaru in Rashomon."
+      "hint": "This Japanese actor was Akira Kurosawa's main collaborator across sixteen films and won best actor at Venice twice.",
+      "explanation": "His wild energy and physical presence changed the image of the samurai in world cinema, and his influence runs from Italian westerns to modern action films.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1947
+      }
     },
     {
       "id": "GACT-0035",
@@ -760,7 +998,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Katsumoto in The Last Samurai, General Kuribayashi in Letters from Iwo Jima, and Saito in Inception. Who is it?",
       "media": {
@@ -771,8 +1011,13 @@
       "aliases": [
         "ken watanabe"
       ],
-      "hint": "Hint: Japanese actor known in Hollywood.",
-      "explanation": "Ken Watanabe is known for playing Katsumoto in The Last Samurai, General Kuribayashi in Letters from Iwo Jima, and Saito in Inception."
+      "hint": "This Japanese actor fought leukemia at the peak of his domestic career, then returned and broke into Hollywood as a samurai lord.",
+      "explanation": "His career comeback after illness made him the most recognized Japanese face in 2000s Hollywood, from war films to a Tokyo crime series.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0036",
@@ -782,7 +1027,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "This performer is known for playing Toranaga in the series Shōgun, Ujio in The Last Samurai, and Shimazu in John Wick: Chapter 4. Who is it?",
       "media": {
@@ -793,8 +1040,13 @@
       "aliases": [
         "hiroyuki sanada"
       ],
-      "hint": "Hint: Emmy-winning Japanese actor.",
-      "explanation": "Hiroyuki Sanada is known for playing Toranaga in the series Shōgun, Ujio in The Last Samurai, and Shimazu in John Wick: Chapter 4."
+      "hint": "This Japanese actor debuted at age five as the son of Sonny Chiba's character and won an Emmy in his sixties.",
+      "explanation": "His career span from child actor and Japanese action star to producer and global series star is one of the longest in Asian cinema.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1966
+      }
     },
     {
       "id": "GACT-0037",
@@ -804,7 +1056,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Ki-taek in Parasite, Detective Park in Memories of Murder, and Sang-hyeon in Broker. Who is it?",
       "media": {
@@ -815,8 +1069,13 @@
       "aliases": [
         "song kang ho"
       ],
-      "hint": "Hint: South Korean festival-circuit actor.",
-      "explanation": "Song Kang-ho is known for playing Ki-taek in Parasite, Detective Park in Memories of Murder, and Sang-hyeon in Broker."
+      "hint": "This South Korean actor began in theater and became Bong Joon-ho's main collaborator across four films.",
+      "explanation": "His ordinary face is precisely his strength for playing lower-class Korean citizens, and he is the most respected Korean actor at international festivals.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1996
+      }
     },
     {
       "id": "GACT-0038",
@@ -826,7 +1085,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Oh Dae-su in Oldboy, Kyung-chul in I Saw the Devil, and Admiral Yi in The Admiral: Roaring Currents. Who is it?",
       "media": {
@@ -837,8 +1098,13 @@
       "aliases": [
         "choi min sik"
       ],
-      "hint": "Hint: South Korean thriller film star.",
-      "explanation": "Choi Min-sik is known for playing Oh Dae-su in Oldboy, Kyung-chul in I Saw the Devil, and Admiral Yi in The Admiral: Roaring Currents."
+      "hint": "This South Korean actor is famous for eating a live octopus in one scene of a legendary revenge film.",
+      "explanation": "His physical and emotional intensity defined 2000s Korean cinema, from revenge thrillers to his country's highest-grossing historical film.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1989
+      }
     },
     {
       "id": "GACT-0039",
@@ -848,7 +1114,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Shin-ae in Secret Sunshine, Eun-yi in The Housemaid, and Yeon-hee in Beasts Clawing at Straws. Who is it?",
       "media": {
@@ -859,8 +1127,13 @@
       "aliases": [
         "jeon do yeon"
       ],
-      "hint": "Hint: South Korean actress honoured at Cannes.",
-      "explanation": "Jeon Do-yeon is known for playing Shin-ae in Secret Sunshine, Eun-yi in The Housemaid, and Yeon-hee in Beasts Clawing at Straws."
+      "hint": "This South Korean actress was the first Korean actor to win best actress at the Cannes Film Festival.",
+      "explanation": "Her brave choices in complex women's dramas made her a standard of Korean acting, balanced between auteur films and popular television series.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1992
+      }
     },
     {
       "id": "GACT-0040",
@@ -870,7 +1143,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Soo-hyun in I Saw the Devil, the Front Man in Squid Game, and Sergeant Lee in Joint Security Area. Who is it?",
       "media": {
@@ -881,8 +1156,13 @@
       "aliases": [
         "lee byung hun"
       ],
-      "hint": "Hint: Globally known South Korean actor.",
-      "explanation": "Lee Byung-hun is known for playing Soo-hyun in I Saw the Devil, the Front Man in Squid Game, and Sergeant Lee in Joint Security Area."
+      "hint": "This South Korean actor debuted on television in 1991 and decades later became the masked mastermind in a global Netflix series.",
+      "explanation": "He is one of the first Korean actors to break into Hollywood consistently while remaining a top star in his own country.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1991
+      }
     },
     {
       "id": "GACT-0041",
@@ -892,7 +1172,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Sonmi-451 in Cloud Atlas, Soo-jin in Broker, and Sun in the series Sense8. Who is it?",
       "media": {
@@ -903,8 +1185,13 @@
       "aliases": [
         "bae doona"
       ],
-      "hint": "Hint: South Korean actress with an international career.",
-      "explanation": "Bae Doona is known for playing Sonmi-451 in Cloud Atlas, Soo-jin in Broker, and Sun in the series Sense8."
+      "hint": "This South Korean actress has worked with Japanese, German, and American directors, from indie dramas to a Wachowski series.",
+      "explanation": "Her organic international career through auteur films makes her an example of Korean cinema globalization before the streaming era exploded.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1999
+      }
     },
     {
       "id": "GACT-0042",
@@ -914,7 +1201,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Raj in Dilwale Dulhania Le Jayenge, Rizwan in My Name Is Khan, and Vikram in Jawan. Who is it?",
       "media": {
@@ -925,8 +1214,13 @@
       "aliases": [
         "shah rukh khan"
       ],
-      "hint": "Hint: Bollywood star nicknamed King Khan.",
-      "explanation": "Shah Rukh Khan is known for playing Raj in Dilwale Dulhania Le Jayenge, Rizwan in My Name Is Khan, and Vikram in Jawan."
+      "hint": "This Indian star began in a military television series, then became the king of Bollywood romance with an iconic open-arms pose.",
+      "explanation": "He is one of the biggest film stars in the world by fan count, and his career reflects Bollywood's globalization to the Indian diaspora.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
     },
     {
       "id": "GACT-0043",
@@ -936,7 +1230,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Bhuvan in Lagaan, wrestler Mahavir in Dangal, and Rancho in 3 Idiots. Who is it?",
       "media": {
@@ -947,8 +1243,13 @@
       "aliases": [
         "aamir khan"
       ],
-      "hint": "Hint: Bollywood actor and producer.",
-      "explanation": "Aamir Khan is known for playing Bhuvan in Lagaan, wrestler Mahavir in Dangal, and Rancho in 3 Idiots."
+      "hint": "This Indian actor appeared as a child actor in 1973 and is famous for releasing about one film a year with total body transformations.",
+      "explanation": "His perfectionist approach changed Bollywood production standards and his films became the biggest box office phenomenon in China for Indian cinema.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
     },
     {
       "id": "GACT-0044",
@@ -958,7 +1259,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Jai in Sholay, Vijay in Deewaar, and Bhashkor in Piku. Who is it?",
       "media": {
@@ -969,8 +1272,13 @@
       "aliases": [
         "amitabh bachchan"
       ],
-      "hint": "Hint: Bollywood legend since the 1970s.",
-      "explanation": "Amitabh Bachchan is known for playing Jai in Sholay, Vijay in Deewaar, and Bhashkor in Piku."
+      "hint": "This Indian star with a baritone voice was called Bollywood's angry young man of the 1970s and later became a legendary quiz show host.",
+      "explanation": "He is an Indian cultural figure across generations, from a symbol of lower-class rebellion to a cinema patriarch still active in his eighties.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1969
+      }
     },
     {
       "id": "GACT-0045",
@@ -980,7 +1288,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Alex Parrish in the series Quantico, Jhilmil in Barfi!, and Victoria in Baywatch. Who is it?",
       "media": {
@@ -992,8 +1302,13 @@
         "priyanka chopra",
         "priyanka chopra jonas"
       ],
-      "hint": "Hint: Indian actress with a Hollywood career.",
-      "explanation": "Priyanka Chopra is known for playing Alex Parrish in the series Quantico, Jhilmil in Barfi!, and Victoria in Baywatch."
+      "hint": "This former Miss World from India debuted in a Tamil film, then became the lead of an American television series.",
+      "explanation": "She is the first Indian actress to truly become a mainstream Hollywood and American television star, while building a global beauty business.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0046",
@@ -1003,7 +1318,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Rani Padmavati in Padmaavat, Meenamma in Chennai Express, and Rubai in Pathaan. Who is it?",
       "media": {
@@ -1014,8 +1331,13 @@
       "aliases": [
         "deepika padukone"
       ],
-      "hint": "Hint: Bollywood star active since the 2000s.",
-      "explanation": "Deepika Padukone is known for playing Rani Padmavati in Padmaavat, Meenamma in Chennai Express, and Rubai in Pathaan."
+      "hint": "This daughter of an Indian badminton legend debuted in a Kannada film before becoming Bollywood's highest-paid actress.",
+      "explanation": "Her career reflects a new era of Indian women stars who control their image, productions, and openly discuss mental health issues.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0047",
@@ -1025,7 +1347,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for narrating adult Pi in Life of Pi, playing Saajan in The Lunchbox, and the inspector in Slumdog Millionaire. Who is it?",
       "media": {
@@ -1036,8 +1360,13 @@
       "aliases": [
         "irrfan khan"
       ],
-      "hint": "Hint: Indian actor known in world cinema.",
-      "explanation": "Irrfan Khan is known for narrating adult Pi in Life of Pi, playing Saajan in The Lunchbox, and the inspector in Slumdog Millionaire."
+      "hint": "This Indian actor and national drama school graduate made his television debut in Shrikant in 1987 and spent years on television before the world knew his face through British and American films.",
+      "explanation": "His naturalistic acting became a bridge between Indian cinema and world cinema, and his death in 2020 was mourned as a great loss of a global character actor.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0048",
@@ -1047,7 +1376,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing robot Chitti in Enthiran, an ageing gangster in Kabali, and a jailer in Jailer. Who is it?",
       "media": {
@@ -1058,8 +1389,13 @@
       "aliases": [
         "rajinikanth"
       ],
-      "hint": "Hint: Superstar of Indian Tamil cinema.",
-      "explanation": "Rajinikanth is known for playing robot Chitti in Enthiran, an ageing gangster in Kabali, and a jailer in Jailer."
+      "hint": "This former bus conductor in Bengaluru became a Tamil superstar with a sunglasses-flipping style and dialogue memorized by millions of fans.",
+      "explanation": "His fan cult in southern India is a sociological phenomenon, and he remains a top box office opener in his seventies.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
     },
     {
       "id": "GACT-0049",
@@ -1069,7 +1405,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing a pregnant wife searching for her husband in Kahaani, Silk in The Dirty Picture, and Sulu in Tumhari Sulu. Who is it?",
       "media": {
@@ -1080,8 +1418,13 @@
       "aliases": [
         "vidya balan"
       ],
-      "hint": "Hint: Bollywood actress active since the 2000s.",
-      "explanation": "Vidya Balan is known for playing a pregnant wife searching for her husband in Kahaani, Silk in The Dirty Picture, and Sulu in Tumhari Sulu."
+      "hint": "This Indian actress debuted in a 1995 television sitcom and was rejected by the film industry for years before proving herself through independent women roles.",
+      "explanation": "Her success challenged Bollywood body and age standards, opening space for films led by women without a big male star.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1995
+      }
     },
     {
       "id": "GACT-0050",
@@ -1091,7 +1434,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Ting in Ong-Bak, Kham in Tom-Yum-Goong, and Kiet in Furious 7. Who is it?",
       "media": {
@@ -1102,8 +1447,13 @@
       "aliases": [
         "tony jaa"
       ],
-      "hint": "Hint: Muay Thai action star from Thailand.",
-      "explanation": "Tony Jaa is known for playing Ting in Ong-Bak, Kham in Tom-Yum-Goong, and Kiet in Furious 7."
+      "hint": "This Thai martial artist worked for years as a stunt performer before a wire-free Muay Thai explosion made him world famous.",
+      "explanation": "His real stunts without computer assistance revived Thai action film and influenced global action choreography of the 2000s.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1994
+      }
     },
     {
       "id": "GACT-0051",
@@ -1113,7 +1463,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Sophie in Sophie's Choice, Miranda Priestly in The Devil Wears Prada, and Margaret Thatcher in The Iron Lady. Who is it?",
       "media": {
@@ -1124,8 +1476,13 @@
       "aliases": [
         "meryl streep"
       ],
-      "hint": "Hint: American actress with three Oscars.",
-      "explanation": "Meryl Streep is known for playing Sophie in Sophie's Choice, Miranda Priestly in The Devil Wears Prada, and Margaret Thatcher in The Iron Lady."
+      "hint": "This American actress holds the record for the most Oscar nominations for a performer and is famous for mastering many foreign accents.",
+      "explanation": "She is the benchmark of American film acting for nearly five decades, with a range from Holocaust drama to musical comedy and family drama.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
     },
     {
       "id": "GACT-0052",
@@ -1135,7 +1492,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Forrest in Forrest Gump, the captain in Saving Private Ryan, and voicing Woody in Toy Story. Who is it?",
       "media": {
@@ -1146,8 +1505,13 @@
       "aliases": [
         "tom hanks"
       ],
-      "hint": "Hint: American actor who won back-to-back Oscars.",
-      "explanation": "Tom Hanks is known for playing Forrest in Forrest Gump, the captain in Saving Private Ryan, and voicing Woody in Toy Story."
+      "hint": "This American actor won the best actor Oscar two years in a row in the 1990s, a very rare achievement.",
+      "explanation": "His trustworthy everyman image made him the most beloved American star of his generation, from 1980s comedy to prestige historical drama.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1980
+      }
     },
     {
       "id": "GACT-0053",
@@ -1157,7 +1521,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Malcolm X in Malcolm X, a corrupt cop in Training Day, and a pilot in Flight. Who is it?",
       "media": {
@@ -1168,8 +1534,13 @@
       "aliases": [
         "denzel washington"
       ],
-      "hint": "Hint: American actor with two Oscars.",
-      "explanation": "Denzel Washington is known for playing Malcolm X in Malcolm X, a corrupt cop in Training Day, and a pilot in Flight."
+      "hint": "This American actor made his screen debut in a television film about an Olympic athlete, then became one of Hollywood's most commanding stars.",
+      "explanation": "His authoritative presence and diction define leader and charismatic villain roles, while opening the path for Black actors as global leading stars.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
     },
     {
       "id": "GACT-0054",
@@ -1179,7 +1550,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Rose in Fences, Aibileen in The Help, and Annalise in the series How to Get Away with Murder. Who is it?",
       "media": {
@@ -1190,8 +1563,13 @@
       "aliases": [
         "viola davis"
       ],
-      "hint": "Hint: American actress with Oscar, Emmy, and Tony wins.",
-      "explanation": "Viola Davis is known for playing Rose in Fences, Aibileen in The Help, and Annalise in the series How to Get Away with Murder."
+      "hint": "This American actress only broke through in her forties after years as a supporting performer in theater and television.",
+      "explanation": "She achieved EGOT status and became an important voice on Black women's representation, with a production company lifting stories once marginalized.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1996
+      }
     },
     {
       "id": "GACT-0055",
@@ -1201,7 +1579,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Galadriel in The Lord of the Rings, Jasmine in Blue Jasmine, and Lydia Tar in Tar. Who is it?",
       "media": {
@@ -1212,8 +1592,13 @@
       "aliases": [
         "cate blanchett"
       ],
-      "hint": "Hint: Australian actress with two Oscars.",
-      "explanation": "Cate Blanchett is known for playing Galadriel in The Lord of the Rings, Jasmine in Blue Jasmine, and Lydia Tar in Tar."
+      "hint": "This Australian actress won an Oscar playing Katharine Hepburn, the only case of a performer winning an Oscar for playing another Oscar winner.",
+      "explanation": "Her chameleon transformations from an Elf queen to a fictional conductor make her one of the most respected actresses in contemporary cinema.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1993
+      }
     },
     {
       "id": "GACT-0056",
@@ -1223,7 +1608,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Jack in Titanic, Cobb in Inception, and Hugh Glass in The Revenant. Who is it?",
       "media": {
@@ -1234,8 +1621,13 @@
       "aliases": [
         "leonardo dicaprio"
       ],
-      "hint": "Hint: American film star since the 1990s.",
-      "explanation": "Leonardo DiCaprio is known for playing Jack in Titanic, Cobb in Inception, and Hugh Glass in The Revenant."
+      "hint": "This American actor debuted on television as a teenager in 1989 and waited more than two decades for his first Oscar.",
+      "explanation": "He is the last old-era movie star whose name alone sells tickets globally, with consistent auteur director choices since the 2000s.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1989
+      }
     },
     {
       "id": "GACT-0057",
@@ -1245,7 +1637,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Tyler Durden in Fight Club, Achilles in Troy, and Cliff Booth in Once Upon a Time in Hollywood. Who is it?",
       "media": {
@@ -1256,8 +1650,13 @@
       "aliases": [
         "brad pitt"
       ],
-      "hint": "Hint: American film star since the 1990s.",
-      "explanation": "Brad Pitt is known for playing Tyler Durden in Fight Club, Achilles in Troy, and Cliff Booth in Once Upon a Time in Hollywood."
+      "hint": "This Oklahoma actor began with small uncredited roles in 1987, then became a symbol of 1990s Hollywood good looks.",
+      "explanation": "He balanced star status with eccentric character roles and producing Oscar-winning films, extending his relevance far beyond his early image.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0058",
@@ -1267,7 +1666,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Lara Croft in Tomb Raider, Christine in Changeling, and Maleficent in Maleficent. Who is it?",
       "media": {
@@ -1278,8 +1679,13 @@
       "aliases": [
         "angelina jolie"
       ],
-      "hint": "Hint: American star of action and drama films.",
-      "explanation": "Angelina Jolie is known for playing Lara Croft in Tomb Raider, Christine in Changeling, and Maleficent in Maleficent."
+      "hint": "This daughter of actor Jon Voight appeared in her father's film at age seven and later became the biggest female action star of the 2000s.",
+      "explanation": "Her career combines global celebrity status, directing war films, and refugee humanitarian work that changed the image of a Hollywood star.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0059",
@@ -1289,7 +1695,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Vivian in Pretty Woman, Erin in Erin Brockovich, and Anna in Notting Hill. Who is it?",
       "media": {
@@ -1300,8 +1708,13 @@
       "aliases": [
         "julia roberts"
       ],
-      "hint": "Hint: American star of 1990s romantic comedies.",
-      "explanation": "Julia Roberts is known for playing Vivian in Pretty Woman, Erin in Erin Brockovich, and Anna in Notting Hill."
+      "hint": "This American actress with a wide smile was the queen of 1990s romantic comedy with the highest pay for an actress of her time.",
+      "explanation": "She proved women-led films could dominate the global box office, and now chooses projects more selectively in film and limited series.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0060",
@@ -1311,7 +1724,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Red in The Shawshank Redemption, Detective Somerset in Se7en, and narrating March of the Penguins. Who is it?",
       "media": {
@@ -1322,8 +1737,13 @@
       "aliases": [
         "morgan freeman"
       ],
-      "hint": "Hint: American actor with a distinctive voice.",
-      "explanation": "Morgan Freeman is known for playing Red in The Shawshank Redemption, Detective Somerset in Se7en, and narrating March of the Penguins."
+      "hint": "This American actor appeared uncredited as a man on the street in 1964 and only became widely famous in his fifties.",
+      "explanation": "His deep voice became the most recognized narration voice in the world, and his late career is proof of an American character actor's perseverance.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1964
+      }
     },
     {
       "id": "GACT-0061",
@@ -1333,7 +1753,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Travis Bickle in Taxi Driver, Jake LaMotta in Raging Bull, and young Vito in The Godfather Part II. Who is it?",
       "media": {
@@ -1344,8 +1766,13 @@
       "aliases": [
         "robert de niro"
       ],
-      "hint": "Hint: American legend of crime films.",
-      "explanation": "Robert De Niro is known for playing Travis Bickle in Taxi Driver, Jake LaMotta in Raging Bull, and young Vito in The Godfather Part II."
+      "hint": "This New York actor appeared uncredited in a 1965 French film and became a lifelong collaborator of Martin Scorsese.",
+      "explanation": "His total acting method, including gaining and losing dozens of kilograms, defined 1970s American acting and influenced generations of actors after him.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1965
+      }
     },
     {
       "id": "GACT-0062",
@@ -1355,7 +1782,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Michael Corleone in The Godfather, Tony Montana in Scarface, and Frank Slade in Scent of a Woman. Who is it?",
       "media": {
@@ -1366,8 +1795,13 @@
       "aliases": [
         "al pacino"
       ],
-      "hint": "Hint: American legend of crime films.",
-      "explanation": "Al Pacino is known for playing Michael Corleone in The Godfather, Tony Montana in Scarface, and Frank Slade in Scent of a Woman."
+      "hint": "This New York theater actor debuted on television in 1968 and is famous for loud dialogue explosions in his gangster roles.",
+      "explanation": "From a quiet mafioso to a flamboyant drug lord, he is the face of American crime cinema, with theater roots he kept throughout his career.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1968
+      }
     },
     {
       "id": "GACT-0063",
@@ -1377,7 +1811,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Princess Ann in Roman Holiday, Holly Golightly in Breakfast at Tiffany's, and Eliza in My Fair Lady. Who is it?",
       "media": {
@@ -1388,8 +1824,13 @@
       "aliases": [
         "audrey hepburn"
       ],
-      "hint": "Hint: Classic film icon born in Belgium.",
-      "explanation": "Audrey Hepburn is known for playing Princess Ann in Roman Holiday, Holly Golightly in Breakfast at Tiffany's, and Eliza in My Fair Lady."
+      "hint": "This Brussels-born star trained in ballet, survived the Nazi occupation in the Netherlands, and became a timeless fashion icon.",
+      "explanation": "Her elegance defined the image of the modern 1950s woman, and her service as a UNICEF ambassador late in life gave her a legacy beyond film.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1948
+      }
     },
     {
       "id": "GACT-0064",
@@ -1399,7 +1840,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Lorelei in Gentlemen Prefer Blondes, the mysterious woman in The Seven Year Itch, and Sugar in Some Like It Hot. Who is it?",
       "media": {
@@ -1410,8 +1853,13 @@
       "aliases": [
         "marilyn monroe"
       ],
-      "hint": "Hint: Hollywood icon of the 1950s.",
-      "explanation": "Marilyn Monroe is known for playing Lorelei in Gentlemen Prefer Blondes, the mysterious woman in The Seven Year Itch, and Sugar in Some Like It Hot."
+      "hint": "This blonde Hollywood star began as an aircraft factory worker discovered by a photographer, then became a 1950s sex symbol.",
+      "explanation": "Her image far outlasted her short filmography, and modern re-readings see her as a talented comedian who fought the studio system.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1947
+      }
     },
     {
       "id": "GACT-0065",
@@ -1421,7 +1869,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing the cane-carrying tramp in The Tramp, a factory worker in Modern Times, and the dictator in The Great Dictator. Who is it?",
       "media": {
@@ -1432,8 +1882,13 @@
       "aliases": [
         "charlie chaplin"
       ],
-      "hint": "Hint: English silent-film comedian.",
-      "explanation": "Charlie Chaplin is known for playing the cane-carrying tramp in The Tramp, a factory worker in Modern Times, and the dictator in The Great Dictator."
+      "hint": "This English comedian with a cane and square mustache was the first global film star of the silent era.",
+      "explanation": "He wrote, directed, starred in, and composed music for his own films, creating a visual comedy language understood without words worldwide.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1914
+      }
     },
     {
       "id": "GACT-0066",
@@ -1443,7 +1898,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Rick in Casablanca, Sam Spade in The Maltese Falcon, and Captain Queeg in The Caine Mutiny. Who is it?",
       "media": {
@@ -1454,8 +1911,13 @@
       "aliases": [
         "humphrey bogart"
       ],
-      "hint": "Hint: American film noir star of the classic era.",
-      "explanation": "Humphrey Bogart is known for playing Rick in Casablanca, Sam Spade in The Maltese Falcon, and Captain Queeg in The Caine Mutiny."
+      "hint": "This American actor with a weary face spent years as a supporting villain before becoming the most iconic noir hero.",
+      "explanation": "His cynical yet romantic persona defined wartime Hollywood masculinity, and his films remain references of classic American cinema.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1930
+      }
     },
     {
       "id": "GACT-0067",
@@ -1465,7 +1927,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Tracy Lord in The Philadelphia Story, Rose in The African Queen, and Eleanor in The Lion in Winter. Who is it?",
       "media": {
@@ -1476,8 +1940,13 @@
       "aliases": [
         "katharine hepburn"
       ],
-      "hint": "Hint: American actress with four Oscars.",
-      "explanation": "Katharine Hepburn is known for playing Tracy Lord in The Philadelphia Story, Rose in The African Queen, and Eleanor in The Lion in Winter."
+      "hint": "This American actress won four best actress Oscars, an unbroken record, with a six-decade career.",
+      "explanation": "Her independence and androgynous style challenged Hollywood studio norms, and she remains a standard of American actress career endurance.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1932
+      }
     },
     {
       "id": "GACT-0068",
@@ -1487,7 +1956,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Roger Thornhill in North by Northwest, C.K. Dexter Haven in The Philadelphia Story, and John Robie in To Catch a Thief. Who is it?",
       "media": {
@@ -1498,8 +1969,13 @@
       "aliases": [
         "cary grant"
       ],
-      "hint": "Hint: Classic-era star born in England.",
-      "explanation": "Cary Grant is known for playing Roger Thornhill in North by Northwest, C.K. Dexter Haven in The Philadelphia Story, and John Robie in To Catch a Thief."
+      "hint": "This Bristol-born star began as a traveling circus acrobat before becoming the definition of the elegant Hollywood man.",
+      "explanation": "The screwball comedies and Hitchcock thrillers he starred in show a light charm that was the result of hard work, not natural talent alone.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1932
+      }
     },
     {
       "id": "GACT-0069",
@@ -1509,7 +1985,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing George Bailey in It's a Wonderful Life, a photographer in Rear Window, and Scottie in Vertigo. Who is it?",
       "media": {
@@ -1520,8 +1998,13 @@
       "aliases": [
         "james stewart"
       ],
-      "hint": "Hint: American actor of the classic era.",
-      "explanation": "James Stewart is known for playing George Bailey in It's a Wonderful Life, a photographer in Rear Window, and Scottie in Vertigo."
+      "hint": "This American actor was a real bomber pilot in World War II and the face of the honest everyman in classic cinema.",
+      "explanation": "His work with Frank Capra and Alfred Hitchcock shows two sides of America, from small-town idealism to dark postwar obsession.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1935
+      }
     },
     {
       "id": "GACT-0070",
@@ -1531,7 +2014,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Ilsa in Casablanca, Alicia in Notorious, and Anna in Anastasia. Who is it?",
       "media": {
@@ -1542,8 +2027,13 @@
       "aliases": [
         "ingrid bergman"
       ],
-      "hint": "Hint: Swedish actress and classic-era star.",
-      "explanation": "Ingrid Bergman is known for playing Ilsa in Casablanca, Alicia in Notorious, and Anna in Anastasia."
+      "hint": "This Swedish star debuted in her country's films in 1935 and dared to leave Hollywood at peak fame for Italian neorealist films.",
+      "explanation": "Her controversial career decision is now read as artistic courage, and she won her final Oscar in her sixties.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1935
+      }
     },
     {
       "id": "GACT-0071",
@@ -1553,7 +2043,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Cesira in Two Women, Filumena in Marriage Italian Style, and roles in Yesterday, Today and Tomorrow. Who is it?",
       "media": {
@@ -1564,8 +2056,13 @@
       "aliases": [
         "sophia loren"
       ],
-      "hint": "Hint: Legendary Italian actress.",
-      "explanation": "Sophia Loren is known for playing Cesira in Two Women, Filumena in Marriage Italian Style, and roles in Yesterday, Today and Tomorrow."
+      "hint": "This Italian star appeared in a small 1950 film under the name Sofia Lazzaro and became the first foreign actress to win the best actress Oscar for a non-English-language role.",
+      "explanation": "She is the face of postwar Italy to the world, combining star sensuality with common-people roles by Vittorio De Sica.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1950
+      }
     },
     {
       "id": "GACT-0072",
@@ -1575,7 +2072,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing a journalist in La Dolce Vita, a director in 8½, and Domenico in Marriage Italian Style. Who is it?",
       "media": {
@@ -1586,8 +2085,13 @@
       "aliases": [
         "marcello mastroianni"
       ],
-      "hint": "Hint: Legendary Italian actor.",
-      "explanation": "Marcello Mastroianni is known for playing a journalist in La Dolce Vita, a director in 8½, and Domenico in Marriage Italian Style."
+      "hint": "This Italian actor appeared as an uncredited extra at age fourteen and became the face of Federico Fellini's cinema.",
+      "explanation": "His weary and ironic Latin man persona defined 1960s European cinema, far from the stiff Latin lover stereotype.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1939
+      }
     },
     {
       "id": "GACT-0073",
@@ -1597,7 +2101,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Genevieve in The Umbrellas of Cherbourg, Severine in Belle de Jour, and Marion in The Last Metro. Who is it?",
       "media": {
@@ -1608,8 +2114,13 @@
       "aliases": [
         "catherine deneuve"
       ],
-      "hint": "Hint: Legendary French actress.",
-      "explanation": "Catherine Deneuve is known for playing Genevieve in The Umbrellas of Cherbourg, Severine in Belle de Jour, and Marion in The Last Metro."
+      "hint": "This French actress debuted as a teenager in 1957 and became the face of French cinema from colorful musicals to erotic thrillers.",
+      "explanation": "Her cool elegance worked with directors from Jacques Demy to Lars von Trier, making her an enduring French cultural ambassador across generations.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GACT-0074",
@@ -1619,7 +2130,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Maria Elena in Vicky Cristina Barcelona, Raimunda in Volver, and Angelica in Pirates of the Caribbean: On Stranger Tides. Who is it?",
       "media": {
@@ -1631,8 +2144,13 @@
         "penelope cruz",
         "penélope cruz"
       ],
-      "hint": "Hint: Spanish Oscar-winning actress.",
-      "explanation": "Penélope Cruz is known for playing Maria Elena in Vicky Cristina Barcelona, Raimunda in Volver, and Angelica in Pirates of the Caribbean: On Stranger Tides."
+      "hint": "This Spanish actress debuted on television as a teenager in 1991 and became Pedro Almodovar's main muse of the modern era.",
+      "explanation": "She balances Spanish auteur film with mainstream Hollywood and won an Oscar, opening paths for Spanish actresses in the global industry.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1991
+      }
     },
     {
       "id": "GACT-0075",
@@ -1642,7 +2160,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Anton Chigurh in No Country for Old Men, Silva in Skyfall, and Ramon in Biutiful. Who is it?",
       "media": {
@@ -1653,8 +2173,13 @@
       "aliases": [
         "javier bardem"
       ],
-      "hint": "Hint: Spanish Oscar-winning actor.",
-      "explanation": "Javier Bardem is known for playing Anton Chigurh in No Country for Old Men, Silva in Skyfall, and Ramon in Biutiful."
+      "hint": "This Spanish actor from an acting family appeared on television at age five and won an Oscar as a killer with strange hair.",
+      "explanation": "His range from cold villains to broken fathers makes him the most respected Spanish actor in Hollywood, with strong family theater roots.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1974
+      }
     },
     {
       "id": "GACT-0076",
@@ -1664,7 +2189,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Zorro in The Mask of Zorro, voicing Puss in Boots, and a director in Pain and Glory. Who is it?",
       "media": {
@@ -1675,8 +2202,13 @@
       "aliases": [
         "antonio banderas"
       ],
-      "hint": "Hint: Spanish actor who broke into Hollywood.",
-      "explanation": "Antonio Banderas is known for playing Zorro in The Mask of Zorro, voicing Puss in Boots, and a director in Pain and Glory."
+      "hint": "This Spanish actor debuted in a Pedro Almodovar film in 1982 and became Hollywood's Latin lover of the 1990s.",
+      "explanation": "His return to Almodovar in old age with an autobiographical role showed depth behind his early action and romance star image.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0077",
@@ -1686,7 +2218,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Rose in Titanic, Hanna in The Reader, and Clementine in Eternal Sunshine of the Spotless Mind. Who is it?",
       "media": {
@@ -1697,8 +2231,13 @@
       "aliases": [
         "kate winslet"
       ],
-      "hint": "Hint: English Oscar-winning actress.",
-      "explanation": "Kate Winslet is known for playing Rose in Titanic, Hanna in The Reader, and Clementine in Eternal Sunshine of the Spotless Mind."
+      "hint": "This English actress debuted on television at age fifteen and openly refused magazine photo retouching.",
+      "explanation": "From the biggest disaster film to a prestige detective series, she kept a serious acting reputation while becoming a voice on women's body image.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1991
+      }
     },
     {
       "id": "GACT-0078",
@@ -1708,7 +2247,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Mia in La La Land, Bella in Poor Things, and Olive in Easy A. Who is it?",
       "media": {
@@ -1719,8 +2260,13 @@
       "aliases": [
         "emma stone"
       ],
-      "hint": "Hint: American actress with two Oscars.",
-      "explanation": "Emma Stone is known for playing Mia in La La Land, Bella in Poor Things, and Olive in Easy A."
+      "hint": "This American actress debuted on television as Laurie Partridge and won two Oscars before age forty.",
+      "explanation": "Her distinctive improvisational comedy developed into eccentric dramatic roles, and she is now also a producer choosing bold projects.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GACT-0079",
@@ -1730,7 +2276,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Sebastian in La La Land, K in Blade Runner 2049, and Ken in Barbie. Who is it?",
       "media": {
@@ -1741,8 +2289,13 @@
       "aliases": [
         "ryan gosling"
       ],
-      "hint": "Hint: Canadian film star of the 2010s.",
-      "explanation": "Ryan Gosling is known for playing Sebastian in La La Land, K in Blade Runner 2049, and Ken in Barbie."
+      "hint": "This Canadian actor was a Disney Mouseketeer in 1993 alongside future pop stars, then became an indie romance film icon.",
+      "explanation": "He balances quiet arthouse films with musical blockbusters and comedy, keeping an old star mystery in the social media era.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1993
+      }
     },
     {
       "id": "GACT-0080",
@@ -1752,7 +2305,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Natasha Romanoff in The Avengers, Charlotte in Lost in Translation, and voicing Samantha in Her. Who is it?",
       "media": {
@@ -1763,8 +2318,13 @@
       "aliases": [
         "scarlett johansson"
       ],
-      "hint": "Hint: American star of Marvel films.",
-      "explanation": "Scarlett Johansson is known for playing Natasha Romanoff in The Avengers, Charlotte in Lost in Translation, and voicing Samantha in Her."
+      "hint": "This American actress made her film debut as a small child in 1994 and became the highest-grossing actress of all time at the box office.",
+      "explanation": "She combines Sofia Coppola indie films with the biggest superhero franchise, and her pay fight against a studio became an industry precedent.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1994
+      }
     },
     {
       "id": "GACT-0081",
@@ -1774,7 +2334,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Tony Stark in Iron Man, Sherlock Holmes in Sherlock Holmes, and Lewis Strauss in Oppenheimer. Who is it?",
       "media": {
@@ -1785,8 +2347,13 @@
       "aliases": [
         "robert downey jr"
       ],
-      "hint": "Hint: American actor known for a Marvel hero.",
-      "explanation": "Robert Downey Jr. is known for playing Tony Stark in Iron Man, Sherlock Holmes in Sherlock Holmes, and Lewis Strauss in Oppenheimer."
+      "hint": "This American actor made his film debut at age five in his father's film and rose from a drug-ruined career to become a Marvel star.",
+      "explanation": "His comeback is the most famous redemption story in modern Hollywood, and his charisma launched the biggest cinematic universe in film history.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1970
+      }
     },
     {
       "id": "GACT-0082",
@@ -1796,7 +2363,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Harley Quinn in Suicide Squad, Tonya Harding in I, Tonya, and the iconic doll in Barbie. Who is it?",
       "media": {
@@ -1807,8 +2376,13 @@
       "aliases": [
         "margot robbie"
       ],
-      "hint": "Hint: Australian film star of the 2010s.",
-      "explanation": "Margot Robbie is known for playing Harley Quinn in Suicide Squad, Tonya Harding in I, Tonya, and the iconic doll in Barbie."
+      "hint": "This Australian actress debuted on television in 2008 in a crime drama and a soap opera, then produced the highest-grossing doll film.",
+      "explanation": "Her company turned her from star into project power broker, a new example of an actress controlling blockbuster intellectual property.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GACT-0083",
@@ -1818,7 +2392,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Elio in Call Me by Your Name, Paul Atreides in Dune, and Willy Wonka in Wonka. Who is it?",
       "media": {
@@ -1830,8 +2406,13 @@
         "timothee chalamet",
         "timothée chalamet"
       ],
-      "hint": "Hint: Young American-French actor.",
-      "explanation": "Timothée Chalamet is known for playing Elio in Call Me by Your Name, Paul Atreides in Dune, and Willy Wonka in Wonka."
+      "hint": "This American-French actor debuted on television as a teenager in 2009 and became his generation's young film star with two big franchises.",
+      "explanation": "He revived the model of a young film star who sells tickets through auteur films and blockbusters, something rare in the streaming era.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GACT-0084",
@@ -1841,7 +2422,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Rue in the series Euphoria, MJ in Spider-Man, and Chani in Dune. Who is it?",
       "media": {
@@ -1852,8 +2435,13 @@
       "aliases": [
         "zendaya"
       ],
-      "hint": "Hint: American actress starring in series and blockbusters.",
-      "explanation": "Zendaya is known for playing Rue in the series Euphoria, MJ in Spider-Man, and Chani in Dune."
+      "hint": "This Disney Channel star became the youngest actress to win the lead drama Emmy and a fashion icon of her generation.",
+      "explanation": "Her transition from child star to dark adult roles and producing shows mature career control from a very young age.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GACT-0085",
@@ -1863,7 +2451,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Amy March in Little Women, Dani in Midsommar, and Yelena in Black Widow. Who is it?",
       "media": {
@@ -1874,8 +2464,13 @@
       "aliases": [
         "florence pugh"
       ],
-      "hint": "Hint: Young-generation English actress.",
-      "explanation": "Florence Pugh is known for playing Amy March in Little Women, Dani in Midsommar, and Yelena in Black Widow."
+      "hint": "This English actress made her film debut in 2014 and is famous for perfect accents in American and European roles.",
+      "explanation": "Her boldness in folk horror, period drama, and superhero films makes her one of the most sought-after English actresses of her generation.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GACT-0086",
@@ -1885,7 +2480,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Lady Bird in Lady Bird, Jo March in Little Women, and Eilis in Brooklyn. Who is it?",
       "media": {
@@ -1896,8 +2493,13 @@
       "aliases": [
         "saoirse ronan"
       ],
-      "hint": "Hint: Irish-American Oscar-nominated actress.",
-      "explanation": "Saoirse Ronan is known for playing Lady Bird in Lady Bird, Jo March in Little Women, and Eilis in Brooklyn."
+      "hint": "This Irish-American actress debuted on children's television in 2003 and collected Oscar nominations from her teens.",
+      "explanation": "She is the face of the modern coming-of-age film, with consistent women director choices and natural acting that rarely feels forced.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GACT-0087",
@@ -1907,7 +2509,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Daniel Plainview in There Will Be Blood, Abraham Lincoln in Lincoln, and Bill the Butcher in Gangs of New York. Who is it?",
       "media": {
@@ -1918,8 +2522,13 @@
       "aliases": [
         "daniel day lewis"
       ],
-      "hint": "Hint: English actor with three Best Actor Oscars.",
-      "explanation": "Daniel Day-Lewis is known for playing Daniel Plainview in There Will Be Blood, Abraham Lincoln in Lincoln, and Bill the Butcher in Gangs of New York."
+      "hint": "This English actor appeared uncredited as a small child in 1971 and is famous for taking roles only every few years with total preparation.",
+      "explanation": "His extreme immersion method produced three best actor Oscars, and the rarity of his appearances only strengthens his acting legend.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
     },
     {
       "id": "GACT-0088",
@@ -1929,7 +2538,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Arthur Fleck in Joker, Commodus in Gladiator, and Johnny Cash in Walk the Line. Who is it?",
       "media": {
@@ -1940,8 +2551,13 @@
       "aliases": [
         "joaquin phoenix"
       ],
-      "hint": "Hint: American Oscar-winning actor.",
-      "explanation": "Joaquin Phoenix is known for playing Arthur Fleck in Joker, Commodus in Gladiator, and Johnny Cash in Walk the Line."
+      "hint": "This Puerto Rico-born actor debuted on children's television with his brother in 1982 and won an Oscar as Gotham's clown.",
+      "explanation": "His dark and unpredictable role choices make him the boldest character actor in mainstream Hollywood, far from his early child star image.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0089",
@@ -1951,7 +2567,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing the Joker in The Dark Knight, Ennis in Brokeback Mountain, and William Thatcher in A Knight's Tale. Who is it?",
       "media": {
@@ -1962,8 +2580,13 @@
       "aliases": [
         "heath ledger"
       ],
-      "hint": "Hint: Australian actor who died young.",
-      "explanation": "Heath Ledger is known for playing the Joker in The Dark Knight, Ennis in Brokeback Mountain, and William Thatcher in A Knight's Tale."
+      "hint": "This Australian actor debuted on children's television in 1992 and died at age twenty-eight before his final film was released.",
+      "explanation": "His anarchic villain performance changed superhero film standards and his death made him a tragic legend of modern cinema.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1992
+      }
     },
     {
       "id": "GACT-0090",
@@ -1973,7 +2596,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Bruce Wayne in Batman Begins, Trevor in The Machinist, and Dick Cheney in Vice. Who is it?",
       "media": {
@@ -1984,8 +2609,13 @@
       "aliases": [
         "christian bale"
       ],
-      "hint": "Hint: English actor famous for physical transformations.",
-      "explanation": "Christian Bale is known for playing Bruce Wayne in Batman Begins, Trevor in The Machinist, and Dick Cheney in Vice."
+      "hint": "This Welsh actor debuted on television in 1986 and is famous for changing his weight by dozens of kilograms between roles.",
+      "explanation": "His extreme physical transformations and consistent American accent make him often mistaken for an American actor, though he is his generation's most intense British star.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1986
+      }
     },
     {
       "id": "GACT-0091",
@@ -1995,7 +2625,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Wolverine in X-Men, Jean Valjean in Les Miserables, and P.T. Barnum in The Greatest Showman. Who is it?",
       "media": {
@@ -2006,8 +2638,13 @@
       "aliases": [
         "hugh jackman"
       ],
-      "hint": "Hint: Australian star of musicals and action.",
-      "explanation": "Hugh Jackman is known for playing Wolverine in X-Men, Jean Valjean in Les Miserables, and P.T. Barnum in The Greatest Showman."
+      "hint": "This Australian star debuted on television in 1995, trained in dance and musical theater, and held a clawed mutant role for two decades.",
+      "explanation": "He is a rare example of an action star who is also a Broadway-class musical singer, with public warmth strengthening his career endurance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1995
+      }
     },
     {
       "id": "GACT-0092",
@@ -2017,7 +2654,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Neo in The Matrix, a hitman in John Wick, and Jack in Speed. Who is it?",
       "media": {
@@ -2028,8 +2667,13 @@
       "aliases": [
         "keanu reeves"
       ],
-      "hint": "Hint: Canadian action film star.",
-      "explanation": "Keanu Reeves is known for playing Neo in The Matrix, a hitman in John Wick, and Jack in Speed."
+      "hint": "This Beirut-born actor of Hawaiian and Chinese descent debuted on Canadian television in 1984 and is famous for great humility off screen.",
+      "explanation": "His two action franchises two decades apart show rare star endurance, and his kind image became an internet culture phenomenon.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0093",
@@ -2039,7 +2683,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "This performer is known for playing Agent J in Men in Black, a boxer in Ali, and a homeless father in The Pursuit of Happyness. Who is it?",
       "media": {
@@ -2050,8 +2696,13 @@
       "aliases": [
         "will smith"
       ],
-      "hint": "Hint: American actor and rapper.",
-      "explanation": "Will Smith is known for playing Agent J in Men in Black, a boxer in Ali, and a homeless father in The Pursuit of Happyness."
+      "hint": "This Philadelphia rapper became a sitcom star in 1990 and Hollywood's summer box office king of the 1990s.",
+      "explanation": "He proved a Black star could lead global blockbusters in every genre, though the 2022 Oscar incident drastically changed his public image.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1990
+      }
     },
     {
       "id": "GACT-0094",
@@ -2061,7 +2712,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Jules in Pulp Fiction, Nick Fury in The Avengers, and Stephen in Django Unchained. Who is it?",
       "media": {
@@ -2072,8 +2725,13 @@
       "aliases": [
         "samuel l jackson"
       ],
-      "hint": "Hint: American actor frequent in Quentin Tarantino films.",
-      "explanation": "Samuel L. Jackson is known for playing Jules in Pulp Fiction, Nick Fury in The Avengers, and Stephen in Django Unchained."
+      "hint": "This American actor made his film debut in 1972, fought addiction, and became the highest-grossing actor of all time at the box office.",
+      "explanation": "His collaborations with Quentin Tarantino and presence in the biggest franchises make him a face of American popular cinema across three decades.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1972
+      }
     },
     {
       "id": "GACT-0095",
@@ -2083,7 +2741,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "This performer is known for playing Celie in The Color Purple, Oda Mae in Ghost, and voicing Shenzi in The Lion King. Who is it?",
       "media": {
@@ -2094,8 +2754,13 @@
       "aliases": [
         "whoopi goldberg"
       ],
-      "hint": "Hint: American actress and comedian with an EGOT.",
-      "explanation": "Whoopi Goldberg is known for playing Celie in The Color Purple, Oda Mae in Ghost, and voicing Shenzi in The Lion King."
+      "hint": "This American comedian is one of the few EGOT-winning artists and is famous for dreadlocks and having no eyebrows.",
+      "explanation": "From solo stand-up to science fiction series, she opened paths for Black women comedians in Hollywood and American television.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0096",
@@ -2105,7 +2770,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "This performer is known for playing Virgil Tibbs in In the Heat of the Night, a teacher in To Sir, with Love, and Homer Smith in Lilies of the Field. Who is it?",
       "media": {
@@ -2116,8 +2783,13 @@
       "aliases": [
         "sidney poitier"
       ],
-      "hint": "Hint: Pioneering American Oscar-winning actor.",
-      "explanation": "Sidney Poitier is known for playing Virgil Tibbs in In the Heat of the Night, a teacher in To Sir, with Love, and Homer Smith in Lilies of the Field."
+      "hint": "This Miami-born actor raised in the Bahamas was the first Black actor to win the best actor Oscar.",
+      "explanation": "He broke Hollywood racial barriers with deliberate dignity, then became a civil rights activist and respected ambassador into his nineties.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1950
+      }
     },
     {
       "id": "GACT-0097",
@@ -2127,7 +2799,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Diana Prince in Wonder Woman, Gisele in Fast & Furious, and Rachel in Heart of Stone. Who is it?",
       "media": {
@@ -2138,8 +2812,13 @@
       "aliases": [
         "gal gadot"
       ],
-      "hint": "Hint: Israeli superhero film star.",
-      "explanation": "Gal Gadot is known for playing Diana Prince in Wonder Woman, Gisele in Fast & Furious, and Rachel in Heart of Stone."
+      "hint": "This former Miss Israel and IDF soldier debuted on her country's television in 2007 before becoming the most iconic female superhero.",
+      "explanation": "Her success proved female superhero films could lead the global box office, and she is now also a mainstream project producer.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GACT-0098",
@@ -2149,7 +2828,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing the god of thunder in Thor, the huntsman in Snow White and the Huntsman, and Tyler Rake in Extraction. Who is it?",
       "media": {
@@ -2160,8 +2841,13 @@
       "aliases": [
         "chris hemsworth"
       ],
-      "hint": "Hint: Australian Marvel film star.",
-      "explanation": "Chris Hemsworth is known for playing the god of thunder in Thor, the huntsman in Snow White and the Huntsman, and Tyler Rake in Extraction."
+      "hint": "This Australian actor debuted on teen television in 2002 as King Arthur and in soap operas, before becoming Marvel's god of thunder.",
+      "explanation": "His unexpected physical comedy extended his superhero franchise's life, and he built a global fitness brand outside film.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0099",
@@ -2171,7 +2857,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "This performer is known for playing Patsey in 12 Years a Slave, Nakia in Black Panther, and Adelaide in Us. Who is it?",
       "media": {
@@ -2182,8 +2870,13 @@
       "aliases": [
         "lupita nyong o"
       ],
-      "hint": "Hint: Kenyan-Mexican Oscar-winning actress.",
-      "explanation": "Lupita Nyong'o is known for playing Patsey in 12 Years a Slave, Nakia in Black Panther, and Adelaide in Us."
+      "hint": "This Kenyan-Mexican actress made her acting debut in a 2008 short film and won an Oscar from her first feature film.",
+      "explanation": "Her role choices and red carpet style make her a modern African cultural icon, with children's writing expanding her influence.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GACT-0100",
@@ -2193,7 +2886,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "This performer is known for playing Joel in the series The Last of Us, the Mandalorian in The Mandalorian, and Oberyn in Game of Thrones. Who is it?",
       "media": {
@@ -2204,8 +2899,1480 @@
       "aliases": [
         "pedro pascal"
       ],
-      "hint": "Hint: Chilean-American star of popular series.",
-      "explanation": "Pedro Pascal is known for playing Joel in the series The Last of Us, the Mandalorian in The Mandalorian, and Oberyn in Game of Thrones."
+      "hint": "This Santiago-born actor spent years as a guest performer on American television from 1999 before breaking through in his late thirties.",
+      "explanation": "His late success in prestige series made him the face of the protective father in the streaming era and an example of immigrant actor perseverance in Hollywood.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GACT-0101",
+      "no": 101,
+      "concept": "actor:rano-karno",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as Doel in Si Doel Anak Sekolahan, Galih in Gita Cinta dari SMA, and Giyon in Taksi. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Rano Karno",
+      "aliases": [
+        "rano karno"
+      ],
+      "hint": "He is the son of actor Sukarno M. Noor and later also became known as a politician in Banten.",
+      "explanation": "His career from child actor onward made him one of the most enduring faces of Indonesian film and television, above all through the Betawi character he played for decades.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1971
+      }
+    },
+    {
+      "id": "GACT-0102",
+      "no": 102,
+      "concept": "actor:deddy-mizwar",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known for the film Nagabonar, the film Opera Jakarta, and the series Para Pencari Tuhan. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Deddy Mizwar",
+      "aliases": [
+        "deddy mizwar"
+      ],
+      "hint": "He once served as Vice Governor of West Java alongside his long acting career.",
+      "explanation": "He is among Indonesia's most respected actors, with multiple Citra Awards and roles spanning feature films and religious television series.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1974
+      }
+    },
+    {
+      "id": "GACT-0103",
+      "no": 103,
+      "concept": "actor:bruce-lee",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as Kato in the series The Green Hornet, Tang Lung in The Way of the Dragon, and Lee in Enter the Dragon. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Bruce Lee",
+      "aliases": [
+        "bruce lee",
+        "lee jun-fan"
+      ],
+      "hint": "He founded the martial art Jeet Kune Do and died young in 1973.",
+      "explanation": "He turned martial arts film into a global phenomenon and opened the door for Asian action stars in Hollywood, despite a very short adult career.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1941
+      }
+    },
+    {
+      "id": "GACT-0104",
+      "no": 104,
+      "concept": "actor:andy-lau",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as Yang Guo in the series The Return of the Condor Heroes, Knife in God of Gamblers, and Lau Kin-ming in Infernal Affairs. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Andy Lau",
+      "aliases": [
+        "andy lau",
+        "lau tak-wah"
+      ],
+      "hint": "He is one of the Four Heavenly Kings of Hong Kong Cantopop.",
+      "explanation": "He has remained a top Hong Kong star for over four decades, balancing film and television acting with a major singing career.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1981
+      }
+    },
+    {
+      "id": "GACT-0105",
+      "no": 105,
+      "concept": "actor:kamal-haasan",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as Velu in Nayakan, Saket Ram in Hey Ram, and Senapathy in Indian. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kamal Haasan",
+      "aliases": [
+        "kamal haasan",
+        "kamal hassan"
+      ],
+      "hint": "His career spans Tamil, Hindi, Telugu, Malayalam, and Kannada cinema since his days as a child actor.",
+      "explanation": "He is known as an Indian actor willing to take experimental roles, including playing many characters at once in a single film.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1960
+      }
+    },
+    {
+      "id": "GACT-0106",
+      "no": 106,
+      "concept": "actor:sean-connery",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as James Bond in Dr. No, Jim Malone in The Untouchables, and Henry Jones in Indiana Jones and the Last Crusade. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Sean Connery",
+      "aliases": [
+        "sean connery"
+      ],
+      "hint": "This Scottish actor was the first to play agent 007 in an official feature film.",
+      "explanation": "He defined the screen image of the British spy and remained a leading star for four decades, from action films to Oscar-winning drama.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1956
+      }
+    },
+    {
+      "id": "GACT-0107",
+      "no": 107,
+      "concept": "actor:clint-eastwood",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as Rowdy Yates in the series Rawhide, the Man with No Name in the Dollars trilogy, and Harry Callahan in Dirty Harry. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Clint Eastwood",
+      "aliases": [
+        "clint eastwood"
+      ],
+      "hint": "Later in life he won Oscars as a director for Unforgiven and Million Dollar Baby.",
+      "explanation": "He shaped Hollywood's archetypes of the cowboy and the tough cop, then built an equally influential directing career.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1955
+      }
+    },
+    {
+      "id": "GACT-0108",
+      "no": 108,
+      "concept": "actor:judi-dench",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as M in the James Bond films, Queen Victoria in Mrs Brown, and Jean Pargetter in the series As Time Goes By. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Judi Dench",
+      "aliases": [
+        "judi dench"
+      ],
+      "hint": "She won an Oscar for a very brief appearance as Queen Elizabeth I in Shakespeare in Love.",
+      "explanation": "She is one of Britain's most respected actresses, with a Shakespeare stage career running alongside her film and television success.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1959
+      }
+    },
+    {
+      "id": "GACT-0109",
+      "no": 109,
+      "concept": "actor:robin-williams",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as Mork in the series Mork & Mindy, John Keating in Dead Poets Society, and the voice of the Genie in Aladdin. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Robin Williams",
+      "aliases": [
+        "robin williams"
+      ],
+      "hint": "He won an Oscar for playing a therapist in Good Will Hunting.",
+      "explanation": "His improvisational comic energy and ability to shift into serious drama made him one of the most beloved entertainers of his generation.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1977
+      }
+    },
+    {
+      "id": "GACT-0110",
+      "no": 110,
+      "concept": "actor:mieke-wijaya",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known as Nana in Tiga Dara, the lead of Gadis Kerudung Putih, and the mother in Ayat-Ayat Cinta. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Mieke Wijaya",
+      "aliases": [
+        "mieke wijaya",
+        "mieke widjaja"
+      ],
+      "hint": "She won three Citra Awards over a film career spanning more than five decades.",
+      "explanation": "She was a major star of early Indonesian cinema who stayed active into old age, linking the Perfini generation with today's audiences.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1955
+      }
+    },
+    {
+      "id": "GACT-0111",
+      "no": 111,
+      "concept": "actor:chitra-dewi",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known for Tamu Agung, as Nunung in Tiga Dara, and for Pedjuang. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Chitra Dewi",
+      "aliases": [
+        "chitra dewi"
+      ],
+      "hint": "She founded her own film company and was among the early Indonesian actresses to move into directing.",
+      "explanation": "She was an important face of 1950s Indonesian cinema and a pioneer for women behind the camera in her era.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1955
+      }
+    },
+    {
+      "id": "GACT-0112",
+      "no": 112,
+      "concept": "actor:setsuko-hara",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known as Noriko in Late Spring, Noriko in Tokyo Story, and Akiko in Late Autumn. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Setsuko Hara",
+      "aliases": [
+        "setsuko hara"
+      ],
+      "hint": "She retired from the screen in the early 1960s and almost never appeared in public afterward.",
+      "explanation": "Her collaboration with director Yasujiro Ozu produced some of the most admired portraits of Japanese family life in film history.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1935
+      }
+    },
+    {
+      "id": "GACT-0113",
+      "no": 113,
+      "concept": "actor:sridevi",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known as Seema in Mr. India, Chandni in Chandni, and Shashi in English Vinglish. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Sridevi",
+      "aliases": [
+        "sridevi"
+      ],
+      "hint": "She debuted as a child actress at age four and worked in five Indian film languages.",
+      "explanation": "She was one of Indian cinema's biggest female stars, combining dance, comedy, and drama over more than five decades.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1967
+      }
+    },
+    {
+      "id": "GACT-0114",
+      "no": 114,
+      "concept": "actor:soumitra-chatterjee",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known as Apu in Apur Sansar, Amal in Charulata, and Feluda in Sonar Kella. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Soumitra Chatterjee",
+      "aliases": [
+        "soumitra chatterjee"
+      ],
+      "hint": "He was director Satyajit Ray's most loyal collaborator, appearing in fourteen of his films.",
+      "explanation": "He was an icon of Bengali cinema whose career stretched from the Ray era into the 21st century without losing artistic stature.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1959
+      }
+    },
+    {
+      "id": "GACT-0115",
+      "no": 115,
+      "concept": "actor:bette-davis",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known as Julie in Jezebel, Margo Channing in All About Eve, and Baby Jane in What Ever Happened to Baby Jane?. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Bette Davis",
+      "aliases": [
+        "bette davis"
+      ],
+      "hint": "Her famous eyes were immortalized in a 1981 Kim Carnes pop song.",
+      "explanation": "She defined strong, complicated women's roles in studio-era Hollywood, winning two Best Actress Oscars.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1931
+      }
+    },
+    {
+      "id": "GACT-0116",
+      "no": 116,
+      "concept": "actor:marlon-brando",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known as Stanley Kowalski in A Streetcar Named Desire, Terry Malloy in On the Waterfront, and Vito Corleone in The Godfather. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Marlon Brando",
+      "aliases": [
+        "marlon brando"
+      ],
+      "hint": "He refused the Oscar for his mafia role in 1973 to protest Hollywood's treatment of Native Americans.",
+      "explanation": "His naturalistic method acting changed the standard for American film performance for generations after him.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1949
+      }
+    },
+    {
+      "id": "GACT-0117",
+      "no": 117,
+      "concept": "actor:elizabeth-taylor",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "This performer is known as Velvet Brown in National Velvet, Maggie in Cat on a Hot Tin Roof, and Cleopatra in Cleopatra. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Elizabeth Taylor",
+      "aliases": [
+        "elizabeth taylor",
+        "liz taylor"
+      ],
+      "hint": "She was famous for her violet eyes and became a major AIDS fundraising activist late in life.",
+      "explanation": "She was a child star who became a top adult star, with two Oscars and global fame lasting decades.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1942
+      }
+    },
+    {
+      "id": "GACT-0118",
+      "no": 118,
+      "concept": "actor:nani-widjaja",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known for the series Gara-Gara, as Emak in Bajaj Bajuri, and for Tukang Bubur Naik Haji. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Nani Widjaja",
+      "aliases": [
+        "nani widjaja",
+        "nani wijaya"
+      ],
+      "hint": "She won two Citra Awards as a supporting actress before becoming a very familiar soap opera face.",
+      "explanation": "Her career linked 1960s Indonesian film with popular soap operas, making her the best-known mother and grandmother figure on Indonesian television.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1960
+      }
+    },
+    {
+      "id": "GACT-0119",
+      "no": 119,
+      "concept": "actor:kim-hye-ja",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "This performer is known for the series Country Diaries, the series What Is Love?, and the series The Light in Your Eyes. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kim Hye-ja",
+      "aliases": [
+        "kim hye-ja",
+        "kim hye ja"
+      ],
+      "hint": "She played a mother fiercely defending her son in Bong Joon-ho's film Mother.",
+      "explanation": "She is called South Korea's national mother for her maternal television roles over more than five decades.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1963
+      }
+    },
+    {
+      "id": "GACT-0120",
+      "no": 120,
+      "concept": "actor:takuya-kimura",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "This performer is known as Sena in Long Vacation, Teppei in Love Generation, and Kohei Kuryu in Hero. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Takuya Kimura",
+      "aliases": [
+        "takuya kimura",
+        "kimutaku"
+      ],
+      "hint": "He was a member of the idol group SMAP and among Japan's most popular television stars of the 1990s.",
+      "explanation": "His 1990s series earned some of the highest ratings in Japanese television history and shaped Asian drama culture.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GACT-0121",
+      "no": 121,
+      "concept": "actor:lucille-ball",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "This performer is known as Lucy Ricardo in I Love Lucy, Lucy Carmichael in The Lucy Show, and Lucy Carter in Here's Lucy. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Lucille Ball",
+      "aliases": [
+        "lucille ball"
+      ],
+      "hint": "With her husband Desi Arnaz she founded the Desilu studio that produced Star Trek and Mission: Impossible.",
+      "explanation": "She pioneered the television sitcom and was one of the first women to run a major American television studio.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1933
+      }
+    },
+    {
+      "id": "GACT-0122",
+      "no": 122,
+      "concept": "actor:betty-white",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "This performer is known as Sue Ann Nivens in The Mary Tyler Moore Show, Rose Nylund in The Golden Girls, and Elka Ostrovsky in Hot in Cleveland. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Betty White",
+      "aliases": [
+        "betty white"
+      ],
+      "hint": "Her television career spanned more than eight decades, from the experimental TV era to age 99.",
+      "explanation": "She was one of American television's most enduring entertainers, staying popular in sitcoms into the last decade of her life.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1939
+      }
+    },
+    {
+      "id": "GACT-0123",
+      "no": 123,
+      "concept": "actor:william-shatner",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "This performer is known as James T. Kirk in Star Trek, T.J. Hooker in T.J. Hooker, and Denny Crane in Boston Legal. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "William Shatner",
+      "aliases": [
+        "william shatner"
+      ],
+      "hint": "In 2021 he flew to the edge of space on a Blue Origin rocket at age 90.",
+      "explanation": "His starship captain role became a science fiction icon, and he reinvented himself as a legal comedy star in old age.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1951
+      }
+    },
+    {
+      "id": "GACT-0124",
+      "no": 124,
+      "concept": "actor:courteney-cox",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "This performer is known as Lauren Miller in Family Ties, Monica Geller in Friends, and Jules Cobb in Cougar Town. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Courteney Cox",
+      "aliases": [
+        "courteney cox"
+      ],
+      "hint": "She also played reporter Gale Weathers in the Scream horror film franchise.",
+      "explanation": "She is one of American sitcom's best-known faces thanks to a decade playing a perfectionist New York chef.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1984
+      }
+    },
+    {
+      "id": "GACT-0125",
+      "no": 125,
+      "concept": "actor:angela-lansbury",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "This performer is known as Jessica Fletcher in Murder, She Wrote, the voice of Mrs. Potts in Beauty and the Beast, and Eleanor Iselin in The Manchurian Candidate. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Angela Lansbury",
+      "aliases": [
+        "angela lansbury"
+      ],
+      "hint": "She received an honorary Oscar after a screen career spanning almost eight decades.",
+      "explanation": "She moved seamlessly from film noir and Broadway musicals to becoming television's most beloved detective in her sixties.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1944
+      }
+    },
+    {
+      "id": "GACT-0126",
+      "no": 126,
+      "concept": "actor:abimana-aryasatya",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Dono in Warkop DKI Reborn, Sancaka in Gundala, and Alex in the series Serigala Terakhir. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Abimana Aryasatya",
+      "aliases": [
+        "abimana aryasatya"
+      ],
+      "hint": "He began his career under the name Robertino before changing his stage name in 2011.",
+      "explanation": "His career comeback in the 2010s made him one of Indonesian film's leading actors, from popular comedy to a local superhero.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GACT-0127",
+      "no": 127,
+      "concept": "actor:arifin-putra",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Daniel in the series Kisah Kasih di Sekolah, Adam in Macabre, and Uco in The Raid 2. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Arifin Putra",
+      "aliases": [
+        "arifin putra"
+      ],
+      "hint": "He is of mixed Indonesian and German heritage and appeared in the HBO Asia series Halfworlds.",
+      "explanation": "He transformed from a teen soap idol into a character actor trusted by internationally acclaimed Indonesian action and horror films.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GACT-0128",
+      "no": 128,
+      "concept": "actor:kim-tae-ri",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Sook-hee in The Handmaiden, Go Ae-shin in the series Mr. Sunshine, and Na Hee-do in the series Twenty-Five Twenty-One. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kim Tae-ri",
+      "aliases": [
+        "kim tae-ri",
+        "kim tae ri"
+      ],
+      "hint": "Her feature film debut was in a Park Chan-wook work that premiered at Cannes.",
+      "explanation": "She is among the most praised new-generation Korean actresses for choosing varied film and drama roles from the start of her career.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2015
+      }
+    },
+    {
+      "id": "GACT-0129",
+      "no": 129,
+      "concept": "actor:park-seo-joon",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Lee Young-joon in the series What's Wrong with Secretary Kim, Park Sae-ro-yi in the series Itaewon Class, and Yan in the film The Marvels. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Park Seo-joon",
+      "aliases": [
+        "park seo-joon",
+        "park seo jun"
+      ],
+      "hint": "He made a cameo as Min-hyuk in the film Parasite.",
+      "explanation": "He is one of Korea's most bankable actors in romantic and action dramas, with a huge audience across Asia.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GACT-0130",
+      "no": 130,
+      "concept": "actor:samantha-ruth-prabhu",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Jessie in Ye Maaya Chesave, Raji in the series The Family Man, and Nadia in the series Citadel: Honey Bunny. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Samantha Ruth Prabhu",
+      "aliases": [
+        "samantha ruth prabhu",
+        "samantha"
+      ],
+      "hint": "She is a major Telugu and Tamil cinema star who has spoken openly about living with an autoimmune condition.",
+      "explanation": "She balances South Indian film stardom with Hindi-language action series roles that widen her audience.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GACT-0131",
+      "no": 131,
+      "concept": "actor:daniel-craig",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as James Bond in Casino Royale, Benoit Blanc in Knives Out, and Geordie in the series Our Friends in the North. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Daniel Craig",
+      "aliases": [
+        "daniel craig"
+      ],
+      "hint": "He played agent 007 in five films before retiring from the role with No Time to Die.",
+      "explanation": "He renewed the British spy's image into something rougher and more emotional, then found a new franchise as an eccentric detective.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1992
+      }
+    },
+    {
+      "id": "GACT-0132",
+      "no": 132,
+      "concept": "actor:bryan-cranston",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Hal in the series Malcolm in the Middle, Walter White in the series Breaking Bad, and Jack O'Donnell in the film Argo. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Bryan Cranston",
+      "aliases": [
+        "bryan cranston"
+      ],
+      "hint": "He won four Lead Actor in a Drama Emmys for playing a chemistry teacher turned drug kingpin.",
+      "explanation": "His transformation from sitcom comedian into television's most famous antihero shows a rare acting range.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1980
+      }
+    },
+    {
+      "id": "GACT-0133",
+      "no": 133,
+      "concept": "actor:olivia-colman",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Sophie in the series Peep Show, Queen Anne in the film The Favourite, and Queen Elizabeth II in the series The Crown. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Olivia Colman",
+      "aliases": [
+        "olivia colman"
+      ],
+      "hint": "She won an Oscar for playing a fragile, manipulative 18th-century English queen.",
+      "explanation": "She rose from British sketch comedy to become one of the most sought-after character actresses in world film and television.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2000
+      }
+    },
+    {
+      "id": "GACT-0134",
+      "no": 134,
+      "concept": "actor:anya-taylor-joy",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "This performer is known as Thomasin in the film The Witch, Beth Harmon in the series The Queen's Gambit, and Furiosa in the film Furiosa: A Mad Max Saga. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Anya Taylor-Joy",
+      "aliases": [
+        "anya taylor-joy",
+        "anya taylor joy"
+      ],
+      "hint": "She was born in Miami, raised in Argentina and London, and speaks fluent Spanish.",
+      "explanation": "Her chess prodigy role made her a global star, extending a reputation built on horror films and period dramas.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2014
+      }
+    },
+    {
+      "id": "GACT-0135",
+      "no": 135,
+      "concept": "actor:yayan-ruhian",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Eric in Merantau, Mad Dog in The Raid, and Shinobi in John Wick: Chapter 3. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Yayan Ruhian",
+      "aliases": [
+        "yayan ruhian"
+      ],
+      "hint": "He is a pencak silat practitioner who also choreographs fights for Indonesian action films seen worldwide.",
+      "explanation": "He brought pencak silat to the global action film stage, from Jakarta to Hollywood franchises.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GACT-0136",
+      "no": 136,
+      "concept": "actor:prisia-nasution",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Srintil in Sang Penari, Butet Manurung in Sokola Rimba, and Iriana in Jokowi. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Prisia Nasution",
+      "aliases": [
+        "prisia nasution"
+      ],
+      "hint": "She once practiced pencak silat and won a Citra Award for her first leading role.",
+      "explanation": "She is known for choosing strong Indonesian women's roles rooted in true stories and literature.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GACT-0137",
+      "no": 137,
+      "concept": "actor:laura-basuki",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Delia in 3 Hati Dua Dunia, Satu Cinta, Hanum in Republik Twitter, and Nana in Before, Now & Then. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Laura Basuki",
+      "aliases": [
+        "laura basuki"
+      ],
+      "hint": "She won a Berlinale Silver Bear for a supporting performance in a Kamila Andini film.",
+      "explanation": "She is among the Indonesian actresses most recognized by international festivals, with quiet, powerful roles.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GACT-0138",
+      "no": 138,
+      "concept": "actor:ranveer-singh",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Bittoo in Band Baaja Baaraat, Alauddin Khilji in Padmaavat, and Murad in Gully Boy. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Ranveer Singh",
+      "aliases": [
+        "ranveer singh"
+      ],
+      "hint": "His stage energy and flamboyant fashion sense are trademarks of this Bollywood star.",
+      "explanation": "He is among the most versatile new-generation Hindi actors, shifting from romantic comedy to historical villain and street rapper.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GACT-0139",
+      "no": 139,
+      "concept": "actor:fahadh-faasil",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Mahesh in Maheshinte Prathikaaram, Prasad in Thondimuthalum Driksakshiyum, and Bhanwar Singh in Pushpa. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Fahadh Faasil",
+      "aliases": [
+        "fahadh faasil"
+      ],
+      "hint": "He is a leading face of modern Malayalam cinema's revival and the son of director Fazil.",
+      "explanation": "His subtle, unpredictable acting makes him the most praised actor from today's Malayalam film industry.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
+    },
+    {
+      "id": "GACT-0140",
+      "no": 140,
+      "concept": "actor:suzu-hirose",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Suzu Asano in Our Little Sister, Chihaya Ayase in Chihayafuru, and Kaori Miyazono in Your Lie in April. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Suzu Hirose",
+      "aliases": [
+        "suzu hirose",
+        "hirose suzu"
+      ],
+      "hint": "She began her career as a model for Japan's Seventeen magazine alongside her sister Alice.",
+      "explanation": "She is among Japan's best-known young actresses, starring in manga adaptations and a Kore-eda family drama.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
+    },
+    {
+      "id": "GACT-0141",
+      "no": 141,
+      "concept": "actor:tom-holland",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Lucas in The Impossible, Peter Parker in Spider-Man: Homecoming, and Nathan Drake in Uncharted. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Tom Holland",
+      "aliases": [
+        "tom holland"
+      ],
+      "hint": "He began his stage career as Billy Elliot in the West End musical while still a child.",
+      "explanation": "He became the world's most popular teenage superhero face after a dramatic debut as a tsunami survivor.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
+    },
+    {
+      "id": "GACT-0142",
+      "no": 142,
+      "concept": "actor:barry-keoghan",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "This performer is known as Martin in The Killing of a Sacred Deer, Dominic in The Banshees of Inisherin, and Oliver in Saltburn. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Barry Keoghan",
+      "aliases": [
+        "barry keoghan"
+      ],
+      "hint": "This Irish actor grew up in Dublin foster care before being discovered through an open audition.",
+      "explanation": "He is known for unsettling, unpredictable characters, taking him from independent film to an Oscar nomination.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GACT-0143",
+      "no": 143,
+      "concept": "actor:natasha-wilona",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as Cherry in Yang Masih di Bawah Umur, Reva in Anak Jalanan, and Laras in Siapa Takut Jatuh Cinta. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Natasha Wilona",
+      "aliases": [
+        "natasha wilona"
+      ],
+      "hint": "She made her screen debut as young Reina in the film Summer Breeze before becoming a teen soap star.",
+      "explanation": "She is among the most popular Indonesian soap actresses of her generation, leading a string of high-rated teen series.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GACT-0144",
+      "no": 144,
+      "concept": "actor:iu",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as Kim Pil-sook in Dream High, Jang Man-wol in Hotel del Luna, and Oh Ae-sun in When Life Gives You Tangerines. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "IU",
+      "aliases": [
+        "iu",
+        "lee ji-eun",
+        "lee jieun"
+      ],
+      "hint": "She is a Korean singer-songwriter whose albums repeatedly top her country's charts.",
+      "explanation": "She balances a top Korean music career with drama roles that earn growing critical recognition.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GACT-0145",
+      "no": 145,
+      "concept": "actor:kim-soo-hyun",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as Song Sam-dong in Dream High, Do Min-joon in My Love from the Star, and Baek Hyun-woo in Queen of Tears. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kim Soo-hyun",
+      "aliases": [
+        "kim soo-hyun",
+        "kim soo hyun"
+      ],
+      "hint": "His alien professor role sparked a huge Korean drama craze in China in 2014.",
+      "explanation": "He is among Korea's highest-paid and highest-rated television actors, leading hits in every decade of his career.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2007
+      }
+    },
+    {
+      "id": "GACT-0146",
+      "no": 146,
+      "concept": "actor:song-hye-kyo",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as Yoon Eun-seo in Autumn in My Heart, Kang Mo-yeon in Descendants of the Sun, and Moon Dong-eun in The Glory. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Song Hye-kyo",
+      "aliases": [
+        "song hye-kyo",
+        "song hye kyo"
+      ],
+      "hint": "She entered show business after winning a school uniform model contest at age fourteen.",
+      "explanation": "She has been a face of the Korean Wave since the early 2000s and still leads hit dramas two decades later.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 1996
+      }
+    },
+    {
+      "id": "GACT-0147",
+      "no": 147,
+      "concept": "actor:millie-bobby-brown",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as Eleven in Stranger Things, Madison in Intruders, and young Alice in Once Upon a Time in Wonderland. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Millie Bobby Brown",
+      "aliases": [
+        "millie bobby brown"
+      ],
+      "hint": "She also stars in the Enola Holmes films as Sherlock Holmes's teenage detective sister.",
+      "explanation": "Her role as a girl with psychic powers made her one of the most famous child stars of the streaming era.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2013
+      }
+    },
+    {
+      "id": "GACT-0148",
+      "no": 148,
+      "concept": "actor:jenna-ortega",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as young Jane in Jane the Virgin, Harley Diaz in Stuck in the Middle, and Wednesday Addams in Wednesday. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Jenna Ortega",
+      "aliases": [
+        "jenna ortega"
+      ],
+      "hint": "Her solo dance in the Netflix series about the Addams family became a global trend in 2022.",
+      "explanation": "She moved from Disney Channel star to a horror and dark comedy icon of the streaming generation.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2012
+      }
+    },
+    {
+      "id": "GACT-0149",
+      "no": 149,
+      "concept": "actor:kit-harington",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as Jon Snow in Game of Thrones, Robert Catesby in Gunpowder, and Henry Muck in Industry. Who is he?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kit Harington",
+      "aliases": [
+        "kit harington"
+      ],
+      "hint": "His television debut was as the lead of an HBO fantasy he played for eight seasons.",
+      "explanation": "His role as the bastard of Winterfell made him one of the world's best-known television faces of the 2010s.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GACT-0150",
+      "no": 150,
+      "concept": "actor:emilia-clarke",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "This performer is known as Daenerys Targaryen in Game of Thrones, G'iah in Secret Invasion, and Saskia in the series Doctors. Who is she?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Emilia Clarke",
+      "aliases": [
+        "emilia clarke"
+      ],
+      "hint": "She has spoken openly about two brain aneurysms she survived while starring in the HBO fantasy series.",
+      "explanation": "Her mother of dragons role made her a global star and one of the decade's most influential television actresses.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2009
+      }
     }
   ]
 }

@@ -23,6 +23,12 @@ into one score. No single signal decides alone:
    Different numbers in the prompt lower the score, because templated
    items with different numbers are usually different items.
 
+The embedded text is built from category, prompt, answer, tags, and
+selected media or code fields. `hint` and `explanation` are not
+indexed, so editing only those fields does not require a rebuild.
+Adding items or changing prompt, answer, tags, category, or indexed
+media fields does require one.
+
 The indexes live in `vectors/` as int8-quantized embeddings, one row
 per item, with `vectors/manifest.json` recording the models, files,
 and the item id and concept of every row. Exact search over int8

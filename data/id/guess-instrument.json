@@ -1,7 +1,7 @@
 {
   "locale": "id",
   "category": "guess-instrument",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "count": 100,
   "items": [
     {
@@ -23,8 +23,8 @@
       "aliases": [
         "gitar"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Gitar: Jenis standarnya memiliki enam dawai dan dimainkan dengan dipetik atau digenjreng."
+      "hint": "Satu tangan menekan dawai pada fret logam sementara tangan lain memetik di atas lubang suara.",
+      "explanation": "Gitar adalah alat musik dawai petik dengan leher berfret dan badan resonansi, dipakai untuk melodi, akor, dan iringan di banyak genre populer dan klasik."
     },
     {
       "id": "GINST-0002",
@@ -45,8 +45,8 @@
       "aliases": [
         "piano"
       ],
-      "hint": "Namanya diawali huruf P.",
-      "explanation": "Piano: Tuts hitam putihnya menggerakkan palu kecil yang memukul dawai di dalam kotak besar."
+      "hint": "Pedal kanannya memperpanjang resonansi dawai sesudah tuts dilepas.",
+      "explanation": "Pada piano, tuts menggerakkan palu berlapis felt yang memukul dawai baja, sehingga pemain bisa mengendalikan keras lembut bunyi dari register sangat rendah sampai sangat tinggi."
     },
     {
       "id": "GINST-0003",
@@ -67,8 +67,8 @@
       "aliases": [
         "biola"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Biola: Anggota terkecil keluarga dawai gesek orkestra, digesek busur sambil diletakkan di bawah dagu."
+      "hint": "Empat dawainya disetem dalam jarak kelima dan sering membawa melodi tertinggi orkestra.",
+      "explanation": "Biola adalah anggota tertinggi keluarga gesek orkestra, empat dawainya digesek busur atau dipetik untuk melodi yang lincah dan ekspresif."
     },
     {
       "id": "GINST-0004",
@@ -89,8 +89,8 @@
       "aliases": [
         "selo"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Selo: Badannya besar dan dimainkan tegak di antara lutut dengan busur."
+      "hint": "Empat dawainya memberi suara hangat mirip rentang suara manusia dan ujung bawahnya bertumpu pada pin logam.",
+      "explanation": "Selo bersuara tenor dan bass yang hangat mirip suara manusia, dimainkan tegak dengan pin penopang untuk garis melodi maupun fondasi ansambel gesek."
     },
     {
       "id": "GINST-0005",
@@ -111,8 +111,8 @@
       "aliases": [
         "viola"
       ],
-      "hint": "Namanya diawali huruf V.",
-      "explanation": "Viola: Ukurannya sedikit lebih besar dari biola dan suaranya lebih rendah serta hangat."
+      "hint": "Dawai terendahnya memberi warna alto yang hangat di tengah ansambel gesek.",
+      "explanation": "Viola mengisi register alto di antara biola dan selo, dawai terendahnya memberi warna lebih gelap untuk harmoni tengah orkestra dan kuartet gesek."
     },
     {
       "id": "GINST-0006",
@@ -133,8 +133,8 @@
       "aliases": [
         "kontrabas"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kontrabas: Dawai gesek terbesar dalam orkestra dan sering dimainkan sambil berdiri."
+      "hint": "Pemainnya berdiri atau duduk di kursi tinggi dan dawainya bisa dipetik untuk jazz.",
+      "explanation": "Kontrabas adalah alat gesek orkestra terbesar dan terendah, dawainya digesek atau dipetik untuk fondasi bass dalam orkestra, jazz, dan musik rakyat."
     },
     {
       "id": "GINST-0007",
@@ -155,8 +155,8 @@
       "aliases": [
         "seruling"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Seruling: Ditiup menyamping melalui lubang embouchure dan jari menekan kunci logamnya."
+      "hint": "Badannya yang ramping biasanya dari perak atau nikel dan bunyinya jernih di register tinggi.",
+      "explanation": "Seruling melintang termasuk keluarga tiup kayu meski kini umumnya logam, bunyinya terbentuk saat napas diarahkan melintasi lubang embouchure untuk melodi terang di register tinggi."
     },
     {
       "id": "GINST-0008",
@@ -177,8 +177,8 @@
       "aliases": [
         "klarinet"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Klarinet: Memakai reed tunggal dan badan panjang yang biasanya hitam dengan banyak kunci logam."
+      "hint": "Jenis profesionalnya umumnya berbadan kayu grenadilla, sedangkan model pelajar sering berbadan resin, dan register rendahnya gelap berbanding register tinggi yang jernih.",
+      "explanation": "Klarinet memakai reed tunggal pada mouthpiece dan lubang silindris, menghasilkan rentang luas dari nada rendah yang lembut sampai nada tinggi yang jernih."
     },
     {
       "id": "GINST-0009",
@@ -199,8 +199,8 @@
       "aliases": [
         "obo"
       ],
-      "hint": "Namanya diawali huruf O.",
-      "explanation": "Obo: Reed ganda kecilnya dan badan kayu ramping berujung corong logam kecil menghasilkan bunyi tajam yang menembus orkestra."
+      "hint": "Reed gandanya yang kecil memberi nada A acuan untuk menyetem orkestra.",
+      "explanation": "Oboe memakai reed ganda kecil yang membuat bunyinya fokus dan menembus orkestra, karena itu sering memberi nada acuan A sebelum konser."
     },
     {
       "id": "GINST-0010",
@@ -221,8 +221,8 @@
       "aliases": [
         "fagot"
       ],
-      "hint": "Namanya diawali huruf F.",
-      "explanation": "Fagot: Reed gandanya terhubung pipa melengkung dan badannya panjang terlipat."
+      "hint": "Register tenornya yang hangat dan agak sengau menjawab oboe dari sisi rendah keluarga tiup kayu, sementara pipa melengkung membawa reed ganda ke badan kayu yang terlipat.",
+      "explanation": "Fagot adalah tiup kayu reed ganda berregister bass dan tenor, badan kayunya yang panjang terlipat agar pemain bisa menjangkau katup sambil menjaga bunyi hangat untuk fondasi dan melodi orkestra."
     },
     {
       "id": "GINST-0011",
@@ -243,8 +243,8 @@
       "aliases": [
         "saksofon"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Saksofon: Badan kuningan yang biasanya melengkung memakai reed tunggal seperti klarinet."
+      "hint": "Diciptakan di Paris pada 1840-an oleh pembuat alat musik asal Belgia, alat kuningan ini kemudian menjadi ikon jazz.",
+      "explanation": "Saksofon berbadan kuningan tetapi memakai reed tunggal seperti klarinet, sehingga bunyinya fleksibel untuk jazz, band tiup, dan musik populer."
     },
     {
       "id": "GINST-0012",
@@ -265,8 +265,8 @@
       "aliases": [
         "trompet"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Trompet: Tiga katup pada pipa kuningan yang kebanyakan lurus menghasilkan bunyi terang dari corongnya."
+      "hint": "Tiga katupnya mengubah panjang pipa kuningan untuk nada terang dalam fanfare dan jazz.",
+      "explanation": "Terompet adalah alat kuningan berregister tinggi, getaran bibir diperkuat pipa dan tiga katup mengubah panjang jalur udara untuk fanfare serta melodi jazz."
     },
     {
       "id": "GINST-0013",
@@ -287,8 +287,8 @@
       "aliases": [
         "trombon"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Trombon: Pipa gesernya digerakkan maju mundur untuk mengubah nada."
+      "hint": "Geseran pipanya memungkinkan glissando halus yang khas dalam band kuningan dan jazz.",
+      "explanation": "Trombon mengubah nada dengan geseran pipa, sehingga bisa glissando mulus dan memberi warna kuningan menengah yang kuat di orkestra maupun big band."
     },
     {
       "id": "GINST-0014",
@@ -309,8 +309,8 @@
       "aliases": [
         "horn prancis"
       ],
-      "hint": "Namanya diawali huruf H.",
-      "explanation": "Horn Prancis: Pipa kuningannya melingkar dan pemain memasukkan tangan ke corong besar."
+      "hint": "Tangan di dalam corongnya mengubah warna bunyi pipa kuningan yang melingkar.",
+      "explanation": "Horn Prancis memakai pipa kuningan melingkar panjang dan corong besar, tangan di dalam corong membantu mengendalikan warna bunyi yang lembut di register menengah."
     },
     {
       "id": "GINST-0015",
@@ -331,8 +331,8 @@
       "aliases": [
         "tuba"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Tuba: Alat tiup kuningan terbesar dengan suara paling rendah."
+      "hint": "Corongnya yang besar menghadap ke atas dan memberi fondasi nada terendah band kuningan.",
+      "explanation": "Tuba adalah alat kuningan terbesar dan terendah, katupnya mengatur pipa sangat panjang untuk fondasi bass band tiup dan orkestra."
     },
     {
       "id": "GINST-0016",
@@ -353,8 +353,8 @@
       "aliases": [
         "set drum"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Set Drum: Gabungan beberapa membran pukul dan simbal dimainkan satu orang dengan stik dan pedal."
+      "hint": "Satu pemain mengoordinasikan kedua tangan dan kedua kaki untuk pola ritme rock dan jazz.",
+      "explanation": "Set drum menggabungkan drum membran dan simbal dalam satu perangkat perkusi, dimainkan stik dan pedal kaki untuk pola ritme rock, pop, dan jazz."
     },
     {
       "id": "GINST-0017",
@@ -375,8 +375,8 @@
       "aliases": [
         "drum snar"
       ],
-      "hint": "Namanya diawali huruf D.",
-      "explanation": "Drum Snar: Membrannya bergetar dengan kawat logam di sisi bawah sehingga bunyinya tajam."
+      "hint": "Kawat logam di bawah membrannya memberi bunyi retak tajam untuk aksen ritme band.",
+      "explanation": "Snare drum mendapat bunyi retak tajam dari kawat yang bergetar di membran bawah, sehingga aksen backbeat-nya menonjol dalam band dan orkestra."
     },
     {
       "id": "GINST-0018",
@@ -397,8 +397,8 @@
       "aliases": [
         "drum bas"
       ],
-      "hint": "Namanya diawali huruf D.",
-      "explanation": "Drum Bas: Membran terbesar dalam set perkusi dipukul pedal atau mallet dan memberi dentuman rendah."
+      "hint": "Dentuman rendahnya memberi denyut dasar dalam band dan orkestra.",
+      "explanation": "Drum bass menghasilkan dentuman rendah tanpa nada pasti, biasanya dipukul pedal dalam kit atau mallet besar untuk denyut dasar orkestra."
     },
     {
       "id": "GINST-0019",
@@ -419,8 +419,8 @@
       "aliases": [
         "timpani"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Timpani: Mangkuk tembaga besar bermembran yang nadanya bisa diubah dengan pedal."
+      "hint": "Pedalnya mengubah tegangan membran mangkuk tembaga sehingga nadanya bisa bergeser saat bermain.",
+      "explanation": "Timpani adalah drum membran bernada dengan mangkuk tembaga, pedal mengubah tegangan membran agar pemain bisa berpindah nada di tengah karya orkestra."
     },
     {
       "id": "GINST-0020",
@@ -441,8 +441,8 @@
       "aliases": [
         "xilofon"
       ],
-      "hint": "Namanya diawali huruf X.",
-      "explanation": "Xilofon: Bilah kayunya lebih kecil dan bernada lebih tinggi dari marimba, dipukul mallet dengan bunyi kering cerah."
+      "hint": "Bilah kayunya yang pendek memberi serangan kering dan cerah dengan sustain sangat singkat, sehingga pola cepatnya terdengar menari di atas warna marimba yang lebih hangat.",
+      "explanation": "Xilofon adalah perkusi bilah kayu bernada tinggi yang dipukul mallet, bunyinya kering dan menembus ansambel sehingga sering dipakai untuk melodi cepat dan efek cerah di orkestra."
     },
     {
       "id": "GINST-0021",
@@ -463,8 +463,8 @@
       "aliases": [
         "marimba"
       ],
-      "hint": "Namanya diawali huruf M.",
-      "explanation": "Marimba: Bilah kayu besarnya dipukul mallet dan tabung resonator di bawah tiap bilah memberi suara hangat."
+      "hint": "Tabung resonator di bawah bilah kayunya memberi bunyi hangat untuk melodi perkusi.",
+      "explanation": "Marimba memakai bilah kayu besar dan tabung resonator di bawahnya, menghasilkan nada rendah sampai menengah yang hangat untuk solo perkusi dan ansambel Amerika Latin."
     },
     {
       "id": "GINST-0022",
@@ -485,8 +485,8 @@
       "aliases": [
         "vibrafon"
       ],
-      "hint": "Namanya diawali huruf V.",
-      "explanation": "Vibrafon: Bilah logamnya dipukul mallet, cakram berputar bermotor di tabung resonator membuat vibrato, dan pedal sustain memperpanjang bunyi."
+      "hint": "Motor listrik memutar cakram di tabung resonatornya sehingga bunyi bilah logamnya bergetar perlahan.",
+      "explanation": "Vibrafon adalah perkusi bilah logam dengan motor penggetar dan pedal sustain, bunyinya berdenyut lembut dan khas dalam jazz serta musik kontemporer."
     },
     {
       "id": "GINST-0023",
@@ -507,8 +507,8 @@
       "aliases": [
         "glockenspiel"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Glockenspiel: Bilah baja kecilnya dipukul dan bunyinya tinggi seperti lonceng mungil."
+      "hint": "Bilah bajanya tersusun seperti tuts dan menghasilkan denting sangat tinggi yang menembus orkestra.",
+      "explanation": "Glockenspiel memakai bilah baja kecil bernada sangat tinggi, dentingnya seperti lonceng mini untuk kilau melodi orkestra dan band."
     },
     {
       "id": "GINST-0024",
@@ -529,8 +529,8 @@
       "aliases": [
         "harpa"
       ],
-      "hint": "Namanya diawali huruf H.",
-      "explanation": "Harpa: Dawai vertikalnya dipetik di dalam rangka segitiga besar."
+      "hint": "Pada jenis konsernya, tujuh pedal kaki mengubah nada dawai vertikal di rangka segitiga besar, sedangkan jenis rakyat sering memakai tuas tangan.",
+      "explanation": "Harpa adalah alat dawai petik berangka segitiga besar, pedal kaki mengubah nada dawai vertikalnya untuk arpeggio dan glissando yang mengalir."
     },
     {
       "id": "GINST-0025",
@@ -551,8 +551,8 @@
       "aliases": [
         "ukulele"
       ],
-      "hint": "Namanya diawali huruf U.",
-      "explanation": "Ukulele: Empat dawainya dipetik pada badan kayu kecil mirip gitar mini dari Hawaii."
+      "hint": "Badan kayu kecilnya dari Hawaii memiliki empat dawai untuk genjrengan cerah.",
+      "explanation": "Ukulele adalah dawai petik kecil dari Hawaii dengan empat dawai, genjrengan cerahnya mengiringi lagu santai dan musik kepulauan Pasifik."
     },
     {
       "id": "GINST-0026",
@@ -573,8 +573,8 @@
       "aliases": [
         "banjo"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Banjo: Badannya bulat bermembran dan dawainya dipetik dengan bunyi cerah."
+      "hint": "Dawai kelima pendek pada jenis lima dawainya memberi dengung tinggi khas musik bluegrass.",
+      "explanation": "Banjo memakai membran pada badan bulatnya seperti drum, sehingga petikan dawainya terang dan perkusif untuk bluegrass, folk, dan country."
     },
     {
       "id": "GINST-0027",
@@ -595,8 +595,8 @@
       "aliases": [
         "mandolin"
       ],
-      "hint": "Namanya diawali huruf M.",
-      "explanation": "Mandolin: Delapan dawai berpasangannya dipetik cepat dengan plektrum di atas badan kecil berbentuk pir."
+      "hint": "Pasangan dawainya dipetik cepat berulang untuk tremolo cerah dalam musik rakyat Italia.",
+      "explanation": "Mandolin memiliki empat pasang dawai yang dipetik plektrum, tremolo cepatnya meniru sustain dalam musik rakyat Italia, bluegrass, dan klasik."
     },
     {
       "id": "GINST-0028",
@@ -617,8 +617,8 @@
       "aliases": [
         "akordeon"
       ],
-      "hint": "Namanya diawali huruf A.",
-      "explanation": "Akordeon: Bellow-nya ditarik dan didorong sambil menekan tuts atau tombol melodi serta tombol bas."
+      "hint": "Bellow-nya dipompa sambil tuts melodi dan tombol nada rendah dimainkan bersamaan.",
+      "explanation": "Akordeon adalah alat reed bebas bertenaga bellow, satu sisi memainkan melodi dan sisi lain bass serta akor untuk tari rakyat dan musik jalanan."
     },
     {
       "id": "GINST-0029",
@@ -639,8 +639,8 @@
       "aliases": [
         "harmonika"
       ],
-      "hint": "Namanya diawali huruf H.",
-      "explanation": "Harmonika: Ditiup dan diisap melalui lubang kecil untuk menggetarkan reed logam."
+      "hint": "Reed logam kecilnya bergetar saat udara ditiup dan diisap melalui lubang mulut.",
+      "explanation": "Harmonika memakai reed logam bebas yang bergetar saat udara ditiup atau diisap, ukurannya kecil untuk melodi blues, folk, dan pop."
     },
     {
       "id": "GINST-0030",
@@ -661,8 +661,8 @@
       "aliases": [
         "organ pipa"
       ],
-      "hint": "Namanya diawali huruf O.",
-      "explanation": "Organ Pipa: Udara melewati banyak tabung besar dan dimainkan dengan tuts serta pedal kaki."
+      "hint": "Jenis besarnya di gereja dan gedung konser dapat memiliki ribuan pipa yang digerakkan udara dari bellow, sedangkan jenis kecil jauh lebih sedikit pipanya.",
+      "explanation": "Organ pipa menyalurkan udara bertekanan ke ribuan pipa dengan register berbeda, dimainkan tuts tangan dan pedal kaki untuk bunyi megah di gereja dan aula konser."
     },
     {
       "id": "GINST-0031",
@@ -683,8 +683,8 @@
       "aliases": [
         "synthesizer"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Synthesizer: Bunyi elektroniknya dibentuk osilator dan filter, sering dimainkan dengan tuts."
+      "hint": "Tombol dan kenopnya mengubah gelombang bunyi menjadi tekstur elektronik yang tidak ditemukan di alam.",
+      "explanation": "Synthesizer membentuk bunyi secara elektronik lewat osilator, filter, dan envelope, sehingga bisa meniru alat lain atau menciptakan tekstur yang sama sekali baru."
     },
     {
       "id": "GINST-0032",
@@ -705,8 +705,8 @@
       "aliases": [
         "gitar listrik"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Gitar Listrik: Pickup magnetik mengubah getaran enam dawainya menjadi sinyal untuk amplifier."
+      "hint": "Umumnya berbadan padat dan bergantung pada amplifier serta efek untuk distorsi dan sustain panjang.",
+      "explanation": "Gitar listrik mengubah getaran dawai menjadi sinyal lewat pickup magnetik, lalu amplifier dan efek membentuk distorsi, sustain, dan warna rock atau jazz."
     },
     {
       "id": "GINST-0033",
@@ -727,8 +727,8 @@
       "aliases": [
         "gitar bas"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Gitar Bas: Empat dawai tebalnya biasanya dimainkan lewat pickup untuk garis nada rendah dalam band."
+      "hint": "Nada rendahnya mengunci ritme perkusi dan biasanya dimainkan satu nada demi satu nada.",
+      "explanation": "Gitar bass biasanya memiliki empat dawai tebal dan pickup, garis rendahnya menghubungkan harmoni akor dengan ritme drum dalam band."
     },
     {
       "id": "GINST-0034",
@@ -749,8 +749,8 @@
       "aliases": [
         "angklung"
       ],
-      "hint": "Namanya diawali huruf A.",
-      "explanation": "Angklung: Tabung bambu Sunda digoyangkan sehingga berbunyi bergetar."
+      "hint": "Tabung bambu Sundanya digoyang dan tiap pemain biasanya bertanggung jawab atas satu nada.",
+      "explanation": "Angklung adalah perkusi bambu Sunda yang digoyang agar tabungnya berbunyi bernada, tiap pemain umumnya memegang satu nada sehingga melodi lahir dari kerja sama kelompok."
     },
     {
       "id": "GINST-0035",
@@ -771,8 +771,8 @@
       "aliases": [
         "kolintang"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kolintang: Bilah kayu Minahasa disusun di atas kotak resonator dan dipukul mallet."
+      "hint": "Bilah kayu Minahasa ini disusun berjenjang dan dimainkan berkelompok untuk melodi cerah.",
+      "explanation": "Kolintang adalah perkusi bilah kayu Minahasa di atas kotak resonator, dimainkan berkelompok dengan mallet untuk melodi cerah dan harmoni berjenjang."
     },
     {
       "id": "GINST-0036",
@@ -793,8 +793,8 @@
       "aliases": [
         "sasando"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Sasando: Dawai melingkari tabung bambu Rote dan daun lontar menjadi resonatornya."
+      "hint": "Dawai yang melingkari tabungnya dipetik kedua tangan dari arah berlawanan di dalam daun lontar.",
+      "explanation": "Sasando dari Rote memakai dawai yang melingkari tabung bambu dengan resonator daun lontar, kedua tangan memetik dari arah berlawanan untuk melodi dan iringan."
     },
     {
       "id": "GINST-0037",
@@ -815,8 +815,8 @@
       "aliases": [
         "kendang"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kendang: Drum dua sisi yang dipukul tangan untuk memimpin irama gamelan Jawa dan Sunda."
+      "hint": "Dua sisi membrannya berbeda ukuran dan pukulan tangan mengatur tempo gamelan.",
+      "explanation": "Kendang adalah drum dua sisi bermembran yang dipukul tangan, pemainnya memimpin tempo dan memberi isyarat perubahan dalam gamelan Jawa dan Sunda."
     },
     {
       "id": "GINST-0038",
@@ -837,8 +837,8 @@
       "aliases": [
         "rebana"
       ],
-      "hint": "Namanya diawali huruf R.",
-      "explanation": "Rebana: Bingkai kayu dangkal bermembran satu sisi dipukul dalam musik Melayu."
+      "hint": "Membran satu sisinya dipukul tangan dalam musik Melayu dan iringan tari tradisional.",
+      "explanation": "Rebana adalah drum bingkai dangkal satu membran dalam musik Melayu dan tradisi Islam Nusantara, pukulan tangan memberi pola ritme untuk nyanyian dan tari."
     },
     {
       "id": "GINST-0039",
@@ -859,8 +859,8 @@
       "aliases": [
         "gong"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Gong: Jenis berbenjolnya berupa cakram logam besar dengan benjolan di tengah, dipukul mallet dan bergema lama."
+      "hint": "Permukaan perunggunya digantung pada rangka dan getarannya menyebar sesudah satu pukulan.",
+      "explanation": "Gong adalah perkusi logam besar berbenjol tengah, satu pukulan mallet menghasilkan resonansi panjang yang menandai struktur gong dalam gamelan dan ansambel Asia Tenggara."
     },
     {
       "id": "GINST-0040",
@@ -881,8 +881,8 @@
       "aliases": [
         "bonang"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Bonang: Deretan kenong kecil gamelan di atas tali dipukul dua mallet berlapis."
+      "hint": "Dua baris kenongnya dimainkan bergantian untuk mengantisipasi melodi pokok gamelan.",
+      "explanation": "Bonang terdiri dari kenong kecil berbenjol dalam dua baris di atas tali, dua mallet berlapis memukulnya untuk mengantisipasi dan menghias melodi pokok gamelan."
     },
     {
       "id": "GINST-0041",
@@ -903,8 +903,8 @@
       "aliases": [
         "saron"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Saron: Bilah logam tebal gamelan dipukul mallet dan diredam tangan satunya."
+      "hint": "Bilah perunggunya yang tebal menghasilkan nada gamelan yang kuat dan pemain meredamnya dengan jari.",
+      "explanation": "Saron adalah metalofon gamelan berbilah perunggu tebal, satu tangan memukul dan tangan lain meredam agar melodi pokok terdengar tegas."
     },
     {
       "id": "GINST-0042",
@@ -925,8 +925,8 @@
       "aliases": [
         "gender"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Gender: Bilah logam tipis gamelan di atas tabung resonator dipukul dua mallet lunak."
+      "hint": "Pemainnya meredam bilah sebelumnya sambil memukul nada berikutnya agar melodi gamelan tetap jernih.",
+      "explanation": "Gender memakai bilah logam tipis di atas tabung resonator, dua mallet lunak dan teknik meredam menghasilkan garis melodi gamelan yang mengalir dan rumit."
     },
     {
       "id": "GINST-0043",
@@ -947,8 +947,8 @@
       "aliases": [
         "gambang"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Gambang: Bilah kayu gamelan di atas kotak resonator dipukul dua mallet."
+      "hint": "Bilah kayunya yang banyak memberi bunyi kering dan cepat untuk pola melodi gamelan yang rapat.",
+      "explanation": "Gambang adalah xilofon gamelan berbilah kayu di atas kotak resonator, pukulan dua mallet memberi bunyi kering untuk pola melodi rapat dan isian."
     },
     {
       "id": "GINST-0044",
@@ -969,8 +969,8 @@
       "aliases": [
         "kecapi"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kecapi: Dawai Sunda dipetik di atas badan kayu berongga untuk mengiringi tembang."
+      "hint": "Badan kayu berongganya dipangku dan dawainya dipetik untuk tembang Sunda.",
+      "explanation": "Kecapi adalah zither Sunda berbadan kayu berongga yang dawainya dipetik, terutama mengiringi tembang dan cerita pantun dengan pola berulang."
     },
     {
       "id": "GINST-0045",
@@ -991,8 +991,8 @@
       "aliases": [
         "suling bambu"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Suling Bambu: Alat tiup tradisional Indonesia dari tabung tanaman berongga, ditiup dari ujung dengan lubang jari untuk melodi lembut."
+      "hint": "Lubang jarinya menghasilkan melodi lembut yang sering mengiringi musik tradisional Sunda dan Jawa.",
+      "explanation": "Suling bambu adalah tiup ujung dari tabung bambu berlubang jari, bunyinya lembut untuk melodi tradisional Sunda, Jawa, dan daerah lain di Indonesia."
     },
     {
       "id": "GINST-0046",
@@ -1013,8 +1013,8 @@
       "aliases": [
         "tarawangsa"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Tarawangsa: Dawai gesek Sunda dua dawai berbadan kotak dipasangkan dengan jentreng dalam upacara."
+      "hint": "Dua dawai gesek Sundanya mengiringi jentreng dalam upacara adat agraris.",
+      "explanation": "Tarawangsa adalah alat gesek Sunda dua dawai berbadan kotak, bunyinya sakral dalam upacara agraris dan berpasangan dengan jentreng."
     },
     {
       "id": "GINST-0047",
@@ -1035,8 +1035,8 @@
       "aliases": [
         "talempong"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Talempong: Kenong kecil Minangkabau diletakkan di rak dan dipukul stik kayu."
+      "hint": "Kenong kecil Minangkabau ini dipukul stik kayu untuk pola ritme tari piring.",
+      "explanation": "Talempong adalah deretan kenong kecil Minangkabau di atas rak, pukulan stik kayu membentuk pola ritme cepat untuk tari piring dan ansambel tradisional."
     },
     {
       "id": "GINST-0048",
@@ -1057,8 +1057,8 @@
       "aliases": [
         "saluang"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Saluang: Tabung bambu tipis Minangkabau ditiup dengan napas sirkular tanpa putus."
+      "hint": "Napas sirkular membuat bunyinya mengalir tanpa jeda untuk mengiringi dendang Minangkabau.",
+      "explanation": "Saluang adalah suling bambu tipis Minangkabau yang ditiup dengan napas sirkular, bunyinya mengalir tanpa jeda untuk mengiringi dendang."
     },
     {
       "id": "GINST-0049",
@@ -1079,8 +1079,8 @@
       "aliases": [
         "bansi"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Bansi: Alat tiup bambu Minangkabau dengan tujuh lubang nada di atas dan satu lubang ibu jari di bawah, ditiup dari ujung sambil dimiringkan ke bawah."
+      "hint": "Tabung bambunya yang panjang menghasilkan melodi lembut untuk lagu tradisional Minangkabau.",
+      "explanation": "Bansi adalah tiup bambu Minangkabau dengan tujuh lubang atas dan satu lubang ibu jari, ditiup miring ke bawah untuk melodi yang lebih terang dari saluang."
     },
     {
       "id": "GINST-0050",
@@ -1101,8 +1101,8 @@
       "aliases": [
         "serunai"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Serunai: Alat tiup reed ganda Melayu dengan corong lebar dan bunyi nyaring."
+      "hint": "Bunyi nyaringnya terdengar dalam ansambel Melayu bersama perkusi untuk acara adat dan tari.",
+      "explanation": "Serunai adalah tiup reed ganda Melayu dengan corong lebar, bunyinya nyaring dan menembus ansambel perkusi dalam upacara serta tari tradisional."
     },
     {
       "id": "GINST-0051",
@@ -1123,8 +1123,8 @@
       "aliases": [
         "gondang"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Gondang: Ansambel seremonial Batak Toba dengan drum bernada, gong, dan alat tiup reed ganda untuk upacara adat."
+      "hint": "Dalam upacara Batak Toba, ritme drum bernadanya memandu tarian tortor.",
+      "explanation": "Gondang dalam konteks Batak Toba adalah ansambel upacara dengan drum bernada, gong, dan tiup reed ganda, ritmenya memandu tortor dan tahapan adat."
     },
     {
       "id": "GINST-0052",
@@ -1145,8 +1145,8 @@
       "aliases": [
         "hasapi"
       ],
-      "hint": "Namanya diawali huruf H.",
-      "explanation": "Hasapi: Dua dawai petik Batak berbadan perahu kecil dimainkan untuk melodi."
+      "hint": "Dalam musik Batak Toba, alat petik ini hadir berpasangan sebagai pembawa melodi dan pengiring rendah untuk nyanyian dan ansambel gondang.",
+      "explanation": "Hasapi adalah lute Batak dua dawai berbadan kecil seperti perahu, petikannya membawa melodi dan iringan lagu tradisional."
     },
     {
       "id": "GINST-0053",
@@ -1167,8 +1167,8 @@
       "aliases": [
         "jungga"
       ],
-      "hint": "Namanya diawali huruf J.",
-      "explanation": "Jungga: Dawai petik Sumba berbadan kayu berongga berukir untuk mengiringi nyanyian Kambera."
+      "hint": "Ukiran pada badan kayu berongganya menemani nyanyian Kambera dari Sumba.",
+      "explanation": "Jungga adalah dawai petik Sumba berbadan kayu berongga berukir, bunyinya menemani nyanyian Kambera dan cerita adat."
     },
     {
       "id": "GINST-0054",
@@ -1189,8 +1189,8 @@
       "aliases": [
         "sape"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Sape: Dawai petik Dayak berbadan kayu panjang berukir dari Kalimantan."
+      "hint": "Ukiran Dayak menghiasi badan kayunya dan petikannya mengiringi tari serta nyanyian Kalimantan.",
+      "explanation": "Sape adalah lute Dayak berbadan kayu panjang berukir dari Kalimantan, petikannya yang mengalir mengiringi tari dan nyanyian tradisional."
     },
     {
       "id": "GINST-0055",
@@ -1211,8 +1211,8 @@
       "aliases": [
         "tifa"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Tifa: Drum tangan Maluku dan Papua berbadan kayu berukir."
+      "hint": "Badan kayu berukirnya dipukul tangan dalam musik dan tari Maluku serta Papua.",
+      "explanation": "Tifa adalah drum tangan berbadan kayu berukir dari Maluku dan Papua, pukulan pada membrannya memberi ritme untuk tari dan nyanyian adat."
     },
     {
       "id": "GINST-0056",
@@ -1233,8 +1233,8 @@
       "aliases": [
         "kulintang"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kulintang: Deretan gong kecil berbenjol dipukul mallet dalam musik Filipina selatan dan Sulawesi."
+      "hint": "Kenong berbenjolnya disusun mendatar dan pola pukulannya cepat dalam ansambel gong Filipina selatan dan Sulawesi.",
+      "explanation": "Kulintang adalah deretan gong kecil berbenjol yang dipukul mallet, pola melodinya menjadi pusat ansambel gong Filipina selatan dan Sulawesi."
     },
     {
       "id": "GINST-0057",
@@ -1255,8 +1255,8 @@
       "aliases": [
         "tamborin"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Tamborin: Bingkai yang biasanya bermembran dengan keping logam kecil digoyang atau dipukul."
+      "hint": "Keping logam di bingkainya berdenting saat digoyang untuk aksen ritme tari rakyat.",
+      "explanation": "Tamborin adalah perkusi bingkai dengan keping logam berdenting, digoyang atau dipukul untuk aksen ritme tari rakyat, pop, dan orkestra."
     },
     {
       "id": "GINST-0058",
@@ -1277,8 +1277,8 @@
       "aliases": [
         "segitiga"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Segitiga: Batang baja berbentuk tiga sisi dipukul stik logam dan berdenting tinggi."
+      "hint": "Digantung pada tali, denting bajanya yang tinggi terdengar jelas di tengah orkestra.",
+      "explanation": "Triangel adalah batang baja berbentuk segitiga terbuka yang dipukul stik logam, denting tingginya terdengar jelas meski alatnya kecil."
     },
     {
       "id": "GINST-0059",
@@ -1299,8 +1299,8 @@
       "aliases": [
         "kastanyet"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kastanyet: Sepasang keping kayu diklik jari untuk ritme tari Spanyol."
+      "hint": "Keping kayunya diikat tali pada ibu jari dan diklik untuk aksen tari flamenco.",
+      "explanation": "Kastanyet adalah pasangan keping kayu yang diklik jari, bunyinya menandai aksen tari Spanyol terutama flamenco."
     },
     {
       "id": "GINST-0060",
@@ -1321,8 +1321,8 @@
       "aliases": [
         "marakas"
       ],
-      "hint": "Namanya diawali huruf M.",
-      "explanation": "Marakas: Labu berongga tradisional berisi biji digoyangkan untuk ritme Latin."
+      "hint": "Biji di dalam labu berongganya berbunyi saat digoyang untuk ritme Latin.",
+      "explanation": "Marakas adalah perkusi goyang berisi biji atau butiran di dalam labu atau wadah, bunyi desirnya menjaga pola ritme Latin."
     },
     {
       "id": "GINST-0061",
@@ -1343,8 +1343,8 @@
       "aliases": [
         "konga"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Konga: Drum tangan tinggi Afro-Kuba dimainkan sendiri atau berkelompok dengan telapak dan jari."
+      "hint": "Telapak terbuka dan ujung jari menghasilkan bunyi terbuka serta tepukan tajam dalam salsa.",
+      "explanation": "Konga adalah drum tangan Afro-Kuba berbadan tinggi, telapak dan jari menghasilkan bunyi terbuka, slap, dan bass untuk salsa serta rumba."
     },
     {
       "id": "GINST-0062",
@@ -1365,8 +1365,8 @@
       "aliases": [
         "bongo"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Bongo: Sepasang drum kecil Kuba disatukan dan dipukul tangan."
+      "hint": "Dua membrannya berbeda ukuran sehingga pukulan tangan menghasilkan nada tinggi dan rendah bergantian.",
+      "explanation": "Bongo adalah sepasang drum kecil Kuba yang disatukan, membrannya berbeda ukuran sehingga pukulan tangan bergantian antara nada tinggi dan rendah."
     },
     {
       "id": "GINST-0063",
@@ -1387,8 +1387,8 @@
       "aliases": [
         "jembe"
       ],
-      "hint": "Namanya diawali huruf J.",
-      "explanation": "Jembe: Drum tangan Afrika Barat berbentuk piala dengan membran kulit kambing."
+      "hint": "Membran kulit kambing pada badan berbentuk pialanya dipukul tangan untuk ritme Afrika Barat.",
+      "explanation": "Djembe adalah drum tangan Afrika Barat berbentuk piala dengan membran kulit kambing, posisi pukulan menghasilkan bass, tone, dan slap yang bertenaga."
     },
     {
       "id": "GINST-0064",
@@ -1409,8 +1409,8 @@
       "aliases": [
         "kajon"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kajon: Kotak kayu dari Peru diduduki dan permukaan depannya dipukul tangan."
+      "hint": "Pemain duduk di atas kotaknya dan memukul permukaan depan untuk bunyi rendah dan tajam.",
+      "explanation": "Cajón adalah perkusi kotak kayu dari Peru, pemain duduk di atasnya dan memukul permukaan depan untuk bunyi bass dan slap seperti kit drum akustik."
     },
     {
       "id": "GINST-0065",
@@ -1431,8 +1431,8 @@
       "aliases": [
         "tabla"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Tabla: Sepasang drum tangan India dimainkan jari untuk pola ritme kompleks."
+      "hint": "Jari dan telapak tangan membentuk pola ritme India yang rumit pada dua membrannya.",
+      "explanation": "Tabla adalah sepasang drum tangan India dengan membran berlapis pasta nada, jari dan telapak membentuk pola ritme rumit dalam musik klasik Hindustani."
     },
     {
       "id": "GINST-0066",
@@ -1453,8 +1453,8 @@
       "aliases": [
         "sitar"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Sitar: Dawai petik India berlengan panjang dengan dawai resonansi bergetar simpatik."
+      "hint": "Dawai resonansinya bergetar sendiri dan memberi dengung berkilau khas musik klasik India.",
+      "explanation": "Sitar adalah dawai petik India berleher panjang dengan fret melengkung dan dawai resonansi, petikan serta tarikan dawai menciptakan melodi raga yang berkilau."
     },
     {
       "id": "GINST-0067",
@@ -1475,8 +1475,8 @@
       "aliases": [
         "vina"
       ],
-      "hint": "Namanya diawali huruf V.",
-      "explanation": "Vina: Dawai petik India kuno dengan resonator labu dan fret melengkung."
+      "hint": "Resonator labu besar dan fret melengkungnya menghasilkan bunyi dalam untuk musik klasik India selatan.",
+      "explanation": "Veena adalah dawai petik kuno India dengan resonator labu dan fret melengkung, bunyinya dalam untuk musik klasik Karnatik India selatan."
     },
     {
       "id": "GINST-0068",
@@ -1497,8 +1497,8 @@
       "aliases": [
         "erhu"
       ],
-      "hint": "Namanya diawali huruf E.",
-      "explanation": "Erhu: Dua dawai Tiongkok digesek busur yang terjepit di antara dawai."
+      "hint": "Lehernya tanpa fret dan kotak bunyi kecilnya secara tradisional tertutup kulit ular, sehingga dua dawainya bisa meluncur dan bernyanyi seperti suara manusia dalam ansambel Tiongkok.",
+      "explanation": "Erhu adalah alat gesek Tiongkok dua dawai dengan busur terjepit di antara dawai, tekanan jari tanpa fret memungkinkan vibrato dan luncuran nada yang sangat ekspresif."
     },
     {
       "id": "GINST-0069",
@@ -1519,8 +1519,8 @@
       "aliases": [
         "pipa"
       ],
-      "hint": "Namanya diawali huruf P.",
-      "explanation": "Pipa: Dawai petik Tiongkok berbentuk buah pir dimainkan tegak dengan kuku buatan."
+      "hint": "Petikan cepatnya bisa meniru bunyi hujan atau derap kuda dalam musik Tiongkok.",
+      "explanation": "Pipa adalah lute Tiongkok berbadan pir yang dimainkan tegak dengan kuku buatan, petikan cepatnya bisa meniru hujan, derap kuda, dan adegan dramatis."
     },
     {
       "id": "GINST-0070",
@@ -1541,8 +1541,8 @@
       "aliases": [
         "guzheng"
       ],
-      "hint": "Namanya diawali huruf G.",
-      "explanation": "Guzheng: Dawai panjang Tiongkok dipetik di atas papan kayu dengan jembatan bergerak."
+      "hint": "Pemain memakai kuku buatan dan menekan dawai di sisi lain jembatan untuk membengkokkan nada.",
+      "explanation": "Guzheng adalah zither Tiongkok berdawai banyak di atas papan kayu panjang, jembatan kecil yang bisa digeser mengatur nada dan tekanan dawai membengkokkan pitch."
     },
     {
       "id": "GINST-0071",
@@ -1563,8 +1563,8 @@
       "aliases": [
         "koto"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Koto: Dawai Jepang dipetik di atas badan kayu panjang dengan jembatan bisa digeser."
+      "hint": "Jembatan kecilnya digeser untuk menyetem tiga belas dawai di atas badan kayu panjang.",
+      "explanation": "Koto adalah zither Jepang tiga belas dawai di atas badan kayu panjang, jembatan yang digeser menyetem dawai untuk petikan ibu jari dan jari."
     },
     {
       "id": "GINST-0072",
@@ -1585,8 +1585,8 @@
       "aliases": [
         "shamisen"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Shamisen: Tiga dawai Jepang dipukul dan dipetik dengan plektrum besar di atas badan bermembran."
+      "hint": "Plektrum besarnya menghentak membran sehingga bunyinya perkusif dalam teater dan musik Jepang.",
+      "explanation": "Shamisen adalah lute Jepang tiga dawai berbadan membran, plektrum besar menghentak dawai dan membran sekaligus untuk bunyi perkusif teater dan lagu rakyat."
     },
     {
       "id": "GINST-0073",
@@ -1607,8 +1607,8 @@
       "aliases": [
         "shakuhachi"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Shakuhachi: Seruling bambu Jepang ditiup dari ujung untuk bunyi napas meditatif."
+      "hint": "Ujung tiupnya miring dan perubahan sudut kepala mengubah warna bunyi bambunya.",
+      "explanation": "Shakuhachi adalah suling bambu Jepang yang ditiup pada ujung miring, perubahan sudut kepala dan bibir mengubah warna bunyi meditatifnya."
     },
     {
       "id": "GINST-0074",
@@ -1629,8 +1629,8 @@
       "aliases": [
         "taiko"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Taiko: Drum besar Jepang dipukul stik kayu tebal dalam pertunjukan energik."
+      "hint": "Pukulan stik kayu tebalnya yang bertenaga menjadi pusat pertunjukan perkusi Jepang.",
+      "explanation": "Taiko adalah drum Jepang besar yang dipukul stik kayu tebal, pertunjukannya menggabungkan bunyi bertenaga dengan gerakan tubuh yang koreografis."
     },
     {
       "id": "GINST-0075",
@@ -1651,8 +1651,8 @@
       "aliases": [
         "didgeridu"
       ],
-      "hint": "Namanya diawali huruf D.",
-      "explanation": "Didgeridu: Tabung kayu panjang Aborigin Australia ditiup bibir bergetar menghasilkan dengung rendah."
+      "hint": "Napas sirkular menjaga dengung rendah tabung kayu Aborigin ini tanpa putus.",
+      "explanation": "Didgeridoo adalah tabung kayu panjang masyarakat Aborigin Australia, getaran bibir dan napas sirkular menjaga dengung rendah yang terus mengalir."
     },
     {
       "id": "GINST-0076",
@@ -1673,8 +1673,8 @@
       "aliases": [
         "bagpipe"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Bagpipe: Kantong udara ditekan lengan sambil melodi dimainkan pada pipa berlubang dan pipa drone berbunyi terus."
+      "hint": "Dengung drone-nya yang terus menerus dikenal dalam banyak tradisi, dari Skotlandia hingga berbagai daerah Eropa dan Asia.",
+      "explanation": "Bagpipe memakai kantong udara yang ditekan lengan agar aliran ke chanter melodi dan pipa drone tidak putus, bunyi dengungnya khas musik Skotlandia."
     },
     {
       "id": "GINST-0077",
@@ -1695,8 +1695,8 @@
       "aliases": [
         "seruling pan"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Seruling Pan: Deretan tabung bambu atau buluh berbagai panjang ditiup melintasi ujungnya."
+      "hint": "Tabung terpanjangnya menghasilkan nada terendah dan pemain menggeser bibir sepanjang deretannya.",
+      "explanation": "Seruling pan terdiri dari tabung bambu atau reed berbeda panjang yang ditiup melintasi ujungnya, bibir bergeser sepanjang deretan untuk melodi Andes dan Eropa timur."
     },
     {
       "id": "GINST-0078",
@@ -1717,8 +1717,8 @@
       "aliases": [
         "okarina"
       ],
-      "hint": "Namanya diawali huruf O.",
-      "explanation": "Okarina: Badan berongga yang tradisionalnya dari tanah liat ditiup dan lubang jari mengatur nada lembut."
+      "hint": "Badan tanah liat berongganya digenggam dan lubang jarinya menghasilkan bunyi lembut seperti burung.",
+      "explanation": "Okarina adalah tiup berongga yang secara tradisional dibuat dari tanah liat, lubang jarinya mengendalikan nada lembut mirip burung dalam ruang tertutup."
     },
     {
       "id": "GINST-0079",
@@ -1739,8 +1739,8 @@
       "aliases": [
         "rekorder"
       ],
-      "hint": "Namanya diawali huruf R.",
-      "explanation": "Rekorder: Alat tiup kayu atau plastik bercorong tiup seperti peluit dan berlubang jari dengan bunyi jernih."
+      "hint": "Corong seperti peluitnya memudahkan bunyi jernih untuk musik Barok dan pelajaran sekolah.",
+      "explanation": "Rekorder adalah tiup kayu atau plastik bercorong peluit dengan lubang jari, bunyinya jernih untuk musik Barok, Renaisans, dan pelajaran sekolah."
     },
     {
       "id": "GINST-0080",
@@ -1761,8 +1761,8 @@
       "aliases": [
         "dulcimer"
       ],
-      "hint": "Namanya diawali huruf D.",
-      "explanation": "Dulcimer: Keluarga dawai di atas kotak datar: jenis Appalachia dipetik di pangkuan, jenis hammered dipukul mallet kecil."
+      "hint": "Jenis Appalachia dipangku dan dipetik, sedangkan jenis pukulnya diketuk mallet kecil di atas kotak datar.",
+      "explanation": "Dulcimer mencakup jenis Appalachia yang dipetik di pangkuan dan jenis pukul yang diketuk mallet kecil, keduanya memakai dawai di atas kotak datar untuk melodi rakyat."
     },
     {
       "id": "GINST-0081",
@@ -1783,8 +1783,8 @@
       "aliases": [
         "hurdy-gurdy"
       ],
-      "hint": "Namanya diawali huruf H.",
-      "explanation": "Hurdy-Gurdy: Roda yang diputar engkol menggesek dawai seperti busur mekanis."
+      "hint": "Engkolnya memutar roda berlapis resin yang menggesek dawai terus menerus.",
+      "explanation": "Hurdy-gurdy memakai roda berlapis resin yang diputar engkol untuk menggesek dawai terus menerus, tuts mengubah nada melodi di atas drone."
     },
     {
       "id": "GINST-0082",
@@ -1805,8 +1805,8 @@
       "aliases": [
         "theremin"
       ],
-      "hint": "Namanya diawali huruf T.",
-      "explanation": "Theremin: Dimainkan tanpa disentuh, tangan bergerak dekat dua antena elektronik."
+      "hint": "Satu antena mengatur nada dan antena lainnya mengatur volume tanpa sentuhan tangan.",
+      "explanation": "Theremin adalah alat elektronik awal yang dimainkan tanpa sentuhan, satu antena mengatur nada dan antena lain mengatur volume lewat posisi tangan."
     },
     {
       "id": "GINST-0083",
@@ -1827,8 +1827,8 @@
       "aliases": [
         "kalimba"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kalimba: Bilah logam kecil Afrika di atas kotak kayu berlubang suara dipetik ibu jari."
+      "hint": "Ibu jari memetik bilah logamnya di atas kotak kayu untuk melodi Afrika yang lembut.",
+      "explanation": "Kalimba adalah lamelofon Afrika dengan bilah logam kecil di atas kotak kayu berlubang suara, ibu jari memetiknya untuk melodi lembut yang berulang."
     },
     {
       "id": "GINST-0084",
@@ -1849,8 +1849,8 @@
       "aliases": [
         "steelpan"
       ],
-      "hint": "Namanya diawali huruf S.",
-      "explanation": "Steelpan: Permukaan tong baja dari Trinidad di Karibia dipukul mallet berlapis karet."
+      "hint": "Cekungan pada tong bajanya dibentuk menjadi bidang nada yang dipukul untuk musik calypso Karibia.",
+      "explanation": "Steelpan dibuat dari permukaan tong baja Trinidad yang dicekungkan menjadi bidang nada, pukulan mallet berujung karet menghasilkan melodi cerah calypso Karibia."
     },
     {
       "id": "GINST-0085",
@@ -1871,8 +1871,8 @@
       "aliases": [
         "balalaika"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Balalaika: Badan segitiga Rusia dengan tiga dawai dipetik atau digenjreng."
+      "hint": "Dua dawainya biasanya disetem sama dan genjrengannya cepat untuk tarian rakyat Rusia.",
+      "explanation": "Balalaika adalah lute Rusia berbadan segitiga dengan tiga dawai, dua dawai biasanya disetem sama untuk genjrengan cepat tari rakyat."
     },
     {
       "id": "GINST-0086",
@@ -1893,8 +1893,8 @@
       "aliases": [
         "bouzouki"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Bouzouki: Dawai petik Yunani berlengan panjang dan badan berbentuk tetes air."
+      "hint": "Bunyi metalik dawai berpasangannya menonjol dalam musik rebetiko dan taverna Yunani.",
+      "explanation": "Bouzouki adalah dawai petik Yunani berleher panjang dan badan seperti tetes air, pasangan dawai metaliknya menonjol dalam rebetiko dan musik taverna."
     },
     {
       "id": "GINST-0087",
@@ -1915,8 +1915,8 @@
       "aliases": [
         "ud"
       ],
-      "hint": "Namanya diawali huruf U.",
-      "explanation": "Ud: Dawai petik Timur Tengah berbadan pir tanpa fret."
+      "hint": "Badan pir tanpa fretnya dipetik untuk melodi Timur Tengah yang melengkung.",
+      "explanation": "Oud adalah lute Timur Tengah berbadan pir tanpa fret, ketiadaan fret memungkinkan nada mikro dan melodi melengkung khas maqam."
     },
     {
       "id": "GINST-0088",
@@ -1937,8 +1937,8 @@
       "aliases": [
         "qanun"
       ],
-      "hint": "Namanya diawali huruf Q.",
-      "explanation": "Qanun: Dawai petik trapesium Timur Tengah dimainkan dengan plektrum jari."
+      "hint": "Plektrum jari memetik banyak dawainya di atas badan trapesium Timur Tengah.",
+      "explanation": "Qanun adalah zither Timur Tengah berbadan trapesium dengan banyak dawai berpasangan, plektrum jari dan tuas kecil mengatur nada termasuk interval mikro."
     },
     {
       "id": "GINST-0089",
@@ -1959,8 +1959,8 @@
       "aliases": [
         "ney"
       ],
-      "hint": "Namanya diawali huruf N.",
-      "explanation": "Ney: Seruling buluh Timur Tengah ditiup miring untuk bunyi napas lembut."
+      "hint": "Tabung reed-nya ditiup pada rim tanpa mouthpiece, sehingga sudut napas dan tutupan bibir membentuk bunyi berongga yang berdesah untuk musik Sufi dan Timur Tengah.",
+      "explanation": "Ney adalah suling reed Timur Tengah yang ditiup miring pada ujung tabung, teknik bibir dan napas menghasilkan bunyi lembut berdesah yang penting dalam musik Sufi."
     },
     {
       "id": "GINST-0090",
@@ -1981,8 +1981,8 @@
       "aliases": [
         "duduk"
       ],
-      "hint": "Namanya diawali huruf D.",
-      "explanation": "Duduk: Alat tiup reed ganda Armenia berbadan kayu aprikot dengan bunyi hangat."
+      "hint": "Reed ganda besarnya menghasilkan bunyi hangat dan melankolis khas musik Armenia.",
+      "explanation": "Duduk adalah tiup reed ganda Armenia berbadan kayu aprikot, bunyinya hangat dan melankolis sering berpasangan dengan drone penopang."
     },
     {
       "id": "GINST-0091",
@@ -2003,8 +2003,8 @@
       "aliases": [
         "kora"
       ],
-      "hint": "Namanya diawali huruf K.",
-      "explanation": "Kora: Dawai Afrika Barat dipetik di atas resonator labu besar berlengan panjang."
+      "hint": "Dua puluh satu dawainya dipetik ibu jari dan telunjuk di atas resonator labu besar.",
+      "explanation": "Kora adalah harpa lute Afrika Barat dengan dua puluh satu dawai dan resonator labu besar, ibu jari serta telunjuk memetik pola berjalin untuk tradisi griot."
     },
     {
       "id": "GINST-0092",
@@ -2025,8 +2025,8 @@
       "aliases": [
         "mbira"
       ],
-      "hint": "Namanya diawali huruf M.",
-      "explanation": "Mbira: Bilah logam Zimbabwe dipetik ibu jari di atas papan kayu."
+      "hint": "Dalam musik Shona di Zimbabwe, tutup botol pada labu resonatornya bergetar memberi dengung khas saat pola nada yang saling mengunci dimainkan.",
+      "explanation": "Mbira adalah lamelofon Shona dari Zimbabwe dengan bilah logam di atas papan kayu, ibu jari memainkan pola siklik untuk upacara dan lagu tradisional."
     },
     {
       "id": "GINST-0093",
@@ -2047,8 +2047,8 @@
       "aliases": [
         "berimbau"
       ],
-      "hint": "Namanya diawali huruf B.",
-      "explanation": "Berimbau: Busur musik Brasil dengan labu resonator dipukul stik dalam capoeira."
+      "hint": "Batu atau koin menekan dawainya untuk mengubah nada selama roda capoeira.",
+      "explanation": "Berimbau adalah busur musik Brasil dengan resonator labu, stik memukul dawai dan batu atau koin mengubah nada untuk memandu roda capoeira."
     },
     {
       "id": "GINST-0094",
@@ -2069,8 +2069,8 @@
       "aliases": [
         "charango"
       ],
-      "hint": "Namanya diawali huruf C.",
-      "explanation": "Charango: Sepuluh dawai petik kecil Andes berbadan kayu, tradisionalnya tempurung armadillo."
+      "hint": "Sepuluh dawai kecilnya memberi bunyi cerah untuk musik Andes, dulu berbadan tempurung armadillo.",
+      "explanation": "Charango adalah dawai petik kecil Andes dengan sepuluh dawai berpasangan, badannya kini umumnya kayu dan dulu memakai tempurung armadillo."
     },
     {
       "id": "GINST-0095",
@@ -2091,8 +2091,8 @@
       "aliases": [
         "quena"
       ],
-      "hint": "Namanya diawali huruf Q.",
-      "explanation": "Quena: Seruling Andes bertakik di ujung ditiup untuk melodi pegunungan."
+      "hint": "Takik di ujung tabung Andes ini ditiup untuk melodi pegunungan yang jernih.",
+      "explanation": "Quena adalah suling Andes yang ditiup pada takik ujung tabung, bunyinya jernih untuk melodi pegunungan dan ansambel rakyat."
     },
     {
       "id": "GINST-0096",
@@ -2113,8 +2113,8 @@
       "aliases": [
         "alphorn"
       ],
-      "hint": "Namanya diawali huruf A.",
-      "explanation": "Alphorn: Tabung kayu sangat panjang Alpen ditiup untuk sinyal dan melodi gunung."
+      "hint": "Tanpa katup atau lubang jari, pemainnya memilih nada hanya dari deret harmonik lewat bibir, dan tabungnya dapat mencapai sekitar tiga hingga empat meter.",
+      "explanation": "Alphorn adalah tabung kayu Alpen yang sangat panjang tanpa katup, getaran bibir memilih nada harmonik untuk sinyal dan melodi antarlembah."
     },
     {
       "id": "GINST-0097",
@@ -2135,8 +2135,8 @@
       "aliases": [
         "lut"
       ],
-      "hint": "Namanya diawali huruf L.",
-      "explanation": "Lut: Dawai petik Eropa historis berbadan pir dan leher menekuk ke belakang."
+      "hint": "Leher menekuk ke belakangnya menampung pasak untuk dawai petik Eropa zaman Renaisans.",
+      "explanation": "Lut adalah lute Eropa historis berbadan pir dengan leher menekuk ke belakang, dawai berpasangannya dipetik untuk musik Renaisans dan Barok awal."
     },
     {
       "id": "GINST-0098",
@@ -2157,8 +2157,8 @@
       "aliases": [
         "lira"
       ],
-      "hint": "Namanya diawali huruf L.",
-      "explanation": "Lira: Dawai kuno dipetik dalam rangka berbentuk U dengan palang atas."
+      "hint": "Dalam mitologi Yunani alat kuno ini dikaitkan dengan Apollo dan para penyair, dan kotak suaranya dahulu sering dibuat dari cangkang kura-kura.",
+      "explanation": "Lira adalah dawai kuno Yunani dalam rangka berbentuk U dengan palang atas, petikannya mengiringi puisi dan nyanyian pada zaman antik."
     },
     {
       "id": "GINST-0099",
@@ -2179,8 +2179,8 @@
       "aliases": [
         "harpsikord"
       ],
-      "hint": "Namanya diawali huruf H.",
-      "explanation": "Harpsikord: Tutsnya memetik dawai dengan plektrum kecil, pendahulu piano."
+      "hint": "Plektrum kecil di dalam badannya memetik dawai setiap tuts ditekan untuk bunyi Barok yang cerah.",
+      "explanation": "Harpsichord adalah alat tuts pendahulu piano yang dawainya dipetik plektrum kecil saat tuts ditekan, bunyinya cerah dan artikulatif untuk musik Barok."
     },
     {
       "id": "GINST-0100",
@@ -2201,8 +2201,8 @@
       "aliases": [
         "celesta"
       ],
-      "hint": "Namanya diawali huruf C.",
-      "explanation": "Celesta: Tutsnya memukul pelat logam sehingga berbunyi seperti lonceng lembut."
+      "hint": "Bunyi lonceng lembutnya terkenal dalam tarian Peri Gula pada balet The Nutcracker.",
+      "explanation": "Celesta adalah alat tuts yang palunya memukul pelat logam di atas resonator, bunyinya seperti lonceng lembut dan terkenal dalam balet The Nutcracker."
     }
   ]
 }

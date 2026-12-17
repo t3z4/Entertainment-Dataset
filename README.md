@@ -3,12 +3,12 @@
 JSON datasets for trivia and guessing games. This repository contains
 data only; game logic belongs to the application using it.
 
-Current version: 1.0.0. Languages: Indonesian (`id`) and English
-(`en`), 10,500 items per language with the same numbering in both.
+Current version: 1.1.0. Languages: Indonesian (`id`) and English
+(`en`), 11,350 items per language with the same numbering in both.
 
 ## Contents
 
-- `data/id/` and `data/en/`: 43 category files per language
+- `data/id/` and `data/en/`: 45 category files per language
 - `index.json`: category list with groups, item counts, and version
 - `schema/item.schema.json`: item structure
 - `vectors/`: embedding index used to check new items for duplicates
@@ -22,10 +22,11 @@ Categories by group:
 - Guess: guess-flag (234), guess-food (300), guess-animal (300),
   guess-emoji (300), guess-capital (200), guess-currency (150),
   guess-element (236), guess-landmark (150), guess-character (200),
-  guess-movie (100), guess-movie-synopsis (100),
-  guess-movie-poster (100), guess-actor (100), guess-series (100),
+  guess-movie (150), guess-movie-synopsis (150),
+  guess-movie-poster (150), guess-actor (150), guess-series (150),
   guess-profession (150), guess-instrument (100), guess-language (150)
 - Trivia: trivia-culture (300), trivia-science (300),
+  trivia-physics (300), trivia-biology (300),
   trivia-history (300), trivia-geography (300), trivia-indonesia
   (300), trivia-sports (300), trivia-anime (300), trivia-games (300),
   trivia-movies (200), trivia-music (200), trivia-books (150),
@@ -40,7 +41,12 @@ Categories by group:
 
 - Paired Indonesian and English items with stable ids and numbering
 - A unique `concept` key per item, shared across languages
-- Choices, aliases, hints, explanations, tags, and difficulty levels
+- Every answer-bearing item includes a hint and explanation
+- Choices, aliases, tags, and difficulty levels
+- Cinema items include structured `cinema` metadata with `medium`
+  (`film`, `series`, or `both` for actors), `era` (`classic` before
+  2000, `modern` from 2000), and `year`; derived tags repeat the
+  medium and era for tag-based filtering
 - Item types: `guess`, `multiple_choice`, `fact`, `true_false`,
   `riddle`, and `poll` (two choices, no correct answer)
 - Image links with license and attribution metadata where available

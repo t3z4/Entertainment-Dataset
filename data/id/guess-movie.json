@@ -1,8 +1,8 @@
 {
   "locale": "id",
   "category": "guess-movie",
-  "version": "1.0.0",
-  "count": 100,
+  "version": "1.1.0",
+  "count": 150,
   "items": [
     {
       "id": "GMOV-0001",
@@ -12,7 +12,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller misteri Inggris-Amerika tahun 2006.",
       "media": {
@@ -24,8 +26,13 @@
         "prestige",
         "the prestige"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya The Prestige, film thriller misteri Inggris-Amerika tahun 2006."
+      "hint": "Dua pesulap panggung era Victoria saling mengintai rahasia trik teleportasi, dan topi serta kilat listrik menandai obsesi mereka.",
+      "explanation": "Christopher Nolan menyusun rivalitas itu sebagai teka-teki bertingkat tentang pengorbanan, identitas ganda, dan harga sebuah trik sempurna.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0002",
@@ -35,7 +42,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller psikologis Amerika tahun 2014.",
       "media": {
@@ -46,8 +55,13 @@
       "aliases": [
         "gone girl"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Gone Girl, film thriller psikologis Amerika tahun 2014."
+      "hint": "Seorang istri hilang pada ulang tahun pernikahan kelima dan suaminya menjadi sorotan media yang makin mencurigainya.",
+      "explanation": "David Fincher mengadaptasi novel Gillian Flynn menjadi potret pernikahan yang dipenuhi manipulasi, citra publik, dan dendam yang direncanakan rapi.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0003",
@@ -57,7 +71,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama biografi Amerika tahun 2010.",
       "media": {
@@ -69,8 +85,13 @@
         "social network",
         "the social network"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya The Social Network, film drama biografi Amerika tahun 2010."
+      "hint": "Mahasiswa Harvard membangun situs pertemanan dari kamar asrama lalu menghadapi gugatan dari teman dan pihak yang merasa idenya dicuri.",
+      "explanation": "David Fincher dan Aaron Sorkin menggambarkan lahirnya Facebook sebagai kisah ambisi, pengkhianatan, dan perebutan pengakuan di era internet awal.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GMOV-0004",
@@ -80,7 +101,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film aksi Amerika tahun 2001.",
       "media": {
@@ -92,8 +115,13 @@
         "fast and the furious",
         "the fast and the furious"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya The Fast and the Furious, film aksi Amerika tahun 2001."
+      "hint": "Polisi menyamar masuk ke geng balap jalanan Los Angeles dan perlahan lebih loyal pada keluarga baru itu daripada tugasnya.",
+      "explanation": "Film pembuka waralaba ini memadukan balapan mobil modifikasi, perampokan truk, dan ikatan persaudaraan yang kelak jadi ciri khas serinya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0005",
@@ -103,7 +131,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film aksi mata-mata Amerika tahun 1996.",
       "media": {
@@ -114,8 +144,13 @@
       "aliases": [
         "mission: impossible"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Mission: Impossible, film aksi mata-mata Amerika tahun 1996."
+      "hint": "Agen IMF yang dijebak atas kematian timnya di Praha harus membobol markas CIA dengan adegan menggantung kabel yang ikonik.",
+      "explanation": "Brian De Palma memulai waralaba mata-mata ini dengan intrik pengkhianatan internal dan set piece penyusupan yang menegangkan tanpa banyak dialog.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1996
+      }
     },
     {
       "id": "GMOV-0006",
@@ -125,7 +160,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller komedi gelap Korea Selatan tahun 2019.",
       "media": {
@@ -137,8 +174,13 @@
         "gisaengchung",
         "parasite"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Parasite, film thriller komedi gelap Korea Selatan tahun 2019."
+      "hint": "Keluarga miskin menyusup satu per satu menjadi pekerja di rumah mewah, sementara batu keberuntungan dan ruang bawah tanah menyimpan rahasia.",
+      "explanation": "Bong Joon-ho menyatukan komedi, thriller, dan kritik kelas dalam satu rumah bertingkat yang menjadi metafora jurang sosial Korea.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0007",
@@ -148,7 +190,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi animasi Jepang tahun 2001.",
       "media": {
@@ -160,8 +204,13 @@
         "sen to chihiro no kamikakushi",
         "spirited away"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Spirited Away, film fantasi animasi Jepang tahun 2001."
+      "hint": "Gadis yang orang tuanya berubah jadi babi harus bekerja di pemandian roh dan berteman dengan naga sungai yang lupa namanya.",
+      "explanation": "Hayao Miyazaki menciptakan dunia roh yang kaya detail sebagai kisah keberanian, kerja, dan ingatan tentang jati diri.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0008",
@@ -171,7 +220,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi romantis animasi Jepang tahun 2016.",
       "media": {
@@ -183,8 +234,13 @@
         "kimi no na wa",
         "your name"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Your Name, film fantasi romantis animasi Jepang tahun 2016."
+      "hint": "Remaja Tokyo dan gadis desa bertukar tubuh secara misterius sementara komet mendekat dan ingatan mereka saling memudar.",
+      "explanation": "Makoto Shinkai memadukan romansa remaja, bencana, dan kerinduan akan seseorang yang namanya sulit diingat.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0009",
@@ -194,7 +250,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film superhero Amerika tahun 2019.",
       "media": {
@@ -205,8 +263,13 @@
       "aliases": [
         "avengers: endgame"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Avengers: Endgame, film superhero Amerika tahun 2019."
+      "hint": "Para pahlawan yang tersisa melakukan perjalanan waktu mengambil batu-batu kosmik untuk membatalkan jentikan yang menghapus separuh kehidupan.",
+      "explanation": "Kulminasi saga Marvel ini memberi perpisahan emosional bagi beberapa pahlawan awal sambil menutup arc sebelas tahun.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0010",
@@ -216,7 +279,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama romantis Amerika tahun 2004.",
       "media": {
@@ -228,8 +293,13 @@
         "notebook",
         "the notebook"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya The Notebook, film drama romantis Amerika tahun 2004."
+      "hint": "Kisah cinta musim panas di Carolina dibacakan dari buku harian kepada perempuan tua yang ingatannya memudar.",
+      "explanation": "Adaptasi Nicholas Sparks ini terkenal dengan adegan ciuman di tengah hujan dan bingkai cerita di panti jompo.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GMOV-0011",
@@ -239,7 +309,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film superhero Amerika tahun 2021.",
       "media": {
@@ -250,8 +322,13 @@
       "aliases": [
         "spider-man: no way home"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Spider-Man: No Way Home, film superhero Amerika tahun 2021."
+      "hint": "Mantra Doctor Strange yang kacau membuka semesta lain dan mempertemukan tiga versi pahlawan laba-laba dari era berbeda.",
+      "explanation": "Pertemuan lintas generasi itu merayakan sejarah layar lebar tokohnya sekaligus memberi konsekuensi pahit soal identitas rahasia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GMOV-0012",
@@ -261,7 +338,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama romantis musikal Amerika tahun 2018.",
       "media": {
@@ -273,8 +352,13 @@
         "star is born",
         "a star is born"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya A Star Is Born, film drama romantis musikal Amerika tahun 2018."
+      "hint": "Musisi country pecandu alkohol mengangkat penyanyi muda berbakat ke panggung besar, lalu karier mereka bergerak berlawanan arah.",
+      "explanation": "Bradley Cooper dan Lady Gaga membawakan versi keempat kisah klasik ini dengan lagu-lagu yang direkam layaknya konser langsung.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0013",
@@ -284,7 +368,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller aksi Amerika tahun 2014.",
       "media": {
@@ -295,8 +381,13 @@
       "aliases": [
         "john wick"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya John Wick, film thriller aksi Amerika tahun 2014."
+      "hint": "Mantan pembunuh bayaran kembali memburu mafia Rusia setelah anjing pemberian mendiang istrinya dibunuh.",
+      "explanation": "Keanu Reeves memerankan legenda dunia bawah tanah dengan koreografi tembak jarak dekat yang melahirkan waralaba aksi berpengaruh.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0014",
@@ -306,7 +397,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama musikal biografi Inggris-Amerika tahun 2018.",
       "media": {
@@ -317,8 +410,13 @@
       "aliases": [
         "bohemian rhapsody"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Bohemian Rhapsody, film drama musikal biografi Inggris-Amerika tahun 2018."
+      "hint": "Perjalanan band rock Inggris menuju konser Live Aid 1985 berpusat pada vokalis flamboyan bersuara empat oktaf.",
+      "explanation": "Rami Malek memerankan Freddie Mercury dalam biopik yang ditutup rekreasi penampilan Wembley yang legendaris.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0015",
@@ -328,7 +426,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film kriminal Amerika tahun 1994.",
       "media": {
@@ -339,8 +439,13 @@
       "aliases": [
         "pulp fiction"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Pulp Fiction, film kriminal Amerika tahun 1994."
+      "hint": "Dua pembunuh bayaran membahas burger, petinju kabur dari kesepakatan, dan sepasang perampok diner dalam alur yang tidak berurutan.",
+      "explanation": "Quentin Tarantino mengubah dialog santai dan kekerasan mendadak menjadi tonggak sinema kriminal independen tahun sembilan puluhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GMOV-0016",
@@ -350,7 +455,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi Amerika tahun 1994.",
       "media": {
@@ -361,8 +468,13 @@
       "aliases": [
         "forrest gump"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Forrest Gump, film drama komedi Amerika tahun 1994."
+      "hint": "Pria sederhana dari Alabama tanpa sengaja hadir di momen-momen besar Amerika, dari perang Vietnam sampai lari lintas negara.",
+      "explanation": "Tom Hanks membawakan kisah yang dirangkai efek visual menyisipkannya ke rekaman sejarah dan narasi bangku taman.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GMOV-0017",
@@ -372,7 +484,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama Amerika tahun 1994.",
       "media": {
@@ -383,8 +497,13 @@
       "aliases": [
         "the shawshank redemption"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya The Shawshank Redemption, film drama Amerika tahun 1994."
+      "hint": "Bankir yang dipenjara seumur hidup menggali jalan keluar dengan palu batu kecil selama hampir dua dekade sambil berteman dengan narapidana lain.",
+      "explanation": "Adaptasi Stephen King ini tumbuh dari kegagalan box office menjadi film harapan dan persahabatan yang dicintai lintas generasi.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GMOV-0018",
@@ -394,7 +513,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film kriminal Amerika tahun 1972.",
       "media": {
@@ -405,8 +526,13 @@
       "aliases": [
         "the godfather"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya The Godfather, film kriminal Amerika tahun 1972."
+      "hint": "Patriark keluarga mafia Sisilia di New York menolak bisnis narkoba, dan putra bungsunya yang awalnya menjauh perlahan mengambil alih.",
+      "explanation": "Francis Ford Coppola mengadaptasi novel Mario Puzo menjadi saga kekuasaan keluarga yang mengubah wajah film gangster Amerika.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1972
+      }
     },
     {
       "id": "GMOV-0019",
@@ -416,7 +542,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama musikal Amerika tahun 2017.",
       "media": {
@@ -428,8 +556,13 @@
         "greatest showman",
         "the greatest showman"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya The Greatest Showman, film drama musikal Amerika tahun 2017."
+      "hint": "Pengusaha sirkus abad ke-19 merekrut para penampil unik dan membangun pertunjukan musikal penuh warna di New York.",
+      "explanation": "Hugh Jackman memimpin musikal longgar berdasarkan PT Barnum dengan lagu-lagu pop modern dan tema merayakan perbedaan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0020",
@@ -439,7 +572,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi musikal Inggris-Amerika tahun 2023.",
       "media": {
@@ -450,8 +585,13 @@
       "aliases": [
         "wonka"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Wonka, film fantasi musikal Inggris-Amerika tahun 2023."
+      "hint": "Pemuda miskin tiba di kota dengan mimpi membuka toko cokelat, tetapi kartel cokelat dan pemilik penginapan licik menghalanginya.",
+      "explanation": "Prekuel musikal ini menceritakan masa muda pembuat cokelat eksentrik dari karya Roald Dahl sebelum pabrik terkenalnya berdiri.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0021",
@@ -461,7 +601,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi Inggris-Amerika tahun 2001.",
       "media": {
@@ -473,8 +615,13 @@
         "harry potter and the philosopher's stone",
         "harry potter and the sorcerer's stone"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Harry Potter and the Philosopher's Stone, film fantasi Inggris-Amerika tahun 2001."
+      "hint": "Anak yatim berkacamata mengetahui dirinya penyihir dan masuk sekolah sihir, tempat batu pemberi keabadian disembunyikan.",
+      "explanation": "Film pertama seri ini memperkenalkan dunia sihir JK Rowling ke layar lebar dan menjadi fondasi waralaba keluarga terbesar era modern.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0022",
@@ -484,7 +631,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi epik Selandia Baru-Amerika tahun 2001.",
       "media": {
@@ -495,8 +644,13 @@
       "aliases": [
         "the lord of the rings: the fellowship of the ring"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya The Lord of the Rings: The Fellowship of the Ring, film fantasi epik Selandia Baru-Amerika tahun 2001."
+      "hint": "Hobbit kecil dan delapan pendamping berangkat dari Rivendell membawa cincin jahat menuju gunung api untuk dimusnahkan.",
+      "explanation": "Peter Jackson membuka trilogi Tolkien dengan lokasi Selandia Baru dan persekutuan lintas ras yang baru terbentuk.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0023",
@@ -506,7 +660,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi petualangan animasi Amerika tahun 2023.",
       "media": {
@@ -518,8 +674,13 @@
         "super mario bros. movie",
         "the super mario bros. movie"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya The Super Mario Bros. Movie, film komedi petualangan animasi Amerika tahun 2023."
+      "hint": "Tukang ledeng bersaudara dari Brooklyn tersedot ke Kerajaan Jamur dan membantu putri melawan raja kura-kura yang ingin menikahinya.",
+      "explanation": "Adaptasi gim Nintendo ini dipenuhi referensi level dan musik klasik yang dikemas sebagai petualangan animasi keluarga.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0024",
@@ -529,7 +690,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi animasi Amerika tahun 2014.",
       "media": {
@@ -541,8 +704,13 @@
         "lego movie",
         "the lego movie"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya The Lego Movie, film komedi animasi Amerika tahun 2014."
+      "hint": "Pekerja konstruksi biasa yang selalu mengikuti instruksi dipilih sebagai sosok istimewa untuk menghentikan penguasa yang ingin membekukan dunia balok.",
+      "explanation": "Animasi stop-motion semu ini merayakan kreativitas bermain dan sindiran terhadap keseragaman korporat.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0025",
@@ -552,7 +720,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film superhero animasi Amerika tahun 2014.",
       "media": {
@@ -563,8 +733,13 @@
       "aliases": [
         "big hero 6"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Big Hero 6, film superhero animasi Amerika tahun 2014."
+      "hint": "Remaja jenius San Fransokyo mengubah robot perawat tiup peninggalan kakaknya menjadi anggota tim pahlawan berteknologi.",
+      "explanation": "Disney memadukan duka kehilangan kakak dengan aksi superhero dan robot lembut yang menjadi jantung emosional cerita.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0026",
@@ -574,7 +749,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi animasi Amerika tahun 2012.",
       "media": {
@@ -585,8 +762,13 @@
       "aliases": [
         "wreck-it ralph"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Wreck-It Ralph, film komedi animasi Amerika tahun 2012."
+      "hint": "Penjahat gim arkade bosan jadi tokoh jahat dan menyusup ke gim balap permen demi memenangkan medali pahlawan.",
+      "explanation": "Dunia di balik layar arkade digambarkan sebagai kota yang hidup setelah jam tutup, lengkap dengan krisis identitas tokoh gim.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0027",
@@ -596,7 +778,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi gelap animasi Amerika tahun 2009.",
       "media": {
@@ -607,8 +791,13 @@
       "aliases": [
         "coraline"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Coraline, film fantasi gelap animasi Amerika tahun 2009."
+      "hint": "Gadis menemukan pintu kecil menuju rumah versi lain tempat orang tua berkancing mata tampak lebih perhatian.",
+      "explanation": "Animasi stop-motion Laika dari novel Neil Gaiman ini memadukan dongeng anak dengan horor yang mengganggu.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GMOV-0028",
@@ -618,7 +807,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama musikal animasi Amerika tahun 1998.",
       "media": {
@@ -630,8 +821,13 @@
         "prince of egypt",
         "the prince of egypt"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya The Prince of Egypt, film drama musikal animasi Amerika tahun 1998."
+      "hint": "Pangeran Mesir mengetahui asal-usul Ibraninya, melarikan diri ke gurun, lalu kembali menuntut pembebasan budak dari saudara angkatnya sang firaun.",
+      "explanation": "DreamWorks menggarap kisah Keluaran sebagai musikal animasi epik dengan adegan terbelahnya laut yang spektakuler.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GMOV-0029",
@@ -641,7 +837,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi musikal animasi Amerika tahun 1997.",
       "media": {
@@ -652,8 +850,13 @@
       "aliases": [
         "anastasia"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Anastasia, film fantasi musikal animasi Amerika tahun 1997."
+      "hint": "Gadis yatim Rusia yang hilang ingatan bepergian ke Paris bersama dua penipu yang berharap ia benar-benar putri kekaisaran yang selamat.",
+      "explanation": "Musikal animasi non-Disney ini memadukan legenda Romanov, sihir Rasputin, dan lagu perjalanan menuju Paris.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GMOV-0030",
@@ -663,7 +866,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film fiksi ilmiah animasi Amerika tahun 1999.",
       "media": {
@@ -675,8 +880,13 @@
         "iron giant",
         "the iron giant"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya The Iron Giant, film fiksi ilmiah animasi Amerika tahun 1999."
+      "hint": "Anak laki-laki di Maine era Perang Dingin berteman dengan robot raksasa dari luar angkasa yang memakan logam dan menolak jadi senjata.",
+      "explanation": "Brad Bird menyutradarai kisah anti-kekerasan yang kini dianggap klasik animasi meski dulu gagal di box office.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GMOV-0031",
@@ -686,7 +896,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi keluarga Inggris-Prancis tahun 2017.",
       "media": {
@@ -697,8 +909,13 @@
       "aliases": [
         "paddington 2"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Paddington 2, film komedi keluarga Inggris-Prancis tahun 2017."
+      "hint": "Beruang sopan pencinta selai jeruk dipenjara karena dijebak pencuri buku pop-up dan mengubah kehidupan para narapidana.",
+      "explanation": "Sekuel keluarga Inggris ini dipuji karena kehangatan, humor visual, dan penampilan Hugh Grant sebagai aktor narsis.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0032",
@@ -708,7 +925,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film misteri Amerika tahun 2019.",
       "media": {
@@ -719,8 +938,13 @@
       "aliases": [
         "knives out"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Knives Out, film misteri Amerika tahun 2019."
+      "hint": "Detektif beraksen selatan menyelidiki kematian penulis novel misteri kaya di rumahnya, dengan keluarga serakah sebagai tersangka.",
+      "explanation": "Rian Johnson menghidupkan kembali whodunit klasik dengan putaran yang membalik struktur misteri di tengah jalan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0033",
@@ -730,7 +954,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film horor pasca-apokaliptik Amerika tahun 2018.",
       "media": {
@@ -742,8 +968,13 @@
         "quiet place",
         "a quiet place"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya A Quiet Place, film horor pasca-apokaliptik Amerika tahun 2018."
+      "hint": "Keluarga bertahan hidup dengan bahasa isyarat dan langkah tanpa suara karena makhluk buta memburu lewat pendengaran tajam.",
+      "explanation": "John Krasinski menyutradarai horor yang hampir tanpa dialog dan menjadikan kesunyian bioskop bagian dari ketegangan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0034",
@@ -753,7 +984,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film horor supernatural Amerika tahun 2013.",
       "media": {
@@ -765,8 +998,13 @@
         "conjuring",
         "the conjuring"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya The Conjuring, film horor supernatural Amerika tahun 2013."
+      "hint": "Pasangan penyelidik paranormal membantu keluarga petani Rhode Island yang rumahnya diganggu roh penyihir abad ke-17.",
+      "explanation": "James Wan membangun semesta horor dari berkas kasus Ed dan Lorraine Warren dengan gaya rumah hantu klasik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GMOV-0035",
@@ -776,7 +1014,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film slasher Amerika tahun 1978.",
       "media": {
@@ -787,8 +1027,13 @@
       "aliases": [
         "halloween"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Halloween, film slasher Amerika tahun 1978."
+      "hint": "Pembunuh bertopeng putih kabur dari rumah sakit jiwa dan memburu remaja pengasuh anak pada malam 31 Oktober di kota kecil Illinois.",
+      "explanation": "John Carpenter membuat slasher berbiaya rendah dengan musik piano minimalis yang menjadi cetak biru genre selama puluhan tahun.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1978
+      }
     },
     {
       "id": "GMOV-0036",
@@ -798,7 +1043,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film slasher Amerika tahun 1996.",
       "media": {
@@ -809,8 +1056,13 @@
       "aliases": [
         "scream"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Scream, film slasher Amerika tahun 1996."
+      "hint": "Pembunuh bertopeng hantu menelepon remaja dan menguji pengetahuan film horor mereka sebelum menyerang.",
+      "explanation": "Wes Craven dan Kevin Williamson membuat slasher meta yang menyindir aturan genre sambil tetap mematuhinya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1996
+      }
     },
     {
       "id": "GMOV-0037",
@@ -820,7 +1072,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film horor supernatural Amerika tahun 1973.",
       "media": {
@@ -832,8 +1086,13 @@
         "exorcist",
         "the exorcist"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya The Exorcist, film horor supernatural Amerika tahun 1973."
+      "hint": "Dua imam melakukan ritual pengusiran setan pada gadis dua belas tahun di Georgetown setelah dokter gagal menjelaskan gejalanya.",
+      "explanation": "Film William Friedkin ini mengguncang penonton dengan efek praktis dan pertanyaan iman versus sains.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
     },
     {
       "id": "GMOV-0038",
@@ -843,7 +1102,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama olahraga Amerika tahun 2015.",
       "media": {
@@ -854,8 +1115,13 @@
       "aliases": [
         "creed"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Creed, film drama olahraga Amerika tahun 2015."
+      "hint": "Petinju muda anak juara legendaris meminta dilatih oleh mantan rival ayahnya di Philadelphia.",
+      "explanation": "Ryan Coogler menghidupkan waralaba tinju lama lewat generasi baru dan hubungan ayah anak yang belum selesai.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GMOV-0039",
@@ -865,7 +1131,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama animasi Jepang tahun 2016.",
       "media": {
@@ -877,8 +1145,13 @@
         "silent voice",
         "a silent voice"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya A Silent Voice, film drama animasi Jepang tahun 2016."
+      "hint": "Remaja yang dulu merundung gadis tunarungu di sekolah dasar mencari penebusan bertahun-tahun kemudian.",
+      "explanation": "Animasi Kyoto Animation ini membahas rasa bersalah, bunuh diri, dan belajar mendengar orang lain dengan jujur.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0040",
@@ -888,7 +1161,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi aksi animasi Amerika tahun 2010.",
       "media": {
@@ -899,8 +1174,13 @@
       "aliases": [
         "how to train your dragon"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya How to Train Your Dragon, film fantasi aksi animasi Amerika tahun 2010."
+      "hint": "Remaja Viking kurus yang seharusnya membunuh naga justru berteman dengan naga hitam langka yang kehilangan sirip ekornya.",
+      "explanation": "DreamWorks memadukan penerbangan memukau dan kisah ayah anak tentang mengubah tradisi kekerasan suku.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GMOV-0041",
@@ -910,7 +1190,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film olahraga biografis India tahun 2016.",
       "media": {
@@ -921,8 +1203,13 @@
       "aliases": [
         "dangal"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Dangal, film olahraga biografis India tahun 2016."
+      "hint": "Mantan pegulat India melatih dua putrinya dengan keras hingga meraih medali di Commonwealth Games.",
+      "explanation": "Aamir Khan memerankan Mahavir Singh Phogat dalam biopik olahraga yang memecahkan rekor box office India di Tiongkok.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0042",
@@ -932,7 +1219,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi India tahun 2009.",
       "media": {
@@ -943,8 +1232,13 @@
       "aliases": [
         "3 idiots"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya 3 Idiots, film drama komedi India tahun 2009."
+      "hint": "Tiga mahasiswa teknik di India menantang sistem pendidikan hafalan, dan dua di antaranya mencari sahabat yang hilang sepuluh tahun kemudian.",
+      "explanation": "Komedi drama Bollywood ini mempopulerkan frasa penenang hati sambil mengkritik tekanan akademik yang mematikan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GMOV-0043",
@@ -954,7 +1248,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama Inggris tahun 2008.",
       "media": {
@@ -965,8 +1261,13 @@
       "aliases": [
         "slumdog millionaire"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Slumdog Millionaire, film drama Inggris tahun 2008."
+      "hint": "Remaja miskin Mumbai menjawab soal kuis televisi bernilai besar lewat kenangan hidup kerasnya di kawasan kumuh.",
+      "explanation": "Danny Boyle merangkai setiap pertanyaan kuis dengan episode masa lalu Jamal dalam gaya visual yang energik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GMOV-0044",
@@ -976,7 +1277,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film horor aksi Korea Selatan tahun 2016.",
       "media": {
@@ -988,8 +1291,13 @@
         "busanhaeng",
         "train to busan"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Train to Busan, film horor aksi Korea Selatan tahun 2016."
+      "hint": "Ayah sibuk dan putrinya terjebak di kereta menuju kota pelabuhan selatan saat wabah zombie menyebar dari gerbong ke gerbong.",
+      "explanation": "Horor Korea ini memadukan aksi ruang sempit dengan kritik kelas dan pengorbanan seorang ayah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0045",
@@ -999,7 +1307,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller aksi neo-noir Korea Selatan tahun 2003.",
       "media": {
@@ -1011,8 +1321,13 @@
         "oldboy",
         "oldeuboi"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Oldboy, film thriller aksi neo-noir Korea Selatan tahun 2003."
+      "hint": "Pria dikurung lima belas tahun di kamar hotel tanpa tahu sebabnya, lalu dibebaskan untuk mencari pelaku dengan palu sebagai senjata.",
+      "explanation": "Park Chan-wook terkenal lewat adegan pertarungan koridor satu pengambilan dan putaran akhir yang mengguncang.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GMOV-0046",
@@ -1022,7 +1337,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi romantis Prancis-Jerman tahun 2001.",
       "media": {
@@ -1034,8 +1351,13 @@
         "amélie",
         "le fabuleux destin d'amélie poulain"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Amélie, film komedi romantis Prancis-Jerman tahun 2001."
+      "hint": "Pelayan kafe pemalu di Montmartre diam-diam memperbaiki hidup orang-orang di sekitarnya sambil mengejar pemilik album foto misterius.",
+      "explanation": "Palet hijau merah dan musik Yann Tiersen menjadikan romansa Paris ini ikon sinema Prancis modern.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0047",
@@ -1045,7 +1367,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama kriminal Brasil tahun 2002.",
       "media": {
@@ -1057,8 +1381,13 @@
         "cidade de deus",
         "city of god"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya City of God, film drama kriminal Brasil tahun 2002."
+      "hint": "Fotografer muda mendokumentasikan naik turunnya geng narkoba di favela Rio sejak akhir enam puluhan.",
+      "explanation": "Penyutradaraan kinetik dan pemeran non-profesional dari kawasan kumuh memberi energi dokumenter pada drama kriminal ini.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0048",
@@ -1068,7 +1397,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fantasi gelap Spanyol-Meksiko tahun 2006.",
       "media": {
@@ -1080,8 +1411,13 @@
         "el laberinto del fauno",
         "pan's labyrinth"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Pan's Labyrinth, film fantasi gelap Spanyol-Meksiko tahun 2006."
+      "hint": "Gadis kecil di Spanyol era Franco melarikan diri ke dunia dongeng faun dan peri sementara ayah tirinya yang kapten fasis memburu gerilyawan.",
+      "explanation": "Guillermo del Toro menyandingkan kekejaman perang saudara dengan tugas-tugas dongeng gelap yang sama berbahayanya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0049",
@@ -1091,7 +1427,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi Italia tahun 1997.",
       "media": {
@@ -1103,8 +1441,13 @@
         "la vita è bella",
         "life is beautiful"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Life Is Beautiful, film drama komedi Italia tahun 1997."
+      "hint": "Ayah Yahudi Italia mengubah kamp konsentrasi menjadi permainan poin demi melindungi kepolosan putra kecilnya.",
+      "explanation": "Roberto Benigni memadukan komedi slapstick paruh awal dengan tragedi Holocaust dan meraih Oscar aktor terbaik.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GMOV-0050",
@@ -1114,7 +1457,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama Italia tahun 1988.",
       "media": {
@@ -1126,54 +1471,73 @@
         "cinema paradiso",
         "nuovo cinema paradiso"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Cinema Paradiso, film drama Italia tahun 1988."
+      "hint": "Sutradara sukses mengenang masa kecilnya di bioskop desa Sisilia dan persahabatan dengan proyeksionis tua yang buta.",
+      "explanation": "Giuseppe Tornatore merayakan cinta pada sinema lewat montase adegan ciuman yang dulu disensor pastor desa.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GMOV-0051",
       "no": 51,
-      "concept": "movie:shichinin-no-samurai",
+      "concept": "movie:the-umbrellas-of-cherbourg",
       "category": "guess-movie",
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
-      "prompt": "Tebak film dari emoji ini. Film drama epik Jepang tahun 1954.",
+      "prompt": "Tebak film dari emoji ini. Film musikal romantis Prancis tahun 1964.",
       "media": {
         "kind": "emoji",
-        "emoji": "⚔️🌾🏯"
+        "emoji": "☂️💔🎶"
       },
-      "answer": "Seven Samurai",
+      "answer": "The Umbrellas of Cherbourg",
       "aliases": [
-        "seven samurai",
-        "shichinin no samurai"
+        "the umbrellas of cherbourg",
+        "les parapluies de cherbourg"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Seven Samurai, film drama epik Jepang tahun 1954."
+      "hint": "Film Jacques Demy ini dibintangi Catherine Deneuve dan seluruh dialognya dinyanyikan.",
+      "explanation": "The Umbrellas of Cherbourg (1964) adalah musikal Prancis tentang cinta muda yang terpisah oleh wajib militer dan pilihan hidup.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1964
+      }
     },
     {
       "id": "GMOV-0052",
       "no": 52,
-      "concept": "movie:rashomon",
+      "concept": "movie:wild-strawberries",
       "category": "guess-movie",
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
-      "prompt": "Tebak film dari emoji ini. Film drama Jepang tahun 1950.",
+      "prompt": "Tebak film dari emoji ini. Film drama Swedia tahun 1957.",
       "media": {
         "kind": "emoji",
-        "emoji": "🌧️🏯🗡️"
+        "emoji": "🍓🚗💭"
       },
-      "answer": "Rashomon",
+      "answer": "Wild Strawberries",
       "aliases": [
-        "rashomon",
-        "rashōmon"
+        "wild strawberries",
+        "smultronstallet"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Rashomon, film drama Jepang tahun 1950."
+      "hint": "Film Ingmar Bergman ini mengikuti profesor tua dalam perjalanan menerima gelar kehormatan sambil dihantui mimpi dan kenangan.",
+      "explanation": "Wild Strawberries (1957) memakai perjalanan darat dan kilas balik mimpi untuk meninjau penyesalan serta jarak emosional seorang profesor tua.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GMOV-0053",
@@ -1183,7 +1547,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film wuxia berbahasa Mandarin tahun 2000.",
       "media": {
@@ -1195,8 +1561,13 @@
         "crouching tiger, hidden dragon",
         "wo hu cang long"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Crouching Tiger, Hidden Dragon, film wuxia berbahasa Mandarin tahun 2000."
+      "hint": "Pendekar perempuan dan pencuri pedang giok legendaris saling terhubung lewat kisah cinta terpendam dan guru yang menyamar.",
+      "explanation": "Ang Lee membawa wuxia ke penonton global dengan pertarungan melayang di pucuk bambu dan drama emosi yang tertahan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GMOV-0054",
@@ -1206,7 +1577,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film wuxia Tiongkok-Hong Kong tahun 2002.",
       "media": {
@@ -1218,8 +1591,13 @@
         "hero",
         "ying xiong"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Hero, film wuxia Tiongkok-Hong Kong tahun 2002."
+      "hint": "Pejabat tanpa nama menghadap kaisar Qin mengaku telah membunuh tiga pendekar buronan, lalu ceritanya diuji versi demi versi.",
+      "explanation": "Zhang Yimou memakai kode warna merah, biru, dan putih untuk membedakan versi kisah dalam wuxia yang visualnya memukau.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0055",
@@ -1229,7 +1607,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film bela diri biografis Hong Kong tahun 2008.",
       "media": {
@@ -1241,8 +1621,13 @@
         "ip man",
         "yip man"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Ip Man, film bela diri biografis Hong Kong tahun 2008."
+      "hint": "Guru Wing Chun dari Foshan melawan penjajah Jepang di masa perang lalu pindah ke Hong Kong dan membuka sekolah bela diri.",
+      "explanation": "Donnie Yen mempopulerkan kembali seni bela diri yang juga dipelajari Bruce Lee lewat biopik aksi yang elegan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GMOV-0056",
@@ -1252,7 +1637,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi aksi Hong Kong-Tiongkok tahun 2004.",
       "media": {
@@ -1264,8 +1651,13 @@
         "gong fu",
         "kung fu hustle"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Kung Fu Hustle, film komedi aksi Hong Kong-Tiongkok tahun 2004."
+      "hint": "Preman gagal dan sahabatnya mengusik kompleks perumahan miskin yang ternyata dihuni para master bela diri bersembunyi.",
+      "explanation": "Stephen Chow memadukan komedi kartun, referensi wuxia, dan efek digital dalam pertarungan gang kapak yang kacau.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GMOV-0057",
@@ -1275,7 +1667,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller kriminal Hong Kong tahun 2002.",
       "media": {
@@ -1287,8 +1681,13 @@
         "infernal affairs",
         "mou gaan dou"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Infernal Affairs, film thriller kriminal Hong Kong tahun 2002."
+      "hint": "Polisi menyamar di triad dan mata-mata triad di kepolisian Hong Kong saling memburu identitas lewat telepon genggam.",
+      "explanation": "Thriller ini menjadi dasar remake Martin Scorsese yang memenangkan Oscar film terbaik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0058",
@@ -1298,7 +1697,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film aksi bela diri Indonesia tahun 2011.",
       "media": {
@@ -1310,8 +1711,13 @@
         "serbuan maut",
         "the raid"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Serbuan Maut, film aksi bela diri Indonesia tahun 2011."
+      "hint": "Pasukan khusus Indonesia menyerbu gedung apartemen kumuh lantai demi lantai untuk menangkap bandar narkoba di puncak.",
+      "explanation": "Gareth Evans dan Iko Uwais memamerkan pencak silat dalam aksi satu gedung yang dipuji kritikus dunia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GMOV-0059",
@@ -1321,7 +1727,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama Indonesia tahun 2008.",
       "media": {
@@ -1333,8 +1741,13 @@
         "laskar pelangi",
         "the rainbow troops"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Laskar Pelangi, film drama Indonesia tahun 2008."
+      "hint": "Sepuluh anak Belitung mempertahankan sekolah Muhammadiyah yang nyaris ditutup sambil bermimpi melampaui kemiskinan tambang timah.",
+      "explanation": "Adaptasi Andrea Hirata ini menjadi fenomena box office Indonesia dan mengangkat pendidikan anak daerah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GMOV-0060",
@@ -1344,7 +1757,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama romantis Indonesia tahun 2002.",
       "media": {
@@ -1356,8 +1771,13 @@
         "ada apa dengan cinta?",
         "what's up with love?"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Ada Apa dengan Cinta?, film drama romantis Indonesia tahun 2002."
+      "hint": "Siswi SMA Jakarta yang gemar sastra jatuh cinta pada siswa pindahan pendiam yang suka membaca buku puisi.",
+      "explanation": "Film Rudi Soedjarwo ini menandai kebangkitan perfilman Indonesia dan melambungkan Dian Sastrowardoyo serta Nicholas Saputra.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0061",
@@ -1367,7 +1787,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film romansa biografis Indonesia tahun 2012.",
       "media": {
@@ -1378,8 +1800,13 @@
       "aliases": [
         "habibie & ainun"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Habibie & Ainun, film romansa biografis Indonesia tahun 2012."
+      "hint": "Insinyur pesawat Indonesia dan istrinya yang dokter saling menopang dari masa kuliah di Bandung hingga kursi kepresidenan.",
+      "explanation": "Biopik BJ Habibie ini memadukan sejarah teknologi dirgantara dengan kisah cinta yang bertahan puluhan tahun.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0062",
@@ -1389,7 +1816,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film horor Indonesia tahun 2017.",
       "media": {
@@ -1401,8 +1830,13 @@
         "pengabdi setan",
         "satan's slaves"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Pengabdi Setan, film horor Indonesia tahun 2017."
+      "hint": "Ibu yang sakit bertahun-tahun meninggal, lalu sosoknya kembali menghantui rumah dan membunyikan lonceng untuk memanggil anak-anaknya.",
+      "explanation": "Joko Anwar menghidupkan kembali horor klasik 1980 menjadi fenomena modern dengan sekte dan misteri keluarga.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0063",
@@ -1412,7 +1846,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama romantis Indonesia tahun 2018.",
       "media": {
@@ -1423,8 +1859,13 @@
       "aliases": [
         "dilan 1990"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Dilan 1990, film drama romantis Indonesia tahun 2018."
+      "hint": "Siswa Bandung berkendara motor dan merayu siswi pindahan lewat telepon umum serta ramalan bahwa ia akan merindukannya.",
+      "explanation": "Adaptasi novel Pidi Baiq ini memicu nostalgia Bandung awal sembilan puluhan dan antrean penonton remaja.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0064",
@@ -1434,7 +1875,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi Indonesia tahun 2016.",
       "media": {
@@ -1445,8 +1888,13 @@
       "aliases": [
         "warkop dki reborn: jangkrik boss! part 1"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Warkop DKI Reborn: Jangkrik Boss! Part 1, film komedi Indonesia tahun 2016."
+      "hint": "Tiga sahabat kocak meniru gaya trio komedi legendaris Indonesia dalam petualangan yang berakhir dengan peta harta karun menuju Malaysia.",
+      "explanation": "Reboot ini memperkenalkan kembali humor Dono, Kasino, dan Indro kepada generasi baru lewat pemeran yang meniru gaya mereka.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0065",
@@ -1456,7 +1904,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film superhero Indonesia tahun 2019.",
       "media": {
@@ -1467,8 +1917,13 @@
       "aliases": [
         "gundala"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Gundala, film superhero Indonesia tahun 2019."
+      "hint": "Pemuda Jakarta yang kekuatan petirnya bangkit setelah tersambar petir melawan pengusaha korup yang menguasai kota lewat serum pengendali pikiran.",
+      "explanation": "Joko Anwar membuka semesta superhero Bumilangit dari komik Hasmi dengan nuansa kota yang suram.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0066",
@@ -1478,7 +1933,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film horor Indonesia tahun 2022.",
       "media": {
@@ -1489,8 +1946,13 @@
       "aliases": [
         "kkn di desa penari"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya KKN di Desa Penari, film horor Indonesia tahun 2022."
+      "hint": "Enam mahasiswa menjalani kuliah kerja nyata di desa terpencil dan salah satunya melanggar tabu penari gaib penjaga hutan.",
+      "explanation": "Adaptasi utas viral ini menjadi salah satu film Indonesia terlaris sepanjang masa dan memicu wisata ke lokasi syuting.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0067",
@@ -1500,7 +1962,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi Indonesia tahun 2022.",
       "media": {
@@ -1512,8 +1976,13 @@
         "missing home",
         "ngeri-ngeri sedap"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Ngeri-Ngeri Sedap, film drama komedi Indonesia tahun 2022."
+      "hint": "Empat bersaudara Batak pulang ke Danau Toba karena kabar orang tua akan bercerai, padahal itu siasat agar mereka berkumpul.",
+      "explanation": "Komedi drama Bene Dion ini mengangkat budaya Batak, perantauan, dan luka keluarga yang jarang dibicarakan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0068",
@@ -1523,7 +1992,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller western Indonesia tahun 2017.",
       "media": {
@@ -1535,8 +2006,13 @@
         "marlina si pembunuh dalam empat babak",
         "marlina the murderer in four acts"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Marlina si Pembunuh dalam Empat Babak, film thriller western Indonesia tahun 2017."
+      "hint": "Janda Sumba membawa kepala pemerkosanya dalam perjalanan panjang menuntut keadilan di tanah sabana yang kering.",
+      "explanation": "Mouly Surya menggarap western feminis Indonesia yang berkeliling festival dunia dan memenangi banyak penghargaan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0069",
@@ -1546,7 +2022,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film dokumenter Denmark-Inggris-Norwegia tahun 2012.",
       "media": {
@@ -1558,8 +2036,13 @@
         "jagal",
         "the act of killing"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Jagal, film dokumenter Denmark-Inggris-Norwegia tahun 2012."
+      "hint": "Mantan algojo pembantaian 1965 diminta membuat film tentang kejahatannya sendiri dengan gaya musikal dan gangster Hollywood.",
+      "explanation": "Dokumenter Joshua Oppenheimer ini mengguncang dunia dan membuka pembicaraan tentang impunitas pelaku di Indonesia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0070",
@@ -1569,7 +2052,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller Indonesia tahun 2012.",
       "media": {
@@ -1581,8 +2066,13 @@
         "modus anomali",
         "ritual"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Modus Anomali, film thriller Indonesia tahun 2012."
+      "hint": "Keluarga berkemah di hutan diganggu orang asing bertopeng yang merekam mereka dan memburu satu per satu.",
+      "explanation": "Joko Anwar bereksperimen dengan thriller slasher dan putaran identitas yang membalik pemahaman penonton.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0071",
@@ -1592,7 +2082,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller psikologis Indonesia tahun 2009.",
       "media": {
@@ -1604,8 +2096,13 @@
         "pintu terlarang",
         "the forbidden door"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Pintu Terlarang, film thriller psikologis Indonesia tahun 2009."
+      "hint": "Pemahat patung menemukan pintu merah di studio bawah tanah yang dilarang dibuka oleh kekasihnya yang misterius.",
+      "explanation": "Thriller psikologis Joko Anwar ini bermain dengan realitas, trauma, dan rahasia di balik pintu yang terlarang.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GMOV-0072",
@@ -1615,7 +2112,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi Indonesia tahun 2003.",
       "media": {
@@ -1627,8 +2126,13 @@
         "arisan!",
         "the gathering"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Arisan!, film drama komedi Indonesia tahun 2003."
+      "hint": "Lima sahabat Jakarta berkumpul rutin bergiliran mengumpulkan uang sambil bergulat dengan perselingkuhan, orientasi seksual, dan gengsi kelas menengah.",
+      "explanation": "Nia Dinata memotret gaya hidup urban pasca-reformasi dengan humor satir yang terasa berani pada masanya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GMOV-0073",
@@ -1638,7 +2142,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi romantis Indonesia tahun 2005.",
       "media": {
@@ -1650,8 +2156,13 @@
         "janji joni",
         "joni's promise"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Janji Joni, film komedi romantis Indonesia tahun 2005."
+      "hint": "Pengantar rol film bioskop harus mengantar tepat waktu sambil mengejar gadis yang baru ditemuinya dalam satu malam Jakarta.",
+      "explanation": "Karya awal Joko Anwar ini merayakan kecintaan pada bioskop dan kota lewat referensi film-film klasik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GMOV-0074",
@@ -1661,7 +2172,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama Indonesia tahun 2002.",
       "media": {
@@ -1672,8 +2185,13 @@
       "aliases": [
         "eliana, eliana"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Eliana, Eliana, film drama Indonesia tahun 2002."
+      "hint": "Ibu dan anak perempuan yang lama berpisah berkeliling Jakarta semalam dengan taksi sambil membuka luka lama.",
+      "explanation": "Riri Riza membuat drama intim tentang hubungan ibu anak dan kerasnya hidup perempuan di ibu kota.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0075",
@@ -1683,7 +2201,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi Indonesia tahun 2006.",
       "media": {
@@ -1695,8 +2215,13 @@
         "berbagi suami",
         "love for share"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Berbagi Suami, film drama komedi Indonesia tahun 2006."
+      "hint": "Tiga perempuan dari latar berbeda menjalani tiga perkawinan poligami yang terpisah, dan masing-masing mencari jalan keluarnya sendiri.",
+      "explanation": "Nia Dinata mengangkat isu poligami dengan komedi satir dan sudut pandang perempuan yang beragam.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0076",
@@ -1706,7 +2231,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama Indonesia tahun 2006.",
       "media": {
@@ -1717,8 +2244,13 @@
       "aliases": [
         "denias, senandung di atas awan"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Denias, Senandung di Atas Awan, film drama Indonesia tahun 2006."
+      "hint": "Anak Papua berjalan jauh menembus pegunungan demi bersekolah dan mengejar mimpi melihat dunia di atas awan.",
+      "explanation": "Drama anak ini menyorot ketimpangan pendidikan di Papua dengan lanskap pegunungan yang megah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0077",
@@ -1728,7 +2260,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi Indonesia tahun 2007.",
       "media": {
@@ -1739,8 +2273,13 @@
       "aliases": [
         "nagabonar jadi 2"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Nagabonar Jadi 2, film drama komedi Indonesia tahun 2007."
+      "hint": "Mantan pencopet legendaris dari Medan datang ke Jakarta dan berhadapan dengan gaya hidup modern anaknya yang pengusaha.",
+      "explanation": "Sekuel komedi klasik ini mempertemukan Deddy Mizwar dengan Tora Sudiro dalam benturan generasi dan nilai.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GMOV-0078",
@@ -1750,7 +2289,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi Indonesia tahun 2007.",
       "media": {
@@ -1761,8 +2302,13 @@
       "aliases": [
         "quickie express"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Quickie Express, film komedi Indonesia tahun 2007."
+      "hint": "Tukang ojek miskin direkrut layanan pijat panggilan berkedok dan terjebak cinta serta komedi situasi Jakarta.",
+      "explanation": "Komedi Dimas Djayadiningrat ini mempopulerkan humor dewasa urban dengan pemeran Tora Sudiro dan Lukman Sardi.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GMOV-0079",
@@ -1772,7 +2318,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi romantis Indonesia tahun 2007.",
       "media": {
@@ -1783,31 +2331,42 @@
       "aliases": [
         "get married"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Get Married, film komedi romantis Indonesia tahun 2007."
+      "hint": "Mae, gadis Betawi, dan tiga sahabat laki-lakinya sama-sama dikejar target menikah oleh orang tua mereka dan mencari jodoh dengan cara kocak.",
+      "explanation": "Komedi Hanung Bramantyo ini mengangkat tekanan sosial menikah muda yang dialami Mae dan tiga sahabat laki-lakinya dalam budaya Betawi Jakarta.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GMOV-0080",
       "no": 80,
-      "concept": "movie:ayat-ayat-cinta",
+      "concept": "movie:mencuri-raden-saleh",
       "category": "guess-movie",
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
-      "prompt": "Tebak film dari emoji ini. Film drama romantis Indonesia tahun 2008.",
+      "prompt": "Tebak film dari emoji ini. Film perampokan Indonesia tahun 2022.",
       "media": {
         "kind": "emoji",
-        "emoji": "📖❤️🕌"
+        "emoji": "🖼️🥷🏛️"
       },
-      "answer": "Ayat-Ayat Cinta",
+      "answer": "Mencuri Raden Saleh",
       "aliases": [
-        "ayat-ayat cinta",
-        "verses of love"
+        "mencuri raden saleh"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Ayat-Ayat Cinta, film drama romantis Indonesia tahun 2008."
+      "hint": "Sekelompok anak muda menyusun rencana mengambil lukisan bersejarah dari istana negara, dipimpin pemalsu lukisan yang terdesak utang ayahnya.",
+      "explanation": "Mencuri Raden Saleh (2022) karya Angga Dwimas Sasongko adalah film perampokan Indonesia tentang tim muda yang membidik lukisan Penangkapan Pangeran Diponegoro.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0081",
@@ -1817,7 +2376,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama romantis Amerika tahun 1942.",
       "media": {
@@ -1828,8 +2389,13 @@
       "aliases": [
         "casablanca"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Casablanca, film drama romantis Amerika tahun 1942."
+      "hint": "Pemilik bar Amerika di Maroko masa perang bertemu lagi mantan kekasihnya yang kini bersama pejuang perlawanan Ceko.",
+      "explanation": "Dialog dan lagu As Time Goes By menjadikan romansa Humphrey Bogart dan Ingrid Bergman ini abadi lintas generasi.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1942
+      }
     },
     {
       "id": "GMOV-0082",
@@ -1839,7 +2405,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller horor Amerika tahun 1960.",
       "media": {
@@ -1850,8 +2418,13 @@
       "aliases": [
         "psycho"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Psycho, film thriller horor Amerika tahun 1960."
+      "hint": "Sekretaris yang kabur membawa uang perusahaan menginap di motel terpencil dan adegan mandinya mengubah sejarah film horor.",
+      "explanation": "Alfred Hitchcock membunuh bintang utamanya di tengah film dan membuat penonton berpihak pada pembunuh yang gugup.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1960
+      }
     },
     {
       "id": "GMOV-0083",
@@ -1861,7 +2434,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller misteri Amerika tahun 1958.",
       "media": {
@@ -1872,8 +2447,13 @@
       "aliases": [
         "vertigo"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Vertigo, film thriller misteri Amerika tahun 1958."
+      "hint": "Detektif pensiunan takut ketinggian mengikuti istri teman yang terobsesi lukisan perempuan mati di San Francisco.",
+      "explanation": "Hitchcock memakai efek dolly zoom pertama yang terkenal untuk menggambarkan pusing dan obsesi romantis.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1958
+      }
     },
     {
       "id": "GMOV-0084",
@@ -1883,7 +2463,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film fiksi ilmiah epik Amerika-Inggris tahun 1968.",
       "media": {
@@ -1894,8 +2476,13 @@
       "aliases": [
         "2001: a space odyssey"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya 2001: A Space Odyssey, film fiksi ilmiah epik Amerika-Inggris tahun 1968."
+      "hint": "Monolit hitam muncul dari zaman kera sampai misi Jupiter, dan komputer HAL 9000 memberontak terhadap awak kapal.",
+      "explanation": "Stanley Kubrick dan Arthur C Clarke membuat fiksi ilmiah filosofis dengan musik klasik dan akhir yang terbuka tafsir.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1968
+      }
     },
     {
       "id": "GMOV-0085",
@@ -1905,7 +2492,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film horor fiksi ilmiah Amerika-Inggris tahun 1979.",
       "media": {
@@ -1916,8 +2505,13 @@
       "aliases": [
         "alien"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Alien, film horor fiksi ilmiah Amerika-Inggris tahun 1979."
+      "hint": "Awak kapal kargo luar angkasa membawa pulang makhluk yang tumbuh di dalam tubuh manusia dan memburu mereka di lorong gelap.",
+      "explanation": "Ridley Scott memadukan horor rumah hantu dengan fiksi ilmiah dan desain makhluk HR Giger yang mengganggu.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1979
+      }
     },
     {
       "id": "GMOV-0086",
@@ -1927,7 +2521,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film fiksi ilmiah neo-noir Amerika tahun 1982.",
       "media": {
@@ -1938,8 +2534,13 @@
       "aliases": [
         "blade runner"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Blade Runner, film fiksi ilmiah neo-noir Amerika tahun 1982."
+      "hint": "Pemburu di Los Angeles masa depan yang selalu hujan ditugaskan memensiunkan empat android buronan yang ingin hidup lebih lama.",
+      "explanation": "Ridley Scott mengadaptasi Philip K Dick menjadi neo-noir yang mempertanyakan batas manusia dan mesin.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GMOV-0087",
@@ -1949,7 +2550,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama western Amerika tahun 2015.",
       "media": {
@@ -1961,8 +2564,13 @@
         "revenant",
         "the revenant"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya The Revenant, film drama western Amerika tahun 2015."
+      "hint": "Pemburu perbatasan ditinggalkan sekarat setelah serangan beruang grizzly dan merangkak menembus salju demi membalas dendam.",
+      "explanation": "Pengambilan gambar cahaya alami dan penderitaan Leonardo DiCaprio di lokasi dingin memberinya Oscar aktor terbaik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GMOV-0088",
@@ -1972,7 +2580,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller fiksi ilmiah Inggris-Amerika tahun 2013.",
       "media": {
@@ -1983,8 +2593,13 @@
       "aliases": [
         "gravity"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Gravity, film thriller fiksi ilmiah Inggris-Amerika tahun 2013."
+      "hint": "Astronaut perempuan terlempar dari stasiun luar angkasa yang hancur dan harus mencapai kapsul penyelamat sendirian di orbit.",
+      "explanation": "Alfonso Cuaron memakai pengambilan panjang dan suara hampa antariksa untuk ketegangan bertahan hidup yang imersif.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GMOV-0089",
@@ -1994,7 +2609,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film fiksi ilmiah Amerika tahun 1982.",
       "media": {
@@ -2005,8 +2622,13 @@
       "aliases": [
         "e.t. the extra-terrestrial"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya E.T. the Extra-Terrestrial, film fiksi ilmiah Amerika tahun 1982."
+      "hint": "Anak pinggiran kota menyembunyikan makhluk luar angkasa kecil yang ingin pulang dan menerbangkan sepeda melewati bulan.",
+      "explanation": "Steven Spielberg membuat kisah persahabatan anak dan makhluk asing yang menjadi ikon budaya populer delapan puluhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GMOV-0090",
@@ -2016,7 +2638,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi Prancis tahun 2011.",
       "media": {
@@ -2028,8 +2652,13 @@
         "intouchables",
         "the intouchables"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya The Intouchables, film drama komedi Prancis tahun 2011."
+      "hint": "Pria kaya lumpuh mempekerjakan pengasuh dari kawasan miskin yang blak-blakan dan mengubah hidupnya dengan humor.",
+      "explanation": "Berdasarkan kisah nyata persahabatan Philippe Pozzo di Borgo dan Abdel Sellou, komedi Prancis ini sukses besar di dunia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GMOV-0091",
@@ -2039,7 +2668,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Tebak film dari emoji ini. Film aksi Amerika tahun 1988.",
       "media": {
@@ -2050,8 +2681,13 @@
       "aliases": [
         "die hard"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Die Hard, film aksi Amerika tahun 1988."
+      "hint": "Polisi New York terjebak sendirian di gedung pencakar langit Los Angeles yang dikuasai teroris pada malam Natal.",
+      "explanation": "Bruce Willis sebagai pahlawan yang terluka dan berkeluh kesah mengubah cetak biru film aksi delapan puluhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GMOV-0092",
@@ -2061,7 +2697,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film aksi pasca-apokaliptik Australia-Amerika tahun 2015.",
       "media": {
@@ -2072,8 +2710,13 @@
       "aliases": [
         "mad max: fury road"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Mad Max: Fury Road, film aksi pasca-apokaliptik Australia-Amerika tahun 2015."
+      "hint": "Pengemudi truk tangki perempuan membelot dari tiran gurun membawa para istri tahanan, dikejar konvoi kendaraan perang.",
+      "explanation": "George Miller kembali setelah tiga puluh tahun dengan aksi praktis dan penyuntingan yang menjaga fokus mata penonton.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GMOV-0093",
@@ -2083,7 +2726,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama Amerika tahun 2014.",
       "media": {
@@ -2094,8 +2739,13 @@
       "aliases": [
         "whiplash"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Whiplash, film drama Amerika tahun 2014."
+      "hint": "Drumer jazz muda berlatih sampai berdarah di bawah konduktor abusif yang melempar kursi dan memanipulasi tempo.",
+      "explanation": "Damien Chazelle menyunting musik dan konfrontasi seperti adegan aksi, ditutup solo drum yang menegangkan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0094",
@@ -2105,7 +2755,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film musikal romantis Amerika tahun 2016.",
       "media": {
@@ -2116,8 +2768,13 @@
       "aliases": [
         "la la land"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya La La Land, film musikal romantis Amerika tahun 2016."
+      "hint": "Aktris barista dan pianis jazz murni mengejar mimpi di Los Angeles sambil jatuh cinta dalam musikal warna-warni.",
+      "explanation": "Damien Chazelle menghormati musikal klasik Hollywood dengan akhir pahit tentang harga ambisi.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0095",
@@ -2127,7 +2784,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller horor Amerika tahun 2017.",
       "media": {
@@ -2138,8 +2797,13 @@
       "aliases": [
         "get out"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Get Out, film thriller horor Amerika tahun 2017."
+      "hint": "Fotografer kulit hitam mengunjungi keluarga pacar kulit putihnya dan menemukan lelang tubuh terselubung di balik keramahan liberal.",
+      "explanation": "Jordan Peele mengubah horor sosial tentang rasisme menjadi debut penyutradaraan yang memenangkan Oscar skenario.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0096",
@@ -2149,7 +2813,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama komedi absurd Amerika tahun 2022.",
       "media": {
@@ -2160,8 +2826,13 @@
       "aliases": [
         "everything everywhere all at once"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Everything Everywhere All at Once, film drama komedi absurd Amerika tahun 2022."
+      "hint": "Pemilik laundry imigran Tiongkok melompat antar semesta untuk melawan versi putrinya yang mengancam semua realitas dengan bagel hitam.",
+      "explanation": "Kisah multiverse ini berakar pada hubungan ibu anak dan pilihan hidup yang tidak diambil.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0097",
@@ -2171,7 +2842,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film thriller biografis Amerika-Inggris tahun 2023.",
       "media": {
@@ -2182,8 +2855,13 @@
       "aliases": [
         "oppenheimer"
       ],
-      "hint": "Baca urutan emoji dari kiri ke kanan dan gunakan tahun serta genre sebagai penyaring.",
-      "explanation": "Jawabannya Oppenheimer, film thriller biografis Amerika-Inggris tahun 2023."
+      "hint": "Fisikawan memimpin proyek Manhattan membuat bom atom, lalu dihancurkan sidang keamanan yang dipicu rival politiknya.",
+      "explanation": "Christopher Nolan memadukan ledakan Trinity praktis tanpa CGI dengan drama ruang sidang hitam putih.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0098",
@@ -2193,7 +2871,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film komedi fantasi Amerika-Inggris tahun 2023.",
       "media": {
@@ -2204,8 +2884,13 @@
       "aliases": [
         "barbie"
       ],
-      "hint": "Setiap emoji adalah petunjuk visual; tahun dan genre mempersempit pilihan.",
-      "explanation": "Jawabannya Barbie, film komedi fantasi Amerika-Inggris tahun 2023."
+      "hint": "Boneka fesyen meninggalkan dunia pink sempurna menuju dunia nyata dan menemukan patriarki serta krisis eksistensial.",
+      "explanation": "Greta Gerwig mengubah mainan Mattel menjadi komedi feminis yang memecahkan rekor box office sutradara perempuan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0099",
@@ -2215,7 +2900,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film fiksi ilmiah epik Amerika-Kanada tahun 2021.",
       "media": {
@@ -2228,8 +2915,13 @@
         "dune part one",
         "dune: part one"
       ],
-      "hint": "Gabungkan gambar-gambar itu secara berurutan, lalu cocokkan dengan tahun dan genre.",
-      "explanation": "Jawabannya Dune, film fiksi ilmiah epik Amerika-Kanada tahun 2021."
+      "hint": "Film pertama Denis Villeneuve tahun 2021 mengikuti Paul Atreides tiba di Arrakis, kehilangan ayahnya, dan melarikan diri ke gurun bersama ibunya sebelum perjalanan lanjutan dimulai.",
+      "explanation": "Adaptasi Frank Herbert ini berhenti di tengah novel pertama, sehingga konflik Fremen dan perjalanan Paul menuju selatan baru dilanjutkan film berikutnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GMOV-0100",
@@ -2239,7 +2931,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tebak film dari emoji ini. Film drama aksi Amerika tahun 2022.",
       "media": {
@@ -2250,8 +2944,1486 @@
       "aliases": [
         "top gun: maverick"
       ],
-      "hint": "Pikirkan judul terkenal yang cocok dengan gambar, tahun, dan genre ini.",
-      "explanation": "Jawabannya Top Gun: Maverick, film drama aksi Amerika tahun 2022."
+      "hint": "Pilot tempur legendaris melatih lulusan terbaik untuk misi menghancurkan pabrik uranium, termasuk putra mendiang sahabatnya.",
+      "explanation": "Sekuel setelah tiga puluh enam tahun ini memakai kamera kokpit nyata dan penerbangan jet sungguhan oleh para aktor.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
+    },
+    {
+      "id": "GMOV-0101",
+      "no": 101,
+      "concept": "movie:the-nightmare-before-christmas",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film animasi musikal fantasi Amerika tahun 1993.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎃🎄💀"
+      },
+      "answer": "The Nightmare Before Christmas",
+      "aliases": [
+        "the nightmare before christmas",
+        "nightmare before christmas"
+      ],
+      "hint": "Raja kota Halloween mencoba mengambil alih perayaan Desember dengan kereta rusa kerangka.",
+      "explanation": "Jawabannya The Nightmare Before Christmas (1993), animasi stop-motion tentang Jack Skellington yang bosan dengan Halloween dan menculik Sinterklas.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GMOV-0102",
+      "no": 102,
+      "concept": "movie:edward-scissorhands",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film fantasi romantis Amerika tahun 1990.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✂️👐❄️"
+      },
+      "answer": "Edward Scissorhands",
+      "aliases": [
+        "edward scissorhands"
+      ],
+      "hint": "Pria buatan penemu tua punya bilah logam sebagai jari dan memahat es hingga salju turun di suburbia.",
+      "explanation": "Jawabannya Edward Scissorhands (1990), film Tim Burton tentang pria berjemari gunting yang dibawa tinggal di lingkungan perumahan pastel.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1990
+      }
+    },
+    {
+      "id": "GMOV-0103",
+      "no": 103,
+      "concept": "movie:beetlejuice",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi fantasi Amerika tahun 1988.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👻🏠🪲"
+      },
+      "answer": "Beetlejuice",
+      "aliases": [
+        "beetlejuice"
+      ],
+      "hint": "Pasangan arwah menyewa bio-eksorsis berisik untuk mengusir keluarga hidup dari rumah mereka.",
+      "explanation": "Jawabannya Beetlejuice (1988), komedi Tim Burton tentang arwah Maitland dan makhluk kacau yang dipanggil dengan menyebut namanya tiga kali.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GMOV-0104",
+      "no": 104,
+      "concept": "movie:labyrinth",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film musikal fantasi Inggris-Amerika tahun 1986.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦉🌀👶"
+      },
+      "answer": "Labyrinth",
+      "aliases": [
+        "labyrinth"
+      ],
+      "hint": "Remaja punya tiga belas jam menembus jalan berliku raja goblin untuk merebut kembali adik bayinya.",
+      "explanation": "Jawabannya Labyrinth (1986), film Jim Henson dengan David Bowie sebagai Raja Goblin Jareth dan boneka-boneka makhluk aneh.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1986
+      }
+    },
+    {
+      "id": "GMOV-0105",
+      "no": 105,
+      "concept": "movie:the-neverending-story",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film fantasi Jerman Barat-Amerika tahun 1984.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📖🐉🍀"
+      },
+      "answer": "The NeverEnding Story",
+      "aliases": [
+        "the neverending story",
+        "neverending story",
+        "the never ending story"
+      ],
+      "hint": "Anak lelaki membaca buku ajaib tentang negeri Fantasia yang dimakan kehampaan dan naga keberuntungan berbulu putih.",
+      "explanation": "Jawabannya The NeverEnding Story (1984), adaptasi novel Michael Ende tentang Bastian, Atreyu, dan naga Falkor.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
+    },
+    {
+      "id": "GMOV-0106",
+      "no": 106,
+      "concept": "movie:willow",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film petualangan fantasi Amerika tahun 1988.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧙‍♂️👶⚔️"
+      },
+      "answer": "Willow",
+      "aliases": [
+        "willow"
+      ],
+      "hint": "Petani kurcaci Nelwyn melindungi bayi bertanda lahir dari ratu jahat bersama pendekar bayaran Madmartigan.",
+      "explanation": "Jawabannya Willow (1988), petualangan fantasi Ron Howard dari cerita George Lucas tentang bayi Elora Danan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GMOV-0107",
+      "no": 107,
+      "concept": "movie:big",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi-drama fantasi Amerika tahun 1988.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎹👦🏢"
+      },
+      "answer": "Big",
+      "aliases": [
+        "big"
+      ],
+      "hint": "Anak dua belas tahun terbangun dalam tubuh dewasa dan bermain piano lantai raksasa di toko mainan.",
+      "explanation": "Jawabannya Big (1988), film Penny Marshall dengan Tom Hanks sebagai anak yang permohonannya di mesin karnaval terkabul semalam.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GMOV-0108",
+      "no": 108,
+      "concept": "movie:honey-i-shrunk-the-kids",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi fiksi ilmiah Amerika tahun 1989.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔬🐜🌿"
+      },
+      "answer": "Honey, I Shrunk the Kids",
+      "aliases": [
+        "honey, i shrunk the kids",
+        "honey i shrunk the kids"
+      ],
+      "hint": "Empat anak seukuran serangga menyeberangi halaman belakang dan menunggangi semut melawan kalajengking.",
+      "explanation": "Jawabannya Honey, I Shrunk the Kids (1989), komedi Disney tentang mesin pengecil penemu Wayne Szalinski yang mengenai anak-anaknya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
+    },
+    {
+      "id": "GMOV-0109",
+      "no": 109,
+      "concept": "movie:planes-trains-and-automobiles",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi Amerika tahun 1987.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✈️🚂🚗"
+      },
+      "answer": "Planes, Trains and Automobiles",
+      "aliases": [
+        "planes, trains and automobiles",
+        "planes trains and automobiles"
+      ],
+      "hint": "Pria kaku dan penjual cincin pancuran yang cerewet terpaksa pulang bersama menjelang Thanksgiving.",
+      "explanation": "Jawabannya Planes, Trains and Automobiles (1987), komedi John Hughes dengan Steve Martin dan John Candy dalam perjalanan pulang yang kacau.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
+    },
+    {
+      "id": "GMOV-0110",
+      "no": 110,
+      "concept": "movie:kindergarten-cop",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi aksi Amerika tahun 1990.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👮🧒🏫"
+      },
+      "answer": "Kindergarten Cop",
+      "aliases": [
+        "kindergarten cop"
+      ],
+      "hint": "Detektif garang menyamar jadi guru TK dan kewalahan menghadapi kelas anak lima tahun.",
+      "explanation": "Jawabannya Kindergarten Cop (1990), komedi aksi Arnold Schwarzenegger yang menyamar di sekolah untuk menangkap pengedar narkoba.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1990
+      }
+    },
+    {
+      "id": "GMOV-0111",
+      "no": 111,
+      "concept": "movie:hook",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film petualangan fantasi Amerika tahun 1991.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪝🧚🏴‍☠️"
+      },
+      "answer": "Hook",
+      "aliases": [
+        "hook"
+      ],
+      "hint": "Pengacara workaholic kembali ke Neverland untuk menyelamatkan anaknya dari kapten bajak laut bertangan kait.",
+      "explanation": "Jawabannya Hook (1991), film Steven Spielberg dengan Robin Williams sebagai Peter Pan dewasa dan Dustin Hoffman sebagai kapten bajak laut.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GMOV-0112",
+      "no": 112,
+      "concept": "movie:the-addams-family",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi hitam Amerika tahun 1991.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🖐️🏚️⚰️"
+      },
+      "answer": "The Addams Family",
+      "aliases": [
+        "the addams family",
+        "addams family"
+      ],
+      "hint": "Keluarga gotik dengan tangan pelayan yang berjalan sendiri kedatangan penipu yang mengaku paman hilang mereka.",
+      "explanation": "Jawabannya The Addams Family (1991), adaptasi komik Charles Addams tentang Gomez, Morticia, Wednesday, dan Thing.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GMOV-0113",
+      "no": 113,
+      "concept": "movie:sister-act",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi musikal Amerika tahun 1992.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⛪🎤🙏"
+      },
+      "answer": "Sister Act",
+      "aliases": [
+        "sister act"
+      ],
+      "hint": "Penyanyi lounge yang menyaksikan pembunuhan bersembunyi di biara dan mengubah paduan suara biarawati jadi sensasi.",
+      "explanation": "Jawabannya Sister Act (1992), komedi Whoopi Goldberg sebagai Deloris yang menyamar jadi Suster Mary Clarence.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1992
+      }
+    },
+    {
+      "id": "GMOV-0114",
+      "no": 114,
+      "concept": "movie:hocus-pocus",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi fantasi Amerika tahun 1993.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧙‍♀️🧙‍♀️🧙‍♀️🐈‍⬛"
+      },
+      "answer": "Hocus Pocus",
+      "aliases": [
+        "hocus pocus"
+      ],
+      "hint": "Tiga penyihir bersaudara bangkit di Salem pada malam Halloween dan memburu anak-anak demi awet muda.",
+      "explanation": "Jawabannya Hocus Pocus (1993), komedi Disney dengan Bette Midler, Sarah Jessica Parker, dan Kathy Najimy sebagai Sanderson bersaudara.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GMOV-0115",
+      "no": 115,
+      "concept": "movie:mrs-doubtfire",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi-drama Amerika tahun 1993.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👵👨‍👧‍👦🧹"
+      },
+      "answer": "Mrs. Doubtfire",
+      "aliases": [
+        "mrs. doubtfire",
+        "mrs doubtfire"
+      ],
+      "hint": "Ayah yang bercerai menyamar jadi pengasuh tua beraksen Skotlandia agar bisa dekat dengan anak-anaknya.",
+      "explanation": "Jawabannya Mrs. Doubtfire (1993), komedi Robin Williams yang berganti rupa jadi pengasuh untuk keluarga mantan istrinya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GMOV-0116",
+      "no": 116,
+      "concept": "movie:the-mask",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi fantasi Amerika tahun 1994.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭💚🕺"
+      },
+      "answer": "The Mask",
+      "aliases": [
+        "the mask",
+        "mask"
+      ],
+      "hint": "Pegawai bank pemalu menemukan topeng kayu kuno yang mengubahnya jadi sosok kartun berwajah hijau.",
+      "explanation": "Jawabannya The Mask (1994), komedi Jim Carrey tentang Stanley Ipkiss dan kekuatan dewa Loki yang liar.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GMOV-0117",
+      "no": 117,
+      "concept": "movie:ace-ventura-pet-detective",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi Amerika tahun 1994.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🕵️🦜🐶"
+      },
+      "answer": "Ace Ventura: Pet Detective",
+      "aliases": [
+        "ace ventura: pet detective",
+        "ace ventura pet detective",
+        "ace ventura"
+      ],
+      "hint": "Detektif hewan eksentrik berambut jambul memburu lumba-lumba maskot tim football yang diculik.",
+      "explanation": "Jawabannya Ace Ventura: Pet Detective (1994), komedi Jim Carrey yang menyelidiki hilangnya lumba-lumba Snowflake.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GMOV-0118",
+      "no": 118,
+      "concept": "movie:dumb-and-dumber",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi Amerika tahun 1994.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐶🚐🧳"
+      },
+      "answer": "Dumb and Dumber",
+      "aliases": [
+        "dumb and dumber"
+      ],
+      "hint": "Dua sahabat bodoh berkendara mobil van berbentuk anjing ke Aspen untuk mengembalikan koper tebusan.",
+      "explanation": "Jawabannya Dumb and Dumber (1994), komedi Farrelly bersaudara dengan Jim Carrey dan Jeff Daniels sebagai Lloyd dan Harry.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GMOV-0119",
+      "no": 119,
+      "concept": "movie:babe",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi-drama keluarga Australia-Amerika tahun 1995.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐷🐑🏆"
+      },
+      "answer": "Babe",
+      "aliases": [
+        "babe"
+      ],
+      "hint": "Anak babi yang dibesarkan anjing gembala belajar menggiring domba dengan sopan, bukan menggonggong.",
+      "explanation": "Babe (1995) adalah film keluarga tentang anak babi yatim yang menjadi penggembala domba dan memenangkan lomba anjing gembala.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
+    },
+    {
+      "id": "GMOV-0120",
+      "no": 120,
+      "concept": "movie:happy-gilmore",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi olahraga Amerika tahun 1996.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⛳🏒😡"
+      },
+      "answer": "Happy Gilmore",
+      "aliases": [
+        "happy gilmore"
+      ],
+      "hint": "Pemain hoki gagal memakai ayunan slap shot untuk memenangkan turnamen golf demi rumah neneknya.",
+      "explanation": "Jawabannya Happy Gilmore (1996), komedi Adam Sandler tentang pegolf amatir pemarah yang berhadapan dengan Shooter McGavin.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1996
+      }
+    },
+    {
+      "id": "GMOV-0121",
+      "no": 121,
+      "concept": "movie:austin-powers-international-man-of-mystery",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi mata-mata Amerika tahun 1997.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🕶️🇬🇧🕺"
+      },
+      "answer": "Austin Powers: International Man of Mystery",
+      "aliases": [
+        "austin powers: international man of mystery",
+        "austin powers"
+      ],
+      "hint": "Mata-mata Inggris era 1960-an dibekukan lalu dibangunkan untuk melawan musuh bebuyutannya yang botak.",
+      "explanation": "Austin Powers: International Man of Mystery (1997) memparodikan film mata-mata 1960-an lewat Mike Myers sebagai pahlawan dan penjahatnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
+    },
+    {
+      "id": "GMOV-0122",
+      "no": 122,
+      "concept": "movie:the-fifth-element",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film aksi fiksi ilmiah Prancis tahun 1997.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚖🔥🟠"
+      },
+      "answer": "The Fifth Element",
+      "aliases": [
+        "the fifth element",
+        "fifth element"
+      ],
+      "hint": "Sopir taksi terbang masa depan melindungi perempuan berambut oranye yang merupakan kunci melawan kejahatan kosmik.",
+      "explanation": "Jawabannya The Fifth Element (1997), film Luc Besson dengan Bruce Willis sebagai Korben Dallas dan Milla Jovovich sebagai Leeloo.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
+    },
+    {
+      "id": "GMOV-0123",
+      "no": 123,
+      "concept": "movie:rush-hour",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi aksi Amerika tahun 1998.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥋🚔🏮"
+      },
+      "answer": "Rush Hour",
+      "aliases": [
+        "rush hour"
+      ],
+      "hint": "Inspektur Hong Kong dan detektif Los Angeles yang cerewet dipasangkan untuk menyelamatkan anak diplomat yang diculik.",
+      "explanation": "Jawabannya Rush Hour (1998), komedi aksi Jackie Chan dan Chris Tucker sebagai Lee dan Carter.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GMOV-0124",
+      "no": 124,
+      "concept": "movie:run-lola-run",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film thriller Jerman tahun 1998.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏃‍♀️🔴⏰"
+      },
+      "answer": "Run Lola Run",
+      "aliases": [
+        "run lola run",
+        "lola rennt"
+      ],
+      "hint": "Perempuan berambut merah punya dua puluh menit mendapatkan uang tebusan, dan ceritanya diulang tiga kali dengan hasil berbeda.",
+      "explanation": "Jawabannya Run Lola Run (1998), thriller Tom Tykwer dengan Franka Potente berlari melintasi Berlin dalam tiga versi kejadian.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GMOV-0125",
+      "no": 125,
+      "concept": "movie:galaxy-quest",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi fiksi ilmiah Amerika tahun 1999.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚀👽🎭"
+      },
+      "answer": "Galaxy Quest",
+      "aliases": [
+        "galaxy quest"
+      ],
+      "hint": "Aktor serial luar angkasa yang sudah pudar direkrut alien yang mengira acara mereka dokumenter sungguhan.",
+      "explanation": "Jawabannya Galaxy Quest (1999), parodi Star Trek dengan Tim Allen dan Sigourney Weaver yang terpaksa jadi pahlawan sungguhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GMOV-0126",
+      "no": 126,
+      "concept": "movie:tampopo",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi Jepang tahun 1985.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍜🤠🇯🇵"
+      },
+      "answer": "Tampopo",
+      "aliases": [
+        "tampopo"
+      ],
+      "hint": "Sopir truk koboi membantu janda pemilik kedai mi menciptakan semangkuk ramen yang sempurna.",
+      "explanation": "Jawabannya Tampopo (1985), komedi Juzo Itami yang dijuluki ramen western, penuh vignette soal makanan dan hasrat.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1985
+      }
+    },
+    {
+      "id": "GMOV-0127",
+      "no": 127,
+      "concept": "movie:delicatessen",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi hitam Prancis tahun 1991.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥩🏢🔪"
+      },
+      "answer": "Delicatessen",
+      "aliases": [
+        "delicatessen"
+      ],
+      "hint": "Di apartemen pasca-apokaliptik, tukang daging tuan tanah mengincar penyewa baru sebagai stok daging berikutnya.",
+      "explanation": "Jawabannya Delicatessen (1991), komedi hitam Jean-Pierre Jeunet dan Marc Caro tentang mantan badut sirkus yang lolos dari jagal.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GMOV-0128",
+      "no": 128,
+      "concept": "movie:dune-part-two",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film fiksi ilmiah epik Amerika tahun 2024.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏜️🪱⚔️"
+      },
+      "answer": "Dune: Part Two",
+      "aliases": [
+        "dune: part two",
+        "dune part two",
+        "dune part 2"
+      ],
+      "hint": "Paul Atreides bersatu dengan Fremen, menunggangi cacing pasir raksasa, dan membalas keluarga Harkonnen di Arrakis.",
+      "explanation": "Jawabannya Dune: Part Two (2024), sekuel Denis Villeneuve yang melanjutkan perjalanan Paul bersama Chani dan kaum Fremen.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
+    },
+    {
+      "id": "GMOV-0129",
+      "no": 129,
+      "concept": "movie:amores-perros",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film drama thriller Meksiko tahun 2000.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐕🚗💥"
+      },
+      "answer": "Amores Perros",
+      "aliases": [
+        "amores perros"
+      ],
+      "hint": "Kecelakaan mobil di Mexico City mengikat tiga kisah tentang adu anjing, model terluka, dan pembunuh bayaran tunawisma.",
+      "explanation": "Jawabannya Amores Perros (2000), debut Alejandro Gonzalez Inarritu dengan struktur tiga cerita yang saling bertabrakan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
+    },
+    {
+      "id": "GMOV-0130",
+      "no": 130,
+      "concept": "movie:the-royal-tenenbaums",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi-drama Amerika tahun 2001.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏠🎾🧥"
+      },
+      "answer": "The Royal Tenenbaums",
+      "aliases": [
+        "the royal tenenbaums",
+        "royal tenenbaums"
+      ],
+      "hint": "Tiga mantan anak ajaib yang kini gagal berkumpul lagi saat ayah penipu mereka mengaku sekarat.",
+      "explanation": "Jawabannya The Royal Tenenbaums (2001), komedi-drama Wes Anderson tentang keluarga eksentrik di rumah cokelat Harlem.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
+    },
+    {
+      "id": "GMOV-0131",
+      "no": 131,
+      "concept": "movie:school-of-rock",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi musikal Amerika tahun 2003.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸🏫🤘"
+      },
+      "answer": "School of Rock",
+      "aliases": [
+        "school of rock"
+      ],
+      "hint": "Musisi gagal menyamar jadi guru pengganti dan membentuk band rock dari murid kelas lima sekolah elite.",
+      "explanation": "Jawabannya School of Rock (2003), komedi Jack Black sebagai Dewey Finn yang melatih muridnya untuk Battle of the Bands.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GMOV-0132",
+      "no": 132,
+      "concept": "movie:elf",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi Natal Amerika tahun 2003.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎄🍝🎅"
+      },
+      "answer": "Elf",
+      "aliases": [
+        "elf"
+      ],
+      "hint": "Manusia yang dibesarkan di Kutub Utara pergi ke New York mencari ayah kandungnya dan makan spageti bersirup maple.",
+      "explanation": "Jawabannya Elf (2003), komedi Natal Will Ferrell sebagai Buddy yang tumbuh bersama para pembantu Sinterklas.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GMOV-0133",
+      "no": 133,
+      "concept": "movie:mean-girls",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi remaja Amerika tahun 2004.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💅📓🎀"
+      },
+      "answer": "Mean Girls",
+      "aliases": [
+        "mean girls"
+      ],
+      "hint": "Murid baru dari Afrika menyusup ke geng Plastics dan buku gosip mereka meledakkan perang di sekolah.",
+      "explanation": "Jawabannya Mean Girls (2004), komedi Tina Fey dengan Lindsay Lohan sebagai Cady dan Rachel McAdams sebagai Regina George.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
+    },
+    {
+      "id": "GMOV-0134",
+      "no": 134,
+      "concept": "movie:napoleon-dynamite",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi Amerika tahun 2004.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦙🕺🗳️"
+      },
+      "answer": "Napoleon Dynamite",
+      "aliases": [
+        "napoleon dynamite"
+      ],
+      "hint": "Remaja canggung Idaho memberi makan llama peliharaan dan menari di panggung sekolah demi kampanye sahabatnya.",
+      "explanation": "Jawabannya Napoleon Dynamite (2004), komedi indie Jared Hess tentang Pedro, Tina si llama, dan tarian penutup yang ikonik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
+    },
+    {
+      "id": "GMOV-0135",
+      "no": 135,
+      "concept": "movie:hot-fuzz",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi aksi Inggris tahun 2007.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👮🦢🔫"
+      },
+      "answer": "Hot Fuzz",
+      "aliases": [
+        "hot fuzz"
+      ],
+      "hint": "Polisi London berprestasi dipindah ke desa tenang yang ternyata menyembunyikan rangkaian pembunuhan berkedok kecelakaan.",
+      "explanation": "Jawabannya Hot Fuzz (2007), komedi aksi Edgar Wright dengan Simon Pegg dan Nick Frost melawan perkumpulan desa Sandford.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
+    },
+    {
+      "id": "GMOV-0136",
+      "no": 136,
+      "concept": "movie:let-the-right-one-in",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film horor romantis Swedia tahun 2008.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧛‍♀️❄️🏢"
+      },
+      "answer": "Let the Right One In",
+      "aliases": [
+        "let the right one in"
+      ],
+      "hint": "Anak laki-laki yang dirundung berteman dengan tetangga baru misterius yang hanya keluar malam di musim dingin Stockholm.",
+      "explanation": "Jawabannya Let the Right One In (2008), horor Tomas Alfredson tentang Oskar dan Eli, vampir yang tampak seumurannya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GMOV-0137",
+      "no": 137,
+      "concept": "movie:tropic-thunder",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi aksi Amerika tahun 2008.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬🌴💥"
+      },
+      "answer": "Tropic Thunder",
+      "aliases": [
+        "tropic thunder"
+      ],
+      "hint": "Aktor manja syuting film perang di hutan sungguhan mengira serangan kartel narkoba adalah bagian dari naskah.",
+      "explanation": "Jawabannya Tropic Thunder (2008), satire Hollywood Ben Stiller dengan Robert Downey Jr. dan Jack Black sebagai aktor yang tersesat di hutan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GMOV-0138",
+      "no": 138,
+      "concept": "movie:zombieland",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi horor Amerika tahun 2009.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧟🎡🔫"
+      },
+      "answer": "Zombieland",
+      "aliases": [
+        "zombieland"
+      ],
+      "hint": "Penyintas penakut dengan daftar aturan bertahan hidup berburu kue Twinkie terakhir melintasi Amerika pasca wabah.",
+      "explanation": "Jawabannya Zombieland (2009), komedi horor Jesse Eisenberg dan Woody Harrelson yang berakhir di taman hiburan penuh mayat hidup.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GMOV-0139",
+      "no": 139,
+      "concept": "movie:scott-pilgrim-vs-the-world",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi aksi tahun 2010.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸👾💥"
+      },
+      "answer": "Scott Pilgrim vs. the World",
+      "aliases": [
+        "scott pilgrim vs. the world",
+        "scott pilgrim vs the world",
+        "scott pilgrim"
+      ],
+      "hint": "Pemain bass Toronto harus mengalahkan tujuh mantan pacar jahat gadis impiannya dalam duel gaya video game.",
+      "explanation": "Jawabannya Scott Pilgrim vs. the World (2010), adaptasi Edgar Wright dari komik Bryan Lee O'Malley dengan Michael Cera.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GMOV-0140",
+      "no": 140,
+      "concept": "movie:attack-the-block",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi fiksi ilmiah Inggris tahun 2011.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👽🏢🗡️"
+      },
+      "answer": "Attack the Block",
+      "aliases": [
+        "attack the block"
+      ],
+      "hint": "Geng remaja London Selatan mempertahankan menara apartemen mereka dari alien berbulu hitam bergigi menyala.",
+      "explanation": "Jawabannya Attack the Block (2011), debut Joe Cornish dengan John Boyega sebagai Moses melawan invasi di malam Guy Fawkes.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GMOV-0141",
+      "no": 141,
+      "concept": "movie:what-we-do-in-the-shadows",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi horor Selandia Baru tahun 2014.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧛🏠📹"
+      },
+      "answer": "What We Do in the Shadows",
+      "aliases": [
+        "what we do in the shadows"
+      ],
+      "hint": "Kamera dokumenter mengikuti empat vampir serumah di Wellington yang ribut soal jadwal cuci piring berabad-abad.",
+      "explanation": "Jawabannya What We Do in the Shadows (2014), mockumentary Taika Waititi dan Jemaine Clement tentang vampir serumah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
+    },
+    {
+      "id": "GMOV-0142",
+      "no": 142,
+      "concept": "movie:hunt-for-the-wilderpeople",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi-drama petualangan Selandia Baru tahun 2016.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌲👦🐗"
+      },
+      "answer": "Hunt for the Wilderpeople",
+      "aliases": [
+        "hunt for the wilderpeople"
+      ],
+      "hint": "Anak asuh pemberontak dan paman angkatnya yang pemarah jadi buronan nasional saat bersembunyi di hutan belantara.",
+      "explanation": "Jawabannya Hunt for the Wilderpeople (2016), film Taika Waititi dengan Julian Dennison sebagai Ricky Baker.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GMOV-0143",
+      "no": 143,
+      "concept": "movie:the-wailing",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film horor Korea Selatan tahun 2016.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🇰🇷👹🌧️"
+      },
+      "answer": "The Wailing",
+      "aliases": [
+        "the wailing",
+        "gokseong"
+      ],
+      "hint": "Polisi desa menyelidiki wabah kegilaan dan kematian misterius setelah orang asing Jepang tiba di kampungnya.",
+      "explanation": "Jawabannya The Wailing (2016), horor Na Hong-jin tentang dukun, orang asing, dan desa Gokseong yang diteror kutukan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GMOV-0144",
+      "no": 144,
+      "concept": "movie:tumbbad",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film horor fantasi India tahun 2018.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🇮🇳🪙🌧️"
+      },
+      "answer": "Tumbbad",
+      "aliases": [
+        "tumbbad"
+      ],
+      "hint": "Pria serakah berulang kali turun ke sumur terkutuk di desa yang selalu hujan untuk mencuri koin emas dari dewa rahim.",
+      "explanation": "Jawabannya Tumbbad (2018), horor fantasi India tentang Hastar, dewa yang dilupakan, dan keserakahan turun-temurun keluarga Vinayak.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
+    },
+    {
+      "id": "GMOV-0145",
+      "no": 145,
+      "concept": "movie:palm-springs",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi romantis fiksi ilmiah Amerika tahun 2020.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌴🔁💍"
+      },
+      "answer": "Palm Springs",
+      "aliases": [
+        "palm springs"
+      ],
+      "hint": "Dua tamu pernikahan terjebak mengulang hari yang sama di resor gurun dan jatuh cinta di sela kekacauan.",
+      "explanation": "Jawabannya Palm Springs (2020), komedi lingkaran waktu Andy Samberg dan Cristin Milioti di pernikahan di California.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
+    },
+    {
+      "id": "GMOV-0146",
+      "no": 146,
+      "concept": "movie:free-guy",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi aksi fiksi ilmiah Amerika tahun 2021.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎮🕶️🏙️"
+      },
+      "answer": "Free Guy",
+      "aliases": [
+        "free guy"
+      ],
+      "hint": "Pegawai bank NPC di video game dunia terbuka sadar dirinya bukan pemain dan memakai kacamata pemain untuk jadi pahlawan.",
+      "explanation": "Jawabannya Free Guy (2021), komedi aksi Ryan Reynolds sebagai Guy di kota game Free City.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GMOV-0147",
+      "no": 147,
+      "concept": "movie:the-mitchells-vs-the-machines",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film animasi komedi fiksi ilmiah Amerika tahun 2021.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🤖👨‍👩‍👧‍👦🚗"
+      },
+      "answer": "The Mitchells vs. the Machines",
+      "aliases": [
+        "the mitchells vs. the machines",
+        "the mitchells vs the machines",
+        "mitchells vs the machines"
+      ],
+      "hint": "Keluarga disfungsional jadi harapan terakhir manusia saat robot asisten rumah tangga memberontak di seluruh dunia.",
+      "explanation": "Jawabannya The Mitchells vs. the Machines (2021), animasi Sony tentang Katie Mitchell, keluarganya, dan anjing pug Monchi.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GMOV-0148",
+      "no": 148,
+      "concept": "movie:marcel-the-shell-with-shoes-on",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi-drama Amerika tahun 2021.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐚👟📹"
+      },
+      "answer": "Marcel the Shell with Shoes On",
+      "aliases": [
+        "marcel the shell with shoes on",
+        "marcel the shell"
+      ],
+      "hint": "Kerang kecil bersepatu tinggal bersama neneknya di rumah Airbnb dan jadi viral lewat video dokumenter.",
+      "explanation": "Jawabannya Marcel the Shell with Shoes On (2021), film stop-motion Dean Fleischer Camp dengan suara Jenny Slate.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GMOV-0149",
+      "no": 149,
+      "concept": "movie:the-banshees-of-inisherin",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi hitam Irlandia tahun 2022.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🇮🇪🫏✂️"
+      },
+      "answer": "The Banshees of Inisherin",
+      "aliases": [
+        "the banshees of inisherin",
+        "banshees of inisherin"
+      ],
+      "hint": "Di pulau Irlandia, pria yang diputus pertemanannya terus mendekat sampai sahabatnya mengancam memotong jarinya sendiri.",
+      "explanation": "Jawabannya The Banshees of Inisherin (2022), film Martin McDonagh dengan Colin Farrell, Brendan Gleeson, dan keledai Jenny.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
+    },
+    {
+      "id": "GMOV-0150",
+      "no": 150,
+      "concept": "movie:poor-things",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tebak film dari emoji ini. Film komedi hitam fiksi ilmiah tahun 2023.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧠👗🏰"
+      },
+      "answer": "Poor Things",
+      "aliases": [
+        "poor things"
+      ],
+      "hint": "Perempuan yang dihidupkan kembali dengan otak bayi menjelajahi Eropa era Victoria dan belajar jadi dirinya sendiri.",
+      "explanation": "Jawabannya Poor Things (2023), film Yorgos Lanthimos dengan Emma Stone sebagai Bella Baxter ciptaan ilmuwan Godwin Baxter.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     }
   ]
 }

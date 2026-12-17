@@ -1,7 +1,7 @@
 {
   "locale": "en",
   "category": "math-quiz",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "count": 300,
   "items": [
     {
@@ -26,6 +26,7 @@
       "aliases": [
         "150,000 rupiah"
       ],
+      "hint": "A 25% discount means you pay the remaining 75% of 200,000 rupiah, so take 3/4 of the original price.",
       "explanation": "The discount is 50,000 rupiah, so you pay 200,000 - 50,000 = 150,000 rupiah."
     },
     {
@@ -50,6 +51,7 @@
       "aliases": [
         "120,000 rupiah"
       ],
+      "hint": "After a 20% cut, the part you pay is 80% of 150,000 rupiah.",
       "explanation": "The discount is 30,000 rupiah, so you pay 150,000 - 30,000 = 120,000 rupiah."
     },
     {
@@ -74,6 +76,7 @@
       "aliases": [
         "68,000 rupiah"
       ],
+      "hint": "First find 15% of 80,000 rupiah by splitting it into 10% plus 5%, then subtract that from the original price.",
       "explanation": "The discount is 12,000 rupiah, so you pay 80,000 - 12,000 = 68,000 rupiah."
     },
     {
@@ -98,6 +101,7 @@
       "aliases": [
         "84,000 rupiah"
       ],
+      "hint": "The amount paid is 70% of 120,000 rupiah because 30% has been taken off.",
       "explanation": "The discount is 36,000 rupiah, so you pay 120,000 - 36,000 = 84,000 rupiah."
     },
     {
@@ -122,6 +126,7 @@
       "aliases": [
         "450,000 rupiah"
       ],
+      "hint": "Ten percent of 500,000 rupiah is easy to get by dropping one zero, then subtract that cut from the bag price.",
       "explanation": "The discount is 50,000 rupiah, so you pay 500,000 - 50,000 = 450,000 rupiah."
     },
     {
@@ -146,6 +151,7 @@
       "aliases": [
         "29,000 rupiah"
       ],
+      "hint": "Add up the price of the three books first, then subtract that total from the 50,000 rupiah handed over.",
       "explanation": "The total is 3 x 7,000 = 21,000 rupiah, so the change is 50,000 - 21,000 = 29,000 rupiah."
     },
     {
@@ -170,6 +176,7 @@
       "aliases": [
         "52,000 rupiah"
       ],
+      "hint": "The shopping total is four times 12,000 rupiah, and the change is the difference between that total and 100,000 rupiah.",
       "explanation": "The total is 4 x 12,000 = 48,000 rupiah, so the change is 100,000 - 48,000 = 52,000 rupiah."
     },
     {
@@ -194,6 +201,7 @@
       "aliases": [
         "55,000 rupiah"
       ],
+      "hint": "Five books at 9,000 rupiah can be worked out as half of ten times 9,000 rupiah before subtracting from 100,000 rupiah.",
       "explanation": "The total is 5 x 9,000 = 45,000 rupiah, so the change is 100,000 - 45,000 = 55,000 rupiah."
     },
     {
@@ -218,6 +226,7 @@
       "aliases": [
         "30,000 rupiah"
       ],
+      "hint": "Double 35,000 rupiah for the two books, then find what is left of the 100,000 rupiah after paying that total.",
       "explanation": "The total is 2 x 35,000 = 70,000 rupiah, so the change is 100,000 - 70,000 = 30,000 rupiah."
     },
     {
@@ -242,6 +251,7 @@
       "aliases": [
         "52,000 rupiah"
       ],
+      "hint": "Six times 8,000 rupiah is the shopping total, so subtract that figure from 100,000 rupiah.",
       "explanation": "The total is 6 x 8,000 = 48,000 rupiah, so the change is 100,000 - 48,000 = 52,000 rupiah."
     },
     {
@@ -266,6 +276,7 @@
       "aliases": [
         "pack a"
       ],
+      "hint": "Compare the unit prices by dividing 16,000 rupiah by 4 and 27,000 rupiah by 6, then pick the smaller quotient.",
       "explanation": "Pack A costs 4,000 rupiah per pencil and pack B costs 4,500 rupiah, so pack A is cheaper."
     },
     {
@@ -290,6 +301,7 @@
       "aliases": [
         "pack b"
       ],
+      "hint": "The price per pencil comes from 18,000 rupiah divided by 3 compared with 25,000 rupiah divided by 5.",
       "explanation": "Pack A costs 6,000 rupiah per pencil and pack B costs 5,000 rupiah, so pack B is cheaper."
     },
     {
@@ -314,6 +326,7 @@
       "aliases": [
         "pack a"
       ],
+      "hint": "Equalize the pencil counts by halving the 28,000 rupiah price for 4 pencils, then compare it with 12,000 rupiah for 2 pencils.",
       "explanation": "Pack A costs 6,000 rupiah per pencil and pack B costs 7,000 rupiah, so pack A is cheaper."
     },
     {
@@ -338,6 +351,7 @@
       "aliases": [
         "pack b"
       ],
+      "hint": "Cross-multiply to compare 40/5 with 56/8 in thousands of rupiah, and the smaller fraction shows the cheaper unit price.",
       "explanation": "Pack A costs 8,000 rupiah per pencil and pack B costs 7,000 rupiah, so pack B is cheaper."
     },
     {
@@ -362,6 +376,7 @@
       "aliases": [
         "pack a"
       ],
+      "hint": "Work out 24,000 rupiah divided by 6 and 45,000 rupiah divided by 10, then see which single-pencil price is lower.",
       "explanation": "Pack A costs 4,000 rupiah per pencil and pack B costs 4,500 rupiah, so pack A is cheaper."
     },
     {
@@ -386,6 +401,7 @@
       "aliases": [
         "15 slices"
       ],
+      "hint": "The part left is 5/8 of 24 slices, so divide 24 by 8 and then multiply by 5.",
       "explanation": "3/8 x 24 = 9 slices are eaten, leaving 24 - 9 = 15 slices."
     },
     {
@@ -410,6 +426,7 @@
       "aliases": [
         "18 slices"
       ],
+      "hint": "If 2/5 is eaten, what remains is 3/5 of 30 slices.",
       "explanation": "2/5 x 30 = 12 slices are eaten, leaving 30 - 12 = 18 slices."
     },
     {
@@ -434,6 +451,7 @@
       "aliases": [
         "6 slices"
       ],
+      "hint": "Only one sixth of the 36 cake slices is left because five sixths of it has been eaten.",
       "explanation": "5/6 x 36 = 30 slices are eaten, leaving 36 - 30 = 6 slices."
     },
     {
@@ -458,6 +476,7 @@
       "aliases": [
         "15 slices"
       ],
+      "hint": "The quarter that is eaten leaves 3/4 of 20 slices to work out.",
       "explanation": "1/4 x 20 = 5 slices are eaten, leaving 20 - 5 = 15 slices."
     },
     {
@@ -482,6 +501,7 @@
       "aliases": [
         "25 slices"
       ],
+      "hint": "The remaining fraction is 5/9, so work out five ninths of 45 slices.",
       "explanation": "4/9 x 45 = 20 slices are eaten, leaving 45 - 20 = 25 slices."
     },
     {
@@ -506,6 +526,7 @@
       "aliases": [
         "100 people"
       ],
+      "hint": "Rising by 25% means the new total is 5/4 times the original 80 people.",
       "explanation": "The increase is 25% of 80, which is 20, so the new total is 80 + 20 = 100."
     },
     {
@@ -530,6 +551,7 @@
       "aliases": [
         "132 people"
       ],
+      "hint": "Add one tenth of 120 people to the club's starting number.",
       "explanation": "The increase is 10% of 120, which is 12, so the new total is 120 + 12 = 132."
     },
     {
@@ -554,6 +576,7 @@
       "aliases": [
         "230 people"
       ],
+      "hint": "A 15% rise from 200 people can be split into 10% plus 5% before adding it to 200.",
       "explanation": "The increase is 15% of 200, which is 30, so the new total is 200 + 30 = 230."
     },
     {
@@ -578,6 +601,7 @@
       "aliases": [
         "90 people"
       ],
+      "hint": "Rising by 50% is the same as adding half of 60 people to the original number.",
       "explanation": "The increase is 50% of 60, which is 30, so the new total is 60 + 30 = 90."
     },
     {
@@ -602,6 +626,7 @@
       "aliases": [
         "180 people"
       ],
+      "hint": "The new total is 120% of 150 people, or 6/5 times the starting number.",
       "explanation": "The increase is 20% of 150, which is 30, so the new total is 150 + 30 = 180."
     },
     {
@@ -626,6 +651,7 @@
       "aliases": [
         "60 km/h"
       ],
+      "hint": "The constant speed comes from dividing the 120 km distance by the 2 hours taken.",
       "explanation": "Speed is distance divided by time: 120 / 2 = 60 km/h."
     },
     {
@@ -650,6 +676,7 @@
       "aliases": [
         "50 km/h"
       ],
+      "hint": "Split 150 km into three equal hourly parts to get the distance covered per hour.",
       "explanation": "Speed is distance divided by time: 150 / 3 = 50 km/h."
     },
     {
@@ -674,6 +701,7 @@
       "aliases": [
         "60 km/h"
       ],
+      "hint": "Turn the division 90 divided by 3/2 into 180 divided by 3 by multiplying numerator and denominator by 2.",
       "explanation": "Speed is distance divided by time: 90 / 1.5 = 60 km/h."
     },
     {
@@ -698,6 +726,7 @@
       "aliases": [
         "70 km/h"
       ],
+      "hint": "Four hours for 280 km means the hourly speed is one quarter of 280.",
       "explanation": "Speed is distance divided by time: 280 / 4 = 70 km/h."
     },
     {
@@ -722,6 +751,7 @@
       "aliases": [
         "80 km/h"
       ],
+      "hint": "Write the travel time as 5/4 hours, then divide 100 km by that fraction by flipping it.",
       "explanation": "Speed is distance divided by time: 100 / 1.25 = 80 km/h."
     },
     {
@@ -746,6 +776,7 @@
       "aliases": [
         "48 km/h"
       ],
+      "hint": "The outward and return distances match but the times differ, so use 2 times 40 times 60 divided by the sum of 40 and 60.",
       "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 40 x 60 / (40 + 60) = 48 km/h."
     },
     {
@@ -770,6 +801,7 @@
       "aliases": [
         "40 km/h"
       ],
+      "hint": "Imagine a one-way distance of 60 km, work out the outward and return times, then divide the total distance by the total time.",
       "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 30 x 60 / (30 + 60) = 40 km/h."
     },
     {
@@ -794,6 +826,7 @@
       "aliases": [
         "24 km/h"
       ],
+      "hint": "The harmonic mean of the two speeds 20 and 30 is twice their product divided by their sum.",
       "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 20 x 30 / (20 + 30) = 24 km/h."
     },
     {
@@ -818,6 +851,7 @@
       "aliases": [
         "40 km/h"
       ],
+      "hint": "Take a one-way distance of 100 km so the slow and fast times are easy to find, then compare total distance with total time.",
       "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 25 x 100 / (25 + 100) = 40 km/h."
     },
     {
@@ -842,6 +876,7 @@
       "aliases": [
         "80 km/h"
       ],
+      "hint": "Because the return speed is double the outward speed, the return takes half the time, and the average comes from total distance over total time.",
       "explanation": "A round-trip average is not the plain mean because the times differ. It is 2 x 60 x 120 / (60 + 120) = 80 km/h."
     },
     {
@@ -866,6 +901,7 @@
       "aliases": [
         "2 hours"
       ],
+      "hint": "Add their hourly work rates, 1/6 plus 1/3 of a room, then invert the result to get the total time.",
       "explanation": "In 1 hour they finish 1/6 + 1/3 = 1/2 of the room, so the whole room takes 2 hours."
     },
     {
@@ -890,6 +926,7 @@
       "aliases": [
         "3 hours"
       ],
+      "hint": "Put the rates 1/4 and 1/12 over a denominator of twelve, add them, then take the reciprocal.",
       "explanation": "In 1 hour they finish 1/4 + 1/12 = 1/3 of the room, so the whole room takes 3 hours."
     },
     {
@@ -914,6 +951,7 @@
       "aliases": [
         "4 hours"
       ],
+      "hint": "In one hour the finished part of the room is 1/5 plus 1/20, and the joint time is the reciprocal of that sum.",
       "explanation": "In 1 hour they finish 1/5 + 1/20 = 1/4 of the room, so the whole room takes 4 hours."
     },
     {
@@ -938,6 +976,7 @@
       "aliases": [
         "4 hours"
       ],
+      "hint": "Two equally fast workers mean the combined rate is double one person's rate of 1/8 of a room per hour.",
       "explanation": "In 1 hour they finish 1/8 + 1/8 = 1/4 of the room, so the whole room takes 4 hours."
     },
     {
@@ -962,6 +1001,7 @@
       "aliases": [
         "6 hours"
       ],
+      "hint": "Rewrite the rates 1/10 and 1/15 with denominator thirty, add them, then invert the combined fraction.",
       "explanation": "In 1 hour they finish 1/10 + 1/15 = 1/6 of the room, so the whole room takes 6 hours."
     },
     {
@@ -986,6 +1026,7 @@
       "aliases": [
         "20 years"
       ],
+      "hint": "Let x be the years from now, then solve 40 plus x equals twice 10 plus x.",
       "explanation": "After 20 years the child will be 30 and the father 60, exactly twice as old."
     },
     {
@@ -1010,6 +1051,7 @@
       "aliases": [
         "12 years"
       ],
+      "hint": "Their age gap stays at 24 years, and the father is twice the child's age when the child's age equals that gap.",
       "explanation": "After 12 years the child will be 24 and the father 48, exactly twice as old."
     },
     {
@@ -1034,6 +1076,7 @@
       "aliases": [
         "16 years"
       ],
+      "hint": "Write the later ages as 32 plus x for the father and 8 plus x for the child, then set the first to twice the second.",
       "explanation": "After 16 years the child will be 24 and the father 48, exactly twice as old."
     },
     {
@@ -1058,6 +1101,7 @@
       "aliases": [
         "15 years"
       ],
+      "hint": "The age gap of 30 never changes, so find how long until the child, now fifteen, reaches age 30.",
       "explanation": "After 15 years the child will be 30 and the father 60, exactly twice as old."
     },
     {
@@ -1082,6 +1126,7 @@
       "aliases": [
         "21 years"
       ],
+      "hint": "The equation is 39 plus x equals twice 9 plus x, with x as the years being sought.",
       "explanation": "After 21 years the child will be 30 and the father 60, exactly twice as old."
     },
     {
@@ -1106,6 +1151,7 @@
       "aliases": [
         "40 m"
       ],
+      "hint": "The fence goes around all four sides, so add 12 and 8 and then double the result.",
       "explanation": "The perimeter is 2 x (12 + 8) = 40 m."
     },
     {
@@ -1130,6 +1176,7 @@
       "aliases": [
         "50 m"
       ],
+      "hint": "The perimeter is twice the sum of length and width, namely twice 15 plus 10.",
       "explanation": "The perimeter is 2 x (15 + 10) = 50 m."
     },
     {
@@ -1154,6 +1201,7 @@
       "aliases": [
         "52 m"
       ],
+      "hint": "There are two 20 m sides and two 6 m sides that all have to be added together.",
       "explanation": "The perimeter is 2 x (20 + 6) = 52 m."
     },
     {
@@ -1178,6 +1226,7 @@
       "aliases": [
         "32 m"
       ],
+      "hint": "Add a pair of neighbouring sides, 9 plus 7, then multiply by two for the opposite sides.",
       "explanation": "The perimeter is 2 x (9 + 7) = 32 m."
     },
     {
@@ -1202,6 +1251,7 @@
       "aliases": [
         "80 m"
       ],
+      "hint": "The fence length is 2 times 25 plus 2 times 15 because each dimension appears twice.",
       "explanation": "The perimeter is 2 x (25 + 15) = 80 m."
     },
     {
@@ -1226,6 +1276,7 @@
       "aliases": [
         "24 tiles"
       ],
+      "hint": "Each 1 m by 1 m tile covers one square metre, so work out the floor area 6 times 4.",
       "explanation": "The floor area is 6 x 4 = 24 square metres, so 24 tiles are needed."
     },
     {
@@ -1250,6 +1301,7 @@
       "aliases": [
         "40 tiles"
       ],
+      "hint": "Picture eight rows of tiles with five tiles in each row.",
       "explanation": "The floor area is 8 x 5 = 40 square metres, so 40 tiles are needed."
     },
     {
@@ -1274,6 +1326,7 @@
       "aliases": [
         "30 tiles"
       ],
+      "hint": "The floor area is the product of the 10 m and 3 m sides, and each square metre needs one tile.",
       "explanation": "The floor area is 10 x 3 = 30 square metres, so 30 tiles are needed."
     },
     {
@@ -1298,6 +1351,7 @@
       "aliases": [
         "49 tiles"
       ],
+      "hint": "A square floor 7 m by 7 m holds seven rows with seven tiles per row.",
       "explanation": "The floor area is 7 x 7 = 49 square metres, so 49 tiles are needed."
     },
     {
@@ -1322,6 +1376,7 @@
       "aliases": [
         "48 tiles"
       ],
+      "hint": "Multiply the 12 m length by the 4 m width to get the number of unit tiles.",
       "explanation": "The floor area is 12 x 4 = 48 square metres, so 48 tiles are needed."
     },
     {
@@ -1346,6 +1401,7 @@
       "aliases": [
         "70 degrees"
       ],
+      "hint": "The three angles of a triangle add to 180 degrees, so subtract 50 and 60 from 180.",
       "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 50 - 60 = 70 degrees."
     },
     {
@@ -1370,6 +1426,7 @@
       "aliases": [
         "60 degrees"
       ],
+      "hint": "First add 35 and 85 degrees, then find what is left to reach 180 degrees.",
       "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 35 - 85 = 60 degrees."
     },
     {
@@ -1394,6 +1451,7 @@
       "aliases": [
         "50 degrees"
       ],
+      "hint": "The right angle takes 90 degrees, so the other two share the remaining 90 degrees with one of them at 40 degrees.",
       "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 90 - 40 = 50 degrees."
     },
     {
@@ -1418,6 +1476,7 @@
       "aliases": [
         "50 degrees"
       ],
+      "hint": "Those two equal angles add up to twice 65 degrees, and the third angle is what remains from 180 degrees.",
       "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 65 - 65 = 50 degrees."
     },
     {
@@ -1442,6 +1501,7 @@
       "aliases": [
         "60 degrees"
       ],
+      "hint": "Subtract the sum of 45 plus 75 degrees from the triangle angle total of 180 degrees.",
       "explanation": "Triangle angles sum to 180 degrees, so the third is 180 - 45 - 75 = 60 degrees."
     },
     {
@@ -1466,6 +1526,7 @@
       "aliases": [
         "31.4 cm"
       ],
+      "hint": "A circle's circumference is pi times the diameter, so multiply 3.14 by 10 cm.",
       "explanation": "Circumference is pi times diameter: 3.14 x 10 = 31.4 cm."
     },
     {
@@ -1490,6 +1551,7 @@
       "aliases": [
         "43.96 cm"
       ],
+      "hint": "Use the formula pi times diameter with a diameter of 14 cm and pi taken as 3.14.",
       "explanation": "Circumference is pi times diameter: 3.14 x 14 = 43.96 cm."
     },
     {
@@ -1514,6 +1576,7 @@
       "aliases": [
         "62.8 cm"
       ],
+      "hint": "A diameter of 20 cm makes the circumference twenty times 3.14 cm.",
       "explanation": "Circumference is pi times diameter: 3.14 x 20 = 62.8 cm."
     },
     {
@@ -1538,6 +1601,7 @@
       "aliases": [
         "21.98 cm"
       ],
+      "hint": "Multiply 3.14 by the wheel's 7 cm diameter, not by its radius.",
       "explanation": "Circumference is pi times diameter: 3.14 x 7 = 21.98 cm."
     },
     {
@@ -1562,6 +1626,7 @@
       "aliases": [
         "87.92 cm"
       ],
+      "hint": "The circumference is 3.14 times 28 cm because 28 is the given diameter.",
       "explanation": "Circumference is pi times diameter: 3.14 x 28 = 87.92 cm."
     },
     {
@@ -1585,6 +1650,7 @@
       "aliases": [
         "1/6"
       ],
+      "hint": "List the ordered pairs that add to seven, from 1 and 6 through 6 and 1, then compare how many there are with the 36 possible outcomes.",
       "explanation": "There are 6 pairs out of 36 possible outcomes summing to 7, so the probability is 6/36 = 1/6."
     },
     {
@@ -1608,6 +1674,7 @@
       "aliases": [
         "5/36"
       ],
+      "hint": "The first die can be 1 through 5 with the second die then forced to make a total of six, out of 36 ordered pairs in all.",
       "explanation": "There are 5 pairs out of 36 possible outcomes summing to 6, so the probability is 5/36."
     },
     {
@@ -1631,6 +1698,7 @@
       "aliases": [
         "5/36"
       ],
+      "hint": "Count the ordered pairs summing to eight starting from 2 and 6, then use 36 as the denominator of the probability.",
       "explanation": "There are 5 pairs out of 36 possible outcomes summing to 8, so the probability is 5/36."
     },
     {
@@ -1654,6 +1722,7 @@
       "aliases": [
         "1/9"
       ],
+      "hint": "The pairs summing to five run from 1 and 4 to 4 and 1, while two dice have 36 outcomes in total.",
       "explanation": "There are 4 pairs out of 36 possible outcomes summing to 5, so the probability is 4/36 = 1/9."
     },
     {
@@ -1677,6 +1746,7 @@
       "aliases": [
         "1/9"
       ],
+      "hint": "Find the ordered pairs that sum to nine, from 3 and 6 through 6 and 3, then divide by the 36 possible outcomes.",
       "explanation": "There are 4 pairs out of 36 possible outcomes summing to 9, so the probability is 4/36 = 1/9."
     },
     {
@@ -1700,6 +1770,7 @@
       "aliases": [
         "3/8"
       ],
+      "hint": "The probability is the number of red marbles divided by the total, namely 3 divided by the sum of 3 and 5.",
       "explanation": "There are 3 red marbles out of 8 in total, so the probability is 3/8."
     },
     {
@@ -1723,6 +1794,7 @@
       "aliases": [
         "2/5"
       ],
+      "hint": "Write the chance of red as 4 over the total marbles in the bag, then simplify the fraction.",
       "explanation": "There are 4 red marbles out of 10 in total, so the probability is 4/10 = 2/5."
     },
     {
@@ -1746,6 +1818,7 @@
       "aliases": [
         "1/5"
       ],
+      "hint": "There are 2 red marbles out of 2 plus 8 marbles in total, and that fraction can still be simplified.",
       "explanation": "There are 2 red marbles out of 10 in total, so the probability is 2/10 = 1/5."
     },
     {
@@ -1769,6 +1842,7 @@
       "aliases": [
         "1/2"
       ],
+      "hint": "Red and blue marbles are equal in number, so the chance of red is the red share of the ten marbles in total.",
       "explanation": "There are 5 red marbles out of 10 in total, so the probability is 5/10 = 1/2."
     },
     {
@@ -1792,6 +1866,7 @@
       "aliases": [
         "2/5"
       ],
+      "hint": "Form the fraction 6 over the sum of 6 and 9, then divide numerator and denominator by their greatest common factor.",
       "explanation": "There are 6 red marbles out of 15 in total, so the probability is 6/15 = 2/5."
     },
     {
@@ -1815,6 +1890,7 @@
       "aliases": [
         "10 handshakes"
       ],
+      "hint": "Each of the 5 people shakes hands with 4 others, then divide by two because every handshake is counted twice.",
       "explanation": "Each pair shakes hands once, and there are 5 x 4 / 2 = 10 pairs."
     },
     {
@@ -1838,6 +1914,7 @@
       "aliases": [
         "15 handshakes"
       ],
+      "hint": "Use the pairing formula n times n minus 1 divided by 2 with n equal to 6 people.",
       "explanation": "Each pair shakes hands once, and there are 6 x 5 / 2 = 15 pairs."
     },
     {
@@ -1861,6 +1938,7 @@
       "aliases": [
         "28 handshakes"
       ],
+      "hint": "The first person adds 7 new handshakes, the next adds 6, and so on down to 1.",
       "explanation": "Each pair shakes hands once, and there are 8 x 7 / 2 = 28 pairs."
     },
     {
@@ -1884,6 +1962,7 @@
       "aliases": [
         "45 handshakes"
       ],
+      "hint": "Work out 10 times 9 and then divide by two so the same pair is not counted twice.",
       "explanation": "Each pair shakes hands once, and there are 10 x 9 / 2 = 45 pairs."
     },
     {
@@ -1907,6 +1986,7 @@
       "aliases": [
         "66 handshakes"
       ],
+      "hint": "Add the series 11 plus 10 and so on down to 1 for each person's new handshakes.",
       "explanation": "Each pair shakes hands once, and there are 12 x 11 / 2 = 66 pairs."
     },
     {
@@ -1930,6 +2010,7 @@
       "aliases": [
         "12 outfits"
       ],
+      "hint": "The shirt, trouser, and shoe choices combine freely, so multiply 3 times 2 times 2.",
       "explanation": "Multiply the choices: 3 x 2 x 2 = 12 outfits."
     },
     {
@@ -1953,6 +2034,7 @@
       "aliases": [
         "24 outfits"
       ],
+      "hint": "For each of the 4 shirts there are 3 trousers and 2 pairs of shoes, so the total is the product of all three.",
       "explanation": "Multiply the choices: 4 x 3 x 2 = 24 outfits."
     },
     {
@@ -1976,6 +2058,7 @@
       "aliases": [
         "30 outfits"
       ],
+      "hint": "Multiply the numbers of choices in the three clothing categories, namely 5, 2, and 3.",
       "explanation": "Multiply the choices: 5 x 2 x 3 = 30 outfits."
     },
     {
@@ -1999,6 +2082,7 @@
       "aliases": [
         "27 outfits"
       ],
+      "hint": "Three categories with three choices each give 3 to the power of 3 combinations.",
       "explanation": "Multiply the choices: 3 x 3 x 3 = 27 outfits."
     },
     {
@@ -2022,6 +2106,7 @@
       "aliases": [
         "48 outfits"
       ],
+      "hint": "The outfit combinations are 6 shirts times 4 trousers times 2 pairs of shoes.",
       "explanation": "Multiply the choices: 6 x 4 x 2 = 48 outfits."
     },
     {
@@ -2045,6 +2130,7 @@
       "aliases": [
         "24 ways"
       ],
+      "hint": "The first seat has 4 choices, the next 3, then 2, then 1, and all those choices are multiplied.",
       "explanation": "The first chair has 4 choices, the next 3, and so on, giving 4! = 24 ways."
     },
     {
@@ -2068,6 +2154,7 @@
       "aliases": [
         "120 ways"
       ],
+      "hint": "Arrangements of five people in a row are counted by 5 factorial, the descending product from 5 down to 1.",
       "explanation": "The first chair has 5 choices, the next 4, and so on, giving 5! = 120 ways."
     },
     {
@@ -2091,6 +2178,7 @@
       "aliases": [
         "720 ways"
       ],
+      "hint": "Multiply the shrinking seat choices from 6 people down to the last person with one choice left.",
       "explanation": "The first chair has 6 choices, the next 5, and so on, giving 6! = 720 ways."
     },
     {
@@ -2114,6 +2202,7 @@
       "aliases": [
         "6 ways"
       ],
+      "hint": "Three people can be ordered by choosing who fills the first seat, then the second, then the last in turn.",
       "explanation": "The first chair has 3 choices, the next 2, and so on, giving 3! = 6 ways."
     },
     {
@@ -2137,6 +2226,7 @@
       "aliases": [
         "5,040 ways"
       ],
+      "hint": "The number of orderings of seven people is 7 factorial, the product of numbers from 7 down to 1.",
       "explanation": "The first chair has 7 choices, the next 6, and so on, giving 7! = 5040 ways."
     },
     {
@@ -2161,6 +2251,7 @@
       "aliases": [
         "135,000 rupiah"
       ],
+      "hint": "The weekly savings in thousands form the sequence 10, 15, 20, 25, 30, 35, which just needs adding up.",
       "explanation": "Her weekly savings add up as 10,000 + 15,000 + 20,000 + 25,000 + 30,000 + 35,000 = 135,000 rupiah."
     },
     {
@@ -2185,6 +2276,7 @@
       "aliases": [
         "200,000 rupiah"
       ],
+      "hint": "The five deposits in thousands are 20, 30, 40, 50, 60, so add those five terms of the sequence.",
       "explanation": "Her weekly savings add up as 20,000 + 30,000 + 40,000 + 50,000 + 60,000 = 200,000 rupiah."
     },
     {
@@ -2209,6 +2301,7 @@
       "aliases": [
         "180,000 rupiah"
       ],
+      "hint": "Pair the first deposit with the last, the second with the second last, and so on across the eight weeks.",
       "explanation": "Her weekly savings add up as 5,000 + 10,000 + 15,000 + 20,000 + 25,000 + 30,000 + 35,000 + 40,000 = 180,000 rupiah."
     },
     {
@@ -2233,6 +2326,7 @@
       "aliases": [
         "210,000 rupiah"
       ],
+      "hint": "Use the arithmetic series sum with first term 15 thousand, difference 5 thousand, and 7 terms.",
       "explanation": "Her weekly savings add up as 15,000 + 20,000 + 25,000 + 30,000 + 35,000 + 40,000 + 45,000 = 210,000 rupiah."
     },
     {
@@ -2257,6 +2351,7 @@
       "aliases": [
         "180,000 rupiah"
       ],
+      "hint": "The four weekly deposits in thousands are 30, 40, 50, and 60, all added together.",
       "explanation": "Her weekly savings add up as 30,000 + 40,000 + 50,000 + 60,000 = 180,000 rupiah."
     },
     {
@@ -2281,6 +2376,7 @@
       "aliases": [
         "3,200 cells"
       ],
+      "hint": "Doubling five times means the starting count of 100 is multiplied by 2 to the power of 5.",
       "explanation": "It multiplies by 2 each hour, so after 5 hours there are 100 x 2^5 = 3,200 cells."
     },
     {
@@ -2305,6 +2401,7 @@
       "aliases": [
         "3,200 cells"
       ],
+      "hint": "Start from 50 and double the result six times, once for each hour that passes.",
       "explanation": "It multiplies by 2 each hour, so after 6 hours there are 50 x 2^6 = 3,200 cells."
     },
     {
@@ -2329,6 +2426,7 @@
       "aliases": [
         "6,400 cells"
       ],
+      "hint": "After five hours the growth factor is 2 to the power of 5, so multiply that factor by the starting 200 bacteria.",
       "explanation": "It multiplies by 2 each hour, so after 5 hours there are 200 x 2^5 = 6,400 cells."
     },
     {
@@ -2353,6 +2451,7 @@
       "aliases": [
         "1,280 cells"
       ],
+      "hint": "Seven hours of doubling turns 10 bacteria into 10 times 2 to the power of 7.",
       "explanation": "It multiplies by 2 each hour, so after 7 hours there are 10 x 2^7 = 1,280 cells."
     },
     {
@@ -2377,6 +2476,7 @@
       "aliases": [
         "16,000 cells"
       ],
+      "hint": "Doubling four times is the same as multiplying the starting 1,000 bacteria by 2 to the power of 4.",
       "explanation": "It multiplies by 2 each hour, so after 4 hours there are 1,000 x 2^4 = 16,000 cells."
     },
     {
@@ -2400,6 +2500,7 @@
       "aliases": [
         "29"
       ],
+      "hint": "Rule out 21, 33, and 39 because all three are multiples of three, then check the remaining number for small divisors.",
       "explanation": "21 = 3 x 7, 33 = 3 x 11, 39 = 3 x 13, while 29 is divisible only by 1 and itself, so 29 is the prime."
     },
     {
@@ -2423,6 +2524,7 @@
       "aliases": [
         "53"
       ],
+      "hint": "The number 49 is seven squared while 51 and 57 are multiples of three, so test the remaining number against small prime divisors.",
       "explanation": "49 = 7 x 7, 51 = 3 x 17, 57 = 3 x 19, while 53 is divisible only by 1 and itself, so 53 is the prime."
     },
     {
@@ -2446,6 +2548,7 @@
       "aliases": [
         "67"
       ],
+      "hint": "Cross out 63 and 69 as multiples of three and 65 as a multiple of five, then examine the one number not crossed out.",
       "explanation": "63 = 3 x 21, 65 = 5 x 13, 69 = 3 x 23, while 67 is divisible only by 1 and itself, so 67 is the prime."
     },
     {
@@ -2469,6 +2572,7 @@
       "aliases": [
         "79"
       ],
+      "hint": "Factor 77 as seven times eleven, recognize 81 as a square, and rule out 85 as a multiple of five.",
       "explanation": "77 = 7 x 11, 81 = 3 x 27, 85 = 5 x 17, while 79 is divisible only by 1 and itself, so 79 is the prime."
     },
     {
@@ -2492,6 +2596,7 @@
       "aliases": [
         "89"
       ],
+      "hint": "The number 87 is a multiple of three, 91 equals seven times thirteen, and 95 is a multiple of five, so check the last number left.",
       "explanation": "87 = 3 x 29, 91 = 7 x 13, 95 = 5 x 19, while 89 is divisible only by 1 and itself, so 89 is the prime."
     },
     {
@@ -2515,6 +2620,7 @@
       "aliases": [
         "6 factors"
       ],
+      "hint": "Factor 12 into 2 squared times 3, then multiply the exponents after adding one to each.",
       "explanation": "The positive factors of 12 are 1, 2, 3, 4, 6, 12, which is 6 numbers."
     },
     {
@@ -2538,6 +2644,7 @@
       "aliases": [
         "6 factors"
       ],
+      "hint": "Pair up the factors of 18 from both ends, starting with 1 and 18 and 2 and 9, until the pairs start to repeat in reverse.",
       "explanation": "The positive factors of 18 are 1, 2, 3, 6, 9, 18, which is 6 numbers."
     },
     {
@@ -2561,6 +2668,7 @@
       "aliases": [
         "8 factors"
       ],
+      "hint": "List the divisors of 24 up to its square root, then double the count because each divisor has a partner.",
       "explanation": "The positive factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24, which is 8 numbers."
     },
     {
@@ -2584,6 +2692,7 @@
       "aliases": [
         "9 factors"
       ],
+      "hint": "The number 36 is a perfect square, so its factor pairs meet in the middle and that middle factor is counted only once.",
       "explanation": "The positive factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36, which is 9 numbers."
     },
     {
@@ -2607,6 +2716,7 @@
       "aliases": [
         "10 factors"
       ],
+      "hint": "Write 48 as 2 to the power of 4 times 3, then use the exponents plus one to count its positive factors.",
       "explanation": "The positive factors of 48 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, which is 10 numbers."
     },
     {
@@ -2631,6 +2741,7 @@
       "aliases": [
         "24 minutes"
       ],
+      "hint": "Find the least common multiple of 6 and 8 by listing multiples of 8 until one is also a multiple of 6.",
       "explanation": "Multiples of 6: 6, 12, 18, 24. Multiples of 8: 8, 16, 24. The least common multiple is 24, so they ring together again after 24 minutes."
     },
     {
@@ -2655,6 +2766,7 @@
       "aliases": [
         "20 minutes"
       ],
+      "hint": "The first multiple of 10 that is also divisible by 4 gives the next time they ring together.",
       "explanation": "Multiples of 4: 4, 8, 12, 16, 20. Multiples of 10: 10, 20. The least common multiple is 20, so they ring together again after 20 minutes."
     },
     {
@@ -2679,6 +2791,7 @@
       "aliases": [
         "36 minutes"
       ],
+      "hint": "Factor 9 and 12, then take the highest power of each prime for their least common multiple.",
       "explanation": "Multiples of 9: 9, 18, 27, 36. Multiples of 12: 12, 24, 36. The least common multiple is 36, so they ring together again after 36 minutes."
     },
     {
@@ -2703,6 +2816,7 @@
       "aliases": [
         "60 minutes"
       ],
+      "hint": "List multiples of 20 and stop at the first one that is also a multiple of 15.",
       "explanation": "Multiples of 15: 15, 30, 45, 60. Multiples of 20: 20, 40, 60. The least common multiple is 60, so they ring together again after 60 minutes."
     },
     {
@@ -2727,6 +2841,7 @@
       "aliases": [
         "24 minutes"
       ],
+      "hint": "The least common multiple of 8 and 12 comes from the prime factors 2 cubed and 3.",
       "explanation": "Multiples of 8: 8, 16, 24. Multiples of 12: 12, 24. The least common multiple is 24, so they ring together again after 24 minutes."
     },
     {
@@ -2751,6 +2866,7 @@
       "aliases": [
         "12 cm"
       ],
+      "hint": "The longest possible piece length is the greatest common divisor of 24 and 36.",
       "explanation": "24 = 12 x 2 and 36 = 12 x 3, with no larger common divisor, so each piece is 12 cm."
     },
     {
@@ -2775,6 +2891,7 @@
       "aliases": [
         "6 cm"
       ],
+      "hint": "Find the greatest common divisor of 18 and 30 by checking the factors they share.",
       "explanation": "18 = 6 x 3 and 30 = 6 x 5, with no larger common divisor, so each piece is 6 cm."
     },
     {
@@ -2799,6 +2916,7 @@
       "aliases": [
         "20 cm"
       ],
+      "hint": "Both lengths 40 and 60 are multiples of 20, and check whether any larger common divisor exists.",
       "explanation": "40 = 20 x 2 and 60 = 20 x 3, with no larger common divisor, so each piece is 20 cm."
     },
     {
@@ -2823,6 +2941,7 @@
       "aliases": [
         "9 cm"
       ],
+      "hint": "Use the difference 45 minus 27 to narrow down the greatest common divisor of the two ribbons.",
       "explanation": "27 = 9 x 3 and 45 = 9 x 5, with no larger common divisor, so each piece is 9 cm."
     },
     {
@@ -2847,6 +2966,7 @@
       "aliases": [
         "28 cm"
       ],
+      "hint": "Factor 56 and 84, then take the lowest prime powers appearing in both factorizations.",
       "explanation": "56 = 28 x 2 and 84 = 28 x 3, with no larger common divisor, so each piece is 28 cm."
     },
     {
@@ -2870,6 +2990,7 @@
       "aliases": [
         "odd"
       ],
+      "hint": "Write both numbers as 2a plus 1 and 2b plus 1, then look at the remainder of their product when divided by two.",
       "explanation": "Odd times odd is always odd, for example 3 x 5 = 15."
     },
     {
@@ -2893,6 +3014,7 @@
       "aliases": [
         "even"
       ],
+      "hint": "Add the forms 2a plus 1 and 2b plus 1, then factor two out of the resulting sum.",
       "explanation": "Odd plus odd is always even, for example 3 + 5 = 8."
     },
     {
@@ -2916,6 +3038,7 @@
       "aliases": [
         "odd"
       ],
+      "hint": "The first number has the form 2a and the second 2b plus 1, so their sum leaves a remainder of one when divided by two.",
       "explanation": "Even plus odd is always odd, for example 4 + 5 = 9."
     },
     {
@@ -2939,6 +3062,7 @@
       "aliases": [
         "even"
       ],
+      "hint": "The factor of two from the first number stays in the product, whatever integer it is multiplied by.",
       "explanation": "An even number contains a factor of 2, so the product is always even."
     },
     {
@@ -2962,6 +3086,7 @@
       "aliases": [
         "even"
       ],
+      "hint": "The difference 2a minus 2b can be written as two times a minus b.",
       "explanation": "Even minus even is always even, for example 10 - 4 = 6."
     },
     {
@@ -2986,6 +3111,7 @@
       "aliases": [
         "32 layers"
       ],
+      "hint": "Each fold doubles the layers, so five folds mean 2 to the power of 5 layers.",
       "explanation": "Each fold doubles the layers, so there are 2^5 = 32 layers."
     },
     {
@@ -3010,6 +3136,7 @@
       "aliases": [
         "64 layers"
       ],
+      "hint": "Start from one layer and double six times, once for each fold of the paper.",
       "explanation": "Each fold doubles the layers, so there are 2^6 = 64 layers."
     },
     {
@@ -3034,6 +3161,7 @@
       "aliases": [
         "128 layers"
       ],
+      "hint": "The number of layers after seven folds is the product of seven factors of two.",
       "explanation": "Each fold doubles the layers, so there are 2^7 = 128 layers."
     },
     {
@@ -3058,6 +3186,7 @@
       "aliases": [
         "256 layers"
       ],
+      "hint": "Folding in half eight times is the same as multiplying the starting layers by 2 to the power of 8.",
       "explanation": "Each fold doubles the layers, so there are 2^8 = 256 layers."
     },
     {
@@ -3082,6 +3211,7 @@
       "aliases": [
         "1,024 layers"
       ],
+      "hint": "Ten folds double the layers ten times in a row starting from the single sheet.",
       "explanation": "Each fold doubles the layers, so there are 2^10 = 1024 layers."
     },
     {
@@ -3106,6 +3236,7 @@
       "aliases": [
         "9 m"
       ],
+      "hint": "The side of a square is the square root of its area, so find the positive number whose square is 81.",
       "explanation": "The side is the square root of the area: the square root of 81 is 9 m."
     },
     {
@@ -3130,6 +3261,7 @@
       "aliases": [
         "12 m"
       ],
+      "hint": "Find the number that multiplied by itself gives the area of 144 square metres.",
       "explanation": "The side is the square root of the area: the square root of 144 is 12 m."
     },
     {
@@ -3154,6 +3286,7 @@
       "aliases": [
         "15 m"
       ],
+      "hint": "Take the square root of 225 to get the side length of that square garden.",
       "explanation": "The side is the square root of the area: the square root of 225 is 15 m."
     },
     {
@@ -3178,6 +3311,7 @@
       "aliases": [
         "20 m"
       ],
+      "hint": "The area 400 is a perfect square, and its root is the side being sought.",
       "explanation": "The side is the square root of the area: the square root of 400 is 20 m."
     },
     {
@@ -3202,6 +3336,7 @@
       "aliases": [
         "25 m"
       ],
+      "hint": "Determine the positive number whose square equals 625.",
       "explanation": "The side is the square root of the area: the square root of 625 is 25 m."
     },
     {
@@ -3226,6 +3361,7 @@
       "aliases": [
         "500 grams"
       ],
+      "hint": "Find the flour per person from 200 grams divided by 4, then multiply by 10 people.",
       "explanation": "Each person needs 50 grams, so 10 people need 10 x 50 = 500 grams."
     },
     {
@@ -3250,6 +3386,7 @@
       "aliases": [
         "450 grams"
       ],
+      "hint": "Six people is three times two people, so the flour needed is also multiplied by three.",
       "explanation": "Each person needs 75 grams, so 6 people need 6 x 75 = 450 grams."
     },
     {
@@ -3274,6 +3411,7 @@
       "aliases": [
         "450 grams"
       ],
+      "hint": "The recipe scale factor is 9 divided by 6, or 3/2, so multiply 300 grams by that factor.",
       "explanation": "Each person needs 50 grams, so 9 people need 9 x 50 = 450 grams."
     },
     {
@@ -3298,6 +3436,7 @@
       "aliases": [
         "300 grams"
       ],
+      "hint": "Going down from 8 to 6 people means a scale of 3/4, so the 400 grams of flour is multiplied by 3/4.",
       "explanation": "Each person needs 50 grams, so 6 people need 6 x 50 = 300 grams."
     },
     {
@@ -3322,6 +3461,7 @@
       "aliases": [
         "600 grams"
       ],
+      "hint": "The flour per person is 250 grams divided by 5, and that result is multiplied by 12 people.",
       "explanation": "Each person needs 50 grams, so 12 people need 12 x 50 = 600 grams."
     },
     {
@@ -3346,6 +3486,7 @@
       "aliases": [
         "20 km"
       ],
+      "hint": "Each centimetre on the map is worth 5 km, so multiply the 4 cm map distance by 5.",
       "explanation": "The real distance is 4 x 5 = 20 km."
     },
     {
@@ -3370,6 +3511,7 @@
       "aliases": [
         "14 km"
       ],
+      "hint": "The real distance is seven times the value of one map centimetre, which is 2 km.",
       "explanation": "The real distance is 7 x 2 = 14 km."
     },
     {
@@ -3394,6 +3536,7 @@
       "aliases": [
         "30 km"
       ],
+      "hint": "A scale where 1 cm represents 10 km makes the real distance three times 10 km.",
       "explanation": "The real distance is 3 x 10 = 30 km."
     },
     {
@@ -3418,6 +3561,7 @@
       "aliases": [
         "24 km"
       ],
+      "hint": "Multiply the 6 cm on the map by the 4 km that each centimetre represents.",
       "explanation": "The real distance is 6 x 4 = 24 km."
     },
     {
@@ -3442,6 +3586,7 @@
       "aliases": [
         "40 km"
       ],
+      "hint": "The five map centimetres are each worth 8 km, so add or multiply that value five times.",
       "explanation": "The real distance is 5 x 8 = 40 km."
     },
     {
@@ -3466,6 +3611,7 @@
       "aliases": [
         "180 cm"
       ],
+      "hint": "First convert 3 metres into centimetres, then subtract the 120 cm piece cut off.",
       "explanation": "3 metres is 300 cm, leaving 300 - 120 = 180 cm."
     },
     {
@@ -3490,6 +3636,7 @@
       "aliases": [
         "225 cm"
       ],
+      "hint": "The starting length of 5 metres equals five hundred centimetres before 275 cm is cut off.",
       "explanation": "5 metres is 500 cm, leaving 500 - 275 = 225 cm."
     },
     {
@@ -3514,6 +3661,7 @@
       "aliases": [
         "115 cm"
       ],
+      "hint": "Match the units by converting 2 metres to centimetres, then subtract 85 cm.",
       "explanation": "2 metres is 200 cm, leaving 200 - 85 = 115 cm."
     },
     {
@@ -3538,6 +3686,7 @@
       "aliases": [
         "240 cm"
       ],
+      "hint": "Four metres is four hundred centimetres, and the remaining ribbon comes after subtracting 160 cm.",
       "explanation": "4 metres is 400 cm, leaving 400 - 160 = 240 cm."
     },
     {
@@ -3562,6 +3711,7 @@
       "aliases": [
         "260 cm"
       ],
+      "hint": "Convert 6 metres into centimetres first so the 340 cm piece can be subtracted.",
       "explanation": "6 metres is 600 cm, leaving 600 - 340 = 260 cm."
     },
     {
@@ -3585,6 +3735,7 @@
       "aliases": [
         "1,000"
       ],
+      "hint": "Round 49 to 50 and 21 to 20, then multiply those round numbers for a rough estimate.",
       "explanation": "49 is about 50 and 21 is about 20, so the product is about 1,000."
     },
     {
@@ -3608,6 +3759,7 @@
       "aliases": [
         "10,000"
       ],
+      "hint": "Move 198 toward 200 and 51 toward 50 before multiplying, since an estimate does not need the exact product.",
       "explanation": "198 is about 200 and 51 is about 50, so the product is about 10,000."
     },
     {
@@ -3631,6 +3783,7 @@
       "aliases": [
         "2,400"
       ],
+      "hint": "Replace 79 with 80 and 32 with 30, then work out the product of that friendlier pair.",
       "explanation": "79 is about 80 and 32 is about 30, so the product is about 2,400."
     },
     {
@@ -3654,6 +3807,7 @@
       "aliases": [
         "6,000"
       ],
+      "hint": "Use 300 as an approximation for 305 and 20 for 19, then multiply those approximations.",
       "explanation": "305 is about 300 and 19 is about 20, so the product is about 6,000."
     },
     {
@@ -3677,6 +3831,7 @@
       "aliases": [
         "3,000"
       ],
+      "hint": "Lower 62 to 60 and raise 48 to 50, then use their product as the closest benchmark.",
       "explanation": "62 is about 60 and 48 is about 50, so the product is about 3,000."
     },
     {
@@ -3700,6 +3855,7 @@
       "aliases": [
         "7"
       ],
+      "hint": "Reverse the order of operations by calculating (26 - 5) / 3.",
       "explanation": "Undo the operations: (26 - 5) / 3 = 7."
     },
     {
@@ -3723,6 +3879,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "First subtract 7 from 39, then divide what remains by 4.",
       "explanation": "Undo the operations: (39 - 7) / 4 = 8."
     },
     {
@@ -3746,6 +3903,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "Remove the added 4 from 44 before dividing the result by the multiplier 5.",
       "explanation": "Undo the operations: (44 - 4) / 5 = 8."
     },
     {
@@ -3769,6 +3927,7 @@
       "aliases": [
         "14"
       ],
+      "hint": "Find the difference between 41 and 13, then divide that difference by 2.",
       "explanation": "Undo the operations: (41 - 13) / 2 = 14."
     },
     {
@@ -3792,6 +3951,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "Start from 51, subtract 3, and finally divide by 6 to undo both operations.",
       "explanation": "Undo the operations: (51 - 3) / 6 = 8."
     },
     {
@@ -3816,6 +3976,7 @@
       "aliases": [
         "8 books"
       ],
+      "hint": "Divide 100,000 rupiah by the 12,000 rupiah price, then round down because you cannot buy part of a book.",
       "explanation": "8 books cost 96,000 rupiah, while 9 books would exceed your money, so the maximum is 8."
     },
     {
@@ -3840,6 +4001,7 @@
       "aliases": [
         "6 books"
       ],
+      "hint": "Try multiplying the 11,000 rupiah price by whole numbers that still fit within 75,000 rupiah and choose the largest one.",
       "explanation": "6 books cost 66,000 rupiah, while 7 books would exceed your money, so the maximum is 6."
     },
     {
@@ -3864,6 +4026,7 @@
       "aliases": [
         "6 books"
       ],
+      "hint": "Simplify the comparison to 200 divided by 30 in thousands of rupiah, then keep only the whole-number part.",
       "explanation": "6 books cost 180,000 rupiah, while 7 books would exceed your money, so the maximum is 6."
     },
     {
@@ -3888,6 +4051,7 @@
       "aliases": [
         "7 books"
       ],
+      "hint": "Check the multiples of 7,000 rupiah that do not pass 50,000 rupiah, since leftover money cannot buy another book.",
       "explanation": "7 books cost 49,000 rupiah, while 8 books would exceed your money, so the maximum is 7."
     },
     {
@@ -3912,6 +4076,7 @@
       "aliases": [
         "6 books"
       ],
+      "hint": "Work out how many times 22,000 rupiah fits fully into 150,000 rupiah, ignoring any fraction in the quotient.",
       "explanation": "6 books cost 132,000 rupiah, while 7 books would exceed your money, so the maximum is 6."
     },
     {
@@ -3935,6 +4100,7 @@
       "aliases": [
         "3/4"
       ],
+      "hint": "Turn the first fraction into eighths by multiplying its numerator and denominator by two, then compare the numerators.",
       "explanation": "With a common denominator, 3/4 = 24/32 and 5/8 = 20/32, so 3/4 is larger."
     },
     {
@@ -3958,6 +4124,7 @@
       "aliases": [
         "2/3"
       ],
+      "hint": "Give both fractions the denominator 15, then see which numerator ends up higher.",
       "explanation": "With a common denominator, 2/3 = 10/15 and 3/5 = 9/15, so 2/3 is larger."
     },
     {
@@ -3981,6 +4148,7 @@
       "aliases": [
         "5/6"
       ],
+      "hint": "Cross-multiply the first numerator by the second denominator and vice versa, then compare those two cross products.",
       "explanation": "With a common denominator, 5/6 = 45/54 and 7/9 = 42/54, so 5/6 is larger."
     },
     {
@@ -4004,6 +4172,7 @@
       "aliases": [
         "3/5"
       ],
+      "hint": "Make both denominators 35 by scaling up the two fractions, then order them by their numerators.",
       "explanation": "With a common denominator, 4/7 = 20/35 and 3/5 = 21/35, so 3/5 is larger."
     },
     {
@@ -4027,6 +4196,7 @@
       "aliases": [
         "7/10"
       ],
+      "hint": "Convert both to thirtieths so the pieces are the same size before you compare them.",
       "explanation": "With a common denominator, 7/10 = 21/30 and 2/3 = 20/30, so 7/10 is larger."
     },
     {
@@ -4050,6 +4220,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "The denominator 3 becomes 12 through a multiplier of four, so apply that same multiplier to the numerator 2.",
       "explanation": "The denominator is multiplied by 4, so the numerator is also multiplied by 4: 2 x 4 = 8."
     },
     {
@@ -4073,6 +4244,7 @@
       "aliases": [
         "9"
       ],
+      "hint": "Find the multiplier that takes the denominator 5 to 15, then use it on the numerator 3 as well.",
       "explanation": "The denominator is multiplied by 3, so the numerator is also multiplied by 3: 3 x 3 = 9."
     },
     {
@@ -4096,6 +4268,7 @@
       "aliases": [
         "20"
       ],
+      "hint": "Since 35 is five times the original denominator 7, the numerator 4 must also be scaled up five times.",
       "explanation": "The denominator is multiplied by 5, so the numerator is also multiplied by 5: 4 x 5 = 20."
     },
     {
@@ -4119,6 +4292,7 @@
       "aliases": [
         "20"
       ],
+      "hint": "The denominator rises from 8 to 32, so multiply the numerator 5 by that same growth factor.",
       "explanation": "The denominator is multiplied by 4, so the numerator is also multiplied by 4: 5 x 4 = 20."
     },
     {
@@ -4142,6 +4316,7 @@
       "aliases": [
         "18"
       ],
+      "hint": "Determine how many times 4 fits into 24, then use that factor on the numerator 3.",
       "explanation": "The denominator is multiplied by 6, so the numerator is also multiplied by 6: 3 x 6 = 18."
     },
     {
@@ -4165,6 +4340,7 @@
       "aliases": [
         "85"
       ],
+      "hint": "Add all four test scores together, then divide the total by four.",
       "explanation": "The total is 340, divided by 4 tests gives 85."
     },
     {
@@ -4188,6 +4364,7 @@
       "aliases": [
         "75"
       ],
+      "hint": "Pair up scores that complement each other while adding, then divide the final sum by how many scores there are.",
       "explanation": "The total is 300, divided by 4 tests gives 75."
     },
     {
@@ -4211,6 +4388,7 @@
       "aliases": [
         "90"
       ],
+      "hint": "Since there are five scores, the mean is their total divided by five.",
       "explanation": "The total is 450, divided by 5 tests gives 90."
     },
     {
@@ -4234,6 +4412,7 @@
       "aliases": [
         "81"
       ],
+      "hint": "Add 72, 84, 90, and 78 first before dividing by the number of tests.",
       "explanation": "The total is 324, divided by 4 tests gives 81."
     },
     {
@@ -4257,6 +4436,7 @@
       "aliases": [
         "90"
       ],
+      "hint": "Group the five scores to add them faster, then divide the total by five.",
       "explanation": "The total is 450, divided by 5 tests gives 90."
     },
     {
@@ -4280,6 +4460,7 @@
       "aliases": [
         "12"
       ],
+      "hint": "Sort the five values from smallest upward, then take the value sitting exactly in third position.",
       "explanation": "Sorted, the data are 7, 9, 12, 15, 20, so the middle value is 12."
     },
     {
@@ -4303,6 +4484,7 @@
       "aliases": [
         "25"
       ],
+      "hint": "Arrange the data in ascending order first, because the median is the middle value after sorting.",
       "explanation": "Sorted, the data are 18, 22, 25, 30, 40, so the middle value is 25."
     },
     {
@@ -4326,6 +4508,7 @@
       "aliases": [
         "7"
       ],
+      "hint": "Cross out pairs of smallest and largest values in turn until one value remains in the middle.",
       "explanation": "Sorted, the data are 3, 5, 7, 9, 11, so the middle value is 7."
     },
     {
@@ -4349,6 +4532,7 @@
       "aliases": [
         "90"
       ],
+      "hint": "Those five values are spaced by tens, so sort them and pick the third one from the bottom.",
       "explanation": "Sorted, the data are 70, 80, 90, 100, 110, so the middle value is 90."
     },
     {
@@ -4372,6 +4556,7 @@
       "aliases": [
         "15"
       ],
+      "hint": "With six values, sort them all and then average the third and fourth values.",
       "explanation": "Sorted, the data are 6, 10, 14, 16, 18, 22, so the two middle values are 14 and 16 and the median is (14 + 16) / 2 = 15."
     },
     {
@@ -4395,6 +4580,7 @@
       "aliases": [
         "45"
       ],
+      "hint": "From the largest value, 90, subtract the smallest value in the data.",
       "explanation": "The range is the largest minus the smallest: 90 - 45 = 45."
     },
     {
@@ -4418,6 +4604,7 @@
       "aliases": [
         "115"
       ],
+      "hint": "The range is the difference between 200 as the maximum and 85 as the minimum.",
       "explanation": "The range is the largest minus the smallest: 200 - 85 = 115."
     },
     {
@@ -4441,6 +4628,7 @@
       "aliases": [
         "22"
       ],
+      "hint": "Ignore the middle values and calculate 25 minus 3 from the two extreme values.",
       "explanation": "The range is the largest minus the smallest: 25 - 3 = 22."
     },
     {
@@ -4464,6 +4652,7 @@
       "aliases": [
         "120"
       ],
+      "hint": "Subtract the lowest value, 290, from the highest value, 410, to get the spread.",
       "explanation": "The range is the largest minus the smallest: 410 - 290 = 120."
     },
     {
@@ -4487,6 +4676,7 @@
       "aliases": [
         "47"
       ],
+      "hint": "First find the largest and smallest among the five values, then calculate their difference.",
       "explanation": "The range is the largest minus the smallest: 96 - 49 = 47."
     },
     {
@@ -4511,6 +4701,7 @@
       "aliases": [
         "circumference to diameter"
       ],
+      "hint": "Recall the circle circumference formula containing pi, then notice what quantity pi is multiplied by in that formula.",
       "explanation": "For any circle, circumference divided by diameter always equals pi."
     },
     {
@@ -4535,6 +4726,7 @@
       "aliases": [
         "3.14"
       ],
+      "hint": "Pi lies a little above 3.1 and below 3.2, with the two-decimal approximation commonly used at school.",
       "explanation": "Pi is about 3.14159, usually rounded to 3.14."
     },
     {
@@ -4559,6 +4751,7 @@
       "aliases": [
         "it doubles"
       ],
+      "hint": "Circumference is directly proportional to diameter through the factor pi, so the diameter's change factor applies equally to the circumference.",
       "explanation": "Circumference is pi times diameter, so doubling the diameter doubles the circumference."
     },
     {
@@ -4583,6 +4776,7 @@
       "aliases": [
         "it quadruples"
       ],
+      "hint": "In the area formula the radius is squared, so square the radius's change factor as well.",
       "explanation": "Area is pi times radius squared, so doubling the radius quadruples the area."
     },
     {
@@ -4607,6 +4801,7 @@
       "aliases": [
         "irrational"
       ],
+      "hint": "Pi's decimal never ends and never repeats, so pi cannot be written as a fraction of two integers.",
       "explanation": "Pi's decimal never ends or repeats, so pi is irrational."
     },
     {
@@ -4631,6 +4826,7 @@
       "aliases": [
         "5 m"
       ],
+      "hint": "The ladder is the hypotenuse of a right triangle, so calculate the square root of 3 squared plus 4 squared.",
       "explanation": "By Pythagoras, the ladder length is the square root of 3 squared plus 4 squared, which is 5 m."
     },
     {
@@ -4655,6 +4851,7 @@
       "aliases": [
         "10 m"
       ],
+      "hint": "Apply the Pythagorean theorem to the 6 m and 8 m legs, then take the square root of the sum of their squares.",
       "explanation": "By Pythagoras, the ladder length is the square root of 6 squared plus 8 squared, which is 10 m."
     },
     {
@@ -4679,6 +4876,7 @@
       "aliases": [
         "13 m"
       ],
+      "hint": "Square the 5 m distance and the 12 m height, add them, and then take the square root.",
       "explanation": "By Pythagoras, the ladder length is the square root of 5 squared plus 12 squared, which is 13 m."
     },
     {
@@ -4703,6 +4901,7 @@
       "aliases": [
         "15 m"
       ],
+      "hint": "The hypotenuse satisfies the relation that its square equals 9 squared plus 12 squared.",
       "explanation": "By Pythagoras, the ladder length is the square root of 9 squared plus 12 squared, which is 15 m."
     },
     {
@@ -4727,6 +4926,7 @@
       "aliases": [
         "17 m"
       ],
+      "hint": "Calculate the square root of the sum of the squares of 8 and 15, since those are the legs of the right triangle.",
       "explanation": "By Pythagoras, the ladder length is the square root of 8 squared plus 15 squared, which is 17 m."
     },
     {
@@ -4750,6 +4950,7 @@
       "aliases": [
         "pythagoras"
       ],
+      "hint": "Think of the ancient Greek philosopher from Samos whose name is attached to the relation a squared plus b squared equals c squared.",
       "explanation": "The Pythagorean theorem relates the squares of the sides of a right triangle."
     },
     {
@@ -4773,6 +4974,7 @@
       "aliases": [
         "al-khwarizmi"
       ],
+      "hint": "Remember the ninth-century Persian scholar in Baghdad whose book on al-jabr gave the field its name.",
       "explanation": "Al-Khwarizmi wrote the book al-jabr, the source of the words algebra and algorithm."
     },
     {
@@ -4796,6 +4998,7 @@
       "aliases": [
         "carl friedrich gauss"
       ],
+      "hint": "Picture the German mathematician who paired 1 with 100, 2 with 99, and so on to add quickly.",
       "explanation": "Gauss paired 1 + 100, 2 + 99, and so on into 50 pairs each summing to 101, giving 50 x 101 = 5050."
     },
     {
@@ -4819,6 +5022,7 @@
       "aliases": [
         "euclid"
       ],
+      "hint": "Look for the Alexandrian author who built geometry from definitions, postulates, and proofs across thirteen books.",
       "explanation": "Euclid's Elements was the foundation of geometry for over two thousand years."
     },
     {
@@ -4842,6 +5046,7 @@
       "aliases": [
         "archimedes"
       ],
+      "hint": "Remember the figure from Syracuse who supposedly ran from his bath after realizing displaced water could measure a crown's volume.",
       "explanation": "Archimedes realized the displaced water equals the volume of the submerged object."
     },
     {
@@ -4866,6 +5071,7 @@
       "aliases": [
         "17 candies"
       ],
+      "hint": "First multiply the 3 packs by 4 candies each, then add the 5 candies from your friend.",
       "explanation": "Count the packs first: 3 x 4 = 12, then add 5 to get 17."
     },
     {
@@ -4890,6 +5096,7 @@
       "aliases": [
         "37 candies"
       ],
+      "hint": "The contents of all the packs are counted through 5 times 6 before the extra 7 candies are added.",
       "explanation": "Count the packs first: 5 x 6 = 30, then add 7 to get 37."
     },
     {
@@ -4914,6 +5121,7 @@
       "aliases": [
         "22 candies"
       ],
+      "hint": "Start from the product of 2 and 9, then add 4 as the final step.",
       "explanation": "Count the packs first: 2 x 9 = 18, then add 4 to get 22."
     },
     {
@@ -4938,6 +5146,7 @@
       "aliases": [
         "27 candies"
       ],
+      "hint": "Seven packs of three means the multiplication is done before the extra six candies.",
       "explanation": "Count the packs first: 7 x 3 = 21, then add 6 to get 27."
     },
     {
@@ -4962,6 +5171,7 @@
       "aliases": [
         "35 candies"
       ],
+      "hint": "Calculate 4 times 8 for the bought candies, then combine that with the other 3 candies.",
       "explanation": "Count the packs first: 4 x 8 = 32, then add 3 to get 35."
     },
     {
@@ -4986,6 +5196,7 @@
       "aliases": [
         "7 degrees"
       ],
+      "hint": "On a number line, start at -5 and move 12 units in the positive direction.",
       "explanation": "Starting at -5 and moving 12 on the number line gives 7 degrees."
     },
     {
@@ -5010,6 +5221,7 @@
       "aliases": [
         "-6 degrees"
       ],
+      "hint": "A drop means subtraction, so calculate 3 minus 9.",
       "explanation": "Starting at 3 and moving -9 on the number line gives -6 degrees."
     },
     {
@@ -5034,6 +5246,7 @@
       "aliases": [
         "8 degrees"
       ],
+      "hint": "A rise of 20 degrees from -12 can be calculated as -12 plus 20.",
       "explanation": "Starting at -12 and moving 20 on the number line gives 8 degrees."
     },
     {
@@ -5058,6 +5271,7 @@
       "aliases": [
         "-7 degrees"
       ],
+      "hint": "Start at 8, then move 15 units in the negative direction on the number line.",
       "explanation": "Starting at 8 and moving -15 on the number line gives -7 degrees."
     },
     {
@@ -5082,6 +5296,7 @@
       "aliases": [
         "-9 degrees"
       ],
+      "hint": "Since it is already below zero and drops further, add the two negative values -2 and -7.",
       "explanation": "Starting at -2 and moving -7 on the number line gives -9 degrees."
     },
     {
@@ -5106,6 +5321,7 @@
       "aliases": [
         "10:35"
       ],
+      "hint": "Add 50 minutes to the 45 minutes, then convert every extra 60 minutes into one hour.",
       "explanation": "15 minutes reach 10:00, then 35 more minutes, so it ends at 10:35."
     },
     {
@@ -5130,6 +5346,7 @@
       "aliases": [
         "14:35"
       ],
+      "hint": "Break 75 minutes into one hour plus 15 minutes, then add them in stages to 13:20.",
       "explanation": "40 minutes reach 14:00, then 35 more minutes, so it ends at 14:35."
     },
     {
@@ -5154,6 +5371,7 @@
       "aliases": [
         "08:25"
       ],
+      "hint": "The minutes add up to 50 plus 35, and the first 60 of that total raises the hour.",
       "explanation": "10 minutes reach 08:00, then 25 more minutes, so it ends at 08:25."
     },
     {
@@ -5178,6 +5396,7 @@
       "aliases": [
         "18:15"
       ],
+      "hint": "Convert 95 minutes into one hour and 35 minutes before adding it to 16:40.",
       "explanation": "20 minutes reach 17:00, and the remaining 75 minutes are 1 hour 15 minutes, so it ends at 18:15."
     },
     {
@@ -5202,6 +5421,7 @@
       "aliases": [
         "13:25"
       ],
+      "hint": "A duration of 130 minutes equals two hours and 10 minutes, so add the hours and minutes separately.",
       "explanation": "45 minutes reach 12:00, and the remaining 85 minutes are 1 hour 25 minutes, so it ends at 13:25."
     },
     {
@@ -5226,6 +5446,7 @@
       "aliases": [
         "2 eggs"
       ],
+      "hint": "Find the largest multiple of 6 still below 50, then look at its difference from 50.",
       "explanation": "50 divided by 6 is 8 remainder 2, so 2 eggs are left over."
     },
     {
@@ -5250,6 +5471,7 @@
       "aliases": [
         "2 eggs"
       ],
+      "hint": "Divide 74 by 8 and watch the remainder of the division, not the whole-number quotient.",
       "explanation": "74 divided by 8 is 9 remainder 2, so 2 eggs are left over."
     },
     {
@@ -5274,6 +5496,7 @@
       "aliases": [
         "11 eggs"
       ],
+      "hint": "The multiple of 12 just below 95 determines how many eggs do not form a full box.",
       "explanation": "95 divided by 12 is 7 remainder 11, so 11 eggs are left over."
     },
     {
@@ -5298,6 +5521,7 @@
       "aliases": [
         "2 eggs"
       ],
+      "hint": "Work out how many boxes of 9 fit into 65, then subtract the packed eggs from the total.",
       "explanation": "65 divided by 9 is 7 remainder 2, so 2 eggs are left over."
     },
     {
@@ -5322,6 +5546,7 @@
       "aliases": [
         "13 eggs"
       ],
+      "hint": "The remainder when 118 is divided by 15 is what matters, so ignore the number of full boxes.",
       "explanation": "118 divided by 15 is 7 remainder 13, so 13 eggs are left over."
     },
     {
@@ -5346,6 +5571,7 @@
       "aliases": [
         "20,000 rupiah"
       ],
+      "hint": "The ratio totals 2 plus 3 parts, and Ana takes two of those total parts.",
       "explanation": "There are 5 parts worth 10,000 rupiah each, so Ana gets 2 parts = 20,000 rupiah."
     },
     {
@@ -5370,6 +5596,7 @@
       "aliases": [
         "40,000 rupiah"
       ],
+      "hint": "Split 90,000 rupiah into 9 equal parts, then take 4 parts for Ana.",
       "explanation": "There are 9 parts worth 10,000 rupiah each, so Ana gets 4 parts = 40,000 rupiah."
     },
     {
@@ -5394,6 +5621,7 @@
       "aliases": [
         "45,000 rupiah"
       ],
+      "hint": "Ana is entitled to three eighths of 120,000 rupiah because the ratio totals eight parts.",
       "explanation": "There are 8 parts worth 15,000 rupiah each, so Ana gets 3 parts = 45,000 rupiah."
     },
     {
@@ -5418,6 +5646,7 @@
       "aliases": [
         "30,000 rupiah"
       ],
+      "hint": "Find the value of one part when 70,000 rupiah is split into seven, then multiply by Ana's share of parts.",
       "explanation": "There are 7 parts worth 10,000 rupiah each, so Ana gets 3 parts = 30,000 rupiah."
     },
     {
@@ -5442,6 +5671,7 @@
       "aliases": [
         "100,000 rupiah"
       ],
+      "hint": "There are eight parts in total, so Ana's share is five eighths of 160,000 rupiah.",
       "explanation": "There are 8 parts worth 20,000 rupiah each, so Ana gets 5 parts = 100,000 rupiah."
     },
     {
@@ -5466,6 +5696,7 @@
       "aliases": [
         "100,000 rupiah"
       ],
+      "hint": "Simple interest is calculated from the principal of 1,000,000 rupiah times 5% times 2 years.",
       "explanation": "Interest per year is 50,000 rupiah, so over 2 years it is 100,000 rupiah."
     },
     {
@@ -5490,6 +5721,7 @@
       "aliases": [
         "240,000 rupiah"
       ],
+      "hint": "Multiply the principal of 2,000,000 rupiah by the 4% rate and the 3 years, with no compounding.",
       "explanation": "Interest per year is 80,000 rupiah, so over 3 years it is 240,000 rupiah."
     },
     {
@@ -5514,6 +5746,7 @@
       "aliases": [
         "60,000 rupiah"
       ],
+      "hint": "First find one year's interest from 6% of 500,000 rupiah, then multiply by the two years.",
       "explanation": "Interest per year is 30,000 rupiah, so over 2 years it is 60,000 rupiah."
     },
     {
@@ -5538,6 +5771,7 @@
       "aliases": [
         "180,000 rupiah"
       ],
+      "hint": "The formula is principal times rate times time, so plug 3,000,000 rupiah, 3%, and 2 years into it.",
       "explanation": "Interest per year is 90,000 rupiah, so over 2 years it is 180,000 rupiah."
     },
     {
@@ -5562,6 +5796,7 @@
       "aliases": [
         "120,000 rupiah"
       ],
+      "hint": "Because the interest is simple, each year's interest on 800,000 rupiah at 5% is the same over the 3 years.",
       "explanation": "Interest per year is 40,000 rupiah, so over 3 years it is 120,000 rupiah."
     },
     {
@@ -5586,6 +5821,7 @@
       "aliases": [
         "10%"
       ],
+      "hint": "The salt concentration is the salt mass divided by the total solution mass, namely 20 divided by the sum of 20 and 180.",
       "explanation": "The solution weighs 200 grams in total, so the salt percentage is 20/200 x 100% = 10%."
     },
     {
@@ -5610,6 +5846,7 @@
       "aliases": [
         "15%"
       ],
+      "hint": "Add the 45 grams of salt to the 255 grams of water first, then make 45 the numerator of the percentage.",
       "explanation": "The solution weighs 300 grams in total, so the salt percentage is 45/300 x 100% = 15%."
     },
     {
@@ -5634,6 +5871,7 @@
       "aliases": [
         "20%"
       ],
+      "hint": "The denominator is not just the water, but 50 plus 200 grams of total solution.",
       "explanation": "The solution weighs 250 grams in total, so the salt percentage is 50/250 x 100% = 20%."
     },
     {
@@ -5658,6 +5896,7 @@
       "aliases": [
         "5%"
       ],
+      "hint": "Calculate 15 divided by the total mass of 15 and 285, then turn that fraction into a percent.",
       "explanation": "The solution weighs 300 grams in total, so the salt percentage is 15/300 x 100% = 5%."
     },
     {
@@ -5682,6 +5921,7 @@
       "aliases": [
         "30%"
       ],
+      "hint": "The salt portion is 90 out of a total of 90 plus 210, then express that portion as a percent.",
       "explanation": "The solution weighs 300 grams in total, so the salt percentage is 90/300 x 100% = 30%."
     },
     {
@@ -5706,6 +5946,7 @@
       "aliases": [
         "5 hours"
       ],
+      "hint": "Since they move toward each other, add the speeds 60 and 40 and divide the 500 km distance by that sum.",
       "explanation": "The gap closes by 60 + 40 = 100 km per hour, so they meet after 500 / 100 = 5 hours."
     },
     {
@@ -5730,6 +5971,7 @@
       "aliases": [
         "3 hours"
       ],
+      "hint": "Their combined closing speed is 50 plus 30 km per hour to cover the 240 km distance.",
       "explanation": "The gap closes by 50 + 30 = 80 km per hour, so they meet after 240 / 80 = 3 hours."
     },
     {
@@ -5754,6 +5996,7 @@
       "aliases": [
         "2 hours"
       ],
+      "hint": "Divide 300 km by the total speed of 80 and 70 km per hour because both move toward each other.",
       "explanation": "The gap closes by 80 + 70 = 150 km per hour, so they meet after 300 / 150 = 2 hours."
     },
     {
@@ -5778,6 +6021,7 @@
       "aliases": [
         "2 hours"
       ],
+      "hint": "Both trains are equally fast, so their combined speed is twice 45 km per hour over the 180 km distance.",
       "explanation": "The gap closes by 45 + 45 = 90 km per hour, so they meet after 180 / 90 = 2 hours."
     },
     {
@@ -5802,6 +6046,7 @@
       "aliases": [
         "4 hours"
       ],
+      "hint": "The meeting time equals 480 km divided by the sum of the speeds 70 and 50 km per hour.",
       "explanation": "The gap closes by 70 + 50 = 120 km per hour, so they meet after 480 / 120 = 4 hours."
     },
     {
@@ -5826,6 +6071,7 @@
       "aliases": [
         "20 minutes"
       ],
+      "hint": "The net filling rate is 50 minus 20 liters per minute, then divide the 600 liter capacity by that rate.",
       "explanation": "The water rises by a net 50 - 20 = 30 litres per minute, so it takes 600 / 30 = 20 minutes."
     },
     {
@@ -5850,6 +6096,7 @@
       "aliases": [
         "30 minutes"
       ],
+      "hint": "Subtract the 30 liter leak from the 60 liter inflow to get the net gain per minute toward 900 liters.",
       "explanation": "The water rises by a net 60 - 30 = 30 litres per minute, so it takes 900 / 30 = 30 minutes."
     },
     {
@@ -5874,6 +6121,7 @@
       "aliases": [
         "20 minutes"
       ],
+      "hint": "The tank gains 40 minus 16 liters each minute, so divide 480 liters by that net gain.",
       "explanation": "The water rises by a net 40 - 16 = 24 litres per minute, so it takes 480 / 24 = 20 minutes."
     },
     {
@@ -5898,6 +6146,7 @@
       "aliases": [
         "20 minutes"
       ],
+      "hint": "First calculate the difference between the 80 and 30 liter per minute flows before dividing the 1,000 liter capacity.",
       "explanation": "The water rises by a net 80 - 30 = 50 litres per minute, so it takes 1,000 / 50 = 20 minutes."
     },
     {
@@ -5922,6 +6171,7 @@
       "aliases": [
         "24 minutes"
       ],
+      "hint": "The effective rate is 45 minus 15 liters per minute, and the 720 liter capacity is divided by that effective rate.",
       "explanation": "The water rises by a net 45 - 15 = 30 litres per minute, so it takes 720 / 30 = 24 minutes."
     },
     {
@@ -5946,6 +6196,7 @@
       "aliases": [
         "24 cubes"
       ],
+      "hint": "One layer holds 4 times 3 cubes and there are 2 layers through the box's height.",
       "explanation": "One layer holds 4 x 3 = 12 cubes and there are 2 layers, giving 24 cubes in total."
     },
     {
@@ -5970,6 +6221,7 @@
       "aliases": [
         "60 cubes"
       ],
+      "hint": "The box's volume is the product of length 5, width 4, and height 3 in cubic units.",
       "explanation": "One layer holds 5 x 4 = 20 cubes and there are 3 layers, giving 60 cubes in total."
     },
     {
@@ -5994,6 +6246,7 @@
       "aliases": [
         "24 cubes"
       ],
+      "hint": "Multiply the three dimensions 6, 2, and 2 because each unit cube fills one unit of volume.",
       "explanation": "One layer holds 6 x 2 = 12 cubes and there are 2 layers, giving 24 cubes in total."
     },
     {
@@ -6018,6 +6271,7 @@
       "aliases": [
         "80 cubes"
       ],
+      "hint": "The base holds 8 times 5 cubes, then stack them 2 units high.",
       "explanation": "One layer holds 8 x 5 = 40 cubes and there are 2 layers, giving 80 cubes in total."
     },
     {
@@ -6042,6 +6296,7 @@
       "aliases": [
         "200 cubes"
       ],
+      "hint": "Calculate 10 times 4 times 5 for the entire space inside the box.",
       "explanation": "One layer holds 10 x 4 = 40 cubes and there are 5 layers, giving 200 cubes in total."
     },
     {
@@ -6066,6 +6321,7 @@
       "aliases": [
         "12 m"
       ],
+      "hint": "The height-to-shadow ratio is the same for the stick and the tree, so multiply 2 by 18 and divide by 3.",
       "explanation": "Height and shadow are in the same ratio, so the tree is 2 x 18 / 3 = 12 m tall."
     },
     {
@@ -6090,6 +6346,7 @@
       "aliases": [
         "7 m"
       ],
+      "hint": "The tree's shadow is seven times the stick's shadow, so the tree's height is also seven times the stick's height.",
       "explanation": "Height and shadow are in the same ratio, so the tree is 1 x 14 / 2 = 7 m tall."
     },
     {
@@ -6114,6 +6371,7 @@
       "aliases": [
         "18 m"
       ],
+      "hint": "Use the proportion that the tree's height over 24 equals 3 over 4 from the stick.",
       "explanation": "Height and shadow are in the same ratio, so the tree is 3 x 24 / 4 = 18 m tall."
     },
     {
@@ -6138,6 +6396,7 @@
       "aliases": [
         "12 m"
       ],
+      "hint": "The shadow scale factor is 30 divided by 5, then apply that factor to the stick's 2 m height.",
       "explanation": "Height and shadow are in the same ratio, so the tree is 2 x 30 / 5 = 12 m tall."
     },
     {
@@ -6162,6 +6421,7 @@
       "aliases": [
         "14 m"
       ],
+      "hint": "Set the tree's height-to-shadow ratio equal to the stick's ratio of 4 to 6.",
       "explanation": "Height and shadow are in the same ratio, so the tree is 4 x 21 / 6 = 14 m tall."
     },
     {
@@ -6185,6 +6445,7 @@
       "aliases": [
         "70%"
       ],
+      "hint": "The chances of rain and no rain always add to one hundred percent, so subtract the rain chance from that total.",
       "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 30% = 70%."
     },
     {
@@ -6208,6 +6469,7 @@
       "aliases": [
         "55%"
       ],
+      "hint": "The complement is calculated from the total probability minus the 45% chance of rain.",
       "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 45% = 55%."
     },
     {
@@ -6231,6 +6493,7 @@
       "aliases": [
         "80%"
       ],
+      "hint": "Imagine one hundred similar days, then count how many days fall outside the 20% rain group.",
       "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 20% = 80%."
     },
     {
@@ -6254,6 +6517,7 @@
       "aliases": [
         "35%"
       ],
+      "hint": "Subtract 65% from the whole probability to get the chance of the opposite event.",
       "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 65% = 35%."
     },
     {
@@ -6277,6 +6541,7 @@
       "aliases": [
         "20%"
       ],
+      "hint": "Since the total probability is whole, the no-rain part is what remains after the 80% rain chance is taken.",
       "explanation": "An event and its complement add to 100%, so the chance of no rain is 100% - 80% = 20%."
     },
     {
@@ -6300,6 +6565,7 @@
       "aliases": [
         "3 socks"
       ],
+      "hint": "In the worst case the first two draws differ in color, so the next draw is the one that forces a pair.",
       "explanation": "Taking 2 socks could give all different colours, but sock number 3 must repeat a colour."
     },
     {
@@ -6323,6 +6589,7 @@
       "aliases": [
         "4 socks"
       ],
+      "hint": "Take one of each of the three colors first in the worst case, then one more draw must repeat a color.",
       "explanation": "Taking 3 socks could give all different colours, but sock number 4 must repeat a colour."
     },
     {
@@ -6346,6 +6613,7 @@
       "aliases": [
         "5 socks"
       ],
+      "hint": "Four colors mean four draws could all differ, and the draw after that guarantees a pair.",
       "explanation": "Taking 4 socks could give all different colours, but sock number 5 must repeat a colour."
     },
     {
@@ -6369,6 +6637,7 @@
       "aliases": [
         "6 socks"
       ],
+      "hint": "Think of the unluckiest case with one sock from each of the five colors before any pair forms.",
       "explanation": "Taking 5 socks could give all different colours, but sock number 6 must repeat a colour."
     },
     {
@@ -6392,6 +6661,7 @@
       "aliases": [
         "7 socks"
       ],
+      "hint": "The number of colors plus one extra draw is the key to guaranteeing a pair with these six colors.",
       "explanation": "Taking 6 socks could give all different colours, but sock number 7 must repeat a colour."
     },
     {
@@ -6415,6 +6685,7 @@
       "aliases": [
         "5"
       ],
+      "hint": "The binary place values are 4, 2, and 1, and the lit bits sit in the 4 and 1 places.",
       "explanation": "Add the place values of the 1 bits: 4 + 1 = 5."
     },
     {
@@ -6438,6 +6709,7 @@
       "aliases": [
         "13"
       ],
+      "hint": "Break 1101 down by the place values 8, 4, 2, and 1, then add the places with a one bit.",
       "explanation": "Add the place values of the 1 bits: 8 + 4 + 1 = 13."
     },
     {
@@ -6461,6 +6733,7 @@
       "aliases": [
         "9"
       ],
+      "hint": "Only the leftmost and rightmost bits are lit, with place values 8 and 1.",
       "explanation": "Add the place values of the 1 bits: 8 + 1 = 9."
     },
     {
@@ -6484,6 +6757,7 @@
       "aliases": [
         "14"
       ],
+      "hint": "The first three bits are lit at place values 8, 4, and 2, while the last bit is off.",
       "explanation": "Add the place values of the 1 bits: 8 + 4 + 2 = 14."
     },
     {
@@ -6507,6 +6781,7 @@
       "aliases": [
         "21"
       ],
+      "hint": "The place values are 16, 8, 4, 2, and 1, and one bits appear at the 16, 4, and 1 places.",
       "explanation": "Add the place values of the 1 bits: 16 + 4 + 1 = 21."
     },
     {
@@ -6531,6 +6806,7 @@
       "aliases": [
         "540 degrees"
       ],
+      "hint": "A pentagon can be split into three triangles from one vertex, and each triangle contributes 180 degrees.",
       "explanation": "A 5-sided polygon splits into 3 triangles, so its angles sum to 3 x 180 = 540 degrees."
     },
     {
@@ -6555,6 +6831,7 @@
       "aliases": [
         "720 degrees"
       ],
+      "hint": "Use the formula (n - 2) times 180 degrees with n equal to six sides.",
       "explanation": "A 6-sided polygon splits into 4 triangles, so its angles sum to 4 x 180 = 720 degrees."
     },
     {
@@ -6579,6 +6856,7 @@
       "aliases": [
         "1,080 degrees"
       ],
+      "hint": "Six triangles form from one vertex of an octagon, so multiply six by a full triangle's angle sum.",
       "explanation": "A 8-sided polygon splits into 6 triangles, so its angles sum to 6 x 180 = 1,080 degrees."
     },
     {
@@ -6603,6 +6881,7 @@
       "aliases": [
         "1,440 degrees"
       ],
+      "hint": "Subtract two from the ten sides, then multiply the result by 180 degrees.",
       "explanation": "A 10-sided polygon splits into 8 triangles, so its angles sum to 8 x 180 = 1,440 degrees."
     },
     {
@@ -6627,6 +6906,7 @@
       "aliases": [
         "1,800 degrees"
       ],
+      "hint": "The interior angle sum formula is (12 - 2) times 180 degrees.",
       "explanation": "A 12-sided polygon splits into 10 triangles, so its angles sum to 10 x 180 = 1,800 degrees."
     },
     {
@@ -6650,6 +6930,7 @@
       "aliases": [
         "5 diagonals"
       ],
+      "hint": "From each vertex of a pentagon there are two diagonals, then divide by two because each diagonal is counted twice.",
       "explanation": "Each vertex has 2 diagonals, giving 5 x 2 / 2 = 5 diagonals in total."
     },
     {
@@ -6673,6 +6954,7 @@
       "aliases": [
         "9 diagonals"
       ],
+      "hint": "Use the formula n times (n - 3) divided by two with n equal to six.",
       "explanation": "Each vertex has 3 diagonals, giving 6 x 3 / 2 = 9 diagonals in total."
     },
     {
@@ -6696,6 +6978,7 @@
       "aliases": [
         "14 diagonals"
       ],
+      "hint": "Each vertex of a heptagon connects diagonally to four other vertices, and the total is divided by two to avoid double counting.",
       "explanation": "Each vertex has 4 diagonals, giving 7 x 4 / 2 = 14 diagonals in total."
     },
     {
@@ -6719,6 +7002,7 @@
       "aliases": [
         "20 diagonals"
       ],
+      "hint": "Plug eight sides into the formula n(n - 3)/2 for the octagon's diagonals.",
       "explanation": "Each vertex has 5 diagonals, giving 8 x 5 / 2 = 20 diagonals in total."
     },
     {
@@ -6742,6 +7026,7 @@
       "aliases": [
         "35 diagonals"
       ],
+      "hint": "From ten vertices, each vertex has seven diagonal destinations, then the product is divided by two.",
       "explanation": "Each vertex has 7 diagonals, giving 10 x 7 / 2 = 35 diagonals in total."
     },
     {
@@ -6766,6 +7051,7 @@
       "aliases": [
         "(5, 7)"
       ],
+      "hint": "Average the x coordinates 2 and 8, then average the y coordinates 4 and 10 separately.",
       "explanation": "Average the coordinates: ((2+8)/2, (4+10)/2) = (5, 7)."
     },
     {
@@ -6790,6 +7076,7 @@
       "aliases": [
         "(3, 4)"
       ],
+      "hint": "The midpoint is halfway along each axis, so divide the sum of matching coordinates by two.",
       "explanation": "Average the coordinates: ((0+6)/2, (0+8)/2) = (3, 4)."
     },
     {
@@ -6814,6 +7101,7 @@
       "aliases": [
         "(1, 6)"
       ],
+      "hint": "Calculate ((-2 + 4)/2, (3 + 9)/2) by averaging matching coordinate pairs.",
       "explanation": "Average the coordinates: ((-2+4)/2, (3+9)/2) = (1, 6)."
     },
     {
@@ -6838,6 +7126,7 @@
       "aliases": [
         "(8, 4)"
       ],
+      "hint": "Add 5 and 11 for the x axis and 1 and 7 for the y axis, then divide each by two.",
       "explanation": "Average the coordinates: ((5+11)/2, (1+7)/2) = (8, 4)."
     },
     {
@@ -6862,6 +7151,7 @@
       "aliases": [
         "(6, 5)"
       ],
+      "hint": "Pair the x coordinates 3 and 9 and the y coordinates 8 and 2, then take the average of each pair.",
       "explanation": "Average the coordinates: ((3+9)/2, (8+2)/2) = (6, 5)."
     },
     {
@@ -6886,6 +7176,7 @@
       "aliases": [
         "38,000 rupiah"
       ],
+      "hint": "The fare is the starting charge of 10,000 rupiah plus 7 times the per-kilometer rate of 4,000 rupiah.",
       "explanation": "The fare is 10,000 + 7 x 4,000 = 38,000 rupiah."
     },
     {
@@ -6910,6 +7201,7 @@
       "aliases": [
         "43,000 rupiah"
       ],
+      "hint": "Multiply the 10 km distance by 3,500 rupiah first, then add the 8,000 rupiah flag-fall charge.",
       "explanation": "The fare is 8,000 + 10 x 3,500 = 43,000 rupiah."
     },
     {
@@ -6934,6 +7226,7 @@
       "aliases": [
         "42,000 rupiah"
       ],
+      "hint": "The distance charge is six times 5,000 rupiah, and the starting fare of 12,000 rupiah is added afterward.",
       "explanation": "The fare is 12,000 + 6 x 5,000 = 42,000 rupiah."
     },
     {
@@ -6958,6 +7251,7 @@
       "aliases": [
         "45,000 rupiah"
       ],
+      "hint": "Calculate 9,000 rupiah plus the product of 12 km and 3,000 rupiah per km.",
       "explanation": "The fare is 9,000 + 12 x 3,000 = 45,000 rupiah."
     },
     {
@@ -6982,6 +7276,7 @@
       "aliases": [
         "51,000 rupiah"
       ],
+      "hint": "Separate the fixed component of 15,000 rupiah from the distance component of 8 times 4,500 rupiah, then add them.",
       "explanation": "The fare is 15,000 + 8 x 4,500 = 51,000 rupiah."
     },
     {
@@ -7006,6 +7301,7 @@
       "aliases": [
         "50,000 rupiah"
       ],
+      "hint": "The second discount acts on the price after the first, so multiply 200,000 rupiah by one half and then by one half again.",
       "explanation": "After the first discount the price is 100,000 rupiah; the second discount applies to that, giving 50,000 rupiah."
     },
     {
@@ -7030,6 +7326,7 @@
       "aliases": [
         "72,000 rupiah"
       ],
+      "hint": "The final price is 100,000 rupiah times the remaining 80% and then times the remaining 90%.",
       "explanation": "After the first discount the price is 80,000 rupiah; the second discount applies to that, giving 72,000 rupiah."
     },
     {
@@ -7054,6 +7351,7 @@
       "aliases": [
         "240,000 rupiah"
       ],
+      "hint": "After the first cut 75% of the price remains, and the second cut leaves 80% of that remainder.",
       "explanation": "After the first discount the price is 300,000 rupiah; the second discount applies to that, giving 240,000 rupiah."
     },
     {
@@ -7078,6 +7376,7 @@
       "aliases": [
         "64,800 rupiah"
       ],
+      "hint": "Two successive discounts mean multiplying 80,000 rupiah by 90% twice, not adding the discounts.",
       "explanation": "After the first discount the price is 72,000 rupiah; the second discount applies to that, giving 64,800 rupiah."
     },
     {
@@ -7102,6 +7401,7 @@
       "aliases": [
         "135,000 rupiah"
       ],
+      "hint": "Start from the remaining 60% after the 40% discount, then apply the remaining 90% to the first-stage result.",
       "explanation": "After the first discount the price is 150,000 rupiah; the second discount applies to that, giving 135,000 rupiah."
     }
   ]

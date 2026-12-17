@@ -1,7 +1,7 @@
 {
   "locale": "en",
   "category": "guess-instrument",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "count": 100,
   "items": [
     {
@@ -23,8 +23,8 @@
       "aliases": [
         "guitar"
       ],
-      "hint": "Its name starts with the letter G.",
-      "explanation": "Guitar: The standard type has six strings and is played by plucking or strumming."
+      "hint": "One hand presses strings on metal frets while the other plucks over the sound hole.",
+      "explanation": "The guitar is a plucked string instrument with a fretted neck and resonant body, used for melody, chords, and accompaniment across popular and classical genres."
     },
     {
       "id": "GINST-0002",
@@ -45,8 +45,8 @@
       "aliases": [
         "piano"
       ],
-      "hint": "Its name starts with the letter P.",
-      "explanation": "Piano: Its black and white keys move small hammers that strike strings inside a large case."
+      "hint": "The right pedal extends the strings' resonance after the keys are released.",
+      "explanation": "On the piano, keys move felt covered hammers that strike steel strings, letting the player control loudness from a very low register to a very high one."
     },
     {
       "id": "GINST-0003",
@@ -67,8 +67,8 @@
       "aliases": [
         "violin"
       ],
-      "hint": "Its name starts with the letter V.",
-      "explanation": "Violin: The smallest member of the orchestral bowed string family, bowed while resting under the chin."
+      "hint": "Its four strings are tuned in fifths and often carry the orchestra's highest melody.",
+      "explanation": "The violin is the highest member of the orchestral bowed string family, and its four strings are bowed or plucked for agile, expressive melody."
     },
     {
       "id": "GINST-0004",
@@ -89,8 +89,8 @@
       "aliases": [
         "cello"
       ],
-      "hint": "Its name starts with the letter C.",
-      "explanation": "Cello: Its large body is played upright between the knees with a bow."
+      "hint": "Four strings give a warm sound close to the human voice range, and a metal pin supports its base.",
+      "explanation": "The cello has a warm tenor and bass voice close to the human range and is played upright on an endpin for both melody and the foundation of a string ensemble."
     },
     {
       "id": "GINST-0005",
@@ -111,8 +111,8 @@
       "aliases": [
         "viola"
       ],
-      "hint": "Its name starts with the letter V.",
-      "explanation": "Viola: It is slightly larger than a violin and sounds lower and warmer."
+      "hint": "Its lowest string gives a warm alto color in the middle of the string ensemble.",
+      "explanation": "The viola fills the alto register between violin and cello, and its lowest string adds a darker color to the middle harmony of orchestras and string quartets."
     },
     {
       "id": "GINST-0006",
@@ -133,8 +133,8 @@
       "aliases": [
         "double bass"
       ],
-      "hint": "Its name starts with the letter D.",
-      "explanation": "Double bass: It is the largest bowed string instrument in the orchestra and is often played standing."
+      "hint": "Its player stands or sits on a tall stool, and its strings can be plucked for jazz.",
+      "explanation": "The double bass is the largest and lowest orchestral bowed instrument, and its strings are bowed or plucked for the bass foundation in orchestras, jazz, and folk music."
     },
     {
       "id": "GINST-0007",
@@ -155,8 +155,8 @@
       "aliases": [
         "flute"
       ],
-      "hint": "Its name starts with the letter F.",
-      "explanation": "Flute: It is blown sideways across an embouchure hole while fingers press its metal keys."
+      "hint": "Its slim body is usually silver or nickel and its sound is clear in the high register.",
+      "explanation": "The transverse flute belongs to the woodwind family although it is now usually metal, and its sound forms as breath crosses the embouchure hole for bright high register melody."
     },
     {
       "id": "GINST-0008",
@@ -177,8 +177,8 @@
       "aliases": [
         "clarinet"
       ],
-      "hint": "Its name starts with the letter C.",
-      "explanation": "Clarinet: It uses a single reed and a long body that is usually black, with many metal keys."
+      "hint": "Professional types usually have a grenadilla wood body while student models often use resin, and the low register is dark against a clear high register.",
+      "explanation": "The clarinet uses a single reed on a mouthpiece and a cylindrical bore, giving a wide range from soft low notes to clear high notes."
     },
     {
       "id": "GINST-0009",
@@ -199,8 +199,8 @@
       "aliases": [
         "oboe"
       ],
-      "hint": "Its name starts with the letter O.",
-      "explanation": "Oboe: Its small double reed and slim wooden body with a small metal bell produce a piercing sound that cuts through an orchestra."
+      "hint": "A small double reed gives the A reference note for tuning an orchestra.",
+      "explanation": "The oboe uses a small double reed that makes its sound focused enough to cut through an orchestra, which is why it often gives the tuning A before a concert."
     },
     {
       "id": "GINST-0010",
@@ -221,8 +221,8 @@
       "aliases": [
         "bassoon"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bassoon: Its double reed connects to a curved pipe and its long body folds back on itself."
+      "hint": "Its warm, slightly nasal tenor register answers the oboe from the low side of the woodwind family, while a curved crook carries the double reed into a folded wooden body.",
+      "explanation": "The bassoon is a double reed woodwind in the bass and tenor registers, and its long wooden body folds back so the player can reach the keys while keeping a warm sound for orchestral foundation and melody."
     },
     {
       "id": "GINST-0011",
@@ -243,8 +243,8 @@
       "aliases": [
         "saxophone"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Saxophone: Its usually curved brass body uses a single reed like a clarinet."
+      "hint": "Created in Paris in the 1840s by a Belgian instrument maker, this brass instrument later became a jazz icon.",
+      "explanation": "The saxophone has a brass body but uses a single reed like a clarinet, making its sound flexible for jazz, wind bands, and popular music."
     },
     {
       "id": "GINST-0012",
@@ -265,8 +265,8 @@
       "aliases": [
         "trumpet"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Trumpet: Three valves on mostly straight brass tubing produce a bright sound from its bell."
+      "hint": "Three valves change the brass tube length for bright notes in fanfares and jazz.",
+      "explanation": "The trumpet is a high register brass instrument, and lip vibration is amplified through tubing while three valves change the air path length for fanfares and jazz melody."
     },
     {
       "id": "GINST-0013",
@@ -287,8 +287,8 @@
       "aliases": [
         "trombone"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Trombone: Its sliding tube moves in and out to change pitch."
+      "hint": "Its sliding tube allows the smooth glissando typical of brass bands and jazz.",
+      "explanation": "The trombone changes pitch with a sliding tube, allowing smooth glissando and a strong middle brass color in orchestras and big bands."
     },
     {
       "id": "GINST-0014",
@@ -309,8 +309,8 @@
       "aliases": [
         "french horn"
       ],
-      "hint": "Its name starts with the letter F.",
-      "explanation": "French horn: Its brass tubing coils around and the player places a hand inside the large bell."
+      "hint": "A hand inside its bell changes the tone color of the coiled brass tubing.",
+      "explanation": "The French horn uses long coiled brass tubing and a large bell, and the hand inside the bell helps control its mellow middle register tone."
     },
     {
       "id": "GINST-0015",
@@ -331,8 +331,8 @@
       "aliases": [
         "tuba"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Tuba: It is the largest brass wind instrument with the lowest sound."
+      "hint": "A large bell faces upward and provides the lowest foundation of a brass band.",
+      "explanation": "The tuba is the largest and lowest brass instrument, and its valves control very long tubing for the bass foundation of wind bands and orchestras."
     },
     {
       "id": "GINST-0016",
@@ -353,8 +353,8 @@
       "aliases": [
         "drum kit"
       ],
-      "hint": "Its name starts with the letter D.",
-      "explanation": "Drum kit: A combination of several struck membranes and cymbals is played by one person with sticks and pedals."
+      "hint": "One player coordinates both hands and both feet for rock and jazz rhythm patterns.",
+      "explanation": "The drum kit combines membrane drums and cymbals in one percussion setup, played with sticks and foot pedals for rhythm patterns in rock, pop, and jazz."
     },
     {
       "id": "GINST-0017",
@@ -375,8 +375,8 @@
       "aliases": [
         "snare drum"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Snare drum: Wires under its membrane vibrate to make a sharp cracking sound."
+      "hint": "Metal wires under its membrane give a sharp cracking sound for band rhythm accents.",
+      "explanation": "The snare drum gets its sharp crack from wires vibrating against the bottom head, so its backbeat accents stand out in bands and orchestras."
     },
     {
       "id": "GINST-0018",
@@ -397,8 +397,8 @@
       "aliases": [
         "bass drum"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bass drum: The largest membrane in a percussion kit is struck by a pedal or mallet and gives a low thump."
+      "hint": "A low thump provides the basic pulse in bands and orchestras.",
+      "explanation": "The bass drum produces a low unpitched thump, usually struck by a pedal in a kit or a large mallet for the basic pulse of an orchestra."
     },
     {
       "id": "GINST-0019",
@@ -419,8 +419,8 @@
       "aliases": [
         "timpani"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Timpani: Large copper bowls with membranes change pitch by pedal."
+      "hint": "A pedal changes the membrane tension over the copper bowl so pitch can shift while playing.",
+      "explanation": "Timpani are pitched membrane drums with copper bowls, and a pedal changes head tension so the player can move between notes during an orchestral work."
     },
     {
       "id": "GINST-0020",
@@ -441,8 +441,8 @@
       "aliases": [
         "xylophone"
       ],
-      "hint": "Its name starts with the letter X.",
-      "explanation": "Xylophone: Its wooden bars are smaller and higher pitched than a marimba and are struck with mallets for a dry bright sound."
+      "hint": "Its short wooden bars give dry, bright attacks with very little sustain, so fast patterns seem to dance above the warmer color of a marimba.",
+      "explanation": "The xylophone is a high pitched wooden bar percussion instrument struck with mallets, and its dry sound cuts through an ensemble for fast melody and bright orchestral effects."
     },
     {
       "id": "GINST-0021",
@@ -463,8 +463,8 @@
       "aliases": [
         "marimba"
       ],
-      "hint": "Its name starts with the letter M.",
-      "explanation": "Marimba: Its large wooden bars are struck with mallets and resonator tubes below each bar give a warm sound."
+      "hint": "Resonator tubes beneath its wooden bars give a warm sound for percussion melodies.",
+      "explanation": "The marimba uses large wooden bars with resonator tubes beneath them, producing warm low to middle tones for percussion solos and Latin American ensembles."
     },
     {
       "id": "GINST-0022",
@@ -485,8 +485,8 @@
       "aliases": [
         "vibraphone"
       ],
-      "hint": "Its name starts with the letter V.",
-      "explanation": "Vibraphone: Its metal bars are struck with mallets, motor driven discs in the resonator tubes create vibrato, and a sustain pedal lets tones ring longer."
+      "hint": "An electric motor turns discs in its resonator tubes so the metal bars' sound pulses slowly.",
+      "explanation": "The vibraphone is a metal bar percussion instrument with a motor driven vibrato and sustain pedal, and its gently pulsing sound is characteristic of jazz and contemporary music."
     },
     {
       "id": "GINST-0023",
@@ -507,8 +507,8 @@
       "aliases": [
         "glockenspiel"
       ],
-      "hint": "Its name starts with the letter G.",
-      "explanation": "Glockenspiel: Its small steel bars are struck and ring high like tiny bells."
+      "hint": "The steel bars are laid out like keys and produce a very high ringing tone that cuts through an orchestra.",
+      "explanation": "The glockenspiel uses small steel bars at a very high pitch, and its ringing is like tiny bells adding sparkle to orchestral and band melody."
     },
     {
       "id": "GINST-0024",
@@ -529,8 +529,8 @@
       "aliases": [
         "harp"
       ],
-      "hint": "Its name starts with the letter H.",
-      "explanation": "Harp: Its vertical strings are plucked inside a large triangular frame."
+      "hint": "On the concert type, seven foot pedals change the pitch of vertical strings in a large triangular frame, while folk types often use hand levers.",
+      "explanation": "The harp is a plucked string instrument with a large triangular frame, and foot pedals change the pitch of its vertical strings for flowing arpeggios and glissandos."
     },
     {
       "id": "GINST-0025",
@@ -551,8 +551,8 @@
       "aliases": [
         "ukulele"
       ],
-      "hint": "Its name starts with the letter U.",
-      "explanation": "Ukulele: Four strings are plucked on a small wooden body like a miniature guitar from Hawaii."
+      "hint": "A small Hawaiian wooden body has four strings for bright strumming.",
+      "explanation": "The ukulele is a small Hawaiian plucked string instrument with four strings, and its bright strumming accompanies relaxed songs and Pacific island music."
     },
     {
       "id": "GINST-0026",
@@ -573,8 +573,8 @@
       "aliases": [
         "banjo"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Banjo: Its round body has a membrane and its strings are plucked brightly."
+      "hint": "A short fifth string on the five-string type gives the high drone typical of bluegrass.",
+      "explanation": "The banjo has a membrane over its round body like a drum, so its plucked strings sound bright and percussive for bluegrass, folk, and country."
     },
     {
       "id": "GINST-0027",
@@ -595,8 +595,8 @@
       "aliases": [
         "mandolin"
       ],
-      "hint": "Its name starts with the letter M.",
-      "explanation": "Mandolin: Its eight paired strings are picked rapidly with a plectrum over a small pear shaped body."
+      "hint": "Paired strings are picked rapidly and repeatedly for a bright tremolo in Italian folk music.",
+      "explanation": "The mandolin has four pairs of strings picked with a plectrum, and its rapid tremolo imitates sustain in Italian folk, bluegrass, and classical music."
     },
     {
       "id": "GINST-0028",
@@ -617,8 +617,8 @@
       "aliases": [
         "accordion"
       ],
-      "hint": "Its name starts with the letter A.",
-      "explanation": "Accordion: Its bellows are pulled and pushed while pressing melody keys or buttons and bass buttons."
+      "hint": "Its bellows are pumped while melody keys and low note buttons are played together.",
+      "explanation": "The accordion is a free reed instrument powered by bellows, with one side playing melody and the other bass and chords for folk dance and street music."
     },
     {
       "id": "GINST-0029",
@@ -639,8 +639,8 @@
       "aliases": [
         "harmonica"
       ],
-      "hint": "Its name starts with the letter H.",
-      "explanation": "Harmonica: Blowing and drawing through small holes vibrates metal reeds."
+      "hint": "Small metal reeds vibrate as air is blown and drawn through the mouth holes.",
+      "explanation": "The harmonica uses free metal reeds that vibrate as air is blown or drawn, and its small size suits blues, folk, and pop melody."
     },
     {
       "id": "GINST-0030",
@@ -661,8 +661,8 @@
       "aliases": [
         "pipe organ"
       ],
-      "hint": "Its name starts with the letter P.",
-      "explanation": "Pipe organ: Air passes through many large tubes and it is played with keys and foot pedals."
+      "hint": "Large examples in churches and concert halls can have thousands of pipes driven by air from bellows, while small ones have far fewer pipes.",
+      "explanation": "The pipe organ sends pressurized air through thousands of pipes in different registers, played by hand keys and foot pedals for a grand sound in churches and concert halls."
     },
     {
       "id": "GINST-0031",
@@ -683,8 +683,8 @@
       "aliases": [
         "synthesizer"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Synthesizer: Its electronic sound is shaped by oscillators and filters, often played with keys."
+      "hint": "Its buttons and knobs reshape sound waves into electronic textures not found in nature.",
+      "explanation": "The synthesizer shapes sound electronically with oscillators, filters, and envelopes, so it can imitate other instruments or create entirely new textures."
     },
     {
       "id": "GINST-0032",
@@ -705,8 +705,8 @@
       "aliases": [
         "electric guitar"
       ],
-      "hint": "Its name starts with the letter E.",
-      "explanation": "Electric guitar: Magnetic pickups turn the vibrations of its six strings into a signal for an amplifier."
+      "hint": "It usually has a solid body and relies on an amplifier and effects for distortion and long sustain.",
+      "explanation": "The electric guitar turns string vibration into a signal through magnetic pickups, and an amplifier and effects shape distortion, sustain, and rock or jazz tone."
     },
     {
       "id": "GINST-0033",
@@ -727,8 +727,8 @@
       "aliases": [
         "bass guitar"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bass guitar: Its four thick strings are usually played through pickups for the low line in a band."
+      "hint": "Its low notes lock in with the percussion and are usually played one note at a time.",
+      "explanation": "The bass guitar usually has four thick strings and pickups, and its low line connects chord harmony with drum rhythm in a band."
     },
     {
       "id": "GINST-0034",
@@ -749,8 +749,8 @@
       "aliases": [
         "angklung"
       ],
-      "hint": "Its name starts with the letter A.",
-      "explanation": "Angklung: Sundanese bamboo tubes are shaken so they rattle with pitched tones."
+      "hint": "Sundanese bamboo tubes are shaken, and each player is usually responsible for one note.",
+      "explanation": "The angklung is a Sundanese bamboo percussion instrument shaken so its tubes sound pitched tones, and each player usually holds one note so melody comes from group cooperation."
     },
     {
       "id": "GINST-0035",
@@ -771,8 +771,8 @@
       "aliases": [
         "kolintang"
       ],
-      "hint": "Its name starts with the letter K.",
-      "explanation": "Kolintang: Minahasa wooden bars sit over a resonator box and are struck with mallets."
+      "hint": "These Minahasa wooden bars are arranged in tiers and played in groups for bright melodies.",
+      "explanation": "The kolintang is a Minahasa wooden bar percussion instrument over a resonator box, played in groups with mallets for bright melody and tiered harmony."
     },
     {
       "id": "GINST-0036",
@@ -793,8 +793,8 @@
       "aliases": [
         "sasando"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Sasando: Strings circle a Rote bamboo tube and a lontar leaf forms its resonator."
+      "hint": "Strings circling its tube are plucked by both hands from opposite sides inside the lontar leaf.",
+      "explanation": "The sasando from Rote has strings circling a bamboo tube with a lontar leaf resonator, and both hands pluck from opposite sides for melody and accompaniment."
     },
     {
       "id": "GINST-0037",
@@ -815,8 +815,8 @@
       "aliases": [
         "kendang"
       ],
-      "hint": "Its name starts with the letter K.",
-      "explanation": "Kendang: A double headed drum struck by hand to lead the rhythm of Javanese and Sundanese gamelan."
+      "hint": "Two membranes differ in size, and hand strokes control the gamelan tempo.",
+      "explanation": "The kendang is a double headed membrane drum struck by hand, and its player leads the tempo and signals changes in Javanese and Sundanese gamelan."
     },
     {
       "id": "GINST-0038",
@@ -837,8 +837,8 @@
       "aliases": [
         "rebana"
       ],
-      "hint": "Its name starts with the letter R.",
-      "explanation": "Rebana: A shallow wooden frame with one membrane is struck in Malay music."
+      "hint": "A single membrane is struck by hand in Malay music and traditional dance accompaniment.",
+      "explanation": "The rebana is a shallow single headed frame drum in Malay music and Indonesian Islamic tradition, and hand strokes provide rhythm patterns for singing and dance."
     },
     {
       "id": "GINST-0039",
@@ -859,8 +859,8 @@
       "aliases": [
         "gong"
       ],
-      "hint": "Its name starts with the letter G.",
-      "explanation": "Gong: The bossed type is a large metal disc with a central boss, struck with a mallet and resonating for a long time."
+      "hint": "A bronze surface hangs from a frame and its vibration spreads outward after a single strike.",
+      "explanation": "The gong is a large bossed metal percussion instrument, and one mallet stroke produces a long resonance that marks gong cycles in gamelan and Southeast Asian ensembles."
     },
     {
       "id": "GINST-0040",
@@ -881,8 +881,8 @@
       "aliases": [
         "bonang"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bonang: Rows of small gamelan kettle gongs on cords are struck with two padded mallets."
+      "hint": "Its two rows of kettle gongs are played in alternation to anticipate the main gamelan melody.",
+      "explanation": "The bonang consists of small bossed kettle gongs in two rows over cords, struck with two padded mallets to anticipate and decorate the main gamelan melody."
     },
     {
       "id": "GINST-0041",
@@ -903,8 +903,8 @@
       "aliases": [
         "saron"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Saron: Thick gamelan metal bars are struck with a mallet and damped by the other hand."
+      "hint": "Thick bronze bars produce a strong gamelan tone that the player damps with the fingers.",
+      "explanation": "The saron is a gamelan metallophone with thick bronze bars, and one hand strikes while the other damps so the main melody stays firm and clear."
     },
     {
       "id": "GINST-0042",
@@ -925,8 +925,8 @@
       "aliases": [
         "gender"
       ],
-      "hint": "Its name starts with the letter G.",
-      "explanation": "Gender: Thin gamelan metal bars over resonator tubes are struck with two soft mallets."
+      "hint": "The player damps the previous bar while striking the next note so the gamelan melody stays clear.",
+      "explanation": "The gender uses thin metal bars over resonator tubes, and two soft mallets with damping technique produce a flowing, intricate gamelan melodic line."
     },
     {
       "id": "GINST-0043",
@@ -947,8 +947,8 @@
       "aliases": [
         "gambang"
       ],
-      "hint": "Its name starts with the letter G.",
-      "explanation": "Gambang: Gamelan wooden bars over a resonator box are struck with two mallets."
+      "hint": "Its many wooden bars give a dry, quick sound for dense gamelan melodic patterns.",
+      "explanation": "The gambang is a gamelan xylophone with wooden bars over a resonator box, and two mallets give a dry sound for dense melodic patterns and filling parts."
     },
     {
       "id": "GINST-0044",
@@ -969,8 +969,8 @@
       "aliases": [
         "kecapi"
       ],
-      "hint": "Its name starts with the letter K.",
-      "explanation": "Kecapi: Sundanese strings are plucked over a hollow wooden body to accompany sung poetry."
+      "hint": "Its hollow wooden body rests on the lap and its strings are plucked for Sundanese tembang.",
+      "explanation": "The kecapi is a Sundanese zither with a hollow wooden body and plucked strings, mainly accompanying tembang singing and pantun storytelling with repeating patterns."
     },
     {
       "id": "GINST-0045",
@@ -991,8 +991,8 @@
       "aliases": [
         "bamboo flute"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bamboo flute: A traditional Indonesian wind instrument made from a hollow plant tube, blown at the end with finger holes for a soft melody."
+      "hint": "Its finger holes produce a soft melody that often accompanies traditional Sundanese and Javanese music.",
+      "explanation": "The bamboo flute is an end blown bamboo tube with finger holes, and its soft sound carries traditional melody in Sundanese, Javanese, and other Indonesian music."
     },
     {
       "id": "GINST-0046",
@@ -1013,8 +1013,8 @@
       "aliases": [
         "tarawangsa"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Tarawangsa: A two string Sundanese bowed instrument with a box body pairs with jentreng in ceremony."
+      "hint": "Its two bowed Sundanese strings accompany the jentreng in agrarian ceremonies.",
+      "explanation": "The tarawangsa is a two string Sundanese bowed instrument with a box body, and its sacred sound belongs to agrarian ceremonies paired with the jentreng."
     },
     {
       "id": "GINST-0047",
@@ -1035,8 +1035,8 @@
       "aliases": [
         "talempong"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Talempong: Small Minangkabau kettle gongs sit in a rack and are struck with wooden sticks."
+      "hint": "These small Minangkabau kettle gongs are struck with wooden sticks for plate dance rhythms.",
+      "explanation": "The talempong is a row of small Minangkabau kettle gongs on a rack, and wooden stick strokes form fast rhythm patterns for plate dance and traditional ensembles."
     },
     {
       "id": "GINST-0048",
@@ -1057,8 +1057,8 @@
       "aliases": [
         "saluang"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Saluang: A thin Minangkabau bamboo tube is blown with circular breathing without a break."
+      "hint": "Circular breathing lets its sound flow without pause to accompany Minangkabau dendang singing.",
+      "explanation": "The saluang is a thin Minangkabau bamboo flute blown with circular breathing, and its sound flows without a break to accompany dendang singing."
     },
     {
       "id": "GINST-0049",
@@ -1079,8 +1079,8 @@
       "aliases": [
         "bansi"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bansi: A Minangkabau bamboo wind instrument with seven tone holes on top and one thumb hole below, blown at the end while tilted downward."
+      "hint": "Its long bamboo tube produces a soft melody for traditional Minangkabau songs.",
+      "explanation": "The bansi is a Minangkabau bamboo wind instrument with seven top holes and one thumb hole, blown tilted downward for a brighter melody than the saluang."
     },
     {
       "id": "GINST-0050",
@@ -1101,8 +1101,8 @@
       "aliases": [
         "serunai"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Serunai: A Malay double reed wind instrument has a wide bell and shrill sound."
+      "hint": "Its shrill sound is heard in Malay ensembles with percussion for ceremonies and dance.",
+      "explanation": "The serunai is a Malay double reed wind instrument with a wide bell, and its shrill sound cuts through percussion ensembles in ceremonies and traditional dance."
     },
     {
       "id": "GINST-0051",
@@ -1123,8 +1123,8 @@
       "aliases": [
         "gondang"
       ],
-      "hint": "Its name starts with the letter G.",
-      "explanation": "Gondang: A Batak Toba ceremonial ensemble with tuned drums, gongs, and a double reed wind instrument for traditional ceremonies."
+      "hint": "In Batak Toba ceremonies, the rhythm of its tuned drums guides the tortor dance.",
+      "explanation": "Gondang in the Batak Toba context is a ceremonial ensemble with tuned drums, gongs, and a double reed wind instrument, and its rhythm guides tortor dance and ritual stages."
     },
     {
       "id": "GINST-0052",
@@ -1145,8 +1145,8 @@
       "aliases": [
         "hasapi"
       ],
-      "hint": "Its name starts with the letter H.",
-      "explanation": "Hasapi: Two Batak plucked strings on a small boat shaped body carry melody."
+      "hint": "In Batak Toba music, this plucked instrument comes in pairs as melody carrier and low accompaniment for singing and gondang ensembles.",
+      "explanation": "The hasapi is a two string Batak lute with a small boat shaped body, and its plucking carries melody and accompaniment in traditional songs."
     },
     {
       "id": "GINST-0053",
@@ -1167,8 +1167,8 @@
       "aliases": [
         "jungga"
       ],
-      "hint": "Its name starts with the letter J.",
-      "explanation": "Jungga: Sumba plucked strings on a hollow carved wooden body accompany Kambera singing."
+      "hint": "Carvings on its hollow wooden body accompany Kambera singing from Sumba.",
+      "explanation": "The jungga is a Sumba plucked string instrument with a hollow carved wooden body, and its sound accompanies Kambera singing and customary storytelling."
     },
     {
       "id": "GINST-0054",
@@ -1189,8 +1189,8 @@
       "aliases": [
         "sape"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Sape: Dayak plucked strings sit on a long carved wooden body from Kalimantan."
+      "hint": "Dayak carvings decorate its wooden body, and its plucking accompanies Kalimantan dance and song.",
+      "explanation": "The sape is a Dayak lute with a long carved wooden body from Kalimantan, and its flowing plucking accompanies traditional dance and song."
     },
     {
       "id": "GINST-0055",
@@ -1211,8 +1211,8 @@
       "aliases": [
         "tifa"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Tifa: A hand drum from Maluku and Papua has a carved wooden body."
+      "hint": "Its carved wooden body is struck by hand in Maluku and Papuan music and dance.",
+      "explanation": "The tifa is a hand drum with a carved wooden body from Maluku and Papua, and strokes on its membrane give rhythm for customary dance and singing."
     },
     {
       "id": "GINST-0056",
@@ -1233,8 +1233,8 @@
       "aliases": [
         "kulintang"
       ],
-      "hint": "Its name starts with the letter K.",
-      "explanation": "Kulintang: A row of small bossed gongs is struck with mallets in music of the southern Philippines and Sulawesi."
+      "hint": "Bossed kettle gongs lie in a row and are struck in fast patterns in southern Philippine and Sulawesi gong ensembles.",
+      "explanation": "The kulintang is a row of small bossed gongs struck with mallets, and its melodic patterns center gong ensembles of the southern Philippines and Sulawesi."
     },
     {
       "id": "GINST-0057",
@@ -1255,8 +1255,8 @@
       "aliases": [
         "tambourine"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Tambourine: A frame that usually has a membrane, with small metal jingles, is shaken or struck."
+      "hint": "Metal jingles in its frame ring when shaken for folk dance rhythm accents.",
+      "explanation": "The tambourine is a frame percussion instrument with ringing metal jingles, shaken or struck for rhythm accents in folk dance, pop, and orchestra."
     },
     {
       "id": "GINST-0058",
@@ -1277,8 +1277,8 @@
       "aliases": [
         "triangle"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Triangle: A steel bar bent into three sides is struck with a metal stick and rings high."
+      "hint": "Hung from a string, its high steel ring is clearly heard within an orchestra.",
+      "explanation": "The triangle is an open triangular steel bar struck with a metal beater, and its high ringing is clearly heard despite its small size."
     },
     {
       "id": "GINST-0059",
@@ -1299,8 +1299,8 @@
       "aliases": [
         "castanets"
       ],
-      "hint": "Its name starts with the letter C.",
-      "explanation": "Castanets: Pairs of wooden shells are clicked by fingers for Spanish dance rhythm."
+      "hint": "Its wooden shells are tied to the thumb and clicked for flamenco dance accents.",
+      "explanation": "Castanets are pairs of wooden shells clicked by the fingers, and their sound marks accents in Spanish dance, especially flamenco."
     },
     {
       "id": "GINST-0060",
@@ -1321,8 +1321,8 @@
       "aliases": [
         "maracas"
       ],
-      "hint": "Its name starts with the letter M.",
-      "explanation": "Maracas: Traditional hollow gourds filled with seeds are shaken for Latin rhythm."
+      "hint": "Seeds inside its hollow gourds sound when shaken for Latin rhythm.",
+      "explanation": "Maracas are shaken percussion with seeds or pellets inside gourds or containers, and their rustling sound keeps Latin rhythm patterns."
     },
     {
       "id": "GINST-0061",
@@ -1343,8 +1343,8 @@
       "aliases": [
         "conga"
       ],
-      "hint": "Its name starts with the letter C.",
-      "explanation": "Conga: Tall Afro-Cuban hand drums are played singly or in groups with palms and fingers."
+      "hint": "Open palms and fingertips produce open tones and sharp slaps in salsa.",
+      "explanation": "The conga is a tall Afro-Cuban hand drum, and palms and fingers produce open tones, slaps, and bass sounds for salsa and rumba."
     },
     {
       "id": "GINST-0062",
@@ -1365,8 +1365,8 @@
       "aliases": [
         "bongo"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bongo: A joined pair of small Cuban drums is struck by hand."
+      "hint": "Its two membranes differ in size, so hand strikes alternate between higher and lower pitches.",
+      "explanation": "The bongo is a joined pair of small Cuban drums, and its membranes differ in size so hand strokes alternate between higher and lower pitches."
     },
     {
       "id": "GINST-0063",
@@ -1387,8 +1387,8 @@
       "aliases": [
         "djembe"
       ],
-      "hint": "Its name starts with the letter D.",
-      "explanation": "Djembe: A West African goblet shaped hand drum has a goatskin membrane."
+      "hint": "A goatskin membrane on its goblet-shaped body is struck by hand for West African rhythm.",
+      "explanation": "The djembe is a West African goblet shaped hand drum with a goatskin head, and strike position produces powerful bass, tone, and slap sounds."
     },
     {
       "id": "GINST-0064",
@@ -1409,8 +1409,8 @@
       "aliases": [
         "cajón"
       ],
-      "hint": "Its name starts with the letter C.",
-      "explanation": "Cajón: A wooden box from Peru is sat on and its front face is struck by hand."
+      "hint": "The player sits on its box and strikes the front face for low and sharp sounds.",
+      "explanation": "The cajón is a wooden box percussion instrument from Peru, and the player sits on it and strikes the front face for bass and slap sounds like an acoustic drum kit."
     },
     {
       "id": "GINST-0065",
@@ -1431,8 +1431,8 @@
       "aliases": [
         "tabla"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Tabla: A pair of Indian hand drums is played with fingers for complex rhythm patterns."
+      "hint": "Fingers and palms shape intricate Indian rhythm patterns on its two membranes.",
+      "explanation": "The tabla is a pair of Indian hand drums with tuning paste on the heads, and fingers and palms form intricate rhythm patterns in Hindustani classical music."
     },
     {
       "id": "GINST-0066",
@@ -1453,8 +1453,8 @@
       "aliases": [
         "sitar"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Sitar: Indian plucked strings on a long neck include sympathetic resonating strings."
+      "hint": "Resonating strings vibrate on their own, giving the shimmering drone of Indian classical music.",
+      "explanation": "The sitar is an Indian plucked string instrument with a long neck, curved frets, and resonating strings, and plucking plus string pulling creates shimmering raga melody."
     },
     {
       "id": "GINST-0067",
@@ -1475,8 +1475,8 @@
       "aliases": [
         "veena"
       ],
-      "hint": "Its name starts with the letter V.",
-      "explanation": "Veena: An ancient Indian plucked string has a gourd resonator and curved frets."
+      "hint": "A large gourd resonator and curved frets produce a deep sound for South Indian classical music.",
+      "explanation": "The veena is an ancient Indian plucked string instrument with a gourd resonator and curved frets, and its deep sound belongs to South Indian Carnatic classical music."
     },
     {
       "id": "GINST-0068",
@@ -1497,8 +1497,8 @@
       "aliases": [
         "erhu"
       ],
-      "hint": "Its name starts with the letter E.",
-      "explanation": "Erhu: Two Chinese strings are bowed by a bow trapped between them."
+      "hint": "Its fretless neck and small soundbox, traditionally covered with snakeskin, let two strings slide and sing like a human voice in Chinese ensembles.",
+      "explanation": "The erhu is a two string Chinese bowed instrument with the bow trapped between the strings, and fretless finger pressure allows highly expressive vibrato and pitch slides."
     },
     {
       "id": "GINST-0069",
@@ -1519,8 +1519,8 @@
       "aliases": [
         "pipa"
       ],
-      "hint": "Its name starts with the letter P.",
-      "explanation": "Pipa: Chinese plucked strings on a pear shaped body are played upright with artificial nails."
+      "hint": "Its rapid plucking can imitate rain or galloping horses in Chinese music.",
+      "explanation": "The pipa is a Chinese pear shaped lute played upright with artificial nails, and its rapid plucking can imitate rain, galloping horses, and dramatic scenes."
     },
     {
       "id": "GINST-0070",
@@ -1541,8 +1541,8 @@
       "aliases": [
         "guzheng"
       ],
-      "hint": "Its name starts with the letter G.",
-      "explanation": "Guzheng: Long Chinese strings are plucked over a wooden board with movable bridges."
+      "hint": "Players wear artificial nails and press strings beyond the bridges to bend pitches.",
+      "explanation": "The guzheng is a many stringed Chinese zither over a long wooden board, and movable small bridges set the pitch while string pressure bends notes."
     },
     {
       "id": "GINST-0071",
@@ -1563,8 +1563,8 @@
       "aliases": [
         "koto"
       ],
-      "hint": "Its name starts with the letter K.",
-      "explanation": "Koto: Japanese strings are plucked over a long wooden body with movable bridges."
+      "hint": "Its small bridges are moved to tune thirteen strings over a long wooden body.",
+      "explanation": "The koto is a thirteen string Japanese zither over a long wooden body, and movable bridges tune the strings for plucking with thumbs and fingers."
     },
     {
       "id": "GINST-0072",
@@ -1585,8 +1585,8 @@
       "aliases": [
         "shamisen"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Shamisen: Three Japanese strings are struck and plucked with a large plectrum over a membrane body."
+      "hint": "Its large plectrum strikes the membrane, making a percussive sound in Japanese theatre and music.",
+      "explanation": "The shamisen is a three string Japanese lute with a membrane body, and a large plectrum strikes strings and membrane together for a percussive sound in theatre and folk song."
     },
     {
       "id": "GINST-0073",
@@ -1607,8 +1607,8 @@
       "aliases": [
         "shakuhachi"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Shakuhachi: A Japanese bamboo flute is blown at the end for a meditative breathy sound."
+      "hint": "Its blowing edge is slanted, and changing the head angle alters the color of its bamboo tone.",
+      "explanation": "The shakuhachi is a Japanese bamboo flute blown at a slanted end, and changing head and lip angle alters its meditative tone color."
     },
     {
       "id": "GINST-0074",
@@ -1629,8 +1629,8 @@
       "aliases": [
         "taiko"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Taiko: Large Japanese drums are struck with thick wooden sticks in energetic performance."
+      "hint": "Powerful strikes from thick wooden sticks are the center of Japanese percussion performance.",
+      "explanation": "Taiko are large Japanese drums struck with thick wooden sticks, and performance combines powerful sound with choreographed body movement."
     },
     {
       "id": "GINST-0075",
@@ -1651,8 +1651,8 @@
       "aliases": [
         "didgeridoo"
       ],
-      "hint": "Its name starts with the letter D.",
-      "explanation": "Didgeridoo: A long Aboriginal Australian wooden tube is blown with vibrating lips for a low drone."
+      "hint": "Circular breathing keeps the low drone of this Aboriginal wooden tube unbroken.",
+      "explanation": "The didgeridoo is a long wooden tube of Aboriginal Australian peoples, and vibrating lips with circular breathing keep its low drone flowing continuously."
     },
     {
       "id": "GINST-0076",
@@ -1673,8 +1673,8 @@
       "aliases": [
         "bagpipes"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bagpipes: An air bag is squeezed by the arm while melody is fingered on a chanter and drone pipes sound continuously."
+      "hint": "Its continuous drone is known in many traditions, from Scotland to various parts of Europe and Asia.",
+      "explanation": "Bagpipes use an air bag squeezed by the arm so flow to the melody chanter and drone pipes never stops, and their droning sound is characteristic of Scottish music."
     },
     {
       "id": "GINST-0077",
@@ -1695,8 +1695,8 @@
       "aliases": [
         "pan flute"
       ],
-      "hint": "Its name starts with the letter P.",
-      "explanation": "Pan flute: A row of bamboo or reed tubes of different lengths is blown across their tops."
+      "hint": "Its longest tube gives the lowest note, and the player slides the lips along the row.",
+      "explanation": "The pan flute consists of bamboo or reed tubes of different lengths blown across their tops, and the lips slide along the row for Andean and Eastern European melody."
     },
     {
       "id": "GINST-0078",
@@ -1717,8 +1717,8 @@
       "aliases": [
         "ocarina"
       ],
-      "hint": "Its name starts with the letter O.",
-      "explanation": "Ocarina: A hollow body traditionally made of clay is blown and finger holes control soft pitches."
+      "hint": "A hollow clay body is held in the hands, and its finger holes produce a soft birdlike sound.",
+      "explanation": "The ocarina is a hollow wind instrument traditionally made of clay, and its finger holes control soft birdlike pitches inside the closed chamber."
     },
     {
       "id": "GINST-0079",
@@ -1739,8 +1739,8 @@
       "aliases": [
         "recorder"
       ],
-      "hint": "Its name starts with the letter R.",
-      "explanation": "Recorder: A wooden or plastic wind instrument with a whistle like mouthpiece and finger holes gives a clear sound."
+      "hint": "A whistle-like mouthpiece makes a clear sound for Baroque music and school lessons.",
+      "explanation": "The recorder is a wooden or plastic whistle mouthpiece wind instrument with finger holes, and its clear sound suits Baroque, Renaissance, and school music."
     },
     {
       "id": "GINST-0080",
@@ -1761,8 +1761,8 @@
       "aliases": [
         "dulcimer"
       ],
-      "hint": "Its name starts with the letter D.",
-      "explanation": "Dulcimer: A family of strings over a flat box: the Appalachian type is plucked on the lap, the hammered type is struck with small mallets."
+      "hint": "The Appalachian type rests on the lap and is plucked, while the hammered type is tapped with small mallets over a flat box.",
+      "explanation": "Dulcimer covers the Appalachian type plucked on the lap and the hammered type tapped with small mallets, both using strings over a flat box for folk melody."
     },
     {
       "id": "GINST-0081",
@@ -1783,8 +1783,8 @@
       "aliases": [
         "hurdy-gurdy"
       ],
-      "hint": "Its name starts with the letter H.",
-      "explanation": "Hurdy-gurdy: A crank turned wheel rubs strings like a mechanical bow."
+      "hint": "A crank turns a resin-coated wheel that rubs the strings continuously.",
+      "explanation": "The hurdy-gurdy uses a resin coated wheel turned by a crank to rub the strings continuously, and keys change melody notes over a drone."
     },
     {
       "id": "GINST-0082",
@@ -1805,8 +1805,8 @@
       "aliases": [
         "theremin"
       ],
-      "hint": "Its name starts with the letter T.",
-      "explanation": "Theremin: It is played without touch as hands move near two electronic antennas."
+      "hint": "One antenna controls pitch and the other controls volume without hand contact.",
+      "explanation": "The theremin is an early electronic instrument played without touch, with one antenna controlling pitch and another controlling volume through hand position."
     },
     {
       "id": "GINST-0083",
@@ -1827,8 +1827,8 @@
       "aliases": [
         "kalimba"
       ],
-      "hint": "Its name starts with the letter K.",
-      "explanation": "Kalimba: Small African metal tines on a wooden box with a sound hole are plucked by thumbs."
+      "hint": "Thumbs pluck its metal tines over a wooden box for soft African melodies.",
+      "explanation": "The kalimba is an African lamellophone with small metal tines over a wooden box with a sound hole, and the thumbs pluck it for soft repeating melody."
     },
     {
       "id": "GINST-0084",
@@ -1849,8 +1849,8 @@
       "aliases": [
         "steelpan"
       ],
-      "hint": "Its name starts with the letter S.",
-      "explanation": "Steelpan: The surface of a steel barrel from Trinidad in the Caribbean is struck with rubber tipped mallets."
+      "hint": "Dents in its steel barrel are shaped into note areas struck for Caribbean calypso music.",
+      "explanation": "The steelpan is made from the surface of a Trinidad steel barrel dented into note areas, and rubber tipped mallet strikes produce bright Caribbean calypso melody."
     },
     {
       "id": "GINST-0085",
@@ -1871,8 +1871,8 @@
       "aliases": [
         "balalaika"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Balalaika: A Russian triangular body with three strings is plucked or strummed."
+      "hint": "Two of its strings are usually tuned alike and its rapid strumming suits Russian folk dances.",
+      "explanation": "The balalaika is a Russian triangular lute with three strings, and two strings are usually tuned alike for rapid folk dance strumming."
     },
     {
       "id": "GINST-0086",
@@ -1893,8 +1893,8 @@
       "aliases": [
         "bouzouki"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Bouzouki: Greek plucked strings have a long neck and teardrop body."
+      "hint": "The metallic sound of its paired strings stands out in Greek rebetiko and taverna music.",
+      "explanation": "The bouzouki is a Greek plucked string instrument with a long neck and teardrop body, and its metallic paired strings stand out in rebetiko and taverna music."
     },
     {
       "id": "GINST-0087",
@@ -1915,8 +1915,8 @@
       "aliases": [
         "oud"
       ],
-      "hint": "Its name starts with the letter O.",
-      "explanation": "Oud: Middle Eastern plucked strings sit on a pear shaped fretless body."
+      "hint": "A fretless pear-shaped body is plucked for curving Middle Eastern melodies.",
+      "explanation": "The oud is a Middle Eastern pear shaped fretless lute, and the absence of frets allows microtones and curving melody characteristic of maqam."
     },
     {
       "id": "GINST-0088",
@@ -1937,8 +1937,8 @@
       "aliases": [
         "qanun"
       ],
-      "hint": "Its name starts with the letter Q.",
-      "explanation": "Qanun: Middle Eastern trapezoidal plucked strings are played with finger plectrums."
+      "hint": "Finger plectrums pluck its many strings over a Middle Eastern trapezoidal body.",
+      "explanation": "The qanun is a Middle Eastern trapezoidal zither with many paired strings, and finger plectrums plus small levers control pitch including microtonal intervals."
     },
     {
       "id": "GINST-0089",
@@ -1959,8 +1959,8 @@
       "aliases": [
         "ney"
       ],
-      "hint": "Its name starts with the letter N.",
-      "explanation": "Ney: A Middle Eastern reed flute is blown at an angle for a soft breathy sound."
+      "hint": "Its reed tube is rim blown without a mouthpiece, so breath angle and lip coverage shape a hollow, breathy tone for Sufi and Middle Eastern music.",
+      "explanation": "The ney is a Middle Eastern reed flute blown at an angle across the tube end, and lip and breath technique produce the soft breathy sound important in Sufi music."
     },
     {
       "id": "GINST-0090",
@@ -1981,8 +1981,8 @@
       "aliases": [
         "duduk"
       ],
-      "hint": "Its name starts with the letter D.",
-      "explanation": "Duduk: An Armenian double reed wind instrument has an apricot wood body and warm sound."
+      "hint": "A large double reed produces the warm, melancholic sound of Armenian music.",
+      "explanation": "The duduk is an Armenian double reed wind instrument with an apricot wood body, and its warm melancholic sound often pairs with a supporting drone."
     },
     {
       "id": "GINST-0091",
@@ -2003,8 +2003,8 @@
       "aliases": [
         "kora"
       ],
-      "hint": "Its name starts with the letter K.",
-      "explanation": "Kora: West African strings are plucked over a large gourd resonator on a long neck."
+      "hint": "Its twenty-one strings are plucked with thumbs and index fingers over a large gourd resonator.",
+      "explanation": "The kora is a West African harp lute with twenty-one strings and a large gourd resonator, and thumbs and index fingers pluck interlocking patterns for the griot tradition."
     },
     {
       "id": "GINST-0092",
@@ -2025,8 +2025,8 @@
       "aliases": [
         "mbira"
       ],
-      "hint": "Its name starts with the letter M.",
-      "explanation": "Mbira: Zimbabwean metal tines are plucked by thumbs on a wooden board."
+      "hint": "In Shona music in Zimbabwe, bottle caps on its gourd resonator buzz distinctively as interlocking note patterns are played.",
+      "explanation": "The mbira is a Shona lamellophone from Zimbabwe with metal tines on a wooden board, and the thumbs play cyclic patterns for ceremonies and traditional songs."
     },
     {
       "id": "GINST-0093",
@@ -2047,8 +2047,8 @@
       "aliases": [
         "berimbau"
       ],
-      "hint": "Its name starts with the letter B.",
-      "explanation": "Berimbau: A Brazilian musical bow with a gourd resonator is struck with a stick in capoeira."
+      "hint": "A stone or coin presses its string to change pitch during a capoeira roda.",
+      "explanation": "The berimbau is a Brazilian musical bow with a gourd resonator, and a stick strikes the string while a stone or coin changes pitch to guide the capoeira roda."
     },
     {
       "id": "GINST-0094",
@@ -2069,8 +2069,8 @@
       "aliases": [
         "charango"
       ],
-      "hint": "Its name starts with the letter C.",
-      "explanation": "Charango: Ten small Andean plucked strings use a wooden body, traditionally an armadillo shell."
+      "hint": "Ten small strings give a bright sound for Andean music, traditionally with an armadillo shell body.",
+      "explanation": "The charango is a small Andean plucked string instrument with ten paired strings, and its body is now usually wood although it traditionally used an armadillo shell."
     },
     {
       "id": "GINST-0095",
@@ -2091,8 +2091,8 @@
       "aliases": [
         "quena"
       ],
-      "hint": "Its name starts with the letter Q.",
-      "explanation": "Quena: An Andean notched end blown flute carries mountain melodies."
+      "hint": "The notch at the end of this Andean tube is blown for clear mountain melodies.",
+      "explanation": "The quena is an Andean flute blown at a notch in the tube end, and its clear sound carries mountain melodies and folk ensembles."
     },
     {
       "id": "GINST-0096",
@@ -2113,8 +2113,8 @@
       "aliases": [
         "alphorn"
       ],
-      "hint": "Its name starts with the letter A.",
-      "explanation": "Alphorn: A very long Alpine wooden tube is blown for signals and mountain melodies."
+      "hint": "With no valves or finger holes, the player selects notes only from the harmonic series with the lips, and its tube can reach about three to four meters.",
+      "explanation": "The alphorn is a very long Alpine wooden tube without valves, and lip vibration selects harmonic notes for signals and melodies between valleys."
     },
     {
       "id": "GINST-0097",
@@ -2135,8 +2135,8 @@
       "aliases": [
         "lute"
       ],
-      "hint": "Its name starts with the letter L.",
-      "explanation": "Lute: Historical European plucked strings have a pear body and backward bent pegbox."
+      "hint": "A backward bent pegbox holds pegs for plucked strings in Renaissance Europe.",
+      "explanation": "The lute is a historical European pear shaped instrument with a backward bent pegbox, and its paired strings are plucked for Renaissance and early Baroque music."
     },
     {
       "id": "GINST-0098",
@@ -2157,8 +2157,8 @@
       "aliases": [
         "lyre"
       ],
-      "hint": "Its name starts with the letter L.",
-      "explanation": "Lyre: Ancient strings are plucked in a U shaped frame with a top crossbar."
+      "hint": "In Greek myth this ancient instrument is linked with Apollo and poets, and its soundbox was once often made from a tortoise shell.",
+      "explanation": "The lyre is an ancient Greek string instrument in a U shaped frame with a top crossbar, and its plucking accompanied poetry and singing in antiquity."
     },
     {
       "id": "GINST-0099",
@@ -2179,8 +2179,8 @@
       "aliases": [
         "harpsichord"
       ],
-      "hint": "Its name starts with the letter H.",
-      "explanation": "Harpsichord: Its keys pluck strings with small plectrums, as a predecessor of the piano."
+      "hint": "Small plectrums inside its body pluck strings whenever keys are pressed, giving a bright Baroque sound.",
+      "explanation": "The harpsichord is a keyboard predecessor of the piano whose strings are plucked by small plectrums when keys are pressed, giving a bright articulate sound for Baroque music."
     },
     {
       "id": "GINST-0100",
@@ -2201,8 +2201,8 @@
       "aliases": [
         "celesta"
       ],
-      "hint": "Its name starts with the letter C.",
-      "explanation": "Celesta: Its keys strike metal plates so it sounds like soft bells."
+      "hint": "A soft bell sound is famous in the Sugar Plum Fairy's dance in The Nutcracker ballet.",
+      "explanation": "The celesta is a keyboard instrument whose hammers strike metal plates over resonators, and its soft bell sound is famous in The Nutcracker ballet."
     }
   ]
 }

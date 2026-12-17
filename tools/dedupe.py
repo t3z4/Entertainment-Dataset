@@ -167,7 +167,13 @@ def text_hashes(item):
     generic = re.match(
         r"(guess the (movie|food|animal|job|phrase|activity|film|actor|series)"
         r"|which number is not a multiple of [0-9]+"
-        r"|tebak (film|aktor|series))",
+        r"|which country or territory has this flag"
+        r"|which film does this poster show"
+        r"|negara atau wilayah apa yang memiliki bendera ini"
+        r"|film apa yang ditunjukkan poster ini"
+        r"|angka mana yang bukan kelipatan [0-9]+"
+        r"|tebak (judul film|hewan|makanan|pekerjaan|profesi|frasa|"
+        r"aktivitas|kegiatan|ungkapan|film|aktor|series))",
         norm(item.get("prompt", "")))
     if norm(item.get("prompt", "")) and not generic:
         out[hashlib.sha256(norm(item["prompt"]).encode()).hexdigest()[:16]] = "prompt"

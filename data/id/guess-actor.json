@@ -1,8 +1,8 @@
 {
   "locale": "id",
   "category": "guess-actor",
-  "version": "1.0.0",
-  "count": 100,
+  "version": "1.1.0",
+  "count": 150,
   "items": [
     {
       "id": "GACT-0001",
@@ -12,7 +12,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan B.J. Habibie dalam Habibie & Ainun, bos eksentrik dalam My Stupid Boss, dan Dika dalam Imperfect. Siapa dia?",
       "media": {
@@ -23,8 +25,13 @@
       "aliases": [
         "reza rahadian"
       ],
-      "hint": "Petunjuk: aktor Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Reza Rahadian dikenal karena memerankan B.J. Habibie dalam Habibie & Ainun, bos eksentrik dalam My Stupid Boss, dan Dika dalam Imperfect."
+      "hint": "Aktor Bogor kelahiran 1987 ini mulai sebagai figuran sinetron remaja, lalu mengoleksi Piala Citra lewat transformasi fisik yang ekstrem dari satu peran ke peran lain.",
+      "explanation": "Ia adalah salah satu aktor Indonesia paling dihormati di generasinya, dikenal karena keseriusan riset karakter dan keberanian mengambil peran biopik maupun drama sosial yang menuntut perubahan tubuh dan aksen.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GACT-0002",
@@ -34,7 +41,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Cinta dalam Ada Apa dengan Cinta?, tokoh emansipasi dalam Kartini, dan Daya dalam Pasir Berbisik. Siapa dia?",
       "media": {
@@ -45,8 +54,13 @@
       "aliases": [
         "dian sastrowardoyo"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Dian Sastrowardoyo dikenal karena memerankan Cinta dalam Ada Apa dengan Cinta?, tokoh emansipasi dalam Kartini, dan Daya dalam Pasir Berbisik."
+      "hint": "Aktris Jakarta ini memenangkan Gadis Sampul 1996 dan menjadi wajah kebangkitan film Indonesia awal 2000-an lewat drama remaja yang sangat populer.",
+      "explanation": "Kariernya membentang dari ikon generasi 2000-an sampai produser dan pendiri rumah produksi, dengan pilihan peran yang sering mengangkat tokoh perempuan Indonesia yang kuat dan mandiri.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GACT-0003",
@@ -56,7 +70,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rangga dalam Ada Apa dengan Cinta?, pengantar film dalam Janji Joni, dan Yusuf dalam 3 Hari untuk Selamanya. Siapa dia?",
       "media": {
@@ -67,8 +83,13 @@
       "aliases": [
         "nicholas saputra"
       ],
-      "hint": "Petunjuk: aktor Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Nicholas Saputra dikenal karena memerankan Rangga dalam Ada Apa dengan Cinta?, pengantar film dalam Janji Joni, dan Yusuf dalam 3 Hari untuk Selamanya."
+      "hint": "Aktor kelahiran Jakarta berdarah Jerman ini terkenal selektif memilih film, sampai jeda bertahun-tahun antarproyek dianggap ciri khasnya.",
+      "explanation": "Sejak debut remajanya ia diasosiasikan dengan sinema Indonesia yang puitis dan understated, dan reputasi selektifnya membuat setiap kemunculan barunya terasa seperti peristiwa budaya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0004",
@@ -78,7 +99,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Ben dalam Filosofi Kopi, Alek dalam A Copy of My Mind, dan Jaya dalam Surat dari Praha. Siapa dia?",
       "media": {
@@ -89,8 +112,13 @@
       "aliases": [
         "chicco jerikho"
       ],
-      "hint": "Petunjuk: aktor Indonesia era 2010-an hingga sekarang.",
-      "explanation": "Chicco Jerikho dikenal karena memerankan Ben dalam Filosofi Kopi, Alek dalam A Copy of My Mind, dan Jaya dalam Surat dari Praha."
+      "hint": "Pemeran berdarah Minangkabau dan Jerman ini menghabiskan satu dekade di sinetron stripping sebelum diakui kritikus lewat drama olahraga dan film kopi.",
+      "explanation": "Peralihannya dari bintang sinetron ke aktor film peraih Piala Citra dan produser adalah contoh langka mobilitas karier di industri hiburan Indonesia.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GACT-0005",
@@ -100,7 +128,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rini dalam Pengabdi Setan, Maya dalam Perempuan Tanah Jahanam, dan Wulan dalam Gundala. Siapa dia?",
       "media": {
@@ -111,8 +141,13 @@
       "aliases": [
         "tara basro"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2010-an hingga sekarang.",
-      "explanation": "Tara Basro dikenal karena memerankan Rini dalam Pengabdi Setan, Maya dalam Perempuan Tanah Jahanam, dan Wulan dalam Gundala."
+      "hint": "Aktris berdarah Batak ini menjadi wajah horor modern Indonesia lewat kolaborasi berulang dengan sutradara Joko Anwar.",
+      "explanation": "Ia dikenal berani mengambil peran perempuan yang tertekan dan ambivalen secara moral, dan kehadirannya membantu horor Indonesia menembus festival serta platform global.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GACT-0006",
@@ -122,7 +157,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Jaka dalam The Raid, Jah dalam Fast & Furious 6, dan Sub-Zero dalam Mortal Kombat. Siapa dia?",
       "media": {
@@ -133,8 +170,13 @@
       "aliases": [
         "joe taslim"
       ],
-      "hint": "Petunjuk: aktor laga Indonesia yang menembus Hollywood.",
-      "explanation": "Joe Taslim dikenal karena memerankan Jaka dalam The Raid, Jah dalam Fast & Furious 6, dan Sub-Zero dalam Mortal Kombat."
+      "hint": "Mantan atlet judo peraih medali SEA Games ini beralih ke akting dan menjadi salah satu aktor Indonesia tersering muncul di produksi Hollywood.",
+      "explanation": "Latar bela dirinya memberi kredibilitas fisik pada peran laga, sementara peran serial kriminalnya di Amerika menunjukkan ia juga kuat di drama karakter berbahasa Inggris.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GACT-0007",
@@ -144,7 +186,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rama dalam The Raid, Li Noor dalam Mile 22, dan Kai dalam serial Wu Assassins. Siapa dia?",
       "media": {
@@ -155,8 +199,13 @@
       "aliases": [
         "iko uwais"
       ],
-      "hint": "Petunjuk: aktor laga dan koreografer bela diri Indonesia.",
-      "explanation": "Iko Uwais dikenal karena memerankan Rama dalam The Raid, Li Noor dalam Mile 22, dan Kai dalam serial Wu Assassins."
+      "hint": "Praktisi silat asal Jakarta ini ditemukan sutradara Gareth Evans dan membawa pencak silat ke panggung film laga dunia.",
+      "explanation": "Gaya bertarungnya yang cepat dan koreografi jarak dekat mengubah cara film laga internasional memandang seni bela diri Indonesia, lalu membuka jalan baginya ke serial dan film Amerika.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GACT-0008",
@@ -166,7 +215,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Ilona dalam Rudy Habibie, Alfie dalam Sebelum Iblis Menjemput, dan Bebe dalam Ini Kisah Tiga Dara. Siapa dia?",
       "media": {
@@ -177,8 +228,13 @@
       "aliases": [
         "chelsea islan"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2010-an hingga sekarang.",
-      "explanation": "Chelsea Islan dikenal karena memerankan Ilona dalam Rudy Habibie, Alfie dalam Sebelum Iblis Menjemput, dan Bebe dalam Ini Kisah Tiga Dara."
+      "hint": "Aktris blasteran Amerika dan Jawa ini melejit lewat sitkom tetangga di NET sebelum menjadi langganan film horor dan drama remaja.",
+      "explanation": "Ia mewakili generasi aktris Indonesia yang tumbuh bersama televisi swasta modern dan streaming, dengan citra publik yang juga kuat di isu lingkungan dan kesehatan mental.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GACT-0009",
@@ -188,7 +244,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Kugy dalam Perahu Kertas, Jeng Sri dalam Losmen Bu Broto, dan Trinity dalam Trinity, The Nekad Traveler. Siapa dia?",
       "media": {
@@ -199,8 +257,13 @@
       "aliases": [
         "maudy ayunda"
       ],
-      "hint": "Petunjuk: aktris dan penyanyi Indonesia.",
-      "explanation": "Maudy Ayunda dikenal karena memerankan Kugy dalam Perahu Kertas, Jeng Sri dalam Losmen Bu Broto, dan Trinity dalam Trinity, The Nekad Traveler."
+      "hint": "Aktris sekaligus penyanyi ini debut sebagai aktris cilik, lalu kuliah di Oxford dan Stanford di sela karier film dan musiknya.",
+      "explanation": "Kombinasi prestasi akademik dan karier hiburan membuatnya jadi figur publik unik di Indonesia, dan peran-peran dewasanya menunjukkan kedewasaan akting yang jauh dari citra remaja awalnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GACT-0010",
@@ -210,7 +273,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Kasino dalam Warkop DKI Reborn, ulama besar dalam Buya Hamka, dan Ale dalam Serigala Terakhir. Siapa dia?",
       "media": {
@@ -221,8 +286,13 @@
       "aliases": [
         "vino g bastian"
       ],
-      "hint": "Petunjuk: aktor Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Vino G. Bastian dikenal karena memerankan Kasino dalam Warkop DKI Reborn, ulama besar dalam Buya Hamka, dan Ale dalam Serigala Terakhir."
+      "hint": "Putra penulis Bastian Tito ini sering memerankan tokoh nyata, dari ulama besar sampai komedian legendaris, dengan riset karakter yang serius.",
+      "explanation": "Ia termasuk aktor Indonesia paling produktif di film arus utama, dan keberhasilannya memerankan ikon lintas generasi menunjukkan rentang komedi dan drama yang lebar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GACT-0011",
@@ -232,7 +302,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan ratu horor dalam Suzzanna: Bernapas dalam Kubur, Nadia dalam The Doll 2, dan sosok legenda dalam Suzzanna: Malam Jumat Kliwon. Siapa dia?",
       "media": {
@@ -243,8 +315,13 @@
       "aliases": [
         "luna maya"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Luna Maya dikenal karena memerankan ratu horor dalam Suzzanna: Bernapas dalam Kubur, Nadia dalam The Doll 2, dan sosok legenda dalam Suzzanna: Malam Jumat Kliwon."
+      "hint": "Model asal Denpasar berdarah Austria ini bangkit kembali sebagai ratu horor Indonesia setelah kariernya sempat terhenti bertahun-tahun.",
+      "explanation": "Kebangkitannya lewat peran ikon horor klasik menunjukkan daya tahan karier yang jarang, dan ia tetap jadi salah satu selebritas Indonesia paling dikenal lintas generasi.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GACT-0012",
@@ -254,7 +331,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan pejuang Aceh dalam Tjoet Nja' Dhien, Wayan dalam Eat Pray Love, dan Asih dalam Daun di Atas Bantal. Siapa dia?",
       "media": {
@@ -265,8 +344,13 @@
       "aliases": [
         "christine hakim"
       ],
-      "hint": "Petunjuk: aktris legendaris Indonesia sejak 1970-an.",
-      "explanation": "Christine Hakim dikenal karena memerankan pejuang Aceh dalam Tjoet Nja' Dhien, Wayan dalam Eat Pray Love, dan Asih dalam Daun di Atas Bantal."
+      "hint": "Aktris legendaris ini memenangkan Piala Citra pertamanya pada 1974 lewat film debutnya yang rilis 1973, dan pernah menjadi juri Festival Film Cannes.",
+      "explanation": "Ia adalah standar emas akting Indonesia selama lima dekade, dengan peran-peran yang menghubungkan era studio klasik, sinema auteur, sampai film Indonesia kontemporer.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
     },
     {
       "id": "GACT-0013",
@@ -276,7 +360,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Leo dalam Badai Pasti Berlalu, Madrim dalam Doa yang Mengancam, dan Bastian berhadapan dengan Christine Hakim dalam Cinta Pertama. Siapa dia?",
       "media": {
@@ -287,8 +373,13 @@
       "aliases": [
         "slamet rahardjo"
       ],
-      "hint": "Petunjuk: aktor senior Indonesia sejak 1970-an.",
-      "explanation": "Slamet Rahardjo dikenal karena memerankan Leo dalam Badai Pasti Berlalu, Madrim dalam Doa yang Mengancam, dan Bastian berhadapan dengan Christine Hakim dalam Cinta Pertama."
+      "hint": "Aktor dan sutradara ini berawal dari Teater Populer Teguh Karya dan menjadi pasangan layar paling ikonik Indonesia pada 1970-an.",
+      "explanation": "Kariernya mencakup akting, penyutradaraan, dan penulisan, dan film yang ia sutradarai pernah menjadi wakil Indonesia ke Academy Awards, menjadikannya figur sentral sejarah sinema nasional.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
     },
     {
       "id": "GACT-0014",
@@ -298,7 +389,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Karmen dalam Ada Apa dengan Cinta?, Anya dalam Critical Eleven, dan Ayu dalam Cek Toko Sebelah. Siapa dia?",
       "media": {
@@ -309,8 +402,13 @@
       "aliases": [
         "adinia wirasti"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Adinia Wirasti dikenal karena memerankan Karmen dalam Ada Apa dengan Cinta?, Anya dalam Critical Eleven, dan Ayu dalam Cek Toko Sebelah."
+      "hint": "Aktris ini debut sebagai sahabat tokoh utama drama remaja 2002, lalu memenangkan Piala Citra pendukung hanya tiga tahun kemudian.",
+      "explanation": "Ia dikenal konsisten memilih peran perempuan dewasa yang kompleks di drama romantis dan film auteur, tanpa pernah terjebak citra bintang remaja debutnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0015",
@@ -320,7 +418,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan janda pembunuh dalam Marlina si Pembunuh dalam Empat Babak, Bidadari Angin Timur dalam Wiro Sableng, dan Nada dalam Nada untuk Asa. Siapa dia?",
       "media": {
@@ -331,8 +431,13 @@
       "aliases": [
         "marsha timothy"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Marsha Timothy dikenal karena memerankan janda pembunuh dalam Marlina si Pembunuh dalam Empat Babak, Bidadari Angin Timur dalam Wiro Sableng, dan Nada dalam Nada untuk Asa."
+      "hint": "Aktris berdarah Batak dan Jerman ini memenangkan Piala Citra lewat film western feminis yang diputar di Cannes.",
+      "explanation": "Peran-perannya sering memberi wajah pada perempuan yang melawan kekerasan dan norma, dan pengakuan festival internasional mengangkat namanya jauh melampaui pasar domestik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0016",
@@ -342,7 +447,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Lala dalam Posesif, Arini dalam Love for Sale, dan Dina dalam The Big 4. Siapa dia?",
       "media": {
@@ -353,8 +460,13 @@
       "aliases": [
         "putri marino"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2010-an hingga sekarang.",
-      "explanation": "Putri Marino dikenal karena memerankan Lala dalam Posesif, Arini dalam Love for Sale, dan Dina dalam The Big 4."
+      "hint": "Mantan presenter acara perjalanan berdarah Bali dan Italia ini langsung memenangkan Piala Citra dari film debutnya.",
+      "explanation": "Debut langka itu disusul peran serial yang viral secara nasional, menjadikannya salah satu aktris Indonesia paling dibicarakan di era streaming.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GACT-0017",
@@ -364,7 +476,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Nathan dalam Dear Nathan, Dom dalam Jakarta vs Everybody, dan Elzan dalam Pertaruhan. Siapa dia?",
       "media": {
@@ -375,8 +489,13 @@
       "aliases": [
         "jefri nichol"
       ],
-      "hint": "Petunjuk: aktor Indonesia generasi muda.",
-      "explanation": "Jefri Nichol dikenal karena memerankan Nathan dalam Dear Nathan, Dom dalam Jakarta vs Everybody, dan Elzan dalam Pertaruhan."
+      "hint": "Aktor berdarah Minangkabau ini debut di miniseri televisi remaja, lalu menjadi wajah film remaja Indonesia akhir 2010-an.",
+      "explanation": "Ia kemudian beralih ke peran dewasa yang lebih gelap dan politis, menunjukkan usaha sadar lepas dari citra idola remaja yang membesarkannya.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GACT-0018",
@@ -386,7 +505,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Dilan dalam Dilan 1990, Minke dalam Bumi Manusia, dan Piko dalam Mencuri Raden Saleh. Siapa dia?",
       "media": {
@@ -397,8 +518,13 @@
       "aliases": [
         "iqbaal ramadhan"
       ],
-      "hint": "Petunjuk: aktor dan musisi Indonesia generasi muda.",
-      "explanation": "Iqbaal Ramadhan dikenal karena memerankan Dilan dalam Dilan 1990, Minke dalam Bumi Manusia, dan Piko dalam Mencuri Raden Saleh."
+      "hint": "Mantan anggota boyband cilik ini berawal dari panggung musikal Laskar Pelangi sebelum jadi ikon romansa remaja Indonesia.",
+      "explanation": "Transisinya dari penyanyi cilik ke aktor film laris dan produser menunjukkan bagaimana generasi hiburan Indonesia kini dibangun lintas musik, film, dan media sosial.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GACT-0019",
@@ -408,7 +534,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Bima dalam Dua Garis Biru, Iqbal dalam Mariposa, dan Muklas dalam Budi Pekerti. Siapa dia?",
       "media": {
@@ -419,8 +547,13 @@
       "aliases": [
         "angga yunanda"
       ],
-      "hint": "Petunjuk: aktor Indonesia generasi muda.",
-      "explanation": "Angga Yunanda dikenal karena memerankan Bima dalam Dua Garis Biru, Iqbal dalam Mariposa, dan Muklas dalam Budi Pekerti."
+      "hint": "Aktor asal Lombok ini melejit lewat sinetron remaja putri duyung, lalu diakui kritikus lewat drama kehamilan remaja.",
+      "explanation": "Perjalanan dari sinetron harian ke film festival menunjukkan pola karier generasi baru Indonesia, dan ia kini langganan peran utama drama romantis arus utama.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GACT-0020",
@@ -430,7 +563,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Risa dalam Danur, Niskala dalam Kukira Kau Rumah, dan Tita dalam Budi Pekerti. Siapa dia?",
       "media": {
@@ -441,8 +576,13 @@
       "aliases": [
         "prilly latuconsina"
       ],
-      "hint": "Petunjuk: aktris Indonesia generasi muda.",
-      "explanation": "Prilly Latuconsina dikenal karena memerankan Risa dalam Danur, Niskala dalam Kukira Kau Rumah, dan Tita dalam Budi Pekerti."
+      "hint": "Aktris berdarah Maluku ini terkenal lewat sinetron vampir remaja, lalu membangun rumah produksi dan karier film horor sendiri.",
+      "explanation": "Ia adalah contoh selebritas Indonesia era media sosial yang mengubah popularitas sinetron menjadi kendali kreatif sebagai produser dan bintang waralaba horor.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GACT-0021",
@@ -452,7 +592,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Hayati dalam Tenggelamnya Kapal Van der Wijck, Alana dalam Sri Asih, dan Kiona dalam Buffalo Boys. Siapa dia?",
       "media": {
@@ -463,8 +605,13 @@
       "aliases": [
         "pevita pearce"
       ],
-      "hint": "Petunjuk: aktris Indonesia era 2010-an hingga sekarang.",
-      "explanation": "Pevita Pearce dikenal karena memerankan Hayati dalam Tenggelamnya Kapal Van der Wijck, Alana dalam Sri Asih, dan Kiona dalam Buffalo Boys."
+      "hint": "Aktris blasteran Inggris ini menjadi nominator termuda dalam sejarah Festival Film Indonesia saat masih remaja.",
+      "explanation": "Dari drama anak sampai pahlawan super Indonesia, kariernya menunjukkan daya tahan bintang yang tumbuh di depan kamera sejak kecil tanpa kehilangan relevansi dewasa.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0022",
@@ -474,7 +621,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Sakti dalam Arisan!, Indro dalam Warkop DKI Reborn, dan Bonaga dalam Nagabonar Jadi 2. Siapa dia?",
       "media": {
@@ -485,8 +634,13 @@
       "aliases": [
         "tora sudiro"
       ],
-      "hint": "Petunjuk: aktor komedi Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Tora Sudiro dikenal karena memerankan Sakti dalam Arisan!, Indro dalam Warkop DKI Reborn, dan Bonaga dalam Nagabonar Jadi 2."
+      "hint": "Komedian ini memenangkan Piala Citra aktor terbaik lewat peran pria gay di film Arisan!, jauh sebelum citra lawak televisinya melekat.",
+      "explanation": "Ia bergerak bebas antara drama prestisius, komedi televisi, dan film laris, menjadikannya salah satu penghibur Indonesia paling serbaguna di generasinya.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GACT-0023",
@@ -496,7 +650,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Agus dalam Jomblo, Abah dalam Keluarga Cemara, dan Rendi dalam Get Married. Siapa dia?",
       "media": {
@@ -507,8 +663,13 @@
       "aliases": [
         "ringgo agus rahman"
       ],
-      "hint": "Petunjuk: aktor Indonesia era 2000-an hingga sekarang.",
-      "explanation": "Ringgo Agus Rahman dikenal karena memerankan Agus dalam Jomblo, Abah dalam Keluarga Cemara, dan Rendi dalam Get Married."
+      "hint": "Mantan penyiar radio Bandung ini ditawari peran film pertamanya setelah mewawancarai sang sutradara di acara promosi.",
+      "explanation": "Gaya komedi naturalnya berkembang menjadi akting dramatis yang diakui Piala Citra, membuktikan komedian Indonesia bisa bertransisi penuh ke drama keluarga.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0024",
@@ -518,7 +679,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Zhongwen dalam Assalamualaikum Beijing, Nick dalam Arini, dan Rama dalam Koki-Koki Cilik. Siapa dia?",
       "media": {
@@ -529,8 +692,13 @@
       "aliases": [
         "morgan oey"
       ],
-      "hint": "Petunjuk: aktor dan penyanyi Indonesia.",
-      "explanation": "Morgan Oey dikenal karena memerankan Zhongwen dalam Assalamualaikum Beijing, Nick dalam Arini, dan Rama dalam Koki-Koki Cilik."
+      "hint": "Mantan anggota boyband SM*SH berdarah Dayak dan Tionghoa ini meninggalkan grupnya demi fokus penuh ke akting film.",
+      "explanation": "Keputusannya keluar dari puncak popularitas boyband untuk membangun kredibilitas akting menjadikannya studi kasus transisi karier hiburan Indonesia 2010-an.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GACT-0025",
@@ -540,7 +708,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Chow Mo-wan dalam In the Mood for Love, Broken Sword dalam Hero, dan Mr. Yee dalam Lust, Caution. Siapa dia?",
       "media": {
@@ -551,8 +721,13 @@
       "aliases": [
         "tony leung chiu wai"
       ],
-      "hint": "Petunjuk: aktor Hong Kong peraih banyak penghargaan.",
-      "explanation": "Tony Leung Chiu-wai dikenal karena memerankan Chow Mo-wan dalam In the Mood for Love, Broken Sword dalam Hero, dan Mr. Yee dalam Lust, Caution."
+      "hint": "Aktor Hong Kong ini lulusan kelas akting TVB 1982 dan memenangkan aktor terbaik Cannes lewat kolaborasi dengan Wong Kar-wai.",
+      "explanation": "Aktingnya yang hemat dialog dan penuh tatapan menjadikannya ikon sinema arthouse Asia, dengan karier yang menghubungkan televisi Hong Kong, auteur, sampai Marvel.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0026",
@@ -562,7 +737,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Su Li-zhen dalam In the Mood for Love, Flying Snow dalam Hero, dan bintang film dalam Center Stage. Siapa dia?",
       "media": {
@@ -573,8 +750,13 @@
       "aliases": [
         "maggie cheung"
       ],
-      "hint": "Petunjuk: aktris Hong Kong era 1980-an hingga 2000-an.",
-      "explanation": "Maggie Cheung dikenal karena memerankan Su Li-zhen dalam In the Mood for Love, Flying Snow dalam Hero, dan bintang film dalam Center Stage."
+      "hint": "Aktris Hong Kong yang tumbuh di Inggris ini adalah aktris Asia pertama yang memenangkan aktor terbaik di Cannes.",
+      "explanation": "Dari komedi Shaw Brothers ke mahakarya Wong Kar-wai dan Olivier Assayas, ia adalah wajah transformasi sinema Hong Kong menuju pengakuan arthouse global.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0027",
@@ -584,7 +766,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Mark dalam A Better Tomorrow, Li Mu Bai dalam Crouching Tiger, Hidden Dragon, dan penjudi legendaris dalam God of Gamblers. Siapa dia?",
       "media": {
@@ -595,8 +779,13 @@
       "aliases": [
         "chow yun fat"
       ],
-      "hint": "Petunjuk: aktor Hong Kong bintang film aksi dan drama.",
-      "explanation": "Chow Yun-fat dikenal karena memerankan Mark dalam A Better Tomorrow, Li Mu Bai dalam Crouching Tiger, Hidden Dragon, dan penjudi legendaris dalam God of Gamblers."
+      "hint": "Bintang asal Pulau Lamma ini melejit lewat serial The Bund, lalu menjadi ikon film laga heroic bloodshed bersama John Woo.",
+      "explanation": "Karisma santainya dengan jas dan pistol dua tangan mendefinisikan gaya bintang Hong Kong 1980-an dan memengaruhi film laga di seluruh dunia.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1974
+      }
     },
     {
       "id": "GACT-0028",
@@ -606,7 +795,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan polisi dalam Police Story, Lee dalam Rush Hour, dan murid kung fu dalam Drunken Master. Siapa dia?",
       "media": {
@@ -617,8 +808,13 @@
       "aliases": [
         "jackie chan"
       ],
-      "hint": "Petunjuk: bintang laga dan komedi Hong Kong.",
-      "explanation": "Jackie Chan dikenal karena memerankan polisi dalam Police Story, Lee dalam Rush Hour, dan murid kung fu dalam Drunken Master."
+      "hint": "Bintang Hong Kong ini memulai karier sebagai aktor cilik pada 1962 dan terkenal melakukan sendiri aksi berbahaya yang mematahkan banyak tulangnya.",
+      "explanation": "Komedi laga akrobatiknya membawa sinema Hong Kong ke penonton global dan menjadikannya salah satu bintang film paling dikenal di planet ini.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1962
+      }
     },
     {
       "id": "GACT-0029",
@@ -628,7 +824,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Nameless dalam Hero, Wong Fei-hung dalam Once Upon a Time in China, dan Huo Yuanjia dalam Fearless. Siapa dia?",
       "media": {
@@ -639,8 +837,13 @@
       "aliases": [
         "jet li"
       ],
-      "hint": "Petunjuk: bintang wushu dan film laga Tiongkok.",
-      "explanation": "Jet Li dikenal karena memerankan Nameless dalam Hero, Wong Fei-hung dalam Once Upon a Time in China, dan Huo Yuanjia dalam Fearless."
+      "hint": "Juara wushu nasional Tiongkok ini debut sebagai biksu Shaolin dan menjadi wajah film kung fu daratan ke dunia.",
+      "explanation": "Kecepatan dan presisi gerakannya membedakan gaya wushu modern dari kung fu Hong Kong, dan ia kemudian beralih ke filantropi besar di Tiongkok.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0030",
@@ -650,7 +853,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Yu Shu Lien dalam Crouching Tiger, Hidden Dragon, Evelyn dalam Everything Everywhere All at Once, dan Eleanor dalam Crazy Rich Asians. Siapa dia?",
       "media": {
@@ -661,8 +866,13 @@
       "aliases": [
         "michelle yeoh"
       ],
-      "hint": "Petunjuk: aktris Malaysia peraih Oscar.",
-      "explanation": "Michelle Yeoh dikenal karena memerankan Yu Shu Lien dalam Crouching Tiger, Hidden Dragon, Evelyn dalam Everything Everywhere All at Once, dan Eleanor dalam Crazy Rich Asians."
+      "hint": "Mantan Miss Malaysia ini melakukan aksi laganya sendiri di Hong Kong dan akhirnya memenangkan Oscar pada usia enam puluhan.",
+      "explanation": "Kariernya adalah jembatan langka antara sinema laga Hong Kong, Hollywood arus utama, dan pengakuan aktor terbaik, membuka jalan bagi aktris Asia di industri global.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0031",
@@ -672,7 +882,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan guru Wing Chun dalam Ip Man, Chirrut dalam Rogue One, dan Caine dalam John Wick: Chapter 4. Siapa dia?",
       "media": {
@@ -683,8 +895,13 @@
       "aliases": [
         "donnie yen"
       ],
-      "hint": "Petunjuk: bintang laga Hong Kong.",
-      "explanation": "Donnie Yen dikenal karena memerankan guru Wing Chun dalam Ip Man, Chirrut dalam Rogue One, dan Caine dalam John Wick: Chapter 4."
+      "hint": "Aktor kelahiran Guangzhou yang besar di Boston ini mempopulerkan kembali Wing Chun lewat seri film biopik guru Bruce Lee.",
+      "explanation": "Ia menggabungkan bela diri tradisional dengan MMA modern di layar, dan menjadi salah satu bintang laga Asia paling awet lintas empat dekade.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0032",
@@ -694,7 +911,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Songlian dalam Raise the Red Lantern, Juxian dalam Farewell My Concubine, dan Hatsumomo dalam Memoirs of a Geisha. Siapa dia?",
       "media": {
@@ -705,8 +924,13 @@
       "aliases": [
         "gong li"
       ],
-      "hint": "Petunjuk: aktris Tiongkok era 1980-an hingga sekarang.",
-      "explanation": "Gong Li dikenal karena memerankan Songlian dalam Raise the Red Lantern, Juxian dalam Farewell My Concubine, dan Hatsumomo dalam Memoirs of a Geisha."
+      "hint": "Aktris Tiongkok ini debut lewat Red Sorghum karya Zhang Yimou dan menjadi wajah generasi kelima sinema Tiongkok di festival dunia.",
+      "explanation": "Kolaborasinya dengan Zhang Yimou dan Chen Kaige memperkenalkan sinema Tiongkok pasca-Revolusi Kebudayaan kepada penonton global lewat peran perempuan yang tertindas namun berdaya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0033",
@@ -716,7 +940,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Jen dalam Crouching Tiger, Hidden Dragon, Moon dalam Hero, dan Sayuri dalam Memoirs of a Geisha. Siapa dia?",
       "media": {
@@ -727,8 +953,13 @@
       "aliases": [
         "zhang ziyi"
       ],
-      "hint": "Petunjuk: aktris Tiongkok era 2000-an hingga sekarang.",
-      "explanation": "Zhang Ziyi dikenal karena memerankan Jen dalam Crouching Tiger, Hidden Dragon, Moon dalam Hero, dan Sayuri dalam Memoirs of a Geisha."
+      "hint": "Penari terlatih asal Beijing ini melejit global sebagai pendekar muda pemberontak saat masih mahasiswa akademi drama.",
+      "explanation": "Ia adalah bintang Tiongkok pertama yang benar-benar menembus Hollywood arus utama di era 2000-an, meski kariernya kemudian lebih banyak berpusat di Tiongkok.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1999
+      }
     },
     {
       "id": "GACT-0034",
@@ -738,7 +969,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Kikuchiyo dalam Seven Samurai, ronin dalam Yojimbo, dan Tajomaru dalam Rashomon. Siapa dia?",
       "media": {
@@ -749,8 +982,13 @@
       "aliases": [
         "toshiro mifune"
       ],
-      "hint": "Petunjuk: aktor legendaris Jepang era klasik.",
-      "explanation": "Toshiro Mifune dikenal karena memerankan Kikuchiyo dalam Seven Samurai, ronin dalam Yojimbo, dan Tajomaru dalam Rashomon."
+      "hint": "Aktor Jepang ini adalah kolaborator utama Akira Kurosawa dalam enam belas film dan memenangkan aktor terbaik Venesia dua kali.",
+      "explanation": "Energi liar dan kehadiran fisiknya mengubah citra samurai di sinema dunia, dan pengaruhnya terasa dari western Italia sampai film laga modern.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1947
+      }
     },
     {
       "id": "GACT-0035",
@@ -760,7 +998,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Katsumoto dalam The Last Samurai, Jenderal Kuribayashi dalam Letters from Iwo Jima, dan Saito dalam Inception. Siapa dia?",
       "media": {
@@ -771,8 +1011,13 @@
       "aliases": [
         "ken watanabe"
       ],
-      "hint": "Petunjuk: aktor Jepang yang dikenal di Hollywood.",
-      "explanation": "Ken Watanabe dikenal karena memerankan Katsumoto dalam The Last Samurai, Jenderal Kuribayashi dalam Letters from Iwo Jima, dan Saito dalam Inception."
+      "hint": "Aktor Jepang ini berjuang melawan leukemia di puncak karier domestiknya, lalu kembali dan menembus Hollywood sebagai panglima samurai.",
+      "explanation": "Kebangkitan kariernya setelah sakit menjadikannya wajah Jepang yang paling dikenal di Hollywood 2000-an, dari film perang sampai serial kriminal Tokyo.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0036",
@@ -782,7 +1027,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Toranaga dalam serial Shōgun, Ujio dalam The Last Samurai, dan Shimazu dalam John Wick: Chapter 4. Siapa dia?",
       "media": {
@@ -793,8 +1040,13 @@
       "aliases": [
         "hiroyuki sanada"
       ],
-      "hint": "Petunjuk: aktor Jepang peraih Emmy.",
-      "explanation": "Hiroyuki Sanada dikenal karena memerankan Toranaga dalam serial Shōgun, Ujio dalam The Last Samurai, dan Shimazu dalam John Wick: Chapter 4."
+      "hint": "Aktor Jepang ini debut pada usia lima tahun sebagai anak tokoh Sonny Chiba dan memenangkan Emmy pada usia enam puluhan.",
+      "explanation": "Rentang kariernya dari aktor cilik, bintang laga Jepang, sampai produser dan bintang serial global adalah salah satu yang terpanjang di sinema Asia.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1966
+      }
     },
     {
       "id": "GACT-0037",
@@ -804,7 +1056,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Ki-taek dalam Parasite, detektif Park dalam Memories of Murder, dan Sang-hyeon dalam Broker. Siapa dia?",
       "media": {
@@ -815,8 +1069,13 @@
       "aliases": [
         "song kang ho"
       ],
-      "hint": "Petunjuk: aktor Korea Selatan langganan film festival.",
-      "explanation": "Song Kang-ho dikenal karena memerankan Ki-taek dalam Parasite, detektif Park dalam Memories of Murder, dan Sang-hyeon dalam Broker."
+      "hint": "Aktor Korea Selatan ini berawal dari teater dan menjadi kolaborator utama Bong Joon-ho dalam empat film.",
+      "explanation": "Wajahnya yang biasa saja justru jadi kekuatan untuk memerankan warga Korea kelas bawah, dan ia adalah aktor Korea paling dihormati di festival internasional.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1996
+      }
     },
     {
       "id": "GACT-0038",
@@ -826,7 +1085,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Oh Dae-su dalam Oldboy, Kyung-chul dalam I Saw the Devil, dan Laksamana Yi dalam The Admiral: Roaring Currents. Siapa dia?",
       "media": {
@@ -837,8 +1098,13 @@
       "aliases": [
         "choi min sik"
       ],
-      "hint": "Petunjuk: aktor Korea Selatan bintang film thriller.",
-      "explanation": "Choi Min-sik dikenal karena memerankan Oh Dae-su dalam Oldboy, Kyung-chul dalam I Saw the Devil, dan Laksamana Yi dalam The Admiral: Roaring Currents."
+      "hint": "Aktor Korea Selatan ini terkenal berani makan gurita hidup dalam satu adegan film balas dendam yang legendaris.",
+      "explanation": "Intensitas fisik dan emosionalnya mendefinisikan sinema Korea 2000-an, dari thriller balas dendam sampai film sejarah terlaris negaranya.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1989
+      }
     },
     {
       "id": "GACT-0039",
@@ -848,7 +1114,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Shin-ae dalam Secret Sunshine, Eun-yi dalam The Housemaid, dan Yeon-hee dalam Beasts Clawing at Straws. Siapa dia?",
       "media": {
@@ -859,8 +1127,13 @@
       "aliases": [
         "jeon do yeon"
       ],
-      "hint": "Petunjuk: aktris Korea Selatan peraih penghargaan Cannes.",
-      "explanation": "Jeon Do-yeon dikenal karena memerankan Shin-ae dalam Secret Sunshine, Eun-yi dalam The Housemaid, dan Yeon-hee dalam Beasts Clawing at Straws."
+      "hint": "Aktris Korea Selatan ini adalah aktor Korea pertama yang memenangkan aktor terbaik di Festival Film Cannes.",
+      "explanation": "Pilihan perannya yang berani di drama perempuan kompleks menjadikannya standar akting Korea, seimbang antara film auteur dan serial televisi populer.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1992
+      }
     },
     {
       "id": "GACT-0040",
@@ -870,7 +1143,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Soo-hyun dalam I Saw the Devil, Front Man dalam Squid Game, dan Sersan Lee dalam Joint Security Area. Siapa dia?",
       "media": {
@@ -881,8 +1156,13 @@
       "aliases": [
         "lee byung hun"
       ],
-      "hint": "Petunjuk: aktor Korea Selatan yang dikenal global.",
-      "explanation": "Lee Byung-hun dikenal karena memerankan Soo-hyun dalam I Saw the Devil, Front Man dalam Squid Game, dan Sersan Lee dalam Joint Security Area."
+      "hint": "Aktor Korea Selatan ini debut televisi pada 1991 dan puluhan tahun kemudian menjadi dalang bertopeng di serial global Netflix.",
+      "explanation": "Ia adalah salah satu aktor Korea pertama yang menembus Hollywood secara konsisten sambil tetap jadi bintang utama di negara sendiri.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1991
+      }
     },
     {
       "id": "GACT-0041",
@@ -892,7 +1172,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Sonmi-451 dalam Cloud Atlas, Soo-jin dalam Broker, dan Sun dalam serial Sense8. Siapa dia?",
       "media": {
@@ -903,8 +1185,13 @@
       "aliases": [
         "bae doona"
       ],
-      "hint": "Petunjuk: aktris Korea Selatan yang berkarier internasional.",
-      "explanation": "Bae Doona dikenal karena memerankan Sonmi-451 dalam Cloud Atlas, Soo-jin dalam Broker, dan Sun dalam serial Sense8."
+      "hint": "Aktris Korea Selatan ini bekerja dengan sutradara Jepang, Jerman, dan Amerika, dari drama indie sampai serial Wachowski.",
+      "explanation": "Karier internasionalnya yang organik lewat film auteur menjadikannya contoh globalisasi sinema Korea sebelum era streaming meledak.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1999
+      }
     },
     {
       "id": "GACT-0042",
@@ -914,7 +1201,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Raj dalam Dilwale Dulhania Le Jayenge, Rizwan dalam My Name Is Khan, dan Vikram dalam Jawan. Siapa dia?",
       "media": {
@@ -925,8 +1214,13 @@
       "aliases": [
         "shah rukh khan"
       ],
-      "hint": "Petunjuk: bintang Bollywood berjuluk King Khan.",
-      "explanation": "Shah Rukh Khan dikenal karena memerankan Raj dalam Dilwale Dulhania Le Jayenge, Rizwan dalam My Name Is Khan, dan Vikram dalam Jawan."
+      "hint": "Bintang India ini berawal dari serial televisi tentara, lalu menjadi raja romansa Bollywood dengan pose lengan terbuka yang ikonik.",
+      "explanation": "Ia adalah salah satu bintang film terbesar di dunia dari segi jumlah penggemar, dan kariernya mencerminkan globalisasi Bollywood ke diaspora India.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
     },
     {
       "id": "GACT-0043",
@@ -936,7 +1230,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Bhuvan dalam Lagaan, pegulat Mahavir dalam Dangal, dan Rancho dalam 3 Idiots. Siapa dia?",
       "media": {
@@ -947,8 +1243,13 @@
       "aliases": [
         "aamir khan"
       ],
-      "hint": "Petunjuk: aktor dan produser Bollywood.",
-      "explanation": "Aamir Khan dikenal karena memerankan Bhuvan dalam Lagaan, pegulat Mahavir dalam Dangal, dan Rancho dalam 3 Idiots."
+      "hint": "Aktor India ini tampil sebagai aktor cilik pada 1973 dan terkenal hanya merilis sekitar satu film per tahun dengan transformasi tubuh total.",
+      "explanation": "Pendekatan perfeksionisnya mengubah standar produksi Bollywood dan film-filmnya menjadi fenomena box office terbesar di Tiongkok untuk sinema India.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
     },
     {
       "id": "GACT-0044",
@@ -958,7 +1259,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Jai dalam Sholay, Vijay dalam Deewaar, dan Bhashkor dalam Piku. Siapa dia?",
       "media": {
@@ -969,8 +1272,13 @@
       "aliases": [
         "amitabh bachchan"
       ],
-      "hint": "Petunjuk: legenda Bollywood sejak 1970-an.",
-      "explanation": "Amitabh Bachchan dikenal karena memerankan Jai dalam Sholay, Vijay dalam Deewaar, dan Bhashkor dalam Piku."
+      "hint": "Bintang India bersuara bariton ini dijuluki pemuda pemarah Bollywood 1970-an dan kemudian menjadi pembawa acara kuis legendaris.",
+      "explanation": "Ia adalah figur budaya India lintas generasi, dari simbol pemberontakan kelas bawah sampai patriark sinema yang masih aktif di usia delapan puluhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1969
+      }
     },
     {
       "id": "GACT-0045",
@@ -980,7 +1288,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Alex Parrish dalam serial Quantico, Jhilmil dalam Barfi!, dan Victoria dalam Baywatch. Siapa dia?",
       "media": {
@@ -992,8 +1302,13 @@
         "priyanka chopra",
         "priyanka chopra jonas"
       ],
-      "hint": "Petunjuk: aktris India yang berkarier di Hollywood.",
-      "explanation": "Priyanka Chopra dikenal karena memerankan Alex Parrish dalam serial Quantico, Jhilmil dalam Barfi!, dan Victoria dalam Baywatch."
+      "hint": "Mantan Miss World asal India ini debut di film Tamil, lalu menjadi bintang utama serial televisi Amerika.",
+      "explanation": "Ia adalah aktris India pertama yang benar-benar menjadi bintang arus utama Hollywood dan televisi Amerika, sambil membangun bisnis kecantikan global.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0046",
@@ -1003,7 +1318,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rani Padmavati dalam Padmaavat, Meenamma dalam Chennai Express, dan Rubai dalam Pathaan. Siapa dia?",
       "media": {
@@ -1014,8 +1331,13 @@
       "aliases": [
         "deepika padukone"
       ],
-      "hint": "Petunjuk: bintang Bollywood aktif sejak era 2000-an.",
-      "explanation": "Deepika Padukone dikenal karena memerankan Rani Padmavati dalam Padmaavat, Meenamma dalam Chennai Express, dan Rubai dalam Pathaan."
+      "hint": "Putri legenda bulu tangkis India ini debut di film Kannada sebelum menjadi aktris Bollywood dengan bayaran tertinggi.",
+      "explanation": "Kariernya mencerminkan era baru bintang perempuan India yang mengendalikan citra, produksi, dan isu kesehatan mental secara terbuka.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GACT-0047",
@@ -1025,7 +1347,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena menjadi narator Pi dewasa dalam Life of Pi, Saajan dalam The Lunchbox, dan inspektur dalam Slumdog Millionaire. Siapa dia?",
       "media": {
@@ -1036,8 +1360,13 @@
       "aliases": [
         "irrfan khan"
       ],
-      "hint": "Petunjuk: aktor India yang dikenal di film dunia.",
-      "explanation": "Irrfan Khan dikenal karena menjadi narator Pi dewasa dalam Life of Pi, Saajan dalam The Lunchbox, dan inspektur dalam Slumdog Millionaire."
+      "hint": "Aktor India lulusan sekolah drama nasional ini debut di televisi lewat Shrikant pada 1987 dan bertahun-tahun di televisi sebelum dunia mengenal wajahnya lewat film Inggris dan Amerika.",
+      "explanation": "Akting naturalisnya menjadi jembatan antara sinema India dan sinema dunia, dan kematiannya pada 2020 diratapi sebagai kehilangan besar aktor karakter global.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0048",
@@ -1047,7 +1376,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan robot Chitti dalam Enthiran, gangster tua dalam Kabali, dan sipir dalam Jailer. Siapa dia?",
       "media": {
@@ -1058,8 +1389,13 @@
       "aliases": [
         "rajinikanth"
       ],
-      "hint": "Petunjuk: superstar film Tamil India.",
-      "explanation": "Rajinikanth dikenal karena memerankan robot Chitti dalam Enthiran, gangster tua dalam Kabali, dan sipir dalam Jailer."
+      "hint": "Mantan kondektur bus di Bengaluru ini menjadi superstar Tamil dengan gaya memutar kacamata dan dialog yang dihafal jutaan penggemar.",
+      "explanation": "Kultus penggemarnya di India selatan adalah fenomena sosiologis, dan ia tetap jadi bintang pembuka box office terbesar di usia tujuh puluhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
     },
     {
       "id": "GACT-0049",
@@ -1069,7 +1405,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan perempuan hamil pencari suami dalam Kahaani, Silk dalam The Dirty Picture, dan Sulu dalam Tumhari Sulu. Siapa dia?",
       "media": {
@@ -1080,8 +1418,13 @@
       "aliases": [
         "vidya balan"
       ],
-      "hint": "Petunjuk: aktris Bollywood era 2000-an hingga sekarang.",
-      "explanation": "Vidya Balan dikenal karena memerankan perempuan hamil pencari suami dalam Kahaani, Silk dalam The Dirty Picture, dan Sulu dalam Tumhari Sulu."
+      "hint": "Aktris India ini debut di sitkom televisi 1995 dan bertahun-tahun ditolak industri film sebelum membuktikan diri lewat peran perempuan mandiri.",
+      "explanation": "Keberhasilannya menantang standar tubuh dan usia Bollywood, membuka ruang bagi film yang dipimpin perempuan tanpa bintang pria besar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1995
+      }
     },
     {
       "id": "GACT-0050",
@@ -1091,7 +1434,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Ting dalam Ong-Bak, Kham dalam Tom-Yum-Goong, dan Kiet dalam Furious 7. Siapa dia?",
       "media": {
@@ -1102,8 +1447,13 @@
       "aliases": [
         "tony jaa"
       ],
-      "hint": "Petunjuk: bintang laga Muay Thai dari Thailand.",
-      "explanation": "Tony Jaa dikenal karena memerankan Ting dalam Ong-Bak, Kham dalam Tom-Yum-Goong, dan Kiet dalam Furious 7."
+      "hint": "Seniman bela diri Thailand ini bekerja bertahun-tahun sebagai pemeran pengganti sebelum ledakan Muay Thai tanpa kawat membuatnya terkenal dunia.",
+      "explanation": "Aksi nyatanya tanpa bantuan komputer menghidupkan kembali film laga Thailand dan memengaruhi koreografi laga global era 2000-an.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1994
+      }
     },
     {
       "id": "GACT-0051",
@@ -1113,7 +1463,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Sophie dalam Sophie's Choice, Miranda Priestly dalam The Devil Wears Prada, dan Margaret Thatcher dalam The Iron Lady. Siapa dia?",
       "media": {
@@ -1124,8 +1476,13 @@
       "aliases": [
         "meryl streep"
       ],
-      "hint": "Petunjuk: aktris Amerika peraih tiga Oscar.",
-      "explanation": "Meryl Streep dikenal karena memerankan Sophie dalam Sophie's Choice, Miranda Priestly dalam The Devil Wears Prada, dan Margaret Thatcher dalam The Iron Lady."
+      "hint": "Aktris Amerika ini memegang rekor nominasi Oscar terbanyak untuk seorang pemeran dan terkenal menguasai banyak aksen asing.",
+      "explanation": "Ia adalah tolok ukur akting film Amerika selama hampir lima dekade, dengan rentang dari drama Holocaust sampai komedi musikal dan drama keluarga.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
     },
     {
       "id": "GACT-0052",
@@ -1135,7 +1492,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Forrest dalam Forrest Gump, kapten dalam Saving Private Ryan, dan Woody sebagai pengisi suara Toy Story. Siapa dia?",
       "media": {
@@ -1146,8 +1505,13 @@
       "aliases": [
         "tom hanks"
       ],
-      "hint": "Petunjuk: aktor Amerika peraih dua Oscar berturut-turut.",
-      "explanation": "Tom Hanks dikenal karena memerankan Forrest dalam Forrest Gump, kapten dalam Saving Private Ryan, dan Woody sebagai pengisi suara Toy Story."
+      "hint": "Aktor Amerika ini memenangkan Oscar aktor terbaik dua tahun berturut-turut pada 1990-an, prestasi yang sangat langka.",
+      "explanation": "Citra pria biasa yang dapat dipercaya menjadikannya bintang Amerika paling dicintai generasinya, dari komedi 1980-an sampai drama sejarah prestisius.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1980
+      }
     },
     {
       "id": "GACT-0053",
@@ -1157,7 +1521,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Malcolm X dalam Malcolm X, polisi korup dalam Training Day, dan pilot dalam Flight. Siapa dia?",
       "media": {
@@ -1168,8 +1534,13 @@
       "aliases": [
         "denzel washington"
       ],
-      "hint": "Petunjuk: aktor Amerika peraih dua Oscar.",
-      "explanation": "Denzel Washington dikenal karena memerankan Malcolm X dalam Malcolm X, polisi korup dalam Training Day, dan pilot dalam Flight."
+      "hint": "Aktor Amerika ini debut layar di film televisi tentang atlet Olimpiade, lalu menjadi salah satu bintang paling berwibawa di Hollywood.",
+      "explanation": "Kehadiran dan diksinya yang berotoritas mendefinisikan peran pemimpin dan penjahat karismatik, sekaligus membuka jalan bagi aktor kulit hitam sebagai bintang utama global.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
     },
     {
       "id": "GACT-0054",
@@ -1179,7 +1550,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rose dalam Fences, Aibileen dalam The Help, dan Annalise dalam serial How to Get Away with Murder. Siapa dia?",
       "media": {
@@ -1190,8 +1563,13 @@
       "aliases": [
         "viola davis"
       ],
-      "hint": "Petunjuk: aktris Amerika peraih Oscar, Emmy, dan Tony.",
-      "explanation": "Viola Davis dikenal karena memerankan Rose dalam Fences, Aibileen dalam The Help, dan Annalise dalam serial How to Get Away with Murder."
+      "hint": "Aktris Amerika ini baru melejit di usia empat puluhan setelah bertahun-tahun jadi pemeran pendukung teater dan televisi.",
+      "explanation": "Ia meraih status EGOT dan menjadi suara penting soal representasi perempuan kulit hitam, dengan perusahaan produksi yang mengangkat cerita yang dulu terpinggirkan.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1996
+      }
     },
     {
       "id": "GACT-0055",
@@ -1201,7 +1579,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Galadriel dalam The Lord of the Rings, Jasmine dalam Blue Jasmine, dan Lydia Tar dalam Tar. Siapa dia?",
       "media": {
@@ -1212,8 +1592,13 @@
       "aliases": [
         "cate blanchett"
       ],
-      "hint": "Petunjuk: aktris Australia peraih dua Oscar.",
-      "explanation": "Cate Blanchett dikenal karena memerankan Galadriel dalam The Lord of the Rings, Jasmine dalam Blue Jasmine, dan Lydia Tar dalam Tar."
+      "hint": "Aktris Australia ini memenangkan Oscar memerankan Katharine Hepburn, satu-satunya kasus pemeran memenangkan Oscar memerankan pemenang Oscar lain.",
+      "explanation": "Transformasinya yang bunglon dari ratu Elf sampai konduktor fiktif menjadikannya salah satu aktris paling dihormati di sinema kontemporer.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1993
+      }
     },
     {
       "id": "GACT-0056",
@@ -1223,7 +1608,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Jack dalam Titanic, Cobb dalam Inception, dan Hugh Glass dalam The Revenant. Siapa dia?",
       "media": {
@@ -1234,8 +1621,13 @@
       "aliases": [
         "leonardo dicaprio"
       ],
-      "hint": "Petunjuk: aktor Amerika bintang film sejak 1990-an.",
-      "explanation": "Leonardo DiCaprio dikenal karena memerankan Jack dalam Titanic, Cobb dalam Inception, dan Hugh Glass dalam The Revenant."
+      "hint": "Aktor Amerika ini debut televisi sebagai remaja pada 1989 dan menunggu lebih dari dua dekade untuk Oscar pertamanya.",
+      "explanation": "Ia adalah bintang film terakhir era lama yang namanya sendiri menjual tiket global, dengan pilihan sutradara auteur yang konsisten sejak 2000-an.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1989
+      }
     },
     {
       "id": "GACT-0057",
@@ -1245,7 +1637,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Tyler Durden dalam Fight Club, Achilles dalam Troy, dan Cliff Booth dalam Once Upon a Time in Hollywood. Siapa dia?",
       "media": {
@@ -1256,8 +1650,13 @@
       "aliases": [
         "brad pitt"
       ],
-      "hint": "Petunjuk: aktor Amerika bintang film sejak 1990-an.",
-      "explanation": "Brad Pitt dikenal karena memerankan Tyler Durden dalam Fight Club, Achilles dalam Troy, dan Cliff Booth dalam Once Upon a Time in Hollywood."
+      "hint": "Aktor asal Oklahoma ini berawal dari peran kecil tanpa kredit pada 1987, lalu menjadi simbol ketampanan Hollywood 1990-an.",
+      "explanation": "Ia menyeimbangkan status bintang dengan peran karakter eksentrik dan produksi film pemenang Oscar, memperpanjang relevansinya jauh melampaui citra awalnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0058",
@@ -1267,7 +1666,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Lara Croft dalam Tomb Raider, Christine dalam Changeling, dan Maleficent dalam Maleficent. Siapa dia?",
       "media": {
@@ -1278,8 +1679,13 @@
       "aliases": [
         "angelina jolie"
       ],
-      "hint": "Petunjuk: aktris Amerika bintang film aksi dan drama.",
-      "explanation": "Angelina Jolie dikenal karena memerankan Lara Croft dalam Tomb Raider, Christine dalam Changeling, dan Maleficent dalam Maleficent."
+      "hint": "Putri aktor Jon Voight ini tampil di film ayahnya pada usia tujuh tahun dan kemudian menjadi bintang laga perempuan terbesar 2000-an.",
+      "explanation": "Kariernya menggabungkan status selebritas global, penyutradaraan film perang, dan kerja kemanusiaan pengungsi yang mengubah citra bintang Hollywood.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0059",
@@ -1289,7 +1695,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Vivian dalam Pretty Woman, Erin dalam Erin Brockovich, dan Anna dalam Notting Hill. Siapa dia?",
       "media": {
@@ -1300,8 +1708,13 @@
       "aliases": [
         "julia roberts"
       ],
-      "hint": "Petunjuk: aktris Amerika bintang komedi romantis 1990-an.",
-      "explanation": "Julia Roberts dikenal karena memerankan Vivian dalam Pretty Woman, Erin dalam Erin Brockovich, dan Anna dalam Notting Hill."
+      "hint": "Aktris Amerika bersenyum lebar ini adalah ratu komedi romantis 1990-an dengan bayaran tertinggi untuk aktris pada masanya.",
+      "explanation": "Ia membuktikan film yang dipimpin perempuan bisa mendominasi box office global, dan kini memilih proyek lebih selektif di film dan serial terbatas.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GACT-0060",
@@ -1311,7 +1724,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Red dalam The Shawshank Redemption, Detektif Somerset dalam Se7en, dan narator March of the Penguins. Siapa dia?",
       "media": {
@@ -1322,8 +1737,13 @@
       "aliases": [
         "morgan freeman"
       ],
-      "hint": "Petunjuk: aktor Amerika bersuara khas.",
-      "explanation": "Morgan Freeman dikenal karena memerankan Red dalam The Shawshank Redemption, Detektif Somerset dalam Se7en, dan narator March of the Penguins."
+      "hint": "Aktor Amerika ini muncul tanpa kredit sebagai pria di jalan pada 1964 dan baru terkenal luas di usia lima puluhan.",
+      "explanation": "Suaranya yang dalam menjadi suara narasi paling dikenal di dunia, dan karier telatnya adalah bukti ketekunan aktor karakter Amerika.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1964
+      }
     },
     {
       "id": "GACT-0061",
@@ -1333,7 +1753,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Travis Bickle dalam Taxi Driver, Jake LaMotta dalam Raging Bull, dan Vito muda dalam The Godfather Part II. Siapa dia?",
       "media": {
@@ -1344,8 +1766,13 @@
       "aliases": [
         "robert de niro"
       ],
-      "hint": "Petunjuk: aktor Amerika legenda film kriminal.",
-      "explanation": "Robert De Niro dikenal karena memerankan Travis Bickle dalam Taxi Driver, Jake LaMotta dalam Raging Bull, dan Vito muda dalam The Godfather Part II."
+      "hint": "Aktor New York ini muncul tanpa kredit di film Prancis 1965 dan menjadi kolaborator seumur hidup Martin Scorsese.",
+      "explanation": "Metode aktingnya yang total, termasuk mengubah berat badan puluhan kilogram, mendefinisikan akting Amerika 1970-an dan memengaruhi generasi aktor sesudahnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1965
+      }
     },
     {
       "id": "GACT-0062",
@@ -1355,7 +1782,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Michael Corleone dalam The Godfather, Tony Montana dalam Scarface, dan Frank Slade dalam Scent of a Woman. Siapa dia?",
       "media": {
@@ -1366,8 +1795,13 @@
       "aliases": [
         "al pacino"
       ],
-      "hint": "Petunjuk: aktor Amerika legenda film kriminal.",
-      "explanation": "Al Pacino dikenal karena memerankan Michael Corleone dalam The Godfather, Tony Montana dalam Scarface, dan Frank Slade dalam Scent of a Woman."
+      "hint": "Aktor teater New York ini debut televisi pada 1968 dan terkenal dengan ledakan dialog keras di peran-peran gangsternya.",
+      "explanation": "Dari mafia pendiam sampai raja narkoba flamboyan, ia adalah wajah sinema kriminal Amerika, dengan akar teater yang tetap ia jaga sepanjang karier.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1968
+      }
     },
     {
       "id": "GACT-0063",
@@ -1377,7 +1811,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Putri Ann dalam Roman Holiday, Holly Golightly dalam Breakfast at Tiffany's, dan Eliza dalam My Fair Lady. Siapa dia?",
       "media": {
@@ -1388,8 +1824,13 @@
       "aliases": [
         "audrey hepburn"
       ],
-      "hint": "Petunjuk: ikon film klasik kelahiran Belgia.",
-      "explanation": "Audrey Hepburn dikenal karena memerankan Putri Ann dalam Roman Holiday, Holly Golightly dalam Breakfast at Tiffany's, dan Eliza dalam My Fair Lady."
+      "hint": "Bintang kelahiran Brussels ini berlatih balet, selamat dari pendudukan Nazi di Belanda, dan menjadi ikon mode abadi.",
+      "explanation": "Keanggunannya mendefinisikan citra perempuan modern 1950-an, dan pengabdiannya sebagai duta UNICEF di akhir hidup memberi warisan melampaui film.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1948
+      }
     },
     {
       "id": "GACT-0064",
@@ -1399,7 +1840,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Lorelei dalam Gentlemen Prefer Blondes, perempuan misterius dalam The Seven Year Itch, dan Sugar dalam Some Like It Hot. Siapa dia?",
       "media": {
@@ -1410,8 +1853,13 @@
       "aliases": [
         "marilyn monroe"
       ],
-      "hint": "Petunjuk: ikon Hollywood era 1950-an.",
-      "explanation": "Marilyn Monroe dikenal karena memerankan Lorelei dalam Gentlemen Prefer Blondes, perempuan misterius dalam The Seven Year Itch, dan Sugar dalam Some Like It Hot."
+      "hint": "Bintang pirang Hollywood ini berawal sebagai pekerja pabrik pesawat yang ditemukan fotografer, lalu jadi simbol seks 1950-an.",
+      "explanation": "Citranya jauh lebih awet daripada filmografinya yang singkat, dan pembacaan ulang modern melihatnya sebagai komedian berbakat yang melawan sistem studio.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1947
+      }
     },
     {
       "id": "GACT-0065",
@@ -1421,7 +1869,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan gelandangan bertongkat dalam The Tramp, pekerja pabrik dalam Modern Times, dan diktator dalam The Great Dictator. Siapa dia?",
       "media": {
@@ -1432,8 +1882,13 @@
       "aliases": [
         "charlie chaplin"
       ],
-      "hint": "Petunjuk: komedian film bisu asal Inggris.",
-      "explanation": "Charlie Chaplin dikenal karena memerankan gelandangan bertongkat dalam The Tramp, pekerja pabrik dalam Modern Times, dan diktator dalam The Great Dictator."
+      "hint": "Komedian Inggris bertongkat dan berkumis kotak ini adalah bintang film global pertama di era bisu.",
+      "explanation": "Ia menulis, menyutradarai, membintangi, dan menggubah musik filmnya sendiri, menciptakan bahasa komedi visual yang dipahami tanpa kata di seluruh dunia.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1914
+      }
     },
     {
       "id": "GACT-0066",
@@ -1443,7 +1898,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rick dalam Casablanca, Sam Spade dalam The Maltese Falcon, dan Kapten Queeg dalam The Caine Mutiny. Siapa dia?",
       "media": {
@@ -1454,8 +1911,13 @@
       "aliases": [
         "humphrey bogart"
       ],
-      "hint": "Petunjuk: bintang film noir Amerika era klasik.",
-      "explanation": "Humphrey Bogart dikenal karena memerankan Rick dalam Casablanca, Sam Spade dalam The Maltese Falcon, dan Kapten Queeg dalam The Caine Mutiny."
+      "hint": "Aktor Amerika berwajah lelah ini bertahun-tahun jadi penjahat pendukung sebelum menjadi pahlawan noir paling ikonik.",
+      "explanation": "Persona sinis namun romantisnya mendefinisikan maskulinitas Hollywood era perang, dan film-filmnya tetap jadi rujukan sinema klasik Amerika.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1930
+      }
     },
     {
       "id": "GACT-0067",
@@ -1465,7 +1927,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Tracy Lord dalam The Philadelphia Story, Rose dalam The African Queen, dan Eleanor dalam The Lion in Winter. Siapa dia?",
       "media": {
@@ -1476,8 +1940,13 @@
       "aliases": [
         "katharine hepburn"
       ],
-      "hint": "Petunjuk: aktris Amerika peraih empat Oscar.",
-      "explanation": "Katharine Hepburn dikenal karena memerankan Tracy Lord dalam The Philadelphia Story, Rose dalam The African Queen, dan Eleanor dalam The Lion in Winter."
+      "hint": "Aktris Amerika ini memenangkan empat Oscar aktor terbaik, rekor yang belum terpecahkan, dengan karier enam dekade.",
+      "explanation": "Kemandirian dan gaya androgininya menantang norma studio Hollywood, dan ia tetap jadi standar ketahanan karier aktris Amerika.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1932
+      }
     },
     {
       "id": "GACT-0068",
@@ -1487,7 +1956,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Roger Thornhill dalam North by Northwest, C.K. Dexter Haven dalam The Philadelphia Story, dan John Robie dalam To Catch a Thief. Siapa dia?",
       "media": {
@@ -1498,8 +1969,13 @@
       "aliases": [
         "cary grant"
       ],
-      "hint": "Petunjuk: bintang klasik kelahiran Inggris.",
-      "explanation": "Cary Grant dikenal karena memerankan Roger Thornhill dalam North by Northwest, C.K. Dexter Haven dalam The Philadelphia Story, dan John Robie dalam To Catch a Thief."
+      "hint": "Bintang kelahiran Bristol ini berawal sebagai akrobat sirkus keliling sebelum menjadi definisi pria elegan Hollywood.",
+      "explanation": "Komedi screwball dan thriller Hitchcock yang ia bintangi menunjukkan pesona ringan yang ternyata hasil kerja keras, bukan bakat alami semata.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1932
+      }
     },
     {
       "id": "GACT-0069",
@@ -1509,7 +1985,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan George Bailey dalam It's a Wonderful Life, fotografer dalam Rear Window, dan Scottie dalam Vertigo. Siapa dia?",
       "media": {
@@ -1520,8 +1998,13 @@
       "aliases": [
         "james stewart"
       ],
-      "hint": "Petunjuk: aktor Amerika era klasik.",
-      "explanation": "James Stewart dikenal karena memerankan George Bailey dalam It's a Wonderful Life, fotografer dalam Rear Window, dan Scottie dalam Vertigo."
+      "hint": "Aktor Amerika ini adalah pilot pengebom sungguhan di Perang Dunia II dan wajah pria biasa yang jujur di sinema klasik.",
+      "explanation": "Kerja samanya dengan Frank Capra dan Alfred Hitchcock menunjukkan dua sisi Amerika, dari idealisme kota kecil sampai obsesi gelap pascaperang.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1935
+      }
     },
     {
       "id": "GACT-0070",
@@ -1531,7 +2014,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Ilsa dalam Casablanca, Alicia dalam Notorious, dan Anna dalam Anastasia. Siapa dia?",
       "media": {
@@ -1542,8 +2027,13 @@
       "aliases": [
         "ingrid bergman"
       ],
-      "hint": "Petunjuk: aktris Swedia bintang era klasik.",
-      "explanation": "Ingrid Bergman dikenal karena memerankan Ilsa dalam Casablanca, Alicia dalam Notorious, dan Anna dalam Anastasia."
+      "hint": "Bintang Swedia ini debut di film negaranya pada 1935 dan berani meninggalkan Hollywood di puncak ketenaran demi film neorealis Italia.",
+      "explanation": "Keputusan kariernya yang kontroversial kini dibaca sebagai keberanian artistik, dan ia memenangkan Oscar terakhirnya di usia enam puluhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1935
+      }
     },
     {
       "id": "GACT-0071",
@@ -1553,7 +2043,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Cesira dalam Two Women, Filumena dalam Marriage Italian Style, dan peran dalam Yesterday, Today and Tomorrow. Siapa dia?",
       "media": {
@@ -1564,8 +2056,13 @@
       "aliases": [
         "sophia loren"
       ],
-      "hint": "Petunjuk: aktris legendaris Italia.",
-      "explanation": "Sophia Loren dikenal karena memerankan Cesira dalam Two Women, Filumena dalam Marriage Italian Style, dan peran dalam Yesterday, Today and Tomorrow."
+      "hint": "Bintang Italia ini tampil di film kecil pada 1950 dengan nama Sofia Lazzaro dan menjadi aktris asing pertama yang memenangkan Oscar aktor terbaik berbahasa non-Inggris.",
+      "explanation": "Ia adalah wajah Italia pascaperang bagi dunia, menggabungkan sensualitas bintang dengan peran rakyat jelata karya Vittorio De Sica.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1950
+      }
     },
     {
       "id": "GACT-0072",
@@ -1575,7 +2072,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan wartawan dalam La Dolce Vita, sutradara dalam 8½, dan Domenico dalam Marriage Italian Style. Siapa dia?",
       "media": {
@@ -1586,8 +2085,13 @@
       "aliases": [
         "marcello mastroianni"
       ],
-      "hint": "Petunjuk: aktor legendaris Italia.",
-      "explanation": "Marcello Mastroianni dikenal karena memerankan wartawan dalam La Dolce Vita, sutradara dalam 8½, dan Domenico dalam Marriage Italian Style."
+      "hint": "Aktor Italia ini muncul sebagai figuran tanpa kredit pada usia empat belas tahun dan menjadi wajah sinema Federico Fellini.",
+      "explanation": "Persona pria Latin yang lelah dan ironis darinya mendefinisikan sinema Eropa 1960-an, jauh dari stereotip kekasih Latin yang kaku.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1939
+      }
     },
     {
       "id": "GACT-0073",
@@ -1597,7 +2101,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Genevieve dalam The Umbrellas of Cherbourg, Severine dalam Belle de Jour, dan Marion dalam The Last Metro. Siapa dia?",
       "media": {
@@ -1608,8 +2114,13 @@
       "aliases": [
         "catherine deneuve"
       ],
-      "hint": "Petunjuk: aktris legendaris Prancis.",
-      "explanation": "Catherine Deneuve dikenal karena memerankan Genevieve dalam The Umbrellas of Cherbourg, Severine dalam Belle de Jour, dan Marion dalam The Last Metro."
+      "hint": "Aktris Prancis ini debut remaja pada 1957 dan menjadi wajah sinema Prancis dari musikal warna-warni sampai thriller erotis.",
+      "explanation": "Keanggunan dinginnya bekerja dengan sutradara dari Jacques Demy sampai Lars von Trier, menjadikannya duta budaya Prancis yang awet lintas generasi.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GACT-0074",
@@ -1619,7 +2130,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Maria Elena dalam Vicky Cristina Barcelona, Raimunda dalam Volver, dan Angelica dalam Pirates of the Caribbean: On Stranger Tides. Siapa dia?",
       "media": {
@@ -1631,8 +2144,13 @@
         "penelope cruz",
         "penélope cruz"
       ],
-      "hint": "Petunjuk: aktris Spanyol peraih Oscar.",
-      "explanation": "Penélope Cruz dikenal karena memerankan Maria Elena dalam Vicky Cristina Barcelona, Raimunda dalam Volver, dan Angelica dalam Pirates of the Caribbean: On Stranger Tides."
+      "hint": "Aktris Spanyol ini debut televisi remaja pada 1991 dan menjadi muse utama Pedro Almodovar di era modern.",
+      "explanation": "Ia menyeimbangkan film Spanyol auteur dengan Hollywood arus utama dan memenangkan Oscar, membuka jalan bagi aktris Spanyol di industri global.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1991
+      }
     },
     {
       "id": "GACT-0075",
@@ -1642,7 +2160,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Anton Chigurh dalam No Country for Old Men, Silva dalam Skyfall, dan Ramon dalam Biutiful. Siapa dia?",
       "media": {
@@ -1653,8 +2173,13 @@
       "aliases": [
         "javier bardem"
       ],
-      "hint": "Petunjuk: aktor Spanyol peraih Oscar.",
-      "explanation": "Javier Bardem dikenal karena memerankan Anton Chigurh dalam No Country for Old Men, Silva dalam Skyfall, dan Ramon dalam Biutiful."
+      "hint": "Aktor Spanyol dari keluarga aktor ini tampil di televisi pada usia lima tahun dan memenangkan Oscar sebagai pembunuh berambut aneh.",
+      "explanation": "Rentangnya dari penjahat dingin sampai ayah yang hancur menjadikannya aktor Spanyol paling dihormati di Hollywood, dengan akar teater keluarga yang kuat.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1974
+      }
     },
     {
       "id": "GACT-0076",
@@ -1664,7 +2189,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Zorro dalam The Mask of Zorro, pengisi suara Puss in Boots, dan sutradara dalam Pain and Glory. Siapa dia?",
       "media": {
@@ -1675,8 +2202,13 @@
       "aliases": [
         "antonio banderas"
       ],
-      "hint": "Petunjuk: aktor Spanyol yang menembus Hollywood.",
-      "explanation": "Antonio Banderas dikenal karena memerankan Zorro dalam The Mask of Zorro, pengisi suara Puss in Boots, dan sutradara dalam Pain and Glory."
+      "hint": "Aktor Spanyol ini debut lewat film Pedro Almodovar pada 1982 dan menjadi kekasih Latin Hollywood 1990-an.",
+      "explanation": "Kembalinya ke Almodovar di usia senja dengan peran autobiografis menunjukkan kedalaman di balik citra bintang laga dan romansa awalnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0077",
@@ -1686,7 +2218,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rose dalam Titanic, Hanna dalam The Reader, dan Clementine dalam Eternal Sunshine of the Spotless Mind. Siapa dia?",
       "media": {
@@ -1697,8 +2231,13 @@
       "aliases": [
         "kate winslet"
       ],
-      "hint": "Petunjuk: aktris Inggris peraih Oscar.",
-      "explanation": "Kate Winslet dikenal karena memerankan Rose dalam Titanic, Hanna dalam The Reader, dan Clementine dalam Eternal Sunshine of the Spotless Mind."
+      "hint": "Aktris Inggris ini debut televisi pada usia lima belas tahun dan menolak retouch foto majalah secara terbuka.",
+      "explanation": "Dari film bencana terbesar sampai serial detektif prestisius, ia menjaga reputasi akting serius sambil jadi suara soal citra tubuh perempuan.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1991
+      }
     },
     {
       "id": "GACT-0078",
@@ -1708,7 +2247,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Mia dalam La La Land, Bella dalam Poor Things, dan Olive dalam Easy A. Siapa dia?",
       "media": {
@@ -1719,8 +2260,13 @@
       "aliases": [
         "emma stone"
       ],
-      "hint": "Petunjuk: aktris Amerika peraih dua Oscar.",
-      "explanation": "Emma Stone dikenal karena memerankan Mia dalam La La Land, Bella dalam Poor Things, dan Olive dalam Easy A."
+      "hint": "Aktris Amerika ini debut televisi sebagai Laurie Partridge dan memenangkan dua Oscar sebelum usia empat puluh.",
+      "explanation": "Komedi improvisasinya yang khas berkembang menjadi peran dramatis eksentrik, dan ia kini juga produser yang memilih proyek berani.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GACT-0079",
@@ -1730,7 +2276,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Sebastian dalam La La Land, K dalam Blade Runner 2049, dan Ken dalam Barbie. Siapa dia?",
       "media": {
@@ -1741,8 +2289,13 @@
       "aliases": [
         "ryan gosling"
       ],
-      "hint": "Petunjuk: aktor Kanada bintang film era 2010-an.",
-      "explanation": "Ryan Gosling dikenal karena memerankan Sebastian dalam La La Land, K dalam Blade Runner 2049, dan Ken dalam Barbie."
+      "hint": "Aktor Kanada ini adalah Mouseketeer Disney pada 1993 bersama calon bintang pop, lalu jadi ikon film indie romantis.",
+      "explanation": "Ia menyeimbangkan film arthouse sunyi dengan blockbuster musikal dan komedi, menjaga misteri bintang lama di era media sosial.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1993
+      }
     },
     {
       "id": "GACT-0080",
@@ -1752,7 +2305,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Natasha Romanoff dalam Avengers, Charlotte dalam Lost in Translation, dan pengisi suara Samantha dalam Her. Siapa dia?",
       "media": {
@@ -1763,8 +2318,13 @@
       "aliases": [
         "scarlett johansson"
       ],
-      "hint": "Petunjuk: aktris Amerika bintang film Marvel.",
-      "explanation": "Scarlett Johansson dikenal karena memerankan Natasha Romanoff dalam Avengers, Charlotte dalam Lost in Translation, dan pengisi suara Samantha dalam Her."
+      "hint": "Aktris Amerika ini debut film sebagai anak kecil pada 1994 dan menjadi aktris dengan pendapatan box office tertinggi sepanjang masa.",
+      "explanation": "Ia menggabungkan film indie Sofia Coppola dengan waralaba superhero terbesar, dan perjuangan gajinya melawan studio jadi preseden industri.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1994
+      }
     },
     {
       "id": "GACT-0081",
@@ -1774,7 +2334,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Tony Stark dalam Iron Man, Sherlock Holmes dalam Sherlock Holmes, dan Lewis Strauss dalam Oppenheimer. Siapa dia?",
       "media": {
@@ -1785,8 +2347,13 @@
       "aliases": [
         "robert downey jr"
       ],
-      "hint": "Petunjuk: aktor Amerika pemeran pahlawan Marvel.",
-      "explanation": "Robert Downey Jr. dikenal karena memerankan Tony Stark dalam Iron Man, Sherlock Holmes dalam Sherlock Holmes, dan Lewis Strauss dalam Oppenheimer."
+      "hint": "Aktor Amerika ini debut film pada usia lima tahun di film ayahnya dan bangkit dari kehancuran karier karena narkoba menjadi bintang Marvel.",
+      "explanation": "Kebangkitannya adalah kisah penebusan paling terkenal di Hollywood modern, dan karismanya meluncurkan semesta sinematik terbesar dalam sejarah film.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1970
+      }
     },
     {
       "id": "GACT-0082",
@@ -1796,7 +2363,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Harley Quinn dalam Suicide Squad, Tonya Harding dalam I, Tonya, dan boneka ikonik dalam Barbie. Siapa dia?",
       "media": {
@@ -1807,8 +2376,13 @@
       "aliases": [
         "margot robbie"
       ],
-      "hint": "Petunjuk: aktris Australia bintang film era 2010-an.",
-      "explanation": "Margot Robbie dikenal karena memerankan Harley Quinn dalam Suicide Squad, Tonya Harding dalam I, Tonya, dan boneka ikonik dalam Barbie."
+      "hint": "Aktris Australia ini debut televisi pada 2008 di drama kriminal dan sinetron, lalu memproduseri film boneka terlaris.",
+      "explanation": "Perusahaannya mengubahnya dari bintang menjadi penguasa proyek, contoh baru aktris yang mengendalikan kekayaan intelektual blockbuster.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GACT-0083",
@@ -1818,7 +2392,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Elio dalam Call Me by Your Name, Paul Atreides dalam Dune, dan Willy Wonka dalam Wonka. Siapa dia?",
       "media": {
@@ -1830,8 +2406,13 @@
         "timothee chalamet",
         "timothée chalamet"
       ],
-      "hint": "Petunjuk: aktor muda Amerika-Prancis.",
-      "explanation": "Timothée Chalamet dikenal karena memerankan Elio dalam Call Me by Your Name, Paul Atreides dalam Dune, dan Willy Wonka dalam Wonka."
+      "hint": "Aktor Amerika-Prancis ini debut televisi remaja pada 2009 dan menjadi bintang film termuda generasinya dengan dua waralaba besar.",
+      "explanation": "Ia menghidupkan kembali model bintang film muda yang menjual tiket lewat film auteur dan blockbuster, sesuatu yang langka di era streaming.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GACT-0084",
@@ -1841,7 +2422,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Rue dalam serial Euphoria, MJ dalam Spider-Man, dan Chani dalam Dune. Siapa dia?",
       "media": {
@@ -1852,8 +2435,13 @@
       "aliases": [
         "zendaya"
       ],
-      "hint": "Petunjuk: aktris Amerika bintang serial dan film besar.",
-      "explanation": "Zendaya dikenal karena memerankan Rue dalam serial Euphoria, MJ dalam Spider-Man, dan Chani dalam Dune."
+      "hint": "Bintang Disney Channel ini menjadi aktris termuda yang memenangkan Emmy drama utama dan ikon mode generasinya.",
+      "explanation": "Transisinya dari bintang anak ke peran dewasa yang gelap dan produser menunjukkan kendali karier yang matang sejak usia sangat muda.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GACT-0085",
@@ -1863,7 +2451,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Amy March dalam Little Women, Dani dalam Midsommar, dan Yelena dalam Black Widow. Siapa dia?",
       "media": {
@@ -1874,8 +2464,13 @@
       "aliases": [
         "florence pugh"
       ],
-      "hint": "Petunjuk: aktris Inggris generasi muda.",
-      "explanation": "Florence Pugh dikenal karena memerankan Amy March dalam Little Women, Dani dalam Midsommar, dan Yelena dalam Black Widow."
+      "hint": "Aktris Inggris ini debut film pada 2014 dan terkenal dengan aksennya yang sempurna di peran Amerika maupun Eropa.",
+      "explanation": "Keberaniannya di horor folk, drama periode, dan film superhero menjadikannya salah satu aktris Inggris paling dicari di generasinya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GACT-0086",
@@ -1885,7 +2480,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Lady Bird dalam Lady Bird, Jo March dalam Little Women, dan Eilis dalam Brooklyn. Siapa dia?",
       "media": {
@@ -1896,8 +2493,13 @@
       "aliases": [
         "saoirse ronan"
       ],
-      "hint": "Petunjuk: aktris Irlandia-Amerika peraih nominasi Oscar.",
-      "explanation": "Saoirse Ronan dikenal karena memerankan Lady Bird dalam Lady Bird, Jo March dalam Little Women, dan Eilis dalam Brooklyn."
+      "hint": "Aktris Irlandia-Amerika ini debut televisi anak pada 2003 dan mengumpulkan nominasi Oscar sejak remaja.",
+      "explanation": "Ia adalah wajah film coming-of-age modern, dengan pilihan sutradara perempuan yang konsisten dan akting natural yang jarang terasa dibuat-buat.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GACT-0087",
@@ -1907,7 +2509,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Daniel Plainview dalam There Will Be Blood, Abraham Lincoln dalam Lincoln, dan Bill the Butcher dalam Gangs of New York. Siapa dia?",
       "media": {
@@ -1918,8 +2522,13 @@
       "aliases": [
         "daniel day lewis"
       ],
-      "hint": "Petunjuk: aktor Inggris peraih tiga Oscar pemeran utama.",
-      "explanation": "Daniel Day-Lewis dikenal karena memerankan Daniel Plainview dalam There Will Be Blood, Abraham Lincoln dalam Lincoln, dan Bill the Butcher dalam Gangs of New York."
+      "hint": "Aktor Inggris ini muncul tanpa kredit sebagai anak kecil pada 1971 dan terkenal hanya mengambil peran tiap beberapa tahun dengan persiapan total.",
+      "explanation": "Metode imersinya yang ekstrem menghasilkan tiga Oscar aktor terbaik, dan kelangkaan kemunculannya justru memperkuat legenda aktingnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
     },
     {
       "id": "GACT-0088",
@@ -1929,7 +2538,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Arthur Fleck dalam Joker, Commodus dalam Gladiator, dan Johnny Cash dalam Walk the Line. Siapa dia?",
       "media": {
@@ -1940,8 +2551,13 @@
       "aliases": [
         "joaquin phoenix"
       ],
-      "hint": "Petunjuk: aktor Amerika peraih Oscar.",
-      "explanation": "Joaquin Phoenix dikenal karena memerankan Arthur Fleck dalam Joker, Commodus dalam Gladiator, dan Johnny Cash dalam Walk the Line."
+      "hint": "Aktor kelahiran Puerto Riko ini debut televisi anak bersama kakaknya pada 1982 dan memenangkan Oscar sebagai badut Gotham.",
+      "explanation": "Pilihan perannya yang gelap dan tak terduga menjadikannya aktor karakter paling berani di Hollywood arus utama, jauh dari citra bintang anak awalnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0089",
@@ -1951,7 +2567,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Joker dalam The Dark Knight, Ennis dalam Brokeback Mountain, dan William Thatcher dalam A Knight's Tale. Siapa dia?",
       "media": {
@@ -1962,8 +2580,13 @@
       "aliases": [
         "heath ledger"
       ],
-      "hint": "Petunjuk: aktor Australia yang wafat muda.",
-      "explanation": "Heath Ledger dikenal karena memerankan Joker dalam The Dark Knight, Ennis dalam Brokeback Mountain, dan William Thatcher dalam A Knight's Tale."
+      "hint": "Aktor Australia ini debut televisi anak pada 1992 dan meninggal pada usia dua puluh delapan sebelum film terakhirnya dirilis.",
+      "explanation": "Penampilan penjahatnya yang anarkis mengubah standar film superhero dan kematiannya menjadikannya legenda tragis sinema modern.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1992
+      }
     },
     {
       "id": "GACT-0090",
@@ -1973,7 +2596,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Bruce Wayne dalam Batman Begins, Trevor dalam The Machinist, dan Dick Cheney dalam Vice. Siapa dia?",
       "media": {
@@ -1984,8 +2609,13 @@
       "aliases": [
         "christian bale"
       ],
-      "hint": "Petunjuk: aktor Inggris terkenal transformasi fisiknya.",
-      "explanation": "Christian Bale dikenal karena memerankan Bruce Wayne dalam Batman Begins, Trevor dalam The Machinist, dan Dick Cheney dalam Vice."
+      "hint": "Aktor Wales ini debut televisi pada 1986 dan terkenal mengubah berat badan puluhan kilogram antarperan.",
+      "explanation": "Transformasi fisiknya yang ekstrem dan aksen Amerika yang konsisten membuatnya sering dikira aktor Amerika, padahal ia bintang Inggris paling intens generasinya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1986
+      }
     },
     {
       "id": "GACT-0091",
@@ -1995,7 +2625,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Wolverine dalam X-Men, Jean Valjean dalam Les Miserables, dan P.T. Barnum dalam The Greatest Showman. Siapa dia?",
       "media": {
@@ -2006,8 +2638,13 @@
       "aliases": [
         "hugh jackman"
       ],
-      "hint": "Petunjuk: aktor Australia bintang musikal dan laga.",
-      "explanation": "Hugh Jackman dikenal karena memerankan Wolverine dalam X-Men, Jean Valjean dalam Les Miserables, dan P.T. Barnum dalam The Greatest Showman."
+      "hint": "Bintang Australia ini debut televisi pada 1995, berlatih tari dan teater musikal, dan memegang peran mutan bercakar selama dua dekade.",
+      "explanation": "Ia adalah contoh langka bintang laga yang juga penyanyi musikal kelas Broadway, dengan keramahan publik yang memperkuat daya tahan kariernya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 1995
+      }
     },
     {
       "id": "GACT-0092",
@@ -2017,7 +2654,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Neo dalam The Matrix, pembunuh bayaran dalam John Wick, dan Jack dalam Speed. Siapa dia?",
       "media": {
@@ -2028,8 +2667,13 @@
       "aliases": [
         "keanu reeves"
       ],
-      "hint": "Petunjuk: aktor Kanada bintang film laga.",
-      "explanation": "Keanu Reeves dikenal karena memerankan Neo dalam The Matrix, pembunuh bayaran dalam John Wick, dan Jack dalam Speed."
+      "hint": "Aktor kelahiran Beirut berdarah Hawaii dan Tionghoa ini debut televisi Kanada pada 1984 dan terkenal sangat rendah hati di luar layar.",
+      "explanation": "Dua waralaba laganya yang berjarak dua dekade menunjukkan daya tahan bintang yang langka, dan citra baiknya menjadi fenomena budaya internet.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GACT-0093",
@@ -2039,7 +2683,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan agen J dalam Men in Black, petinju dalam Ali, dan ayah tunawisma dalam The Pursuit of Happyness. Siapa dia?",
       "media": {
@@ -2050,8 +2696,13 @@
       "aliases": [
         "will smith"
       ],
-      "hint": "Petunjuk: aktor dan rapper Amerika.",
-      "explanation": "Will Smith dikenal karena memerankan agen J dalam Men in Black, petinju dalam Ali, dan ayah tunawisma dalam The Pursuit of Happyness."
+      "hint": "Rapper asal Philadelphia ini menjadi bintang sitkom pada 1990 dan raja box office musim panas Hollywood 1990-an.",
+      "explanation": "Ia membuktikan bintang kulit hitam bisa memimpin blockbuster global di semua genre, meski insiden Oscar 2022 mengubah citra publiknya secara drastis.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1990
+      }
     },
     {
       "id": "GACT-0094",
@@ -2061,7 +2712,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Jules dalam Pulp Fiction, Nick Fury dalam Avengers, dan Stephen dalam Django Unchained. Siapa dia?",
       "media": {
@@ -2072,8 +2725,13 @@
       "aliases": [
         "samuel l jackson"
       ],
-      "hint": "Petunjuk: aktor Amerika langganan film Quentin Tarantino.",
-      "explanation": "Samuel L. Jackson dikenal karena memerankan Jules dalam Pulp Fiction, Nick Fury dalam Avengers, dan Stephen dalam Django Unchained."
+      "hint": "Aktor Amerika ini debut film pada 1972, berjuang melawan kecanduan, dan menjadi aktor dengan pendapatan box office tertinggi sepanjang masa.",
+      "explanation": "Kolaborasinya dengan Quentin Tarantino dan kehadirannya di waralaba terbesar menjadikannya wajah sinema populer Amerika lintas tiga dekade.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1972
+      }
     },
     {
       "id": "GACT-0095",
@@ -2083,7 +2741,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Celie dalam The Color Purple, Oda Mae dalam Ghost, dan pengisi suara Shenzi dalam The Lion King. Siapa dia?",
       "media": {
@@ -2094,8 +2754,13 @@
       "aliases": [
         "whoopi goldberg"
       ],
-      "hint": "Petunjuk: aktris dan komedian Amerika peraih EGOT.",
-      "explanation": "Whoopi Goldberg dikenal karena memerankan Celie dalam The Color Purple, Oda Mae dalam Ghost, dan pengisi suara Shenzi dalam The Lion King."
+      "hint": "Komedian Amerika ini adalah salah satu dari sedikit seniman peraih EGOT dan terkenal dengan rambut gimbal serta tanpa alis.",
+      "explanation": "Dari stand-up solo sampai serial fiksi ilmiah, ia membuka jalan bagi komedian kulit hitam perempuan di Hollywood dan televisi Amerika.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GACT-0096",
@@ -2105,7 +2770,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Virgil Tibbs dalam In the Heat of the Night, guru dalam To Sir, with Love, dan Homer Smith dalam Lilies of the Field. Siapa dia?",
       "media": {
@@ -2116,8 +2783,13 @@
       "aliases": [
         "sidney poitier"
       ],
-      "hint": "Petunjuk: aktor Amerika pionir peraih Oscar.",
-      "explanation": "Sidney Poitier dikenal karena memerankan Virgil Tibbs dalam In the Heat of the Night, guru dalam To Sir, with Love, dan Homer Smith dalam Lilies of the Field."
+      "hint": "Aktor kelahiran Miami yang besar di Bahama ini adalah aktor kulit hitam pertama yang memenangkan Oscar aktor terbaik.",
+      "explanation": "Ia menembus batas ras Hollywood dengan martabat yang disengaja, lalu menjadi aktivis hak sipil dan duta yang dihormati sampai usia sembilan puluhan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1950
+      }
     },
     {
       "id": "GACT-0097",
@@ -2127,7 +2799,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Diana Prince dalam Wonder Woman, Gisele dalam Fast & Furious, dan Rachel dalam Heart of Stone. Siapa dia?",
       "media": {
@@ -2138,8 +2812,13 @@
       "aliases": [
         "gal gadot"
       ],
-      "hint": "Petunjuk: aktris Israel bintang film pahlawan super.",
-      "explanation": "Gal Gadot dikenal karena memerankan Diana Prince dalam Wonder Woman, Gisele dalam Fast & Furious, dan Rachel dalam Heart of Stone."
+      "hint": "Mantan Miss Israel dan tentara IDF ini debut televisi negaranya pada 2007 sebelum jadi pahlawan super perempuan paling ikonik.",
+      "explanation": "Kesuksesannya membuktikan film superhero perempuan bisa memimpin box office global, dan ia kini juga produser proyek arus utama.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GACT-0098",
@@ -2149,7 +2828,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan dewa petir dalam Thor, pemburu dalam Snow White and the Huntsman, dan Tyler Rake dalam Extraction. Siapa dia?",
       "media": {
@@ -2160,8 +2841,13 @@
       "aliases": [
         "chris hemsworth"
       ],
-      "hint": "Petunjuk: aktor Australia bintang film Marvel.",
-      "explanation": "Chris Hemsworth dikenal karena memerankan dewa petir dalam Thor, pemburu dalam Snow White and the Huntsman, dan Tyler Rake dalam Extraction."
+      "hint": "Aktor Australia ini debut televisi remaja pada 2002 sebagai Raja Arthur dan sinetron, sebelum jadi dewa petir Marvel.",
+      "explanation": "Komedi fisiknya yang tak terduga memperpanjang umur waralaba superheronya, dan ia membangun merek kebugaran global di luar film.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GACT-0099",
@@ -2171,7 +2857,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Patsey dalam 12 Years a Slave, Nakia dalam Black Panther, dan Adelaide dalam Us. Siapa dia?",
       "media": {
@@ -2182,8 +2870,13 @@
       "aliases": [
         "lupita nyong o"
       ],
-      "hint": "Petunjuk: aktris Kenya-Meksiko peraih Oscar.",
-      "explanation": "Lupita Nyong'o dikenal karena memerankan Patsey dalam 12 Years a Slave, Nakia dalam Black Panther, dan Adelaide dalam Us."
+      "hint": "Aktris Kenya-Meksiko ini debut akting di film pendek 2008 dan memenangkan Oscar dari film fitur pertamanya.",
+      "explanation": "Pilihan peran dan gaya karpet merahnya menjadikannya ikon budaya Afrika modern, dengan kerja penulisan anak yang memperluas pengaruhnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GACT-0100",
@@ -2193,7 +2886,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "both",
+        "modern"
       ],
       "prompt": "Pemeran ini dikenal karena memerankan Joel dalam serial The Last of Us, Mandalorian dalam The Mandalorian, dan Oberyn dalam Game of Thrones. Siapa dia?",
       "media": {
@@ -2204,8 +2899,1480 @@
       "aliases": [
         "pedro pascal"
       ],
-      "hint": "Petunjuk: aktor Chili-Amerika bintang serial populer.",
-      "explanation": "Pedro Pascal dikenal karena memerankan Joel dalam serial The Last of Us, Mandalorian dalam The Mandalorian, dan Oberyn dalam Game of Thrones."
+      "hint": "Aktor kelahiran Santiago ini bertahun-tahun jadi pemeran tamu televisi Amerika sejak 1999 sebelum melejit di usia akhir tiga puluhan.",
+      "explanation": "Kesuksesannya yang telat di serial prestisius menjadikannya wajah ayah pelindung era streaming dan contoh ketekunan aktor imigran di Hollywood.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GACT-0101",
+      "no": 101,
+      "concept": "actor:rano-karno",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Doel dalam Si Doel Anak Sekolahan, Galih dalam Gita Cinta dari SMA, dan Giyon dalam Taksi. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Rano Karno",
+      "aliases": [
+        "rano karno"
+      ],
+      "hint": "Ia putra aktor Sukarno M. Noor dan belakangan juga dikenal sebagai politikus di Banten.",
+      "explanation": "Kariernya sejak aktor cilik menjadikannya salah satu wajah paling melekat pada sinema dan televisi Indonesia, terutama lewat karakter Betawi yang ia mainkan selama puluhan tahun.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1971
+      }
+    },
+    {
+      "id": "GACT-0102",
+      "no": 102,
+      "concept": "actor:deddy-mizwar",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal lewat film Nagabonar, film Opera Jakarta, dan serial Para Pencari Tuhan. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Deddy Mizwar",
+      "aliases": [
+        "deddy mizwar"
+      ],
+      "hint": "Ia pernah menjabat Wakil Gubernur Jawa Barat di sela karier aktingnya yang panjang.",
+      "explanation": "Ia termasuk aktor Indonesia paling dihormati, dengan deretan Piala Citra dan peran yang membentang dari drama layar lebar sampai serial religi televisi.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1974
+      }
+    },
+    {
+      "id": "GACT-0103",
+      "no": 103,
+      "concept": "actor:bruce-lee",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Kato dalam serial The Green Hornet, Tang Lung dalam The Way of the Dragon, dan Lee dalam Enter the Dragon. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Bruce Lee",
+      "aliases": [
+        "bruce lee",
+        "lee jun-fan"
+      ],
+      "hint": "Ia mendirikan aliran bela diri Jeet Kune Do dan meninggal muda pada 1973.",
+      "explanation": "Ia mengubah film bela diri menjadi fenomena global dan membuka jalan bagi bintang aksi Asia di Hollywood, meski karier dewasanya sangat singkat.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1941
+      }
+    },
+    {
+      "id": "GACT-0104",
+      "no": 104,
+      "concept": "actor:andy-lau",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Yang Guo dalam serial The Return of the Condor Heroes, Knife dalam God of Gamblers, dan Lau Kin-ming dalam Infernal Affairs. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Andy Lau",
+      "aliases": [
+        "andy lau",
+        "lau tak-wah"
+      ],
+      "hint": "Ia salah satu dari Empat Raja Langit musik pop Kantonis Hong Kong.",
+      "explanation": "Ia bertahan sebagai bintang papan atas Hong Kong selama lebih dari empat dekade, menyeimbangkan karier akting film dan televisi dengan karier menyanyi yang besar.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1981
+      }
+    },
+    {
+      "id": "GACT-0105",
+      "no": 105,
+      "concept": "actor:kamal-haasan",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Velu dalam Nayakan, Saket Ram dalam Hey Ram, dan Senapathy dalam Indian. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kamal Haasan",
+      "aliases": [
+        "kamal haasan",
+        "kamal hassan"
+      ],
+      "hint": "Kariernya melintasi sinema Tamil, Hindi, Telugu, Malayalam, dan Kannada sejak ia masih aktor cilik.",
+      "explanation": "Ia dikenal sebagai aktor India yang berani mengambil peran eksperimental, termasuk memainkan banyak karakter sekaligus dalam satu film.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1960
+      }
+    },
+    {
+      "id": "GACT-0106",
+      "no": 106,
+      "concept": "actor:sean-connery",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai James Bond dalam Dr. No, Jim Malone dalam The Untouchables, dan Henry Jones dalam Indiana Jones and the Last Crusade. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Sean Connery",
+      "aliases": [
+        "sean connery"
+      ],
+      "hint": "Aktor Skotlandia ini adalah pemeran pertama agen 007 di film layar lebar resmi.",
+      "explanation": "Ia membentuk citra mata-mata Inggris di layar dan tetap jadi bintang utama selama empat dekade, dari film aksi sampai drama peraih Oscar.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1956
+      }
+    },
+    {
+      "id": "GACT-0107",
+      "no": 107,
+      "concept": "actor:clint-eastwood",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Rowdy Yates dalam serial Rawhide, Pria Tanpa Nama dalam trilogi Dolar, dan Harry Callahan dalam Dirty Harry. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Clint Eastwood",
+      "aliases": [
+        "clint eastwood"
+      ],
+      "hint": "Di usia lanjut ia memenangkan Oscar sebagai sutradara lewat Unforgiven dan Million Dollar Baby.",
+      "explanation": "Ia membentuk arketipe koboi dan polisi keras Hollywood, lalu membangun karier penyutradaraan yang sama berpengaruhnya.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1955
+      }
+    },
+    {
+      "id": "GACT-0108",
+      "no": 108,
+      "concept": "actor:judi-dench",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai M dalam film-film James Bond, Ratu Victoria dalam Mrs Brown, dan Jean Pargetter dalam serial As Time Goes By. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Judi Dench",
+      "aliases": [
+        "judi dench"
+      ],
+      "hint": "Ia memenangkan Oscar lewat penampilan sangat singkat sebagai Ratu Elizabeth I dalam Shakespeare in Love.",
+      "explanation": "Ia salah satu aktris Inggris paling dihormati, dengan karier panggung Shakespeare yang berjalan seiring kesuksesan film dan televisinya.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1959
+      }
+    },
+    {
+      "id": "GACT-0109",
+      "no": 109,
+      "concept": "actor:robin-williams",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Mork dalam serial Mork & Mindy, John Keating dalam Dead Poets Society, dan pengisi suara Genie dalam Aladdin. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Robin Williams",
+      "aliases": [
+        "robin williams"
+      ],
+      "hint": "Ia memenangkan Oscar lewat peran terapis dalam Good Will Hunting.",
+      "explanation": "Energi improvisasi komedinya dan kemampuan beralih ke drama serius menjadikannya salah satu penghibur paling dicintai generasinya.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1977
+      }
+    },
+    {
+      "id": "GACT-0110",
+      "no": 110,
+      "concept": "actor:mieke-wijaya",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Nana dalam Tiga Dara, pemeran utama Gadis Kerudung Putih, dan ibu dalam Ayat-Ayat Cinta. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Mieke Wijaya",
+      "aliases": [
+        "mieke wijaya",
+        "mieke widjaja"
+      ],
+      "hint": "Ia memenangkan tiga Piala Citra sepanjang karier filmnya yang membentang lebih dari lima dekade.",
+      "explanation": "Ia bintang besar era awal sinema Indonesia yang tetap aktif sampai usia lanjut, menghubungkan generasi Perfini dengan penonton masa kini.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1955
+      }
+    },
+    {
+      "id": "GACT-0111",
+      "no": 111,
+      "concept": "actor:chitra-dewi",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal lewat Tamu Agung, sebagai Nunung dalam Tiga Dara, dan lewat Pedjuang. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Chitra Dewi",
+      "aliases": [
+        "chitra dewi"
+      ],
+      "hint": "Ia mendirikan perusahaan filmnya sendiri dan termasuk aktris Indonesia awal yang beralih menyutradarai.",
+      "explanation": "Ia wajah penting sinema Indonesia era 1950-an dan pelopor perempuan di belakang kamera pada masanya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1955
+      }
+    },
+    {
+      "id": "GACT-0112",
+      "no": 112,
+      "concept": "actor:setsuko-hara",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Noriko dalam Late Spring, Noriko dalam Tokyo Story, dan Akiko dalam Late Autumn. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Setsuko Hara",
+      "aliases": [
+        "setsuko hara"
+      ],
+      "hint": "Ia pensiun dari layar pada awal 1960-an dan nyaris tak pernah tampil di publik sesudahnya.",
+      "explanation": "Kolaborasinya dengan sutradara Yasujiro Ozu menghasilkan beberapa potret keluarga Jepang paling dikagumi dalam sejarah film.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1935
+      }
+    },
+    {
+      "id": "GACT-0113",
+      "no": 113,
+      "concept": "actor:sridevi",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Seema dalam Mr. India, Chandni dalam Chandni, dan Shashi dalam English Vinglish. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Sridevi",
+      "aliases": [
+        "sridevi"
+      ],
+      "hint": "Ia debut sebagai aktris cilik pada usia empat tahun dan berkarya dalam lima bahasa film India.",
+      "explanation": "Ia termasuk bintang perempuan terbesar sinema India, memadukan kemampuan tari, komedi, dan drama selama lebih dari lima dekade.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1967
+      }
+    },
+    {
+      "id": "GACT-0114",
+      "no": 114,
+      "concept": "actor:soumitra-chatterjee",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Apu dalam Apur Sansar, Amal dalam Charulata, dan Feluda dalam Sonar Kella. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Soumitra Chatterjee",
+      "aliases": [
+        "soumitra chatterjee"
+      ],
+      "hint": "Ia kolaborator paling setia sutradara Satyajit Ray, tampil dalam empat belas filmnya.",
+      "explanation": "Ia ikon sinema Bengali yang kariernya membentang dari era Ray sampai abad ke-21 tanpa kehilangan wibawa artistik.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1959
+      }
+    },
+    {
+      "id": "GACT-0115",
+      "no": 115,
+      "concept": "actor:bette-davis",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Julie dalam Jezebel, Margo Channing dalam All About Eve, dan Baby Jane dalam What Ever Happened to Baby Jane?. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Bette Davis",
+      "aliases": [
+        "bette davis"
+      ],
+      "hint": "Matanya yang besar diabadikan dalam lagu pop Kim Carnes tahun 1981.",
+      "explanation": "Ia mendefinisikan peran perempuan kuat dan rumit di Hollywood era studio, dengan dua Oscar Aktris Terbaik.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1931
+      }
+    },
+    {
+      "id": "GACT-0116",
+      "no": 116,
+      "concept": "actor:marlon-brando",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Stanley Kowalski dalam A Streetcar Named Desire, Terry Malloy dalam On the Waterfront, dan Vito Corleone dalam The Godfather. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Marlon Brando",
+      "aliases": [
+        "marlon brando"
+      ],
+      "hint": "Ia menolak Oscar untuk peran mafianya pada 1973 sebagai protes atas perlakuan Hollywood terhadap penduduk asli Amerika.",
+      "explanation": "Gaya akting metodenya yang natural mengubah standar permainan aktor film Amerika untuk generasi sesudahnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1949
+      }
+    },
+    {
+      "id": "GACT-0117",
+      "no": 117,
+      "concept": "actor:elizabeth-taylor",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Velvet Brown dalam National Velvet, Maggie dalam Cat on a Hot Tin Roof, dan Cleopatra dalam Cleopatra. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Elizabeth Taylor",
+      "aliases": [
+        "elizabeth taylor",
+        "liz taylor"
+      ],
+      "hint": "Ia terkenal bermata violet dan menjadi aktivis besar penggalangan dana AIDS di akhir hidupnya.",
+      "explanation": "Ia bintang cilik yang berhasil jadi bintang dewasa papan atas, dengan dua Oscar dan ketenaran global yang bertahan puluhan tahun.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1942
+      }
+    },
+    {
+      "id": "GACT-0118",
+      "no": 118,
+      "concept": "actor:nani-widjaja",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal lewat serial Gara-Gara, sebagai Emak dalam Bajaj Bajuri, dan lewat Tukang Bubur Naik Haji. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Nani Widjaja",
+      "aliases": [
+        "nani widjaja",
+        "nani wijaya"
+      ],
+      "hint": "Ia memenangkan dua Piala Citra sebagai pemeran pendukung sebelum jadi wajah sinetron yang sangat akrab.",
+      "explanation": "Kariernya menghubungkan film Indonesia era 1960-an dengan sinetron populer, menjadikannya sosok ibu dan nenek paling dikenal di layar kaca.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1960
+      }
+    },
+    {
+      "id": "GACT-0119",
+      "no": 119,
+      "concept": "actor:kim-hye-ja",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal lewat serial Country Diaries, serial What Is Love?, dan serial The Light in Your Eyes. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kim Hye-ja",
+      "aliases": [
+        "kim hye-ja",
+        "kim hye ja"
+      ],
+      "hint": "Ia memerankan ibu yang gigih membela anaknya dalam film Mother karya Bong Joon-ho.",
+      "explanation": "Ia disebut ibu bangsa Korea Selatan karena peran-peran keibuannya di televisi selama lebih dari lima dekade.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1963
+      }
+    },
+    {
+      "id": "GACT-0120",
+      "no": 120,
+      "concept": "actor:takuya-kimura",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Sena dalam Long Vacation, Teppei dalam Love Generation, dan Kohei Kuryu dalam Hero. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Takuya Kimura",
+      "aliases": [
+        "takuya kimura",
+        "kimutaku"
+      ],
+      "hint": "Ia anggota grup idola SMAP dan termasuk bintang televisi Jepang paling populer era 1990-an.",
+      "explanation": "Serial-serialnya pada 1990-an mencetak rating tertinggi dalam sejarah televisi Jepang dan membentuk budaya drama Asia.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GACT-0121",
+      "no": 121,
+      "concept": "actor:lucille-ball",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Lucy Ricardo dalam I Love Lucy, Lucy Carmichael dalam The Lucy Show, dan Lucy Carter dalam Here's Lucy. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Lucille Ball",
+      "aliases": [
+        "lucille ball"
+      ],
+      "hint": "Bersama suaminya Desi Arnaz ia mendirikan studio Desilu yang memproduksi Star Trek dan Mission: Impossible.",
+      "explanation": "Ia pelopor komedi situasi televisi dan salah satu perempuan pertama yang memimpin studio televisi besar di Amerika.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1933
+      }
+    },
+    {
+      "id": "GACT-0122",
+      "no": 122,
+      "concept": "actor:betty-white",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Sue Ann Nivens dalam The Mary Tyler Moore Show, Rose Nylund dalam The Golden Girls, dan Elka Ostrovsky dalam Hot in Cleveland. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Betty White",
+      "aliases": [
+        "betty white"
+      ],
+      "hint": "Karier televisinya membentang lebih dari delapan dekade, dari era eksperimental TV sampai usia 99 tahun.",
+      "explanation": "Ia termasuk penghibur televisi Amerika paling awet, tetap populer di sitkom sampai dekade terakhir hidupnya.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1939
+      }
+    },
+    {
+      "id": "GACT-0123",
+      "no": 123,
+      "concept": "actor:william-shatner",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai James T. Kirk dalam Star Trek, T.J. Hooker dalam T.J. Hooker, dan Denny Crane dalam Boston Legal. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "William Shatner",
+      "aliases": [
+        "william shatner"
+      ],
+      "hint": "Pada 2021 ia terbang ke tepi luar angkasa dengan roket Blue Origin pada usia 90 tahun.",
+      "explanation": "Peran kapten kapal luar angkasanya jadi ikon fiksi ilmiah, dan ia berhasil bangkit lagi sebagai bintang komedi hukum di usia lanjut.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1951
+      }
+    },
+    {
+      "id": "GACT-0124",
+      "no": 124,
+      "concept": "actor:courteney-cox",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Lauren Miller dalam Family Ties, Monica Geller dalam Friends, dan Jules Cobb dalam Cougar Town. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Courteney Cox",
+      "aliases": [
+        "courteney cox"
+      ],
+      "hint": "Ia juga memerankan reporter Gale Weathers dalam waralaba film horor Scream.",
+      "explanation": "Ia salah satu wajah sitkom Amerika paling dikenal berkat satu dekade memerankan koki yang perfeksionis di New York.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1984
+      }
+    },
+    {
+      "id": "GACT-0125",
+      "no": 125,
+      "concept": "actor:angela-lansbury",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "classic"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Jessica Fletcher dalam Murder, She Wrote, pengisi suara Mrs. Potts dalam Beauty and the Beast, dan Eleanor Iselin dalam The Manchurian Candidate. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Angela Lansbury",
+      "aliases": [
+        "angela lansbury"
+      ],
+      "hint": "Ia menerima Oscar kehormatan setelah karier layar yang membentang hampir delapan dekade.",
+      "explanation": "Ia beralih mulus dari film noir dan musikal Broadway menjadi detektif televisi paling dicintai pada usia enam puluhan.",
+      "cinema": {
+        "medium": "both",
+        "era": "classic",
+        "year": 1944
+      }
+    },
+    {
+      "id": "GACT-0126",
+      "no": 126,
+      "concept": "actor:abimana-aryasatya",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Dono dalam Warkop DKI Reborn, Sancaka dalam Gundala, dan Alex dalam serial Serigala Terakhir. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Abimana Aryasatya",
+      "aliases": [
+        "abimana aryasatya"
+      ],
+      "hint": "Ia memulai karier dengan nama Robertino sebelum berganti nama panggung pada 2011.",
+      "explanation": "Kebangkitan kariernya pada 2010-an menjadikannya salah satu aktor utama film Indonesia, dari komedi populer sampai pahlawan super lokal.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GACT-0127",
+      "no": 127,
+      "concept": "actor:arifin-putra",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Daniel dalam serial Kisah Kasih di Sekolah, Adam dalam Rumah Dara, dan Uco dalam The Raid 2. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Arifin Putra",
+      "aliases": [
+        "arifin putra"
+      ],
+      "hint": "Ia berdarah campuran Indonesia dan Jerman dan sempat tampil dalam serial HBO Asia Halfworlds.",
+      "explanation": "Ia bertransformasi dari idola sinetron remaja menjadi aktor karakter yang dipercaya film aksi dan horor Indonesia berkelas internasional.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GACT-0128",
+      "no": 128,
+      "concept": "actor:kim-tae-ri",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Sook-hee dalam The Handmaiden, Go Ae-shin dalam serial Mr. Sunshine, dan Na Hee-do dalam serial Twenty-Five Twenty-One. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kim Tae-ri",
+      "aliases": [
+        "kim tae-ri",
+        "kim tae ri"
+      ],
+      "hint": "Debut film panjangnya langsung dalam karya Park Chan-wook yang tayang perdana di Cannes.",
+      "explanation": "Ia termasuk aktris Korea generasi baru paling dipuji karena memilih peran film dan drama yang beragam sejak awal karier.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2015
+      }
+    },
+    {
+      "id": "GACT-0129",
+      "no": 129,
+      "concept": "actor:park-seo-joon",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Lee Young-joon dalam serial What's Wrong with Secretary Kim, Park Sae-ro-yi dalam serial Itaewon Class, dan Yan dalam film The Marvels. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Park Seo-joon",
+      "aliases": [
+        "park seo-joon",
+        "park seo jun"
+      ],
+      "hint": "Ia tampil sebagai cameo bernama Min-hyuk dalam film Parasite.",
+      "explanation": "Ia salah satu aktor Korea paling laris di drama romantis dan aksi, dengan penonton besar di seluruh Asia.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GACT-0130",
+      "no": 130,
+      "concept": "actor:samantha-ruth-prabhu",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Jessie dalam Ye Maaya Chesave, Raji dalam serial The Family Man, dan Nadia dalam serial Citadel: Honey Bunny. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Samantha Ruth Prabhu",
+      "aliases": [
+        "samantha ruth prabhu",
+        "samantha"
+      ],
+      "hint": "Ia bintang besar sinema Telugu dan Tamil yang terbuka soal perjuangannya melawan penyakit autoimun.",
+      "explanation": "Ia menyeimbangkan status bintang film India selatan dengan peran serial aksi berbahasa Hindi yang memperluas penontonnya.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GACT-0131",
+      "no": 131,
+      "concept": "actor:daniel-craig",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai James Bond dalam Casino Royale, Benoit Blanc dalam Knives Out, dan Geordie dalam serial Our Friends in the North. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Daniel Craig",
+      "aliases": [
+        "daniel craig"
+      ],
+      "hint": "Ia memerankan agen 007 dalam lima film sebelum pensiun dari peran itu lewat No Time to Die.",
+      "explanation": "Ia memperbarui citra mata-mata Inggris jadi lebih kasar dan emosional, lalu menemukan waralaba baru sebagai detektif eksentrik.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1992
+      }
+    },
+    {
+      "id": "GACT-0132",
+      "no": 132,
+      "concept": "actor:bryan-cranston",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Hal dalam serial Malcolm in the Middle, Walter White dalam serial Breaking Bad, dan Jack O'Donnell dalam film Argo. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Bryan Cranston",
+      "aliases": [
+        "bryan cranston"
+      ],
+      "hint": "Ia memenangkan empat Emmy Aktor Utama Drama untuk peran guru kimia yang jadi raja narkoba.",
+      "explanation": "Transformasinya dari komedian sitkom menjadi antihero televisi paling terkenal menunjukkan rentang akting yang langka.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 1980
+      }
+    },
+    {
+      "id": "GACT-0133",
+      "no": 133,
+      "concept": "actor:olivia-colman",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Sophie dalam serial Peep Show, Ratu Anne dalam film The Favourite, dan Ratu Elizabeth II dalam serial The Crown. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Olivia Colman",
+      "aliases": [
+        "olivia colman"
+      ],
+      "hint": "Ia memenangkan Oscar untuk peran ratu Inggris abad ke-18 yang rapuh dan manipulatif.",
+      "explanation": "Ia beralih dari komedi sketsa Inggris menjadi salah satu aktris karakter paling dicari di film dan televisi dunia.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2000
+      }
+    },
+    {
+      "id": "GACT-0134",
+      "no": 134,
+      "concept": "actor:anya-taylor-joy",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "both",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Thomasin dalam film The Witch, Beth Harmon dalam serial The Queen's Gambit, dan Furiosa dalam film Furiosa: A Mad Max Saga. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Anya Taylor-Joy",
+      "aliases": [
+        "anya taylor-joy",
+        "anya taylor joy"
+      ],
+      "hint": "Ia lahir di Miami, besar di Argentina dan London, dan fasih berbahasa Spanyol.",
+      "explanation": "Peran pecatur jeniusnya menjadikannya bintang global, melanjutkan reputasi yang dibangun lewat film horor dan drama periode.",
+      "cinema": {
+        "medium": "both",
+        "era": "modern",
+        "year": 2014
+      }
+    },
+    {
+      "id": "GACT-0135",
+      "no": 135,
+      "concept": "actor:yayan-ruhian",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Eric dalam Merantau, Mad Dog dalam The Raid, dan Shinobi dalam John Wick: Chapter 3. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Yayan Ruhian",
+      "aliases": [
+        "yayan ruhian"
+      ],
+      "hint": "Ia pesilat yang juga merancang koreografi laga untuk film-film aksi Indonesia yang mendunia.",
+      "explanation": "Ia membawa pencak silat ke panggung film aksi global, dari Jakarta sampai waralaba Hollywood.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GACT-0136",
+      "no": 136,
+      "concept": "actor:prisia-nasution",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Srintil dalam Sang Penari, Butet Manurung dalam Sokola Rimba, dan Iriana dalam Jokowi. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Prisia Nasution",
+      "aliases": [
+        "prisia nasution"
+      ],
+      "hint": "Ia pernah menekuni pencak silat dan memenangkan Piala Citra untuk peran utama pertamanya.",
+      "explanation": "Ia dikenal memilih peran perempuan Indonesia yang kuat dan berakar pada kisah nyata maupun sastra.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GACT-0137",
+      "no": 137,
+      "concept": "actor:laura-basuki",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Delia dalam 3 Hati Dua Dunia, Satu Cinta, Hanum dalam Republik Twitter, dan Nana dalam Before, Now & Then. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Laura Basuki",
+      "aliases": [
+        "laura basuki"
+      ],
+      "hint": "Ia memenangkan Silver Bear Berlinale untuk penampilan pendukung dalam film Kamila Andini.",
+      "explanation": "Ia termasuk aktris Indonesia paling diakui festival internasional, dengan peran-peran tenang yang kuat.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GACT-0138",
+      "no": 138,
+      "concept": "actor:ranveer-singh",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Bittoo dalam Band Baaja Baaraat, Alauddin Khilji dalam Padmaavat, dan Murad dalam Gully Boy. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Ranveer Singh",
+      "aliases": [
+        "ranveer singh"
+      ],
+      "hint": "Energi panggung dan gaya busananya yang mencolok jadi ciri khas bintang Bollywood ini.",
+      "explanation": "Ia termasuk aktor Hindi generasi baru paling serbaguna, bergeser dari komedi romantis ke penjahat sejarah dan rapper jalanan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GACT-0139",
+      "no": 139,
+      "concept": "actor:fahadh-faasil",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Mahesh dalam Maheshinte Prathikaaram, Prasad dalam Thondimuthalum Driksakshiyum, dan Bhanwar Singh dalam Pushpa. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Fahadh Faasil",
+      "aliases": [
+        "fahadh faasil"
+      ],
+      "hint": "Ia wajah utama kebangkitan sinema Malayalam modern dan putra sutradara Fazil.",
+      "explanation": "Permainannya yang halus dan tak terduga menjadikannya aktor paling dipuji dari industri film Malayalam masa kini.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
+    },
+    {
+      "id": "GACT-0140",
+      "no": 140,
+      "concept": "actor:suzu-hirose",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Suzu Asano dalam Our Little Sister, Chihaya Ayase dalam Chihayafuru, dan Kaori Miyazono dalam Your Lie in April. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Suzu Hirose",
+      "aliases": [
+        "suzu hirose",
+        "hirose suzu"
+      ],
+      "hint": "Ia memulai karier sebagai model majalah Seventeen Jepang bersama kakaknya, Alice.",
+      "explanation": "Ia termasuk aktris muda Jepang paling dikenal, membintangi adaptasi manga dan drama keluarga karya Kore-eda.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
+    },
+    {
+      "id": "GACT-0141",
+      "no": 141,
+      "concept": "actor:tom-holland",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Lucas dalam The Impossible, Peter Parker dalam Spider-Man: Homecoming, dan Nathan Drake dalam Uncharted. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Tom Holland",
+      "aliases": [
+        "tom holland"
+      ],
+      "hint": "Ia memulai karier panggung sebagai Billy Elliot dalam musikal West End saat masih anak-anak.",
+      "explanation": "Ia menjadi wajah pahlawan super remaja paling populer di dunia setelah debut dramatis sebagai korban tsunami.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
+    },
+    {
+      "id": "GACT-0142",
+      "no": 142,
+      "concept": "actor:barry-keoghan",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Martin dalam The Killing of a Sacred Deer, Dominic dalam The Banshees of Inisherin, dan Oliver dalam Saltburn. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Barry Keoghan",
+      "aliases": [
+        "barry keoghan"
+      ],
+      "hint": "Aktor Irlandia ini tumbuh dalam pengasuhan keluarga asuh di Dublin sebelum ditemukan lewat audisi terbuka.",
+      "explanation": "Ia dikenal memerankan karakter mengganggu dan tak terduga, membawanya dari film independen ke nominasi Oscar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GACT-0143",
+      "no": 143,
+      "concept": "actor:natasha-wilona",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Cherry dalam Yang Masih di Bawah Umur, Reva dalam Anak Jalanan, dan Laras dalam Siapa Takut Jatuh Cinta. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Natasha Wilona",
+      "aliases": [
+        "natasha wilona"
+      ],
+      "hint": "Ia debut layar sebagai Reina kecil dalam film Summer Breeze sebelum jadi bintang sinetron remaja.",
+      "explanation": "Ia termasuk aktris sinetron Indonesia paling populer generasinya, memimpin sederet serial remaja berating tinggi.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GACT-0144",
+      "no": 144,
+      "concept": "actor:iu",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Kim Pil-sook dalam Dream High, Jang Man-wol dalam Hotel del Luna, dan Oh Ae-sun dalam When Life Gives You Tangerines. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "IU",
+      "aliases": [
+        "iu",
+        "lee ji-eun",
+        "lee jieun"
+      ],
+      "hint": "Ia penyanyi-penulis lagu Korea yang albumnya berulang kali memuncaki tangga lagu negaranya.",
+      "explanation": "Ia menyeimbangkan karier musik papan atas Korea dengan peran drama yang makin diakui kritikus.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GACT-0145",
+      "no": 145,
+      "concept": "actor:kim-soo-hyun",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Song Sam-dong dalam Dream High, Do Min-joon dalam My Love from the Star, dan Baek Hyun-woo dalam Queen of Tears. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kim Soo-hyun",
+      "aliases": [
+        "kim soo-hyun",
+        "kim soo hyun"
+      ],
+      "hint": "Peran alien profesornya memicu demam drama Korea besar di Tiongkok pada 2014.",
+      "explanation": "Ia termasuk aktor televisi Korea dengan bayaran dan rating tertinggi, memimpin hit di setiap dekade kariernya.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2007
+      }
+    },
+    {
+      "id": "GACT-0146",
+      "no": 146,
+      "concept": "actor:song-hye-kyo",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Yoon Eun-seo dalam Autumn in My Heart, Kang Mo-yeon dalam Descendants of the Sun, dan Moon Dong-eun dalam The Glory. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Song Hye-kyo",
+      "aliases": [
+        "song hye-kyo",
+        "song hye kyo"
+      ],
+      "hint": "Ia masuk dunia hiburan setelah memenangkan kontes model seragam sekolah pada usia empat belas tahun.",
+      "explanation": "Ia wajah gelombang Korea sejak awal 2000-an yang tetap memimpin drama hit dua dekade kemudian.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 1996
+      }
+    },
+    {
+      "id": "GACT-0147",
+      "no": 147,
+      "concept": "actor:millie-bobby-brown",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Eleven dalam Stranger Things, Madison dalam Intruders, dan Alice muda dalam Once Upon a Time in Wonderland. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Millie Bobby Brown",
+      "aliases": [
+        "millie bobby brown"
+      ],
+      "hint": "Ia juga membintangi film Enola Holmes sebagai detektif remaja adik Sherlock Holmes.",
+      "explanation": "Peran gadis berkekuatan psikisnya menjadikannya salah satu bintang anak paling terkenal di era streaming.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2013
+      }
+    },
+    {
+      "id": "GACT-0148",
+      "no": 148,
+      "concept": "actor:jenna-ortega",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Jane muda dalam Jane the Virgin, Harley Diaz dalam Stuck in the Middle, dan Wednesday Addams dalam Wednesday. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Jenna Ortega",
+      "aliases": [
+        "jenna ortega"
+      ],
+      "hint": "Tarian solonya dalam serial Netflix tentang keluarga Addams jadi tren global pada 2022.",
+      "explanation": "Ia beralih dari bintang Disney Channel menjadi ikon horor dan komedi gelap generasi streaming.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2012
+      }
+    },
+    {
+      "id": "GACT-0149",
+      "no": 149,
+      "concept": "actor:kit-harington",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Jon Snow dalam Game of Thrones, Robert Catesby dalam Gunpowder, dan Henry Muck dalam Industry. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Kit Harington",
+      "aliases": [
+        "kit harington"
+      ],
+      "hint": "Debut televisinya langsung sebagai tokoh utama fantasi HBO yang ia mainkan selama delapan musim.",
+      "explanation": "Peran bastard Winterfell menjadikannya salah satu wajah televisi paling dikenal di dunia pada 2010-an.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GACT-0150",
+      "no": 150,
+      "concept": "actor:emilia-clarke",
+      "category": "guess-actor",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Pemeran ini dikenal sebagai Daenerys Targaryen dalam Game of Thrones, G'iah dalam Secret Invasion, dan Saskia dalam serial Doctors. Siapa dia?",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭"
+      },
+      "answer": "Emilia Clarke",
+      "aliases": [
+        "emilia clarke"
+      ],
+      "hint": "Ia terbuka soal dua aneurisma otak yang dialaminya saat membintangi serial fantasi HBO.",
+      "explanation": "Peran ibu naga menjadikannya bintang global dan salah satu aktris televisi paling berpengaruh dekade itu.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2009
+      }
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "locale": "id",
   "category": "guess-movie-synopsis",
-  "version": "1.0.0",
-  "count": 100,
+  "version": "1.1.0",
+  "count": 150,
   "items": [
     {
       "id": "GSYN-0001",
@@ -12,7 +12,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Seorang pemuda naik pangkat dalam keluarga kriminal, menikmati uang dan status sampai paranoia dan kecanduan menghancurkan hidupnya.",
       "media": {
@@ -23,8 +25,13 @@
       "aliases": [
         "goodfellas"
       ],
-      "hint": "Rilis 1990; drama kriminal dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Goodfellas (1990)."
+      "hint": "Martin Scorsese menyutradarai drama kriminal Amerika 1990 ini, dibintangi Ray Liotta, Robert De Niro, dan Joe Pesci.",
+      "explanation": "Diadaptasi dari kisah Henry Hill, filmnya memakai narasi cepat dan montase musik untuk menunjukkan godaan status mafia yang berubah jadi kehancuran diri.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1990
+      }
     },
     {
       "id": "GSYN-0002",
@@ -34,7 +41,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Sipir penjara blok hukuman mati menemukan bahwa seorang narapidana raksasa yang lembut memiliki kekuatan menyembuhkan yang ajaib.",
       "media": {
@@ -46,8 +55,13 @@
         "green mile",
         "the green mile"
       ],
-      "hint": "Rilis 1999; drama fantasi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Green Mile (1999)."
+      "hint": "Drama fantasi Amerika 1999 arahan Frank Darabont ini mempertemukan Tom Hanks dengan Michael Clarke Duncan.",
+      "explanation": "Adaptasi novel Stephen King ini memakai keajaiban di blok hukuman mati untuk mempertanyakan keadilan, belas kasih, dan hukuman yang tidak bisa ditarik kembali.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GSYN-0003",
@@ -57,7 +71,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pasien pemberontak di bangsal psikiatri menggerakkan pasien lain melawan kepala perawat bangsal yang mengendalikan mereka.",
       "media": {
@@ -68,8 +84,13 @@
       "aliases": [
         "one flew over the cuckoo's nest"
       ],
-      "hint": "Rilis 1975; drama dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot One Flew Over the Cuckoo's Nest (1975)."
+      "hint": "Milos Forman menyutradarai drama Amerika 1975 ini, menempatkan Jack Nicholson berhadapan dengan Louise Fletcher.",
+      "explanation": "Adaptasi novel Ken Kesey ini membaca bangsal psikiatri sebagai cermin masyarakat yang menghukum kebebasan dan perbedaan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
     },
     {
       "id": "GSYN-0004",
@@ -79,7 +100,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Kapten tentara menyusuri sungai melewati Perang Vietnam dalam misi membunuh kolonel pembelot yang telah kehilangan kewarasannya.",
       "media": {
@@ -90,8 +113,13 @@
       "aliases": [
         "apocalypse now"
       ],
-      "hint": "Rilis 1979; epik perang dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Apocalypse Now (1979)."
+      "hint": "Epik perang Amerika 1979 arahan Francis Ford Coppola ini dibintangi Martin Sheen dan Marlon Brando.",
+      "explanation": "Terinspirasi longgar oleh Heart of Darkness, perjalanan sungainya mengubah misi militer menjadi penurunan moral tentang kekuasaan dan kegilaan perang.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1979
+      }
     },
     {
       "id": "GSYN-0005",
@@ -101,7 +129,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Detektif swasta yang disewa membuntuti suami yang berselingkuh mengungkap konspirasi soal air, tanah, dan rahasia kelam keluarga di Los Angeles tahun 1930-an.",
       "media": {
@@ -112,8 +142,13 @@
       "aliases": [
         "chinatown"
       ],
-      "hint": "Rilis 1974; misteri neo-noir dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Chinatown (1974)."
+      "hint": "Roman Polanski menyutradarai misteri neo-noir Amerika 1974 ini, dibintangi Jack Nicholson dan Faye Dunaway.",
+      "explanation": "Naskah Robert Towne memakai perebutan air Los Angeles untuk menunjukkan korupsi yang menjangkau tanah, keluarga, dan institusi kota.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1974
+      }
     },
     {
       "id": "GSYN-0006",
@@ -123,7 +158,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemimpin geng muda yang brutal menjalani pengobatan eksperimental yang dimaksudkan mengondisikannya untuk menolak kekerasan.",
       "media": {
@@ -134,8 +171,13 @@
       "aliases": [
         "a clockwork orange"
       ],
-      "hint": "Rilis 1971; film kriminal distopia dari Britania Raya.",
-      "explanation": "Sinopsis itu adalah plot A Clockwork Orange (1971)."
+      "hint": "Film distopia Britania 1971 arahan Stanley Kubrick ini dibintangi Malcolm McDowell dan diadaptasi dari novel Anthony Burgess.",
+      "explanation": "Bahasa slang ciptaan dan musik klasiknya membingkai pertanyaan apakah kebaikan yang dipaksakan negara masih bisa disebut pilihan moral.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
     },
     {
       "id": "GSYN-0007",
@@ -145,7 +187,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Penulis mengambil pekerjaan penjaga musim dingin di hotel pegunungan terpencil, tempat kekuatan gaib mendorongnya membunuh keluarganya.",
       "media": {
@@ -157,8 +201,13 @@
         "shining",
         "the shining"
       ],
-      "hint": "Rilis 1980; horor dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Shining (1980)."
+      "hint": "Stanley Kubrick menyutradarai horor Amerika 1980 ini, dibintangi Jack Nicholson dan Shelley Duvall.",
+      "explanation": "Adaptasi longgar novel Stephen King ini memakai hotel kosong, kamera Steadicam, dan pengulangan ruang untuk membuat isolasi terasa menekan secara psikologis.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1980
+      }
     },
     {
       "id": "GSYN-0008",
@@ -168,7 +217,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Buruh tani yang menjadi bajak laut berangkat menyelamatkan cinta sejatinya dari pangeran jahat, dibantu pendekar pedang dan raksasa.",
       "media": {
@@ -180,8 +231,13 @@
         "princess bride",
         "the princess bride"
       ],
-      "hint": "Rilis 1987; petualangan fantasi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Princess Bride (1987)."
+      "hint": "Petualangan fantasi Amerika 1987 arahan Rob Reiner ini dibintangi Cary Elwes, Robin Wright, dan Mandy Patinkin.",
+      "explanation": "Cerita bingkai kakek yang membacakan dongeng membuat filmnya sekaligus parodi dan perayaan tulus terhadap kisah cinta serta keberanian klasik.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GSYN-0009",
@@ -191,7 +247,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Empat sahabat berusia dua belas tahun berjalan menembus hutan Oregon mencari jasad anak hilang dan menjadi pahlawan lokal.",
       "media": {
@@ -202,8 +260,13 @@
       "aliases": [
         "stand by me"
       ],
-      "hint": "Rilis 1986; drama remaja dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Stand by Me (1986)."
+      "hint": "Rob Reiner menyutradarai drama remaja Amerika 1986 ini, dibintangi Wil Wheaton, River Phoenix, Corey Feldman, dan Jerry O'Connell.",
+      "explanation": "Diadaptasi dari novella Stephen King, perjalanan para sahabatnya menjadi momen peralihan dari masa kanak-kanak menuju kesadaran tentang kematian dan pertemanan yang berubah.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1986
+      }
     },
     {
       "id": "GSYN-0010",
@@ -213,7 +276,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guru bahasa Inggris yang tidak konvensional menginspirasi murid sekolah asramanya untuk memanfaatkan hari dan berpikir mandiri.",
       "media": {
@@ -224,8 +289,13 @@
       "aliases": [
         "dead poets society"
       ],
-      "hint": "Rilis 1989; drama dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Dead Poets Society (1989)."
+      "hint": "Drama Amerika 1989 arahan Peter Weir ini dibintangi Robin Williams sebagai guru di sekolah asrama Vermont.",
+      "explanation": "Puisi dan seruan carpe diem menjadi jalan bagi para muridnya untuk melawan tekanan keluarga, tradisi sekolah, dan rasa takut memilih hidup sendiri.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
     },
     {
       "id": "GSYN-0011",
@@ -235,7 +305,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Dua sahabat yang melarikan diri dari hidup yang tidak bahagia menjadi buronan setelah insiden kekerasan dalam perjalanan akhir pekan.",
       "media": {
@@ -246,8 +318,13 @@
       "aliases": [
         "thelma & louise"
       ],
-      "hint": "Rilis 1991; drama perjalanan dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Thelma & Louise (1991)."
+      "hint": "Ridley Scott menyutradarai drama perjalanan Amerika 1991 ini, dibintangi Susan Sarandon dan Geena Davis.",
+      "explanation": "Naskah Callie Khouri mengubah pelarian dua sahabat menjadi kisah persahabatan perempuan, kebebasan, dan kekerasan yang lahir dari pilihan yang makin sempit.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
     },
     {
       "id": "GSYN-0012",
@@ -257,7 +334,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Saudara kembar yang terpisah sejak bayi bertemu tanpa sengaja di perkemahan musim panas dan bersekongkol menyatukan kembali orang tua mereka yang bercerai.",
       "media": {
@@ -269,8 +348,13 @@
         "parent trap",
         "the parent trap"
       ],
-      "hint": "Rilis 1998; komedi keluarga dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Parent Trap (1998)."
+      "hint": "Komedi keluarga Amerika 1998 arahan Nancy Meyers ini memberi Lindsay Lohan peran ganda sebagai saudara kembar.",
+      "explanation": "Remake film Disney 1961 ini memakai pertukaran identitas di London dan California untuk menguji apakah keluarga yang terpisah masih bisa disatukan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0013",
@@ -280,7 +364,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Mantan penembak yang kini petani duda mengambil pekerjaan hadiah terakhir yang memaksanya kembali ke kekerasan yang telah ia tinggalkan.",
       "media": {
@@ -291,8 +377,13 @@
       "aliases": [
         "unforgiven"
       ],
-      "hint": "Rilis 1992; western dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Unforgiven (1992)."
+      "hint": "Clint Eastwood menyutradarai dan membintangi western Amerika 1992 ini, bersama Gene Hackman dan Morgan Freeman.",
+      "explanation": "Filmnya membongkar mitos penembak jagoan dengan menunjukkan kekerasan sebagai luka lama, bukan jalan menuju kehormatan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1992
+      }
     },
     {
       "id": "GSYN-0014",
@@ -302,7 +393,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pencuri Los Angeles yang teliti dan detektif obsesif yang memburunya saling mengenali diri dalam satu sama lain saat perampokan terakhir mendekat.",
       "media": {
@@ -313,8 +406,13 @@
       "aliases": [
         "heat"
       ],
-      "hint": "Rilis 1995; thriller kriminal dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Heat (1995)."
+      "hint": "Thriller kriminal Amerika 1995 arahan Michael Mann ini mempertemukan Al Pacino dan Robert De Niro di Los Angeles.",
+      "explanation": "Dua profesional di sisi berlawanan hukum sama-sama mengorbankan kehidupan pribadi demi obsesi kerja, sehingga pengejaran mereka terasa seperti cermin.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0015",
@@ -324,7 +422,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Anak petani bergabung dengan pemberontak, penyelundup, dan kesatria tua untuk menyelamatkan putri dan menghancurkan stasiun tempur penghancur planet.",
       "media": {
@@ -337,8 +437,13 @@
         "star wars",
         "star wars: episode iv - a new hope"
       ],
-      "hint": "Rilis 1977; opera luar angkasa dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Star Wars: Episode IV - A New Hope (1977)."
+      "hint": "George Lucas menyutradarai opera luar angkasa Amerika 1977 ini, dibintangi Mark Hamill, Harrison Ford, dan Carrie Fisher.",
+      "explanation": "Pengaruh serial petualangan lama, western, dan film samurai dilebur menjadi mitos pahlawan muda melawan kekaisaran galaksi.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
     },
     {
       "id": "GSYN-0016",
@@ -348,7 +453,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pemain boling santai dikira jutawan dengan nama yang sama dan terseret skema penculikan gara-gara karpet yang rusak.",
       "media": {
@@ -360,8 +467,13 @@
         "big lebowski",
         "the big lebowski"
       ],
-      "hint": "Rilis 1998; komedi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Big Lebowski (1998)."
+      "hint": "Komedi Amerika 1998 arahan Joel dan Ethan Coen ini dibintangi Jeff Bridges, John Goodman, dan Julianne Moore.",
+      "explanation": "Struktur misteri detektifnya sengaja dibuat berbelit, sementara tokoh utamanya yang santai menjadi pusat moral aneh di tengah Los Angeles yang kacau.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0017",
@@ -371,7 +483,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Remaja Brooklyn memperoleh kekuatan laba-laba dan bertemu versi dirinya dari dimensi lain untuk menghentikan alat yang bisa menghancurkan realitas.",
       "media": {
@@ -383,8 +497,13 @@
         "into the spider-verse",
         "spider-man: into the spider-verse"
       ],
-      "hint": "Rilis 2018; film superhero animasi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Spider-Man: Into the Spider-Verse (2018)."
+      "hint": "Film superhero animasi Amerika 2018 ini mengikuti Miles Morales dan memakai gaya visual komik cetak yang berlapis.",
+      "explanation": "Animasi Sony ini merayakan gagasan bahwa topeng pahlawan bisa dipakai siapa saja, sambil membuat setiap dimensi punya bahasa gambar sendiri.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0018",
@@ -394,7 +513,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Psikolog anak berusaha membantu bocah yang mengaku bisa melihat dan berbicara dengan orang mati.",
       "media": {
@@ -406,8 +527,13 @@
         "sixth sense",
         "the sixth sense"
       ],
-      "hint": "Rilis 1999; thriller supranatural dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Sixth Sense (1999)."
+      "hint": "Thriller supranatural Amerika 1999 arahan Shyamalan ini dibintangi Bruce Willis dan Haley Joel Osment.",
+      "explanation": "Hubungan terapis dan pasien anaknya dibangun sebagai kisah duka dan penebusan, bukan sekadar teka-teki dengan kejutan akhir.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GSYN-0019",
@@ -417,7 +543,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pria yang tidak bisa membentuk ingatan baru memburu pembunuh istrinya memakai catatan, foto Polaroid, dan tato untuk melacak hal yang terus ia lupakan.",
       "media": {
@@ -428,8 +556,13 @@
       "aliases": [
         "memento"
       ],
-      "hint": "Rilis 2000; thriller neo-noir dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Memento (2000)."
+      "hint": "Christopher Nolan menyutradarai thriller neo-noir Amerika 2000 ini, dibintangi Guy Pearce dan Carrie-Anne Moss.",
+      "explanation": "Alur mundur dan alur maju yang bertemu di tengah membuat penonton ikut merasakan ingatan rapuh serta bahaya menipu diri sendiri.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0020",
@@ -439,7 +572,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Remaja bermasalah didatangi sosok berkostum kelinci yang memberitahunya dunia akan berakhir dalam dua puluh delapan hari.",
       "media": {
@@ -450,8 +585,13 @@
       "aliases": [
         "donnie darko"
       ],
-      "hint": "Rilis 2001; drama fiksi ilmiah dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Donnie Darko (2001)."
+      "hint": "Drama fiksi ilmiah Amerika 2001 arahan Richard Kelly ini dibintangi Jake Gyllenhaal dan Jena Malone.",
+      "explanation": "Film kultus ini mencampur kecemasan remaja, perjalanan waktu, dan satir pinggiran kota Amerika akhir 1980-an.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GSYN-0021",
@@ -461,7 +601,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Calon aktris di Los Angeles membantu perempuan amnesia menemukan jati dirinya, dalam kisah tempat mimpi dan kenyataan kabur.",
       "media": {
@@ -472,8 +614,13 @@
       "aliases": [
         "mulholland drive"
       ],
-      "hint": "Rilis 2001; misteri sureal dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Mulholland Drive (2001)."
+      "hint": "David Lynch menyutradarai misteri sureal Amerika 2001 ini, dibintangi Naomi Watts dan Laura Harring.",
+      "explanation": "Awalnya dikembangkan sebagai pilot televisi, filmnya membaca Hollywood sebagai mimpi ambisi yang berubah menjadi rasa bersalah dan kehancuran identitas.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GSYN-0022",
@@ -483,7 +630,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Musisi klasik Yahudi berjuang bertahan hidup di reruntuhan Warsawa selama pendudukan Nazi.",
       "media": {
@@ -495,8 +644,13 @@
         "pianist",
         "the pianist"
       ],
-      "hint": "Rilis 2002; drama biografi dari Polandia.",
-      "explanation": "Sinopsis itu adalah plot The Pianist (2002)."
+      "hint": "Drama biografi Polandia 2002 arahan Roman Polanski ini dibintangi Adrien Brody sebagai musisi Wladyslaw Szpilman.",
+      "explanation": "Kisah bertahan hidup di Warsawa yang diduduki Nazi dituturkan lewat kelaparan, persembunyian, dan musik yang tetap menjadi pegangan kemanusiaan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GSYN-0023",
@@ -506,7 +660,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Di dunia tempat tidak ada anak lahir selama delapan belas tahun, pria yang kehilangan harapan harus mengawal perempuan hamil pertama ke tempat aman.",
       "media": {
@@ -517,8 +673,13 @@
       "aliases": [
         "children of men"
       ],
-      "hint": "Rilis 2006; thriller distopia dari Britania Raya.",
-      "explanation": "Sinopsis itu adalah plot Children of Men (2006)."
+      "hint": "Alfonso Cuaron menyutradarai thriller distopia Britania 2006 ini, dibintangi Clive Owen dan Julianne Moore.",
+      "explanation": "Pengambilan gambar panjangnya menempatkan penonton di tengah masyarakat mandul yang runtuh oleh ketakutan, nasionalisme, dan kekerasan negara.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GSYN-0024",
@@ -528,7 +689,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Perwira polisi rahasia Jerman Timur yang memata-matai pasangan penulis drama perlahan mulai melindungi orang-orang yang diperintahkan untuk ia hancurkan.",
       "media": {
@@ -540,8 +703,13 @@
         "lives of others",
         "the lives of others"
       ],
-      "hint": "Rilis 2006; drama dari Jerman.",
-      "explanation": "Sinopsis itu adalah plot The Lives of Others (2006)."
+      "hint": "Drama Jerman 2006 arahan Florian Henckel von Donnersmarck ini dibintangi Ulrich Muhe dan Martina Gedeck.",
+      "explanation": "Pengawasan Stasi di Jerman Timur menjadi jalan masuk untuk melihat bagaimana seni, cinta, dan rasa bersalah bisa mengubah aparat yang paling patuh.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GSYN-0025",
@@ -551,7 +719,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Perselisihan pasangan suami istri soal meninggalkan Iran membesar menjadi krisis hukum dan moral yang melibatkan putri mereka dan ayah tua penderita demensia.",
       "media": {
@@ -562,8 +732,13 @@
       "aliases": [
         "a separation"
       ],
-      "hint": "Rilis 2011; drama dari Iran.",
-      "explanation": "Sinopsis itu adalah plot A Separation (2011)."
+      "hint": "Asghar Farhadi menyutradarai drama Iran 2011 ini, dibintangi Payman Maadi dan Leila Hatami.",
+      "explanation": "Satu insiden rumah tangga membuka konflik kelas, agama, hukum, dan tanggung jawab merawat orang tua yang tidak memberi jawaban mudah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GSYN-0026",
@@ -573,7 +748,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Hidup guru taman kanak-kanak runtuh ketika kebohongan polos anak kecil membuat seluruh komunitasnya berbalik melawannya.",
       "media": {
@@ -585,8 +762,13 @@
         "hunt",
         "the hunt"
       ],
-      "hint": "Rilis 2012; drama dari Denmark.",
-      "explanation": "Sinopsis itu adalah plot The Hunt (2012)."
+      "hint": "Drama Denmark 2012 arahan Thomas Vinterberg ini dibintangi Mads Mikkelsen sebagai guru taman kanak-kanak.",
+      "explanation": "Tuduhan yang lahir dari kebohongan anak kecil menunjukkan betapa cepat komunitas kecil mengubah kecurigaan menjadi hukuman sosial.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0027",
@@ -596,7 +778,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Anak laki-laki tumbuh dari usia enam sampai delapan belas tahun di Texas, difilmkan dengan pemeran yang sama selama dua belas tahun nyata.",
       "media": {
@@ -607,8 +791,13 @@
       "aliases": [
         "boyhood"
       ],
-      "hint": "Rilis 2014; drama remaja dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Boyhood (2014)."
+      "hint": "Richard Linklater menyutradarai drama remaja Amerika 2014 ini, dibintangi Ellar Coltrane, Patricia Arquette, dan Ethan Hawke.",
+      "explanation": "Syuting selama dua belas tahun membuat tumbuh dewasa, perceraian, dan perubahan zaman terlihat langsung pada wajah para pemerannya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSYN-0028",
@@ -618,7 +807,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Concierge legendaris dan pelayan lobinya yang setia difitnah membunuh di tengah pencurian lukisan tak ternilai di resor Eropa yang memudar.",
       "media": {
@@ -630,8 +821,13 @@
         "grand budapest hotel",
         "the grand budapest hotel"
       ],
-      "hint": "Rilis 2014; drama komedi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Grand Budapest Hotel (2014)."
+      "hint": "Komedi drama Amerika 2014 arahan Wes Anderson ini dibintangi Ralph Fiennes dan Tony Revolori.",
+      "explanation": "Hotel fiktif di Eropa Tengah menjadi panggung persahabatan concierge dan lobi boy di tengah runtuhnya dunia lama oleh fasisme.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSYN-0029",
@@ -641,7 +837,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Anak kulit hitam pemalu di Miami tumbuh dewasa sambil bergulat dengan identitasnya, kecanduan ibunya, dan persahabatan yang membentuknya.",
       "media": {
@@ -652,8 +850,13 @@
       "aliases": [
         "moonlight"
       ],
-      "hint": "Rilis 2016; drama remaja dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Moonlight (2016)."
+      "hint": "Barry Jenkins menyutradarai drama Amerika 2016 ini, mengikuti Chiron dalam tiga babak kehidupan di Miami.",
+      "explanation": "Tiga pemeran untuk satu tokoh memperlihatkan maskulinitas, seksualitas, dan kebutuhan dicintai yang dibentuk oleh lingkungan keras.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0030",
@@ -663,7 +866,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pekerja rumah tangga di Mexico City tahun 1970-an menjaga keluarga kelas menengah tetap utuh melewati gejolak pribadi dan politik.",
       "media": {
@@ -674,8 +879,13 @@
       "aliases": [
         "roma"
       ],
-      "hint": "Rilis 2018; drama dari Meksiko.",
-      "explanation": "Sinopsis itu adalah plot Roma (2018)."
+      "hint": "Drama Meksiko 2018 arahan Alfonso Cuaron ini dibintangi Yalitza Aparicio dan difilmkan hitam putih.",
+      "explanation": "Kenangan masa kecil sutradaranya dipakai untuk menyorot pekerja rumah tangga pribumi di tengah gejolak politik Meksiko awal 1970-an.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0031",
@@ -685,7 +895,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Keluarga miskin Tokyo yang bertahan dengan mencuri menampung gadis kecil korban kekerasan, sampai rahasia membongkar rumah tangga seadanya itu.",
       "media": {
@@ -696,8 +908,13 @@
       "aliases": [
         "shoplifters"
       ],
-      "hint": "Rilis 2018; drama dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Shoplifters (2018)."
+      "hint": "Hirokazu Koreeda menyutradarai drama Jepang 2018 ini, dibintangi Lily Franky dan Sakura Ando.",
+      "explanation": "Keluarga pilihan yang hidup dari kejahatan kecil memaksa pertanyaan apakah ikatan darah lebih penting daripada perawatan dan kebersamaan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0032",
@@ -707,7 +924,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pelukis di Brittany abad kedelapan belas ditugaskan melukis calon pengantin yang enggan secara diam-diam, dan kedua perempuan itu jatuh cinta.",
       "media": {
@@ -718,8 +937,13 @@
       "aliases": [
         "portrait of a lady on fire"
       ],
-      "hint": "Rilis 2019; drama romantis dari Prancis.",
-      "explanation": "Sinopsis itu adalah plot Portrait of a Lady on Fire (2019)."
+      "hint": "Drama romantis Prancis 2019 arahan Celine Sciamma ini dibintangi Noemie Merlant dan Adele Haenel.",
+      "explanation": "Proses melukis potret pernikahan di Brittany abad ke-18 berubah menjadi kajian tentang tatapan perempuan, kebebasan, dan cinta yang dibatasi zaman.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSYN-0033",
@@ -729,7 +953,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Kekasih masa kecil dari Seoul bertemu lagi di New York puluhan tahun setelah salah satunya beremigrasi, dan merenungi masa depan yang mungkin mereka jalani bersama.",
       "media": {
@@ -740,8 +966,13 @@
       "aliases": [
         "past lives"
       ],
-      "hint": "Rilis 2023; drama romantis dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Past Lives (2023)."
+      "hint": "Celine Song menyutradarai drama romantis Amerika 2023 ini, dibintangi Greta Lee, Teo Yoo, dan John Magaro.",
+      "explanation": "Konsep in-yun dari Korea membingkai pertemuan kembali dua sahabat masa kecil sebagai soal migrasi, takdir, dan hidup yang tidak dipilih.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GSYN-0034",
@@ -751,7 +982,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Dua kakak beradik pindah ke pedesaan dan berteman dengan roh hutan yang lembut sementara ibu mereka pulih di rumah sakit.",
       "media": {
@@ -762,8 +995,13 @@
       "aliases": [
         "my neighbor totoro"
       ],
-      "hint": "Rilis 1988; fantasi animasi dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot My Neighbor Totoro (1988)."
+      "hint": "Animasi fantasi Jepang 1988 arahan Hayao Miyazaki ini mengikuti dua saudari yang pindah ke desa bersama ayah mereka.",
+      "explanation": "Roh hutan dan kesunyian pedesaan dipakai untuk melihat kecemasan anak terhadap penyakit ibu tanpa menjadikannya petualangan bising.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GSYN-0035",
@@ -773,7 +1011,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Remaja laki-laki berjuang merawat adik perempuannya setelah rumah mereka hancur pada bulan-bulan terakhir Perang Dunia Kedua.",
       "media": {
@@ -784,8 +1024,13 @@
       "aliases": [
         "grave of the fireflies"
       ],
-      "hint": "Rilis 1988; drama perang animasi dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Grave of the Fireflies (1988)."
+      "hint": "Isao Takahata menyutradarai animasi perang Jepang 1988 ini, mengikuti Seita dan Setsuko di Kobe pada akhir Perang Dunia II.",
+      "explanation": "Kisah dua kakak beradik yatim ini menjadi kritik terhadap perang dan masyarakat yang membiarkan anak-anak kelaparan di tengah kekalahan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GSYN-0036",
@@ -795,7 +1040,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Prajurit muda terkutuk pergi ke barat dan terjebak di antara kota tambang dan dewa-dewa hewan yang mempertahankan hutan mereka.",
       "media": {
@@ -806,8 +1053,13 @@
       "aliases": [
         "princess mononoke"
       ],
-      "hint": "Rilis 1997; fantasi animasi dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Princess Mononoke (1997)."
+      "hint": "Animasi fantasi Jepang 1997 arahan Hayao Miyazaki ini mengikuti Ashitaka dan San di hutan yang dijaga dewa.",
+      "explanation": "Konflik kota besi dan hutan tidak dibagi hitam putih, karena industri memberi perlindungan sekaligus merusak alam.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GSYN-0037",
@@ -817,7 +1069,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Di Tokyo yang dibangun kembali, pemimpin geng motor berusaha menyelamatkan temannya, yang kekuatan psikisnya yang bangkit mengancam menghancurkan kota lagi.",
       "media": {
@@ -828,8 +1082,13 @@
       "aliases": [
         "akira"
       ],
-      "hint": "Rilis 1988; fiksi ilmiah animasi dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Akira (1988)."
+      "hint": "Katsuhiro Otomo menyutradarai animasi fiksi ilmiah Jepang 1988 ini, berlatar Neo-Tokyo dan geng motor remaja.",
+      "explanation": "Adaptasi manga Otomo ini memakai kekuatan psikis Tetsuo untuk membicarakan trauma nuklir, otoritas militer, dan tubuh yang lepas kendali.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GSYN-0038",
@@ -839,7 +1098,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Idola pop yang berhenti bernyanyi untuk menjadi aktris dibuntuti penggemar obsesif sementara pegangannya pada kenyataan melemah.",
       "media": {
@@ -850,8 +1111,13 @@
       "aliases": [
         "perfect blue"
       ],
-      "hint": "Rilis 1997; thriller psikologis animasi dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Perfect Blue (1997)."
+      "hint": "Thriller psikologis animasi Jepang 1997 arahan Satoshi Kon ini mengikuti mantan idola pop Mima Kirigoe.",
+      "explanation": "Peralihan dari penyanyi idola menjadi aktris membuka retakan antara citra publik, penguntit, dan identitas yang tidak lagi stabil.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GSYN-0039",
@@ -861,7 +1127,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pembuat topi muda yang dikutuk menjadi tubuh perempuan tua mencari bantuan penyihir sombong yang rumahnya berjalan dengan kaki mekanis.",
       "media": {
@@ -872,8 +1140,13 @@
       "aliases": [
         "howl's moving castle"
       ],
-      "hint": "Rilis 2004; fantasi animasi dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Howl's Moving Castle (2004)."
+      "hint": "Hayao Miyazaki menyutradarai animasi fantasi Jepang 2004 ini, dibintangi suara Chieko Baisho dan Takuya Kimura.",
+      "explanation": "Adaptasi novel Diana Wynne Jones ini memakai kutukan penuaan Sophie untuk membicarakan perang, keberanian, dan cinta yang melihat melampaui rupa.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GSYN-0040",
@@ -883,7 +1156,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Seorang pria lanjut usia dengan demensia berusaha memahami lingkungan sekitarnya yang terus berubah dan orang-orang yang mengaku mengenalnya.",
       "media": {
@@ -895,8 +1170,13 @@
         "father",
         "the father"
       ],
-      "hint": "Rilis 2020; drama psikologis dari Inggris dan Prancis.",
-      "explanation": "Sinopsis itu adalah plot The Father (2020)."
+      "hint": "Drama psikologis Britania-Prancis 2020 arahan Florian Zeller ini dibintangi Anthony Hopkins dan Olivia Colman.",
+      "explanation": "Adaptasi drama panggung Zeller menempatkan penonton di dalam ingatan yang retak, sehingga apartemen dan wajah orang terdekat terus berubah makna.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSYN-0041",
@@ -906,7 +1186,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Warga desa di India kolonial menantang perwira Inggris bertanding kriket untuk lolos dari pajak tanah yang menindas.",
       "media": {
@@ -917,8 +1199,13 @@
       "aliases": [
         "lagaan"
       ],
-      "hint": "Rilis 2001; drama olahraga dari India.",
-      "explanation": "Sinopsis itu adalah plot Lagaan (2001)."
+      "hint": "Ashutosh Gowariker menyutradarai drama olahraga India 2001 ini, dibintangi Aamir Khan di desa masa kolonial Britania.",
+      "explanation": "Pertandingan kriket melawan penguasa kolonial menjadi taruhan pajak dan harga diri petani yang baru belajar permainan penjajahnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GSYN-0042",
@@ -928,7 +1215,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Dua anak muda India yang tinggal di London jatuh cinta saat perjalanan keliling Eropa, tetapi keluarga si gadis sudah menjodohkannya dengan orang lain.",
       "media": {
@@ -940,8 +1229,13 @@
         "ddlj",
         "dilwale dulhania le jayenge"
       ],
-      "hint": "Rilis 1995; drama romantis dari India.",
-      "explanation": "Sinopsis itu adalah plot Dilwale Dulhania Le Jayenge (1995)."
+      "hint": "Romansa India 1995 arahan Aditya Chopra ini mempertemukan Shah Rukh Khan dan Kajol di Eropa lalu Punjab.",
+      "explanation": "Cinta anak diaspora India diuji oleh kehormatan keluarga dan perjodohan, tema yang membuatnya sangat lama diputar di Mumbai.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0043",
@@ -951,7 +1245,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Seorang anak yang menghidupkan origami dengan musik berangkat mencari baju zirah ajaib mendiang ayahnya.",
       "media": {
@@ -962,8 +1258,13 @@
       "aliases": [
         "kubo and the two strings"
       ],
-      "hint": "Rilis 2016; fantasi animasi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Kubo and the Two Strings (2016)."
+      "hint": "Animasi stop-motion Amerika 2016 dari Laika ini memakai shamisen dan origami sebagai senjata serta alat bercerita.",
+      "explanation": "Folklor Jepang, duka kehilangan ibu, dan ingatan keluarga dirajut lewat boneka kertas dan pertarungan melawan bibi-bibi penyihir.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0044",
@@ -973,7 +1274,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Mesin pelayan yang terdampar di pulau belajar bertahan hidup dengan menjadi ibu angkat anak angsa yatim.",
       "media": {
@@ -985,8 +1288,13 @@
         "the wild robot",
         "wild robot"
       ],
-      "hint": "Rilis 2024; fiksi ilmiah animasi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Wild Robot (2024)."
+      "hint": "Animasi Amerika 2024 arahan Chris Sanders ini mengisi suara Lupita Nyong'o sebagai unit Rozzum yang terdampar.",
+      "explanation": "Adaptasi novel Peter Brown ini mempertanyakan apakah kebaikan adalah program, kebiasaan yang dipelajari, atau pilihan yang tumbuh dari merawat makhluk lain.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSYN-0045",
@@ -996,7 +1304,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Kucing penyendiri harus bekerja sama dengan hewan lain di atas perahu setelah banjir besar menenggelamkan rumah hutannya.",
       "media": {
@@ -1007,8 +1317,13 @@
       "aliases": [
         "flow"
       ],
-      "hint": "Rilis 2024; petualangan animasi dari Latvia.",
-      "explanation": "Sinopsis itu adalah plot Flow (2024)."
+      "hint": "Gints Zilbalodis menyutradarai animasi Latvia 2024 ini, mengikuti kucing hitam tanpa dialog di dunia yang kebanjiran.",
+      "explanation": "Perahu berisi hewan-hewan berbeda spesies menjadi kisah kerja sama dan kepercayaan yang diceritakan hanya lewat gerak, suara, dan air.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSYN-0046",
@@ -1018,7 +1333,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Dua polisi Hong Kong yang patah hati bersinggungan dengan perempuan misterius dalam kisah yang terhubung nanas kalengan dan kedai makanan.",
       "media": {
@@ -1029,8 +1346,13 @@
       "aliases": [
         "chungking express"
       ],
-      "hint": "Rilis 1994; drama romantis dari Hong Kong.",
-      "explanation": "Sinopsis itu adalah plot Chungking Express (1994)."
+      "hint": "Romansa Hong Kong 1994 arahan Wong Kar-wai ini dibintangi Takeshi Kaneshiro, Brigitte Lin, Tony Leung, dan Faye Wong.",
+      "explanation": "Dua kisah polisi yang patah hati dihubungkan oleh makanan cepat saji, tanggal kedaluwarsa, dan kota yang bergerak terlalu cepat untuk cinta.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GSYN-0047",
@@ -1040,7 +1362,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Keluarga Taipei menghadapi pernikahan, penyakit, cinta pertama, dan penyesalan lintas tiga generasi selama setahun.",
       "media": {
@@ -1051,8 +1375,13 @@
       "aliases": [
         "yi yi"
       ],
-      "hint": "Rilis 2000; drama dari Taiwan.",
-      "explanation": "Sinopsis itu adalah plot Yi Yi (2000)."
+      "hint": "Edward Yang menyutradarai drama Taiwan 2000 ini, mengikuti keluarga Jian di Taipei selama satu tahun.",
+      "explanation": "Tiga generasi menghadapi krisis bisnis, cinta pertama, dan kematian dengan kamera yang sabar mengamati ruang kota dan rumah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0048",
@@ -1062,7 +1391,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Koki ahli duda di Taipei memasak jamuan Minggu yang rumit untuk tiga putri dewasanya sementara masing-masing menyembunyikan kehidupan cinta yang berubah.",
       "media": {
@@ -1073,8 +1404,13 @@
       "aliases": [
         "eat drink man woman"
       ],
-      "hint": "Rilis 1994; drama komedi dari Taiwan.",
-      "explanation": "Sinopsis itu adalah plot Eat Drink Man Woman (1994)."
+      "hint": "Komedi drama Taiwan 1994 arahan Ang Lee ini berpusat pada koki duda Chu dan tiga putrinya.",
+      "explanation": "Ritual makan malam keluarga menjadi medan benturan tradisi, seksualitas, dan kemandirian perempuan di Taipei yang berubah.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GSYN-0049",
@@ -1084,7 +1420,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Mahasiswa Indonesia di Kairo terombang-ambing antara cinta, iman, dan pernikahan yang menguji prinsipnya.",
       "media": {
@@ -1096,8 +1434,13 @@
         "ayat ayat cinta",
         "ayat-ayat cinta"
       ],
-      "hint": "Rilis 2008; drama romantis dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Ayat-Ayat Cinta (2008)."
+      "hint": "Hanung Bramantyo menyutradarai romansa Indonesia 2008 ini, dibintangi Fedi Nuril, Rianti Cartwright, dan Carissa Putri.",
+      "explanation": "Adaptasi novel Habiburrahman El Shirazy ini memadukan studi di Mesir, cinta, dan poligami dalam perdebatan moral yang ramai dibicarakan penonton Indonesia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GSYN-0050",
@@ -1107,7 +1450,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Perempuan muda di desa yang dilanda kekeringan mengaku melihat Bunda Maria, menarik kerumunan orang percaya dan skeptis.",
       "media": {
@@ -1118,8 +1463,13 @@
       "aliases": [
         "himala"
       ],
-      "hint": "Rilis 1982; drama dari Filipina.",
-      "explanation": "Sinopsis itu adalah plot Himala (1982)."
+      "hint": "Drama Filipina 1982 arahan Ishmael Bernal ini dibintangi Nora Aunor sebagai Elsa di desa Cupang.",
+      "explanation": "Pengakuan melihat Perawan Maria mengubah desa miskin menjadi pusat ziarah, lalu membuka soal iman, eksploitasi, dan kekerasan seksual.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GSYN-0051",
@@ -1129,7 +1479,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Profesional muda diminta ayahnya mengambil alih toko kelontong keluarga, menguji kariernya dan perasaan kakaknya.",
       "media": {
@@ -1140,8 +1492,13 @@
       "aliases": [
         "cek toko sebelah"
       ],
-      "hint": "Rilis 2016; drama komedi dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Cek Toko Sebelah (2016)."
+      "hint": "Ernest Prakasa menyutradarai komedi drama Indonesia 2016 ini, dibintangi Ernest, Dion Wiyoko, dan Chew Kin Wah.",
+      "explanation": "Persaingan dua usaha keluarga Tionghoa-Indonesia dipakai untuk membicarakan ekspektasi orang tua, stereotip, dan pilihan karier anak.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0052",
@@ -1151,7 +1508,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Perempuan yang dinilai dari penampilan ditekan mengubah tubuhnya demi naik jabatan di perusahaan kosmetik.",
       "media": {
@@ -1163,8 +1522,13 @@
         "imperfect",
         "imperfect: karier, cinta & timbangan"
       ],
-      "hint": "Rilis 2019; drama komedi dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Imperfect: Karier, Cinta & Timbangan (2019)."
+      "hint": "Komedi drama Indonesia 2019 arahan Ernest Prakasa ini dibintangi Jessica Mila dan Reza Rahadian.",
+      "explanation": "Standar kecantikan industri kosmetik dan tekanan media sosial diuji lewat tokoh Rara yang belajar menerima tubuhnya tanpa menyerah pada ejekan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSYN-0053",
@@ -1174,7 +1538,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tiga bersaudara menghadapi trauma keluarga lama setelah rahasia masa lalu mereka terbongkar.",
       "media": {
@@ -1186,8 +1552,13 @@
         "nanti kita cerita tentang hari ini",
         "nkcthi"
       ],
-      "hint": "Rilis 2020; drama keluarga dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Nanti Kita Cerita tentang Hari Ini (2020)."
+      "hint": "Angga Dwimas Sasongko menyutradarai drama keluarga Indonesia 2020 ini, dibintangi Rio Dewanto, Sheila Dara, dan Rachel Amanda.",
+      "explanation": "Berawal dari proyek Instagram Marchella FP, rahasia keluarga Narendra membuka luka lama tentang duka dan cara orang tua melindungi anak.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSYN-0054",
@@ -1197,7 +1568,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Siswa beasiswa yang cemerlang menjalankan bisnis mencontek ujian yang meningkat menjadi pencurian tes internasional.",
       "media": {
@@ -1208,8 +1581,13 @@
       "aliases": [
         "bad genius"
       ],
-      "hint": "Rilis 2017; thriller dari Thailand.",
-      "explanation": "Sinopsis itu adalah plot Bad Genius (2017)."
+      "hint": "Thriller Thailand 2017 arahan Nattawut Poonpiriya ini dibintangi Chutimon Chuengcharoensukying sebagai Lynn.",
+      "explanation": "Kecurangan ujian lintas negara dibuat seperti perampokan, sambil menyorot ketimpangan kelas di sekolah elite Thailand.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GSYN-0055",
@@ -1219,7 +1597,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemuda tanpa arah pindah merawat neneknya yang sakit parah, berharap mewarisi rumahnya.",
       "media": {
@@ -1230,8 +1610,13 @@
       "aliases": [
         "how to make millions before grandma dies"
       ],
-      "hint": "Rilis 2024; drama dari Thailand.",
-      "explanation": "Sinopsis itu adalah plot How to Make Millions Before Grandma Dies (2024)."
+      "hint": "Pat Boonnitipat menyutradarai drama Thailand 2024 ini, dibintangi Putthipong Assaratanakul dan Usha Seamkhum.",
+      "explanation": "Motif warisan cucu yang merawat nenek sakit berubah menjadi potret keluarga Tionghoa-Thailand, kesepian lansia, dan kasih yang terlambat disadari.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSYN-0056",
@@ -1241,7 +1626,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Keluarga miskin di pedesaan Bengal menanggung kesulitan dan kehilangan sementara putra kecil mereka menemukan keajaiban dunia di sekitarnya.",
       "media": {
@@ -1252,8 +1639,13 @@
       "aliases": [
         "pather panchali"
       ],
-      "hint": "Rilis 1955; drama dari India.",
-      "explanation": "Sinopsis itu adalah plot Pather Panchali (1955)."
+      "hint": "Drama India 1955 arahan Satyajit Ray ini mengikuti Apu dan Durga di desa Bengal.",
+      "explanation": "Adaptasi novel Bibhutibhushan Bandyopadhyay ini memakai kemiskinan, hujan, dan kereta api untuk melihat masa kanak-kanak tanpa sentimentalitas berlebihan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1955
+      }
     },
     {
       "id": "GSYN-0057",
@@ -1263,7 +1655,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Perempuan kembali ke desa leluhurnya berharap warisan dan menemukan kutukan yang terkait keluarganya.",
       "media": {
@@ -1275,8 +1669,13 @@
         "impetigore",
         "perempuan tanah jahanam"
       ],
-      "hint": "Rilis 2019; horor dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Perempuan Tanah Jahanam (2019)."
+      "hint": "Joko Anwar menyutradarai horor Indonesia 2019 ini, dibintangi Tara Basro dan Marissa Anita.",
+      "explanation": "Warisan rumah di desa terpencil membuka kutukan tiga generasi yang mengaitkan trauma perempuan, ritual, dan dosa keluarga.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSYN-0058",
@@ -1286,7 +1685,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Ahli epidemiologi berkeliling Indonesia menyelidiki flu burung sambil bertemu lagi sahabat lama lewat makanan.",
       "media": {
@@ -1298,8 +1699,13 @@
         "aruna & lidahnya",
         "aruna dan lidahnya"
       ],
-      "hint": "Rilis 2018; drama romantis dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Aruna & Lidahnya (2018)."
+      "hint": "Romansa Indonesia 2018 arahan Edwin ini dibintangi Dian Sastrowardoyo sebagai epidemiolog Aruna, Nicholas Saputra sebagai koki Bono, dan Oka Antara sebagai jurnalis Farish.",
+      "explanation": "Perjalanan kuliner Surabaya, Pamekasan, Singkawang, dan Pontianak menjadi cara membaca cinta lama lewat rasa dan ingatan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0059",
@@ -1309,7 +1715,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Keluarga Jakarta yang bangkrut pindah ke desa dan belajar membangun lagi hidup dengan kejujuran dan kebersamaan.",
       "media": {
@@ -1320,8 +1728,13 @@
       "aliases": [
         "keluarga cemara"
       ],
-      "hint": "Rilis 2018; drama keluarga dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Keluarga Cemara (2018)."
+      "hint": "Yandy Laurens menyutradarai drama keluarga Indonesia 2018 ini, dibintangi Ringgo Agus Rahman dan Nirina Zubir.",
+      "explanation": "Adaptasi cerita Arswendo Atmowiloto ini mengikuti keluarga yang jatuh miskin dan belajar bahwa rumah bisa tetap hangat tanpa kemewahan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0060",
@@ -1331,7 +1744,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Gadis pemberani dan teman sekelasnya menggagalkan penculikan di perkebunan teh lewat lagu dan keberanian.",
       "media": {
@@ -1342,8 +1757,13 @@
       "aliases": [
         "petualangan sherina"
       ],
-      "hint": "Rilis 2000; petualangan musikal anak dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Petualangan Sherina (2000)."
+      "hint": "Musikal anak Indonesia 2000 arahan Riri Riza ini dibintangi Sherina Munaf dan Derby Romero.",
+      "explanation": "Lagu-lagu Elfa Secioria dan penculikan di perkebunan teh Lembang membuat persahabatan anak kota dan anak pendiam terasa ringan tetapi berkesan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0061",
@@ -1353,7 +1773,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Remaja Jakarta yang terkekang berselisih lalu jatuh cinta pada anak teman orang tuanya yang kuliah di Paris.",
       "media": {
@@ -1365,8 +1787,13 @@
         "eiffel im in love",
         "eiffel... i'm in love"
       ],
-      "hint": "Rilis 2003; romansa remaja dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Eiffel... I'm in Love (2003)."
+      "hint": "Nasri Cheppy menyutradarai romansa remaja Indonesia 2003 ini, dibintangi Samuel Rizal dan Shandy Aulia.",
+      "explanation": "Perjodohan dua remaja yang saling membenci di Jakarta dan Paris menjadi penanda kebangkitan film remaja Indonesia awal 2000-an.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GSYN-0062",
@@ -1376,7 +1803,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Perempuan desa miskin membesarkan putra-putranya sendirian melewati utang, kekeringan, dan kekejaman rentenir, dan akhirnya harus menghakimi anaknya sendiri.",
       "media": {
@@ -1387,8 +1816,13 @@
       "aliases": [
         "mother india"
       ],
-      "hint": "Rilis 1957; drama dari India.",
-      "explanation": "Sinopsis itu adalah plot Mother India (1957)."
+      "hint": "Drama India 1957 arahan Mehboob Khan ini dibintangi Nargis sebagai Radha di desa petani.",
+      "explanation": "Pengorbanan ibu menghadapi rentenir, banjir, dan anak yang tersesat menjadikannya alegori India baru merdeka yang menanggung beban pembangunan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GSYN-0063",
@@ -1398,7 +1832,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Tiga remaja Belitung mengejar mimpi kuliah di Paris meski miskin dan diragukan.",
       "media": {
@@ -1409,8 +1845,13 @@
       "aliases": [
         "sang pemimpi"
       ],
-      "hint": "Rilis 2009; drama dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Sang Pemimpi (2009)."
+      "hint": "Riri Riza menyutradarai drama Indonesia 2009 ini, dibintangi Vikri Septiawan, Ahmad Syaifullah, dan Azwir Fitrianto.",
+      "explanation": "Sekuel kisah Laskar Pelangi ini membawa Ikal dan Arai dari Belitung menuju cita-cita kuliah di Paris dengan segala keterbatasan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GSYN-0064",
@@ -1420,7 +1861,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Anak yang dikirim ke pesantren di Jawa Timur menjalin persahabatan yang membawa cita-citanya keliling dunia.",
       "media": {
@@ -1431,8 +1874,13 @@
       "aliases": [
         "negeri 5 menara"
       ],
-      "hint": "Rilis 2012; drama dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot Negeri 5 Menara (2012)."
+      "hint": "Drama Indonesia 2012 arahan Affandi Abdul Rachman ini dibintangi Gazza Zubizareta dan Donny Alamsyah.",
+      "explanation": "Adaptasi novel Ahmad Fuadi ini menempatkan Alif di pesantren Pondok Madani dan menguji mantra man jadda wajada dalam disiplin harian.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0065",
@@ -1442,7 +1890,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Lima sahabat bertemu lagi setelah berbulan-bulan berpisah untuk mendaki Gunung Semeru dan menguji ikatan mereka.",
       "media": {
@@ -1454,8 +1904,13 @@
         "5 cm",
         "lima sentimeter"
       ],
-      "hint": "Rilis 2012; drama petualangan dari Indonesia.",
-      "explanation": "Sinopsis itu adalah plot 5 cm (2012)."
+      "hint": "Rizal Mantovani menyutradarai drama petualangan Indonesia 2012 ini, dibintangi Herjunot Ali, Fedi Nuril, dan Pevita Pearce.",
+      "explanation": "Pendakian Mahameru oleh lima sahabat menjadi ujian persahabatan, cinta segitiga, dan jarak mimpi yang dijaga tepat di depan mata.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0066",
@@ -1465,7 +1920,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pianis yang berpura-pura buta menyaksikan pembunuhan dan terjerat jaringan pemerasan dan pengkhianatan.",
       "media": {
@@ -1476,8 +1933,13 @@
       "aliases": [
         "andhadhun"
       ],
-      "hint": "Rilis 2018; thriller kriminal dari India.",
-      "explanation": "Sinopsis itu adalah plot Andhadhun (2018)."
+      "hint": "Thriller kriminal India 2018 arahan Sriram Raghavan ini dibintangi Ayushmann Khurrana dan Tabu.",
+      "explanation": "Pianis buta yang menyaksikan pembunuhan menyeret penonton ke rangkaian kebohongan di mana penglihatan dan moral sama-sama tidak pasti.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0067",
@@ -1487,7 +1949,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Dua revolusioner India menjalin persahabatan erat sebelum sadar mereka berada di sisi berlawanan dalam perlawanan terhadap kekuasaan Inggris.",
       "media": {
@@ -1498,8 +1962,13 @@
       "aliases": [
         "rrr"
       ],
-      "hint": "Rilis 2022; drama aksi dari India.",
-      "explanation": "Sinopsis itu adalah plot RRR (2022)."
+      "hint": "Rajamouli menyutradarai drama aksi India 2022 ini, dibintangi N T Rama Rao Jr dan Ram Charan.",
+      "explanation": "Dua pejuang fiktif dari sejarah kolonial India dipertemukan dalam aksi berlebihan tentang persahabatan, pengkhianatan, dan perlawanan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSYN-0068",
@@ -1509,7 +1978,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Perempuan muda terkungkung yang tunangannya membatalkan pernikahan menjalani perjalanan bulan madu yang direncanakan ke Paris dan Amsterdam sendirian.",
       "media": {
@@ -1520,8 +1991,13 @@
       "aliases": [
         "queen"
       ],
-      "hint": "Rilis 2014; drama komedi dari India.",
-      "explanation": "Sinopsis itu adalah plot Queen (2014)."
+      "hint": "Komedi drama India 2014 arahan Vikas Bahl ini dibintangi Kangana Ranaut sebagai Rani dari Delhi.",
+      "explanation": "Bulan madu solo ke Paris dan Amsterdam mengubah perempuan yang ditinggal calon suami menjadi pribadi yang menemukan keberanian dan kawan baru.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSYN-0069",
@@ -1531,7 +2007,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pencopet yang disewa sebagai pelayan pewaris kaya Jepang di Korea tahun 1930-an menjadi bagian penipuan yang berubah menjadi cinta terlarang.",
       "media": {
@@ -1543,8 +2021,13 @@
         "handmaiden",
         "the handmaiden"
       ],
-      "hint": "Rilis 2016; thriller psikologis dari Korea Selatan.",
-      "explanation": "Sinopsis itu adalah plot The Handmaiden (2016)."
+      "hint": "Park Chan-wook menyutradarai thriller psikologis Korea Selatan 2016 ini, dibintangi Kim Min-hee dan Kim Tae-ri.",
+      "explanation": "Adaptasi novel Sarah Waters dipindah ke Korea masa pendudukan Jepang, tempat penipuan warisan berubah menjadi cinta dan pembebasan perempuan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0070",
@@ -1554,7 +2037,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Calon penulis bertemu lagi teman sekelas lama dan curiga pada pacar barunya yang kaya, yang mengaku membakar rumah kaca terbengkalai.",
       "media": {
@@ -1565,8 +2050,13 @@
       "aliases": [
         "burning"
       ],
-      "hint": "Rilis 2018; drama psikologis dari Korea Selatan.",
-      "explanation": "Sinopsis itu adalah plot Burning (2018)."
+      "hint": "Drama psikologis Korea Selatan 2018 arahan Lee Chang-dong ini dibintangi Yoo Ah-in, Steven Yeun, dan Jeon Jong-seo.",
+      "explanation": "Cerita pendek Haruki Murakami dikembangkan menjadi misteri kelas sosial, maskulinitas rapuh, dan hilangnya Hae-mi yang tidak pernah pasti.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0071",
@@ -1576,7 +2066,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Ayah miskin dan anaknya menyusuri Roma mencari sepeda curian yang ia butuhkan untuk mempertahankan pekerjaan barunya.",
       "media": {
@@ -1588,8 +2080,13 @@
         "bicycle thieves",
         "ladri di biciclette"
       ],
-      "hint": "Rilis 1948; drama neorealisme dari Italia.",
-      "explanation": "Sinopsis itu adalah plot Bicycle Thieves (1948)."
+      "hint": "Vittorio De Sica menyutradarai drama neorealis Italia 1948 ini, dibintangi Lamberto Maggiorani dan Enzo Staiola.",
+      "explanation": "Pencarian sepeda curian di Roma pascaperang menunjukkan kemiskinan yang memaksa ayah baik-baik mempertimbangkan mencuri demi pekerjaan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1948
+      }
     },
     {
       "id": "GSYN-0072",
@@ -1599,7 +2096,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Detektif beristri yang menyelidiki kematian pria yang jatuh dari gunung tertarik secara berbahaya pada janda korban.",
       "media": {
@@ -1610,8 +2109,13 @@
       "aliases": [
         "decision to leave"
       ],
-      "hint": "Rilis 2022; misteri romantis dari Korea Selatan.",
-      "explanation": "Sinopsis itu adalah plot Decision to Leave (2022)."
+      "hint": "Misteri romantis Korea Selatan 2022 arahan Park Chan-wook ini dibintangi Park Hae-il dan Tang Wei.",
+      "explanation": "Penyelidikan kematian suami di Busan berubah menjadi kisah cinta terlarang yang diceritakan lewat ponsel, kabut, dan tatapan yang tertahan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSYN-0073",
@@ -1621,7 +2125,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Ayah dengan disabilitas intelektual yang dipenjara karena tuduhan pembunuhan yang salah memenangkan hati sesama narapidana, yang menyelundupkan putri kecilnya masuk menemuinya.",
       "media": {
@@ -1632,8 +2138,13 @@
       "aliases": [
         "miracle in cell no. 7"
       ],
-      "hint": "Rilis 2013; drama komedi dari Korea Selatan.",
-      "explanation": "Sinopsis itu adalah plot Miracle in Cell No. 7 (2013)."
+      "hint": "Lee Hwan-kyung menyutradarai komedi drama Korea Selatan 2013 ini, dibintangi Ryu Seung-ryong dan Kal So-won.",
+      "explanation": "Ayah dengan disabilitas intelektual yang dipenjara tidak adil dan putrinya yang disembunyikan sesama narapidana menguji empati sistem hukum.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GSYN-0074",
@@ -1643,7 +2154,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Eksekutif perusahaan sepatu harus memutuskan membayar tebusan besar setelah penculik keliru mengambil putra sopirnya, bukan putranya.",
       "media": {
@@ -1654,8 +2167,13 @@
       "aliases": [
         "high and low"
       ],
-      "hint": "Rilis 1963; drama kriminal dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot High and Low (1963)."
+      "hint": "Drama kriminal Jepang 1963 arahan Akira Kurosawa ini dibintangi Toshiro Mifune sebagai eksekutif sepatu Gondo.",
+      "explanation": "Penculikan anak sopir memaksa orang kaya memilih antara kekayaan dan nyawa, lalu membuka jurang kelas di Yokohama.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1963
+      }
     },
     {
       "id": "GSYN-0075",
@@ -1665,7 +2183,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Ronin yang meminta izin klan untuk mati dengan bunuh diri ritual menceritakan kisah yang membongkar kekejaman dan kemunafikan klan itu.",
       "media": {
@@ -1676,8 +2196,13 @@
       "aliases": [
         "harakiri"
       ],
-      "hint": "Rilis 1962; drama samurai dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Harakiri (1962)."
+      "hint": "Masaki Kobayashi menyutradarai drama samurai Jepang 1962 ini, dibintangi Tatsuya Nakadai sebagai ronin Tsugumo.",
+      "explanation": "Permintaan seppuku di kediaman klan Ii berubah menjadi tuduhan terhadap kehormatan samurai yang dipakai menindas orang miskin.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1962
+      }
     },
     {
       "id": "GSYN-0076",
@@ -1687,7 +2212,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Satu kelas siswa kelas sembilan dibawa ke pulau dan dipaksa pemerintah bertarung sampai hanya satu yang selamat.",
       "media": {
@@ -1698,8 +2225,13 @@
       "aliases": [
         "battle royale"
       ],
-      "hint": "Rilis 2000; aksi distopia dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Battle Royale (2000)."
+      "hint": "Aksi distopia Jepang 2000 arahan Kinji Fukasaku ini dibintangi Tatsuya Fujiwara dan Takeshi Kitano.",
+      "explanation": "Satu kelas siswa dipaksa saling membunuh di pulau terpencil oleh negara yang takut pada generasi muda.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0077",
@@ -1709,7 +2241,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Pemain cello pengangguran dengan enggan mengambil pekerjaan menyiapkan jenazah untuk pemakaman dan menemukan martabat tak terduga dalam pekerjaan itu.",
       "media": {
@@ -1720,8 +2254,13 @@
       "aliases": [
         "departures"
       ],
-      "hint": "Rilis 2008; drama dari Jepang.",
-      "explanation": "Sinopsis itu adalah plot Departures (2008)."
+      "hint": "Yojiro Takita menyutradarai drama Jepang 2008 ini, dibintangi Masahiro Motoki sebagai mantan pemain cello Daigo.",
+      "explanation": "Pekerjaan merias jenazah yang dianggap memalukan justru mengajarkan Daigo tentang martabat kematian dan rekonsiliasi dengan ayah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GSYN-0078",
@@ -1731,7 +2270,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Kesatria abad pertengahan yang pulang dari Perang Salib bermain catur melawan Maut sementara wabah menghancurkan tanah airnya.",
       "media": {
@@ -1743,8 +2284,13 @@
         "seventh seal",
         "the seventh seal"
       ],
-      "hint": "Rilis 1957; drama fantasi dari Swedia.",
-      "explanation": "Sinopsis itu adalah plot The Seventh Seal (1957)."
+      "hint": "Drama fantasi Swedia 1957 arahan Ingmar Bergman ini dibintangi Max von Sydow sebagai kesatria Antonius Block.",
+      "explanation": "Partai catur melawan Maut di Swedia yang dilanda wabah menjadi pertanyaan tentang Tuhan yang diam dan makna hidup yang singkat.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GSYN-0079",
@@ -1754,7 +2300,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Aktris yang berhenti berbicara dirawat perawat di pulau terpencil, dan identitas mereka mulai kabur.",
       "media": {
@@ -1765,8 +2313,13 @@
       "aliases": [
         "persona"
       ],
-      "hint": "Rilis 1966; drama psikologis dari Swedia.",
-      "explanation": "Sinopsis itu adalah plot Persona (1966)."
+      "hint": "Ingmar Bergman menyutradarai drama psikologis Swedia 1966 ini, dibintangi Bibi Andersson dan Liv Ullmann.",
+      "explanation": "Aktris yang berhenti bicara dan perawat yang terus bercerita di pulau terpencil membuat batas identitas keduanya makin kabur.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1966
+      }
     },
     {
       "id": "GSYN-0080",
@@ -1776,7 +2329,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Petinju kecil Philadelphia mendapat kesempatan tak terduga memperebutkan gelar juara kelas berat.",
       "media": {
@@ -1787,8 +2342,13 @@
       "aliases": [
         "rocky"
       ],
-      "hint": "Rilis 1976; drama olahraga dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Rocky (1976)."
+      "hint": "Drama olahraga Amerika 1976 arahan John Avildsen ini ditulis dan dibintangi Sylvester Stallone.",
+      "explanation": "Petinju kelas bawah Philadelphia yang diberi peluang melawan juara dunia menjadikan ketahanan, bukan kemenangan, sebagai ukuran harga diri.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1976
+      }
     },
     {
       "id": "GSYN-0081",
@@ -1798,7 +2358,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Kepala polisi, ahli biologi laut, dan pemburu hiu berangkat membunuh hiu putih besar yang meneror kota pantai.",
       "media": {
@@ -1809,8 +2371,13 @@
       "aliases": [
         "jaws"
       ],
-      "hint": "Rilis 1975; thriller dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Jaws (1975)."
+      "hint": "Steven Spielberg menyutradarai thriller Amerika 1975 ini, dibintangi Roy Scheider, Robert Shaw, dan Richard Dreyfuss.",
+      "explanation": "Hiu yang jarang terlihat karena kendala mekanis justru membuat ketegangan dibangun lewat musik John Williams dan ketakutan kota pantai.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
     },
     {
       "id": "GSYN-0082",
@@ -1820,7 +2387,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Cinta musim panas antara anak motor dan siswi baru yang polos diuji geng-geng SMA tahun 1950-an.",
       "media": {
@@ -1831,8 +2400,13 @@
       "aliases": [
         "grease"
       ],
-      "hint": "Rilis 1978; romansa musikal dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Grease (1978)."
+      "hint": "Musikal romantis Amerika 1978 arahan Randal Kleiser ini dibintangi John Travolta dan Olivia Newton-John.",
+      "explanation": "Adaptasi musikal panggung ini mengubah geng sekolah, balap mobil, dan lagu pop 1950-an menjadi nostalgia remaja yang sangat populer.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1978
+      }
     },
     {
       "id": "GSYN-0083",
@@ -1842,7 +2416,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pengasuh bersemangat membawa musik dan kehangatan ke tujuh anak kapten angkatan laut duda di Austria sebelum perang.",
       "media": {
@@ -1854,8 +2430,13 @@
         "sound of music",
         "the sound of music"
       ],
-      "hint": "Rilis 1965; drama musikal dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Sound of Music (1965)."
+      "hint": "Robert Wise menyutradarai musikal Amerika 1965 ini, dibintangi Julie Andrews dan Christopher Plummer di Austria.",
+      "explanation": "Keluarga von Trapp, lagu Rodgers dan Hammerstein, dan pelarian dari Nazi memadukan kehangatan keluarga dengan ancaman sejarah.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1965
+      }
     },
     {
       "id": "GSYN-0084",
@@ -1865,7 +2446,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pengasuh ajaib datang dengan payung mengubah hidup dua anak dan ayah bankir mereka yang jauh.",
       "media": {
@@ -1876,8 +2459,13 @@
       "aliases": [
         "mary poppins"
       ],
-      "hint": "Rilis 1964; fantasi musikal dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Mary Poppins (1964)."
+      "hint": "Musikal fantasi Amerika 1964 arahan Robert Stevenson ini dibintangi Julie Andrews dan Dick Van Dyke.",
+      "explanation": "Pengasuh ajaib di London era Edwardian memakai lagu dan animasi campuran untuk mengembalikan perhatian ayah bankir kepada anak-anaknya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1964
+      }
     },
     {
       "id": "GSYN-0085",
@@ -1887,7 +2475,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Anak sekolah Paris yang terabaikan bergeser dari kenakalan kecil ke kejahatan dan dikirim orang tuanya ke sekolah pembinaan.",
       "media": {
@@ -1899,8 +2489,13 @@
         "400 blows",
         "the 400 blows"
       ],
-      "hint": "Rilis 1959; drama dari Prancis.",
-      "explanation": "Sinopsis itu adalah plot The 400 Blows (1959)."
+      "hint": "Francois Truffaut menyutradarai drama Prancis 1959 ini, dibintangi Jean-Pierre Leaud sebagai Antoine Doinel.",
+      "explanation": "Film kunci Gelombang Baru Prancis ini mengikuti anak Paris yang diabaikan orang tua dan sekolah sampai berakhir di tepi laut.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1959
+      }
     },
     {
       "id": "GSYN-0086",
@@ -1910,7 +2505,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Kesetiaan seumur hidup pasangan tua Paris diuji ketika sang istri terkena stroke dan perlahan memburuk.",
       "media": {
@@ -1921,8 +2518,13 @@
       "aliases": [
         "amour"
       ],
-      "hint": "Rilis 2012; drama romantis dari Austria.",
-      "explanation": "Sinopsis itu adalah plot Amour (2012)."
+      "hint": "Drama romantis Austria 2012 arahan Michael Haneke ini dibintangi Jean-Louis Trintignant dan Emmanuelle Riva.",
+      "explanation": "Pasangan musisi lanjut usia di Paris menghadapi stroke dan penurunan ingatan dalam potret cinta yang menolak sentimentalitas mudah.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0087",
@@ -1932,7 +2534,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pangeran Yahudi yang dikhianati teman Romawinya menanggung perbudakan dan mencari penebusan lewat balap kereta kuda.",
       "media": {
@@ -1944,8 +2548,13 @@
         "ben hur",
         "ben-hur"
       ],
-      "hint": "Rilis 1959; epik sejarah dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Ben-Hur (1959)."
+      "hint": "William Wyler menyutradarai epik sejarah Amerika 1959 ini, dibintangi Charlton Heston dan Stephen Boyd.",
+      "explanation": "Pangeran Yahudi yang dikhianati sahabat Romawinya menempuh perbudakan, balap kereta, dan balas dendam di zaman Kristus.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1959
+      }
     },
     {
       "id": "GSYN-0088",
@@ -1955,7 +2564,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Perwira Inggris menyatukan suku-suku Arab melawan Kekaisaran Ottoman pada Perang Dunia Pertama.",
       "media": {
@@ -1966,8 +2577,13 @@
       "aliases": [
         "lawrence of arabia"
       ],
-      "hint": "Rilis 1962; epik sejarah dari Britania Raya.",
-      "explanation": "Sinopsis itu adalah plot Lawrence of Arabia (1962)."
+      "hint": "Epik sejarah Britania 1962 arahan David Lean ini dibintangi Peter O'Toole dan Omar Sharif.",
+      "explanation": "Perwira Britania yang memimpin pemberontakan Arab melawan Ottoman digambarkan heroik sekaligus terjebak identitas dan ambisi kekaisaran.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1962
+      }
     },
     {
       "id": "GSYN-0089",
@@ -1977,7 +2593,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Komposer istana yang dilalap iri menceritakan persaingannya dengan jenius musik muda yang brilian dan kasar.",
       "media": {
@@ -1988,8 +2606,13 @@
       "aliases": [
         "amadeus"
       ],
-      "hint": "Rilis 1984; drama biografi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Amadeus (1984)."
+      "hint": "Milos Forman menyutradarai drama biografi Amerika 1984 ini, dibintangi Murray Abraham dan Tom Hulce.",
+      "explanation": "Adaptasi drama Peter Shaffer ini membaca iri hati Salieri terhadap Mozart sebagai perang manusia biasa melawan bakat yang terasa tidak adil.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GSYN-0090",
@@ -1999,7 +2622,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Rakyat biasa Skotlandia memimpin pemberontakan melawan kekuasaan Inggris setelah tragedi pribadi.",
       "media": {
@@ -2010,8 +2635,13 @@
       "aliases": [
         "braveheart"
       ],
-      "hint": "Rilis 1995; epik sejarah dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Braveheart (1995)."
+      "hint": "Epik sejarah Amerika 1995 yang disutradarai dan dibintangi Mel Gibson ini berlatar Skotlandia abad ke-13.",
+      "explanation": "Kisah William Wallace melawan Inggris dipenuhi kebebasan artistik, tetapi pidato dan pertempurannya membentuk citra patriotisme Skotlandia bagi penonton global.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0091",
@@ -2021,7 +2651,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Jenderal Romawi yang dikhianati dijual sebagai budak dan bertarung di arena membalas dendam keluarganya yang dibunuh.",
       "media": {
@@ -2032,8 +2664,13 @@
       "aliases": [
         "gladiator"
       ],
-      "hint": "Rilis 2000; drama aksi sejarah dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Gladiator (2000)."
+      "hint": "Ridley Scott menyutradarai drama aksi sejarah Amerika 2000 ini, dibintangi Russell Crowe dan Joaquin Phoenix.",
+      "explanation": "Jenderal Romawi yang dikhianati kaisar baru bertarung di arena Colosseum demi balas dendam dan gagasan republik yang hilang.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0092",
@@ -2043,7 +2680,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Sesudah D-Day, satu regu melintasi Normandia membawa pulang penerjun payung yang semua saudaranya gugur.",
       "media": {
@@ -2054,8 +2693,13 @@
       "aliases": [
         "saving private ryan"
       ],
-      "hint": "Rilis 1998; drama perang dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Saving Private Ryan (1998)."
+      "hint": "Drama perang Amerika 1998 arahan Steven Spielberg ini dibintangi Tom Hanks dan Matt Damon.",
+      "explanation": "Pendaratan Normandia dan misi menyelamatkan prajurit terakhir dari empat bersaudara mempertanyakan harga nyawa yang ditukar untuk simbol kemanusiaan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0093",
@@ -2065,7 +2709,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pengusaha Jerman memakai pabriknya melindungi pekerja Yahudi dari Holocaust.",
       "media": {
@@ -2076,8 +2722,13 @@
       "aliases": [
         "schindler's list"
       ],
-      "hint": "Rilis 1993; drama sejarah dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Schindler's List (1993)."
+      "hint": "Steven Spielberg menyutradarai drama sejarah Amerika 1993 ini, dibintangi Liam Neeson, Ben Kingsley, dan Ralph Fiennes.",
+      "explanation": "Pengusaha Jerman Oskar Schindler yang awalnya mencari untung dari perang berakhir menyelamatkan lebih dari seribu pekerja Yahudi.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
     },
     {
       "id": "GSYN-0094",
@@ -2087,7 +2738,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Taruna FBI muda meminta bantuan psikiater kanibal yang dipenjara untuk menangkap pembunuh berantai lain.",
       "media": {
@@ -2099,8 +2752,13 @@
         "silence of the lambs",
         "the silence of the lambs"
       ],
-      "hint": "Rilis 1991; thriller psikologis dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Silence of the Lambs (1991)."
+      "hint": "Thriller psikologis Amerika 1991 arahan Jonathan Demme ini dibintangi Jodie Foster dan Anthony Hopkins.",
+      "explanation": "Agen FBI pemula Clarice Starling meminta bantuan pembunuh berantai Hannibal Lecter untuk memburu pembunuh lain.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
     },
     {
       "id": "GSYN-0095",
@@ -2110,7 +2768,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Dua detektif memburu pembunuh yang mengatur pembunuhan berdasarkan tujuh dosa mematikan.",
       "media": {
@@ -2122,8 +2782,13 @@
         "se7en",
         "seven"
       ],
-      "hint": "Rilis 1995; thriller kriminal dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Se7en (1995)."
+      "hint": "David Fincher menyutradarai thriller kriminal Amerika 1995 ini, dibintangi Morgan Freeman dan Brad Pitt.",
+      "explanation": "Dua detektif memburu pembunuh yang memakai dosa mematikan sebagai pola, dalam kota hujan yang terasa busuk dan tanpa harapan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0096",
@@ -2133,7 +2798,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pekerja kantoran insomnia dan pembuat sabun karismatik membentuk klub bawah tanah yang berubah kacau.",
       "media": {
@@ -2144,8 +2811,13 @@
       "aliases": [
         "fight club"
       ],
-      "hint": "Rilis 1999; drama psikologis dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Fight Club (1999)."
+      "hint": "Drama psikologis Amerika 1999 arahan David Fincher ini dibintangi Edward Norton, Brad Pitt, dan Helena Bonham Carter.",
+      "explanation": "Adaptasi novel Chuck Palahniuk ini menyindir konsumerisme dan maskulinitas lewat klub tinju bawah tanah yang berubah menjadi gerakan anarkis.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GSYN-0097",
@@ -2155,7 +2827,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Petugas kebersihan jenius matematika didorong terapis menghadapi masa lalu dan potensinya.",
       "media": {
@@ -2166,8 +2840,13 @@
       "aliases": [
         "good will hunting"
       ],
-      "hint": "Rilis 1997; drama dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Good Will Hunting (1997)."
+      "hint": "Gus Van Sant menyutradarai drama Amerika 1997 ini, dibintangi Matt Damon, Robin Williams, dan Ben Affleck.",
+      "explanation": "Petugas kebersihan MIT dengan bakat matematika luar biasa dipaksa memilih antara masa lalu jalanan Boston dan masa depan yang menakutkan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GSYN-0098",
@@ -2177,7 +2856,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pria perlahan sadar seluruh hidupnya disiarkan sebagai acara televisi realitas.",
       "media": {
@@ -2189,8 +2870,13 @@
         "the truman show",
         "truman show"
       ],
-      "hint": "Rilis 1998; drama satir dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot The Truman Show (1998)."
+      "hint": "Drama satir Amerika 1998 arahan Peter Weir ini dibintangi Jim Carrey, Laura Linney, dan Ed Harris.",
+      "explanation": "Hidup yang disiarkan sejak lahir sebagai acara televisi menjadi ramalan tajam tentang realitas buatan, iklan terselubung, dan kebebasan memilih.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0099",
@@ -2200,7 +2886,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Pembawa acara cuaca sinis mengulang hari festival kota kecil yang sama terus-menerus sampai ia berubah.",
       "media": {
@@ -2211,8 +2899,13 @@
       "aliases": [
         "groundhog day"
       ],
-      "hint": "Rilis 1993; komedi fantasi dari Amerika Serikat.",
-      "explanation": "Sinopsis itu adalah plot Groundhog Day (1993)."
+      "hint": "Harold Ramis menyutradarai komedi fantasi Amerika 1993 ini, dibintangi Bill Murray dan Andie MacDowell.",
+      "explanation": "Penyiar cuaca sinis yang mengulang hari yang sama di Punxsutawney belajar berubah hanya setelah kehabisan cara memanfaatkan keabadian kecilnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
     },
     {
       "id": "GSYN-0100",
@@ -2222,7 +2915,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Empat guru SMA menguji teori bahwa menjaga kadar alkohol tetap dalam darah akan memperbaiki hidup mereka.",
       "media": {
@@ -2233,8 +2928,1495 @@
       "aliases": [
         "another round"
       ],
-      "hint": "Rilis 2020; drama komedi dari Denmark.",
-      "explanation": "Sinopsis itu adalah plot Another Round (2020)."
+      "hint": "Komedi drama Denmark 2020 arahan Thomas Vinterberg ini dibintangi Mads Mikkelsen dan Thomas Bo Larsen.",
+      "explanation": "Empat guru yang bereksperimen menjaga kadar alkohol darah menemukan kegembiraan hidup sekaligus kehancuran yang datang bersama kebiasaan minum.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
+    },
+    {
+      "id": "GSYN-0101",
+      "no": 101,
+      "concept": "movie-synopsis:brief-encounter",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Seorang perempuan menikah dan dokter yang juga sudah berkeluarga bertemu tiap pekan di stasiun kereta, lalu jatuh cinta lewat pertemuan singkat yang selalu dibatasi jadwal pulang.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Brief Encounter",
+      "aliases": [
+        "brief encounter"
+      ],
+      "hint": "Drama romantis Inggris 1945 karya David Lean ini diadaptasi dari drama panggung Noel Coward dan dibintangi Celia Johnson.",
+      "explanation": "Brief Encounter (1945) karya David Lean terkenal karena narasi batin dan pertemuan stasiun yang menahan emosi, bukan melodrama besar.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1945
+      }
+    },
+    {
+      "id": "GSYN-0102",
+      "no": 102,
+      "concept": "movie-synopsis:breathless",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pencuri mobil yang membunuh polisi bersembunyi di Paris bersama mahasiswi Amerika, sambil bermimpi kabur ke Italia dan terus dikejar aparat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Breathless",
+      "aliases": [
+        "breathless",
+        "a bout de souffle",
+        "à bout de souffle"
+      ],
+      "hint": "Film Prancis 1960 karya Jean-Luc Godard ini jadi tonggak French New Wave dengan jump cut dan kamera genggam di jalanan Paris.",
+      "explanation": "Breathless (1960) mengubah bahasa film lewat gaya improvisasi Godard dan penampilan Jean-Paul Belmondo serta Jean Seberg.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1960
+      }
+    },
+    {
+      "id": "GSYN-0103",
+      "no": 103,
+      "concept": "movie-synopsis:the-leopard",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pangeran tua Sisilia menyaksikan runtuhnya aristokrasi saat penyatuan Italia, lalu mendukung pernikahan keponakannya dengan putri borjuis kaya demi menyelamatkan pengaruh keluarga.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Leopard",
+      "aliases": [
+        "the leopard",
+        "il gattopardo"
+      ],
+      "hint": "Epik Italia 1963 karya Luchino Visconti ini dibintangi Burt Lancaster dan diadaptasi dari novel Giuseppe Tomasi di Lampedusa.",
+      "explanation": "The Leopard (1963) memotret perubahan kelas di Sisilia abad ke-19, dengan adegan dansa panjang sebagai perpisahan dunia lama.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1963
+      }
+    },
+    {
+      "id": "GSYN-0104",
+      "no": 104,
+      "concept": "movie-synopsis:closely-watched-trains",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemuda magang di stasiun kecil Cekoslowakia yang diduduki Nazi lebih cemas soal pengalaman seksualnya, sampai ia terseret rencana meledakkan kereta amunisi Jerman.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Closely Watched Trains",
+      "aliases": [
+        "closely watched trains",
+        "ostre sledovane vlaky",
+        "ostře sledované vlaky"
+      ],
+      "hint": "Komedi-drama Cekoslowakia 1966 karya Jiri Menzel ini bagian dari Czech New Wave dan memenangi Oscar film berbahasa asing.",
+      "explanation": "Closely Watched Trains (1966) mencampur humor canggung masa muda dengan perlawanan masa perang tanpa nada heroik berlebihan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1966
+      }
+    },
+    {
+      "id": "GSYN-0105",
+      "no": 105,
+      "concept": "movie-synopsis:the-graduate",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Lulusan muda yang gamang soal masa depan terseret hubungan rahasia dengan istri rekan ayahnya, lalu justru jatuh cinta pada putri perempuan itu.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Graduate",
+      "aliases": [
+        "the graduate"
+      ],
+      "hint": "Film Amerika 1967 karya Mike Nichols ini dibintangi Dustin Hoffman dan Anne Bancroft, dengan lagu Simon and Garfunkel yang melekat kuat.",
+      "explanation": "The Graduate (1967) menangkap kegamangan generasi muda Amerika akhir 1960-an dan membuat Dustin Hoffman dikenal luas.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1967
+      }
+    },
+    {
+      "id": "GSYN-0106",
+      "no": 106,
+      "concept": "movie-synopsis:butch-cassidy-and-the-sundance-kid",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Dua perampok kereta dan bank di akhir era Wild West kabur dari regu pengejar tak kenal lelah sampai ke Bolivia, tetapi masa mereka sudah lewat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Butch Cassidy and the Sundance Kid",
+      "aliases": [
+        "butch cassidy and the sundance kid"
+      ],
+      "hint": "Western Amerika 1969 karya George Roy Hill ini memasangkan Paul Newman dan Robert Redford.",
+      "explanation": "Butch Cassidy and the Sundance Kid (1969) memadukan humor persahabatan dengan elegi untuk frontier yang menghilang.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1969
+      }
+    },
+    {
+      "id": "GSYN-0107",
+      "no": 107,
+      "concept": "movie-synopsis:harold-and-maude",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemuda kaya yang terobsesi kematian dan pura-pura bunuh diri berulang kali jatuh cinta pada perempuan 79 tahun yang hidup bebas dan mencuri mobil demi kesenangan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Harold and Maude",
+      "aliases": [
+        "harold and maude"
+      ],
+      "hint": "Komedi gelap Amerika 1971 karya Hal Ashby ini diiringi lagu-lagu Cat Stevens.",
+      "explanation": "Harold and Maude (1971) awalnya gagal di box office lalu jadi film kultus tentang memilih hidup sepenuhnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
+    },
+    {
+      "id": "GSYN-0108",
+      "no": 108,
+      "concept": "movie-synopsis:paper-moon",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Penipu keliling era Depresi Besar terpaksa membawa gadis yatim yang mungkin anaknya, dan gadis itu ternyata lebih pintar memeras uang dari orang berduka.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Paper Moon",
+      "aliases": [
+        "paper moon"
+      ],
+      "hint": "Komedi-drama hitam putih Amerika 1973 karya Peter Bogdanovich ini dibintangi ayah-anak Ryan dan Tatum O'Neal.",
+      "explanation": "Paper Moon (1973) membuat Tatum O'Neal memenangi Oscar pada usia sepuluh tahun.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
+    },
+    {
+      "id": "GSYN-0109",
+      "no": 109,
+      "concept": "movie-synopsis:the-conversation",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Ahli penyadapan penyendiri merekam percakapan pasangan muda di taman, lalu dihantui rasa bersalah bahwa rekamannya akan menyebabkan pembunuhan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Conversation",
+      "aliases": [
+        "the conversation"
+      ],
+      "hint": "Thriller Amerika 1974 karya Francis Ford Coppola ini dibintangi Gene Hackman dan lahir di era skandal Watergate.",
+      "explanation": "The Conversation (1974) memakai pengulangan potongan rekaman yang sama untuk mengubah makna seluruh cerita.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1974
+      }
+    },
+    {
+      "id": "GSYN-0110",
+      "no": 110,
+      "concept": "movie-synopsis:nashville",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Puluhan musisi country, politisi, jurnalis, dan penggemar saling bersinggungan selama lima hari menjelang konser kampanye, sampai kekerasan meledak di panggung terbuka.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Nashville",
+      "aliases": [
+        "nashville"
+      ],
+      "hint": "Drama ansambel Amerika 1975 karya Robert Altman ini memakai banyak alur dan dialog tumpang tindih khas sang sutradara.",
+      "explanation": "Nashville (1975) adalah potret satir Amerika pasca-Vietnam lewat industri musik country dan politik pertunjukan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
+    },
+    {
+      "id": "GSYN-0111",
+      "no": 111,
+      "concept": "movie-synopsis:annie-hall",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Komedian neurotik New York menengok kembali hubungannya dengan penyanyi ceria dari Midwest, dari kencan canggung sampai perpisahan yang tak bisa ia terima begitu saja.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Annie Hall",
+      "aliases": [
+        "annie hall"
+      ],
+      "hint": "Komedi romantis Amerika 1977 ini ditulis, disutradarai, dan dibintangi Woody Allen bersama Diane Keaton.",
+      "explanation": "Annie Hall (1977) memenangi Oscar film terbaik dan mempopulerkan gaya bercerita langsung ke kamera dalam komedi romantis.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
+    },
+    {
+      "id": "GSYN-0112",
+      "no": 112,
+      "concept": "movie-synopsis:days-of-heaven",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pasangan buruh yang kabur dari Chicago berpura-pura kakak-beradik saat panen gandum di Texas, lalu sang perempuan menikahi petani kaya yang dikira sekarat.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Days of Heaven",
+      "aliases": [
+        "days of heaven"
+      ],
+      "hint": "Drama Amerika 1978 karya Terrence Malick ini terkenal dengan fotografi jam emas oleh Nestor Almendros dan Haskell Wexler.",
+      "explanation": "Days of Heaven (1978) diceritakan lewat suara anak dan gambar ladang luas, bukan dialog penjelasan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1978
+      }
+    },
+    {
+      "id": "GSYN-0113",
+      "no": 113,
+      "concept": "movie-synopsis:paris-texas",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Laki-laki yang muncul bisu dari gurun setelah bertahun-tahun hilang perlahan menyambung lagi hubungan dengan anaknya, lalu mencari istri yang dulu ia tinggalkan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Paris, Texas",
+      "aliases": [
+        "paris, texas",
+        "paris texas"
+      ],
+      "hint": "Drama jalanan 1984 karya Wim Wenders ini dibintangi Harry Dean Stanton dan Nastassja Kinski dengan musik slide guitar Ry Cooder.",
+      "explanation": "Paris, Texas (1984) memenangi Palme d'Or dan adegan bilik kaca satu arahnya jadi ikon pengakuan dan penyesalan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
+    },
+    {
+      "id": "GSYN-0114",
+      "no": 114,
+      "concept": "movie-synopsis:brazil",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pegawai kementerian di negara birokratis distopia mengejar perempuan dari mimpinya setelah kesalahan ketik satu huruf membuat orang tak bersalah ditangkap sebagai teroris.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Brazil",
+      "aliases": [
+        "brazil"
+      ],
+      "hint": "Satir fiksi ilmiah Inggris 1985 karya Terry Gilliam ini dibintangi Jonathan Pryce dan Robert De Niro.",
+      "explanation": "Brazil (1985) terkenal karena pertarungan Gilliam melawan studio soal akhir cerita yang gelap.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1985
+      }
+    },
+    {
+      "id": "GSYN-0115",
+      "no": 115,
+      "concept": "movie-synopsis:blue-velvet",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Mahasiswa menemukan telinga manusia terpotong di lapangan kota kecil, lalu menyusup ke dunia penyanyi klub malam dan penjahat sadis yang menerornya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Blue Velvet",
+      "aliases": [
+        "blue velvet"
+      ],
+      "hint": "Thriller neo-noir Amerika 1986 karya David Lynch ini dibintangi Kyle MacLachlan, Isabella Rossellini, dan Dennis Hopper.",
+      "explanation": "Blue Velvet (1986) membongkar sisi gelap di balik pagar putih dan rumput rapi kota kecil Amerika.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1986
+      }
+    },
+    {
+      "id": "GSYN-0116",
+      "no": 116,
+      "concept": "movie-synopsis:babettes-feast",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pengungsi Prancis yang bekerja sebagai juru masak sederhana di desa Denmark yang saleh memenangkan lotre, lalu menghabiskannya untuk jamuan mewah bagi warga yang kaku.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Babette's Feast",
+      "aliases": [
+        "babette's feast",
+        "babettes gaestebud",
+        "babettes gæstebud"
+      ],
+      "hint": "Drama Denmark 1987 karya Gabriel Axel ini diadaptasi dari cerita Isak Dinesen dan memenangi Oscar film berbahasa asing.",
+      "explanation": "Babette's Feast (1987) menjadikan masakan sebagai bahasa syukur dan rekonsiliasi tanpa khotbah panjang.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
+    },
+    {
+      "id": "GSYN-0117",
+      "no": 117,
+      "concept": "movie-synopsis:do-the-right-thing",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pada hari terpanas musim panas di Brooklyn, ketegangan rasial di sekitar kedai pizza milik keluarga Italia-Amerika meledak jadi kerusuhan setelah polisi membunuh warga kulit hitam.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Do the Right Thing",
+      "aliases": [
+        "do the right thing"
+      ],
+      "hint": "Drama Amerika 1989 ini ditulis, disutradarai, dan dibintangi Spike Lee dengan latar Bedford-Stuyvesant.",
+      "explanation": "Do the Right Thing (1989) masih dibahas karena menolak memberi jawaban moral yang gampang soal kekerasan dan protes.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
+    },
+    {
+      "id": "GSYN-0118",
+      "no": 118,
+      "concept": "movie-synopsis:raise-the-red-lantern",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Mahasiswa yang terpaksa jadi selir keempat tuan tanah di Tiongkok 1920-an belajar bahwa lentera merah di depan kamar menandai siapa yang dipilih tuan malam itu.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Raise the Red Lantern",
+      "aliases": [
+        "raise the red lantern",
+        "da hong deng long gao gao gua"
+      ],
+      "hint": "Drama Tiongkok 1991 karya Zhang Yimou ini dibintangi Gong Li dan diadaptasi dari novel Su Tong.",
+      "explanation": "Raise the Red Lantern (1991) memakai ritual rumah tangga dan warna untuk menunjukkan kuasa patriarki yang mengurung para perempuan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GSYN-0119",
+      "no": 119,
+      "concept": "movie-synopsis:farewell-my-concubine",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Dua sahabat pemain opera Peking melewati puluhan tahun gejolak Tiongkok, dari latihan keras masa kecil sampai pengkhianatan pada Revolusi Kebudayaan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Farewell My Concubine",
+      "aliases": [
+        "farewell my concubine",
+        "ba wang bie ji"
+      ],
+      "hint": "Epik Tiongkok 1993 karya Chen Kaige ini dibintangi Leslie Cheung dan Gong Li serta memenangi Palme d'Or.",
+      "explanation": "Farewell My Concubine (1993) mengikat identitas panggung dan hidup pribadi sampai keduanya tak bisa dipisahkan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GSYN-0120",
+      "no": 120,
+      "concept": "movie-synopsis:three-colours-blue",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Komposer yang kehilangan suami dan anaknya dalam kecelakaan mobil mencoba memutus semua ikatan, tetapi konserto terakhir suaminya terus menariknya kembali ke hidup.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Three Colours: Blue",
+      "aliases": [
+        "three colours: blue",
+        "three colors: blue",
+        "trois couleurs: bleu"
+      ],
+      "hint": "Drama Prancis-Polandia 1993 karya Krzysztof Kieslowski ini dibintangi Juliette Binoche dan membuka trilogi warna sang sutradara.",
+      "explanation": "Three Colours: Blue (1993) mengolah duka lewat musik, cahaya, dan detail kecil, bukan tangisan melodramatis.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GSYN-0121",
+      "no": 121,
+      "concept": "movie-synopsis:before-sunrise",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Pemuda Amerika dan perempuan Prancis bertemu di kereta, turun di Wina, dan menghabiskan satu malam berjalan serta mengobrol sebelum berpisah pagi harinya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Before Sunrise",
+      "aliases": [
+        "before sunrise"
+      ],
+      "hint": "Romansa Amerika-Austria 1995 karya Richard Linklater ini dibintangi Ethan Hawke dan Julie Delpy.",
+      "explanation": "Before Sunrise (1995) kemudian tumbuh jadi trilogi yang mengikuti pasangan yang sama sembilan tahun sekali.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
+    },
+    {
+      "id": "GSYN-0122",
+      "no": 122,
+      "concept": "movie-synopsis:taste-of-cherry",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Laki-laki berkeliling pinggiran Teheran dengan mobil menawarkan uang kepada orang asing yang mau menguburnya setelah ia mengakhiri hidup, dan tiap penumpang menjawab dengan cara berbeda.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Taste of Cherry",
+      "aliases": [
+        "taste of cherry",
+        "ta'm-e gilas"
+      ],
+      "hint": "Drama Iran 1997 karya Abbas Kiarostami ini memenangi Palme d'Or dan terkenal dengan akhir yang memecah ilusi film.",
+      "explanation": "Taste of Cherry (1997) menolak menjelaskan alasan tokohnya, sehingga percakapan di mobil jadi inti filmnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
+    },
+    {
+      "id": "GSYN-0123",
+      "no": 123,
+      "concept": "movie-synopsis:central-station",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Mantan guru yang menuliskan surat untuk orang buta huruf di stasiun Rio mengantar bocah yang ibunya tewas tertabrak untuk mencari ayah yang belum pernah ia temui.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Central Station",
+      "aliases": [
+        "central station",
+        "central do brasil"
+      ],
+      "hint": "Drama Brasil 1998 karya Walter Salles ini dibintangi Fernanda Montenegro dan memenangi Beruang Emas Berlin.",
+      "explanation": "Central Station (1998) mengubah perjalanan darat melintasi Brasil jadi kisah ibu dan anak yang terbentuk perlahan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GSYN-0124",
+      "no": 124,
+      "concept": "movie-synopsis:all-about-my-mother",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Perawat yang anak remajanya tewas tertabrak saat mengejar tanda tangan aktris pergi ke Barcelona mencari ayah anaknya, lalu merawat aktris itu, sahabat trans, dan biarawati hamil.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "All About My Mother",
+      "aliases": [
+        "all about my mother",
+        "todo sobre mi madre"
+      ],
+      "hint": "Melodrama Spanyol 1999 karya Pedro Almodovar ini memenangi Oscar film berbahasa asing.",
+      "explanation": "All About My Mother (1999) adalah penghormatan Almodovar kepada perempuan, teater, dan film klasik tentang aktris panggung.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GSYN-0125",
+      "no": 125,
+      "concept": "movie-synopsis:the-secret-in-their-eyes",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pensiunan penyelidik pengadilan menulis novel tentang kasus pembunuhan lama yang belum tuntas, sambil menghadapi cinta yang puluhan tahun tidak ia ungkapkan kepada atasannya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Secret in Their Eyes",
+      "aliases": [
+        "the secret in their eyes",
+        "el secreto de sus ojos"
+      ],
+      "hint": "Film Argentina 2009 karya Juan Jose Campanella ini dibintangi Ricardo Darin dan Soledad Villamil.",
+      "explanation": "The Secret in Their Eyes (2009) memadukan penyelidikan kriminal dengan penyesalan pribadi dan memenangkan Oscar Film Berbahasa Asing Terbaik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GSYN-0126",
+      "no": 126,
+      "concept": "movie-synopsis:in-the-mood-for-love",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Dua tetangga di Hong Kong 1960-an sadar pasangan masing-masing berselingkuh satu sama lain, lalu menahan perasaan mereka dalam pertemuan lorong dan kedai mi yang berulang.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "In the Mood for Love",
+      "aliases": [
+        "in the mood for love",
+        "fa yeung nin wa"
+      ],
+      "hint": "Romansa Hong Kong 2000 karya Wong Kar-wai ini dibintangi Tony Leung Chiu-wai dan Maggie Cheung.",
+      "explanation": "In the Mood for Love (2000) terkenal dengan gaun cheongsam, musik gesek, dan kerinduan yang nyaris tak pernah diucapkan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
+    },
+    {
+      "id": "GSYN-0127",
+      "no": 127,
+      "concept": "movie-synopsis:the-artist",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Bintang film bisu Hollywood merosot ketika film bersuara mengambil alih, sementara aktris muda yang dulu ia bantu justru naik daun.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Artist",
+      "aliases": [
+        "the artist"
+      ],
+      "hint": "Film Prancis 2011 karya Michel Hazanavicius ini hampir seluruhnya bisu dan hitam putih, dibintangi Jean Dujardin.",
+      "explanation": "The Artist (2011) memakai bahasa film bisu untuk bercerita tentang peralihan Hollywood ke era suara dan memenangkan Oscar Film Terbaik.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GSYN-0128",
+      "no": 128,
+      "concept": "movie-synopsis:y-tu-mama-tambien",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Dua remaja Meksiko mengajak perempuan Spanyol yang lebih tua berkendara ke pantai khayalan, dan perjalanan itu membongkar persahabatan serta kelas sosial mereka.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Y Tu Mamá También",
+      "aliases": [
+        "y tu mama tambien",
+        "y tu mamá también"
+      ],
+      "hint": "Drama jalanan Meksiko 2001 karya Alfonso Cuaron ini dibintangi Gael Garcia Bernal, Diego Luna, dan Maribel Verdu.",
+      "explanation": "Y Tu Mamá También (2001) memakai narasi yang menyela untuk menunjukkan Meksiko di luar mobil para tokohnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
+    },
+    {
+      "id": "GSYN-0129",
+      "no": 129,
+      "concept": "movie-synopsis:talk-to-her",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Dua laki-laki bertemu di rumah sakit karena perempuan yang mereka cintai sama-sama koma, dan kesetiaan salah satunya berubah jadi pelanggaran yang mengguncang.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Talk to Her",
+      "aliases": [
+        "talk to her",
+        "hable con ella"
+      ],
+      "hint": "Drama Spanyol 2002 karya Pedro Almodovar ini memenangi Oscar skenario asli terbaik.",
+      "explanation": "Talk to Her (2002) sengaja membuat penonton tidak nyaman soal batas cinta, perawatan, dan persetujuan.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
+    },
+    {
+      "id": "GSYN-0130",
+      "no": 130,
+      "concept": "movie-synopsis:lost-in-translation",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Aktor Amerika yang menua dan pengantin muda yang kesepian bertemu di hotel Tokyo, lalu menghabiskan malam-malam tanpa tidur berkeliling kota yang tak mereka pahami bahasanya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Lost in Translation",
+      "aliases": [
+        "lost in translation"
+      ],
+      "hint": "Drama Amerika-Jepang 2003 karya Sofia Coppola ini dibintangi Bill Murray dan Scarlett Johansson.",
+      "explanation": "Lost in Translation (2003) terkenal dengan bisikan akhir yang sengaja tak terdengar penonton.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GSYN-0131",
+      "no": 131,
+      "concept": "movie-synopsis:the-motorcycle-diaries",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Mahasiswa kedokteran Argentina dan sahabatnya berkeliling Amerika Selatan naik motor reyot, dan kemiskinan yang mereka lihat mengubah pandangan hidup sang mahasiswa.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Motorcycle Diaries",
+      "aliases": [
+        "the motorcycle diaries",
+        "diarios de motocicleta"
+      ],
+      "hint": "Drama biografi 2004 karya Walter Salles ini dibintangi Gael Garcia Bernal sebagai Ernesto Guevara muda.",
+      "explanation": "The Motorcycle Diaries (2004) diadaptasi dari catatan perjalanan Guevara sebelum ia dikenal sebagai revolusioner.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
+    },
+    {
+      "id": "GSYN-0132",
+      "no": 132,
+      "concept": "movie-synopsis:the-host",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Monster mutan dari Sungai Han menculik siswi sekolah, dan keluarganya yang miskin melawan birokrasi serta karantina pemerintah untuk menyelamatkannya sendiri.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Host",
+      "aliases": [
+        "the host",
+        "gwoemul"
+      ],
+      "hint": "Film monster Korea Selatan 2006 karya Bong Joon-ho ini dibintangi Song Kang-ho.",
+      "explanation": "The Host (2006) mencampur horor monster, komedi keluarga, dan satir politik dalam satu film.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
+    },
+    {
+      "id": "GSYN-0133",
+      "no": 133,
+      "concept": "movie-synopsis:there-will-be-blood",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Penambang perak yang berubah jadi raja minyak membeli tanah kota kecil California, lalu berseteru dengan pendeta muda yang sama ambisiusnya soal uang dan kuasa.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "There Will Be Blood",
+      "aliases": [
+        "there will be blood"
+      ],
+      "hint": "Drama Amerika 2007 karya Paul Thomas Anderson ini memberi Daniel Day-Lewis Oscar aktor terbaik.",
+      "explanation": "There Will Be Blood (2007) diadaptasi longgar dari novel Oil! karya Upton Sinclair.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
+    },
+    {
+      "id": "GSYN-0134",
+      "no": 134,
+      "concept": "movie-synopsis:waltz-with-bashir",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pembuat film Israel yang tak ingat pengalamannya sebagai tentara di Lebanon 1982 mewawancarai kawan lama, dan ingatan yang hilang itu menuntun ke pembantaian kamp pengungsi.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Waltz with Bashir",
+      "aliases": [
+        "waltz with bashir",
+        "vals im bashir"
+      ],
+      "hint": "Dokumenter animasi Israel 2008 karya Ari Folman ini memakai gambar rotoskop untuk ingatan perang yang terpecah.",
+      "explanation": "Waltz with Bashir (2008) beralih ke rekaman nyata hanya pada adegan terakhirnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GSYN-0135",
+      "no": 135,
+      "concept": "movie-synopsis:a-prophet",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Pemuda Arab-Prancis yang buta huruf masuk penjara dan dipaksa membunuh untuk mafia Korsika, lalu belajar membaca, berdagang, dan merebut kuasa dari dalam sel.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "A Prophet",
+      "aliases": [
+        "a prophet",
+        "un prophete",
+        "un prophète"
+      ],
+      "hint": "Drama kriminal Prancis 2009 karya Jacques Audiard ini dibintangi Tahar Rahim dan memenangi Grand Prix Cannes.",
+      "explanation": "A Prophet (2009) adalah kisah naik kelas lewat kejahatan yang dibalik jadi potret diskriminasi di Prancis.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GSYN-0136",
+      "no": 136,
+      "concept": "movie-synopsis:moneyball",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Manajer tim bisbol miskin Oakland memakai statistik pemain yang diremehkan untuk bersaing dengan klub kaya, melawan penolakan pencari bakat lamanya sendiri.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Moneyball",
+      "aliases": [
+        "moneyball"
+      ],
+      "hint": "Drama olahraga Amerika 2011 karya Bennett Miller ini dibintangi Brad Pitt dan Jonah Hill dari buku Michael Lewis.",
+      "explanation": "Moneyball (2011) membuat analisis data jadi drama, dan pendekatan sabermetriknya kemudian menyebar ke olahraga lain.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GSYN-0137",
+      "no": 137,
+      "concept": "movie-synopsis:the-great-beauty",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Jurnalis dan mantan novelis berusia 65 tahun berkeliling pesta serta reruntuhan Roma, merenungkan hidup glamor yang kosong setelah ulang tahunnya yang mewah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Great Beauty",
+      "aliases": [
+        "the great beauty",
+        "la grande bellezza"
+      ],
+      "hint": "Drama Italia 2013 karya Paolo Sorrentino ini dibintangi Toni Servillo dan memenangi Oscar film berbahasa asing.",
+      "explanation": "The Great Beauty (2013) sering dibandingkan dengan La Dolce Vita karya Fellini karena Roma dan pesta-pestanya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
+    },
+    {
+      "id": "GSYN-0138",
+      "no": 138,
+      "concept": "movie-synopsis:leviathan",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Montir di kota pantai Rusia melawan wali kota korup yang mau merebut tanah dan rumahnya, dibantu sahabat pengacara dari Moskow yang justru memperkeruh segalanya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Leviathan",
+      "aliases": [
+        "leviathan",
+        "leviafan"
+      ],
+      "hint": "Drama Rusia 2014 karya Andrey Zvyagintsev ini memenangi skenario terbaik di Cannes.",
+      "explanation": "Leviathan (2014) memakai kisah Ayub dan kerangka paus raksasa untuk bicara kuasa negara dan gereja.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
+    },
+    {
+      "id": "GSYN-0139",
+      "no": 139,
+      "concept": "movie-synopsis:spotlight",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Tim jurnalis investigasi Boston membongkar pelecehan anak oleh pastor dan penutupan sistematis oleh keuskupan, dengan memeriksa arsip bertahun-tahun dan mewawancarai korban.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Spotlight",
+      "aliases": [
+        "spotlight"
+      ],
+      "hint": "Drama Amerika 2015 karya Tom McCarthy ini memenangi Oscar film terbaik dan dibintangi Mark Ruffalo serta Rachel McAdams.",
+      "explanation": "Spotlight (2015) mengangkat kerja nyata tim Boston Globe yang memenangi Pulitzer 2003.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
+    },
+    {
+      "id": "GSYN-0140",
+      "no": 140,
+      "concept": "movie-synopsis:toni-erdmann",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Ayah guru musik yang suka bercanda menyusul putrinya, konsultan bisnis kaku di Bukares, lalu muncul berulang kali memakai gigi palsu dan wig sebagai sosok rekaan.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Toni Erdmann",
+      "aliases": [
+        "toni erdmann"
+      ],
+      "hint": "Komedi-drama Jerman 2016 karya Maren Ade ini dibintangi Peter Simonischek dan Sandra Huller.",
+      "explanation": "Toni Erdmann (2016) memakai humor canggung hampir tiga jam untuk membicarakan kerja korporat dan jarak ayah-anak.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GSYN-0141",
+      "no": 141,
+      "concept": "movie-synopsis:istirahatlah-kata-kata",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Penyair dan aktivis buruh bersembunyi berpindah kota setelah kerusuhan 1996, jauh dari istri dan anaknya, sambil tetap menulis di tengah ketakutan ditangkap.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Istirahatlah Kata-Kata",
+      "aliases": [
+        "istirahatlah kata-kata",
+        "solo, solitude",
+        "solo solitude"
+      ],
+      "hint": "Drama Indonesia 2016 karya Yosep Anggi Noen ini mengangkat masa pelarian penyair Wiji Thukul.",
+      "explanation": "Istirahatlah Kata-Kata (2016) memilih keheningan dan keseharian pelarian, bukan adegan pengejaran besar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GSYN-0142",
+      "no": 142,
+      "concept": "movie-synopsis:lady-bird",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Siswi kelas akhir di Sacramento yang memberi dirinya nama baru bertengkar dengan ibunya soal kuliah di pantai timur, sambil berganti sahabat dan pacar di tahun terakhir sekolah.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Lady Bird",
+      "aliases": [
+        "lady bird"
+      ],
+      "hint": "Komedi-drama Amerika 2017 ini adalah debut penyutradaraan solo Greta Gerwig dan dibintangi Saoirse Ronan.",
+      "explanation": "Lady Bird (2017) diambil dari pengalaman Gerwig tumbuh di Sacramento, kota yang ia sebut dalam pidato perpisahan filmnya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
+    },
+    {
+      "id": "GSYN-0143",
+      "no": 143,
+      "concept": "movie-synopsis:cold-war",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Musisi Polandia dan penyanyi muda yang ia rekrut untuk ansambel rakyat jatuh cinta, terpisah oleh perbatasan Eropa Perang Dingin, dan bertemu lagi di Paris dengan luka yang sama.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Cold War",
+      "aliases": [
+        "cold war",
+        "zimna wojna"
+      ],
+      "hint": "Romansa hitam putih Polandia 2018 karya Pawel Pawlikowski ini terinspirasi orang tua sang sutradara.",
+      "explanation": "Cold War (2018) memberi Pawlikowski sutradara terbaik Cannes dan memakai format gambar hampir persegi.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
+    },
+    {
+      "id": "GSYN-0144",
+      "no": 144,
+      "concept": "movie-synopsis:kucumbu-tubuh-indahku",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Penari Lengger dari desa Jawa tumbuh di tengah ayah militer, kekerasan politik, dan tubuh yang terus dinilai orang lain, sampai tari jadi cara ia berdamai dengan dirinya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Kucumbu Tubuh Indahku",
+      "aliases": [
+        "kucumbu tubuh indahku",
+        "memories of my body"
+      ],
+      "hint": "Drama Indonesia 2018 karya Garin Nugroho ini terinspirasi hidup penari Rianto.",
+      "explanation": "Kucumbu Tubuh Indahku (2018) menjadi wakil Indonesia untuk Oscar dan sempat diprotes kelompok konservatif di dalam negeri.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
+    },
+    {
+      "id": "GSYN-0145",
+      "no": 145,
+      "concept": "movie-synopsis:sound-of-metal",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Drumer band metal yang kehilangan pendengaran secara tiba-tiba masuk komunitas tunarungu untuk belajar hidup tanpa suara, sambil menolak melepaskan musik dan pacarnya.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Sound of Metal",
+      "aliases": [
+        "sound of metal"
+      ],
+      "hint": "Drama Amerika 2019 karya Darius Marder ini dibintangi Riz Ahmed dan memenangi Oscar tata suara.",
+      "explanation": "Sound of Metal (2019) memakai desain suara subjektif agar penonton ikut merasakan pendengaran yang memudar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
+    },
+    {
+      "id": "GSYN-0146",
+      "no": 146,
+      "concept": "movie-synopsis:minari",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Keluarga imigran Korea pindah ke ladang Arkansas pada 1980-an untuk bertani, sementara nenek yang baru datang dari Korea mengasuh anak-anak dengan cara yang tak biasa.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Minari",
+      "aliases": [
+        "minari"
+      ],
+      "hint": "Drama Amerika 2020 karya Lee Isaac Chung ini memberi Youn Yuh-jung Oscar aktris pendukung.",
+      "explanation": "Minari (2020) diambil dari masa kecil Chung di Arkansas dan judulnya merujuk tanaman air Korea yang tumbuh di tepi sungai.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
+    },
+    {
+      "id": "GSYN-0147",
+      "no": 147,
+      "concept": "movie-synopsis:drive-my-car",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Sutradara teater yang istrinya meninggal menyutradarai drama multibahasa di Hiroshima dan terpaksa memakai sopir muda pendiam, yang perlahan membuka luka mereka berdua.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Drive My Car",
+      "aliases": [
+        "drive my car",
+        "doraibu mai ka",
+        "doraibu mai kā"
+      ],
+      "hint": "Drama Jepang 2021 karya Ryusuke Hamaguchi ini diadaptasi dari cerita pendek Haruki Murakami dan memenangi Oscar film internasional.",
+      "explanation": "Drive My Car (2021) memakai latihan drama Chekhov sebagai cermin duka yang tak bisa diucapkan langsung.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GSYN-0148",
+      "no": 148,
+      "concept": "movie-synopsis:aftersun",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Perempuan dewasa menonton rekaman liburan Turki bersama ayahnya saat ia berusia sebelas tahun, mencari tanda kesedihan ayah yang dulu tak ia pahami.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Aftersun",
+      "aliases": [
+        "aftersun"
+      ],
+      "hint": "Drama Inggris 2022 ini debut Charlotte Wells dan dibintangi Paul Mescal serta Frankie Corio.",
+      "explanation": "Aftersun (2022) membangun emosi dari jeda, tarian, dan rekaman kasar, bukan penjelasan masa lalu.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
+    },
+    {
+      "id": "GSYN-0149",
+      "no": 149,
+      "concept": "movie-synopsis:the-zone-of-interest",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Komandan kamp Auschwitz dan keluarganya hidup nyaman di rumah berdinding taman tepat di sebelah kamp, sementara suara dan asap kekejaman terdengar dari balik tembok.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Zone of Interest",
+      "aliases": [
+        "the zone of interest"
+      ],
+      "hint": "Drama Inggris-Polandia 2023 karya Jonathan Glazer ini diadaptasi longgar dari novel Martin Amis.",
+      "explanation": "The Zone of Interest (2023) tak pernah menunjukkan kekerasan kamp secara langsung dan justru mengandalkan tata suaranya.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
+    },
+    {
+      "id": "GSYN-0150",
+      "no": 150,
+      "concept": "movie-synopsis:anora",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Penari klub malam Brooklyn menikah impulsif dengan putra oligarki Rusia di Las Vegas, lalu orang tua pemuda itu mengirim orang untuk membatalkan pernikahan tersebut.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Anora",
+      "aliases": [
+        "anora"
+      ],
+      "hint": "Komedi-drama Amerika 2024 karya Sean Baker ini memenangi Palme d'Or dan Oscar film terbaik, dibintangi Mikey Madison.",
+      "explanation": "Anora (2024) beralih dari dongeng glamor ke kekacauan semalam yang menguji siapa yang benar-benar berkuasa.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     }
   ]
 }

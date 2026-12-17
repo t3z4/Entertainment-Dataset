@@ -1,8 +1,8 @@
 {
   "locale": "en",
   "category": "guess-series",
-  "version": "1.0.0",
-  "count": 100,
+  "version": "1.1.0",
+  "count": 150,
   "items": [
     {
       "id": "GSER-0001",
@@ -13,7 +13,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A chemistry teacher with a terminal diagnosis turns to making illegal drugs to secure his family's future.",
       "media": {
@@ -24,8 +25,13 @@
       "aliases": [
         "breaking bad"
       ],
-      "hint": "2008, crime drama, United States, cable series.",
-      "explanation": "The 2008 crime drama from United States matches the premise."
+      "hint": "This AMC crime drama by Vince Gilligan stars Bryan Cranston and is set in Albuquerque, New Mexico.",
+      "explanation": "The story traces an ordinary man's gradual transformation into a drug kingpin, with lies to his family and the moral price of each choice driving the tension.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GSER-0002",
@@ -36,7 +42,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A struggling small-time lawyer slowly transforms into a morally flexible attorney for criminals.",
       "media": {
@@ -47,8 +54,13 @@
       "aliases": [
         "better call saul"
       ],
-      "hint": "2015, crime drama, United States, cable series.",
-      "explanation": "The 2015 crime drama from United States matches the premise."
+      "hint": "This AMC series follows Jimmy McGill, played by Bob Odenkirk, in the same Albuquerque crime world as its predecessor.",
+      "explanation": "Its prequel format serves a slow character tragedy, showing how ambition, insecurity, and a fraught brotherly bond erode the lawyer's integrity.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GSER-0003",
@@ -59,7 +71,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: A New Jersey mob boss tries to balance organized crime with family life and therapy.",
       "media": {
@@ -70,8 +83,13 @@
       "aliases": [
         "the sopranos"
       ],
-      "hint": "1999, crime drama, United States, cable series.",
-      "explanation": "The 1999 crime drama from United States matches the premise."
+      "hint": "This HBO drama by David Chase casts James Gandolfini as Tony, a mob family head in therapy.",
+      "explanation": "The series reset the standard for television drama with an ambiguous antihero, blending mob violence, suburban family dynamics, and dark humor.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GSER-0004",
@@ -82,7 +100,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Police, drug dealers, dock workers, politicians, and journalists collide in a portrait of Baltimore institutions.",
       "media": {
@@ -93,8 +112,13 @@
       "aliases": [
         "the wire"
       ],
-      "hint": "2002, crime drama, United States, cable series.",
-      "explanation": "The 2002 crime drama from United States matches the premise."
+      "hint": "David Simon's HBO work shifts focus each season to a different Baltimore institution, from the docks to the newsroom.",
+      "explanation": "Its realism draws on the creators' journalism and police experience, showing how bureaucratic systems shape behavior on both sides of the law.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GSER-0005",
@@ -105,7 +129,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Advertising executives in 1960s New York sell products while hiding fractured private lives.",
       "media": {
@@ -116,8 +141,13 @@
       "aliases": [
         "mad men"
       ],
-      "hint": "2007, period drama, United States, cable series.",
-      "explanation": "The 2007 period drama from United States matches the premise."
+      "hint": "Matthew Weiner's AMC drama follows Don Draper, played by Jon Hamm, at a Madison Avenue advertising agency.",
+      "explanation": "Its 1960s setting explores identity, gender roles, and American consumerism, backed by meticulous period production design.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GSER-0006",
@@ -128,7 +158,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Noble houses scheme and war for control of a continent while an ancient threat gathers beyond a great wall.",
       "media": {
@@ -139,8 +170,13 @@
       "aliases": [
         "game of thrones"
       ],
-      "hint": "2011, fantasy drama, United States, cable series.",
-      "explanation": "The 2011 fantasy drama from United States matches the premise."
+      "hint": "This HBO adaptation of George R. R. Martin's novels is set in Westeros, where long winters and dragons are real threats.",
+      "explanation": "Its cinematic scale and willingness to kill leading characters reshaped audience expectations for televised fantasy and power politics.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GSER-0007",
@@ -151,7 +187,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A dragon-riding royal family tears itself apart over who should inherit the throne.",
       "media": {
@@ -162,8 +199,13 @@
       "aliases": [
         "house of the dragon"
       ],
-      "hint": "2022, fantasy drama, United States, cable series.",
-      "explanation": "The 2022 fantasy drama from United States matches the premise."
+      "hint": "This HBO prequel adapts Fire and Blood and centers on the Targaryen family about two centuries before its parent series.",
+      "explanation": "Its succession conflict escalates into a dragon-filled civil war, highlighting how patriarchy and family ambition destroy a dynasty from within.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0008",
@@ -174,7 +216,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Scientists, officials, and workers confront the aftermath of a catastrophic nuclear reactor explosion in 1986.",
       "media": {
@@ -185,8 +228,13 @@
       "aliases": [
         "chernobyl"
       ],
-      "hint": "2019, historical miniseries, United States and United Kingdom, cable miniseries.",
-      "explanation": "The 2019 historical miniseries from United States and United Kingdom matches the premise."
+      "hint": "This five-episode HBO and Sky miniseries by Craig Mazin casts Jared Harris as scientist Valery Legasov.",
+      "explanation": "The story stresses the cost of institutional lies in the Soviet Union, from official denial to the sacrifice of the cleanup workers.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSER-0009",
@@ -197,7 +245,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Each season follows different investigators haunted by a disturbing murder case.",
       "media": {
@@ -208,8 +257,13 @@
       "aliases": [
         "true detective"
       ],
-      "hint": "2014, crime anthology, United States, cable series.",
-      "explanation": "The 2014 crime anthology from United States matches the premise."
+      "hint": "Nic Pizzolatto's HBO crime anthology opens its first season in Louisiana with Matthew McConaughey and Woody Harrelson.",
+      "explanation": "Its anthology format gives each season a new case, place, and pair of investigators, tied together by gothic atmosphere and pessimistic philosophy.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSER-0010",
@@ -220,7 +274,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: The children of a media magnate fight for power as their father's grip on the empire weakens.",
       "media": {
@@ -231,8 +286,13 @@
       "aliases": [
         "succession"
       ],
-      "hint": "2018, satirical drama, United States, cable series.",
-      "explanation": "The 2018 satirical drama from United States matches the premise."
+      "hint": "Jesse Armstrong's HBO satire follows the Roy family, owners of the Waystar RoyCo media conglomerate.",
+      "explanation": "Its sharp dialogue and handheld camera style dissect power, wealth, and family wounds passed from father to children.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSER-0011",
@@ -243,7 +303,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A smuggler escorts a teenager who may hold the key to a cure across a fungus-ravaged America.",
       "media": {
@@ -254,8 +315,13 @@
       "aliases": [
         "the last of us"
       ],
-      "hint": "2023, post-apocalyptic drama, United States, cable series.",
-      "explanation": "The 2023 post-apocalyptic drama from United States matches the premise."
+      "hint": "This HBO adaptation of the Naughty Dog game pairs Pedro Pascal and Bella Ramsey as Joel and Ellie.",
+      "explanation": "Craig Mazin and Neil Druckmann preserve the game's emotional core while expanding survivor stories in a world collapsed by fungal infection.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GSER-0012",
@@ -266,7 +332,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A boy vanishes in a small town as a girl with psychokinetic powers escapes a secret laboratory.",
       "media": {
@@ -277,8 +344,13 @@
       "aliases": [
         "stranger things"
       ],
-      "hint": "2016, sci-fi horror, United States, streaming series.",
-      "explanation": "The 2016 sci-fi horror from United States matches the premise."
+      "hint": "The Duffer Brothers' Netflix series is set in the fictional town of Hawkins and a parallel dimension called the Upside Down.",
+      "explanation": "Its 1980s nostalgia blends horror, childhood friendship, and pop culture references, making it one of the most influential streaming series.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSER-0013",
@@ -289,7 +361,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A deadpan teenager investigates a monster mystery at a boarding school for outcasts.",
       "media": {
@@ -300,8 +373,13 @@
       "aliases": [
         "wednesday"
       ],
-      "hint": "2022, supernatural comedy, United States, streaming series.",
-      "explanation": "The 2022 supernatural comedy from United States matches the premise."
+      "hint": "This Netflix series directed by Tim Burton places Jenna Ortega at Nevermore Academy as the Addams family daughter.",
+      "explanation": "Its school mystery is wrapped in gothic aesthetics and deadpan humor, while giving its lead room to learn to open up to others.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0014",
@@ -312,7 +390,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A meticulous planner recruits eight thieves to occupy a mint and print billions while negotiating with police.",
       "media": {
@@ -324,8 +403,13 @@
         "la casa de papel",
         "money heist"
       ],
-      "hint": "2017, heist thriller, Spain, broadcast and streaming series.",
-      "explanation": "The 2017 heist thriller from Spain matches the premise."
+      "hint": "This Spanish thriller by Alex Pina is known for Dali masks, red jumpsuits, and a mastermind called the Professor.",
+      "explanation": "It first aired on Spanish television before exploding globally on Netflix, framing its robbery as symbolic resistance against the financial system.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GSER-0015",
@@ -336,7 +420,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Two children disappear in a town where a cave system connects several generations through time.",
       "media": {
@@ -347,8 +432,13 @@
       "aliases": [
         "dark"
       ],
-      "hint": "2017, sci-fi thriller, Germany, streaming series.",
-      "explanation": "The 2017 sci-fi thriller from Germany matches the premise."
+      "hint": "Netflix's first German-language series, by Baran bo Odar and Jantje Friese, is set in the town of Winden near a nuclear plant.",
+      "explanation": "Its tightly woven time structure explores determinism and a 33-year cycle, asking viewers to piece together family trees across several eras.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GSER-0016",
@@ -359,7 +449,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A gentleman thief inspired by classic French stories targets the wealthy family that ruined his father.",
       "media": {
@@ -370,8 +461,13 @@
       "aliases": [
         "lupin"
       ],
-      "hint": "2021, heist drama, France, streaming series.",
-      "explanation": "The 2021 heist drama from France matches the premise."
+      "hint": "This French Netflix series stars Omar Sy as Assane Diop, a thief who copies the methods of Arsene from Maurice Leblanc's classic tales.",
+      "explanation": "Its Paris heists are paired with a personal revenge story and commentary on class and racism in modern France.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0017",
@@ -382,7 +478,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A mutated monster hunter, a powerful sorceress, and a princess with a dangerous gift are bound by destiny.",
       "media": {
@@ -393,8 +490,13 @@
       "aliases": [
         "the witcher"
       ],
-      "hint": "2019, fantasy drama, United States and Poland, streaming series.",
-      "explanation": "The 2019 fantasy drama from United States and Poland matches the premise."
+      "hint": "This Netflix adaptation of Andrzej Sapkowski's books follows Geralt of Rivia, Yennefer, and Ciri across a war-torn continent.",
+      "explanation": "Its first season uses interlocking timelines to introduce its three leads before destiny brings them together.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSER-0018",
@@ -405,7 +507,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A lone bounty hunter protects a mysterious foundling while traveling the outer reaches of a galaxy.",
       "media": {
@@ -416,8 +519,13 @@
       "aliases": [
         "the mandalorian"
       ],
-      "hint": "2019, space western, United States, streaming series.",
-      "explanation": "The 2019 space western from United States matches the premise."
+      "hint": "Jon Favreau's Disney+ series follows Din Djarin and his foundling Grogu after the fall of the Empire.",
+      "explanation": "Its episodic adventure format revives the space western feel, while virtual stage technology changed how television is produced.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSER-0019",
@@ -428,7 +536,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A thief is drawn into a growing rebellion against an authoritarian galactic empire.",
       "media": {
@@ -439,8 +548,13 @@
       "aliases": [
         "andor"
       ],
-      "hint": "2022, sci-fi drama, United States, streaming series.",
-      "explanation": "The 2022 sci-fi drama from United States matches the premise."
+      "hint": "Tony Gilroy's Disney+ series is a Rogue One prequel centered on Cassian and the rebellion's spy network.",
+      "explanation": "Its grounded, political tone highlights the human cost of resistance, from prison bureaucracy to the sacrifices of unnamed people.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0020",
@@ -451,7 +565,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Office workers surgically split their memories so their work selves know nothing of life outside.",
       "media": {
@@ -462,8 +577,13 @@
       "aliases": [
         "severance"
       ],
-      "hint": "2022, sci-fi thriller, United States, streaming series.",
-      "explanation": "The 2022 sci-fi thriller from United States matches the premise."
+      "hint": "Dan Erickson's Apple TV+ thriller is set at Lumon Industries and stars Adam Scott.",
+      "explanation": "Its work-memory split concept becomes an allegory for work-life balance, wrapped in a sterile, tense retro office aesthetic.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0021",
@@ -474,7 +594,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: An American football coach with relentless optimism is hired to manage an English soccer club.",
       "media": {
@@ -485,8 +606,13 @@
       "aliases": [
         "ted lasso"
       ],
-      "hint": "2020, sports comedy-drama, United States, streaming series.",
-      "explanation": "The 2020 sports comedy-drama from United States matches the premise."
+      "hint": "This Apple TV+ comedy stars Jason Sudeikis as an American coach leading the fictional AFC Richmond club.",
+      "explanation": "Its sincere optimism opens up themes of mental health, masculinity, and empathy-based leadership in a soccer locker room.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0022",
@@ -497,7 +623,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A fine-dining chef returns home to save his late brother's chaotic sandwich shop.",
       "media": {
@@ -508,8 +635,13 @@
       "aliases": [
         "the bear"
       ],
-      "hint": "2022, comedy-drama, United States, streaming series.",
-      "explanation": "The 2022 comedy-drama from United States matches the premise."
+      "hint": "Christopher Storer's FX series casts Jeremy Allen White as Carmen Berzatto in a chaotic Chicago kitchen.",
+      "explanation": "Its frenetic editing mirrors professional kitchen pressure, while its core story is grief, addiction, and chosen family.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0023",
@@ -520,7 +652,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A witty London cafe owner navigates grief, family tension, and disastrous relationships while breaking the fourth wall.",
       "media": {
@@ -531,8 +664,13 @@
       "aliases": [
         "fleabag"
       ],
-      "hint": "2016, comedy-drama, United Kingdom, broadcast and streaming series.",
-      "explanation": "The 2016 comedy-drama from United Kingdom matches the premise."
+      "hint": "This BBC comedy-drama is written by and stars Phoebe Waller-Bridge, adapted from her own stage monologue.",
+      "explanation": "Across only two short seasons, it blends awkward humor, grief, and guilt with signature fourth-wall breaks.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSER-0024",
@@ -543,7 +681,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A Birmingham gang family expands its empire after the First World War under its ambitious leader.",
       "media": {
@@ -554,8 +693,13 @@
       "aliases": [
         "peaky blinders"
       ],
-      "hint": "2013, crime drama, United Kingdom, broadcast series.",
-      "explanation": "The 2013 crime drama from United Kingdom matches the premise."
+      "hint": "Steven Knight's BBC drama stars Cillian Murphy as Tommy Shelby in postwar Birmingham.",
+      "explanation": "The gang family's rise from horse betting to national politics is wrapped in a distinctive visual style and anachronistic music.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GSER-0025",
@@ -566,7 +710,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A brilliant consulting detective and an army doctor solve crimes in modern London.",
       "media": {
@@ -577,8 +722,13 @@
       "aliases": [
         "sherlock"
       ],
-      "hint": "2010, detective drama, United Kingdom, broadcast series.",
-      "explanation": "The 2010 detective drama from United Kingdom matches the premise."
+      "hint": "This BBC series by Steven Moffat and Mark Gatiss pairs Benedict Cumberbatch with Martin Freeman in feature-length episodes.",
+      "explanation": "Arthur Conan Doyle's classic detective stories move to a London of phones and internet, with deductions visualized as floating text.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GSER-0026",
@@ -589,7 +739,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: A time-travelling alien explores the universe in a police-box-shaped ship, regenerating into new forms.",
       "media": {
@@ -600,8 +751,13 @@
       "aliases": [
         "doctor who"
       ],
-      "hint": "1963, sci-fi adventure, United Kingdom, broadcast series.",
-      "explanation": "The 1963 sci-fi adventure from United Kingdom matches the premise."
+      "hint": "This BBC series follows a time traveller from Gallifrey who journeys in the TARDIS and changes faces through regeneration.",
+      "explanation": "Running since 1963 with a long hiatus before its 2005 revival, its regeneration format lets the lead actor change without ending the story.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1963
+      }
     },
     {
       "id": "GSER-0027",
@@ -612,7 +768,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Standalone stories explore how technology twists society, identity, and morality.",
       "media": {
@@ -623,8 +780,13 @@
       "aliases": [
         "black mirror"
       ],
-      "hint": "2011, sci-fi anthology, United Kingdom, broadcast and streaming series.",
-      "explanation": "The 2011 sci-fi anthology from United Kingdom matches the premise."
+      "hint": "Charlie Brooker's British anthology first aired on Channel 4 before moving to Netflix.",
+      "explanation": "Each episode stands alone as a dark mirror of technology, from social ratings to replayable memories.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GSER-0028",
@@ -635,7 +797,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A young queen's reign unfolds across decades of political crises and family strain.",
       "media": {
@@ -646,8 +809,13 @@
       "aliases": [
         "the crown"
       ],
-      "hint": "2016, historical drama, United Kingdom, streaming series.",
-      "explanation": "The 2016 historical drama from United Kingdom matches the premise."
+      "hint": "Peter Morgan's Netflix drama recasts Elizabeth II every two seasons as the queen ages.",
+      "explanation": "The story weighs the burden of the monarchy as an institution against the royal family's private life amid postwar British change.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSER-0029",
@@ -658,7 +826,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: An aristocratic family and its servants face social change in an English country estate.",
       "media": {
@@ -669,8 +838,13 @@
       "aliases": [
         "downton abbey"
       ],
-      "hint": "2010, period drama, United Kingdom, broadcast series.",
-      "explanation": "The 2010 period drama from United Kingdom matches the premise."
+      "hint": "Julian Fellowes' ITV drama follows the Crawley family and their servants from the Edwardian era into the 1920s.",
+      "explanation": "Its upstairs and downstairs divide shows the aristocratic order eroding under war, technology, and class change.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GSER-0030",
@@ -681,7 +855,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Eight siblings seek love and status in Regency-era London high society under a gossip columnist's gaze.",
       "media": {
@@ -692,8 +867,13 @@
       "aliases": [
         "bridgerton"
       ],
-      "hint": "2020, romance drama, United States, streaming series.",
-      "explanation": "The 2020 romance drama from United States matches the premise."
+      "hint": "This Netflix adaptation of Julia Quinn's novels is produced by Shonda Rhimes and narrated by gossip columnist Lady Whistledown.",
+      "explanation": "Its Regency romance gets a modern touch through inclusive casting and present-day pop songs in orchestral arrangements.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0031",
@@ -704,7 +884,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Employees at a paper company endure an oblivious boss in a documentary-style workplace comedy.",
       "media": {
@@ -716,8 +897,13 @@
         "the office",
         "the office us"
       ],
-      "hint": "2005, mockumentary comedy, United States, broadcast series.",
-      "explanation": "The 2005 mockumentary comedy from United States matches the premise."
+      "hint": "This American adaptation of Ricky Gervais's comedy was developed by Greg Daniels and stars Steve Carell as Michael Scott at Dunder Mifflin's Scranton branch.",
+      "explanation": "Its mockumentary style, complete with glances at the camera, turns everyday workplace life into warm, awkward comedy.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GSER-0032",
@@ -728,7 +914,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: An earnest small-town parks official tries to turn a pit into a park despite bureaucracy.",
       "media": {
@@ -739,8 +926,13 @@
       "aliases": [
         "parks and recreation"
       ],
-      "hint": "2009, mockumentary comedy, United States, broadcast series.",
-      "explanation": "The 2009 mockumentary comedy from United States matches the premise."
+      "hint": "This NBC comedy by Greg Daniels and Michael Schur stars Amy Poehler as Leslie Knope in the fictional town of Pawnee, Indiana.",
+      "explanation": "Unlike many bureaucracy satires, it celebrates public service and friendship with sincere optimism.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GSER-0033",
@@ -751,7 +943,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Detectives in a New York precinct solve cases while pranking each other under a stern new captain.",
       "media": {
@@ -762,8 +955,13 @@
       "aliases": [
         "brooklyn nine-nine"
       ],
-      "hint": "2013, police comedy, United States, broadcast series.",
-      "explanation": "The 2013 police comedy from United States matches the premise."
+      "hint": "This police comedy by Dan Goor and Michael Schur pairs Andy Samberg as Jake Peralta with Andre Braugher as Captain Holt.",
+      "explanation": "Its fast, warm precinct humor is known for the annual Halloween heist episodes that became a character tradition.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GSER-0034",
@@ -774,7 +972,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: Six young adults in Manhattan share apartments, coffee, careers, and romantic mishaps.",
       "media": {
@@ -785,8 +984,13 @@
       "aliases": [
         "friends"
       ],
-      "hint": "1994, sitcom, United States, broadcast series.",
-      "explanation": "The 1994 sitcom from United States matches the premise."
+      "hint": "Marta Kauffman and David Crane's NBC sitcom centers on the Central Perk coffee house and its six leads in Manhattan.",
+      "explanation": "Its ensemble format and quotable jokes made it a 1990s cultural phenomenon that new generations keep discovering through streaming.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GSER-0035",
@@ -797,7 +1001,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: A stand-up comedian and his neurotic circle obsess over petty social rules in New York.",
       "media": {
@@ -808,8 +1013,13 @@
       "aliases": [
         "seinfeld"
       ],
-      "hint": "1989, sitcom, United States, broadcast series.",
-      "explanation": "The 1989 sitcom from United States matches the premise."
+      "hint": "Larry David's NBC sitcom is famous as a show about nothing, centered on a stand-up comedian and his neurotic circle.",
+      "explanation": "Its characters' obsession with petty social etiquette turns trifles like queues and voicemail into hugely influential observational comedy.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1989
+      }
     },
     {
       "id": "GSER-0036",
@@ -820,7 +1030,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: A working-class animated family satirizes American life in a dysfunctional town.",
       "media": {
@@ -831,8 +1042,13 @@
       "aliases": [
         "the simpsons"
       ],
-      "hint": "1989, animated sitcom, United States, broadcast series.",
-      "explanation": "The 1989 animated sitcom from United States matches the premise."
+      "hint": "Matt Groening's Fox animation follows Homer, Marge, Bart, Lisa, and Maggie in the town of Springfield.",
+      "explanation": "As America's longest-running prime-time animated series, its satire has targeted family, politics, and pop culture for decades.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1989
+      }
     },
     {
       "id": "GSER-0037",
@@ -843,7 +1059,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A cynical genius scientist drags his anxious grandson through dangerous dimensions.",
       "media": {
@@ -854,8 +1071,13 @@
       "aliases": [
         "rick and morty"
       ],
-      "hint": "2013, animated sci-fi comedy, United States, cable series.",
-      "explanation": "The 2013 animated sci-fi comedy from United States matches the premise."
+      "hint": "This Adult Swim adult animation by Justin Roiland and Dan Harmon follows a cynical scientist and his anxious grandson across the multiverse.",
+      "explanation": "Its wild sci-fi humor is paired with nihilism and family wounds, making the interdimensional adventures both funny and bitter.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GSER-0038",
@@ -866,7 +1088,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A boy who can bend all four elements must master them to end a hundred-year war.",
       "media": {
@@ -878,8 +1101,13 @@
         "avatar the last airbender",
         "avatar: the last airbender"
       ],
-      "hint": "2005, animated fantasy, United States, cable series.",
-      "explanation": "The 2005 animated fantasy from United States matches the premise."
+      "hint": "This Nickelodeon animation by Michael Dante DiMartino and Bryan Konietzko follows Aang, the last airbender, against the Fire Nation.",
+      "explanation": "Its four-element world draws on diverse Asian and Indigenous cultures, with redemption arcs and war themes mature for children's television.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GSER-0039",
@@ -890,7 +1118,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Two sisters end up on opposite sides of a conflict between a wealthy city and its oppressed undercity.",
       "media": {
@@ -901,8 +1130,13 @@
       "aliases": [
         "arcane"
       ],
-      "hint": "2021, animated drama, United States and France, streaming series.",
-      "explanation": "The 2021 animated drama from United States and France matches the premise."
+      "hint": "This Netflix animation from the League of Legends world was made by France's Fortiche studio and centers on Vi and Jinx in Piltover and Zaun.",
+      "explanation": "Its distinctive painterly visual style elevates the story of sisters divided by inequality between the upper and lower city.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0040",
@@ -913,7 +1147,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A vigilante group exposes and fights corrupt corporate superheroes.",
       "media": {
@@ -924,8 +1159,13 @@
       "aliases": [
         "the boys"
       ],
-      "hint": "2019, superhero satire, United States, streaming series.",
-      "explanation": "The 2019 superhero satire from United States matches the premise."
+      "hint": "Eric Kripke's Amazon series adapts Garth Ennis's comic about the Vought corporation and the corrupt hero Homelander.",
+      "explanation": "Its satire exposes the superhero industry as a celebrity business, with extreme violence and sharp political commentary.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSER-0041",
@@ -936,7 +1176,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A teenager inherits superpowers and learns a horrifying secret about his heroic father.",
       "media": {
@@ -947,8 +1188,13 @@
       "aliases": [
         "invincible"
       ],
-      "hint": "2021, animated superhero drama, United States, streaming series.",
-      "explanation": "The 2021 animated superhero drama from United States matches the premise."
+      "hint": "This Amazon animation from Robert Kirkman's comic follows Mark Grayson and his father, Earth's strongest hero Omni-Man.",
+      "explanation": "It begins like a standard teen hero story before turning brutal, exploring inherited violence and the weight of a father's expectations.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0042",
@@ -959,7 +1205,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Two centuries after nuclear war, a vault dweller ventures into a violent wasteland searching for her father.",
       "media": {
@@ -970,8 +1217,13 @@
       "aliases": [
         "fallout"
       ],
-      "hint": "2024, post-apocalyptic drama, United States, streaming series.",
-      "explanation": "The 2024 post-apocalyptic drama from United States matches the premise."
+      "hint": "This Amazon adaptation of the Bethesda games, by Jonathan Nolan and Lisa Joy, follows Lucy of Vault 33 and a ghoul gunslinger.",
+      "explanation": "Its retro-futuristic aesthetic and dark humor stay faithful to the games while criticizing corporations profiting from the world's ruin.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSER-0043",
@@ -982,7 +1234,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Ordinary people in the American Midwest spiral into murder and organized crime each season.",
       "media": {
@@ -993,8 +1246,13 @@
       "aliases": [
         "fargo"
       ],
-      "hint": "2014, crime anthology, United States, cable series.",
-      "explanation": "The 2014 crime anthology from United States matches the premise."
+      "hint": "Noah Hawley's FX crime anthology is inspired by the Coen brothers' 1996 film and set in the snowy Midwest.",
+      "explanation": "Each season shows ordinary people whose small decisions end in murder, wrapped in Minnesota politeness and dark humor.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSER-0044",
@@ -1005,7 +1263,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Android hosts in a western theme park begin to remember the abuse of wealthy guests.",
       "media": {
@@ -1016,8 +1275,13 @@
       "aliases": [
         "westworld"
       ],
-      "hint": "2016, sci-fi western, United States, cable series.",
-      "explanation": "The 2016 sci-fi western from United States matches the premise."
+      "hint": "Jonathan Nolan and Lisa Joy's HBO series adapts Michael Crichton's 1973 film about the Delos android theme park.",
+      "explanation": "The story explores consciousness, free will, and the exploitation of artificial beings, with deliberately disorienting time structures in early seasons.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSER-0045",
@@ -1028,7 +1292,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Plane-crash survivors on a strange island face secrets, factions, and unexplained phenomena.",
       "media": {
@@ -1039,8 +1304,13 @@
       "aliases": [
         "lost"
       ],
-      "hint": "2004, mystery drama, United States, broadcast series.",
-      "explanation": "The 2004 mystery drama from United States matches the premise."
+      "hint": "This ABC drama by J. J. Abrams, Damon Lindelof, and Jeffrey Lieber begins with the crash of Oceanic Flight 815.",
+      "explanation": "Its flashback structure builds the island mystery and the survivors' pasts, becoming a television phenomenon that fueled years of fan theories.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GSER-0046",
@@ -1051,7 +1321,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A structural engineer gets himself incarcerated to help his innocent brother escape death row.",
       "media": {
@@ -1062,8 +1333,13 @@
       "aliases": [
         "prison break"
       ],
-      "hint": "2005, action thriller, United States, broadcast series.",
-      "explanation": "The 2005 action thriller from United States matches the premise."
+      "hint": "Paul Scheuring's Fox thriller follows Michael Scofield, who tattoos the Fox River penitentiary blueprint on his body.",
+      "explanation": "Its elaborate escape plan and the conspiracy behind the brother's conviction make nearly every episode end on a cliffhanger.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GSER-0047",
@@ -1074,7 +1350,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A misanthropic diagnostician solves baffling medical cases while clashing with everyone around him.",
       "media": {
@@ -1086,8 +1363,13 @@
         "house",
         "house md"
       ],
-      "hint": "2004, medical drama, United States, broadcast series.",
-      "explanation": "The 2004 medical drama from United States matches the premise."
+      "hint": "David Shore's Fox medical drama stars Hugh Laurie as a cynical diagnostician at Princeton-Plainsboro hospital.",
+      "explanation": "Its lead is often read as a medical version of the Baker Street detective, solving cases through cold logic and distrust of patients.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GSER-0048",
@@ -1098,7 +1380,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Surgical interns in Seattle juggle demanding operations, ambition, and romance.",
       "media": {
@@ -1109,8 +1392,13 @@
       "aliases": [
         "grey's anatomy"
       ],
-      "hint": "2005, medical drama, United States, broadcast series.",
-      "explanation": "The 2005 medical drama from United States matches the premise."
+      "hint": "Shonda Rhimes' ABC medical drama follows Meredith and her fellow surgeons in Seattle.",
+      "explanation": "Running for over two decades, it mixes weekly medical cases with the romances and losses that shape its doctors.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GSER-0049",
@@ -1121,7 +1409,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: Two FBI agents investigate paranormal cases while uncovering a government conspiracy.",
       "media": {
@@ -1132,8 +1421,13 @@
       "aliases": [
         "the x-files"
       ],
-      "hint": "1993, sci-fi mystery, United States, broadcast series.",
-      "explanation": "The 1993 sci-fi mystery from United States matches the premise."
+      "hint": "Chris Carter's Fox series pairs the believing FBI agent Mulder with the skeptical Scully.",
+      "explanation": "Its monster-of-the-week cases and alien conspiracy mythology shaped 1990s televised sci-fi horror.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1993
+      }
     },
     {
       "id": "GSER-0050",
@@ -1144,7 +1438,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: An FBI agent investigates a homecoming queen's murder in a logging town full of secrets.",
       "media": {
@@ -1155,8 +1450,13 @@
       "aliases": [
         "twin peaks"
       ],
-      "hint": "1990, surreal mystery, United States, broadcast series.",
-      "explanation": "The 1990 surreal mystery from United States matches the premise."
+      "hint": "This ABC series by David Lynch and Mark Frost follows FBI agent Dale Cooper investigating Laura Palmer's death.",
+      "explanation": "Its dreamlike mood, odd humor, and darkness beneath a small town changed television drama, returning with a revival season in 2017.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1990
+      }
     },
     {
       "id": "GSER-0051",
@@ -1167,7 +1467,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: A teenage chosen one fights vampires and demons while trying to survive high school.",
       "media": {
@@ -1179,8 +1480,13 @@
         "buffy",
         "buffy the vampire slayer"
       ],
-      "hint": "1997, supernatural drama, United States, broadcast series.",
-      "explanation": "The 1997 supernatural drama from United States matches the premise."
+      "hint": "Joss Whedon's series stars Sarah Michelle Gellar as a high school student in Sunnydale, a town sitting on a hellmouth.",
+      "explanation": "Its weekly monsters serve as metaphors for teenage anxiety, with rapid dialogue and character arcs that influenced later genre drama.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GSER-0052",
@@ -1191,7 +1497,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A married pair of Soviet spies pose as an ordinary suburban couple in 1980s Washington.",
       "media": {
@@ -1203,8 +1510,13 @@
         "americans",
         "the americans"
       ],
-      "hint": "2013, spy thriller, United States, cable series.",
-      "explanation": "The 2013 spy thriller from United States matches the premise."
+      "hint": "This FX spy thriller by former CIA officer Joe Weisberg stars Keri Russell and Matthew Rhys as Elizabeth and Philip Jennings.",
+      "explanation": "Its 1980s Cold War setting explores marriage, loyalty, and the double identity of a Soviet spy couple in suburban Washington.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GSER-0053",
@@ -1215,7 +1527,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: The last human survivors flee robotic enemies aboard an aging warship searching for a mythical home.",
       "media": {
@@ -1226,8 +1539,13 @@
       "aliases": [
         "battlestar galactica"
       ],
-      "hint": "2004, sci-fi drama, United States, cable series.",
-      "explanation": "The 2004 sci-fi drama from United States matches the premise."
+      "hint": "Ronald D. Moore's reimagining of the 1978 series follows the human fleet led by Admiral William Adama fleeing the Cylons.",
+      "explanation": "Its grim military and political tone tackles terrorism, religion, and human survival after the destruction of the Twelve Colonies.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GSER-0054",
@@ -1238,7 +1556,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Earth, Mars, and asteroid-belt factions collide over a mysterious alien substance.",
       "media": {
@@ -1249,8 +1568,13 @@
       "aliases": [
         "the expanse"
       ],
-      "hint": "2015, sci-fi drama, United States and Canada, cable and streaming series.",
-      "explanation": "The 2015 sci-fi drama from United States and Canada matches the premise."
+      "hint": "This adaptation of James S. A. Corey's novels first aired on Syfy before Amazon saved it, following the crew of the Rocinante.",
+      "explanation": "Its realistic space physics and the politics of Earth, Mars, and the asteroid Belt make it standout hard science fiction.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GSER-0055",
@@ -1261,7 +1585,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Disgraced intelligence agents exiled to a dumping-ground office stumble into real conspiracies.",
       "media": {
@@ -1272,8 +1597,13 @@
       "aliases": [
         "slow horses"
       ],
-      "hint": "2022, spy thriller, United Kingdom, streaming series.",
-      "explanation": "The 2022 spy thriller from United Kingdom matches the premise."
+      "hint": "This Apple TV+ adaptation of Mick Herron's novels stars Gary Oldman as Jackson Lamb, head of the exiled agents' unit at Slough House.",
+      "explanation": "Its grubby espionage and dry humor invert spy-genre glamour, centering on British intelligence bureaucracy and failure.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0056",
@@ -1284,7 +1614,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Teachers at an underfunded Philadelphia public school do their best for their students.",
       "media": {
@@ -1295,8 +1626,13 @@
       "aliases": [
         "abbott elementary"
       ],
-      "hint": "2021, mockumentary comedy, United States, broadcast series.",
-      "explanation": "The 2021 mockumentary comedy from United States matches the premise."
+      "hint": "This ABC mockumentary comedy was created by and stars Quinta Brunson as a second-grade teacher at a Philadelphia public school.",
+      "explanation": "Its humor grows from underfunding and teacher dedication, reviving network comedy in the streaming era.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0057",
@@ -1307,7 +1643,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Three true-crime fans in a Manhattan apartment building start a podcast about a murder in their home.",
       "media": {
@@ -1318,8 +1655,13 @@
       "aliases": [
         "only murders in the building"
       ],
-      "hint": "2021, mystery comedy, United States, streaming series.",
-      "explanation": "The 2021 mystery comedy from United States matches the premise."
+      "hint": "This Hulu mystery comedy brings together Steve Martin, Martin Short, and Selena Gomez at New York's Arconia apartment building.",
+      "explanation": "The in-story true-crime podcast format satirizes public obsession with real crime while building an intergenerational friendship.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0058",
@@ -1330,7 +1672,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Wealthy guests and hotel staff unravel over a week at a luxury resort where someone dies.",
       "media": {
@@ -1341,8 +1684,13 @@
       "aliases": [
         "the white lotus"
       ],
-      "hint": "2021, satirical drama, United States, cable series.",
-      "explanation": "The 2021 satirical drama from United States matches the premise."
+      "hint": "Mike White's HBO satirical anthology moves to a new luxury resort each season, from Hawaii to Sicily to Thailand.",
+      "explanation": "Wealthy guests' vacations dissect class, privilege, and fragile relationships, with a mysterious death framing each season.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0059",
@@ -1353,7 +1701,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A 13-year-old boy is arrested for murdering a classmate, devastating his family and community.",
       "media": {
@@ -1364,8 +1713,13 @@
       "aliases": [
         "adolescence"
       ],
-      "hint": "2025, crime drama miniseries, United Kingdom, streaming miniseries.",
-      "explanation": "The 2025 crime drama miniseries from United Kingdom matches the premise."
+      "hint": "This British Netflix miniseries by Jack Thorne and Stephen Graham films each episode in a single continuous take.",
+      "explanation": "Its teenage murder case examines social media influence, toxic masculinity, and the devastation of the perpetrator's family.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2025
+      }
     },
     {
       "id": "GSER-0060",
@@ -1376,7 +1730,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Emergency-room staff in Pittsburgh work a single grueling fifteen-hour shift across one season.",
       "media": {
@@ -1387,8 +1742,13 @@
       "aliases": [
         "the pitt"
       ],
-      "hint": "2025, medical drama, United States, streaming series.",
-      "explanation": "The 2025 medical drama from United States matches the premise."
+      "hint": "R. Scott Gemmill's Max medical drama stars Noah Wyle and follows a single fifteen-hour shift in a Pittsburgh emergency department.",
+      "explanation": "Its near real-time episode format highlights medical staff burnout and post-pandemic health system pressure.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2025
+      }
     },
     {
       "id": "GSER-0061",
@@ -1399,7 +1759,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A clove-cigarette heir searches for a mysterious woman tied to his family's past and a legendary blend.",
       "media": {
@@ -1410,8 +1771,13 @@
       "aliases": [
         "gadis kretek"
       ],
-      "hint": "2023, period drama, Indonesia, streaming series.",
-      "explanation": "The 2023 period drama from Indonesia matches the premise."
+      "hint": "This Netflix adaptation of Ratih Kumala's novel stars Dian Sastrowardoyo as a 1960s kretek sauce maker named Dasiyah.",
+      "explanation": "Its love story and kretek cigarette industry intertwine with Indonesian history, from independence to the 1965 tragedy.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GSER-0062",
@@ -1422,7 +1788,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A wife discovers her husband's affair and fights for dignity through a painful divorce.",
       "media": {
@@ -1433,8 +1800,13 @@
       "aliases": [
         "layangan putus"
       ],
-      "hint": "2021, marriage drama, Indonesia, streaming series.",
-      "explanation": "The 2021 marriage drama from Indonesia matches the premise."
+      "hint": "This WeTV drama pairs Putri Marino as Kinan with Reza Rahadian as her cheating husband Aris.",
+      "explanation": "Adapted from a story that went viral on social media, it sparked wide discussion about infidelity and wives' dignity in Indonesia.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0063",
@@ -1445,7 +1817,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A student is forced into an arranged marriage with her strict university lecturer.",
       "media": {
@@ -1456,8 +1829,13 @@
       "aliases": [
         "my lecturer my husband"
       ],
-      "hint": "2020, romance drama, Indonesia, streaming series.",
-      "explanation": "The 2020 romance drama from Indonesia matches the premise."
+      "hint": "This WeTV romance drama stars Prilly Latuconsina and Reza Rahadian, adapted from a Wattpad story by Gitlicious.",
+      "explanation": "Its premise of a student matched with her lecturer plays lightly as a campus romantic comedy spanning several seasons.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0064",
@@ -1468,7 +1846,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A Batak mother constantly matchmakes her daughter, who keeps resisting the pressure.",
       "media": {
@@ -1479,8 +1858,13 @@
       "aliases": [
         "induk gajah"
       ],
-      "hint": "2023, comedy drama, Indonesia, streaming series.",
-      "explanation": "The 2023 comedy drama from Indonesia matches the premise."
+      "hint": "This Prime Video comedy-drama stars Marshanda as Ira and Tika Panggabean as her matchmaking Batak mother.",
+      "explanation": "Marriage pressure from a Batak family is handled with warm humor, touching on beauty standards and adult women's independence.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GSER-0065",
@@ -1491,7 +1875,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Brothers entangled in Jakarta's underworld try to protect their family from debt and violence.",
       "media": {
@@ -1502,8 +1887,13 @@
       "aliases": [
         "pertaruhan the series"
       ],
-      "hint": "2022, action drama, Indonesia, streaming series.",
-      "explanation": "The 2022 action drama from Indonesia matches the premise."
+      "hint": "This Vidio action series continues its 2017 film, starring Jefri Nichol as Elzan in Jakarta's underworld.",
+      "explanation": "Brotherhood and family debt drive its action, with raw street-fight choreography carried over from the preceding film.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0066",
@@ -1514,7 +1904,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A detective with a troubled past hunts a serial killer in Jakarta.",
       "media": {
@@ -1525,8 +1916,13 @@
       "aliases": [
         "brata"
       ],
-      "hint": "2018, crime thriller, Indonesia, streaming series.",
-      "explanation": "The 2018 crime thriller from Indonesia matches the premise."
+      "hint": "Kuntz Agus's HOOQ crime thriller stars Oka Antara as a detective hunting a serial killer in Jakarta.",
+      "explanation": "Its dark, bloody tone marked an early step for Indonesian streaming series into adult thriller territory.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSER-0067",
@@ -1537,7 +1933,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Four women sharing a boarding house navigate beauty standards, work, and love in Jakarta.",
       "media": {
@@ -1548,8 +1945,13 @@
       "aliases": [
         "imperfect the series"
       ],
-      "hint": "2021, comedy drama, Indonesia, streaming series.",
-      "explanation": "The 2021 comedy drama from Indonesia matches the premise."
+      "hint": "This WeTV comedy-drama is a spin-off of Ernest Prakasa's 2019 film, following four women in a Jakarta boarding house.",
+      "explanation": "Beauty standards and social media pressure are explored through boarding-house friends who lift each other up.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0068",
@@ -1560,7 +1962,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A couple in a contract marriage slowly falls in love while an ex-lover returns.",
       "media": {
@@ -1571,8 +1974,13 @@
       "aliases": [
         "wedding agreement the series"
       ],
-      "hint": "2022, romance drama, Indonesia, streaming series.",
-      "explanation": "The 2022 romance drama from Indonesia matches the premise."
+      "hint": "This Disney+ Hotstar romance drama pairs Refal Hady and Indah Permatasari, continuing its 2019 film's story.",
+      "explanation": "A contract marriage turning into real love is tested by an ex-lover's return and family interference.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0069",
@@ -1583,7 +1991,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A family electronics shop in Jakarta becomes the stage for generational clashes and humor.",
       "media": {
@@ -1594,8 +2003,13 @@
       "aliases": [
         "cek toko sebelah the series"
       ],
-      "hint": "2018, comedy drama, Indonesia, streaming series.",
-      "explanation": "The 2018 comedy drama from Indonesia matches the premise."
+      "hint": "This HOOQ comedy-drama continues Ernest Prakasa's 2016 film, centered on Koh Afuk's family electronics shop in Jakarta.",
+      "explanation": "Generational conflict in a Chinese-Indonesian family plays out as warm situational comedy inside the shop.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSER-0070",
@@ -1606,7 +2020,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "classic"
       ],
       "prompt": "Guess the series: A Betawi family in Jakarta balances tradition, education, and a love triangle.",
       "media": {
@@ -1617,8 +2032,13 @@
       "aliases": [
         "si doel anak sekolahan"
       ],
-      "hint": "1994, family drama, Indonesia, broadcast series.",
-      "explanation": "The 1994 family drama from Indonesia matches the premise."
+      "hint": "This RCTI soap was written by and stars Rano Karno as a Betawi youth studying while helping his family in Jakarta.",
+      "explanation": "Its portrait of a Betawi family facing Jakarta's modernization made it a legendary soap that later continued as feature films.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GSER-0071",
@@ -1629,7 +2049,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A three-wheeled taxi driver and his wife trade sharp banter with neighbors in Jakarta.",
       "media": {
@@ -1640,8 +2061,13 @@
       "aliases": [
         "bajaj bajuri"
       ],
-      "hint": "2002, sitcom, Indonesia, broadcast series.",
-      "explanation": "The 2002 sitcom from Indonesia matches the premise."
+      "hint": "This Trans TV sitcom stars Mat Solar as a three-wheeled taxi driver and Rieke Diah Pitalika as his wife Oneng.",
+      "explanation": "Betawi banter and Jakarta neighborhood conflicts made it one of Indonesia's most remembered sitcoms.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GSER-0072",
@@ -1652,7 +2078,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A mosque caretaker guides former prisoners and neighbors through Ramadan life lessons.",
       "media": {
@@ -1663,8 +2090,13 @@
       "aliases": [
         "para pencari tuhan"
       ],
-      "hint": "2007, religious comedy drama, Indonesia, broadcast series.",
-      "explanation": "The 2007 religious comedy drama from Indonesia matches the premise."
+      "hint": "Deddy Mizwar's SCTV religious series airs each Ramadan, following Bang Jack guiding former prisoners around a mosque.",
+      "explanation": "Its life lessons come through everyday neighborhood comedy, making it a pre-dawn Ramadan staple for many seasons.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GSER-0073",
@@ -1675,7 +2107,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A former street enforcer in Bandung tries to live quietly while old associates cause trouble.",
       "media": {
@@ -1686,8 +2119,13 @@
       "aliases": [
         "preman pensiun"
       ],
-      "hint": "2015, comedy drama, Indonesia, broadcast series.",
-      "explanation": "The 2015 comedy drama from Indonesia matches the premise."
+      "hint": "Aris Nugraha's RCTI comedy-drama stars Didi Petet as Kang Bahar, a former Bandung street boss.",
+      "explanation": "The retired lives of his former henchmen play out with Sundanese humor and a message about earning an honest living.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GSER-0074",
@@ -1698,7 +2136,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A humble porridge seller saves for pilgrimage amid envy and gossip in his neighborhood.",
       "media": {
@@ -1710,8 +2149,13 @@
         "tukang bubur naik haji",
         "tukang bubur naik haji the series"
       ],
-      "hint": "2012, family drama, Indonesia, broadcast series.",
-      "explanation": "The 2012 family drama from Indonesia matches the premise."
+      "hint": "This RCTI soap stars Mat Solar as Haji Sulam, a humble food seller in a gossip-filled neighborhood.",
+      "explanation": "Running for thousands of episodes, its story of patience and neighborly envy became an Indonesian daily soap phenomenon.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSER-0075",
@@ -1722,7 +2166,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A woman wrongly imprisoned for murder rebuilds her life and falls for the brother of the man she was accused of killing.",
       "media": {
@@ -1733,8 +2178,13 @@
       "aliases": [
         "ikatan cinta"
       ],
-      "hint": "2020, romance drama, Indonesia, broadcast series.",
-      "explanation": "The 2020 romance drama from Indonesia matches the premise."
+      "hint": "This RCTI soap pairs Amanda Manopo as Andin with Arya Saloka as Aldebaran.",
+      "explanation": "Its melodrama of prison, revenge, and slowly growing love dominated Indonesian television ratings in its time.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0076",
@@ -1745,7 +2195,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Debt-ridden contestants play deadly versions of childhood games for a huge cash prize.",
       "media": {
@@ -1756,8 +2207,13 @@
       "aliases": [
         "squid game"
       ],
-      "hint": "2021, survival thriller, South Korea, streaming series.",
-      "explanation": "The 2021 survival thriller from South Korea matches the premise."
+      "hint": "Hwang Dong-hyuk's Korean Netflix thriller stars Lee Jung-jae as Seong Gi-hun, player number 456.",
+      "explanation": "Its deadly childhood games become an allegory for inequality and debt in South Korea, exploding into a global phenomenon.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0077",
@@ -1768,7 +2224,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A South Korean heiress paraglides into North Korea and hides with an army officer.",
       "media": {
@@ -1779,8 +2236,13 @@
       "aliases": [
         "crash landing on you"
       ],
-      "hint": "2019, romance drama, South Korea, cable and streaming series.",
-      "explanation": "The 2019 romance drama from South Korea matches the premise."
+      "hint": "This tvN romance drama pairs Hyun Bin as a North Korean officer with Son Ye-jin as South Korean heiress Yoon Se-ri.",
+      "explanation": "Its cross-border romance between the two Koreas blends comedy and political tension, becoming one of the world's most popular Korean dramas.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSER-0078",
@@ -1791,7 +2253,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: An ex-convict opens a pub in a trendy Seoul district to take revenge on a food conglomerate.",
       "media": {
@@ -1802,8 +2265,13 @@
       "aliases": [
         "itaewon class"
       ],
-      "hint": "2020, drama, South Korea, cable and streaming series.",
-      "explanation": "The 2020 drama from South Korea matches the premise."
+      "hint": "This JTBC drama from a webtoon stars Park Seo-joon as Park Sae-ro-yi, owner of the DanBam pub in a trendy Seoul district.",
+      "explanation": "A small business struggle against a food conglomerate carries themes of diversity and holding to one's principles.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0079",
@@ -1814,7 +2282,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A Korean-Italian mafia consigliere returns to Seoul and fights a corrupt conglomerate with villainous methods.",
       "media": {
@@ -1825,8 +2294,13 @@
       "aliases": [
         "vincenzo"
       ],
-      "hint": "2021, crime comedy drama, South Korea, cable and streaming series.",
-      "explanation": "The 2021 crime comedy drama from South Korea matches the premise."
+      "hint": "This tvN crime drama stars Song Joong-ki as a Korean-Italian mafia consigliere who returns to Seoul and settles at Geumga Plaza.",
+      "explanation": "Its dark comedy pits mafia methods against plaza tenants resisting the corrupt Babel conglomerate.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0080",
@@ -1837,7 +2311,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A Seoul dentist opens a clinic in a seaside village and clashes with its jack-of-all-trades handyman.",
       "media": {
@@ -1848,8 +2323,13 @@
       "aliases": [
         "hometown cha-cha-cha"
       ],
-      "hint": "2021, romance drama, South Korea, cable and streaming series.",
-      "explanation": "The 2021 romance drama from South Korea matches the premise."
+      "hint": "This tvN romance pairs Shin Min-a as a Seoul dentist with Kim Seon-ho as Hong Du-sik in the seaside village of Gongjin.",
+      "explanation": "Village community warmth and healing from old wounds drive its appeal, far from big-city melodrama.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GSER-0081",
@@ -1860,7 +2340,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Five childhood friends and their families share a Seoul alley in the late 1980s.",
       "media": {
@@ -1871,8 +2352,13 @@
       "aliases": [
         "reply 1988"
       ],
-      "hint": "2015, family drama, South Korea, cable series.",
-      "explanation": "The 2015 family drama from South Korea matches the premise."
+      "hint": "This tvN family drama by Shin Won-ho and Lee Woo-jung is set in Seoul's Ssangmun-dong alley in the late 1980s.",
+      "explanation": "Youth nostalgia and neighbors sharing food made it beloved across generations in Korea.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GSER-0082",
@@ -1883,7 +2369,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Five doctor friends since medical school balance patients, friendship, and a weekend band.",
       "media": {
@@ -1894,8 +2381,13 @@
       "aliases": [
         "hospital playlist"
       ],
-      "hint": "2020, medical drama, South Korea, cable and streaming series.",
-      "explanation": "The 2020 medical drama from South Korea matches the premise."
+      "hint": "Shin Won-ho's tvN medical drama follows five doctor friends since medical school at Yulje hospital who play in a weekend band.",
+      "explanation": "Its patient cases are balanced by warm adult friendship and old songs covered by the characters.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0083",
@@ -1906,7 +2398,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A weary engineer and a young woman burdened by debt quietly heal each other's lives.",
       "media": {
@@ -1917,8 +2410,13 @@
       "aliases": [
         "my mister"
       ],
-      "hint": "2018, drama, South Korea, cable series.",
-      "explanation": "The 2018 drama from South Korea matches the premise."
+      "hint": "This tvN drama pairs Lee Sun-kyun as engineer Park Dong-hoon with IU as the debt-burdened Lee Ji-an.",
+      "explanation": "Small kindnesses between two people weary of life form its emotional core, without forced romance.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSER-0084",
@@ -1929,7 +2427,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A profiler communicates by walkie-talkie with a detective from the past to solve cold cases.",
       "media": {
@@ -1940,8 +2439,13 @@
       "aliases": [
         "signal"
       ],
-      "hint": "2016, crime thriller, South Korea, cable series.",
-      "explanation": "The 2016 crime thriller from South Korea matches the premise."
+      "hint": "Kim Eun-hee's tvN crime thriller connects a present-day profiler with a detective from the past through a mysterious handheld radio.",
+      "explanation": "Its cold cases draw on real Korean crimes, and changing the past always brings unforeseen consequences.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSER-0085",
@@ -1952,7 +2456,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A crown prince investigates a plague that resurrects the dead in Joseon-era Korea.",
       "media": {
@@ -1963,8 +2468,13 @@
       "aliases": [
         "kingdom"
       ],
-      "hint": "2019, historical horror, South Korea, streaming series.",
-      "explanation": "The 2019 historical horror from South Korea matches the premise."
+      "hint": "Kim Eun-hee's Korean Netflix historical horror stars Ju Ji-hoon as a Joseon crown prince investigating a plague that resurrects the dead.",
+      "explanation": "Zombies in the Joseon era satirize famine, official corruption, and the fight for the throne.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSER-0086",
@@ -1975,7 +2485,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Students trapped in a high school fight to survive a zombie outbreak.",
       "media": {
@@ -1986,8 +2497,13 @@
       "aliases": [
         "all of us are dead"
       ],
-      "hint": "2022, zombie thriller, South Korea, streaming series.",
-      "explanation": "The 2022 zombie thriller from South Korea matches the premise."
+      "hint": "This Korean Netflix zombie thriller from a webtoon traps Hyosan high school students inside their own school building.",
+      "explanation": "Its outbreak reads as criticism of bullying and adult negligence, with survival action from a teenage viewpoint.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0087",
@@ -1998,7 +2514,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A brilliant autistic lawyer joins a major firm and wins cases with unusual perspective.",
       "media": {
@@ -2009,8 +2526,13 @@
       "aliases": [
         "extraordinary attorney woo"
       ],
-      "hint": "2022, legal drama, South Korea, cable and streaming series.",
-      "explanation": "The 2022 legal drama from South Korea matches the premise."
+      "hint": "This ENA legal drama stars Park Eun-bin as an autistic, whale-obsessed lawyer newly joined to the major Hanbada firm.",
+      "explanation": "Its weekly cases and the lead's way of thinking open conversations about inclusion and prejudice toward autistic people.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0088",
@@ -2021,7 +2543,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A chaebol heiress and her husband face a marital crisis just as she receives a terminal diagnosis.",
       "media": {
@@ -2032,8 +2555,13 @@
       "aliases": [
         "queen of tears"
       ],
-      "hint": "2024, romance drama, South Korea, cable and streaming series.",
-      "explanation": "The 2024 romance drama from South Korea matches the premise."
+      "hint": "This tvN romance pairs Kim Ji-won as a retail conglomerate heiress with Kim Soo-hyun as her husband Baek Hyun-woo.",
+      "explanation": "A marital crisis and a terminal diagnosis force this wealthy couple to rebuild their love and extended family.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSER-0089",
@@ -2044,7 +2572,8 @@
       "difficulty": 2,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Teenagers with inherited superpowers are hunted by an agency that exploited their parents.",
       "media": {
@@ -2055,8 +2584,13 @@
       "aliases": [
         "moving"
       ],
-      "hint": "2023, superhero drama, South Korea, streaming series.",
-      "explanation": "The 2023 superhero drama from South Korea matches the premise."
+      "hint": "This Korean Disney+ superhero drama from Kang Full's webtoon stars Ryu Seung-ryong and Han Hyo-joo as former agents with special powers.",
+      "explanation": "Superpowers pass to children hunted by the state, blending action with parents protecting their families.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GSER-0090",
@@ -2067,7 +2601,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: An immortal being cursed for centuries seeks a bride who can end his eternal life.",
       "media": {
@@ -2079,8 +2614,13 @@
         "goblin",
         "guardian the lonely and great god"
       ],
-      "hint": "2016, fantasy romance, South Korea, cable series.",
-      "explanation": "The 2016 fantasy romance from South Korea matches the premise."
+      "hint": "Kim Eun-sook's tvN fantasy romance pairs Gong Yoo as a cursed immortal with Kim Go-eun and Lee Dong-wook's grim reaper.",
+      "explanation": "An immortality curse and the search for a bride who can end it are wrapped in beautiful cinematography and bromance humor.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSER-0091",
@@ -2091,7 +2631,8 @@
       "difficulty": 1,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Friends trapped in an emptied Tokyo must win brutal games to extend their visas to live.",
       "media": {
@@ -2102,8 +2643,13 @@
       "aliases": [
         "alice in borderland"
       ],
-      "hint": "2020, survival thriller, Japan, streaming series.",
-      "explanation": "The 2020 survival thriller from Japan matches the premise."
+      "hint": "This Japanese Netflix survival thriller from Haro Aso's manga stars Kento Yamazaki as Arisu in an emptied Tokyo.",
+      "explanation": "Deadly playing-card games test intelligence, strength, and trust while the players' visas to live keep running out.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0092",
@@ -2114,7 +2660,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Patrons of a tiny Tokyo eatery open after dark share meals and life stories with its chef.",
       "media": {
@@ -2125,8 +2672,13 @@
       "aliases": [
         "midnight diner"
       ],
-      "hint": "2009, drama anthology, Japan, broadcast and streaming series.",
-      "explanation": "The 2009 drama anthology from Japan matches the premise."
+      "hint": "This Japanese drama anthology from Yaro Abe's manga centers on a tiny Tokyo eatery open from midnight to morning, run by a chef called Master.",
+      "explanation": "Each episode revolves around one dish and a customer's story, with the simple warmth typical of Japanese drama.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GSER-0093",
@@ -2137,7 +2689,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A bank employee fights corrupt superiors after being framed for a bad loan.",
       "media": {
@@ -2148,8 +2701,13 @@
       "aliases": [
         "hanzawa naoki"
       ],
-      "hint": "2013, banking drama, Japan, broadcast series.",
-      "explanation": "The 2013 banking drama from Japan matches the premise."
+      "hint": "This TBS banking drama from Jun Ikeido's novels stars Masato Sakai as a bank employee framed over a five-hundred-million-yen bad loan.",
+      "explanation": "A low-ranking employee's fight against corrupt superiors and his pay-back-double catchphrase became a cultural phenomenon in Japan.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GSER-0094",
@@ -2160,7 +2718,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: An arrogant, undefeated lawyer and an idealistic rookie take impossible civil cases.",
       "media": {
@@ -2171,8 +2730,13 @@
       "aliases": [
         "legal high"
       ],
-      "hint": "2012, legal comedy, Japan, broadcast series.",
-      "explanation": "The 2012 legal comedy from Japan matches the premise."
+      "hint": "This Fuji TV legal comedy pairs Masato Sakai as the arrogant lawyer Komikado with Aragaki Yui as the idealistic rookie Mayuzumi.",
+      "explanation": "Impossible civil cases and the lawyer's rapid monologues satirize justice, money, and truth in the courtroom.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSER-0095",
@@ -2183,7 +2747,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Forensic pathologists investigate deaths that police might otherwise overlook.",
       "media": {
@@ -2194,8 +2759,13 @@
       "aliases": [
         "unnatural"
       ],
-      "hint": "2018, forensic drama, Japan, broadcast series.",
-      "explanation": "The 2018 forensic drama from Japan matches the premise."
+      "hint": "This TBS forensic drama stars Satomi Ishihara as forensic pathologist Mikoto Misumi at the UDI laboratory.",
+      "explanation": "Autopsies of suspicious deaths defend victims' dignity and spotlight Japan's death investigation system.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSER-0096",
@@ -2206,7 +2776,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A rapid-response police unit in Tokyo races to solve cases within twenty-four hours.",
       "media": {
@@ -2217,8 +2788,13 @@
       "aliases": [
         "miu404"
       ],
-      "hint": "2020, police drama, Japan, broadcast series.",
-      "explanation": "The 2020 police drama from Japan matches the premise."
+      "hint": "This TBS police drama pairs Gen Hoshino and Go Ayano as a Tokyo mobile investigation unit racing through the first 24 hours.",
+      "explanation": "Weekly cases and social commentary on media and prejudice keep its procedural feel fresh.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSER-0097",
@@ -2229,7 +2805,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: Teenage sweethearts separated by fate meet again as adults in snowy Hokkaido.",
       "media": {
@@ -2241,8 +2818,13 @@
         "first love",
         "first love hatsukoi"
       ],
-      "hint": "2022, romance drama, Japan, streaming series.",
-      "explanation": "The 2022 romance drama from Japan matches the premise."
+      "hint": "Hikari's Japanese Netflix romance stars Takeru Satoh and Hikari Mitsushima, inspired by Utada Hikaru's songs.",
+      "explanation": "Teenage sweethearts separated by fate meet again in snowy Hokkaido, with past and present timelines interwoven.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0098",
@@ -2253,7 +2835,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A salesman reinvents himself as a provocative adult-video pioneer in 1980s Japan.",
       "media": {
@@ -2264,8 +2847,13 @@
       "aliases": [
         "the naked director"
       ],
-      "hint": "2019, biographical drama, Japan, streaming series.",
-      "explanation": "The 2019 biographical drama from Japan matches the premise."
+      "hint": "This Japanese Netflix biographical drama stars Takayuki Yamada as Toru Muranishi, a pioneer of the 1980s adult video industry.",
+      "explanation": "His rise and fall depict Japan's economic bubble and boundless ambition in the entertainment industry.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSER-0099",
@@ -2276,7 +2864,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: An American journalist in Tokyo embeds with police and yakuza in the late 1990s.",
       "media": {
@@ -2287,8 +2876,13 @@
       "aliases": [
         "tokyo vice"
       ],
-      "hint": "2022, crime drama, United States and Japan, streaming series.",
-      "explanation": "The 2022 crime drama from United States and Japan matches the premise."
+      "hint": "This Max crime drama from Jake Adelstein's memoir stars Ansel Elgort as an American journalist and Ken Watanabe as a late-1990s Tokyo detective.",
+      "explanation": "Coverage of the yakuza world and Japanese police is framed through an outsider learning the city's unwritten rules.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSER-0100",
@@ -2299,7 +2893,8 @@
       "difficulty": 3,
       "tags": [
         "cinema",
-        "series"
+        "series",
+        "modern"
       ],
       "prompt": "Guess the series: A delinquent joins a sumo stable for money and clashes with its rigid traditions.",
       "media": {
@@ -2310,8 +2905,1494 @@
       "aliases": [
         "sanctuary"
       ],
-      "hint": "2023, sports drama, Japan, streaming series.",
-      "explanation": "The 2023 sports drama from Japan matches the premise."
+      "hint": "This Japanese Netflix sports drama stars Wataru Ichinose as a delinquent who joins a sumo stable for money.",
+      "explanation": "Sumo's rigid, harsh traditions clash with its lead's rebellion, opening a human side of Japan's national sport.",
+      "cinema": {
+        "medium": "series",
+        "era": "modern",
+        "year": 2023
+      }
+    },
+    {
+      "id": "GSER-0101",
+      "no": 101,
+      "concept": "series:i-love-lucy",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A New York housewife keeps trying to sneak into her bandleader husband's nightclub act, and her schemes almost always end in chaos.",
+      "media": {
+        "emoji": "📺",
+        "kind": "emoji"
+      },
+      "answer": "I Love Lucy",
+      "aliases": [
+        "i love lucy"
+      ],
+      "hint": "This 1951 CBS sitcom starred Lucille Ball alongside her real-life husband, Desi Arnaz.",
+      "explanation": "I Love Lucy ran from 1951 to 1957 and popularized the multi-camera sitcom filmed before a live studio audience, a format still in use today.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1951
+      }
+    },
+    {
+      "id": "GSER-0102",
+      "no": 102,
+      "concept": "series:bonanza",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: The patriarch of a huge Nevada cattle ranch raises three sons by three different wives while defending his family's land.",
+      "media": {
+        "emoji": "🤠",
+        "kind": "emoji"
+      },
+      "answer": "Bonanza",
+      "aliases": [
+        "bonanza"
+      ],
+      "hint": "This 1959 NBC western starred Lorne Greene and was one of the first big color television hits.",
+      "explanation": "Bonanza ran from 1959 to 1973 with 431 episodes set on the Ponderosa ranch, making it one of the longest-running westerns in American television history.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1959
+      }
+    },
+    {
+      "id": "GSER-0103",
+      "no": 103,
+      "concept": "series:the-twilight-zone",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Each episode is a standalone story about ordinary people caught in a strange, science-fiction, or supernatural event with a twist ending.",
+      "media": {
+        "emoji": "🌀",
+        "kind": "emoji"
+      },
+      "answer": "The Twilight Zone",
+      "aliases": [
+        "the twilight zone",
+        "twilight zone"
+      ],
+      "hint": "This 1959 CBS anthology was created and hosted by writer Rod Serling.",
+      "explanation": "The Twilight Zone ran from 1959 to 1964 and used twist stories to comment on Cold War anxieties, influencing nearly every science-fiction anthology that followed.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1959
+      }
+    },
+    {
+      "id": "GSER-0104",
+      "no": 104,
+      "concept": "series:bewitched",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A witch marries an ordinary mortal man and promises to live without magic, but her witch mother keeps sabotaging their marriage.",
+      "media": {
+        "emoji": "🧹",
+        "kind": "emoji"
+      },
+      "answer": "Bewitched",
+      "aliases": [
+        "bewitched"
+      ],
+      "hint": "This 1964 ABC fantasy sitcom starred Elizabeth Montgomery as a wife who wiggled her nose to cast spells.",
+      "explanation": "Bewitched ran from 1964 to 1972; Elizabeth Montgomery's Samantha became a fantasy-sitcom icon and the series was later adapted into a 2005 film.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1964
+      }
+    },
+    {
+      "id": "GSER-0105",
+      "no": 105,
+      "concept": "series:star-trek-the-original-series",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: The crew of a Federation starship carries out a five-year mission to explore strange new worlds and civilizations across the galaxy.",
+      "media": {
+        "emoji": "🖖",
+        "kind": "emoji"
+      },
+      "answer": "Star Trek: The Original Series",
+      "aliases": [
+        "star trek: the original series",
+        "star trek the original series",
+        "star trek"
+      ],
+      "hint": "This 1966 NBC science-fiction series was created by Gene Roddenberry and starred William Shatner and Leonard Nimoy.",
+      "explanation": "The original series ran only from 1966 to 1969 and was cancelled, but reruns turned it into the foundation of television's biggest science-fiction franchise.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1966
+      }
+    },
+    {
+      "id": "GSER-0106",
+      "no": 106,
+      "concept": "series:columbo",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: The audience knows the murderer from the start, then a rumpled raincoated police lieutenant traps the wealthy culprit with seemingly trivial questions.",
+      "media": {
+        "emoji": "🕵️",
+        "kind": "emoji"
+      },
+      "answer": "Columbo",
+      "aliases": [
+        "columbo"
+      ],
+      "hint": "This American detective series starred Peter Falk and used an inverted mystery format from its 1968 pilot film onward.",
+      "explanation": "Columbo popularized the howcatchem format, the reverse of a whodunit, with Peter Falk as the lieutenant who always returns for just one more question.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1968
+      }
+    },
+    {
+      "id": "GSER-0107",
+      "no": 107,
+      "concept": "series:monty-pythons-flying-circus",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A British comedy troupe performs absurd sketches with no clear punchlines, interrupted by equally strange cut-out animations.",
+      "media": {
+        "emoji": "🎭",
+        "kind": "emoji"
+      },
+      "answer": "Monty Python's Flying Circus",
+      "aliases": [
+        "monty python's flying circus",
+        "monty python"
+      ],
+      "hint": "This 1969 BBC sketch series featured John Cleese, Eric Idle, Michael Palin, and their fellow troupe members.",
+      "explanation": "Monty Python's Flying Circus ran from 1969 to 1974 and reshaped sketch comedy with surreal humor before the troupe went on to influential comedy films.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1969
+      }
+    },
+    {
+      "id": "GSER-0108",
+      "no": 108,
+      "concept": "series:tatort",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Every Sunday night, a detective team from a rotating city solves one murder case in a television-film-length episode.",
+      "media": {
+        "emoji": "🚔",
+        "kind": "emoji"
+      },
+      "answer": "Tatort",
+      "aliases": [
+        "tatort"
+      ],
+      "hint": "This German-language crime series began on ARD in 1970, with teams spread across Germany, Austria, and Switzerland.",
+      "explanation": "Tatort has aired since 1970 with more than 1,200 episodes, making it one of the world's longest-running crime series and a Sunday-night ritual in Germany.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1970
+      }
+    },
+    {
+      "id": "GSER-0109",
+      "no": 109,
+      "concept": "series:mash",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Doctors and nurses at a mobile army surgical hospital use dark humor to cope with Korean War casualties every day.",
+      "media": {
+        "emoji": "🏥",
+        "kind": "emoji"
+      },
+      "answer": "M*A*S*H",
+      "aliases": [
+        "m*a*s*h",
+        "mash"
+      ],
+      "hint": "This 1972 CBS dramedy starred Alan Alda and was adapted from a 1970 satirical war film.",
+      "explanation": "M*A*S*H ran from 1972 to 1983, far longer than the war it depicted, and its finale set an American television viewership record for its time.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1972
+      }
+    },
+    {
+      "id": "GSER-0110",
+      "no": 110,
+      "concept": "series:fawlty-towers",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: The rude, snobbish owner of a small hotel in an English seaside town keeps making guests and staff suffer through his own schemes.",
+      "media": {
+        "emoji": "🏨",
+        "kind": "emoji"
+      },
+      "answer": "Fawlty Towers",
+      "aliases": [
+        "fawlty towers"
+      ],
+      "hint": "This 1975 BBC sitcom was written by and starred John Cleese with Connie Booth, running only 12 episodes in total.",
+      "explanation": "Fawlty Towers has just 12 episodes from 1975 and 1979, yet it regularly tops lists of the greatest British sitcoms thanks to John Cleese's Basil Fawlty.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1975
+      }
+    },
+    {
+      "id": "GSER-0111",
+      "no": 111,
+      "concept": "series:i-claudius",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A stammering, underestimated Roman emperor writes the story of his family, full of poison, intrigue, and struggles for the throne.",
+      "media": {
+        "emoji": "🏛️",
+        "kind": "emoji"
+      },
+      "answer": "I, Claudius",
+      "aliases": [
+        "i, claudius",
+        "i claudius"
+      ],
+      "hint": "This 1976 BBC miniseries starred Derek Jacobi and adapted Robert Graves's historical novels.",
+      "explanation": "I, Claudius tells the story of the Julio-Claudian dynasty from Augustus to Nero through Claudius's narration, and is regarded as one of the finest British television dramas.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1976
+      }
+    },
+    {
+      "id": "GSER-0112",
+      "no": 112,
+      "concept": "series:dallas",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A family owning an oil company and a huge Texas ranch betray each other over money, power, and inheritance.",
+      "media": {
+        "emoji": "🛢️",
+        "kind": "emoji"
+      },
+      "answer": "Dallas",
+      "aliases": [
+        "dallas"
+      ],
+      "hint": "This 1978 CBS prime-time soap starred Larry Hagman as a scheming oil businessman.",
+      "explanation": "Dallas ran from 1978 to 1991, and the question of who shot J.R. in 1980 became the most famous cliffhanger in television history.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1978
+      }
+    },
+    {
+      "id": "GSER-0113",
+      "no": 113,
+      "concept": "series:mobile-suit-gundam",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: During a war between Earth and its space colonies, a teenage civilian is forced to pilot a prototype giant robot aboard a refugee warship.",
+      "media": {
+        "emoji": "🤖",
+        "kind": "emoji"
+      },
+      "answer": "Mobile Suit Gundam",
+      "aliases": [
+        "mobile suit gundam",
+        "gundam"
+      ],
+      "hint": "This 1979 Nagoya TV anime was created by Yoshiyuki Tomino and produced by Nippon Sunrise.",
+      "explanation": "Mobile Suit Gundam aired from 1979 to 1980 for 43 episodes and pioneered the real robot genre, treating giant robots as military machines rather than superheroes.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1979
+      }
+    },
+    {
+      "id": "GSER-0114",
+      "no": 114,
+      "concept": "series:yes-minister",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A newly appointed British minister is constantly manipulated by his permanent secretary, who skillfully keeps the bureaucracy unchanged.",
+      "media": {
+        "emoji": "📋",
+        "kind": "emoji"
+      },
+      "answer": "Yes Minister",
+      "aliases": [
+        "yes minister"
+      ],
+      "hint": "This 1980 BBC political sitcom starred Paul Eddington and Nigel Hawthorne, written by Antony Jay and Jonathan Lynn.",
+      "explanation": "Yes Minister satirized British bureaucracy so sharply that Prime Minister Margaret Thatcher called herself a fan, and it continued with a sequel once its hero became prime minister.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1980
+      }
+    },
+    {
+      "id": "GSER-0115",
+      "no": 115,
+      "concept": "series:cheers",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: The regulars of a Boston bar gather every night, in a place where everybody knows their names.",
+      "media": {
+        "emoji": "🍺",
+        "kind": "emoji"
+      },
+      "answer": "Cheers",
+      "aliases": [
+        "cheers"
+      ],
+      "hint": "This 1982 NBC sitcom starred Ted Danson as a former baseball player who owns the bar.",
+      "explanation": "Cheers ran from 1982 to 1993 for 275 episodes and spawned the spin-off Frasier, one of the most successful sitcoms that followed.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1982
+      }
+    },
+    {
+      "id": "GSER-0116",
+      "no": 116,
+      "concept": "series:knight-rider",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A lone crusader travels America accompanied by a high-tech black sports car that can talk and drive itself.",
+      "media": {
+        "emoji": "🚗",
+        "kind": "emoji"
+      },
+      "answer": "Knight Rider",
+      "aliases": [
+        "knight rider"
+      ],
+      "hint": "This 1982 NBC action series was created by Glen A. Larson and starred David Hasselhoff.",
+      "explanation": "Knight Rider ran from 1982 to 1986, and its Pontiac Trans Am-based car KITT became one of television's most iconic vehicles.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1982
+      }
+    },
+    {
+      "id": "GSER-0117",
+      "no": 117,
+      "concept": "series:blackadder",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Each season follows a scheming descendant of an English noble family in a different historical era, from the Middle Ages to World War I.",
+      "media": {
+        "emoji": "⚔️",
+        "kind": "emoji"
+      },
+      "answer": "Blackadder",
+      "aliases": [
+        "blackadder",
+        "the black adder"
+      ],
+      "hint": "This 1983 BBC historical sitcom starred Rowan Atkinson; its first series was written by Richard Curtis with Atkinson, and Ben Elton joined as writer from the second series.",
+      "explanation": "Blackadder had four series in different eras, and the final episode of its World War I season is famous for shifting from comedy to trench tragedy.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1983
+      }
+    },
+    {
+      "id": "GSER-0118",
+      "no": 118,
+      "concept": "series:la-piovra",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: An idealistic police commissioner is sent to Sicily and wages war on a mafia network reaching into politics and banking.",
+      "media": {
+        "emoji": "🐙",
+        "kind": "emoji"
+      },
+      "answer": "La piovra",
+      "aliases": [
+        "la piovra",
+        "the octopus"
+      ],
+      "hint": "This Italian RAI crime drama began in 1984 and starred Michele Placido.",
+      "explanation": "La piovra ran for ten seasons from 1984 to 2001 and became Europe's most influential mafia drama, watched widely including in Eastern Bloc countries.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1984
+      }
+    },
+    {
+      "id": "GSER-0119",
+      "no": 119,
+      "concept": "series:macgyver",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A secret agent who refuses to carry a gun escapes deadly traps with a pocketknife, duct tape, and improvised science.",
+      "media": {
+        "emoji": "🛠️",
+        "kind": "emoji"
+      },
+      "answer": "MacGyver",
+      "aliases": [
+        "macgyver"
+      ],
+      "hint": "This 1985 ABC action series starred Richard Dean Anderson as an improvisation-reliant agent.",
+      "explanation": "MacGyver ran from 1985 to 1992, and its hero's name entered everyday language as a verb for fixing something with whatever is at hand.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1985
+      }
+    },
+    {
+      "id": "GSER-0120",
+      "no": 120,
+      "concept": "series:neighbours",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: The daily lives of several families on one cul-de-sac in suburban Melbourne form an endless daily soap opera.",
+      "media": {
+        "emoji": "🏡",
+        "kind": "emoji"
+      },
+      "answer": "Neighbours",
+      "aliases": [
+        "neighbours",
+        "neighbors"
+      ],
+      "hint": "This Australian daily soap began in 1985 and launched the career of Kylie Minogue.",
+      "explanation": "Neighbours is set on Ramsay Street in the fictional suburb of Erinsborough and became a launching pad for Australian stars such as Kylie Minogue and Margot Robbie.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1985
+      }
+    },
+    {
+      "id": "GSER-0121",
+      "no": 121,
+      "concept": "series:alf",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A sarcastic brown furry alien crashes into a suburban family's garage and lives with them while eyeing their pet cat.",
+      "media": {
+        "emoji": "👽",
+        "kind": "emoji"
+      },
+      "answer": "ALF",
+      "aliases": [
+        "alf"
+      ],
+      "hint": "This 1986 NBC sitcom was built around an alien puppet created by Paul Fusco.",
+      "explanation": "ALF ran from 1986 to 1990; its puppet alien from the planet Melmac became a children's merchandising phenomenon in the late 1980s.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1986
+      }
+    },
+    {
+      "id": "GSER-0122",
+      "no": 122,
+      "concept": "series:ramayan",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: An exiled prince of Ayodhya spends 14 years in the forest fighting to win back his wife from the demon king of Lanka.",
+      "media": {
+        "emoji": "🏹",
+        "kind": "emoji"
+      },
+      "answer": "Ramayan",
+      "aliases": [
+        "ramayan",
+        "ramayana"
+      ],
+      "hint": "This Indian mythological series was made by Ramanand Sagar and aired on Doordarshan from 1987.",
+      "explanation": "Ramanand Sagar's Ramayan emptied Indian streets on Sunday mornings during its 1987 to 1988 run, with Arun Govil as Rama.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1987
+      }
+    },
+    {
+      "id": "GSER-0123",
+      "no": 123,
+      "concept": "series:dragon-ball-z",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: An Earth-raised Saiyan warrior and his friends defend the planet from ever-stronger cosmic villains.",
+      "media": {
+        "emoji": "🐉",
+        "kind": "emoji"
+      },
+      "answer": "Dragon Ball Z",
+      "aliases": [
+        "dragon ball z",
+        "dbz"
+      ],
+      "hint": "This 1989 Fuji TV anime adapted Akira Toriyama's manga and was produced by Toei Animation.",
+      "explanation": "Dragon Ball Z ran from 1989 to 1996 for 291 episodes and introduced the adult Goku to a global audience, shaping modern action anime.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1989
+      }
+    },
+    {
+      "id": "GSER-0124",
+      "no": 124,
+      "concept": "series:agatha-christies-poirot",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A neatly mustached Belgian private detective in 1930s London solves murders with his little grey cells.",
+      "media": {
+        "emoji": "🔍",
+        "kind": "emoji"
+      },
+      "answer": "Agatha Christie's Poirot",
+      "aliases": [
+        "agatha christie's poirot",
+        "poirot"
+      ],
+      "hint": "This 1989 ITV series starred David Suchet and adapted Agatha Christie's detective stories.",
+      "explanation": "David Suchet played Hercule Poirot across 70 episodes from 1989 to 2013, one of the longest detective tenures in British television.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1989
+      }
+    },
+    {
+      "id": "GSER-0125",
+      "no": 125,
+      "concept": "series:mr-bean",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: An awkward man in a brown suit with a green Mini car tackles trivial tasks in the most complicated way, almost without speaking.",
+      "media": {
+        "emoji": "🧸",
+        "kind": "emoji"
+      },
+      "answer": "Mr. Bean",
+      "aliases": [
+        "mr. bean",
+        "mr bean"
+      ],
+      "hint": "This 1990 ITV comedy series starred Rowan Atkinson and was made in only 15 episodes.",
+      "explanation": "Mr. Bean has just 15 episodes from 1990 to 1995, but its nearly wordless physical comedy made it famous in almost every country.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1990
+      }
+    },
+    {
+      "id": "GSER-0126",
+      "no": 126,
+      "concept": "series:law-and-order",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: The first half of each episode follows New York detectives catching a suspect, the second follows prosecutors trying the case in court.",
+      "media": {
+        "emoji": "⚖️",
+        "kind": "emoji"
+      },
+      "answer": "Law & Order",
+      "aliases": [
+        "law & order",
+        "law and order"
+      ],
+      "hint": "This 1990 NBC procedural was created by Dick Wolf and became famous for stories ripped from the headlines.",
+      "explanation": "Law & Order ran from 1990 to 2010 and was revived in 2022, and its two-half format spawned American television's biggest procedural franchise.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1990
+      }
+    },
+    {
+      "id": "GSER-0127",
+      "no": 127,
+      "concept": "series:the-fresh-prince-of-bel-air",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A streetwise Philadelphia teenager is sent by his mother to live with his wealthy uncle's family in a fancy Los Angeles neighborhood.",
+      "media": {
+        "emoji": "🎤",
+        "kind": "emoji"
+      },
+      "answer": "The Fresh Prince of Bel-Air",
+      "aliases": [
+        "the fresh prince of bel-air",
+        "fresh prince of bel-air",
+        "fresh prince"
+      ],
+      "hint": "This 1990 NBC sitcom turned Will Smith from a rapper into a television star.",
+      "explanation": "The Fresh Prince of Bel-Air ran from 1990 to 1996, and its theme song and the Carlton dance remain pop-culture references today.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1990
+      }
+    },
+    {
+      "id": "GSER-0128",
+      "no": 128,
+      "concept": "series:prime-suspect",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A female detective inspector in London leads murder investigations while fighting sexism from her male colleagues.",
+      "media": {
+        "emoji": "🚨",
+        "kind": "emoji"
+      },
+      "answer": "Prime Suspect",
+      "aliases": [
+        "prime suspect"
+      ],
+      "hint": "This 1991 ITV crime series starred Helen Mirren and was created by writer Lynda La Plante.",
+      "explanation": "Prime Suspect ran for seven series from 1991 to 2006, and Helen Mirren's Jane Tennison changed how television portrayed women detectives.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GSER-0129",
+      "no": 129,
+      "concept": "series:slam-dunk",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A hot-headed high school delinquent joins the basketball team to impress a girl, then slowly falls in love with the sport itself.",
+      "media": {
+        "emoji": "🏀",
+        "kind": "emoji"
+      },
+      "answer": "Slam Dunk",
+      "aliases": [
+        "slam dunk"
+      ],
+      "hint": "This 1993 TV Asahi anime was produced by Toei Animation from Takehiko Inoue's basketball manga.",
+      "explanation": "Slam Dunk ran from 1993 to 1996 for 101 episodes and helped popularize basketball among young audiences across Asia.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GSER-0130",
+      "no": 130,
+      "concept": "series:inspector-rex",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A clever German shepherd becomes the official partner of a Vienna homicide team and often finds the clues first.",
+      "media": {
+        "emoji": "🐕",
+        "kind": "emoji"
+      },
+      "answer": "Inspector Rex",
+      "aliases": [
+        "inspector rex",
+        "kommissar rex"
+      ],
+      "hint": "This Austrian crime series began on ORF in 1994, set in the Austrian capital.",
+      "explanation": "The Austrian Inspector Rex ran from 1994 to 2004 and was exported to dozens of countries, then revived as an Italian version in 2008.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GSER-0131",
+      "no": 131,
+      "concept": "series:er",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Doctors and nurses in a Chicago hospital emergency department run from one critical patient to the next without a break.",
+      "media": {
+        "emoji": "🚑",
+        "kind": "emoji"
+      },
+      "answer": "ER",
+      "aliases": [
+        "er"
+      ],
+      "hint": "This 1994 NBC medical drama was created by Michael Crichton and made George Clooney a star.",
+      "explanation": "ER ran from 1994 to 2009 for 331 episodes, and its fast handheld camera style reset the standard for television medical drama.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GSER-0132",
+      "no": 132,
+      "concept": "series:marimar",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A poor girl living in a beach hut with her grandparents marries into a rich family that sets out to destroy her.",
+      "media": {
+        "emoji": "🌊",
+        "kind": "emoji"
+      },
+      "answer": "Marimar",
+      "aliases": [
+        "marimar"
+      ],
+      "hint": "This 1994 Televisa telenovela from Mexico starred singer Thalía.",
+      "explanation": "Marimar is part of Thalía's María trilogy and became one of the most successfully exported Mexican telenovelas, including to Indonesia.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GSER-0133",
+      "no": 133,
+      "concept": "series:jin-dan-jun",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: An Indonesian teenager frees a kind-hearted genie from an old bottle, and the genie moves in and helps him with magic that often goes wrong.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧞"
+      },
+      "answer": "Jin dan Jun",
+      "aliases": [
+        "jin dan jun"
+      ],
+      "hint": "This Indonesian fantasy comedy soap opera began on RCTI in 1996 and starred Sahrul Gunawan and M. Amin.",
+      "explanation": "Jin dan Jun ran from 1996 to 2002 and became one of Indonesia's most remembered children's fantasy soap operas, later remade in the 2010s.",
+      "cinema": {
+        "medium": "series",
+        "era": "classic",
+        "year": 1996
+      }
+    },
+    {
+      "id": "GSER-0134",
+      "no": 134,
+      "concept": "series:pokemon",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A ten-year-old travels the world with a yellow electric mouse, catching creatures with special powers and challenging gym leaders.",
+      "media": {
+        "emoji": "⚡",
+        "kind": "emoji"
+      },
+      "answer": "Pokémon",
+      "aliases": [
+        "pokémon",
+        "pokemon",
+        "pocket monsters"
+      ],
+      "hint": "This 1997 TV Tokyo anime adapted the Nintendo and Game Freak games that were exploding in popularity.",
+      "explanation": "The Pokémon anime has aired since 1997 with over a thousand episodes, and its first protagonist only retired from the lead role in 2023.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1997
+      }
+    },
+    {
+      "id": "GSER-0135",
+      "no": 135,
+      "concept": "series:sex-and-the-city",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A newspaper columnist and her three female friends in New York discuss love, careers, and expensive shoes while looking for partners.",
+      "media": {
+        "emoji": "👠",
+        "kind": "emoji"
+      },
+      "answer": "Sex and the City",
+      "aliases": [
+        "sex and the city",
+        "satc"
+      ],
+      "hint": "This 1998 HBO comedy-drama starred Sarah Jessica Parker and was based on Candace Bushnell's column.",
+      "explanation": "Sex and the City ran from 1998 to 2004, then continued into two films and a sequel series, centered on Carrie Bradshaw.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GSER-0136",
+      "no": 136,
+      "concept": "series:charmed",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Three sisters in San Francisco find their family's spell book and realize they are witches destined to fight demons.",
+      "media": {
+        "emoji": "✨",
+        "kind": "emoji"
+      },
+      "answer": "Charmed",
+      "aliases": [
+        "charmed"
+      ],
+      "hint": "This 1998 WB fantasy series starred Shannen Doherty, Holly Marie Combs, and Alyssa Milano.",
+      "explanation": "Charmed ran from 1998 to 2006 for 178 episodes, and the Halliwell sisters became one of television's best-known witch trios.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GSER-0137",
+      "no": 137,
+      "concept": "series:my-fair-princess",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A street girl in Qing-dynasty China disguises herself to deliver a message to the emperor and is instead adopted as a palace princess.",
+      "media": {
+        "emoji": "👑",
+        "kind": "emoji"
+      },
+      "answer": "My Fair Princess",
+      "aliases": [
+        "my fair princess",
+        "huan zhu ge ge",
+        "putri huan zhu"
+      ],
+      "hint": "This 1998 Chinese series adapted Qiong Yao's novel and starred Zhao Wei.",
+      "explanation": "My Fair Princess was a sensation across Asia, including Indonesia as Putri Huan Zhu, and launched Zhao Wei, Ruby Lin, and Fan Bingbing.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GSER-0138",
+      "no": 138,
+      "concept": "series:tersanjung",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: A young woman whose life is full of betrayals in love and family keeps rising through years of suffering.",
+      "media": {
+        "emoji": "💔",
+        "kind": "emoji"
+      },
+      "answer": "Tersanjung",
+      "aliases": [
+        "tersanjung"
+      ],
+      "hint": "This Indonesian soap opera began on Indosiar in 1998 and starred Lulu Tobing in its early seasons.",
+      "explanation": "Tersanjung ran for seven seasons from 1998 to 2005 and became one of the longest and most remembered soap operas of Indonesia's early private-television era.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GSER-0139",
+      "no": 139,
+      "concept": "series:cowboy-bebop",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Four bounty hunters and a smart dog scrape by aboard a spaceship while their pasts catch up with them.",
+      "media": {
+        "emoji": "🚀",
+        "kind": "emoji"
+      },
+      "answer": "Cowboy Bebop",
+      "aliases": [
+        "cowboy bebop"
+      ],
+      "hint": "This 1998 anime was directed by Shinichirō Watanabe at studio Sunrise, with jazz music by Yoko Kanno.",
+      "explanation": "Cowboy Bebop has only 26 episodes from 1998 to 1999, but its mix of western, noir, and jazz made it the most influential anime for adult audiences.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GSER-0140",
+      "no": 140,
+      "concept": "series:the-west-wing",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "classic"
+      ],
+      "prompt": "Guess the series: Senior White House staff stride through corridors debating policy, crises, and their president's idealism.",
+      "media": {
+        "emoji": "🏛️",
+        "kind": "emoji"
+      },
+      "answer": "The West Wing",
+      "aliases": [
+        "the west wing",
+        "west wing"
+      ],
+      "hint": "This 1999 NBC political drama was created by Aaron Sorkin and starred Martin Sheen as the president.",
+      "explanation": "The West Wing ran from 1999 to 2006, and Aaron Sorkin's walk-and-talk dialogue around President Bartlet became the standard for television political drama.",
+      "cinema": {
+        "era": "classic",
+        "medium": "series",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GSER-0141",
+      "no": 141,
+      "concept": "series:the-bureau",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: A French intelligence officer who spent six years undercover in Syria returns to Paris and breaks the rules for the woman he loves.",
+      "media": {
+        "emoji": "🕶️",
+        "kind": "emoji"
+      },
+      "answer": "The Bureau",
+      "aliases": [
+        "the bureau",
+        "le bureau des légendes",
+        "le bureau des legendes"
+      ],
+      "hint": "This 2015 Canal+ spy series from France was created by Éric Rochant and starred Mathieu Kassovitz.",
+      "explanation": "The Bureau ran from 2015 to 2020 and is praised as the most realistic spy series for its focus on day-to-day intelligence work at the DGSE.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2015
+      }
+    },
+    {
+      "id": "GSER-0142",
+      "no": 142,
+      "concept": "series:narcos",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: The Medellín cocaine cartel dominates the global drug trade while American drug agents and Colombian police hunt it down.",
+      "media": {
+        "emoji": "💵",
+        "kind": "emoji"
+      },
+      "answer": "Narcos",
+      "aliases": [
+        "narcos"
+      ],
+      "hint": "This 2015 Netflix crime series starred Wagner Moura and Pedro Pascal, with dialogue mixing Spanish and English.",
+      "explanation": "Narcos ran from 2015 to 2017, telling the rise and fall of Pablo Escobar and the Cali cartel, then continued with a Mexico-set spin-off.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2015
+      }
+    },
+    {
+      "id": "GSER-0143",
+      "no": 143,
+      "concept": "series:sex-education",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: A shy teenager whose mother is a sex therapist opens a secret counselling clinic for his schoolmates to make money.",
+      "media": {
+        "emoji": "🎒",
+        "kind": "emoji"
+      },
+      "answer": "Sex Education",
+      "aliases": [
+        "sex education"
+      ],
+      "hint": "This 2019 British Netflix comedy-drama was created by Laurie Nunn and starred Asa Butterfield and Gillian Anderson.",
+      "explanation": "Sex Education ran from 2019 to 2023 for four seasons and was praised for discussing teenage sexual health openly and without judgment.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2019
+      }
+    },
+    {
+      "id": "GSER-0144",
+      "no": 144,
+      "concept": "series:the-queens-gambit",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: An orphaned chess prodigy in 1960s America rises to the top of the chess world while fighting a tranquilizer addiction.",
+      "media": {
+        "emoji": "♟️",
+        "kind": "emoji"
+      },
+      "answer": "The Queen's Gambit",
+      "aliases": [
+        "the queen's gambit",
+        "queen's gambit",
+        "queens gambit"
+      ],
+      "hint": "This 2020 Netflix miniseries starred Anya Taylor-Joy and adapted Walter Tevis's 1983 novel.",
+      "explanation": "The Queen's Gambit became a 2020 phenomenon and sparked a worldwide surge of interest in learning chess, centered on Beth Harmon.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2020
+      }
+    },
+    {
+      "id": "GSER-0145",
+      "no": 145,
+      "concept": "series:pachinko",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: Four generations of a Korean immigrant family in Japan struggle against discrimination and poverty across the 20th century.",
+      "media": {
+        "emoji": "🎰",
+        "kind": "emoji"
+      },
+      "answer": "Pachinko",
+      "aliases": [
+        "pachinko"
+      ],
+      "hint": "This 2022 Apple TV+ drama adapted Min Jin Lee's novel and starred Youn Yuh-jung and Lee Min-ho.",
+      "explanation": "Pachinko follows Sunja and her descendants in Korean, Japanese, and English dialogue, and is praised as one of television's finest novel adaptations.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2022
+      }
+    },
+    {
+      "id": "GSER-0146",
+      "no": 146,
+      "concept": "series:one-piece",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: A young straw-hat pirate whose body can stretch gathers a crew to search for a legendary treasure across the seas.",
+      "media": {
+        "emoji": "🏴‍☠️",
+        "kind": "emoji"
+      },
+      "answer": "One Piece",
+      "aliases": [
+        "one piece"
+      ],
+      "hint": "This 2023 Netflix live-action series adapted Eiichiro Oda's manga and starred Iñaki Godoy.",
+      "explanation": "The live-action One Piece was praised for staying faithful to Eiichiro Oda's manga, unlike most earlier anime-to-live-action adaptations.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2023
+      }
+    },
+    {
+      "id": "GSER-0147",
+      "no": 147,
+      "concept": "series:shogun",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: An English sailor washes ashore in feudal Japan in 1600 and is drawn into the local warlords' struggle for power.",
+      "media": {
+        "emoji": "🏯",
+        "kind": "emoji"
+      },
+      "answer": "Shōgun",
+      "aliases": [
+        "shōgun",
+        "shogun"
+      ],
+      "hint": "This 2024 FX historical drama adapted James Clavell's novel and starred Hiroyuki Sanada and Cosmo Jarvis.",
+      "explanation": "Shōgun won 18 Emmys for a single season, a record at the time, with Hiroyuki Sanada as Toranaga and most dialogue in Japanese.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2024
+      }
+    },
+    {
+      "id": "GSER-0148",
+      "no": 148,
+      "concept": "series:the-penguin",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: A disfigured mafia underboss in Gotham exploits a power vacuum to seize control of the city's criminal underworld.",
+      "media": {
+        "emoji": "🐧",
+        "kind": "emoji"
+      },
+      "answer": "The Penguin",
+      "aliases": [
+        "the penguin",
+        "penguin"
+      ],
+      "hint": "This 2024 HBO crime miniseries starred Colin Farrell and Cristin Milioti, continuing the 2022 Batman film.",
+      "explanation": "The Penguin follows Oz Cobb after the flood at the end of The Batman film, with Colin Farrell rendered unrecognizable by makeup.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2024
+      }
+    },
+    {
+      "id": "GSER-0149",
+      "no": 149,
+      "concept": "series:baby-reindeer",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: A failing comedian who also tends bar in London is stalked by a female customer he first took pity on with a free cup of tea.",
+      "media": {
+        "emoji": "🦌",
+        "kind": "emoji"
+      },
+      "answer": "Baby Reindeer",
+      "aliases": [
+        "baby reindeer"
+      ],
+      "hint": "This 2024 British Netflix drama was written by and starred Richard Gadd, drawn from his real stalking experience.",
+      "explanation": "Baby Reindeer was adapted by Richard Gadd from his stage show about the stalking he endured, with Jessica Gunning as his stalker.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2024
+      }
+    },
+    {
+      "id": "GSER-0150",
+      "no": 150,
+      "concept": "series:dexter-resurrection",
+      "category": "guess-series",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "series",
+        "modern"
+      ],
+      "prompt": "Guess the series: A former forensic analyst who secretly kills killers wakes from a coma, then travels to New York following his son's trail.",
+      "media": {
+        "emoji": "🔪",
+        "kind": "emoji"
+      },
+      "answer": "Dexter: Resurrection",
+      "aliases": [
+        "dexter: resurrection",
+        "dexter resurrection"
+      ],
+      "hint": "This 2025 Showtime series directly follows the previous Iron Lake season, with Michael C. Hall returning and Uma Thurman and Peter Dinklage joining.",
+      "explanation": "Dexter: Resurrection continues the ending of Dexter: New Blood, with Dexter surviving being shot by his son Harrison and tracking him to New York.",
+      "cinema": {
+        "era": "modern",
+        "medium": "series",
+        "year": 2025
+      }
     }
   ]
 }

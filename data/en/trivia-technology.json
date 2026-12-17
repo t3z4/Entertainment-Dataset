@@ -1,7 +1,7 @@
 {
   "locale": "en",
   "category": "trivia-technology",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "count": 200,
   "items": [
     {
@@ -26,6 +26,7 @@
       "aliases": [
         "ada lovelace"
       ],
+      "hint": "The 1843 notes were not by the machine's designer, but by a collaborator explaining its algorithm.",
       "explanation": "Ada Lovelace published notes describing an algorithm for the Analytical Engine."
     },
     {
@@ -50,6 +51,7 @@
       "aliases": [
         "charles babbage"
       ],
+      "hint": "This 19th-century figure designed a general-purpose mechanical machine long before electronic computers.",
       "explanation": "Charles Babbage designed the Analytical Engine in the 19th century."
     },
     {
@@ -74,6 +76,7 @@
         "an early general-purpose electronic digital computer",
         "komputer digital elektronik serbaguna awal"
       ],
+      "hint": "This early machine was electronic, digital, and programmable for varied tasks, not a special-purpose mechanical calculator.",
       "explanation": "ENIAC was an early general-purpose electronic digital computer."
     },
     {
@@ -98,6 +101,7 @@
         "breaking encrypted messages",
         "memecahkan pesan terenkripsi"
       ],
+      "hint": "This secret British work focused on reading enciphered German communications.",
       "explanation": "Colossus helped British codebreakers read encrypted German messages."
     },
     {
@@ -122,6 +126,7 @@
       "aliases": [
         "charles parsons"
       ],
+      "hint": "This 1884 patent came after the classic steam-engine era and used steam flow to spin a shaft.",
       "explanation": "Charles Parsons patented his steam turbine in 1884."
     },
     {
@@ -146,6 +151,7 @@
       "aliases": [
         "jack kilby"
       ],
+      "hint": "This 1958 demonstration put circuit components onto a single semiconductor piece.",
       "explanation": "Jack Kilby demonstrated a working integrated circuit in 1958."
     },
     {
@@ -170,6 +176,7 @@
       "aliases": [
         "intel 4004"
       ],
+      "hint": "This 1971 chip predates the popular home processors of the late 1970s and the Pentium line.",
       "explanation": "The Intel 4004, released in 1971, was the first commercial microprocessor."
     },
     {
@@ -194,6 +201,7 @@
       "aliases": [
         "douglas engelbart"
       ],
+      "hint": "Bill English's partner presented this pointing device in a 1968 interactive-computing demo.",
       "explanation": "Douglas Engelbart and Bill English developed the first computer mouse."
     },
     {
@@ -218,6 +226,7 @@
       "aliases": [
         "grace hopper"
       ],
+      "hint": "The A-0 system grew from the idea of translating human-like instructions into machine code.",
       "explanation": "Grace Hopper developed the A-0 compiler system."
     },
     {
@@ -242,6 +251,7 @@
       "aliases": [
         "ibm"
       ],
+      "hint": "This 1950s scientific computing language was born at the American mainframe company that also made the RAMAC.",
       "explanation": "Fortran was developed at IBM in the 1950s."
     },
     {
@@ -266,6 +276,7 @@
         "business data processing",
         "pemrosesan data bisnis"
       ],
+      "hint": "This language was made for company records, transactions, and administration, not scientific simulation.",
       "explanation": "COBOL was created for business and administrative data processing."
     },
     {
@@ -290,6 +301,7 @@
       "aliases": [
         "dartmouth college"
       ],
+      "hint": "This 1964 beginner language was born at an Ivy League campus in New Hampshire.",
       "explanation": "BASIC was created at Dartmouth College in 1964."
     },
     {
@@ -314,6 +326,7 @@
       "aliases": [
         "bell labs"
       ],
+      "hint": "This 1969 operating system was born in an American telephone company's research laboratory.",
       "explanation": "Unix was developed at Bell Labs starting in 1969."
     },
     {
@@ -338,6 +351,7 @@
       "aliases": [
         "dennis ritchie"
       ],
+      "hint": "Its creator worked at the same laboratory where Unix was born.",
       "explanation": "Dennis Ritchie created C at Bell Labs."
     },
     {
@@ -361,6 +375,7 @@
       "aliases": [
         "1981"
       ],
+      "hint": "Its launch came in the early 1980s, before the Macintosh.",
       "explanation": "The original IBM PC was introduced in 1981."
     },
     {
@@ -385,6 +400,7 @@
       "aliases": [
         "konrad zuse"
       ],
+      "hint": "This 1941 electromechanical machine was built in Germany by an engineer whose name resembles the machine's.",
       "explanation": "Konrad Zuse built the Z3 in Germany."
     },
     {
@@ -410,6 +426,7 @@
         "tabung vakum",
         "vacuum tubes"
       ],
+      "hint": "This generation predated miniature semiconductors and relied on large glass electronic components.",
       "explanation": "First-generation electronic computers relied on vacuum tubes."
     },
     {
@@ -434,6 +451,7 @@
         "menyimpan dan memasukkan data",
         "storing and entering data"
       ],
+      "hint": "Their hole patterns encoded instructions and information for machines to read.",
       "explanation": "Holes in punched cards encoded data and instructions."
     },
     {
@@ -459,6 +477,7 @@
         "cincin magnetik kecil",
         "tiny magnetized rings"
       ],
+      "hint": "Each bit was stored by a tiny circular element whose magnetic direction could be flipped.",
       "explanation": "Each tiny magnetic ring stored one bit."
     },
     {
@@ -484,6 +503,7 @@
         "jumlah transistor pada sirkuit terpadu",
         "the number of transistors on integrated circuits"
       ],
+      "hint": "The trend concerns the density of active components on chips doubling roughly every two years.",
       "explanation": "Gordon Moore observed transistor counts on chips doubling roughly every two years."
     },
     {
@@ -508,6 +528,7 @@
       "aliases": [
         "ibm"
       ],
+      "hint": "The 1956 RAMAC 305 came from the same American mainframe company behind the early-1980s PC.",
       "explanation": "IBM introduced the RAMAC 305 in 1956."
     },
     {
@@ -532,6 +553,7 @@
       "aliases": [
         "ibm"
       ],
+      "hint": "This flexible medium was born at the mainframe company that also introduced the RAMAC.",
       "explanation": "The floppy disk was developed at IBM."
     },
     {
@@ -556,6 +578,7 @@
         "philips dan sony",
         "philips and sony"
       ],
+      "hint": "This optical audio disc format came from a Dutch and a Japanese electronics company collaborating.",
       "explanation": "Philips and Sony jointly developed the CD format."
     },
     {
@@ -580,6 +603,7 @@
       "aliases": [
         "norman joseph woodland"
       ],
+      "hint": "Bernard Silver's partner was inspired by Morse code stretched into lines.",
       "explanation": "Norman Joseph Woodland and Bernard Silver patented an early barcode."
     },
     {
@@ -604,6 +628,7 @@
       "aliases": [
         "howard aiken"
       ],
+      "hint": "The Mark I project leader worked together with an American mainframe company.",
       "explanation": "Howard Aiken led the Harvard Mark I project with IBM."
     },
     {
@@ -628,6 +653,7 @@
       "aliases": [
         "arpanet"
       ],
+      "hint": "This 1969 network's name contains the acronym of an American defense research agency.",
       "explanation": "ARPANET was an early packet-switching network that preceded the internet."
     },
     {
@@ -652,6 +678,7 @@
       "aliases": [
         "vint cerf"
       ],
+      "hint": "Robert Kahn's partner is often called one of the fathers of the internet.",
       "explanation": "Vint Cerf and Robert Kahn designed TCP/IP."
     },
     {
@@ -676,6 +703,7 @@
       "aliases": [
         "tim berners-lee"
       ],
+      "hint": "Its inventor worked at CERN when proposing a system of linked documents.",
       "explanation": "Tim Berners-Lee invented the World Wide Web at CERN."
     },
     {
@@ -699,6 +727,7 @@
       "aliases": [
         "hypertext transfer protocol"
       ],
+      "hint": "The abbreviation names linked web documents exchanged under communication rules.",
       "explanation": "HTTP is the HyperText Transfer Protocol."
     },
     {
@@ -722,6 +751,7 @@
       "aliases": [
         "uniform resource locator"
       ],
+      "hint": "The abbreviation names a uniform pointer for finding a resource on the web.",
       "explanation": "URL stands for Uniform Resource Locator."
     },
     {
@@ -746,6 +776,7 @@
         "menerjemahkan nama domain menjadi alamat ip",
         "translates domain names into ip addresses"
       ],
+      "hint": "This system is like the internet's phone book, turning readable names into numeric addresses.",
       "explanation": "DNS maps human-readable domain names to IP addresses."
     },
     {
@@ -770,6 +801,7 @@
         "a device or network interface",
         "perangkat atau antarmuka jaringan"
       ],
+      "hint": "This address points to a communication endpoint within a network.",
       "explanation": "An IP address identifies a device or interface for communication."
     },
     {
@@ -794,6 +826,7 @@
         "32 bit",
         "32 bits"
       ],
+      "hint": "This older-version address consists of four octets separated by dots.",
       "explanation": "IPv4 addresses are 32 bits long."
     },
     {
@@ -818,6 +851,7 @@
       "aliases": [
         "mac address"
       ],
+      "hint": "This hardware identifier usually belongs to a local network interface card.",
       "explanation": "A MAC address identifies a network interface on a local network."
     },
     {
@@ -842,6 +876,7 @@
       "aliases": [
         "ray tomlinson"
       ],
+      "hint": "This 1971 symbol choice separates the person from the destination machine.",
       "explanation": "Ray Tomlinson chose @ for network email addresses in 1971."
     },
     {
@@ -866,6 +901,7 @@
       "aliases": [
         "hypertext markup language"
       ],
+      "hint": "The abbreviation names the markup language for linked web documents.",
       "explanation": "HTML is the HyperText Markup Language."
     },
     {
@@ -890,6 +926,7 @@
       "aliases": [
         "cascading style sheets"
       ],
+      "hint": "The abbreviation names style sheets whose presentation rules can cascade over one another.",
       "explanation": "CSS stands for Cascading Style Sheets."
     },
     {
@@ -914,6 +951,7 @@
       "aliases": [
         "mosaic"
       ],
+      "hint": "This early-1990s browser was known for showing images inline rather than in separate windows.",
       "explanation": "Mosaic displayed inline images and helped popularize the web."
     },
     {
@@ -939,6 +977,7 @@
         "paket kecil yang dapat menempuh rute berbeda",
         "small packets that can travel by different routes"
       ],
+      "hint": "Data is split into small pieces that are routed separately and then reassembled.",
       "explanation": "Packet switching splits data into packets routed across a network."
     },
     {
@@ -964,6 +1003,7 @@
         "forwards data packets between networks",
         "meneruskan paket data antarjaringan"
       ],
+      "hint": "This device chooses paths and forwards packets between different networks.",
       "explanation": "Routers forward packets between different networks."
     },
     {
@@ -989,6 +1029,7 @@
         "memodulasi dan mendemodulasi sinyal untuk transmisi",
         "modulates and demodulates signals for transmission"
       ],
+      "hint": "Its name combines the two processes of turning digital data into a transmission signal and back.",
       "explanation": "A modem converts between digital data and transmission signals."
     },
     {
@@ -1013,6 +1054,7 @@
       "aliases": [
         "robert metcalfe"
       ],
+      "hint": "David Boggs's partner at Xerox PARC later formulated a law about network value.",
       "explanation": "Robert Metcalfe co-invented Ethernet with David Boggs."
     },
     {
@@ -1036,6 +1078,7 @@
       "aliases": [
         "ieee 802.11"
       ],
+      "hint": "Its standard family carries the wireless series number, unlike the wired local series ending in three.",
       "explanation": "Wi-Fi is based on the IEEE 802.11 wireless standards."
     },
     {
@@ -1060,6 +1103,7 @@
       "aliases": [
         "harald bluetooth"
       ],
+      "hint": "This 10th-century Danish king famously united tribes, much as this technology unites devices.",
       "explanation": "Bluetooth takes its name from King Harald Bluetooth of Denmark."
     },
     {
@@ -1085,6 +1129,7 @@
         "encryption using tls",
         "enkripsi menggunakan tls"
       ],
+      "hint": "The extra final letter marks web traffic encrypted with TLS.",
       "explanation": "HTTPS encrypts HTTP traffic with TLS."
     },
     {
@@ -1109,6 +1154,7 @@
         "memindahkan berkas",
         "transferring files"
       ],
+      "hint": "The protocol's name literally refers to moving files between computers.",
       "explanation": "FTP stands for File Transfer Protocol."
     },
     {
@@ -1133,6 +1179,7 @@
         "mengirim email",
         "sending email"
       ],
+      "hint": "This protocol handles sending outgoing electronic mail, not reading it on a server.",
       "explanation": "SMTP is the standard protocol for sending email."
     },
     {
@@ -1157,6 +1204,7 @@
         "accessing email stored on a server",
         "mengakses email yang tersimpan di server"
       ],
+      "hint": "This protocol lets clients read and manage mail that stays stored on a server.",
       "explanation": "IMAP lets clients access and manage mail on a server."
     },
     {
@@ -1181,6 +1229,7 @@
       "aliases": [
         "1989"
       ],
+      "hint": "This CERN proposal appeared in the late 1980s, before popular browsers.",
       "explanation": "Berners-Lee proposed the web at CERN in 1989."
     },
     {
@@ -1205,6 +1254,7 @@
         "a named place that stores a value",
         "tempat bernama yang menyimpan nilai"
       ],
+      "hint": "This concept is like a labeled container whose contents can change while a program runs.",
       "explanation": "A variable stores a value under a name."
     },
     {
@@ -1229,6 +1279,7 @@
         "mengulang instruksi",
         "repeats instructions"
       ],
+      "hint": "This structure runs the same block repeatedly while its condition holds.",
       "explanation": "A loop repeats a block of instructions."
     },
     {
@@ -1253,6 +1304,7 @@
         "a reusable block of code that performs a task",
         "blok kode yang dapat digunakan ulang untuk melakukan tugas"
       ],
+      "hint": "This block of code can be called many times for the same task.",
       "explanation": "Functions package reusable behavior."
     },
     {
@@ -1277,6 +1329,7 @@
         "an ordered collection of elements accessed by index",
         "kumpulan elemen berurutan yang diakses dengan indeks"
       ],
+      "hint": "This ordered collection is accessed through each element's position number.",
       "explanation": "Arrays store ordered elements by position."
     },
     {
@@ -1301,6 +1354,7 @@
         "benar dan salah",
         "true and false"
       ],
+      "hint": "This logic type has only two opposite possibilities.",
       "explanation": "A Boolean is either true or false."
     },
     {
@@ -1326,6 +1380,7 @@
         "base 2",
         "basis 2"
       ],
+      "hint": "This number system uses only the digits zero and one.",
       "explanation": "Binary uses only the digits 0 and 1."
     },
     {
@@ -1349,6 +1404,7 @@
       "aliases": [
         "bit"
       ],
+      "hint": "This smallest unit holds just one binary value.",
       "explanation": "A bit holds a single binary value."
     },
     {
@@ -1372,6 +1428,7 @@
       "aliases": [
         "8"
       ],
+      "hint": "This group of binary digits is often called an octet in networking.",
       "explanation": "A byte is typically 8 bits."
     },
     {
@@ -1397,6 +1454,7 @@
         "a step-by-step procedure for solving a problem",
         "prosedur langkah demi langkah untuk menyelesaikan masalah"
       ],
+      "hint": "This concept is a defined sequence of steps for solving a problem.",
       "explanation": "An algorithm is a defined sequence of steps."
     },
     {
@@ -1422,6 +1480,7 @@
         "menerjemahkan kode sumber menjadi kode mesin atau bentuk tingkat rendah lain",
         "translates source code into machine code or another lower-level form"
       ],
+      "hint": "This tool translates source code into a lower-level form before it runs.",
       "explanation": "Compilers translate source code into machine code or another lower-level form."
     },
     {
@@ -1447,6 +1506,7 @@
         "executes program instructions without first producing a standalone machine-code file",
         "menjalankan instruksi program tanpa terlebih dahulu membuat berkas kode mesin mandiri"
       ],
+      "hint": "This tool runs instructions directly rather than relying on a prebuilt executable file.",
       "explanation": "Interpreters execute code instruction by instruction or through an intermediate form."
     },
     {
@@ -1471,6 +1531,7 @@
         "an error or flaw in a program",
         "kesalahan atau cacat dalam program"
       ],
+      "hint": "This term names a defect that makes a program behave incorrectly.",
       "explanation": "A bug is a defect that can cause incorrect behavior."
     },
     {
@@ -1495,6 +1556,7 @@
         "finding and fixing errors in code",
         "menemukan dan memperbaiki kesalahan dalam kode"
       ],
+      "hint": "This process tracks down the source of incorrect behavior and fixes it.",
       "explanation": "Debugging is the process of locating and correcting defects."
     },
     {
@@ -1519,6 +1581,7 @@
         "a function calling itself",
         "fungsi yang memanggil dirinya sendiri"
       ],
+      "hint": "This technique breaks a problem down by calling itself on smaller inputs.",
       "explanation": "Recursive functions solve problems by calling themselves on smaller inputs."
     },
     {
@@ -1543,6 +1606,7 @@
         "a blueprint for creating objects",
         "cetak biru untuk membuat objek"
       ],
+      "hint": "This object-oriented concept defines the structure and behavior of its instances.",
       "explanation": "A class defines the structure and behavior of its objects."
     },
     {
@@ -1567,6 +1631,7 @@
       "aliases": [
         "guido van rossum"
       ],
+      "hint": "The creator of this snake-named language came from the Netherlands.",
       "explanation": "Guido van Rossum created Python."
     },
     {
@@ -1591,6 +1656,7 @@
       "aliases": [
         "james gosling"
       ],
+      "hint": "This Sun Microsystems figure led the language named after coffee.",
       "explanation": "James Gosling led the creation of Java at Sun Microsystems."
     },
     {
@@ -1615,6 +1681,7 @@
       "aliases": [
         "brendan eich"
       ],
+      "hint": "This browser language was created at Netscape in 1995 in a very short time.",
       "explanation": "Brendan Eich created JavaScript at Netscape in 1995."
     },
     {
@@ -1639,6 +1706,7 @@
       "aliases": [
         "bjarne stroustrup"
       ],
+      "hint": "This language began as an object-oriented extension of C.",
       "explanation": "Bjarne Stroustrup created C++ as an extension of C."
     },
     {
@@ -1663,6 +1731,7 @@
       "aliases": [
         "graydon hoare"
       ],
+      "hint": "This systems language began as a personal project before Mozilla backed it.",
       "explanation": "Graydon Hoare originally created Rust."
     },
     {
@@ -1686,6 +1755,7 @@
       "aliases": [
         "google"
       ],
+      "hint": "This language was born at the search-engine company that also popularized Android.",
       "explanation": "Go was developed at Google."
     },
     {
@@ -1710,6 +1780,7 @@
       "aliases": [
         "rasmus lerdorf"
       ],
+      "hint": "The first version of this web language was made for its creator's personal pages.",
       "explanation": "Rasmus Lerdorf created the first version of PHP."
     },
     {
@@ -1734,6 +1805,7 @@
       "aliases": [
         "yukihiro matsumoto"
       ],
+      "hint": "This gem-named language was created in Japan in the 1990s.",
       "explanation": "Yukihiro Matsumoto created Ruby in Japan."
     },
     {
@@ -1759,6 +1831,7 @@
         "menanyakan dan mengelola basis data relasional",
         "querying and managing relational databases"
       ],
+      "hint": "This query language is the standard for relational tables.",
       "explanation": "SQL is the standard language for relational databases."
     },
     {
@@ -1783,6 +1856,7 @@
       "aliases": [
         "linus torvalds"
       ],
+      "hint": "This 2005 version-control system was made by the Linux kernel's creator for developing that kernel.",
       "explanation": "Linus Torvalds created Git in 2005."
     },
     {
@@ -1807,6 +1881,7 @@
         "executing program instructions",
         "menjalankan instruksi program"
       ],
+      "hint": "This component runs program instructions as the computer's main brain.",
       "explanation": "The CPU executes instructions from programs."
     },
     {
@@ -1831,6 +1906,7 @@
         "kehilangan isinya saat daya dimatikan",
         "loses its contents when power is removed"
       ],
+      "hint": "This working memory needs constant power so its contents are not lost.",
       "explanation": "RAM needs power to retain its contents."
     },
     {
@@ -1855,6 +1931,7 @@
         "firmware that persists without power",
         "firmware yang tetap ada tanpa daya"
       ],
+      "hint": "This memory stores firmware that remains when the power is off.",
       "explanation": "ROM retains stored firmware when power is off."
     },
     {
@@ -1879,6 +1956,7 @@
         "memproses grafis dan komputasi paralel",
         "process graphics and parallel computations"
       ],
+      "hint": "This specialized processor handles many parallel calculations, especially for images.",
       "explanation": "GPUs handle many parallel calculations, especially for graphics."
     },
     {
@@ -1903,6 +1981,7 @@
         "connects and allows communication between computer components",
         "menghubungkan dan memungkinkan komunikasi antarkomponen komputer"
       ],
+      "hint": "This main circuit board links a computer's components together.",
       "explanation": "The motherboard is the main circuit board linking components."
     },
     {
@@ -1927,6 +2006,7 @@
         "flash memory with no moving parts",
         "memori flash tanpa bagian bergerak"
       ],
+      "hint": "This storage uses flash memory with no spinning parts.",
       "explanation": "SSDs use flash memory and have no moving parts."
     },
     {
@@ -1951,6 +2031,7 @@
         "piringan magnetik berputar",
         "spinning magnetic platters"
       ],
+      "hint": "This traditional storage reads data from spinning magnetized platters.",
       "explanation": "HDDs read and write data on magnetic platters."
     },
     {
@@ -1975,6 +2056,7 @@
         "converts ac power into dc power for components",
         "mengubah daya ac menjadi daya dc untuk komponen"
       ],
+      "hint": "This unit turns alternating current from the wall into direct current.",
       "explanation": "The PSU converts mains AC into the DC voltages components need."
     },
     {
@@ -1999,6 +2081,7 @@
         "dissipating heat from components",
         "membuang panas dari komponen"
       ],
+      "hint": "This finned metal component spreads heat away from a processor.",
       "explanation": "Heatsinks spread and dissipate heat."
     },
     {
@@ -2024,6 +2107,7 @@
         "mengalihkan atau memperkuat sinyal listrik",
         "switch or amplify electrical signals"
       ],
+      "hint": "This semiconductor component can act as a switch or signal amplifier.",
       "explanation": "Transistors act as switches and amplifiers."
     },
     {
@@ -2048,6 +2132,7 @@
         "electric charge",
         "muatan listrik"
       ],
+      "hint": "This component stores energy in an electric field between its plates.",
       "explanation": "Capacitors store energy in an electric field."
     },
     {
@@ -2072,6 +2157,7 @@
         "limits electric current",
         "membatasi arus listrik"
       ],
+      "hint": "This component opposes electric flow according to its ohm value.",
       "explanation": "Resistors oppose and limit current flow."
     },
     {
@@ -2096,6 +2182,7 @@
         "arus mengalir ke satu arah",
         "current flow in one direction"
       ],
+      "hint": "This semiconductor component conducts mainly in a single direction.",
       "explanation": "Diodes conduct mainly in one direction."
     },
     {
@@ -2119,6 +2206,7 @@
       "aliases": [
         "light-emitting diode"
       ],
+      "hint": "The abbreviation names a diode that emits light when current flows.",
       "explanation": "LED stands for light-emitting diode."
     },
     {
@@ -2143,6 +2231,7 @@
         "input device",
         "perangkat masukan"
       ],
+      "hint": "This typing device sends input to a computer rather than displaying results.",
       "explanation": "Keyboards send input to a computer."
     },
     {
@@ -2167,6 +2256,7 @@
         "output device",
         "perangkat keluaran"
       ],
+      "hint": "This screen displays results from a computer rather than sending keystrokes.",
       "explanation": "Monitors display output from a computer."
     },
     {
@@ -2191,6 +2281,7 @@
         "converts a physical document into a digital image",
         "mengubah dokumen fisik menjadi gambar digital"
       ],
+      "hint": "This device turns physical documents and photos into digital form.",
       "explanation": "Scanners digitize documents and photos."
     },
     {
@@ -2215,6 +2306,7 @@
         "an electrical signal",
         "sinyal listrik"
       ],
+      "hint": "This device turns sound waves into a varying electric current.",
       "explanation": "Microphones convert sound waves into electrical signals."
     },
     {
@@ -2239,6 +2331,7 @@
         "sound",
         "suara"
       ],
+      "hint": "This device turns an electrical signal back into audible vibrations in the air.",
       "explanation": "Speakers convert electrical signals into sound."
     },
     {
@@ -2262,6 +2355,7 @@
       "aliases": [
         "universal serial bus"
       ],
+      "hint": "The abbreviation names a serial connection standard meant to work across many peripherals.",
       "explanation": "USB stands for Universal Serial Bus."
     },
     {
@@ -2286,6 +2380,7 @@
         "audio dan video digital",
         "digital audio and video"
       ],
+      "hint": "This cable carries digital picture and sound signals to a display.",
       "explanation": "HDMI carries digital audio and video signals."
     },
     {
@@ -2311,6 +2406,7 @@
         "jarak sangat pendek, misalnya sentuhan",
         "very short range, such as a tap"
       ],
+      "hint": "This near-field communication works over only a few centimetres, as when tapping a card.",
       "explanation": "Near-field communication works over a few centimetres."
     },
     {
@@ -2336,6 +2432,7 @@
         "initializes hardware and helps start the operating system",
         "menginisialisasi perangkat keras dan membantu memulai sistem operasi"
       ],
+      "hint": "This startup firmware prepares the hardware before the operating system loads.",
       "explanation": "Firmware initializes hardware before the operating system loads."
     },
     {
@@ -2361,6 +2458,7 @@
         "an abstract model of computation",
         "model abstrak komputasi"
       ],
+      "hint": "Alan Turing's abstract model uses a theoretical tape to describe computation.",
       "explanation": "Alan Turing proposed the Turing machine as a model of computation."
     },
     {
@@ -2385,6 +2483,7 @@
         "a hard copy on paper or similar material",
         "salinan fisik di kertas atau bahan serupa"
       ],
+      "hint": "This device produces a physical copy of digital content on paper.",
       "explanation": "Printers produce physical copies of digital content."
     },
     {
@@ -2409,6 +2508,7 @@
         "gambar video",
         "video images"
       ],
+      "hint": "This small camera captures moving images for a computer.",
       "explanation": "A webcam captures video for a computer."
     },
     {
@@ -2433,6 +2533,7 @@
         "managing hardware resources and running applications",
         "mengelola sumber daya perangkat keras dan menjalankan aplikasi"
       ],
+      "hint": "This system software manages resources and provides services to applications.",
       "explanation": "An operating system manages resources and provides services to applications."
     },
     {
@@ -2457,6 +2558,7 @@
         "its core component that manages system resources",
         "komponen intinya yang mengelola sumber daya sistem"
       ],
+      "hint": "This core part manages system resources beneath the user interface.",
       "explanation": "The kernel is the core of an operating system."
     },
     {
@@ -2481,6 +2583,7 @@
       "aliases": [
         "linus torvalds"
       ],
+      "hint": "This 1991 kernel was released by a Finnish student who later also made Git.",
       "explanation": "Linus Torvalds released the Linux kernel in 1991."
     },
     {
@@ -2505,6 +2608,7 @@
         "kernel linux",
         "linux kernel"
       ],
+      "hint": "This phone system uses a modified version of the kernel made by a Finnish student.",
       "explanation": "Android uses a modified Linux kernel."
     },
     {
@@ -2529,6 +2633,7 @@
         "kode sumber",
         "source code"
       ],
+      "hint": "Its license gives access to view and modify the code behind the program.",
       "explanation": "Open-source licenses allow access to source code."
     },
     {
@@ -2553,6 +2658,7 @@
         "its source code is not freely available for modification",
         "kode sumbernya tidak bebas tersedia untuk diubah"
       ],
+      "hint": "This closed model restricts access to and modification of the code behind the program.",
       "explanation": "Proprietary software restricts access to and modification of its source code."
     },
     {
@@ -2577,6 +2683,7 @@
         "melakukan tugas bagi pengguna",
         "perform tasks for users"
       ],
+      "hint": "This kind of program helps users complete specific tasks.",
       "explanation": "Applications help users perform specific tasks."
     },
     {
@@ -2602,6 +2709,7 @@
         "perangkat lunak yang tertanam dalam perangkat keras untuk mengendalikannya",
         "software embedded in hardware to control it"
       ],
+      "hint": "This low-level software is stored inside a device to control it.",
       "explanation": "Firmware is low-level software stored in a device."
     },
     {
@@ -2627,6 +2735,7 @@
         "an organized collection of data",
         "kumpulan data yang terorganisasi"
       ],
+      "hint": "This collection of information is stored in a structured way for easy searching and management.",
       "explanation": "Databases store data in an organized way."
     },
     {
@@ -2651,6 +2760,7 @@
         "tabel dengan baris dan kolom",
         "tables with rows and columns"
       ],
+      "hint": "This relational model stores its data in interrelated tables.",
       "explanation": "Relational data is stored in tables."
     },
     {
@@ -2675,6 +2785,7 @@
         "mengidentifikasi setiap baris secara unik",
         "uniquely identifies each row"
       ],
+      "hint": "This key gives each table row a unique identity.",
       "explanation": "A primary key gives each row a unique identity."
     },
     {
@@ -2699,6 +2810,7 @@
         "cells arranged in rows and columns",
         "sel yang tersusun dalam baris dan kolom"
       ],
+      "hint": "Values in this worksheet are arranged in a grid of row and column cells.",
       "explanation": "Spreadsheets organize values in a grid of cells."
     },
     {
@@ -2722,6 +2834,7 @@
       "aliases": [
         "portable document format"
       ],
+      "hint": "The abbreviation names a document format that is easy to carry between devices.",
       "explanation": "PDF stands for Portable Document Format."
     },
     {
@@ -2747,6 +2860,7 @@
         "discards some image data to reduce file size",
         "membuang sebagian data gambar untuk mengurangi ukuran berkas"
       ],
+      "hint": "This photo compression discards some detail the eye barely notices for a smaller size.",
       "explanation": "JPEG discards some detail that is hard to notice."
     },
     {
@@ -2771,6 +2885,7 @@
       "aliases": [
         "png"
       ],
+      "hint": "This image format preserves exact quality and supports transparent backgrounds.",
       "explanation": "PNG uses lossless compression and supports transparency."
     },
     {
@@ -2796,6 +2911,7 @@
         "audio digital terkompresi",
         "compressed digital audio"
       ],
+      "hint": "This music format compresses digital sound by discarding some data.",
       "explanation": "MP3 compresses digital audio with some data loss."
     },
     {
@@ -2820,6 +2936,7 @@
         "compressing and archiving files",
         "memampatkan dan mengarsipkan berkas"
       ],
+      "hint": "This archive compresses one or more files into a single package.",
       "explanation": "ZIP archives compress one or more files."
     },
     {
@@ -2843,6 +2960,7 @@
       "aliases": [
         "ciphertext"
       ],
+      "hint": "The enciphering process turns readable text into a form unreadable without a key.",
       "explanation": "Encryption transforms plaintext into ciphertext."
     },
     {
@@ -2866,6 +2984,7 @@
       "aliases": [
         "assigns ip addresses automatically"
       ],
+      "hint": "This network service gives devices their address configuration automatically.",
       "explanation": "DHCP automatically gives devices their IP address configuration."
     },
     {
@@ -2890,6 +3009,7 @@
         "dua bentuk verifikasi yang berbeda",
         "two different forms of verification"
       ],
+      "hint": "This sign-in security combines two different proofs, such as a password and a phone code.",
       "explanation": "It combines two different verification factors."
     },
     {
@@ -2914,6 +3034,7 @@
         "filters network traffic according to security rules",
         "menyaring lalu lintas jaringan menurut aturan keamanan"
       ],
+      "hint": "This network guard allows or blocks traffic based on security rules.",
       "explanation": "Firewalls allow or block traffic based on rules."
     },
     {
@@ -2938,6 +3059,7 @@
         "perangkat lunak yang dirancang untuk merusak atau mengeksploitasi sistem",
         "software designed to harm or exploit a system"
       ],
+      "hint": "This term combines words for software with malicious intent.",
       "explanation": "Malware is malicious software."
     },
     {
@@ -2963,6 +3085,7 @@
         "detect and remove or block malware",
         "mendeteksi dan menghapus atau memblokir malware"
       ],
+      "hint": "This security tool detects and blocks harmful programs.",
       "explanation": "Antivirus tools protect against malicious software."
     },
     {
@@ -2988,6 +3111,7 @@
         "on demand over a network such as the internet",
         "sesuai permintaan melalui jaringan seperti internet"
       ],
+      "hint": "These computing services are supplied as needed through a network, not only from a local machine.",
       "explanation": "Cloud services are delivered on demand over a network."
     },
     {
@@ -3013,6 +3137,7 @@
         "menjalankan beberapa mesin virtual",
         "run multiple virtual machines"
       ],
+      "hint": "This technology lets several pretend computers run on one piece of physical hardware.",
       "explanation": "Virtualization creates virtual computers on physical hardware."
     },
     {
@@ -3036,6 +3161,7 @@
       "aliases": [
         "1975"
       ],
+      "hint": "This software company was founded in the mid-1970s.",
       "explanation": "Microsoft was founded in 1975."
     },
     {
@@ -3060,6 +3186,7 @@
       "aliases": [
         "bill gates"
       ],
+      "hint": "Paul Allen's partner later became famous through Windows and philanthropy.",
       "explanation": "Bill Gates and Paul Allen founded Microsoft."
     },
     {
@@ -3083,6 +3210,7 @@
       "aliases": [
         "1976"
       ],
+      "hint": "This garage company was founded a year after Microsoft.",
       "explanation": "Apple was founded in 1976."
     },
     {
@@ -3108,6 +3236,7 @@
         "steve jobs, steve wozniak, dan ronald wayne",
         "steve jobs, steve wozniak, and ronald wayne"
       ],
+      "hint": "This 1976 garage trio included two men with the same first name and one partner who left quickly.",
       "explanation": "Jobs, Wozniak, and Wayne founded Apple in 1976."
     },
     {
@@ -3131,6 +3260,7 @@
       "aliases": [
         "1998"
       ],
+      "hint": "This search engine was founded toward the end of the 20th century.",
       "explanation": "Google was founded in 1998."
     },
     {
@@ -3155,6 +3285,7 @@
       "aliases": [
         "larry page"
       ],
+      "hint": "Sergey Brin's partner co-developed a link-ranking algorithm for search.",
       "explanation": "Larry Page and Sergey Brin founded Google."
     },
     {
@@ -3179,6 +3310,7 @@
       "aliases": [
         "jeff bezos"
       ],
+      "hint": "This online bookstore founder later built an e-commerce giant and Blue Origin rockets.",
       "explanation": "Jeff Bezos founded Amazon."
     },
     {
@@ -3202,6 +3334,7 @@
       "aliases": [
         "1994"
       ],
+      "hint": "This online bookstore was founded in the mid-1990s.",
       "explanation": "Amazon was founded in 1994."
     },
     {
@@ -3225,6 +3358,7 @@
       "aliases": [
         "2004"
       ],
+      "hint": "This campus social network launched a few years after the turn of the millennium.",
       "explanation": "Facebook launched in 2004."
     },
     {
@@ -3249,6 +3383,7 @@
       "aliases": [
         "reed hastings"
       ],
+      "hint": "Marc Randolph's partner led the DVD rental service that became a streaming giant.",
       "explanation": "Reed Hastings and Marc Randolph founded Netflix in 1997."
     },
     {
@@ -3272,6 +3407,7 @@
       "aliases": [
         "1968"
       ],
+      "hint": "This chip company was founded in the late 1960s.",
       "explanation": "Intel was founded in 1968."
     },
     {
@@ -3296,6 +3432,7 @@
       "aliases": [
         "robert noyce"
       ],
+      "hint": "Gordon Moore's partner had earlier co-invented the integrated circuit at Fairchild.",
       "explanation": "Robert Noyce and Gordon Moore founded Intel."
     },
     {
@@ -3319,6 +3456,7 @@
       "aliases": [
         "computing-tabulating-recording company"
       ],
+      "hint": "This 1911 original name was three hyphenated words from its office-machine business.",
       "explanation": "IBM began as the Computing-Tabulating-Recording Company."
     },
     {
@@ -3342,6 +3480,7 @@
       "aliases": [
         "1938"
       ],
+      "hint": "This Korean conglomerate was founded long before the electronics era, in the late 1930s.",
       "explanation": "Samsung was founded in 1938."
     },
     {
@@ -3366,6 +3505,7 @@
       "aliases": [
         "masaru ibuka"
       ],
+      "hint": "Akio Morita's partner co-founded the company that became a Japanese electronics giant.",
       "explanation": "Masaru Ibuka and Akio Morita founded the company that became Sony."
     },
     {
@@ -3390,6 +3530,7 @@
         "handmade playing cards",
         "kartu permainan buatan tangan"
       ],
+      "hint": "This 1889 business began with handmade hanafuda playing cards.",
       "explanation": "Nintendo began by making hanafuda playing cards."
     },
     {
@@ -3414,6 +3555,7 @@
         "pulp and paper",
         "pulp dan kertas"
       ],
+      "hint": "This 1865 Finnish company began as a wood-pulp mill.",
       "explanation": "Nokia started as a pulp mill."
     },
     {
@@ -3438,6 +3580,7 @@
       "aliases": [
         "william hewlett"
       ],
+      "hint": "David Packard's partner gave his name as the first part of that 1939 garage company.",
       "explanation": "William Hewlett and David Packard founded HP in 1939."
     },
     {
@@ -3462,6 +3605,7 @@
       "aliases": [
         "michael dell"
       ],
+      "hint": "This Texas student sold assembled computers from his dorm room in 1984.",
       "explanation": "Michael Dell founded PC's Limited in 1984."
     },
     {
@@ -3486,6 +3630,7 @@
       "aliases": [
         "john warnock"
       ],
+      "hint": "Charles Geschke's partner co-developed the PostScript language.",
       "explanation": "John Warnock and Charles Geschke founded Adobe in 1982."
     },
     {
@@ -3510,6 +3655,7 @@
       "aliases": [
         "pierre omidyar"
       ],
+      "hint": "This 1995 AuctionWeb founder started the online auction site from home.",
       "explanation": "Pierre Omidyar founded AuctionWeb in 1995."
     },
     {
@@ -3534,6 +3680,7 @@
       "aliases": [
         "jack ma"
       ],
+      "hint": "The leader of this 1999 founding group was a former English teacher from Hangzhou.",
       "explanation": "Jack Ma led Alibaba's founding group."
     },
     {
@@ -3557,6 +3704,7 @@
       "aliases": [
         "1998"
       ],
+      "hint": "This Chinese internet company was founded in the same year as Google.",
       "explanation": "Tencent was founded in 1998."
     },
     {
@@ -3580,6 +3728,7 @@
       "aliases": [
         "2002"
       ],
+      "hint": "This rocket company was founded in the early 2000s, after the dot-com era.",
       "explanation": "SpaceX was founded in 2002."
     },
     {
@@ -3604,6 +3753,7 @@
       "aliases": [
         "martin eberhard"
       ],
+      "hint": "Marc Tarpenning's partner founded the electric car company before a famous rocket figure joined.",
       "explanation": "Martin Eberhard and Marc Tarpenning founded Tesla in 2003."
     },
     {
@@ -3628,6 +3778,7 @@
       "aliases": [
         "wallace carothers"
       ],
+      "hint": "This DuPont chemist led the synthetic fiber team behind stockings and parachutes.",
       "explanation": "Wallace Carothers led the DuPont team that developed nylon."
     },
     {
@@ -3652,6 +3803,7 @@
       "aliases": [
         "thomas edison"
       ],
+      "hint": "This 1877 inventor recorded sound on a tinfoil-covered cylinder.",
       "explanation": "Thomas Edison invented the phonograph in 1877."
     },
     {
@@ -3677,6 +3829,7 @@
         "saudara lumière",
         "the lumière brothers"
       ],
+      "hint": "These two French brothers screened a short film of a train arriving at a station.",
       "explanation": "Auguste and Louis Lumière developed the Cinématographe."
     },
     {
@@ -3702,6 +3855,7 @@
         "long-distance wireless telegraphy",
         "telegrafi nirkabel jarak jauh"
       ],
+      "hint": "This Italian pioneer sent radio signals across the Atlantic without wires.",
       "explanation": "Marconi pioneered long-distance radio transmission."
     },
     {
@@ -3726,6 +3880,7 @@
       "aliases": [
         "philo farnsworth"
       ],
+      "hint": "This young American inventor scanned images electronically, not with a mechanical disk.",
       "explanation": "Philo Farnsworth developed an all-electronic television system."
     },
     {
@@ -3750,6 +3905,7 @@
       "aliases": [
         "roy plunkett"
       ],
+      "hint": "This 1938 discovery happened when a refrigerant gas cylinder produced a slippery white powder.",
       "explanation": "Roy Plunkett discovered the polymer later known as Teflon in 1938."
     },
     {
@@ -3774,6 +3930,7 @@
       "aliases": [
         "charles goodyear"
       ],
+      "hint": "This 1839 process used sulfur and heat to keep rubber from getting sticky.",
       "explanation": "Charles Goodyear developed rubber vulcanization in 1839."
     },
     {
@@ -3798,6 +3955,7 @@
       "aliases": [
         "rudolf diesel"
       ],
+      "hint": "This engine's name comes from the German engineer who invented the compression-ignition engine.",
       "explanation": "Rudolf Diesel invented the diesel engine."
     },
     {
@@ -3823,6 +3981,7 @@
         "greatly improving its efficiency",
         "meningkatkan efisiensinya secara besar"
       ],
+      "hint": "This Scottish improvement added a separate condenser, making fuel use far more economical.",
       "explanation": "Watt's improvements made steam engines far more efficient."
     },
     {
@@ -3847,6 +4006,7 @@
       "aliases": [
         "nicéphore niépce"
       ],
+      "hint": "This oldest surviving photograph was made in France in the 1820s with a very long exposure.",
       "explanation": "Nicéphore Niépce made the earliest surviving photograph in the 1820s."
     },
     {
@@ -3871,6 +4031,7 @@
       "aliases": [
         "wilson greatbatch"
       ],
+      "hint": "This late-1950s implantable heart device came after a wrongly installed resistor triggered pulses.",
       "explanation": "Wilson Greatbatch built a practical implantable pacemaker in the late 1950s."
     },
     {
@@ -3895,6 +4056,7 @@
       "aliases": [
         "alexander fleming"
       ],
+      "hint": "This 1928 observation began with mold contaminating a bacteria dish.",
       "explanation": "Alexander Fleming observed penicillin's effect in 1928."
     },
     {
@@ -3919,6 +4081,7 @@
       "aliases": [
         "edward jenner"
       ],
+      "hint": "This 1796 vaccine used cowpox to protect against a deadlier disease.",
       "explanation": "Edward Jenner developed smallpox vaccination in 1796."
     },
     {
@@ -3943,6 +4106,7 @@
       "aliases": [
         "percy spencer"
       ],
+      "hint": "This radar engineer noticed chocolate in his pocket melting near a magnetron tube.",
       "explanation": "Percy Spencer noticed microwave heating while working on radar."
     },
     {
@@ -3966,6 +4130,7 @@
       "aliases": [
         "light amplification by stimulated emission of radiation"
       ],
+      "hint": "The acronym relates to light amplified through stimulated emission.",
       "explanation": "Laser is an acronym for light amplification by stimulated emission of radiation."
     },
     {
@@ -3990,6 +4155,7 @@
       "aliases": [
         "denso wave"
       ],
+      "hint": "This 1994 square code was developed by a Toyota subsidiary to track parts.",
       "explanation": "Denso Wave developed the QR code in 1994."
     },
     {
@@ -4014,6 +4180,7 @@
       "aliases": [
         "charles kao"
       ],
+      "hint": "This low-loss optical fiber proposal opened the way for long-distance light networks.",
       "explanation": "Charles Kao proposed low-loss optical fibers for communication."
     },
     {
@@ -4038,6 +4205,7 @@
       "aliases": [
         "nick holonyak jr."
       ],
+      "hint": "This 1962 visible LED emitted red light from a semiconductor.",
       "explanation": "Nick Holonyak Jr. developed the first practical visible LED."
     },
     {
@@ -4061,6 +4229,7 @@
       "aliases": [
         "global positioning system"
       ],
+      "hint": "The abbreviation names a positioning system that is global in scope.",
       "explanation": "GPS stands for Global Positioning System."
     },
     {
@@ -4085,6 +4254,7 @@
       "aliases": [
         "alessandro volta"
       ],
+      "hint": "This stack of metal discs and salt-soaked cloth became an early battery around 1800.",
       "explanation": "Alessandro Volta invented the voltaic pile around 1800."
     },
     {
@@ -4109,6 +4279,7 @@
       "aliases": [
         "michael faraday"
       ],
+      "hint": "This 1831 discovery showed a moving magnet can generate electric current.",
       "explanation": "Michael Faraday discovered electromagnetic induction in 1831."
     },
     {
@@ -4134,6 +4305,7 @@
         "telegraf listrik",
         "the electric telegraph"
       ],
+      "hint": "This wired communication system used a code of dots and dashes.",
       "explanation": "Morse helped develop the electric telegraph and Morse code."
     },
     {
@@ -4158,6 +4330,7 @@
       "aliases": [
         "louis braille"
       ],
+      "hint": "This raised-dot reading system was developed by a French teenager who had lost his sight.",
       "explanation": "Louis Braille developed the system as a teenager."
     },
     {
@@ -4182,6 +4355,7 @@
         "enam huruf pertama pada baris huruf atasnya",
         "the first six letters on its top letter row"
       ],
+      "hint": "Its name comes from the first six letters of the keyboard's top letter row.",
       "explanation": "Q, W, E, R, T, and Y begin the top letter row."
     },
     {
@@ -4207,6 +4381,7 @@
         "a safety brake for elevators",
         "rem pengaman untuk lift"
       ],
+      "hint": "This safety brake kept the cabin from falling if the hoisting cable snapped.",
       "explanation": "Otis's safety brake made elevators much safer."
     },
     {
@@ -4232,6 +4407,7 @@
         "learn patterns from data",
         "mempelajari pola dari data"
       ],
+      "hint": "This method lets computers find patterns from example data.",
       "explanation": "Machine learning systems improve using data."
     },
     {
@@ -4257,6 +4433,7 @@
         "jaringan neuron di otak",
         "networks of neurons in the brain"
       ],
+      "hint": "This model uses connected units that mimic the brain's nerve cells.",
       "explanation": "Neural networks use connected units inspired by neurons."
     },
     {
@@ -4281,6 +4458,7 @@
         "perangkat fisik yang terhubung ke jaringan dan bertukar data",
         "physical devices connected to networks and exchanging data"
       ],
+      "hint": "This concept connects everyday physical objects to networks to exchange data.",
       "explanation": "IoT connects everyday physical devices to networks."
     },
     {
@@ -4306,6 +4484,7 @@
         "dependensinya",
         "its dependencies"
       ],
+      "hint": "This software package bundles code with the libraries and settings it needs.",
       "explanation": "Containers bundle code with the libraries and settings it needs."
     },
     {
@@ -4331,6 +4510,7 @@
         "an interface that lets software components communicate",
         "antarmuka yang memungkinkan komponen perangkat lunak berkomunikasi"
       ],
+      "hint": "This programming interface defines how software components interact with each other.",
       "explanation": "An application programming interface defines how software interacts."
     },
     {
@@ -4355,6 +4535,7 @@
         "a distributed ledger of linked records",
         "buku besar terdistribusi berisi catatan yang saling terhubung"
       ],
+      "hint": "This distributed record links blocks of data to one another.",
       "explanation": "Blockchains link records in blocks across a distributed ledger."
     },
     {
@@ -4379,6 +4560,7 @@
         "an immersive simulated environment",
         "lingkungan simulasi yang imersif"
       ],
+      "hint": "This headset technology places users inside an artificial world that surrounds them.",
       "explanation": "VR places users inside a simulated environment."
     },
     {
@@ -4403,6 +4585,7 @@
         "menumpangkan konten digital pada dunia nyata",
         "overlays digital content on the real world"
       ],
+      "hint": "This technology adds digital elements to a view of the real world.",
       "explanation": "AR adds digital elements to a view of the real world."
     },
     {
@@ -4428,6 +4611,7 @@
         "builds objects layer by layer",
         "membangun objek lapis demi lapis"
       ],
+      "hint": "This additive manufacturing adds material layer upon layer.",
       "explanation": "3D printers add material layer by layer."
     },
     {
@@ -4451,6 +4635,7 @@
       "aliases": [
         "unmanned aerial vehicle"
       ],
+      "hint": "The abbreviation names an aerial vehicle with no one aboard.",
       "explanation": "UAV stands for unmanned aerial vehicle."
     },
     {
@@ -4476,6 +4661,7 @@
         "detects or measures a physical property",
         "mendeteksi atau mengukur sifat fisik"
       ],
+      "hint": "This device turns a physical property such as temperature into a signal.",
       "explanation": "Sensors convert physical properties into signals."
     },
     {
@@ -4501,6 +4687,7 @@
         "converts a signal into motion or action",
         "mengubah sinyal menjadi gerakan atau tindakan"
       ],
+      "hint": "This device turns a control signal into physical motion.",
       "explanation": "Actuators produce physical action from control signals."
     },
     {
@@ -4526,6 +4713,7 @@
         "melakukan fungsi khusus di dalam perangkat yang lebih besar",
         "perform a dedicated function within a larger device"
       ],
+      "hint": "This computer system controls a specific function inside a larger device.",
       "explanation": "Embedded systems control specific functions in devices."
     },
     {
@@ -4550,6 +4738,7 @@
         "memori dan antarmuka masukan/keluaran",
         "memory and input/output interfaces"
       ],
+      "hint": "This small chip combines a processor, memory, and input and output.",
       "explanation": "Microcontrollers combine CPU, memory, and I/O."
     },
     {
@@ -4575,6 +4764,7 @@
         "antara konduktor dan isolator",
         "between that of a conductor and an insulator"
       ],
+      "hint": "This material conducts electricity under controlled conditions, between metals and insulators.",
       "explanation": "Semiconductors conduct under controlled conditions."
     },
     {
@@ -4599,6 +4789,7 @@
         "silicon",
         "silikon"
       ],
+      "hint": "This element from sand is the main material for integrated circuits.",
       "explanation": "Silicon is the main material for integrated circuits."
     },
     {
@@ -4623,6 +4814,7 @@
         "satuan dasar informasi kuantum",
         "the basic unit of quantum information"
       ],
+      "hint": "This quantum unit is the counterpart of a bit in quantum computing.",
       "explanation": "Qubits are the quantum counterpart of bits."
     },
     {
@@ -4647,6 +4839,7 @@
         "fraudulent messages that try to steal information",
         "pesan penipuan yang mencoba mencuri informasi"
       ],
+      "hint": "This message fraud tricks people into revealing sensitive information.",
       "explanation": "Phishing tricks people into revealing sensitive information."
     },
     {
@@ -4671,6 +4864,7 @@
         "encrypts them and demands payment",
         "mengenkripsinya dan menuntut pembayaran"
       ],
+      "hint": "This malicious program enciphers a victim's files and then demands a ransom.",
       "explanation": "Ransomware holds files hostage by encrypting them."
     },
     {
@@ -4695,6 +4889,7 @@
         "memantau aktivitas pengguna secara diam-diam",
         "secretly monitors user activity"
       ],
+      "hint": "This program collects user information without proper consent.",
       "explanation": "Spyware collects information without proper consent."
     },
     {
@@ -4720,6 +4915,7 @@
         "pesan massal yang tidak diminta",
         "unsolicited bulk messages"
       ],
+      "hint": "These bulk messages arrive unrequested and are usually unwanted.",
       "explanation": "Spam is unwanted bulk messaging."
     },
     {
@@ -4744,6 +4940,7 @@
         "data kecil yang disimpan situs web di peramban",
         "small data stored by a website in the browser"
       ],
+      "hint": "This small piece of website data is stored in the user's browser.",
       "explanation": "Cookies store small pieces of website data."
     },
     {
@@ -4769,6 +4966,7 @@
         "menyimpan data sementara untuk akses lebih cepat",
         "storing data temporarily for faster access"
       ],
+      "hint": "This temporary storage keeps frequently used data close for fast access.",
       "explanation": "Caches keep frequently used data close at hand."
     },
     {
@@ -4794,6 +4992,7 @@
         "laju maksimum pemindahan data",
         "the maximum rate of data transfer"
       ],
+      "hint": "This network measure shows data-transfer capacity per unit of time.",
       "explanation": "Bandwidth measures data transfer capacity per unit time."
     },
     {
@@ -4819,6 +5018,7 @@
         "penundaan sebelum data mulai tiba",
         "the delay before data begins to arrive"
       ],
+      "hint": "This network measure is the communication time delay before data arrives.",
       "explanation": "Latency is the time delay in communication."
     }
   ]

@@ -1,12 +1,12 @@
 {
   "name": "Entertainment Dataset",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "locales": [
     "id",
     "en"
   ],
   "default_locale": "id",
-  "total_per_locale": 10500,
+  "total_per_locale": 11350,
   "categories": [
     {
       "slug": "guess-flag",
@@ -160,8 +160,8 @@
         "en": "Guess the Movie"
       },
       "counts": {
-        "id": 100,
-        "en": 100
+        "id": 150,
+        "en": 150
       },
       "files": {
         "id": "data/id/guess-movie.json",
@@ -176,8 +176,8 @@
         "en": "Guess the Movie Synopsis"
       },
       "counts": {
-        "id": 100,
-        "en": 100
+        "id": 150,
+        "en": 150
       },
       "files": {
         "id": "data/id/guess-movie-synopsis.json",
@@ -192,8 +192,8 @@
         "en": "Guess the Movie Poster"
       },
       "counts": {
-        "id": 100,
-        "en": 100
+        "id": 150,
+        "en": 150
       },
       "files": {
         "id": "data/id/guess-movie-poster.json",
@@ -208,8 +208,8 @@
         "en": "Guess the Actor"
       },
       "counts": {
-        "id": 100,
-        "en": 100
+        "id": 150,
+        "en": 150
       },
       "files": {
         "id": "data/id/guess-actor.json",
@@ -224,8 +224,8 @@
         "en": "Guess the Series"
       },
       "counts": {
-        "id": 100,
-        "en": 100
+        "id": 150,
+        "en": 150
       },
       "files": {
         "id": "data/id/guess-series.json",
@@ -310,6 +310,38 @@
       "files": {
         "id": "data/id/trivia-science.json",
         "en": "data/en/trivia-science.json"
+      }
+    },
+    {
+      "slug": "trivia-physics",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Fisika",
+        "en": "Physics Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-physics.json",
+        "en": "data/en/trivia-physics.json"
+      }
+    },
+    {
+      "slug": "trivia-biology",
+      "group": "trivia",
+      "name": {
+        "id": "Trivia Biologi",
+        "en": "Biology Trivia"
+      },
+      "counts": {
+        "id": 300,
+        "en": 300
+      },
+      "files": {
+        "id": "data/id/trivia-biology.json",
+        "en": "data/en/trivia-biology.json"
       }
     },
     {

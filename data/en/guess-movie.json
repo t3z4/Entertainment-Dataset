@@ -1,8 +1,8 @@
 {
   "locale": "en",
   "category": "guess-movie",
-  "version": "1.0.0",
-  "count": 100,
+  "version": "1.1.0",
+  "count": 150,
   "items": [
     {
       "id": "GMOV-0001",
@@ -12,7 +12,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2006 British-American mystery thriller.",
       "media": {
@@ -24,8 +26,13 @@
         "prestige",
         "the prestige"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is The Prestige, the 2006 British-American mystery thriller."
+      "hint": "Two Victorian stage magicians spy on each other over a teleportation trick, with the hat and electric spark pointing to their obsession.",
+      "explanation": "Christopher Nolan structures the rivalry as a layered puzzle about sacrifice, double identity, and the price of a perfect trick.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0002",
@@ -35,7 +42,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2014 American psychological thriller.",
       "media": {
@@ -46,8 +55,13 @@
       "aliases": [
         "gone girl"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Gone Girl, the 2014 American psychological thriller."
+      "hint": "A wife vanishes on her fifth wedding anniversary and her husband becomes the focus of an increasingly suspicious media frenzy.",
+      "explanation": "David Fincher adapts Gillian Flynn's novel into a portrait of marriage filled with manipulation, public image, and carefully planned revenge.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0003",
@@ -57,7 +71,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2010 American biographical drama.",
       "media": {
@@ -69,8 +85,13 @@
         "social network",
         "the social network"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is The Social Network, the 2010 American biographical drama."
+      "hint": "A Harvard student builds a friendship site from his dorm room, then faces lawsuits from a friend and from people who claim he stole their idea.",
+      "explanation": "David Fincher and Aaron Sorkin portray the birth of Facebook as a story of ambition, betrayal, and the fight for recognition in the early internet era.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GMOV-0004",
@@ -80,7 +101,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2001 American action film.",
       "media": {
@@ -92,8 +115,13 @@
         "fast and the furious",
         "the fast and the furious"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is The Fast and the Furious, the 2001 American action film."
+      "hint": "An undercover cop infiltrates a Los Angeles street racing crew and slowly grows more loyal to his new family than to his assignment.",
+      "explanation": "This franchise opener blends modified car races, truck heists, and a brotherhood bond that later became the series' signature.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0005",
@@ -103,7 +131,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1996 American action spy film.",
       "media": {
@@ -114,8 +144,13 @@
       "aliases": [
         "mission: impossible"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Mission: Impossible, the 1996 American action spy film."
+      "hint": "An IMF agent framed for his team's deaths in Prague must break into CIA headquarters in an iconic wire-hanging scene.",
+      "explanation": "Brian De Palma launched this spy franchise with internal betrayal intrigue and a tense infiltration set piece carried with little dialogue.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1996
+      }
     },
     {
       "id": "GMOV-0006",
@@ -125,7 +160,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2019 South Korean black comedy thriller.",
       "media": {
@@ -137,8 +174,13 @@
         "gisaengchung",
         "parasite"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Parasite, the 2019 South Korean black comedy thriller."
+      "hint": "A poor family infiltrates a wealthy household job by job, while a lucky scholar's rock and a basement hide a secret.",
+      "explanation": "Bong Joon-ho fuses comedy, thriller, and class critique inside a multi-level house that becomes a metaphor for Korea's social divide.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0007",
@@ -148,7 +190,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2001 Japanese animated fantasy film.",
       "media": {
@@ -160,8 +204,13 @@
         "sen to chihiro no kamikakushi",
         "spirited away"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Spirited Away, the 2001 Japanese animated fantasy film."
+      "hint": "A girl whose parents turn into pigs must work at a bathhouse for spirits and befriends a river dragon who has forgotten his name.",
+      "explanation": "Hayao Miyazaki built a richly detailed spirit world as a story of courage, work, and remembering one's identity.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0008",
@@ -171,7 +220,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2016 Japanese animated romantic fantasy film.",
       "media": {
@@ -183,8 +234,13 @@
         "kimi no na wa",
         "your name"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Your Name, the 2016 Japanese animated romantic fantasy film."
+      "hint": "A Tokyo teenager and a village girl mysteriously swap bodies while a comet approaches and their memories of each other fade.",
+      "explanation": "Makoto Shinkai blends teen romance, disaster, and longing for someone whose name is hard to remember.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0009",
@@ -194,7 +250,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2019 American superhero film.",
       "media": {
@@ -205,8 +263,13 @@
       "aliases": [
         "avengers: endgame"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Avengers: Endgame, the 2019 American superhero film."
+      "hint": "The surviving heroes travel through time to collect cosmic stones and undo the snap that erased half of all life.",
+      "explanation": "This culmination of the Marvel saga gives emotional farewells to several original heroes while closing an eleven-year arc.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0010",
@@ -216,7 +279,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2004 American romantic drama.",
       "media": {
@@ -228,8 +293,13 @@
         "notebook",
         "the notebook"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is The Notebook, the 2004 American romantic drama."
+      "hint": "A Carolina summer romance is read from a diary to an elderly woman whose memory is fading.",
+      "explanation": "This Nicholas Sparks adaptation is famous for its kiss in the rain and its nursing home framing story.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GMOV-0011",
@@ -239,7 +309,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2021 American superhero film.",
       "media": {
@@ -250,8 +322,13 @@
       "aliases": [
         "spider-man: no way home"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Spider-Man: No Way Home, the 2021 American superhero film."
+      "hint": "A botched Doctor Strange spell opens other universes and brings together three versions of the web-slinging hero from different eras.",
+      "explanation": "The cross-generational meeting celebrates the character's screen history while giving the secret identity a bitter consequence.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GMOV-0012",
@@ -261,7 +338,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2018 American musical romantic drama.",
       "media": {
@@ -273,8 +352,13 @@
         "star is born",
         "a star is born"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is A Star Is Born, the 2018 American musical romantic drama."
+      "hint": "An alcoholic country musician lifts a talented young singer onto the big stage, then their careers move in opposite directions.",
+      "explanation": "Bradley Cooper and Lady Gaga perform the fourth version of this classic tale with songs recorded like live concerts.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0013",
@@ -284,7 +368,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2014 American action thriller.",
       "media": {
@@ -295,8 +381,13 @@
       "aliases": [
         "john wick"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is John Wick, the 2014 American action thriller."
+      "hint": "A retired hitman hunts down the Russian mafia after they kill the dog his late wife gave him.",
+      "explanation": "Keanu Reeves plays an underworld legend with close-quarters gun choreography that spawned an influential action franchise.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0014",
@@ -306,7 +397,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2018 British-American biographical musical drama.",
       "media": {
@@ -317,8 +410,13 @@
       "aliases": [
         "bohemian rhapsody"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Bohemian Rhapsody, the 2018 British-American biographical musical drama."
+      "hint": "A British rock band's journey toward the 1985 Live Aid concert centers on its flamboyant four-octave vocalist.",
+      "explanation": "Rami Malek plays Freddie Mercury in a biopic capped by a recreation of the legendary Wembley performance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0015",
@@ -328,7 +426,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1994 American crime film.",
       "media": {
@@ -339,8 +439,13 @@
       "aliases": [
         "pulp fiction"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Pulp Fiction, the 1994 American crime film."
+      "hint": "Two hitmen discuss burgers, a boxer breaks a deal, and a pair robs a diner in a non-chronological storyline.",
+      "explanation": "Quentin Tarantino turned casual dialogue and sudden violence into a landmark of nineties independent crime cinema.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GMOV-0016",
@@ -350,7 +455,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1994 American comedy drama.",
       "media": {
@@ -361,8 +468,13 @@
       "aliases": [
         "forrest gump"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Forrest Gump, the 1994 American comedy drama."
+      "hint": "A simple man from Alabama unwittingly appears at great American moments, from the Vietnam War to a cross-country run.",
+      "explanation": "Tom Hanks carries a tale woven with visual effects that insert him into historical footage and a park bench narration.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GMOV-0017",
@@ -372,7 +484,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1994 American drama film.",
       "media": {
@@ -383,8 +497,13 @@
       "aliases": [
         "the shawshank redemption"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is The Shawshank Redemption, the 1994 American drama film."
+      "hint": "A banker serving a life sentence digs his way out with a small rock hammer over nearly two decades while befriending another inmate.",
+      "explanation": "This Stephen King adaptation grew from a box office flop into a beloved story of hope and friendship across generations.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GMOV-0018",
@@ -394,7 +513,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1972 American crime film.",
       "media": {
@@ -405,8 +526,13 @@
       "aliases": [
         "the godfather"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is The Godfather, the 1972 American crime film."
+      "hint": "A Sicilian mafia patriarch in New York refuses the drug business, and his youngest son who once kept his distance slowly takes over.",
+      "explanation": "Francis Ford Coppola adapted Mario Puzo's novel into a family power saga that reshaped the American gangster film.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1972
+      }
     },
     {
       "id": "GMOV-0019",
@@ -416,7 +542,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2017 American musical drama.",
       "media": {
@@ -428,8 +556,13 @@
         "greatest showman",
         "the greatest showman"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is The Greatest Showman, the 2017 American musical drama."
+      "hint": "A nineteenth-century circus entrepreneur recruits unique performers and builds a colorful musical show in New York.",
+      "explanation": "Hugh Jackman leads a loose musical based on PT Barnum with modern pop songs and a theme of celebrating difference.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0020",
@@ -439,7 +572,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2023 British-American musical fantasy film.",
       "media": {
@@ -450,8 +585,13 @@
       "aliases": [
         "wonka"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Wonka, the 2023 British-American musical fantasy film."
+      "hint": "A poor young man arrives in the city dreaming of opening a chocolate shop, but a chocolate cartel and a sly innkeeper stand in his way.",
+      "explanation": "This musical prequel tells the youth of Roald Dahl's eccentric chocolatier before his famous factory existed.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0021",
@@ -461,7 +601,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2001 British-American fantasy film.",
       "media": {
@@ -473,8 +615,13 @@
         "harry potter and the philosopher's stone",
         "harry potter and the sorcerer's stone"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Harry Potter and the Philosopher's Stone, the 2001 British-American fantasy film."
+      "hint": "A bespectacled orphan learns he is a wizard and enters a magic school where a stone granting immortality is hidden.",
+      "explanation": "The first film in the series brought JK Rowling's wizarding world to the big screen and founded the biggest family franchise of the modern era.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0022",
@@ -484,7 +631,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2001 New Zealand-American epic fantasy film.",
       "media": {
@@ -495,8 +644,13 @@
       "aliases": [
         "the lord of the rings: the fellowship of the ring"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is The Lord of the Rings: The Fellowship of the Ring, the 2001 New Zealand-American epic fantasy film."
+      "hint": "A small hobbit and eight companions set out from Rivendell carrying an evil ring toward a fiery mountain to destroy it.",
+      "explanation": "Peter Jackson opened the Tolkien trilogy with New Zealand locations and a newly formed cross-race fellowship.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0023",
@@ -506,7 +660,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2023 American animated adventure comedy.",
       "media": {
@@ -518,8 +674,13 @@
         "super mario bros. movie",
         "the super mario bros. movie"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is The Super Mario Bros. Movie, the 2023 American animated adventure comedy."
+      "hint": "Brother plumbers from Brooklyn are pulled into the Mushroom Kingdom and help its princess against a turtle king who wants to marry her.",
+      "explanation": "This Nintendo game adaptation is packed with level references and classic music wrapped into a family animated adventure.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0024",
@@ -529,7 +690,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2014 American animated comedy film.",
       "media": {
@@ -541,8 +704,13 @@
         "lego movie",
         "the lego movie"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is The Lego Movie, the 2014 American animated comedy film."
+      "hint": "An ordinary construction worker who always follows instructions is chosen as a special figure to stop a ruler who wants to freeze the blocky world.",
+      "explanation": "This faux stop-motion animation celebrates playful creativity and satirizes corporate conformity.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0025",
@@ -552,7 +720,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2014 American animated superhero film.",
       "media": {
@@ -563,8 +733,13 @@
       "aliases": [
         "big hero 6"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Big Hero 6, the 2014 American animated superhero film."
+      "hint": "A San Fransokyo teen genius turns his late brother's inflatable nurse robot into a member of a high-tech hero team.",
+      "explanation": "Disney blends grief over a lost brother with superhero action and a soft robot who becomes the story's emotional heart.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0026",
@@ -574,7 +749,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2012 American animated comedy film.",
       "media": {
@@ -585,8 +762,13 @@
       "aliases": [
         "wreck-it ralph"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Wreck-It Ralph, the 2012 American animated comedy film."
+      "hint": "An arcade game villain tired of being the bad guy sneaks into a candy racing game to win a hero's medal.",
+      "explanation": "The world behind the arcade screen is shown as a city alive after closing time, complete with a game character identity crisis.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0027",
@@ -596,7 +778,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2009 American animated dark fantasy film.",
       "media": {
@@ -607,8 +791,13 @@
       "aliases": [
         "coraline"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Coraline, the 2009 American animated dark fantasy film."
+      "hint": "A girl finds a small door to another version of her home where button-eyed parents seem more attentive.",
+      "explanation": "Laika's stop-motion animation of Neil Gaiman's novel blends a children's fairy tale with unsettling horror.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GMOV-0028",
@@ -618,7 +807,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1998 American animated musical drama.",
       "media": {
@@ -630,8 +821,13 @@
         "prince of egypt",
         "the prince of egypt"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is The Prince of Egypt, the 1998 American animated musical drama."
+      "hint": "An Egyptian prince learns of his Hebrew origin, flees to the desert, then returns to demand the slaves' freedom from his adoptive brother the pharaoh.",
+      "explanation": "DreamWorks crafted the Exodus story as an epic animated musical with a spectacular parting of the sea.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GMOV-0029",
@@ -641,7 +837,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1997 American animated musical fantasy film.",
       "media": {
@@ -652,8 +850,13 @@
       "aliases": [
         "anastasia"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Anastasia, the 1997 American animated musical fantasy film."
+      "hint": "An amnesiac Russian orphan girl travels to Paris with two con men who hope she truly is the surviving imperial princess.",
+      "explanation": "This non-Disney animated musical blends the Romanov legend, Rasputin's magic, and songs of a journey to Paris.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GMOV-0030",
@@ -663,7 +866,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1999 American animated science fiction film.",
       "media": {
@@ -675,8 +880,13 @@
         "iron giant",
         "the iron giant"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is The Iron Giant, the 1999 American animated science fiction film."
+      "hint": "A boy in Cold War era Maine befriends a giant robot from space who eats metal and refuses to be a weapon.",
+      "explanation": "Brad Bird directed this anti-violence tale now considered an animation classic despite its original box office failure.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GMOV-0031",
@@ -686,7 +896,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2017 British-French family comedy film.",
       "media": {
@@ -697,8 +909,13 @@
       "aliases": [
         "paddington 2"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Paddington 2, the 2017 British-French family comedy film."
+      "hint": "A polite marmalade-loving bear is jailed after being framed by a pop-up book thief and transforms the inmates' lives.",
+      "explanation": "This British family sequel is praised for its warmth, visual humor, and Hugh Grant as a narcissistic actor.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0032",
@@ -708,7 +925,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2019 American mystery film.",
       "media": {
@@ -719,8 +938,13 @@
       "aliases": [
         "knives out"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Knives Out, the 2019 American mystery film."
+      "hint": "A Southern-accented detective investigates the death of a wealthy mystery novelist at his home, with a greedy family as suspects.",
+      "explanation": "Rian Johnson revived the classic whodunit with a twist that flips the mystery structure midway.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0033",
@@ -730,7 +954,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2018 American post-apocalyptic horror film.",
       "media": {
@@ -742,8 +968,13 @@
         "quiet place",
         "a quiet place"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is A Quiet Place, the 2018 American post-apocalyptic horror film."
+      "hint": "A family survives using sign language and silent steps because blind creatures hunt by acute hearing.",
+      "explanation": "John Krasinski directed a horror film with almost no dialogue, making the cinema's silence part of the tension.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0034",
@@ -753,7 +984,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2013 American supernatural horror film.",
       "media": {
@@ -765,8 +998,13 @@
         "conjuring",
         "the conjuring"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is The Conjuring, the 2013 American supernatural horror film."
+      "hint": "A paranormal investigator couple helps a Rhode Island farm family whose house is haunted by a seventeenth-century witch's spirit.",
+      "explanation": "James Wan built a horror universe from Ed and Lorraine Warren's case files in classic haunted house style.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GMOV-0035",
@@ -776,7 +1014,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1978 American slasher film.",
       "media": {
@@ -787,8 +1027,13 @@
       "aliases": [
         "halloween"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Halloween, the 1978 American slasher film."
+      "hint": "A white-masked killer escapes a mental hospital and stalks teenage babysitters on the night of October 31 in a small Illinois town.",
+      "explanation": "John Carpenter made a low-budget slasher with minimalist piano music that became the genre's blueprint for decades.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1978
+      }
     },
     {
       "id": "GMOV-0036",
@@ -798,7 +1043,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1996 American slasher film.",
       "media": {
@@ -809,8 +1056,13 @@
       "aliases": [
         "scream"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Scream, the 1996 American slasher film."
+      "hint": "A ghost-masked killer phones teenagers and quizzes their horror movie knowledge before attacking.",
+      "explanation": "Wes Craven and Kevin Williamson made a meta slasher that mocks the genre's rules while still obeying them.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1996
+      }
     },
     {
       "id": "GMOV-0037",
@@ -820,7 +1072,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1973 American supernatural horror film.",
       "media": {
@@ -832,8 +1086,13 @@
         "exorcist",
         "the exorcist"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is The Exorcist, the 1973 American supernatural horror film."
+      "hint": "Two priests perform a demon-expulsion ritual on a twelve-year-old girl in Georgetown after doctors fail to explain her symptoms.",
+      "explanation": "William Friedkin's film shocked audiences with practical effects and questions of faith versus science.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
     },
     {
       "id": "GMOV-0038",
@@ -843,7 +1102,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2015 American sports drama.",
       "media": {
@@ -854,8 +1115,13 @@
       "aliases": [
         "creed"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Creed, the 2015 American sports drama."
+      "hint": "A young boxer, son of a legendary champion, asks his father's former rival to train him in Philadelphia.",
+      "explanation": "Ryan Coogler revived the old boxing franchise through a new generation and unfinished father-son business.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GMOV-0039",
@@ -865,7 +1131,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2016 Japanese animated drama film.",
       "media": {
@@ -877,8 +1145,13 @@
         "silent voice",
         "a silent voice"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is A Silent Voice, the 2016 Japanese animated drama film."
+      "hint": "A teenager who once bullied a deaf girl in elementary school seeks redemption years later.",
+      "explanation": "This Kyoto Animation film deals with guilt, suicide, and learning to truly listen to others.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0040",
@@ -888,7 +1161,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2010 American animated action fantasy film.",
       "media": {
@@ -899,8 +1174,13 @@
       "aliases": [
         "how to train your dragon"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is How to Train Your Dragon, the 2010 American animated action fantasy film."
+      "hint": "A scrawny Viking teen who is supposed to kill dragons instead befriends a rare black dragon missing a tail fin.",
+      "explanation": "DreamWorks combines soaring flight sequences with a father-son story about changing a tribe's violent tradition.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
     },
     {
       "id": "GMOV-0041",
@@ -910,7 +1190,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2016 Indian biographical sports film.",
       "media": {
@@ -921,8 +1203,13 @@
       "aliases": [
         "dangal"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Dangal, the 2016 Indian biographical sports film."
+      "hint": "A former Indian wrestler trains his two daughters rigorously until they win medals at the Commonwealth Games.",
+      "explanation": "Aamir Khan plays Mahavir Singh Phogat in a sports biopic that broke Indian box office records in China.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0042",
@@ -932,7 +1219,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2009 Indian comedy drama.",
       "media": {
@@ -943,8 +1232,13 @@
       "aliases": [
         "3 idiots"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is 3 Idiots, the 2009 Indian comedy drama."
+      "hint": "Three engineering students in India challenge a rote-learning education system, and two of them search for their missing friend ten years later.",
+      "explanation": "This Bollywood comedy drama popularized a heart-calming phrase while criticizing deadly academic pressure.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GMOV-0043",
@@ -954,7 +1248,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2008 British drama film.",
       "media": {
@@ -965,8 +1261,13 @@
       "aliases": [
         "slumdog millionaire"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Slumdog Millionaire, the 2008 British drama film."
+      "hint": "A poor Mumbai teenager answers big-money television quiz questions through memories of his harsh life in the slums.",
+      "explanation": "Danny Boyle links each quiz question to an episode from Jamal's past in an energetic visual style.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GMOV-0044",
@@ -976,7 +1277,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2016 South Korean action horror film.",
       "media": {
@@ -988,8 +1291,13 @@
         "busanhaeng",
         "train to busan"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Train to Busan, the 2016 South Korean action horror film."
+      "hint": "A busy father and his daughter are trapped on a train to a southern port city as a zombie outbreak spreads car by car.",
+      "explanation": "This Korean horror blends confined-space action with class critique and a father's sacrifice.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0045",
@@ -999,7 +1307,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2003 South Korean neo-noir action thriller.",
       "media": {
@@ -1011,8 +1321,13 @@
         "oldboy",
         "oldeuboi"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Oldboy, the 2003 South Korean neo-noir action thriller."
+      "hint": "A man is locked in a hotel room for fifteen years without knowing why, then released to hunt the culprit with a hammer as his weapon.",
+      "explanation": "Park Chan-wook is famed for the one-take corridor fight and a shattering final twist.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GMOV-0046",
@@ -1022,7 +1337,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2001 French-German romantic comedy.",
       "media": {
@@ -1034,8 +1351,13 @@
         "amélie",
         "le fabuleux destin d'amélie poulain"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Amélie, the 2001 French-German romantic comedy."
+      "hint": "A shy Montmartre cafe waitress secretly improves the lives of people around her while chasing the owner of a mysterious photo album.",
+      "explanation": "Its green-red palette and Yann Tiersen's music made this Paris romance an icon of modern French cinema.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GMOV-0047",
@@ -1045,7 +1367,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2002 Brazilian crime drama.",
       "media": {
@@ -1057,8 +1381,13 @@
         "cidade de deus",
         "city of god"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is City of God, the 2002 Brazilian crime drama."
+      "hint": "A young photographer documents the rise and fall of drug gangs in a Rio favela from the late sixties onward.",
+      "explanation": "Kinetic direction and non-professional actors from the slums give this crime drama a documentary energy.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0048",
@@ -1068,7 +1397,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2006 Spanish-Mexican dark fantasy film.",
       "media": {
@@ -1080,8 +1411,13 @@
         "el laberinto del fauno",
         "pan's labyrinth"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Pan's Labyrinth, the 2006 Spanish-Mexican dark fantasy film."
+      "hint": "A little girl in Franco-era Spain escapes into a fairy tale world of fauns and fairies while her fascist captain stepfather hunts guerrillas.",
+      "explanation": "Guillermo del Toro parallels civil war cruelty with dark fairy tale tasks that are equally dangerous.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0049",
@@ -1091,7 +1427,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1997 Italian comedy drama.",
       "media": {
@@ -1103,8 +1441,13 @@
         "la vita è bella",
         "life is beautiful"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Life Is Beautiful, the 1997 Italian comedy drama."
+      "hint": "An Italian Jewish father turns a concentration camp into a points game to protect his little son's innocence.",
+      "explanation": "Roberto Benigni blends first-half slapstick comedy with Holocaust tragedy and won the Oscar for best actor.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GMOV-0050",
@@ -1114,7 +1457,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1988 Italian drama film.",
       "media": {
@@ -1126,54 +1471,73 @@
         "cinema paradiso",
         "nuovo cinema paradiso"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Cinema Paradiso, the 1988 Italian drama film."
+      "hint": "A successful director recalls his childhood at a Sicilian village cinema and his friendship with the old blind projectionist.",
+      "explanation": "Giuseppe Tornatore celebrates love of cinema through a montage of kissing scenes once censored by the village priest.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GMOV-0051",
       "no": 51,
-      "concept": "movie:shichinin-no-samurai",
+      "concept": "movie:the-umbrellas-of-cherbourg",
       "category": "guess-movie",
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
-      "prompt": "Guess the film from the emojis. A 1954 Japanese epic drama film.",
+      "prompt": "Guess the film from the emojis. A 1964 French romantic musical film.",
       "media": {
         "kind": "emoji",
-        "emoji": "⚔️🌾🏯"
+        "emoji": "☂️💔🎶"
       },
-      "answer": "Seven Samurai",
+      "answer": "The Umbrellas of Cherbourg",
       "aliases": [
-        "seven samurai",
-        "shichinin no samurai"
+        "the umbrellas of cherbourg",
+        "les parapluies de cherbourg"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Seven Samurai, the 1954 Japanese epic drama film."
+      "hint": "This Jacques Demy film stars Catherine Deneuve and sings all of its dialogue.",
+      "explanation": "The Umbrellas of Cherbourg (1964) is a French musical about young love separated by military service and life choices.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1964
+      }
     },
     {
       "id": "GMOV-0052",
       "no": 52,
-      "concept": "movie:rashomon",
+      "concept": "movie:wild-strawberries",
       "category": "guess-movie",
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
-      "prompt": "Guess the film from the emojis. A 1950 Japanese drama film.",
+      "prompt": "Guess the film from the emojis. A 1957 Swedish drama film.",
       "media": {
         "kind": "emoji",
-        "emoji": "🌧️🏯🗡️"
+        "emoji": "🍓🚗💭"
       },
-      "answer": "Rashomon",
+      "answer": "Wild Strawberries",
       "aliases": [
-        "rashomon",
-        "rashōmon"
+        "wild strawberries",
+        "smultronstallet"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Rashomon, the 1950 Japanese drama film."
+      "hint": "This Ingmar Bergman film follows an elderly professor traveling to receive an honorary degree while haunted by dreams and memories.",
+      "explanation": "Wild Strawberries (1957) uses a road journey and dream flashbacks to examine an elderly professor's regrets and emotional distance.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GMOV-0053",
@@ -1183,7 +1547,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2000 Mandarin-language wuxia film.",
       "media": {
@@ -1195,8 +1561,13 @@
         "crouching tiger, hidden dragon",
         "wo hu cang long"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Crouching Tiger, Hidden Dragon, the 2000 Mandarin-language wuxia film."
+      "hint": "A swordswoman and the thief of a legendary jade sword are linked by a buried love story and a disguised master.",
+      "explanation": "Ang Lee brought wuxia to global audiences with fights floating over bamboo tops and restrained emotional drama.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GMOV-0054",
@@ -1206,7 +1577,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2002 Chinese-Hong Kong wuxia film.",
       "media": {
@@ -1218,8 +1591,13 @@
         "hero",
         "ying xiong"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Hero, the 2002 Chinese-Hong Kong wuxia film."
+      "hint": "A nameless official tells the Qin emperor he has killed three wanted swordsmen, and his story is tested version by version.",
+      "explanation": "Zhang Yimou uses red, blue, and white color codes to distinguish versions of the tale in a visually stunning wuxia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0055",
@@ -1229,7 +1607,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2008 Hong Kong biographical martial arts film.",
       "media": {
@@ -1241,8 +1621,13 @@
         "ip man",
         "yip man"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Ip Man, the 2008 Hong Kong biographical martial arts film."
+      "hint": "A Wing Chun teacher from Foshan fights Japanese occupiers in wartime, then moves to Hong Kong and opens a martial arts school.",
+      "explanation": "Donnie Yen repopularized the martial art Bruce Lee also studied through an elegant action biopic.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GMOV-0056",
@@ -1252,7 +1637,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2004 Hong Kong-Chinese action comedy film.",
       "media": {
@@ -1264,8 +1651,13 @@
         "gong fu",
         "kung fu hustle"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Kung Fu Hustle, the 2004 Hong Kong-Chinese action comedy film."
+      "hint": "A failed gangster and his friend stir trouble in a poor housing complex secretly home to hidden martial arts masters.",
+      "explanation": "Stephen Chow mixes cartoon comedy, wuxia references, and digital effects in chaotic axe gang battles.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GMOV-0057",
@@ -1275,7 +1667,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2002 Hong Kong crime thriller.",
       "media": {
@@ -1287,8 +1681,13 @@
         "infernal affairs",
         "mou gaan dou"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Infernal Affairs, the 2002 Hong Kong crime thriller."
+      "hint": "An undercover cop inside the triad and a triad mole inside the Hong Kong police hunt each other's identities by mobile phone.",
+      "explanation": "This thriller became the basis for Martin Scorsese's remake that won the best picture Oscar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0058",
@@ -1298,7 +1697,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2011 Indonesian action martial arts film.",
       "media": {
@@ -1310,8 +1711,13 @@
         "serbuan maut",
         "the raid"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is The Raid, the 2011 Indonesian action martial arts film."
+      "hint": "An Indonesian special police unit storms a slum apartment block floor by floor to capture the drug lord at the top.",
+      "explanation": "Gareth Evans and Iko Uwais showcase pencak silat in a single-building action film praised by critics worldwide.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GMOV-0059",
@@ -1321,7 +1727,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2008 Indonesian drama film.",
       "media": {
@@ -1333,8 +1741,13 @@
         "laskar pelangi",
         "the rainbow troops"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is The Rainbow Troops, the 2008 Indonesian drama film."
+      "hint": "Ten Belitung children defend their Muhammadiyah school from closure while dreaming beyond tin-mining poverty.",
+      "explanation": "This Andrea Hirata adaptation became an Indonesian box office phenomenon championing regional children's education.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GMOV-0060",
@@ -1344,7 +1757,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2002 Indonesian romantic drama.",
       "media": {
@@ -1356,8 +1771,13 @@
         "ada apa dengan cinta?",
         "what's up with love?"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is What's Up with Love?, the 2002 Indonesian romantic drama."
+      "hint": "A literature-loving Jakarta high school girl falls for a quiet transfer student who reads poetry books.",
+      "explanation": "Rudi Soedjarwo's film marked Indonesian cinema's revival and launched Dian Sastrowardoyo and Nicholas Saputra.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0061",
@@ -1367,7 +1787,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2012 Indonesian biographical romance film.",
       "media": {
@@ -1378,8 +1800,13 @@
       "aliases": [
         "habibie & ainun"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Habibie & Ainun, the 2012 Indonesian biographical romance film."
+      "hint": "An Indonesian aircraft engineer and his doctor wife support each other from their Bandung student days to the presidency.",
+      "explanation": "This BJ Habibie biopic blends aerospace technology history with a love story spanning decades.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0062",
@@ -1389,7 +1816,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2017 Indonesian horror film.",
       "media": {
@@ -1401,8 +1830,13 @@
         "pengabdi setan",
         "satan's slaves"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Satan's Slaves, the 2017 Indonesian horror film."
+      "hint": "A mother ill for years dies, then her figure returns to haunt the house and rings a bell to call her children.",
+      "explanation": "Joko Anwar revived a 1980 horror classic into a modern phenomenon with a cult and family mystery.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0063",
@@ -1412,7 +1846,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2018 Indonesian romantic drama.",
       "media": {
@@ -1423,8 +1859,13 @@
       "aliases": [
         "dilan 1990"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Dilan 1990, the 2018 Indonesian romantic drama."
+      "hint": "A Bandung schoolboy rides a motorbike and woos a transfer girl through payphones and a prophecy that she will miss him.",
+      "explanation": "This Pidi Baiq novel adaptation sparked early nineties Bandung nostalgia and queues of teenage viewers.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GMOV-0064",
@@ -1434,7 +1875,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2016 Indonesian comedy film.",
       "media": {
@@ -1445,8 +1888,13 @@
       "aliases": [
         "warkop dki reborn: jangkrik boss! part 1"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Warkop DKI Reborn: Jangkrik Boss! Part 1, the 2016 Indonesian comedy film."
+      "hint": "Three funny friends imitate Indonesia's legendary comedy trio in an adventure ending with a treasure map leading to Malaysia.",
+      "explanation": "This reboot reintroduced Dono, Kasino, and Indro's humor to a new generation through actors imitating their style.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0065",
@@ -1456,7 +1904,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2019 Indonesian superhero film.",
       "media": {
@@ -1467,8 +1917,13 @@
       "aliases": [
         "gundala"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Gundala, the 2019 Indonesian superhero film."
+      "hint": "A Jakarta youth whose lightning power awakens after he is struck by lightning fights a corrupt businessman controlling the city through a mind-control serum.",
+      "explanation": "Joko Anwar opened the Bumilangit superhero universe from Hasmi's comics with a grim city tone.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GMOV-0066",
@@ -1478,7 +1933,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2022 Indonesian horror film.",
       "media": {
@@ -1489,8 +1946,13 @@
       "aliases": [
         "kkn di desa penari"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is KKN di Desa Penari, the 2022 Indonesian horror film."
+      "hint": "Six students do community service in a remote village and one of them breaks the taboo of a spectral dancer guarding the forest.",
+      "explanation": "This viral thread adaptation became one of the best-selling Indonesian films ever and sparked tourism to its locations.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0067",
@@ -1500,7 +1962,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2022 Indonesian comedy drama.",
       "media": {
@@ -1512,8 +1976,13 @@
         "missing home",
         "ngeri-ngeri sedap"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Missing Home, the 2022 Indonesian comedy drama."
+      "hint": "Four Batak siblings return to Lake Toba over news their parents will divorce, though it is a ploy to gather them.",
+      "explanation": "Bene Dion's comedy drama raises Batak culture, migration, and family wounds rarely discussed.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0068",
@@ -1523,7 +1992,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2017 Indonesian western thriller.",
       "media": {
@@ -1535,8 +2006,13 @@
         "marlina si pembunuh dalam empat babak",
         "marlina the murderer in four acts"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Marlina the Murderer in Four Acts, the 2017 Indonesian western thriller."
+      "hint": "A Sumbanese widow carries her rapist's head on a long journey demanding justice across dry savanna land.",
+      "explanation": "Mouly Surya crafted an Indonesian feminist western that toured world festivals and won many awards.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0069",
@@ -1546,7 +2022,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2012 Danish-British-Norwegian documentary film.",
       "media": {
@@ -1558,8 +2036,13 @@
         "jagal",
         "the act of killing"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is The Act of Killing, the 2012 Danish-British-Norwegian documentary film."
+      "hint": "Former death squad killers from the 1965 massacres are asked to make a film about their own crimes in Hollywood musical and gangster styles.",
+      "explanation": "Joshua Oppenheimer's documentary shocked the world and opened discussion of perpetrator impunity in Indonesia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0070",
@@ -1569,7 +2052,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2012 Indonesian thriller film.",
       "media": {
@@ -1581,8 +2066,13 @@
         "modus anomali",
         "ritual"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Ritual, the 2012 Indonesian thriller film."
+      "hint": "A family camping in the forest is terrorized by a masked stranger who records them and hunts them one by one.",
+      "explanation": "Joko Anwar experiments with slasher thriller and an identity twist that reverses the audience's understanding.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GMOV-0071",
@@ -1592,7 +2082,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2009 Indonesian psychological thriller.",
       "media": {
@@ -1604,8 +2096,13 @@
         "pintu terlarang",
         "the forbidden door"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is The Forbidden Door, the 2009 Indonesian psychological thriller."
+      "hint": "A sculptor finds a red door in a basement studio that his mysterious lover forbids him to open.",
+      "explanation": "Joko Anwar's psychological thriller plays with reality, trauma, and the secret behind that red door.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GMOV-0072",
@@ -1615,7 +2112,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2003 Indonesian comedy drama.",
       "media": {
@@ -1627,8 +2126,13 @@
         "arisan!",
         "the gathering"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is The Gathering, the 2003 Indonesian comedy drama."
+      "hint": "Five Jakarta friends hold regular rotating savings gatherings while wrestling with affairs, sexual orientation, and middle-class prestige.",
+      "explanation": "Nia Dinata portrays post-reform urban lifestyle with satirical humor that felt daring for its time.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GMOV-0073",
@@ -1638,7 +2142,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2005 Indonesian romantic comedy.",
       "media": {
@@ -1650,8 +2156,13 @@
         "janji joni",
         "joni's promise"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Joni's Promise, the 2005 Indonesian romantic comedy."
+      "hint": "A cinema film-reel courier must deliver on time while chasing a girl he just met across one Jakarta night.",
+      "explanation": "Joko Anwar's early work celebrates love of cinema and the city through references to classic films.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2005
+      }
     },
     {
       "id": "GMOV-0074",
@@ -1661,7 +2172,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2002 Indonesian drama film.",
       "media": {
@@ -1672,8 +2185,13 @@
       "aliases": [
         "eliana, eliana"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Eliana, Eliana, the 2002 Indonesian drama film."
+      "hint": "A long-separated mother and daughter ride around Jakarta for one night in a taxi while opening old wounds.",
+      "explanation": "Riri Riza made an intimate drama about a mother-daughter bond and women's hard lives in the capital.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GMOV-0075",
@@ -1683,7 +2201,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2006 Indonesian comedy drama.",
       "media": {
@@ -1695,8 +2215,13 @@
         "berbagi suami",
         "love for share"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Love for Share, the 2006 Indonesian comedy drama."
+      "hint": "Three women from different backgrounds are in three separate polygamous marriages, and each seeks her own way out.",
+      "explanation": "Nia Dinata raises polygamy through satirical comedy and diverse women's viewpoints.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0076",
@@ -1706,7 +2231,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2006 Indonesian drama film.",
       "media": {
@@ -1717,8 +2244,13 @@
       "aliases": [
         "denias, senandung di atas awan"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Denias, Senandung di Atas Awan, the 2006 Indonesian drama film."
+      "hint": "A Papuan boy walks far through the mountains to attend school and chase his dream of seeing the world above the clouds.",
+      "explanation": "This children's drama highlights education inequality in Papua amid majestic mountain landscapes.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GMOV-0077",
@@ -1728,7 +2260,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2007 Indonesian comedy drama.",
       "media": {
@@ -1739,8 +2273,13 @@
       "aliases": [
         "nagabonar jadi 2"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Nagabonar Jadi 2, the 2007 Indonesian comedy drama."
+      "hint": "A legendary former pickpocket from Medan comes to Jakarta and clashes with his businessman son's modern lifestyle.",
+      "explanation": "This classic comedy sequel pairs Deddy Mizwar with Tora Sudiro in a clash of generations and values.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GMOV-0078",
@@ -1750,7 +2289,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2007 Indonesian comedy film.",
       "media": {
@@ -1761,8 +2302,13 @@
       "aliases": [
         "quickie express"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Quickie Express, the 2007 Indonesian comedy film."
+      "hint": "A poor motorcycle taxi driver is recruited by a front massage call service and gets tangled in love and Jakarta situation comedy.",
+      "explanation": "Dimas Djayadiningrat's comedy popularized urban adult humor with Tora Sudiro and Lukman Sardi.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GMOV-0079",
@@ -1772,7 +2318,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2007 Indonesian romantic comedy.",
       "media": {
@@ -1783,31 +2331,43 @@
       "aliases": [
         "get married"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Get Married, the 2007 Indonesian romantic comedy."
+      "hint": "Mae, a Betawi girl, and her three male friends are all pressured by their parents to marry and search for partners in funny ways.",
+      "explanation": "Hanung Bramantyo's comedy raises the social pressure to marry young that Mae and her three male friends face in Jakarta's Betawi culture.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
     },
     {
       "id": "GMOV-0080",
       "no": 80,
-      "concept": "movie:ayat-ayat-cinta",
+      "concept": "movie:mencuri-raden-saleh",
       "category": "guess-movie",
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
-      "prompt": "Guess the film from the emojis. A 2008 Indonesian romantic drama.",
+      "prompt": "Guess the film from the emojis. A 2022 Indonesian heist film.",
       "media": {
         "kind": "emoji",
-        "emoji": "📖❤️🕌"
+        "emoji": "🖼️🥷🏛️"
       },
-      "answer": "Verses of Love",
+      "answer": "Mencuri Raden Saleh",
       "aliases": [
-        "ayat-ayat cinta",
-        "verses of love"
+        "mencuri raden saleh",
+        "stealing raden saleh"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Verses of Love, the 2008 Indonesian romantic drama."
+      "hint": "A group of young people plans to take a historic painting from the state palace, led by an art forger pressed by his father's debt.",
+      "explanation": "Mencuri Raden Saleh (2022) by Angga Dwimas Sasongko is an Indonesian heist film about a young team targeting the painting The Arrest of Prince Diponegoro.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0081",
@@ -1817,7 +2377,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1942 American romantic drama.",
       "media": {
@@ -1828,8 +2390,13 @@
       "aliases": [
         "casablanca"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Casablanca, the 1942 American romantic drama."
+      "hint": "An American bar owner in wartime Morocco meets his former lover again, now with a Czech resistance fighter.",
+      "explanation": "Its dialogue and the song As Time Goes By made this Humphrey Bogart and Ingrid Bergman romance timeless across generations.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1942
+      }
     },
     {
       "id": "GMOV-0082",
@@ -1839,7 +2406,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1960 American horror thriller.",
       "media": {
@@ -1850,8 +2419,13 @@
       "aliases": [
         "psycho"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Psycho, the 1960 American horror thriller."
+      "hint": "A secretary fleeing with company money stays at a remote motel, and her shower scene changes horror film history.",
+      "explanation": "Alfred Hitchcock kills his lead star midway and makes the audience side with the nervous killer.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1960
+      }
     },
     {
       "id": "GMOV-0083",
@@ -1861,7 +2435,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1958 American mystery thriller.",
       "media": {
@@ -1872,8 +2448,13 @@
       "aliases": [
         "vertigo"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Vertigo, the 1958 American mystery thriller."
+      "hint": "A retired detective afraid of heights follows a friend's wife obsessed with a painting of a dead woman in San Francisco.",
+      "explanation": "Hitchcock used the first famous dolly zoom effect to depict dizziness and romantic obsession.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1958
+      }
     },
     {
       "id": "GMOV-0084",
@@ -1883,7 +2464,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1968 American-British epic science fiction film.",
       "media": {
@@ -1894,8 +2477,13 @@
       "aliases": [
         "2001: a space odyssey"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is 2001: A Space Odyssey, the 1968 American-British epic science fiction film."
+      "hint": "A black monolith appears from the ape age to a Jupiter mission, and the HAL 9000 computer rebels against the crew.",
+      "explanation": "Stanley Kubrick and Arthur C Clarke made philosophical science fiction with classical music and an ending open to interpretation.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1968
+      }
     },
     {
       "id": "GMOV-0085",
@@ -1905,7 +2493,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1979 American-British science fiction horror film.",
       "media": {
@@ -1916,8 +2506,13 @@
       "aliases": [
         "alien"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Alien, the 1979 American-British science fiction horror film."
+      "hint": "A space cargo crew brings aboard a creature that grows inside a human body and hunts them through dark corridors.",
+      "explanation": "Ridley Scott blends haunted house horror with science fiction and HR Giger's disturbing creature design.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1979
+      }
     },
     {
       "id": "GMOV-0086",
@@ -1927,7 +2522,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1982 American neo-noir science fiction film.",
       "media": {
@@ -1938,8 +2535,13 @@
       "aliases": [
         "blade runner"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Blade Runner, the 1982 American neo-noir science fiction film."
+      "hint": "A hunter in a perpetually rainy future Los Angeles is tasked with retiring four fugitive androids who want to live longer.",
+      "explanation": "Ridley Scott adapted Philip K Dick into a neo-noir questioning the boundary between human and machine.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GMOV-0087",
@@ -1949,7 +2551,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2015 American western drama film.",
       "media": {
@@ -1961,8 +2565,13 @@
         "revenant",
         "the revenant"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is The Revenant, the 2015 American western drama film."
+      "hint": "A frontiersman left for dead after a grizzly bear attack crawls through snow to take revenge.",
+      "explanation": "Natural-light cinematography and Leonardo DiCaprio's suffering in cold locations earned him the best actor Oscar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GMOV-0088",
@@ -1972,7 +2581,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2013 British-American science fiction thriller.",
       "media": {
@@ -1983,8 +2594,13 @@
       "aliases": [
         "gravity"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Gravity, the 2013 British-American science fiction thriller."
+      "hint": "A female astronaut is flung from a destroyed space station and must reach a rescue capsule alone in orbit.",
+      "explanation": "Alfonso Cuaron uses long takes and the silence of space for immersive survival tension.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GMOV-0089",
@@ -1994,7 +2610,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1982 American science fiction film.",
       "media": {
@@ -2005,8 +2623,13 @@
       "aliases": [
         "e.t. the extra-terrestrial"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is E.T. the Extra-Terrestrial, the 1982 American science fiction film."
+      "hint": "A suburban boy hides a small extraterrestrial who wants to go home and flies bicycles across the moon.",
+      "explanation": "Steven Spielberg made a story of friendship between a boy and an alien that became an eighties pop culture icon.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GMOV-0090",
@@ -2016,7 +2639,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2011 French comedy drama film.",
       "media": {
@@ -2028,8 +2653,13 @@
         "intouchables",
         "the intouchables"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is The Intouchables, the 2011 French comedy drama film."
+      "hint": "A wealthy paralyzed man hires a blunt caregiver from a poor neighborhood who changes his life with humor.",
+      "explanation": "Based on the true friendship of Philippe Pozzo di Borgo and Abdel Sellou, this French comedy was a huge global success.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GMOV-0091",
@@ -2039,7 +2669,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Guess the film from the emojis. A 1988 American action film.",
       "media": {
@@ -2050,8 +2682,13 @@
       "aliases": [
         "die hard"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Die Hard, the 1988 American action film."
+      "hint": "A New York cop is trapped alone in a Los Angeles skyscraper seized by terrorists on Christmas Eve.",
+      "explanation": "Bruce Willis as a wounded, complaining hero changed the blueprint of eighties action films.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GMOV-0092",
@@ -2061,7 +2698,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2015 Australian-American post-apocalyptic action film.",
       "media": {
@@ -2072,8 +2711,13 @@
       "aliases": [
         "mad max: fury road"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Mad Max: Fury Road, the 2015 Australian-American post-apocalyptic action film."
+      "hint": "A female tanker driver defects from a desert tyrant carrying his captive wives, chased by a convoy of war vehicles.",
+      "explanation": "George Miller returned after thirty years with practical action and editing that keeps the viewer's eye centered.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
     },
     {
       "id": "GMOV-0093",
@@ -2083,7 +2727,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2014 American drama film.",
       "media": {
@@ -2094,8 +2740,13 @@
       "aliases": [
         "whiplash"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Whiplash, the 2014 American drama film."
+      "hint": "A young jazz drummer practices until he bleeds under an abusive conductor who throws chairs and manipulates tempo.",
+      "explanation": "Damien Chazelle edits music and confrontation like action scenes, capped by a tense drum solo.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GMOV-0094",
@@ -2105,7 +2756,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2016 American romantic musical film.",
       "media": {
@@ -2116,8 +2769,13 @@
       "aliases": [
         "la la land"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is La La Land, the 2016 American romantic musical film."
+      "hint": "A barista actress and a purist jazz pianist chase dreams in Los Angeles while falling in love in a colorful musical.",
+      "explanation": "Damien Chazelle honors classic Hollywood musicals with a bittersweet ending about the price of ambition.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GMOV-0095",
@@ -2127,7 +2785,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2017 American horror thriller.",
       "media": {
@@ -2138,8 +2798,13 @@
       "aliases": [
         "get out"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Get Out, the 2017 American horror thriller."
+      "hint": "A Black photographer visits his white girlfriend's family and discovers a covert body auction behind liberal friendliness.",
+      "explanation": "Jordan Peele turned social horror about racism into a directing debut that won the screenplay Oscar.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GMOV-0096",
@@ -2149,7 +2814,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2022 American absurdist comedy drama.",
       "media": {
@@ -2160,8 +2827,13 @@
       "aliases": [
         "everything everywhere all at once"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Everything Everywhere All at Once, the 2022 American absurdist comedy drama."
+      "hint": "A Chinese immigrant laundromat owner jumps between universes to fight a version of her daughter threatening all reality with a black bagel.",
+      "explanation": "This multiverse story is rooted in a mother-daughter bond and the lives not chosen.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GMOV-0097",
@@ -2171,7 +2843,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2023 American-British biographical thriller.",
       "media": {
@@ -2182,8 +2856,13 @@
       "aliases": [
         "oppenheimer"
       ],
-      "hint": "Read the emoji sequence left to right and use the year and genre as filters.",
-      "explanation": "The answer is Oppenheimer, the 2023 American-British biographical thriller."
+      "hint": "A physicist leads the Manhattan Project building the atomic bomb, then is destroyed by a security hearing driven by his political rival.",
+      "explanation": "Christopher Nolan combines a practical Trinity explosion without CGI with black-and-white hearing room drama.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0098",
@@ -2193,7 +2872,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2023 American-British fantasy comedy film.",
       "media": {
@@ -2204,8 +2885,13 @@
       "aliases": [
         "barbie"
       ],
-      "hint": "Each emoji is a visual clue; the year and genre narrow the choices.",
-      "explanation": "The answer is Barbie, the 2023 American-British fantasy comedy film."
+      "hint": "A fashion doll leaves her perfect pink world for the real world and discovers patriarchy and an existential crisis.",
+      "explanation": "Greta Gerwig turned a Mattel toy into a feminist comedy that broke box office records for a female director.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GMOV-0099",
@@ -2215,7 +2901,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2021 American-Canadian epic science fiction film.",
       "media": {
@@ -2228,8 +2916,13 @@
         "dune part one",
         "dune: part one"
       ],
-      "hint": "Combine the pictures in order, then check them against the year and genre.",
-      "explanation": "The answer is Dune, the 2021 American-Canadian epic science fiction film."
+      "hint": "Denis Villeneuve's first 2021 installment follows Paul Atreides arriving on Arrakis, losing his father, and fleeing into the desert with his mother before the later journey begins.",
+      "explanation": "This Frank Herbert adaptation stops midway through the first novel, so the Fremen conflict and Paul's journey south continue only in the next film.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
     },
     {
       "id": "GMOV-0100",
@@ -2239,7 +2932,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Guess the film from the emojis. A 2022 American action drama film.",
       "media": {
@@ -2250,8 +2945,1486 @@
       "aliases": [
         "top gun: maverick"
       ],
-      "hint": "Think of a well-known title that matches these pictures, year, and genre.",
-      "explanation": "The answer is Top Gun: Maverick, the 2022 American action drama film."
+      "hint": "A legendary fighter pilot trains top graduates for a mission to destroy a uranium plant, including his late best friend's son.",
+      "explanation": "This sequel after thirty-six years uses real cockpit cameras and actual jet flights by the actors.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
+    },
+    {
+      "id": "GMOV-0101",
+      "no": 101,
+      "concept": "movie:the-nightmare-before-christmas",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1993 American animated musical fantasy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎃🎄💀"
+      },
+      "answer": "The Nightmare Before Christmas",
+      "aliases": [
+        "the nightmare before christmas",
+        "nightmare before christmas"
+      ],
+      "hint": "The king of Halloween Town tries to take over the December holiday with a skeletal reindeer sleigh.",
+      "explanation": "The answer is The Nightmare Before Christmas (1993), the stop-motion film about Jack Skellington tiring of Halloween and kidnapping Santa Claus.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GMOV-0102",
+      "no": 102,
+      "concept": "movie:edward-scissorhands",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1990 American romantic fantasy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✂️👐❄️"
+      },
+      "answer": "Edward Scissorhands",
+      "aliases": [
+        "edward scissorhands"
+      ],
+      "hint": "A gentle artificial man has metal blades for fingers and carves ice so snow falls over suburbia.",
+      "explanation": "The answer is Edward Scissorhands (1990), Tim Burton's film about a man with scissor fingers taken into a pastel suburban neighborhood.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1990
+      }
+    },
+    {
+      "id": "GMOV-0103",
+      "no": 103,
+      "concept": "movie:beetlejuice",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1988 American fantasy comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👻🏠🪲"
+      },
+      "answer": "Beetlejuice",
+      "aliases": [
+        "beetlejuice"
+      ],
+      "hint": "A ghost couple hires a loud bio-exorcist to drive the living family out of their house.",
+      "explanation": "The answer is Beetlejuice (1988), Tim Burton's comedy about the Maitland ghosts and the chaotic spirit summoned by saying his name three times.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GMOV-0104",
+      "no": 104,
+      "concept": "movie:labyrinth",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1986 British-American musical fantasy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦉🌀👶"
+      },
+      "answer": "Labyrinth",
+      "aliases": [
+        "labyrinth"
+      ],
+      "hint": "A teenager has thirteen hours to cross the goblin king's twisting maze to win back her baby brother.",
+      "explanation": "The answer is Labyrinth (1986), Jim Henson's film with David Bowie as Jareth the Goblin King among puppet creatures.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1986
+      }
+    },
+    {
+      "id": "GMOV-0105",
+      "no": 105,
+      "concept": "movie:the-neverending-story",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1984 West German-American fantasy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "📖🐉🍀"
+      },
+      "answer": "The NeverEnding Story",
+      "aliases": [
+        "the neverending story",
+        "neverending story",
+        "the never ending story"
+      ],
+      "hint": "A boy reads a magical book about Fantasia being devoured by the Nothing, with a white luckdragon flying through it.",
+      "explanation": "The answer is The NeverEnding Story (1984), adapted from Michael Ende's novel about Bastian, Atreyu, and the dragon Falkor.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
+    },
+    {
+      "id": "GMOV-0106",
+      "no": 106,
+      "concept": "movie:willow",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1988 American fantasy adventure film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧙‍♂️👶⚔️"
+      },
+      "answer": "Willow",
+      "aliases": [
+        "willow"
+      ],
+      "hint": "A Nelwyn farmer protects a marked baby from an evil queen alongside the mercenary swordsman Madmartigan.",
+      "explanation": "The answer is Willow (1988), Ron Howard's fantasy adventure from a George Lucas story about the baby Elora Danan.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GMOV-0107",
+      "no": 107,
+      "concept": "movie:big",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1988 American fantasy comedy-drama film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎹👦🏢"
+      },
+      "answer": "Big",
+      "aliases": [
+        "big"
+      ],
+      "hint": "A twelve-year-old wakes in an adult body and plays a giant floor piano in a toy store.",
+      "explanation": "The answer is Big (1988), Penny Marshall's film with Tom Hanks as a boy whose carnival machine wish comes true overnight.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
+    },
+    {
+      "id": "GMOV-0108",
+      "no": 108,
+      "concept": "movie:honey-i-shrunk-the-kids",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1989 American science fiction comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🔬🐜🌿"
+      },
+      "answer": "Honey, I Shrunk the Kids",
+      "aliases": [
+        "honey, i shrunk the kids",
+        "honey i shrunk the kids"
+      ],
+      "hint": "Four insect-sized children cross the backyard and ride an ant against a scorpion.",
+      "explanation": "The answer is Honey, I Shrunk the Kids (1989), the Disney comedy about inventor Wayne Szalinski's shrinking machine hitting his children.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
+    },
+    {
+      "id": "GMOV-0109",
+      "no": 109,
+      "concept": "movie:planes-trains-and-automobiles",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1987 American comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "✈️🚂🚗"
+      },
+      "answer": "Planes, Trains and Automobiles",
+      "aliases": [
+        "planes, trains and automobiles",
+        "planes trains and automobiles"
+      ],
+      "hint": "A stiff executive and a chatty shower-curtain-ring salesman are forced to travel home together before Thanksgiving.",
+      "explanation": "The answer is Planes, Trains and Automobiles (1987), John Hughes's comedy with Steve Martin and John Candy on a disastrous trip home.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
+    },
+    {
+      "id": "GMOV-0110",
+      "no": 110,
+      "concept": "movie:kindergarten-cop",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1990 American action comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👮🧒🏫"
+      },
+      "answer": "Kindergarten Cop",
+      "aliases": [
+        "kindergarten cop"
+      ],
+      "hint": "A tough detective goes undercover as a kindergarten teacher and is overwhelmed by five-year-olds.",
+      "explanation": "The answer is Kindergarten Cop (1990), the Arnold Schwarzenegger action comedy about an undercover school assignment to catch a drug dealer.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1990
+      }
+    },
+    {
+      "id": "GMOV-0111",
+      "no": 111,
+      "concept": "movie:hook",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1991 American fantasy adventure film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🪝🧚🏴‍☠️"
+      },
+      "answer": "Hook",
+      "aliases": [
+        "hook"
+      ],
+      "hint": "A workaholic lawyer returns to Neverland to rescue his children from a pirate captain with a metal claw for a hand.",
+      "explanation": "The answer is Hook (1991), Steven Spielberg's film with Robin Williams as grown-up Peter Pan and Dustin Hoffman as the pirate captain.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GMOV-0112",
+      "no": 112,
+      "concept": "movie:the-addams-family",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1991 American black comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🖐️🏚️⚰️"
+      },
+      "answer": "The Addams Family",
+      "aliases": [
+        "the addams family",
+        "addams family"
+      ],
+      "hint": "A gothic family with a disembodied servant hand is visited by a con man claiming to be their lost uncle.",
+      "explanation": "The answer is The Addams Family (1991), adapted from Charles Addams's comics about Gomez, Morticia, Wednesday, and Thing.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GMOV-0113",
+      "no": 113,
+      "concept": "movie:sister-act",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1992 American musical comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⛪🎤🙏"
+      },
+      "answer": "Sister Act",
+      "aliases": [
+        "sister act"
+      ],
+      "hint": "A lounge singer who witnessed a murder hides in a convent and turns its choir into a sensation.",
+      "explanation": "The answer is Sister Act (1992), the Whoopi Goldberg comedy about Deloris hiding as Sister Mary Clarence.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1992
+      }
+    },
+    {
+      "id": "GMOV-0114",
+      "no": 114,
+      "concept": "movie:hocus-pocus",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1993 American fantasy comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧙‍♀️🧙‍♀️🧙‍♀️🐈‍⬛"
+      },
+      "answer": "Hocus Pocus",
+      "aliases": [
+        "hocus pocus"
+      ],
+      "hint": "Three witch sisters rise in Salem on Halloween night and hunt children to stay young.",
+      "explanation": "The answer is Hocus Pocus (1993), the Disney comedy with Bette Midler, Sarah Jessica Parker, and Kathy Najimy as the Sanderson sisters.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GMOV-0115",
+      "no": 115,
+      "concept": "movie:mrs-doubtfire",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1993 American comedy-drama film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👵👨‍👧‍👦🧹"
+      },
+      "answer": "Mrs. Doubtfire",
+      "aliases": [
+        "mrs. doubtfire",
+        "mrs doubtfire"
+      ],
+      "hint": "A divorced father disguises himself as an elderly Scottish-accented housekeeper to stay close to his children.",
+      "explanation": "The answer is Mrs. Doubtfire (1993), the Robin Williams comedy about a father transforming into his ex-wife's housekeeper.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GMOV-0116",
+      "no": 116,
+      "concept": "movie:the-mask",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1994 American fantasy comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎭💚🕺"
+      },
+      "answer": "The Mask",
+      "aliases": [
+        "the mask",
+        "mask"
+      ],
+      "hint": "A timid bank clerk finds an ancient wooden disguise that turns him into a green-faced cartoon figure.",
+      "explanation": "The answer is The Mask (1994), the Jim Carrey comedy about Stanley Ipkiss and the wild power of Loki.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GMOV-0117",
+      "no": 117,
+      "concept": "movie:ace-ventura-pet-detective",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1994 American comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🕵️🦜🐶"
+      },
+      "answer": "Ace Ventura: Pet Detective",
+      "aliases": [
+        "ace ventura: pet detective",
+        "ace ventura pet detective",
+        "ace ventura"
+      ],
+      "hint": "An eccentric animal detective with a pompadour hunts for a football team's kidnapped dolphin mascot.",
+      "explanation": "The answer is Ace Ventura: Pet Detective (1994), the Jim Carrey comedy investigating the missing dolphin Snowflake.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GMOV-0118",
+      "no": 118,
+      "concept": "movie:dumb-and-dumber",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1994 American comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐶🚐🧳"
+      },
+      "answer": "Dumb and Dumber",
+      "aliases": [
+        "dumb and dumber"
+      ],
+      "hint": "Two dim friends drive a dog-shaped van to Aspen to return a ransom briefcase.",
+      "explanation": "The answer is Dumb and Dumber (1994), the Farrelly brothers' comedy with Jim Carrey and Jeff Daniels as Lloyd and Harry.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
+    },
+    {
+      "id": "GMOV-0119",
+      "no": 119,
+      "concept": "movie:babe",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1995 Australian-American family comedy-drama film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐷🐑🏆"
+      },
+      "answer": "Babe",
+      "aliases": [
+        "babe"
+      ],
+      "hint": "A piglet raised by a sheepdog learns to herd sheep politely instead of barking at them.",
+      "explanation": "Babe (1995) is the family film about an orphaned piglet who becomes a sheep-pig and wins a sheepdog trial.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
+    },
+    {
+      "id": "GMOV-0120",
+      "no": 120,
+      "concept": "movie:happy-gilmore",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1996 American sports comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "⛳🏒😡"
+      },
+      "answer": "Happy Gilmore",
+      "aliases": [
+        "happy gilmore"
+      ],
+      "hint": "A failed hockey player uses a slap-shot swing to win a golf tournament and save his grandmother's house.",
+      "explanation": "The answer is Happy Gilmore (1996), the Adam Sandler comedy about a hot-tempered amateur golfer facing Shooter McGavin.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1996
+      }
+    },
+    {
+      "id": "GMOV-0121",
+      "no": 121,
+      "concept": "movie:austin-powers-international-man-of-mystery",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1997 American spy comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🕶️🇬🇧🕺"
+      },
+      "answer": "Austin Powers: International Man of Mystery",
+      "aliases": [
+        "austin powers: international man of mystery",
+        "austin powers"
+      ],
+      "hint": "A 1960s British spy is frozen, then thawed to fight his bald arch-enemy.",
+      "explanation": "Austin Powers: International Man of Mystery (1997) parodies 1960s spy films with Mike Myers as both hero and villain.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
+    },
+    {
+      "id": "GMOV-0122",
+      "no": 122,
+      "concept": "movie:the-fifth-element",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1997 French science fiction action film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚖🔥🟠"
+      },
+      "answer": "The Fifth Element",
+      "aliases": [
+        "the fifth element",
+        "fifth element"
+      ],
+      "hint": "A future flying-cab driver protects an orange-haired woman who is the key against cosmic evil.",
+      "explanation": "The answer is The Fifth Element (1997), Luc Besson's film with Bruce Willis as Korben Dallas and Milla Jovovich as Leeloo.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
+    },
+    {
+      "id": "GMOV-0123",
+      "no": 123,
+      "concept": "movie:rush-hour",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1998 American action comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥋🚔🏮"
+      },
+      "answer": "Rush Hour",
+      "aliases": [
+        "rush hour"
+      ],
+      "hint": "A Hong Kong inspector and a talkative Los Angeles detective are paired to rescue a diplomat's kidnapped daughter.",
+      "explanation": "The answer is Rush Hour (1998), the action comedy with Jackie Chan and Chris Tucker as Lee and Carter.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GMOV-0124",
+      "no": 124,
+      "concept": "movie:run-lola-run",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1998 German thriller film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏃‍♀️🔴⏰"
+      },
+      "answer": "Run Lola Run",
+      "aliases": [
+        "run lola run",
+        "lola rennt"
+      ],
+      "hint": "A red-haired woman has twenty minutes to raise ransom money, and the story repeats three times with different outcomes.",
+      "explanation": "The answer is Run Lola Run (1998), Tom Tykwer's thriller with Franka Potente sprinting through Berlin in three versions of events.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GMOV-0125",
+      "no": 125,
+      "concept": "movie:galaxy-quest",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1999 American science fiction comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🚀👽🎭"
+      },
+      "answer": "Galaxy Quest",
+      "aliases": [
+        "galaxy quest"
+      ],
+      "hint": "Washed-up space-show actors are recruited by aliens who mistook their series for real historical documents.",
+      "explanation": "The answer is Galaxy Quest (1999), the Star Trek parody with Tim Allen and Sigourney Weaver forced to become real heroes.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GMOV-0126",
+      "no": 126,
+      "concept": "movie:tampopo",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1985 Japanese comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🍜🤠🇯🇵"
+      },
+      "answer": "Tampopo",
+      "aliases": [
+        "tampopo"
+      ],
+      "hint": "A cowboy truck driver helps a widowed noodle-shop owner create the perfect bowl of ramen.",
+      "explanation": "The answer is Tampopo (1985), Juzo Itami's so-called ramen western, full of vignettes about food and desire.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1985
+      }
+    },
+    {
+      "id": "GMOV-0127",
+      "no": 127,
+      "concept": "movie:delicatessen",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Guess the film from the emojis. A 1991 French black comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🥩🏢🔪"
+      },
+      "answer": "Delicatessen",
+      "aliases": [
+        "delicatessen"
+      ],
+      "hint": "In a post-apocalyptic apartment block, the butcher landlord eyes his new tenant as the next meat supply.",
+      "explanation": "The answer is Delicatessen (1991), Jean-Pierre Jeunet and Marc Caro's black comedy about a former circus clown escaping the butcher.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GMOV-0128",
+      "no": 128,
+      "concept": "movie:dune-part-two",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2024 American epic science fiction film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏜️🪱⚔️"
+      },
+      "answer": "Dune: Part Two",
+      "aliases": [
+        "dune: part two",
+        "dune part two",
+        "dune part 2"
+      ],
+      "hint": "Paul Atreides unites with the Fremen, rides a giant sandworm, and takes revenge on House Harkonnen on Arrakis.",
+      "explanation": "The answer is Dune: Part Two (2024), Denis Villeneuve's sequel continuing Paul's journey with Chani and the Fremen.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
+    },
+    {
+      "id": "GMOV-0129",
+      "no": 129,
+      "concept": "movie:amores-perros",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2000 Mexican drama thriller film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐕🚗💥"
+      },
+      "answer": "Amores Perros",
+      "aliases": [
+        "amores perros"
+      ],
+      "hint": "A car crash in Mexico City links three stories about dogfighting, an injured model, and a homeless hitman.",
+      "explanation": "The answer is Amores Perros (2000), Alejandro Gonzalez Inarritu's debut with three colliding storylines.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
+    },
+    {
+      "id": "GMOV-0130",
+      "no": 130,
+      "concept": "movie:the-royal-tenenbaums",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2001 American comedy-drama film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🏠🎾🧥"
+      },
+      "answer": "The Royal Tenenbaums",
+      "aliases": [
+        "the royal tenenbaums",
+        "royal tenenbaums"
+      ],
+      "hint": "Three former child prodigies, now failures, reunite when their scheming father claims to be dying.",
+      "explanation": "The answer is The Royal Tenenbaums (2001), Wes Anderson's comedy-drama about an eccentric family in a Harlem brownstone.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
+    },
+    {
+      "id": "GMOV-0131",
+      "no": 131,
+      "concept": "movie:school-of-rock",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2003 American musical comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸🏫🤘"
+      },
+      "answer": "School of Rock",
+      "aliases": [
+        "school of rock"
+      ],
+      "hint": "A failed musician poses as a substitute teacher and forms a rock band from elite fifth-grade pupils.",
+      "explanation": "The answer is School of Rock (2003), the Jack Black comedy about Dewey Finn coaching his class for the Battle of the Bands.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GMOV-0132",
+      "no": 132,
+      "concept": "movie:elf",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2003 American Christmas comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎄🍝🎅"
+      },
+      "answer": "Elf",
+      "aliases": [
+        "elf"
+      ],
+      "hint": "A human raised at the North Pole travels to New York to find his father and eats spaghetti with maple syrup.",
+      "explanation": "The answer is Elf (2003), the Will Ferrell Christmas comedy about Buddy, raised among Santa's helpers.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GMOV-0133",
+      "no": 133,
+      "concept": "movie:mean-girls",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2004 American teen comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "💅📓🎀"
+      },
+      "answer": "Mean Girls",
+      "aliases": [
+        "mean girls"
+      ],
+      "hint": "A new student from Africa infiltrates the Plastics clique and their gossip book ignites a school-wide war.",
+      "explanation": "The answer is Mean Girls (2004), Tina Fey's comedy with Lindsay Lohan as Cady and Rachel McAdams as Regina George.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
+    },
+    {
+      "id": "GMOV-0134",
+      "no": 134,
+      "concept": "movie:napoleon-dynamite",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2004 American comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🦙🕺🗳️"
+      },
+      "answer": "Napoleon Dynamite",
+      "aliases": [
+        "napoleon dynamite"
+      ],
+      "hint": "An awkward Idaho teen feeds a pet llama and dances on stage for his friend's class-president campaign.",
+      "explanation": "The answer is Napoleon Dynamite (2004), Jared Hess's indie comedy about Pedro, Tina the llama, and the iconic closing dance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
+    },
+    {
+      "id": "GMOV-0135",
+      "no": 135,
+      "concept": "movie:hot-fuzz",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2007 British action comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👮🦢🔫"
+      },
+      "answer": "Hot Fuzz",
+      "aliases": [
+        "hot fuzz"
+      ],
+      "hint": "A top London officer is transferred to a quiet village hiding a string of murders disguised as accidents.",
+      "explanation": "The answer is Hot Fuzz (2007), Edgar Wright's action comedy with Simon Pegg and Nick Frost against the Sandford village alliance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
+    },
+    {
+      "id": "GMOV-0136",
+      "no": 136,
+      "concept": "movie:let-the-right-one-in",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2008 Swedish romantic horror film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧛‍♀️❄️🏢"
+      },
+      "answer": "Let the Right One In",
+      "aliases": [
+        "let the right one in"
+      ],
+      "hint": "A bullied boy befriends a mysterious new neighbor who only comes out at night in a Stockholm winter.",
+      "explanation": "The answer is Let the Right One In (2008), Tomas Alfredson's horror about Oskar and Eli, a vampire who looks his age.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GMOV-0137",
+      "no": 137,
+      "concept": "movie:tropic-thunder",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2008 American action comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬🌴💥"
+      },
+      "answer": "Tropic Thunder",
+      "aliases": [
+        "tropic thunder"
+      ],
+      "hint": "Pampered actors shooting a war film in a real jungle mistake a drug cartel attack for part of the script.",
+      "explanation": "The answer is Tropic Thunder (2008), Ben Stiller's Hollywood satire with Robert Downey Jr. and Jack Black as actors lost in the jungle.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GMOV-0138",
+      "no": 138,
+      "concept": "movie:zombieland",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2009 American horror comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧟🎡🔫"
+      },
+      "answer": "Zombieland",
+      "aliases": [
+        "zombieland"
+      ],
+      "hint": "A timid survivor with a list of survival rules crosses post-outbreak America hunting the last Twinkie.",
+      "explanation": "The answer is Zombieland (2009), the horror comedy with Jesse Eisenberg and Woody Harrelson ending at an amusement park full of the undead.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GMOV-0139",
+      "no": 139,
+      "concept": "movie:scott-pilgrim-vs-the-world",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2010 action comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎸👾💥"
+      },
+      "answer": "Scott Pilgrim vs. the World",
+      "aliases": [
+        "scott pilgrim vs. the world",
+        "scott pilgrim vs the world",
+        "scott pilgrim"
+      ],
+      "hint": "A Toronto bass player must defeat his dream girl's seven evil exes in video-game-style duels.",
+      "explanation": "The answer is Scott Pilgrim vs. the World (2010), Edgar Wright's adaptation of Bryan Lee O'Malley's comics starring Michael Cera.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2010
+      }
+    },
+    {
+      "id": "GMOV-0140",
+      "no": 140,
+      "concept": "movie:attack-the-block",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2011 British science fiction comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "👽🏢🗡️"
+      },
+      "answer": "Attack the Block",
+      "aliases": [
+        "attack the block"
+      ],
+      "hint": "A South London teen gang defends its tower block from black-furred aliens with glowing teeth.",
+      "explanation": "The answer is Attack the Block (2011), Joe Cornish's debut with John Boyega as Moses fighting an invasion on Guy Fawkes Night.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GMOV-0141",
+      "no": 141,
+      "concept": "movie:what-we-do-in-the-shadows",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2014 New Zealand horror comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧛🏠📹"
+      },
+      "answer": "What We Do in the Shadows",
+      "aliases": [
+        "what we do in the shadows"
+      ],
+      "hint": "A documentary crew follows four vampire flatmates in Wellington arguing over a centuries-old dishwashing roster.",
+      "explanation": "The answer is What We Do in the Shadows (2014), Taika Waititi and Jemaine Clement's mockumentary about vampire flatmates.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
+    },
+    {
+      "id": "GMOV-0142",
+      "no": 142,
+      "concept": "movie:hunt-for-the-wilderpeople",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2016 New Zealand adventure comedy-drama film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌲👦🐗"
+      },
+      "answer": "Hunt for the Wilderpeople",
+      "aliases": [
+        "hunt for the wilderpeople"
+      ],
+      "hint": "A rebellious foster kid and his gruff foster uncle become national fugitives hiding in the bush.",
+      "explanation": "The answer is Hunt for the Wilderpeople (2016), Taika Waititi's film with Julian Dennison as Ricky Baker.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GMOV-0143",
+      "no": 143,
+      "concept": "movie:the-wailing",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2016 South Korean horror film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🇰🇷👹🌧️"
+      },
+      "answer": "The Wailing",
+      "aliases": [
+        "the wailing",
+        "gokseong"
+      ],
+      "hint": "A village policeman investigates madness and mysterious deaths after a Japanese stranger arrives in his town.",
+      "explanation": "The answer is The Wailing (2016), Na Hong-jin's horror about a shaman, a stranger, and the cursed village of Gokseong.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GMOV-0144",
+      "no": 144,
+      "concept": "movie:tumbbad",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2018 Indian horror fantasy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🇮🇳🪙🌧️"
+      },
+      "answer": "Tumbbad",
+      "aliases": [
+        "tumbbad"
+      ],
+      "hint": "A greedy man repeatedly descends into a cursed well in an ever-raining village to steal gold coins from a womb god.",
+      "explanation": "The answer is Tumbbad (2018), the Indian horror fantasy about Hastar, a forgotten god, and the inherited greed of Vinayak's family.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
+    },
+    {
+      "id": "GMOV-0145",
+      "no": 145,
+      "concept": "movie:palm-springs",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2020 American science fiction romantic comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🌴🔁💍"
+      },
+      "answer": "Palm Springs",
+      "aliases": [
+        "palm springs"
+      ],
+      "hint": "Two wedding guests are stuck repeating the same day at a desert resort and fall in love amid the chaos.",
+      "explanation": "The answer is Palm Springs (2020), the time-loop comedy with Andy Samberg and Cristin Milioti at a California wedding.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
+    },
+    {
+      "id": "GMOV-0146",
+      "no": 146,
+      "concept": "movie:free-guy",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2021 American science fiction action comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎮🕶️🏙️"
+      },
+      "answer": "Free Guy",
+      "aliases": [
+        "free guy"
+      ],
+      "hint": "A bank-teller NPC in an open-world video game realizes he is not a player and uses player glasses to become a hero.",
+      "explanation": "The answer is Free Guy (2021), the action comedy with Ryan Reynolds as Guy in the game city of Free City.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GMOV-0147",
+      "no": 147,
+      "concept": "movie:the-mitchells-vs-the-machines",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2021 American animated science fiction comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🤖👨‍👩‍👧‍👦🚗"
+      },
+      "answer": "The Mitchells vs. the Machines",
+      "aliases": [
+        "the mitchells vs. the machines",
+        "the mitchells vs the machines",
+        "mitchells vs the machines"
+      ],
+      "hint": "A dysfunctional family becomes humanity's last hope when home-assistant robots rebel worldwide.",
+      "explanation": "The answer is The Mitchells vs. the Machines (2021), Sony's animated film about Katie Mitchell, her family, and the pug Monchi.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GMOV-0148",
+      "no": 148,
+      "concept": "movie:marcel-the-shell-with-shoes-on",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2021 American comedy-drama film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🐚👟📹"
+      },
+      "answer": "Marcel the Shell with Shoes On",
+      "aliases": [
+        "marcel the shell with shoes on",
+        "marcel the shell"
+      ],
+      "hint": "A tiny shell wearing shoes lives with his grandmother in an Airbnb house and goes viral through documentary videos.",
+      "explanation": "The answer is Marcel the Shell with Shoes On (2021), Dean Fleischer Camp's stop-motion film voiced by Jenny Slate.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GMOV-0149",
+      "no": 149,
+      "concept": "movie:the-banshees-of-inisherin",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2022 Irish black comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🇮🇪🫏✂️"
+      },
+      "answer": "The Banshees of Inisherin",
+      "aliases": [
+        "the banshees of inisherin",
+        "banshees of inisherin"
+      ],
+      "hint": "On an Irish island, a man dropped by his best friend keeps approaching until the friend threatens to cut off his own fingers.",
+      "explanation": "The answer is The Banshees of Inisherin (2022), Martin McDonagh's film with Colin Farrell, Brendan Gleeson, and Jenny the donkey.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
+    },
+    {
+      "id": "GMOV-0150",
+      "no": 150,
+      "concept": "movie:poor-things",
+      "category": "guess-movie",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Guess the film from the emojis. A 2023 science fiction black comedy film.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🧠👗🏰"
+      },
+      "answer": "Poor Things",
+      "aliases": [
+        "poor things"
+      ],
+      "hint": "A woman revived with a baby's brain journeys across Victorian Europe and learns to become herself.",
+      "explanation": "The answer is Poor Things (2023), Yorgos Lanthimos's film with Emma Stone as Bella Baxter, created by scientist Godwin Baxter.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     }
   ]
 }

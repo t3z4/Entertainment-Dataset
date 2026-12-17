@@ -1,7 +1,7 @@
 {
   "locale": "id",
   "category": "logic-puzzles",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "count": 400,
   "items": [
     {
@@ -25,7 +25,8 @@
       "aliases": [
         "344"
       ],
-      "explanation": "Setiap suku bertambah 53."
+      "hint": "Bayangkan garis bilangan: titik-titik 79, 132, dan 185 berjarak sama, jadi titik berikutnya sesudah 291 juga berjarak sama.",
+      "explanation": "Setiap suku bertambah 53, jadi 291 + 53 = 344."
     },
     {
       "id": "LOGIC-0002",
@@ -48,7 +49,8 @@
       "aliases": [
         "61"
       ],
-      "explanation": "Setiap suku berkurang 22."
+      "hint": "Cek pasangan mana pun, misalnya 149 ke 127, dan kamu akan menemukan jarak yang sama seperti pasangan lainnya sebelum 83.",
+      "explanation": "Setiap suku berkurang 22, jadi 83 - 22 = 61."
     },
     {
       "id": "LOGIC-0003",
@@ -71,7 +73,8 @@
       "aliases": [
         "139"
       ],
-      "explanation": "Setiap suku berkurang 6."
+      "hint": "Langkah tetap sebesar 6 sudah berulang di setiap pasangan suku, jadi terapkan sekali lagi sesudah 145.",
+      "explanation": "Setiap suku berkurang 6, jadi 145 - 6 = 139."
     },
     {
       "id": "LOGIC-0004",
@@ -94,7 +97,8 @@
       "aliases": [
         "177"
       ],
-      "explanation": "Setiap suku bertambah 10."
+      "hint": "Anggap deret ini tangga dengan anak tangga sama lebar: ukur jarak 127 ke 137, kemudian pakai jarak itu sekali lagi sesudah 167.",
+      "explanation": "Setiap suku bertambah 10, jadi 167 + 10 = 177."
     },
     {
       "id": "LOGIC-0005",
@@ -117,7 +121,8 @@
       "aliases": [
         "335"
       ],
-      "explanation": "Setiap suku bertambah 43."
+      "hint": "Angka-angkanya memang terlihat acak, tetapi selisih 120 dan 163 adalah jarak tetap yang juga memisahkan 249 dan 292.",
+      "explanation": "Setiap suku bertambah 43, jadi 292 + 43 = 335."
     },
     {
       "id": "LOGIC-0006",
@@ -140,7 +145,8 @@
       "aliases": [
         "415"
       ],
-      "explanation": "Setiap suku bertambah 58."
+      "hint": "Kuncinya ada di perubahan berulang sebesar 58 yang terlihat sejak 125 menuju 183, jadi lanjutkan perubahan itu dari 357.",
+      "explanation": "Setiap suku bertambah 58, jadi 357 + 58 = 415."
     },
     {
       "id": "LOGIC-0007",
@@ -163,7 +169,8 @@
       "aliases": [
         "176"
       ],
-      "explanation": "Setiap suku bertambah 13."
+      "hint": "Dari 150 ke 163 perubahannya 13, dan deret aritmetika tidak mengganti langkah di tengah jalan.",
+      "explanation": "Setiap suku bertambah 13, jadi 163 + 13 = 176."
     },
     {
       "id": "LOGIC-0008",
@@ -186,7 +193,8 @@
       "aliases": [
         "94"
       ],
-      "explanation": "Setiap suku berkurang 16."
+      "hint": "Urutkan jaraknya, bukan angkanya: satu jarak tetap dari 174 ke 158 mengendalikan seluruh deret sampai sesudah 110.",
+      "explanation": "Setiap suku berkurang 16, jadi 110 - 16 = 94."
     },
     {
       "id": "LOGIC-0009",
@@ -209,7 +217,8 @@
       "aliases": [
         "241"
       ],
-      "explanation": "Setiap suku bertambah 34."
+      "hint": "Cek pasangan mana pun, misalnya 105 ke 139, dan kamu akan menemukan jarak yang sama seperti pasangan lainnya sebelum 207.",
+      "explanation": "Setiap suku bertambah 34, jadi 207 + 34 = 241."
     },
     {
       "id": "LOGIC-0010",
@@ -232,7 +241,8 @@
       "aliases": [
         "276"
       ],
-      "explanation": "Setiap suku bertambah 46."
+      "hint": "Kalau 184 bisa sampai ke 230 dengan perubahan 46, maka satu langkah lagi dengan perubahan yang sama adalah jalan keluarnya.",
+      "explanation": "Setiap suku bertambah 46, jadi 230 + 46 = 276."
     },
     {
       "id": "LOGIC-0011",
@@ -255,7 +265,8 @@
       "aliases": [
         "323"
       ],
-      "explanation": "Setiap suku bertambah 55."
+      "hint": "Langkah ganjil membuat ganjil dan genapnya bergantian, jadi sesudah 268 yang genap akan datang suku ganjil dengan jarak yang sama seperti 48 ke 103.",
+      "explanation": "Setiap suku bertambah 55, jadi 268 + 55 = 323."
     },
     {
       "id": "LOGIC-0012",
@@ -278,7 +289,8 @@
       "aliases": [
         "148"
       ],
-      "explanation": "Setiap suku berkurang 5."
+      "hint": "Pilihan yang benar harus lebih kecil dari 153 dengan jarak yang sama seperti 173 ke 168, bukan sekadar lebih kecil sedikit.",
+      "explanation": "Setiap suku berkurang 5, jadi 153 - 5 = 148."
     },
     {
       "id": "LOGIC-0013",
@@ -301,7 +313,8 @@
       "aliases": [
         "367"
       ],
-      "explanation": "Setiap suku bertambah 53."
+      "hint": "Anggap deret ini tangga dengan anak tangga sama lebar: ukur jarak 102 ke 155, kemudian pakai jarak itu sekali lagi sesudah 314.",
+      "explanation": "Setiap suku bertambah 53, jadi 314 + 53 = 367."
     },
     {
       "id": "LOGIC-0014",
@@ -324,7 +337,8 @@
       "aliases": [
         "275"
       ],
-      "explanation": "Setiap suku bertambah 21."
+      "hint": "Kuncinya ada di perubahan berulang sebesar 21 yang terlihat sejak 170 menuju 191, jadi lanjutkan perubahan itu dari 254.",
+      "explanation": "Setiap suku bertambah 21, jadi 254 + 21 = 275."
     },
     {
       "id": "LOGIC-0015",
@@ -347,7 +361,8 @@
       "aliases": [
         "2"
       ],
-      "explanation": "Setiap suku berkurang 2."
+      "hint": "Trik cepatnya adalah membandingkan 4 dengan 6, bukan menebak dari besar 4 saja, karena selisih terakhir itu yang berulang.",
+      "explanation": "Setiap suku berkurang 2, jadi 4 - 2 = 2."
     },
     {
       "id": "LOGIC-0016",
@@ -370,7 +385,8 @@
       "aliases": [
         "37"
       ],
-      "explanation": "Setiap suku berkurang 18."
+      "hint": "Perhatikan lompatan tetap dari 127 ke 109: deret ini berkurang 18 setiap suku, jadi terapkan langkah yang sama pada 55.",
+      "explanation": "Setiap suku berkurang 18, jadi 55 - 18 = 37."
     },
     {
       "id": "LOGIC-0017",
@@ -393,7 +409,8 @@
       "aliases": [
         "100"
       ],
-      "explanation": "Setiap suku berkurang 12."
+      "hint": "Pecah langkah 12 jadi puluhan dan satuan supaya gampang menerapkannya pada 112 tanpa salah hitung, dengan arah yang sama seperti 160 ke 148.",
+      "explanation": "Setiap suku berkurang 12, jadi 112 - 12 = 100."
     },
     {
       "id": "LOGIC-0018",
@@ -416,7 +433,8 @@
       "aliases": [
         "254"
       ],
-      "explanation": "Setiap suku bertambah 18."
+      "hint": "Hitung mundur polanya: setiap suku sebelumnya berbeda 18 dari suku sesudahnya, jadi suku sesudah 236 mengikuti aturan yang sama.",
+      "explanation": "Setiap suku bertambah 18, jadi 236 + 18 = 254."
     },
     {
       "id": "LOGIC-0019",
@@ -439,7 +457,8 @@
       "aliases": [
         "35"
       ],
-      "explanation": "Setiap suku bertambah 6."
+      "hint": "Kalau 23 bisa sampai ke 29 dengan perubahan 6, maka satu langkah lagi dengan perubahan yang sama adalah jalan keluarnya.",
+      "explanation": "Setiap suku bertambah 6, jadi 29 + 6 = 35."
     },
     {
       "id": "LOGIC-0020",
@@ -462,7 +481,8 @@
       "aliases": [
         "274"
       ],
-      "explanation": "Setiap suku bertambah 15."
+      "hint": "Suku tengah 229 membagi deret jadi dua jarak yang sama, tanda pola langkah tetap yang bisa kamu teruskan dari 259.",
+      "explanation": "Setiap suku bertambah 15, jadi 259 + 15 = 274."
     },
     {
       "id": "LOGIC-0021",
@@ -485,7 +505,8 @@
       "aliases": [
         "86"
       ],
-      "explanation": "Setiap suku bertambah 8."
+      "hint": "Coba hitung selisih 54 dengan 46, lalu cek apakah selisih yang sama muncul lagi dari 54 ke 62 sebelum melangkah dari 78.",
+      "explanation": "Setiap suku bertambah 8, jadi 78 + 8 = 86."
     },
     {
       "id": "LOGIC-0022",
@@ -508,7 +529,8 @@
       "aliases": [
         "274"
       ],
-      "explanation": "Setiap suku bertambah 33."
+      "hint": "Bayangkan garis bilangan: titik-titik 109, 142, dan 175 berjarak sama, jadi titik berikutnya sesudah 241 juga berjarak sama.",
+      "explanation": "Setiap suku bertambah 33, jadi 241 + 33 = 274."
     },
     {
       "id": "LOGIC-0023",
@@ -531,7 +553,8 @@
       "aliases": [
         "193"
       ],
-      "explanation": "Setiap suku bertambah 11."
+      "hint": "Lihat digit satuannya saja dulu: pola satuannya bergeser 1 setiap langkah ke atas, dan itu bisa mengecek pilihanmu sesudah 182.",
+      "explanation": "Setiap suku bertambah 11, jadi 182 + 11 = 193."
     },
     {
       "id": "LOGIC-0024",
@@ -554,7 +577,8 @@
       "aliases": [
         "47"
       ],
-      "explanation": "Setiap suku berkurang 16."
+      "hint": "Perhatikan ritmenya dari 127 ke 111 ke 95: ritme jarak yang sama itulah yang diteruskan sesudah 63.",
+      "explanation": "Setiap suku berkurang 16, jadi 63 - 16 = 47."
     },
     {
       "id": "LOGIC-0025",
@@ -577,7 +601,8 @@
       "aliases": [
         "134"
       ],
-      "explanation": "Setiap suku bertambah 24."
+      "hint": "Dari 86 ke 110 perubahannya 24, dan deret aritmetika tidak mengganti langkah di tengah jalan.",
+      "explanation": "Setiap suku bertambah 24, jadi 110 + 24 = 134."
     },
     {
       "id": "LOGIC-0026",
@@ -600,7 +625,8 @@
       "aliases": [
         "200"
       ],
-      "explanation": "Setiap suku bertambah 31."
+      "hint": "Pecah langkah 31 jadi puluhan dan satuan supaya gampang menerapkannya pada 169 tanpa salah hitung, dengan arah yang sama seperti 45 ke 76.",
+      "explanation": "Setiap suku bertambah 31, jadi 169 + 31 = 200."
     },
     {
       "id": "LOGIC-0027",
@@ -623,7 +649,8 @@
       "aliases": [
         "218"
       ],
-      "explanation": "Setiap suku bertambah 21."
+      "hint": "Mulai dari ujung belakang: jarak 176 ke 197 adalah petunjuk langsung untuk langkah berikutnya, sama seperti jarak 113 ke 134.",
+      "explanation": "Setiap suku bertambah 21, jadi 197 + 21 = 218."
     },
     {
       "id": "LOGIC-0028",
@@ -646,7 +673,8 @@
       "aliases": [
         "400"
       ],
-      "explanation": "Setiap suku bertambah 50."
+      "hint": "Urutkan jaraknya, bukan angkanya: satu jarak tetap dari 150 ke 200 mengendalikan seluruh deret sampai sesudah 350.",
+      "explanation": "Setiap suku bertambah 50, jadi 350 + 50 = 400."
     },
     {
       "id": "LOGIC-0029",
@@ -669,7 +697,8 @@
       "aliases": [
         "385"
       ],
-      "explanation": "Setiap suku bertambah 60."
+      "hint": "Fokus pada dua suku pertama, 85 dan 145, karena selisih tetap di sanalah yang menentukan langkah sesudah 325.",
+      "explanation": "Setiap suku bertambah 60, jadi 325 + 60 = 385."
     },
     {
       "id": "LOGIC-0030",
@@ -692,7 +721,8 @@
       "aliases": [
         "299"
       ],
-      "explanation": "Setiap suku bertambah 56."
+      "hint": "Bayangkan garis bilangan: titik-titik 19, 75, dan 131 berjarak sama, jadi titik berikutnya sesudah 243 juga berjarak sama.",
+      "explanation": "Setiap suku bertambah 56, jadi 243 + 56 = 299."
     },
     {
       "id": "LOGIC-0031",
@@ -715,7 +745,8 @@
       "aliases": [
         "-3"
       ],
-      "explanation": "Setiap suku berkurang 11."
+      "hint": "Kalau 19 bisa sampai ke 8 dengan perubahan 11, maka satu langkah lagi dengan perubahan yang sama adalah jalan keluarnya.",
+      "explanation": "Setiap suku berkurang 11, jadi 8 - 11 = -3."
     },
     {
       "id": "LOGIC-0032",
@@ -738,7 +769,8 @@
       "aliases": [
         "228"
       ],
-      "explanation": "Setiap suku bertambah 38."
+      "hint": "Angka-angkanya memang terlihat acak, tetapi selisih 38 dan 76 adalah jarak tetap yang juga memisahkan 152 dan 190.",
+      "explanation": "Setiap suku bertambah 38, jadi 190 + 38 = 228."
     },
     {
       "id": "LOGIC-0033",
@@ -761,7 +793,8 @@
       "aliases": [
         "20"
       ],
-      "explanation": "Setiap suku berkurang 12."
+      "hint": "Trik cepatnya adalah membandingkan 32 dengan 44, bukan menebak dari besar 32 saja, karena selisih terakhir itu yang berulang.",
+      "explanation": "Setiap suku berkurang 12, jadi 32 - 12 = 20."
     },
     {
       "id": "LOGIC-0034",
@@ -784,7 +817,8 @@
       "aliases": [
         "277"
       ],
-      "explanation": "Setiap suku bertambah 30."
+      "hint": "Deret ini bertambah 30 demi 30, jadi dari 247 pun geraknya tetap 30 ke arah yang sama.",
+      "explanation": "Setiap suku bertambah 30, jadi 247 + 30 = 277."
     },
     {
       "id": "LOGIC-0035",
@@ -807,7 +841,8 @@
       "aliases": [
         "174"
       ],
-      "explanation": "Setiap suku bertambah 10."
+      "hint": "Mulai dari ujung belakang: jarak 154 ke 164 adalah petunjuk langsung untuk langkah berikutnya, sama seperti jarak 124 ke 134.",
+      "explanation": "Setiap suku bertambah 10, jadi 164 + 10 = 174."
     },
     {
       "id": "LOGIC-0036",
@@ -830,7 +865,8 @@
       "aliases": [
         "169"
       ],
-      "explanation": "Setiap suku bertambah 24."
+      "hint": "Karena langkahnya genap, paritasnya tidak berubah: suku sesudah 145 tetap ganjil seperti semua suku sebelumnya, dan jaraknya sama dengan jarak 49 ke 73.",
+      "explanation": "Setiap suku bertambah 24, jadi 145 + 24 = 169."
     },
     {
       "id": "LOGIC-0037",
@@ -853,7 +889,8 @@
       "aliases": [
         "-8"
       ],
-      "explanation": "Setiap suku berkurang 14."
+      "hint": "Jangan cari pola perkalian di sini, karena jarak 62 ke 48 sama persis dengan jarak 48 ke 34, jadi teruskan jarak itu dari 6.",
+      "explanation": "Setiap suku berkurang 14, jadi 6 - 14 = -8."
     },
     {
       "id": "LOGIC-0038",
@@ -876,7 +913,8 @@
       "aliases": [
         "96"
       ],
-      "explanation": "Setiap suku berkurang 18."
+      "hint": "Urutkan jaraknya, bukan angkanya: satu jarak tetap dari 186 ke 168 mengendalikan seluruh deret sampai sesudah 114.",
+      "explanation": "Setiap suku berkurang 18, jadi 114 - 18 = 96."
     },
     {
       "id": "LOGIC-0039",
@@ -899,7 +937,8 @@
       "aliases": [
         "194"
       ],
-      "explanation": "Setiap suku bertambah 28."
+      "hint": "Pilihan yang benar harus lebih besar dari 166 dengan jarak yang sama seperti 54 ke 82, bukan sekadar lebih besar sedikit.",
+      "explanation": "Setiap suku bertambah 28, jadi 166 + 28 = 194."
     },
     {
       "id": "LOGIC-0040",
@@ -922,7 +961,8 @@
       "aliases": [
         "42"
       ],
-      "explanation": "Setiap suku berkurang 16."
+      "hint": "Suku tengah 90 membagi deret jadi dua jarak yang sama, tanda pola langkah tetap yang bisa kamu teruskan dari 58.",
+      "explanation": "Setiap suku berkurang 16, jadi 58 - 16 = 42."
     },
     {
       "id": "LOGIC-0041",
@@ -945,7 +985,8 @@
       "aliases": [
         "356"
       ],
-      "explanation": "Setiap suku bertambah 45."
+      "hint": "Fokus pada dua suku pertama, 131 dan 176, karena selisih tetap di sanalah yang menentukan langkah sesudah 311.",
+      "explanation": "Setiap suku bertambah 45, jadi 311 + 45 = 356."
     },
     {
       "id": "LOGIC-0042",
@@ -968,7 +1009,8 @@
       "aliases": [
         "193"
       ],
-      "explanation": "Setiap suku bertambah 29."
+      "hint": "Coba hitung selisih 77 dengan 48, lalu cek apakah selisih yang sama muncul lagi dari 77 ke 106 sebelum melangkah dari 164.",
+      "explanation": "Setiap suku bertambah 29, jadi 164 + 29 = 193."
     },
     {
       "id": "LOGIC-0043",
@@ -991,7 +1033,8 @@
       "aliases": [
         "104"
       ],
-      "explanation": "Setiap suku bertambah 13."
+      "hint": "Hitung mundur polanya: setiap suku sebelumnya berbeda 13 dari suku sesudahnya, jadi suku sesudah 91 mengikuti aturan yang sama.",
+      "explanation": "Setiap suku bertambah 13, jadi 91 + 13 = 104."
     },
     {
       "id": "LOGIC-0044",
@@ -1014,7 +1057,8 @@
       "aliases": [
         "324"
       ],
-      "explanation": "Setiap suku bertambah 33."
+      "hint": "Jangan cari pola perkalian di sini, karena jarak 159 ke 192 sama persis dengan jarak 192 ke 225, jadi teruskan jarak itu dari 291.",
+      "explanation": "Setiap suku bertambah 33, jadi 291 + 33 = 324."
     },
     {
       "id": "LOGIC-0045",
@@ -1037,7 +1081,8 @@
       "aliases": [
         "415"
       ],
-      "explanation": "Setiap suku bertambah 43."
+      "hint": "Perhatikan lompatan tetap dari 200 ke 243: deret ini bertambah 43 setiap suku, jadi terapkan langkah yang sama pada 372.",
+      "explanation": "Setiap suku bertambah 43, jadi 372 + 43 = 415."
     },
     {
       "id": "LOGIC-0046",
@@ -1060,7 +1105,8 @@
       "aliases": [
         "231"
       ],
-      "explanation": "Setiap suku bertambah 39."
+      "hint": "Satu-satunya operasi yang perlu diulang adalah tambah 39, persis seperti yang mengubah 36 menjadi 75, kali ini pada 192.",
+      "explanation": "Setiap suku bertambah 39, jadi 192 + 39 = 231."
     },
     {
       "id": "LOGIC-0047",
@@ -1083,7 +1129,8 @@
       "aliases": [
         "322"
       ],
-      "explanation": "Setiap suku bertambah 36."
+      "hint": "Semua suku yang terlihat adalah kelipatan 2, jadi suku berikutnya pun harus tetap di keluarga kelipatan itu sesudah 286 dengan jarak yang sama seperti 142 ke 178.",
+      "explanation": "Setiap suku bertambah 36, jadi 286 + 36 = 322."
     },
     {
       "id": "LOGIC-0048",
@@ -1106,7 +1153,8 @@
       "aliases": [
         "232"
       ],
-      "explanation": "Setiap suku bertambah 22."
+      "hint": "Dari 188 ke 210 perubahannya 22, dan deret aritmetika tidak mengganti langkah di tengah jalan.",
+      "explanation": "Setiap suku bertambah 22, jadi 210 + 22 = 232."
     },
     {
       "id": "LOGIC-0049",
@@ -1129,7 +1177,8 @@
       "aliases": [
         "333"
       ],
-      "explanation": "Setiap suku bertambah 32."
+      "hint": "Cek pasangan mana pun, misalnya 205 ke 237, dan kamu akan menemukan jarak yang sama seperti pasangan lainnya sebelum 301.",
+      "explanation": "Setiap suku bertambah 32, jadi 301 + 32 = 333."
     },
     {
       "id": "LOGIC-0050",
@@ -1152,7 +1201,8 @@
       "aliases": [
         "362"
       ],
-      "explanation": "Setiap suku bertambah 54."
+      "hint": "Pilihan yang benar harus lebih besar dari 308 dengan jarak yang sama seperti 92 ke 146, bukan sekadar lebih besar sedikit.",
+      "explanation": "Setiap suku bertambah 54, jadi 308 + 54 = 362."
     },
     {
       "id": "LOGIC-0051",
@@ -1175,7 +1225,8 @@
       "aliases": [
         "322"
       ],
-      "explanation": "Setiap suku bertambah 32."
+      "hint": "Trik cepatnya adalah membandingkan 290 dengan 258, bukan menebak dari besar 290 saja, karena selisih terakhir itu yang berulang.",
+      "explanation": "Setiap suku bertambah 32, jadi 290 + 32 = 322."
     },
     {
       "id": "LOGIC-0052",
@@ -1198,7 +1249,8 @@
       "aliases": [
         "368"
       ],
-      "explanation": "Setiap suku bertambah 36."
+      "hint": "Selisih antar suku tidak pernah berubah di deret ini, jadi ukur sekali dari 296 ke 332 lalu gunakan lagi untuk langkah berikutnya.",
+      "explanation": "Setiap suku bertambah 36, jadi 332 + 36 = 368."
     },
     {
       "id": "LOGIC-0053",
@@ -1221,7 +1273,8 @@
       "aliases": [
         "36"
       ],
-      "explanation": "Setiap suku berkurang 10."
+      "hint": "Jangan cari pola perkalian di sini, karena jarak 86 ke 76 sama persis dengan jarak 76 ke 66, jadi teruskan jarak itu dari 46.",
+      "explanation": "Setiap suku berkurang 10, jadi 46 - 10 = 36."
     },
     {
       "id": "LOGIC-0054",
@@ -1244,7 +1297,8 @@
       "aliases": [
         "279"
       ],
-      "explanation": "Setiap suku bertambah 53."
+      "hint": "Coba hitung selisih 67 dengan 14, lalu cek apakah selisih yang sama muncul lagi dari 67 ke 120 sebelum melangkah dari 226.",
+      "explanation": "Setiap suku bertambah 53, jadi 226 + 53 = 279."
     },
     {
       "id": "LOGIC-0055",
@@ -1267,7 +1321,8 @@
       "aliases": [
         "91"
       ],
-      "explanation": "Setiap suku bertambah 4."
+      "hint": "Kalau kamu menulis selisih di sela-sela 71, 75, 79, 83, dan 87, semuanya akan terlihat sama dan langkah berikutnya tinggal meniru.",
+      "explanation": "Setiap suku bertambah 4, jadi 87 + 4 = 91."
     },
     {
       "id": "LOGIC-0056",
@@ -1290,7 +1345,8 @@
       "aliases": [
         "180"
       ],
-      "explanation": "Setiap suku bertambah 10."
+      "hint": "Anggap deret ini tangga dengan anak tangga sama lebar: ukur jarak 130 ke 140, kemudian pakai jarak itu sekali lagi sesudah 170.",
+      "explanation": "Setiap suku bertambah 10, jadi 170 + 10 = 180."
     },
     {
       "id": "LOGIC-0057",
@@ -1313,7 +1369,8 @@
       "aliases": [
         "356"
       ],
-      "explanation": "Setiap suku bertambah 37."
+      "hint": "Cek pasangan mana pun, misalnya 208 ke 245, dan kamu akan menemukan jarak yang sama seperti pasangan lainnya sebelum 319.",
+      "explanation": "Setiap suku bertambah 37, jadi 319 + 37 = 356."
     },
     {
       "id": "LOGIC-0058",
@@ -1336,7 +1393,8 @@
       "aliases": [
         "27"
       ],
-      "explanation": "Setiap suku berkurang 3."
+      "hint": "Dari 33 ke 30 perubahannya 3, dan deret aritmetika tidak mengganti langkah di tengah jalan.",
+      "explanation": "Setiap suku berkurang 3, jadi 30 - 3 = 27."
     },
     {
       "id": "LOGIC-0059",
@@ -1359,7 +1417,8 @@
       "aliases": [
         "159"
       ],
-      "explanation": "Setiap suku bertambah 15."
+      "hint": "Suku tengah 114 membagi deret jadi dua jarak yang sama, tanda pola langkah tetap yang bisa kamu teruskan dari 144.",
+      "explanation": "Setiap suku bertambah 15, jadi 144 + 15 = 159."
     },
     {
       "id": "LOGIC-0060",
@@ -1382,7 +1441,8 @@
       "aliases": [
         "55"
       ],
-      "explanation": "Setiap suku berkurang 18."
+      "hint": "Kalau 91 bisa sampai ke 73 dengan perubahan 18, maka satu langkah lagi dengan perubahan yang sama adalah jalan keluarnya.",
+      "explanation": "Setiap suku berkurang 18, jadi 73 - 18 = 55."
     },
     {
       "id": "LOGIC-0061",
@@ -1405,7 +1465,8 @@
       "aliases": [
         "166"
       ],
-      "explanation": "Setiap suku bertambah 12."
+      "hint": "Perhatikan lompatan tetap dari 106 ke 118: deret ini bertambah 12 setiap suku, jadi terapkan langkah yang sama pada 154.",
+      "explanation": "Setiap suku bertambah 12, jadi 154 + 12 = 166."
     },
     {
       "id": "LOGIC-0062",
@@ -1428,7 +1489,8 @@
       "aliases": [
         "351"
       ],
-      "explanation": "Setiap suku bertambah 58."
+      "hint": "Pecah langkah 58 jadi puluhan dan satuan supaya gampang menerapkannya pada 293 tanpa salah hitung, dengan arah yang sama seperti 61 ke 119.",
+      "explanation": "Setiap suku bertambah 58, jadi 293 + 58 = 351."
     },
     {
       "id": "LOGIC-0063",
@@ -1451,7 +1513,8 @@
       "aliases": [
         "171"
       ],
-      "explanation": "Setiap suku bertambah 13."
+      "hint": "Kalau kamu menulis selisih di sela-sela 106, 119, 132, 145, dan 158, semuanya akan terlihat sama dan langkah berikutnya tinggal meniru.",
+      "explanation": "Setiap suku bertambah 13, jadi 158 + 13 = 171."
     },
     {
       "id": "LOGIC-0064",
@@ -1474,7 +1537,8 @@
       "aliases": [
         "289"
       ],
-      "explanation": "Setiap suku bertambah 51."
+      "hint": "Coba tandai posisi 34 dan 85 di garis bilangan, lalu geser sejauh itu lagi dari 238 ke arah yang sama.",
+      "explanation": "Setiap suku bertambah 51, jadi 238 + 51 = 289."
     },
     {
       "id": "LOGIC-0065",
@@ -1497,7 +1561,8 @@
       "aliases": [
         "93"
       ],
-      "explanation": "Setiap suku berkurang 9."
+      "hint": "Kuncinya ada di perubahan berulang sebesar 9 yang terlihat sejak 138 menuju 129, jadi lanjutkan perubahan itu dari 102.",
+      "explanation": "Setiap suku berkurang 9, jadi 102 - 9 = 93."
     },
     {
       "id": "LOGIC-0066",
@@ -1520,7 +1585,8 @@
       "aliases": [
         "84"
       ],
-      "explanation": "Setiap suku berkurang 18."
+      "hint": "Hitung mundur polanya: setiap suku sebelumnya berbeda 18 dari suku sesudahnya, jadi suku sesudah 102 mengikuti aturan yang sama.",
+      "explanation": "Setiap suku berkurang 18, jadi 102 - 18 = 84."
     },
     {
       "id": "LOGIC-0067",
@@ -1543,7 +1609,8 @@
       "aliases": [
         "319"
       ],
-      "explanation": "Setiap suku bertambah 37."
+      "hint": "Mulai dari ujung belakang: jarak 245 ke 282 adalah petunjuk langsung untuk langkah berikutnya, sama seperti jarak 134 ke 171.",
+      "explanation": "Setiap suku bertambah 37, jadi 282 + 37 = 319."
     },
     {
       "id": "LOGIC-0068",
@@ -1566,7 +1633,8 @@
       "aliases": [
         "25"
       ],
-      "explanation": "Setiap suku bertambah 1."
+      "hint": "Langkahnya kecil dan rapat, hanya 1 tiap suku dari 20 ke 21 dan seterusnya, jadi lanjutkan ritme pelan itu dari 24.",
+      "explanation": "Setiap suku bertambah 1, jadi 24 + 1 = 25."
     },
     {
       "id": "LOGIC-0069",
@@ -1589,7 +1657,8 @@
       "aliases": [
         "395"
       ],
-      "explanation": "Setiap suku bertambah 44."
+      "hint": "Jangan cari pola perkalian di sini, karena jarak 175 ke 219 sama persis dengan jarak 219 ke 263, jadi teruskan jarak itu dari 351.",
+      "explanation": "Setiap suku bertambah 44, jadi 351 + 44 = 395."
     },
     {
       "id": "LOGIC-0070",
@@ -1612,7 +1681,8 @@
       "aliases": [
         "264"
       ],
-      "explanation": "Setiap suku bertambah 36."
+      "hint": "Kalau 192 bisa sampai ke 228 dengan perubahan 36, maka satu langkah lagi dengan perubahan yang sama adalah jalan keluarnya.",
+      "explanation": "Setiap suku bertambah 36, jadi 228 + 36 = 264."
     },
     {
       "id": "LOGIC-0071",
@@ -1635,7 +1705,8 @@
       "aliases": [
         "341"
       ],
-      "explanation": "Setiap suku bertambah 38."
+      "hint": "Pecah langkah 38 jadi puluhan dan satuan supaya gampang menerapkannya pada 303 tanpa salah hitung, dengan arah yang sama seperti 151 ke 189.",
+      "explanation": "Setiap suku bertambah 38, jadi 303 + 38 = 341."
     },
     {
       "id": "LOGIC-0072",
@@ -1658,7 +1729,8 @@
       "aliases": [
         "76"
       ],
-      "explanation": "Setiap suku berkurang 23."
+      "hint": "Cek pasangan mana pun, misalnya 168 ke 145, dan kamu akan menemukan jarak yang sama seperti pasangan lainnya sebelum 99.",
+      "explanation": "Setiap suku berkurang 23, jadi 99 - 23 = 76."
     },
     {
       "id": "LOGIC-0073",
@@ -1681,7 +1753,8 @@
       "aliases": [
         "43"
       ],
-      "explanation": "Setiap suku berkurang 5."
+      "hint": "Kalau kamu menulis selisih di sela-sela 68, 63, 58, 53, dan 48, semuanya akan terlihat sama dan langkah berikutnya tinggal meniru.",
+      "explanation": "Setiap suku berkurang 5, jadi 48 - 5 = 43."
     },
     {
       "id": "LOGIC-0074",
@@ -1704,7 +1777,8 @@
       "aliases": [
         "295"
       ],
-      "explanation": "Setiap suku bertambah 43."
+      "hint": "Petunjuknya bukan di suku terbesar atau terkecil, melainkan di jarak sama antara 166 dan 209 yang juga harus muncul sesudah 252.",
+      "explanation": "Setiap suku bertambah 43, jadi 252 + 43 = 295."
     },
     {
       "id": "LOGIC-0075",
@@ -1727,7 +1801,8 @@
       "aliases": [
         "275"
       ],
-      "explanation": "Setiap suku bertambah 27."
+      "hint": "Arahnya jelas ke atas terus dari 140 sampai 248, jadi buang pilihan yang berbalik arah dan cari yang berjarak sama seperti langkah-langkah sebelumnya.",
+      "explanation": "Setiap suku bertambah 27, jadi 248 + 27 = 275."
     },
     {
       "id": "LOGIC-0076",
@@ -1750,7 +1825,8 @@
       "aliases": [
         "199"
       ],
-      "explanation": "Setiap suku bertambah 11."
+      "hint": "Bayangkan garis bilangan: titik-titik 144, 155, dan 166 berjarak sama, jadi titik berikutnya sesudah 188 juga berjarak sama.",
+      "explanation": "Setiap suku bertambah 11, jadi 188 + 11 = 199."
     },
     {
       "id": "LOGIC-0077",
@@ -1773,7 +1849,8 @@
       "aliases": [
         "197"
       ],
-      "explanation": "Setiap suku bertambah 17."
+      "hint": "Langkah ganjil membuat ganjil dan genapnya bergantian, jadi sesudah 180 yang genap akan datang suku ganjil dengan jarak yang sama seperti 112 ke 129.",
+      "explanation": "Setiap suku bertambah 17, jadi 180 + 17 = 197."
     },
     {
       "id": "LOGIC-0078",
@@ -1796,7 +1873,8 @@
       "aliases": [
         "263"
       ],
-      "explanation": "Setiap suku bertambah 28."
+      "hint": "Fokus pada dua suku pertama, 123 dan 151, karena selisih tetap di sanalah yang menentukan langkah sesudah 235.",
+      "explanation": "Setiap suku bertambah 28, jadi 235 + 28 = 263."
     },
     {
       "id": "LOGIC-0079",
@@ -1819,7 +1897,8 @@
       "aliases": [
         "46"
       ],
-      "explanation": "Setiap suku berkurang 2."
+      "hint": "Satu-satunya operasi yang perlu diulang adalah kurang 2, persis seperti yang mengubah 56 menjadi 54, kali ini pada 48.",
+      "explanation": "Setiap suku berkurang 2, jadi 48 - 2 = 46."
     },
     {
       "id": "LOGIC-0080",
@@ -1842,7 +1921,8 @@
       "aliases": [
         "41"
       ],
-      "explanation": "Setiap suku berkurang 12."
+      "hint": "Selisih antar suku tidak pernah berubah di deret ini, jadi ukur sekali dari 65 ke 53 lalu gunakan lagi untuk langkah berikutnya.",
+      "explanation": "Setiap suku berkurang 12, jadi 53 - 12 = 41."
     },
     {
       "id": "LOGIC-0081",
@@ -1865,7 +1945,8 @@
       "aliases": [
         "215"
       ],
-      "explanation": "Setiap suku bertambah 42."
+      "hint": "Coba hitung selisih 47 dengan 5, lalu cek apakah selisih yang sama muncul lagi dari 47 ke 89 sebelum melangkah dari 173.",
+      "explanation": "Setiap suku bertambah 42, jadi 173 + 42 = 215."
     },
     {
       "id": "LOGIC-0082",
@@ -1888,7 +1969,8 @@
       "aliases": [
         "135"
       ],
-      "explanation": "Setiap suku bertambah 24."
+      "hint": "Petunjuknya bukan di suku terbesar atau terkecil, melainkan di jarak sama antara 63 dan 87 yang juga harus muncul sesudah 111.",
+      "explanation": "Setiap suku bertambah 24, jadi 111 + 24 = 135."
     },
     {
       "id": "LOGIC-0083",
@@ -1911,7 +1993,8 @@
       "aliases": [
         "186"
       ],
-      "explanation": "Setiap suku bertambah 17."
+      "hint": "Perhatikan ritmenya dari 101 ke 118 ke 135: ritme jarak yang sama itulah yang diteruskan sesudah 169.",
+      "explanation": "Setiap suku bertambah 17, jadi 169 + 17 = 186."
     },
     {
       "id": "LOGIC-0084",
@@ -1934,7 +2017,8 @@
       "aliases": [
         "201"
       ],
-      "explanation": "Setiap suku bertambah 34."
+      "hint": "Karena langkahnya genap, paritasnya tidak berubah: suku sesudah 167 tetap ganjil seperti semua suku sebelumnya, dan jaraknya sama dengan jarak 31 ke 65.",
+      "explanation": "Setiap suku bertambah 34, jadi 167 + 34 = 201."
     },
     {
       "id": "LOGIC-0085",
@@ -1957,7 +2041,8 @@
       "aliases": [
         "-8"
       ],
-      "explanation": "Setiap suku berkurang 9."
+      "hint": "Deretnya terus turun melewati 1 yang sudah dekat nol, jadi jangan berhenti di bilangan positif dan pakai pengurangan yang sama seperti dari 37 ke 28.",
+      "explanation": "Setiap suku berkurang 9, jadi 1 - 9 = -8."
     },
     {
       "id": "LOGIC-0086",
@@ -1980,7 +2065,8 @@
       "aliases": [
         "122"
       ],
-      "explanation": "Setiap suku berkurang 9."
+      "hint": "Langkah tetap sebesar 9 sudah berulang di setiap pasangan suku, jadi terapkan sekali lagi sesudah 131.",
+      "explanation": "Setiap suku berkurang 9, jadi 131 - 9 = 122."
     },
     {
       "id": "LOGIC-0087",
@@ -2003,7 +2089,8 @@
       "aliases": [
         "118"
       ],
-      "explanation": "Setiap suku bertambah 20."
+      "hint": "Semua suku yang terlihat adalah kelipatan 2, jadi suku berikutnya pun harus tetap di keluarga kelipatan itu sesudah 98 dengan jarak yang sama seperti 18 ke 38.",
+      "explanation": "Setiap suku bertambah 20, jadi 98 + 20 = 118."
     },
     {
       "id": "LOGIC-0088",
@@ -2026,7 +2113,8 @@
       "aliases": [
         "162"
       ],
-      "explanation": "Setiap suku berkurang 3."
+      "hint": "Pilihan yang benar harus lebih kecil dari 165 dengan jarak yang sama seperti 177 ke 174, bukan sekadar lebih kecil sedikit.",
+      "explanation": "Setiap suku berkurang 3, jadi 165 - 3 = 162."
     },
     {
       "id": "LOGIC-0089",
@@ -2049,7 +2137,8 @@
       "aliases": [
         "296"
       ],
-      "explanation": "Setiap suku bertambah 40."
+      "hint": "Suku tengah 176 membagi deret jadi dua jarak yang sama, tanda pola langkah tetap yang bisa kamu teruskan dari 256.",
+      "explanation": "Setiap suku bertambah 40, jadi 256 + 40 = 296."
     },
     {
       "id": "LOGIC-0090",
@@ -2072,7 +2161,8 @@
       "aliases": [
         "136"
       ],
-      "explanation": "Setiap suku bertambah 19."
+      "hint": "Fokus pada dua suku pertama, 41 dan 60, karena selisih tetap di sanalah yang menentukan langkah sesudah 117.",
+      "explanation": "Setiap suku bertambah 19, jadi 117 + 19 = 136."
     },
     {
       "id": "LOGIC-0091",
@@ -2095,7 +2185,8 @@
       "aliases": [
         "43"
       ],
-      "explanation": "Setiap suku berkurang 30."
+      "hint": "Urutkan jaraknya, bukan angkanya: satu jarak tetap dari 193 ke 163 mengendalikan seluruh deret sampai sesudah 73.",
+      "explanation": "Setiap suku berkurang 30, jadi 73 - 30 = 43."
     },
     {
       "id": "LOGIC-0092",
@@ -2118,7 +2209,8 @@
       "aliases": [
         "362"
       ],
-      "explanation": "Setiap suku bertambah 49."
+      "hint": "Lihat digit satuannya saja dulu: pola satuannya bergeser 9 setiap langkah ke atas, dan itu bisa mengecek pilihanmu sesudah 313.",
+      "explanation": "Setiap suku bertambah 49, jadi 313 + 49 = 362."
     },
     {
       "id": "LOGIC-0093",
@@ -2141,7 +2233,8 @@
       "aliases": [
         "235"
       ],
-      "explanation": "Setiap suku bertambah 20."
+      "hint": "Langkah tetap sebesar 20 sudah berulang di setiap pasangan suku, jadi terapkan sekali lagi sesudah 215.",
+      "explanation": "Setiap suku bertambah 20, jadi 215 + 20 = 235."
     },
     {
       "id": "LOGIC-0094",
@@ -2164,7 +2257,8 @@
       "aliases": [
         "312"
       ],
-      "explanation": "Setiap suku bertambah 43."
+      "hint": "Satu-satunya operasi yang perlu diulang adalah tambah 43, persis seperti yang mengubah 97 menjadi 140, kali ini pada 269.",
+      "explanation": "Setiap suku bertambah 43, jadi 269 + 43 = 312."
     },
     {
       "id": "LOGIC-0095",
@@ -2187,7 +2281,8 @@
       "aliases": [
         "470"
       ],
-      "explanation": "Setiap suku bertambah 58."
+      "hint": "Dari 354 ke 412 perubahannya 58, dan deret aritmetika tidak mengganti langkah di tengah jalan.",
+      "explanation": "Setiap suku bertambah 58, jadi 412 + 58 = 470."
     },
     {
       "id": "LOGIC-0096",
@@ -2210,7 +2305,8 @@
       "aliases": [
         "58"
       ],
-      "explanation": "Setiap suku berkurang 3."
+      "hint": "Hitung mundur polanya: setiap suku sebelumnya berbeda 3 dari suku sesudahnya, jadi suku sesudah 61 mengikuti aturan yang sama.",
+      "explanation": "Setiap suku berkurang 3, jadi 61 - 3 = 58."
     },
     {
       "id": "LOGIC-0097",
@@ -2233,7 +2329,8 @@
       "aliases": [
         "417"
       ],
-      "explanation": "Setiap suku bertambah 58."
+      "hint": "Anggap deret ini tangga dengan anak tangga sama lebar: ukur jarak 127 ke 185, kemudian pakai jarak itu sekali lagi sesudah 359.",
+      "explanation": "Setiap suku bertambah 58, jadi 359 + 58 = 417."
     },
     {
       "id": "LOGIC-0098",
@@ -2256,7 +2353,8 @@
       "aliases": [
         "246"
       ],
-      "explanation": "Setiap suku bertambah 40."
+      "hint": "Jangan terkecoh lompatan besarnya: dari 46 ke 86 jaraknya 40, dan lompatan sebesar itu pula yang terjadi sesudah 206.",
+      "explanation": "Setiap suku bertambah 40, jadi 206 + 40 = 246."
     },
     {
       "id": "LOGIC-0099",
@@ -2279,7 +2377,8 @@
       "aliases": [
         "307"
       ],
-      "explanation": "Setiap suku bertambah 47."
+      "hint": "Jangan cari pola perkalian di sini, karena jarak 72 ke 119 sama persis dengan jarak 119 ke 166, jadi teruskan jarak itu dari 260.",
+      "explanation": "Setiap suku bertambah 47, jadi 260 + 47 = 307."
     },
     {
       "id": "LOGIC-0100",
@@ -2302,7 +2401,8 @@
       "aliases": [
         "191"
       ],
-      "explanation": "Setiap suku bertambah 31."
+      "hint": "Urutkan jaraknya, bukan angkanya: satu jarak tetap dari 36 ke 67 mengendalikan seluruh deret sampai sesudah 160.",
+      "explanation": "Setiap suku bertambah 31, jadi 160 + 31 = 191."
     },
     {
       "id": "LOGIC-0101",
@@ -2325,7 +2425,8 @@
       "aliases": [
         "71"
       ],
-      "explanation": "Setiap suku bertambah 7."
+      "hint": "Angka-angkanya memang terlihat acak, tetapi selisih 36 dan 43 adalah jarak tetap yang juga memisahkan 57 dan 64.",
+      "explanation": "Setiap suku bertambah 7, jadi 64 + 7 = 71."
     },
     {
       "id": "LOGIC-0102",
@@ -2348,7 +2449,8 @@
       "aliases": [
         "10"
       ],
-      "explanation": "Setiap suku berkurang 5."
+      "hint": "Cek pasangan mana pun, misalnya 30 ke 25, dan kamu akan menemukan jarak yang sama seperti pasangan lainnya sebelum 15.",
+      "explanation": "Setiap suku berkurang 5, jadi 15 - 5 = 10."
     },
     {
       "id": "LOGIC-0103",
@@ -2371,7 +2473,8 @@
       "aliases": [
         "274"
       ],
-      "explanation": "Setiap suku bertambah 21."
+      "hint": "Mulai dari ujung belakang: jarak 232 ke 253 adalah petunjuk langsung untuk langkah berikutnya, sama seperti jarak 169 ke 190.",
+      "explanation": "Setiap suku bertambah 21, jadi 253 + 21 = 274."
     },
     {
       "id": "LOGIC-0104",
@@ -2394,7 +2497,8 @@
       "aliases": [
         "48"
       ],
-      "explanation": "Setiap suku bertambah 8."
+      "hint": "Karena langkahnya genap, paritasnya tidak berubah: suku sesudah 40 tetap genap seperti semua suku sebelumnya, dan jaraknya sama dengan jarak 8 ke 16.",
+      "explanation": "Setiap suku bertambah 8, jadi 40 + 8 = 48."
     },
     {
       "id": "LOGIC-0105",
@@ -2417,7 +2521,8 @@
       "aliases": [
         "375"
       ],
-      "explanation": "Setiap suku bertambah 46."
+      "hint": "Trik cepatnya adalah membandingkan 329 dengan 283, bukan menebak dari besar 329 saja, karena selisih terakhir itu yang berulang.",
+      "explanation": "Setiap suku bertambah 46, jadi 329 + 46 = 375."
     },
     {
       "id": "LOGIC-0106",
@@ -2440,7 +2545,8 @@
       "aliases": [
         "180"
       ],
-      "explanation": "Setiap suku bertambah 33."
+      "hint": "Selisih antar suku tidak pernah berubah di deret ini, jadi ukur sekali dari 114 ke 147 lalu gunakan lagi untuk langkah berikutnya.",
+      "explanation": "Setiap suku bertambah 33, jadi 147 + 33 = 180."
     },
     {
       "id": "LOGIC-0107",
@@ -2463,7 +2569,8 @@
       "aliases": [
         "90"
       ],
-      "explanation": "Setiap suku berkurang 17."
+      "hint": "Petunjuknya bukan di suku terbesar atau terkecil, melainkan di jarak sama antara 141 dan 124 yang juga harus muncul sesudah 107.",
+      "explanation": "Setiap suku berkurang 17, jadi 107 - 17 = 90."
     },
     {
       "id": "LOGIC-0108",
@@ -2486,7 +2593,8 @@
       "aliases": [
         "130"
       ],
-      "explanation": "Setiap suku berkurang 6."
+      "hint": "Kalau kamu menulis selisih di sela-sela 160, 154, 148, 142, dan 136, semuanya akan terlihat sama dan langkah berikutnya tinggal meniru.",
+      "explanation": "Setiap suku berkurang 6, jadi 136 - 6 = 130."
     },
     {
       "id": "LOGIC-0109",
@@ -2509,7 +2617,8 @@
       "aliases": [
         "30"
       ],
-      "explanation": "Setiap suku berkurang 24."
+      "hint": "Anggap deret ini tangga dengan anak tangga sama lebar: ukur jarak 150 ke 126, kemudian pakai jarak itu sekali lagi sesudah 54.",
+      "explanation": "Setiap suku berkurang 24, jadi 54 - 24 = 30."
     },
     {
       "id": "LOGIC-0110",
@@ -2532,7 +2641,8 @@
       "aliases": [
         "339"
       ],
-      "explanation": "Setiap suku bertambah 52."
+      "hint": "Angka-angkanya memang terlihat acak, tetapi selisih 79 dan 131 adalah jarak tetap yang juga memisahkan 235 dan 287.",
+      "explanation": "Setiap suku bertambah 52, jadi 287 + 52 = 339."
     },
     {
       "id": "LOGIC-0111",
@@ -2555,7 +2665,8 @@
       "aliases": [
         "232"
       ],
-      "explanation": "Setiap suku bertambah 29."
+      "hint": "Perhatikan lompatan tetap dari 87 ke 116: deret ini bertambah 29 setiap suku, jadi terapkan langkah yang sama pada 203.",
+      "explanation": "Setiap suku bertambah 29, jadi 203 + 29 = 232."
     },
     {
       "id": "LOGIC-0112",
@@ -2578,7 +2689,8 @@
       "aliases": [
         "330"
       ],
-      "explanation": "Setiap suku bertambah 26."
+      "hint": "Coba hitung selisih 226 dengan 200, lalu cek apakah selisih yang sama muncul lagi dari 226 ke 252 sebelum melangkah dari 304.",
+      "explanation": "Setiap suku bertambah 26, jadi 304 + 26 = 330."
     },
     {
       "id": "LOGIC-0113",
@@ -2601,7 +2713,8 @@
       "aliases": [
         "7"
       ],
-      "explanation": "Setiap suku berkurang 19."
+      "hint": "Cek pasangan mana pun, misalnya 83 ke 64, dan kamu akan menemukan jarak yang sama seperti pasangan lainnya sebelum 26.",
+      "explanation": "Setiap suku berkurang 19, jadi 26 - 19 = 7."
     },
     {
       "id": "LOGIC-0114",
@@ -2624,7 +2737,8 @@
       "aliases": [
         "146"
       ],
-      "explanation": "Setiap suku berkurang 9."
+      "hint": "Deret ini berkurang 9 demi 9, jadi dari 155 pun geraknya tetap 9 ke arah yang sama.",
+      "explanation": "Setiap suku berkurang 9, jadi 155 - 9 = 146."
     },
     {
       "id": "LOGIC-0115",
@@ -2647,7 +2761,8 @@
       "aliases": [
         "340"
       ],
-      "explanation": "Setiap suku bertambah 49."
+      "hint": "Kalau kamu menulis selisih di sela-sela 95, 144, 193, 242, dan 291, semuanya akan terlihat sama dan langkah berikutnya tinggal meniru.",
+      "explanation": "Setiap suku bertambah 49, jadi 291 + 49 = 340."
     },
     {
       "id": "LOGIC-0116",
@@ -2670,7 +2785,8 @@
       "aliases": [
         "161"
       ],
-      "explanation": "Setiap suku bertambah 25."
+      "hint": "Selisih antar suku tidak pernah berubah di deret ini, jadi ukur sekali dari 111 ke 136 lalu gunakan lagi untuk langkah berikutnya.",
+      "explanation": "Setiap suku bertambah 25, jadi 136 + 25 = 161."
     },
     {
       "id": "LOGIC-0117",
@@ -2693,7 +2809,8 @@
       "aliases": [
         "233"
       ],
-      "explanation": "Setiap suku bertambah 37."
+      "hint": "Hitung mundur polanya: setiap suku sebelumnya berbeda 37 dari suku sesudahnya, jadi suku sesudah 196 mengikuti aturan yang sama.",
+      "explanation": "Setiap suku bertambah 37, jadi 196 + 37 = 233."
     },
     {
       "id": "LOGIC-0118",
@@ -2716,7 +2833,8 @@
       "aliases": [
         "338"
       ],
-      "explanation": "Setiap suku bertambah 32."
+      "hint": "Dari 274 ke 306 perubahannya 32, dan deret aritmetika tidak mengganti langkah di tengah jalan.",
+      "explanation": "Setiap suku bertambah 32, jadi 306 + 32 = 338."
     },
     {
       "id": "LOGIC-0119",
@@ -2739,7 +2857,8 @@
       "aliases": [
         "426"
       ],
-      "explanation": "Setiap suku bertambah 58."
+      "hint": "Kuncinya ada di perubahan berulang sebesar 58 yang terlihat sejak 136 menuju 194, jadi lanjutkan perubahan itu dari 368.",
+      "explanation": "Setiap suku bertambah 58, jadi 368 + 58 = 426."
     },
     {
       "id": "LOGIC-0120",
@@ -2762,7 +2881,8 @@
       "aliases": [
         "126"
       ],
-      "explanation": "Setiap suku berkurang 12."
+      "hint": "Suku tengah 162 membagi deret jadi dua jarak yang sama, tanda pola langkah tetap yang bisa kamu teruskan dari 138.",
+      "explanation": "Setiap suku berkurang 12, jadi 138 - 12 = 126."
     },
     {
       "id": "LOGIC-0121",
@@ -2785,7 +2905,8 @@
       "aliases": [
         "-20"
       ],
-      "explanation": "Setiap suku berkurang 23."
+      "hint": "Fokus pada dua suku pertama, 95 dan 72, karena selisih tetap di sanalah yang menentukan langkah sesudah 3.",
+      "explanation": "Setiap suku berkurang 23, jadi 3 - 23 = -20."
     },
     {
       "id": "LOGIC-0122",
@@ -2808,7 +2929,8 @@
       "aliases": [
         "151"
       ],
-      "explanation": "Setiap suku berkurang 3."
+      "hint": "Coba hitung selisih 163 dengan 166, lalu cek apakah selisih yang sama muncul lagi dari 163 ke 160 sebelum melangkah dari 154.",
+      "explanation": "Setiap suku berkurang 3, jadi 154 - 3 = 151."
     },
     {
       "id": "LOGIC-0123",
@@ -2831,7 +2953,8 @@
       "aliases": [
         "155"
       ],
-      "explanation": "Setiap suku bertambah 30."
+      "hint": "Trik cepatnya adalah membandingkan 125 dengan 95, bukan menebak dari besar 125 saja, karena selisih terakhir itu yang berulang.",
+      "explanation": "Setiap suku bertambah 30, jadi 125 + 30 = 155."
     },
     {
       "id": "LOGIC-0124",
@@ -2854,7 +2977,8 @@
       "aliases": [
         "350"
       ],
-      "explanation": "Setiap suku bertambah 34."
+      "hint": "Kalau 282 bisa sampai ke 316 dengan perubahan 34, maka satu langkah lagi dengan perubahan yang sama adalah jalan keluarnya.",
+      "explanation": "Setiap suku bertambah 34, jadi 316 + 34 = 350."
     },
     {
       "id": "LOGIC-0125",
@@ -2877,7 +3001,8 @@
       "aliases": [
         "137"
       ],
-      "explanation": "Setiap suku bertambah 17."
+      "hint": "Kalau kamu menulis selisih di sela-sela 52, 69, 86, 103, dan 120, semuanya akan terlihat sama dan langkah berikutnya tinggal meniru.",
+      "explanation": "Setiap suku bertambah 17, jadi 120 + 17 = 137."
     },
     {
       "id": "LOGIC-0126",
@@ -2900,7 +3025,8 @@
       "aliases": [
         "-5"
       ],
-      "explanation": "Setiap suku berkurang 11."
+      "hint": "Perhatikan ritmenya dari 50 ke 39 ke 28: ritme jarak yang sama itulah yang diteruskan sesudah 6.",
+      "explanation": "Setiap suku berkurang 11, jadi 6 - 11 = -5."
     },
     {
       "id": "LOGIC-0127",
@@ -2923,7 +3049,8 @@
       "aliases": [
         "217"
       ],
-      "explanation": "Setiap suku bertambah 15."
+      "hint": "Suku tengah 172 membagi deret jadi dua jarak yang sama, tanda pola langkah tetap yang bisa kamu teruskan dari 202.",
+      "explanation": "Setiap suku bertambah 15, jadi 202 + 15 = 217."
     },
     {
       "id": "LOGIC-0128",
@@ -2946,7 +3073,8 @@
       "aliases": [
         "11"
       ],
-      "explanation": "Setiap suku berkurang 22."
+      "hint": "Perhatikan lompatan tetap dari 121 ke 99: deret ini berkurang 22 setiap suku, jadi terapkan langkah yang sama pada 33.",
+      "explanation": "Setiap suku berkurang 22, jadi 33 - 22 = 11."
     },
     {
       "id": "LOGIC-0129",
@@ -2969,7 +3097,8 @@
       "aliases": [
         "114"
       ],
-      "explanation": "Setiap suku bertambah 12."
+      "hint": "Petunjuknya bukan di suku terbesar atau terkecil, melainkan di jarak sama antara 78 dan 90 yang juga harus muncul sesudah 102.",
+      "explanation": "Setiap suku bertambah 12, jadi 102 + 12 = 114."
     },
     {
       "id": "LOGIC-0130",
@@ -2992,7 +3121,8 @@
       "aliases": [
         "2"
       ],
-      "explanation": "Setiap suku berkurang 28."
+      "hint": "Trik cepatnya adalah membandingkan 30 dengan 58, bukan menebak dari besar 30 saja, karena selisih terakhir itu yang berulang.",
+      "explanation": "Setiap suku berkurang 28, jadi 30 - 28 = 2."
     },
     {
       "id": "LOGIC-0131",
@@ -3015,7 +3145,8 @@
       "aliases": [
         "178"
       ],
-      "explanation": "Setiap suku bertambah 7."
+      "hint": "Pilihan yang benar harus lebih besar dari 171 dengan jarak yang sama seperti 143 ke 150, bukan sekadar lebih besar sedikit.",
+      "explanation": "Setiap suku bertambah 7, jadi 171 + 7 = 178."
     },
     {
       "id": "LOGIC-0132",
@@ -3038,7 +3169,8 @@
       "aliases": [
         "175"
       ],
-      "explanation": "Setiap suku bertambah 3."
+      "hint": "Deret ini bertambah 3 demi 3, jadi dari 172 pun geraknya tetap 3 ke arah yang sama.",
+      "explanation": "Setiap suku bertambah 3, jadi 172 + 3 = 175."
     },
     {
       "id": "LOGIC-0133",
@@ -3061,7 +3193,8 @@
       "aliases": [
         "295"
       ],
-      "explanation": "Setiap suku bertambah 35."
+      "hint": "Fokus pada dua suku pertama, 120 dan 155, karena selisih tetap di sanalah yang menentukan langkah sesudah 260.",
+      "explanation": "Setiap suku bertambah 35, jadi 260 + 35 = 295."
     },
     {
       "id": "LOGIC-0134",
@@ -3084,7 +3217,8 @@
       "aliases": [
         "102"
       ],
-      "explanation": "Setiap suku bertambah 13."
+      "hint": "Perhatikan ritmenya dari 37 ke 50 ke 63: ritme jarak yang sama itulah yang diteruskan sesudah 89.",
+      "explanation": "Setiap suku bertambah 13, jadi 89 + 13 = 102."
     },
     {
       "id": "LOGIC-0135",
@@ -3107,7 +3241,8 @@
       "aliases": [
         "112"
       ],
-      "explanation": "Setiap suku berkurang 12."
+      "hint": "Satu-satunya operasi yang perlu diulang adalah kurang 12, persis seperti yang mengubah 172 menjadi 160, kali ini pada 124.",
+      "explanation": "Setiap suku berkurang 12, jadi 124 - 12 = 112."
     },
     {
       "id": "LOGIC-0136",
@@ -3130,7 +3265,8 @@
       "aliases": [
         "271"
       ],
-      "explanation": "Setiap suku bertambah 15."
+      "hint": "Bayangkan garis bilangan: titik-titik 196, 211, dan 226 berjarak sama, jadi titik berikutnya sesudah 256 juga berjarak sama.",
+      "explanation": "Setiap suku bertambah 15, jadi 256 + 15 = 271."
     },
     {
       "id": "LOGIC-0137",
@@ -3153,7 +3289,8 @@
       "aliases": [
         "59"
       ],
-      "explanation": "Setiap suku berkurang 9."
+      "hint": "Selisih antar suku tidak pernah berubah di deret ini, jadi ukur sekali dari 77 ke 68 lalu gunakan lagi untuk langkah berikutnya.",
+      "explanation": "Setiap suku berkurang 9, jadi 68 - 9 = 59."
     },
     {
       "id": "LOGIC-0138",
@@ -3176,7 +3313,8 @@
       "aliases": [
         "416"
       ],
-      "explanation": "Setiap suku bertambah 58."
+      "hint": "Karena langkahnya genap, paritasnya tidak berubah: suku sesudah 358 tetap genap seperti semua suku sebelumnya, dan jaraknya sama dengan jarak 126 ke 184.",
+      "explanation": "Setiap suku bertambah 58, jadi 358 + 58 = 416."
     },
     {
       "id": "LOGIC-0139",
@@ -3199,7 +3337,8 @@
       "aliases": [
         "414"
       ],
-      "explanation": "Setiap suku bertambah 48."
+      "hint": "Semua suku yang terlihat adalah kelipatan 6, jadi suku berikutnya pun harus tetap di keluarga kelipatan itu sesudah 366 dengan jarak yang sama seperti 174 ke 222.",
+      "explanation": "Setiap suku bertambah 48, jadi 366 + 48 = 414."
     },
     {
       "id": "LOGIC-0140",
@@ -3222,7 +3361,8 @@
       "aliases": [
         "77"
       ],
-      "explanation": "Setiap suku bertambah 6."
+      "hint": "Pilihan yang benar harus lebih besar dari 71 dengan jarak yang sama seperti 47 ke 53, bukan sekadar lebih besar sedikit.",
+      "explanation": "Setiap suku bertambah 6, jadi 71 + 6 = 77."
     },
     {
       "id": "LOGIC-0141",
@@ -3245,7 +3385,8 @@
       "aliases": [
         "295"
       ],
-      "explanation": "Setiap suku bertambah 36."
+      "hint": "Petunjuknya bukan di suku terbesar atau terkecil, melainkan di jarak sama antara 187 dan 223 yang juga harus muncul sesudah 259.",
+      "explanation": "Setiap suku bertambah 36, jadi 259 + 36 = 295."
     },
     {
       "id": "LOGIC-0142",
@@ -3268,7 +3409,8 @@
       "aliases": [
         "109"
       ],
-      "explanation": "Setiap suku bertambah 3."
+      "hint": "Langkahnya kecil dan rapat, hanya 3 tiap suku dari 94 ke 97 dan seterusnya, jadi lanjutkan ritme pelan itu dari 106.",
+      "explanation": "Setiap suku bertambah 3, jadi 106 + 3 = 109."
     },
     {
       "id": "LOGIC-0143",
@@ -3291,7 +3433,8 @@
       "aliases": [
         "68"
       ],
-      "explanation": "Setiap suku bertambah 12."
+      "hint": "Satu-satunya operasi yang perlu diulang adalah tambah 12, persis seperti yang mengubah 8 menjadi 20, kali ini pada 56.",
+      "explanation": "Setiap suku bertambah 12, jadi 56 + 12 = 68."
     },
     {
       "id": "LOGIC-0144",
@@ -3314,7 +3457,8 @@
       "aliases": [
         "365"
       ],
-      "explanation": "Setiap suku bertambah 56."
+      "hint": "Fokus pada dua suku pertama, 85 dan 141, karena selisih tetap di sanalah yang menentukan langkah sesudah 309.",
+      "explanation": "Setiap suku bertambah 56, jadi 309 + 56 = 365."
     },
     {
       "id": "LOGIC-0145",
@@ -3337,7 +3481,8 @@
       "aliases": [
         "279"
       ],
-      "explanation": "Setiap suku bertambah 25."
+      "hint": "Angka-angkanya memang terlihat acak, tetapi selisih 154 dan 179 adalah jarak tetap yang juga memisahkan 229 dan 254.",
+      "explanation": "Setiap suku bertambah 25, jadi 254 + 25 = 279."
     },
     {
       "id": "LOGIC-0146",
@@ -3360,7 +3505,8 @@
       "aliases": [
         "217"
       ],
-      "explanation": "Setiap suku bertambah 34."
+      "hint": "Kuncinya ada di perubahan berulang sebesar 34 yang terlihat sejak 47 menuju 81, jadi lanjutkan perubahan itu dari 183.",
+      "explanation": "Setiap suku bertambah 34, jadi 183 + 34 = 217."
     },
     {
       "id": "LOGIC-0147",
@@ -3383,7 +3529,8 @@
       "aliases": [
         "-15"
       ],
-      "explanation": "Setiap suku berkurang 25."
+      "hint": "Coba tandai posisi 110 dan 85 di garis bilangan, lalu geser sejauh itu lagi dari 10 ke arah yang sama.",
+      "explanation": "Setiap suku berkurang 25, jadi 10 - 25 = -15."
     },
     {
       "id": "LOGIC-0148",
@@ -3406,7 +3553,8 @@
       "aliases": [
         "117"
       ],
-      "explanation": "Setiap suku bertambah 22."
+      "hint": "Lihat digit satuannya saja dulu: pola satuannya bergeser 2 setiap langkah ke atas, dan itu bisa mengecek pilihanmu sesudah 95.",
+      "explanation": "Setiap suku bertambah 22, jadi 95 + 22 = 117."
     },
     {
       "id": "LOGIC-0149",
@@ -3429,7 +3577,8 @@
       "aliases": [
         "155"
       ],
-      "explanation": "Setiap suku bertambah 6."
+      "hint": "Selisih antar suku tidak pernah berubah di deret ini, jadi ukur sekali dari 143 ke 149 lalu gunakan lagi untuk langkah berikutnya.",
+      "explanation": "Setiap suku bertambah 6, jadi 149 + 6 = 155."
     },
     {
       "id": "LOGIC-0150",
@@ -3452,7 +3601,8 @@
       "aliases": [
         "249"
       ],
-      "explanation": "Setiap suku bertambah 37."
+      "hint": "Arahnya jelas ke atas terus dari 64 sampai 212, jadi buang pilihan yang berbalik arah dan cari yang berjarak sama seperti langkah-langkah sebelumnya.",
+      "explanation": "Setiap suku bertambah 37, jadi 212 + 37 = 249."
     },
     {
       "id": "LOGIC-0151",
@@ -3475,7 +3625,8 @@
       "aliases": [
         "3072"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Digitnya bertambah cepat karena perkaliannya berulang, jadi fokus pada pengali dari 12 ke 48, bukan selisihnya, saat melanjutkan dari 768.",
+      "explanation": "Setiap suku dikali 4, jadi 768 x 4 = 3072."
     },
     {
       "id": "LOGIC-0152",
@@ -3498,7 +3649,8 @@
       "aliases": [
         "1296"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Mulai dari ujung belakang, 144 ke 432, untuk membaca pengalinya, lalu gunakan pengali itu sekali lagi.",
+      "explanation": "Setiap suku dikali 3, jadi 432 x 3 = 1296."
     },
     {
       "id": "LOGIC-0153",
@@ -3521,7 +3673,8 @@
       "aliases": [
         "1377"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Pertumbuhannya makin curam dari 17 ke 459 karena setiap langkah mengalikan, bukan menambah, dengan faktor yang sama.",
+      "explanation": "Setiap suku dikali 3, jadi 459 x 3 = 1377."
     },
     {
       "id": "LOGIC-0154",
@@ -3544,7 +3697,8 @@
       "aliases": [
         "13750"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Satu operasi saja yang berulang di sini, yaitu kali 5, persis seperti yang mengubah 22 menjadi 110 dan kini berlaku untuk 2750.",
+      "explanation": "Setiap suku dikali 5, jadi 2750 x 5 = 13750."
     },
     {
       "id": "LOGIC-0155",
@@ -3567,7 +3721,8 @@
       "aliases": [
         "8125"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Karena 325 adalah lima kali lipat dari 65, pola perkaliannya konsisten dan tinggal diterapkan pada 1625.",
+      "explanation": "Setiap suku dikali 5, jadi 1625 x 5 = 8125."
     },
     {
       "id": "LOGIC-0156",
@@ -3590,7 +3745,8 @@
       "aliases": [
         "6656"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Pola ini seperti bunga majemuk versi sederhana: nilai 26 terus dikali faktor tetap hingga 1664 dan seterusnya.",
+      "explanation": "Setiap suku dikali 4, jadi 1664 x 4 = 6656."
     },
     {
       "id": "LOGIC-0157",
@@ -3613,7 +3769,8 @@
       "aliases": [
         "18125"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Cek pasangan terakhir, 725 ke 3625, dan kamu akan melihat pengali yang sama seperti 29 ke 145.",
+      "explanation": "Setiap suku dikali 5, jadi 3625 x 5 = 18125."
     },
     {
       "id": "LOGIC-0158",
@@ -3636,7 +3793,8 @@
       "aliases": [
         "5120"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Selisihnya memang ikut membesar, tetapi pengali tetap 4 dari 20 sampai 1280 adalah kunci sebenarnya.",
+      "explanation": "Setiap suku dikali 4, jadi 1280 x 4 = 5120."
     },
     {
       "id": "LOGIC-0159",
@@ -3659,7 +3817,8 @@
       "aliases": [
         "12500"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Kalau 500 dikali pengali tetap menghasilkan 2500, maka 2500 pun harus dikali pengali yang sama untuk suku berikutnya.",
+      "explanation": "Setiap suku dikali 5, jadi 2500 x 5 = 12500."
     },
     {
       "id": "LOGIC-0160",
@@ -3682,7 +3841,8 @@
       "aliases": [
         "13125"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Pertumbuhannya makin curam dari 21 ke 2625 karena setiap langkah mengalikan, bukan menambah, dengan faktor yang sama.",
+      "explanation": "Setiap suku dikali 5, jadi 2625 x 5 = 13125."
     },
     {
       "id": "LOGIC-0161",
@@ -3705,7 +3865,8 @@
       "aliases": [
         "11250"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Perhatikan rasio 18 ke 90: setiap suku dikali 5, jadi kalikan 2250 dengan pengali yang sama.",
+      "explanation": "Setiap suku dikali 5, jadi 2250 x 5 = 11250."
     },
     {
       "id": "LOGIC-0162",
@@ -3728,7 +3889,8 @@
       "aliases": [
         "3840"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Ini bukan penambahan tetap, melainkan perkalian berulang, karena 60 adalah empat kali lipat dari 15 dan pola itu berlanjut sampai 960.",
+      "explanation": "Setiap suku dikali 4, jadi 960 x 4 = 3840."
     },
     {
       "id": "LOGIC-0163",
@@ -3751,7 +3913,8 @@
       "aliases": [
         "7168"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Semua suku genap dan terus membesar dengan pengali tetap, jadi suku sesudah 1792 pun genap dan jauh lebih besar.",
+      "explanation": "Setiap suku dikali 4, jadi 1792 x 4 = 7168."
     },
     {
       "id": "LOGIC-0164",
@@ -3774,7 +3937,8 @@
       "aliases": [
         "486"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Mulai dari ujung belakang, 54 ke 162, untuk membaca pengalinya, lalu gunakan pengali itu sekali lagi.",
+      "explanation": "Setiap suku dikali 3, jadi 162 x 3 = 486."
     },
     {
       "id": "LOGIC-0165",
@@ -3797,7 +3961,8 @@
       "aliases": [
         "2349"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Bayangkan tangga yang anak tangganya makin tinggi: dari 29 ke 87 ke 261 pengalinya sama, jadi sesudah 783 pengalinya pun sama.",
+      "explanation": "Setiap suku dikali 3, jadi 783 x 3 = 2349."
     },
     {
       "id": "LOGIC-0166",
@@ -3820,7 +3985,8 @@
       "aliases": [
         "32"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Cek pasangan terakhir, 8 ke 16, dan kamu akan melihat pengali yang sama seperti 2 ke 4.",
+      "explanation": "Setiap suku dikali 2, jadi 16 x 2 = 32."
     },
     {
       "id": "LOGIC-0167",
@@ -3843,7 +4009,8 @@
       "aliases": [
         "144"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Setiap suku adalah hasil menggandakan suku sebelumnya, dari 9 ke 18 sampai 36 ke 72, jadi gandakan sekali lagi.",
+      "explanation": "Setiap suku dikali 2, jadi 72 x 2 = 144."
     },
     {
       "id": "LOGIC-0168",
@@ -3866,7 +4033,8 @@
       "aliases": [
         "2187"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Karena 243 adalah tiga kali lipat dari 81, pola perkaliannya konsisten dan tinggal diterapkan pada 729.",
+      "explanation": "Setiap suku dikali 3, jadi 729 x 3 = 2187."
     },
     {
       "id": "LOGIC-0169",
@@ -3889,7 +4057,8 @@
       "aliases": [
         "192"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Petunjuknya ada di perbandingan 48 dan 96, bukan di selisihnya, karena perbandingan itulah yang berulang.",
+      "explanation": "Setiap suku dikali 2, jadi 96 x 2 = 192."
     },
     {
       "id": "LOGIC-0170",
@@ -3912,7 +4081,8 @@
       "aliases": [
         "768"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Satu operasi saja yang berulang di sini, yaitu kali 4, persis seperti yang mengubah 3 menjadi 12 dan kini berlaku untuk 192.",
+      "explanation": "Setiap suku dikali 4, jadi 192 x 4 = 768."
     },
     {
       "id": "LOGIC-0171",
@@ -3935,7 +4105,8 @@
       "aliases": [
         "304"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Tulis faktor pengalinya di sela-sela 19, 38, 76, 76, dan 152, dan semuanya akan sama sebelum kamu melangkah sekali lagi.",
+      "explanation": "Setiap suku dikali 2, jadi 152 x 2 = 304."
     },
     {
       "id": "LOGIC-0172",
@@ -3958,7 +4129,8 @@
       "aliases": [
         "405"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Digitnya bertambah cepat karena perkaliannya berulang, jadi fokus pada pengali dari 5 ke 15, bukan selisihnya, saat melanjutkan dari 135.",
+      "explanation": "Setiap suku dikali 3, jadi 135 x 3 = 405."
     },
     {
       "id": "LOGIC-0173",
@@ -3981,7 +4153,8 @@
       "aliases": [
         "648"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Selisihnya memang ikut membesar, tetapi pengali tetap 3 dari 8 sampai 216 adalah kunci sebenarnya.",
+      "explanation": "Setiap suku dikali 3, jadi 216 x 3 = 648."
     },
     {
       "id": "LOGIC-0174",
@@ -4004,7 +4177,8 @@
       "aliases": [
         "464"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Cek pasangan terakhir, 116 ke 232, dan kamu akan melihat pengali yang sama seperti 29 ke 58.",
+      "explanation": "Setiap suku dikali 2, jadi 232 x 2 = 464."
     },
     {
       "id": "LOGIC-0175",
@@ -4027,7 +4201,8 @@
       "aliases": [
         "1250"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Lompatannya membesar karena pengalinya tetap 5, terlihat dari 2 ke 10 dan dari 50 ke 250.",
+      "explanation": "Setiap suku dikali 5, jadi 250 x 5 = 1250."
     },
     {
       "id": "LOGIC-0176",
@@ -4050,7 +4225,8 @@
       "aliases": [
         "1536"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Jangan tambahkan selisih 6 ke 24, karena deret geometri ini bekerja dengan pengali tetap sampai sesudah 384.",
+      "explanation": "Setiap suku dikali 4, jadi 384 x 4 = 1536."
     },
     {
       "id": "LOGIC-0177",
@@ -4073,7 +4249,8 @@
       "aliases": [
         "128"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Perhatikan rasio 8 ke 16: setiap suku dikali 2, jadi kalikan 64 dengan pengali yang sama.",
+      "explanation": "Setiap suku dikali 2, jadi 64 x 2 = 128."
     },
     {
       "id": "LOGIC-0178",
@@ -4096,7 +4273,8 @@
       "aliases": [
         "5632"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Pola ini seperti bunga majemuk versi sederhana: nilai 22 terus dikali faktor tetap hingga 1408 dan seterusnya.",
+      "explanation": "Setiap suku dikali 4, jadi 1408 x 4 = 5632."
     },
     {
       "id": "LOGIC-0179",
@@ -4119,7 +4297,8 @@
       "aliases": [
         "4096"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Tulis faktor pengalinya di sela-sela 16, 64, 256, 256, dan 1024, dan semuanya akan sama sebelum kamu melangkah sekali lagi.",
+      "explanation": "Setiap suku dikali 4, jadi 1024 x 4 = 4096."
     },
     {
       "id": "LOGIC-0180",
@@ -4142,7 +4321,8 @@
       "aliases": [
         "6875"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Bayangkan tangga yang anak tangganya makin tinggi: dari 11 ke 55 ke 275 pengalinya sama, jadi sesudah 1375 pengalinya pun sama.",
+      "explanation": "Setiap suku dikali 5, jadi 1375 x 5 = 6875."
     },
     {
       "id": "LOGIC-0181",
@@ -4165,7 +4345,8 @@
       "aliases": [
         "16875"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Semua suku ganjil karena pengalinya ganjil, jadi suku sesudah 3375 tetap ganjil dengan pengali yang sama seperti 27 ke 135.",
+      "explanation": "Setiap suku dikali 5, jadi 3375 x 5 = 16875."
     },
     {
       "id": "LOGIC-0182",
@@ -4188,7 +4369,8 @@
       "aliases": [
         "3750"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Dari 6 ke 30 nilainya jadi lima kali lipat, jadi dari 750 pun nilainya harus jadi lima kali lipat lagi.",
+      "explanation": "Setiap suku dikali 5, jadi 750 x 5 = 3750."
     },
     {
       "id": "LOGIC-0183",
@@ -4211,7 +4393,8 @@
       "aliases": [
         "729"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Bagi 27 dengan 9 untuk menemukan pengalinya, lalu pakai pengali itu pada 243.",
+      "explanation": "Setiap suku dikali 3, jadi 243 x 3 = 729."
     },
     {
       "id": "LOGIC-0184",
@@ -4234,7 +4417,8 @@
       "aliases": [
         "2500"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Kalau 100 dikali pengali tetap menghasilkan 500, maka 500 pun harus dikali pengali yang sama untuk suku berikutnya.",
+      "explanation": "Setiap suku dikali 5, jadi 500 x 5 = 2500."
     },
     {
       "id": "LOGIC-0185",
@@ -4257,7 +4441,8 @@
       "aliases": [
         "18750"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Selisihnya memang ikut membesar, tetapi pengali tetap 5 dari 30 sampai 3750 adalah kunci sebenarnya.",
+      "explanation": "Setiap suku dikali 5, jadi 3750 x 5 = 18750."
     },
     {
       "id": "LOGIC-0186",
@@ -4280,7 +4465,8 @@
       "aliases": [
         "1458"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Satu operasi saja yang berulang di sini, yaitu kali 3, persis seperti yang mengubah 18 menjadi 54 dan kini berlaku untuk 486.",
+      "explanation": "Setiap suku dikali 3, jadi 486 x 3 = 1458."
     },
     {
       "id": "LOGIC-0187",
@@ -4303,7 +4489,8 @@
       "aliases": [
         "368"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Perhatikan rasio 23 ke 46: setiap suku dikali 2, jadi kalikan 184 dengan pengali yang sama.",
+      "explanation": "Setiap suku dikali 2, jadi 184 x 2 = 368."
     },
     {
       "id": "LOGIC-0188",
@@ -4326,7 +4513,8 @@
       "aliases": [
         "2025"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Petunjuknya ada di perbandingan 225 dan 675, bukan di selisihnya, karena perbandingan itulah yang berulang.",
+      "explanation": "Setiap suku dikali 3, jadi 675 x 3 = 2025."
     },
     {
       "id": "LOGIC-0189",
@@ -4349,7 +4537,8 @@
       "aliases": [
         "272"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Mulai dari ujung belakang, 68 ke 136, untuk membaca pengalinya, lalu gunakan pengali itu sekali lagi.",
+      "explanation": "Setiap suku dikali 2, jadi 136 x 2 = 272."
     },
     {
       "id": "LOGIC-0190",
@@ -4372,7 +4561,8 @@
       "aliases": [
         "48"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Setiap suku adalah hasil menggandakan suku sebelumnya, dari 3 ke 6 sampai 12 ke 24, jadi gandakan sekali lagi.",
+      "explanation": "Setiap suku dikali 2, jadi 24 x 2 = 48."
     },
     {
       "id": "LOGIC-0191",
@@ -4395,7 +4585,8 @@
       "aliases": [
         "6912"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Ini bukan penambahan tetap, melainkan perkalian berulang, karena 108 adalah empat kali lipat dari 27 dan pola itu berlanjut sampai 1728.",
+      "explanation": "Setiap suku dikali 4, jadi 1728 x 4 = 6912."
     },
     {
       "id": "LOGIC-0192",
@@ -4418,7 +4609,8 @@
       "aliases": [
         "240"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Jangan tambahkan selisih 15 ke 30, karena deret geometri ini bekerja dengan pengali tetap sampai sesudah 120.",
+      "explanation": "Setiap suku dikali 2, jadi 120 x 2 = 240."
     },
     {
       "id": "LOGIC-0193",
@@ -4441,7 +4633,8 @@
       "aliases": [
         "1134"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Digitnya bertambah cepat karena perkaliannya berulang, jadi fokus pada pengali dari 14 ke 42, bukan selisihnya, saat melanjutkan dari 378.",
+      "explanation": "Setiap suku dikali 3, jadi 378 x 3 = 1134."
     },
     {
       "id": "LOGIC-0194",
@@ -4464,7 +4657,8 @@
       "aliases": [
         "176"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Pertumbuhannya makin curam dari 11 ke 88 karena setiap langkah mengalikan, bukan menambah, dengan faktor yang sama.",
+      "explanation": "Setiap suku dikali 2, jadi 88 x 2 = 176."
     },
     {
       "id": "LOGIC-0195",
@@ -4487,7 +4681,8 @@
       "aliases": [
         "336"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Selisihnya memang ikut membesar, tetapi pengali tetap 2 dari 21 sampai 168 adalah kunci sebenarnya.",
+      "explanation": "Setiap suku dikali 2, jadi 168 x 2 = 336."
     },
     {
       "id": "LOGIC-0196",
@@ -4510,7 +4705,8 @@
       "aliases": [
         "1944"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Pola ini seperti bunga majemuk versi sederhana: nilai 24 terus dikali faktor tetap hingga 648 dan seterusnya.",
+      "explanation": "Setiap suku dikali 3, jadi 648 x 3 = 1944."
     },
     {
       "id": "LOGIC-0197",
@@ -4533,7 +4729,8 @@
       "aliases": [
         "208"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Dari 13 ke 26 nilainya jadi dua kali lipat, jadi dari 104 pun nilainya harus jadi dua kali lipat lagi.",
+      "explanation": "Setiap suku dikali 2, jadi 104 x 2 = 208."
     },
     {
       "id": "LOGIC-0198",
@@ -4556,7 +4753,8 @@
       "aliases": [
         "448"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Anggap setiap suku beranak jadi 2 kali dirinya, jadi suku sesudah 224 pun lahir dengan cara yang sama.",
+      "explanation": "Setiap suku dikali 2, jadi 224 x 2 = 448."
     },
     {
       "id": "LOGIC-0199",
@@ -4579,7 +4777,8 @@
       "aliases": [
         "5000"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Bagi 40 dengan 8 untuk menemukan pengalinya, lalu pakai pengali itu pada 1000.",
+      "explanation": "Setiap suku dikali 5, jadi 1000 x 5 = 5000."
     },
     {
       "id": "LOGIC-0200",
@@ -4602,7 +4801,8 @@
       "aliases": [
         "320"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Digitnya bertambah cepat karena perkaliannya berulang, jadi fokus pada pengali dari 20 ke 40, bukan selisihnya, saat melanjutkan dari 160.",
+      "explanation": "Setiap suku dikali 2, jadi 160 x 2 = 320."
     },
     {
       "id": "LOGIC-0201",
@@ -4625,7 +4825,8 @@
       "aliases": [
         "6400"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Bandingkan 25 ke 100 untuk melihat pengali tetapnya, lalu terapkan pengali yang sama pada 1600.",
+      "explanation": "Setiap suku dikali 4, jadi 1600 x 4 = 6400."
     },
     {
       "id": "LOGIC-0202",
@@ -4648,7 +4849,8 @@
       "aliases": [
         "10625"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Rasio 85 terhadap 17 adalah 5, dan rasio itu berulang di setiap langkah berikutnya.",
+      "explanation": "Setiap suku dikali 5, jadi 2125 x 5 = 10625."
     },
     {
       "id": "LOGIC-0203",
@@ -4671,7 +4873,8 @@
       "aliases": [
         "2268"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Coba bagi 252 dengan 84; hasil baginya menunjukkan faktor yang harus dipakai lagi sesudah 756.",
+      "explanation": "Setiap suku dikali 3, jadi 756 x 3 = 2268."
     },
     {
       "id": "LOGIC-0204",
@@ -4694,7 +4897,8 @@
       "aliases": [
         "11875"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Lompatan dari 95 ke 475 bukan penjumlahan tetap, melainkan perkalian dengan 5.",
+      "explanation": "Setiap suku dikali 5, jadi 2375 x 5 = 11875."
     },
     {
       "id": "LOGIC-0205",
@@ -4717,7 +4921,8 @@
       "aliases": [
         "1701"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Periksa pasangan 189 dan 567 untuk memastikan pengalinya tidak berubah, kemudian lanjutkan satu langkah lagi.",
+      "explanation": "Setiap suku dikali 3, jadi 567 x 3 = 1701."
     },
     {
       "id": "LOGIC-0206",
@@ -4740,7 +4945,8 @@
       "aliases": [
         "6144"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan 4, mulai dari 24 menuju 96.",
+      "explanation": "Setiap suku dikali 4, jadi 1536 x 4 = 6144."
     },
     {
       "id": "LOGIC-0207",
@@ -4763,7 +4969,8 @@
       "aliases": [
         "224"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "14 yang dikalikan 2 berulang kali menghasilkan urutan ini, jadi teruskan perkalian itu dari 112.",
+      "explanation": "Setiap suku dikali 2, jadi 112 x 2 = 224."
     },
     {
       "id": "LOGIC-0208",
@@ -4786,7 +4993,8 @@
       "aliases": [
         "972"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Fokus pada hasil bagi antar suku berurutan, misalnya 324 dibagi 108, bukan pada selisihnya.",
+      "explanation": "Setiap suku dikali 3, jadi 324 x 3 = 972."
     },
     {
       "id": "LOGIC-0209",
@@ -4809,7 +5017,8 @@
       "aliases": [
         "5625"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Pola pengalinya terlihat sejak 9 menjadi 45, dan 1125 tinggal mengikuti aturan yang sama.",
+      "explanation": "Setiap suku dikali 5, jadi 1125 x 5 = 5625."
     },
     {
       "id": "LOGIC-0210",
@@ -4832,7 +5041,8 @@
       "aliases": [
         "162"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Uji apakah 6 sama dengan 2 kali 3, lalu gunakan hubungan itu pada suku terakhir 54.",
+      "explanation": "Setiap suku dikali 3, jadi 54 x 3 = 162."
     },
     {
       "id": "LOGIC-0211",
@@ -4855,7 +5065,8 @@
       "aliases": [
         "3584"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Deret ini tumbuh dengan faktor tetap 4 sejak 14, jadi langkah sesudah 896 adalah perkalian lagi, bukan penambahan.",
+      "explanation": "Setiap suku dikali 4, jadi 896 x 4 = 3584."
     },
     {
       "id": "LOGIC-0212",
@@ -4878,7 +5089,8 @@
       "aliases": [
         "400"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Hitung 100 dibagi 50 terlebih dahulu untuk menemukan pengali yang konsisten di seluruh deret ini.",
+      "explanation": "Setiap suku dikali 2, jadi 200 x 2 = 400."
     },
     {
       "id": "LOGIC-0213",
@@ -4901,7 +5113,8 @@
       "aliases": [
         "9375"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Bandingkan 15 ke 75 untuk melihat pengali tetapnya, lalu terapkan pengali yang sama pada 1875.",
+      "explanation": "Setiap suku dikali 5, jadi 1875 x 5 = 9375."
     },
     {
       "id": "LOGIC-0214",
@@ -4924,7 +5137,8 @@
       "aliases": [
         "1782"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Rasio 66 terhadap 22 adalah 3, dan rasio itu berulang di setiap langkah berikutnya.",
+      "explanation": "Setiap suku dikali 3, jadi 594 x 3 = 1782."
     },
     {
       "id": "LOGIC-0215",
@@ -4947,7 +5161,8 @@
       "aliases": [
         "2560"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Coba bagi 160 dengan 40; hasil baginya menunjukkan faktor yang harus dipakai lagi sesudah 640.",
+      "explanation": "Setiap suku dikali 4, jadi 640 x 4 = 2560."
     },
     {
       "id": "LOGIC-0216",
@@ -4970,7 +5185,8 @@
       "aliases": [
         "567"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Lompatan dari 21 ke 63 bukan penjumlahan tetap, melainkan perkalian dengan 3.",
+      "explanation": "Setiap suku dikali 3, jadi 189 x 3 = 567."
     },
     {
       "id": "LOGIC-0217",
@@ -4993,7 +5209,8 @@
       "aliases": [
         "2430"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Periksa pasangan 270 dan 810 untuk memastikan pengalinya tidak berubah, kemudian lanjutkan satu langkah lagi.",
+      "explanation": "Setiap suku dikali 3, jadi 810 x 3 = 2430."
     },
     {
       "id": "LOGIC-0218",
@@ -5016,7 +5233,8 @@
       "aliases": [
         "416"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan 2, mulai dari 26 menuju 52.",
+      "explanation": "Setiap suku dikali 2, jadi 208 x 2 = 416."
     },
     {
       "id": "LOGIC-0219",
@@ -5039,7 +5257,8 @@
       "aliases": [
         "7500"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "12 yang dikalikan 5 berulang kali menghasilkan urutan ini, jadi teruskan perkalian itu dari 1500.",
+      "explanation": "Setiap suku dikali 5, jadi 1500 x 5 = 7500."
     },
     {
       "id": "LOGIC-0220",
@@ -5062,7 +5281,8 @@
       "aliases": [
         "256"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Fokus pada hasil bagi antar suku berurutan, misalnya 128 dibagi 64, bukan pada selisihnya.",
+      "explanation": "Setiap suku dikali 2, jadi 128 x 2 = 256."
     },
     {
       "id": "LOGIC-0221",
@@ -5085,7 +5305,8 @@
       "aliases": [
         "15000"
       ],
-      "explanation": "Setiap suku dikali 5."
+      "hint": "Pola pengalinya terlihat sejak 24 menjadi 120, dan 3000 tinggal mengikuti aturan yang sama.",
+      "explanation": "Setiap suku dikali 5, jadi 3000 x 5 = 15000."
     },
     {
       "id": "LOGIC-0222",
@@ -5108,7 +5329,8 @@
       "aliases": [
         "1024"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Uji apakah 16 sama dengan 4 kali 4, lalu gunakan hubungan itu pada suku terakhir 256.",
+      "explanation": "Setiap suku dikali 4, jadi 256 x 4 = 1024."
     },
     {
       "id": "LOGIC-0223",
@@ -5131,7 +5353,8 @@
       "aliases": [
         "480"
       ],
-      "explanation": "Setiap suku dikali 2."
+      "hint": "Deret ini tumbuh dengan faktor tetap 2 sejak 30, jadi langkah sesudah 240 adalah perkalian lagi, bukan penambahan.",
+      "explanation": "Setiap suku dikali 2, jadi 240 x 2 = 480."
     },
     {
       "id": "LOGIC-0224",
@@ -5154,7 +5377,8 @@
       "aliases": [
         "324"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Hitung 36 dibagi 12 terlebih dahulu untuk menemukan pengali yang konsisten di seluruh deret ini.",
+      "explanation": "Setiap suku dikali 3, jadi 108 x 3 = 324."
     },
     {
       "id": "LOGIC-0225",
@@ -5177,7 +5401,8 @@
       "aliases": [
         "243"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Bandingkan 3 ke 9 untuk melihat pengali tetapnya, lalu terapkan pengali yang sama pada 81.",
+      "explanation": "Setiap suku dikali 3, jadi 81 x 3 = 243."
     },
     {
       "id": "LOGIC-0226",
@@ -5200,7 +5425,8 @@
       "aliases": [
         "1792"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Rasio 28 terhadap 7 adalah 4, dan rasio itu berulang di setiap langkah berikutnya.",
+      "explanation": "Setiap suku dikali 4, jadi 448 x 4 = 1792."
     },
     {
       "id": "LOGIC-0227",
@@ -5223,7 +5449,8 @@
       "aliases": [
         "810"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Coba bagi 90 dengan 30; hasil baginya menunjukkan faktor yang harus dipakai lagi sesudah 270.",
+      "explanation": "Setiap suku dikali 3, jadi 270 x 3 = 810."
     },
     {
       "id": "LOGIC-0228",
@@ -5246,7 +5473,8 @@
       "aliases": [
         "1053"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Lompatan dari 39 ke 117 bukan penjumlahan tetap, melainkan perkalian dengan 3.",
+      "explanation": "Setiap suku dikali 3, jadi 351 x 3 = 1053."
     },
     {
       "id": "LOGIC-0229",
@@ -5269,7 +5497,8 @@
       "aliases": [
         "7680"
       ],
-      "explanation": "Setiap suku dikali 4."
+      "hint": "Periksa pasangan 480 dan 1920 untuk memastikan pengalinya tidak berubah, kemudian lanjutkan satu langkah lagi.",
+      "explanation": "Setiap suku dikali 4, jadi 1920 x 4 = 7680."
     },
     {
       "id": "LOGIC-0230",
@@ -5292,7 +5521,8 @@
       "aliases": [
         "2106"
       ],
-      "explanation": "Setiap suku dikali 3."
+      "hint": "Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan 3, mulai dari 26 menuju 78.",
+      "explanation": "Setiap suku dikali 3, jadi 702 x 3 = 2106."
     },
     {
       "id": "LOGIC-0231",
@@ -5315,7 +5545,8 @@
       "aliases": [
         "812"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 28."
+      "hint": "Selisihnya 49, 51, lalu 53, jadi selisih berikutnya naik dua lagi sebelum ditambahkan ke 757.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 28, jadi suku berikutnya setelah 757 adalah 812."
     },
     {
       "id": "LOGIC-0232",
@@ -5338,7 +5569,8 @@
       "aliases": [
         "297"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 8."
+      "hint": "Kurangi 8 dari tiap suku dan kamu akan melihat kuadrat berurutan mulai dari 13 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 8, jadi suku berikutnya setelah 264 adalah 297."
     },
     {
       "id": "LOGIC-0233",
@@ -5361,7 +5593,8 @@
       "aliases": [
         "855"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 14."
+      "hint": "639 adalah 25 kuadrat ditambah 14, dan bilangan yang dikuadratkan naik satu tiap suku.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 14, jadi suku berikutnya setelah 798 adalah 855."
     },
     {
       "id": "LOGIC-0234",
@@ -5384,7 +5617,8 @@
       "aliases": [
         "1808"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 44."
+      "hint": "Perhatikan kenaikan selisih dari 77 ke 79 pada deret yang berakhir di 1725; kenaikan dua itu berlanjut sesudah 81.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 44, jadi suku berikutnya setelah 1725 adalah 1808."
     },
     {
       "id": "LOGIC-0235",
@@ -5407,7 +5641,8 @@
       "aliases": [
         "13860"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 36."
+      "hint": "Kurangi 36 dari tiap suku untuk membuka pangkat tiga berurutan mulai dari 20 pangkat tiga.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 36, jadi suku berikutnya setelah 12203 adalah 13860."
     },
     {
       "id": "LOGIC-0236",
@@ -5430,7 +5665,8 @@
       "aliases": [
         "786"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 2."
+      "hint": "Coba cocokkan 627 dengan kuadrat terdekat di bawahnya, selisih tetapnya adalah 2.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 2, jadi suku berikutnya setelah 731 adalah 786."
     },
     {
       "id": "LOGIC-0237",
@@ -5453,7 +5689,8 @@
       "aliases": [
         "1814"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 50."
+      "hint": "Pola kuadratnya tersembunyi oleh tambahan tetap 50, jadi lepaskan tambahan itu dulu dari 1494 sampai 1731.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 50, jadi suku berikutnya setelah 1731 adalah 1814."
     },
     {
       "id": "LOGIC-0238",
@@ -5476,7 +5713,8 @@
       "aliases": [
         "228"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 32."
+      "hint": "Selisih antar suku bertambah dua setiap kali, mulai 21 kemudian 23 dan 25 menuju 201.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 32, jadi suku berikutnya setelah 201 adalah 228."
     },
     {
       "id": "LOGIC-0239",
@@ -5499,7 +5737,8 @@
       "aliases": [
         "723"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 47."
+      "hint": "Bilangan dasarnya berjalan 22, 23, 24, 25 sebelum dikuadratkan dan ditambah 47.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 47, jadi suku berikutnya setelah 672 adalah 723."
     },
     {
       "id": "LOGIC-0240",
@@ -5522,7 +5761,8 @@
       "aliases": [
         "21999"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 47."
+      "hint": "13871 adalah 24 pangkat tiga ditambah 47, dan bilangan dasarnya naik satu tiap suku.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 47, jadi suku berikutnya setelah 19730 adalah 21999."
     },
     {
       "id": "LOGIC-0241",
@@ -5545,7 +5785,8 @@
       "aliases": [
         "94"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 30."
+      "hint": "Kalau 79 dikurangi 30, hasilnya kuadrat dari 7, sehingga suku berikutnya memakai bilangan dasar sesudahnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 30, jadi suku berikutnya setelah 79 adalah 94."
     },
     {
       "id": "LOGIC-0242",
@@ -5568,7 +5809,8 @@
       "aliases": [
         "185"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 41."
+      "hint": "Jangan cari pengali tetap; yang teratur di sini adalah selisih 17, 19, 21 yang naik dua-dua sampai 162.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 41, jadi suku berikutnya setelah 162 adalah 185."
     },
     {
       "id": "LOGIC-0243",
@@ -5591,7 +5833,8 @@
       "aliases": [
         "17605"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 29."
+      "hint": "Selisihnya 1519, 1657, 1801 dan kenaikannya sendiri bertambah enam, pola khas pangkat tiga berurutan menuju 15654.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 29, jadi suku berikutnya setelah 15654 adalah 17605."
     },
     {
       "id": "LOGIC-0244",
@@ -5614,7 +5857,8 @@
       "aliases": [
         "569"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 40."
+      "hint": "Uji suku pertama dengan mengurangkan 40 dari 401, lalu kenali hasil kuadratnya dan lanjutkan urutan bilangan dasarnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 40, jadi suku berikutnya setelah 524 adalah 569."
     },
     {
       "id": "LOGIC-0245",
@@ -5637,7 +5881,8 @@
       "aliases": [
         "85207"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 23."
+      "hint": "Kalau 79530 dikurangi 23, hasilnya pangkat tiga dari 43, jadi lanjutkan ke bilangan dasar berikutnya dengan tambahan yang sama.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 23, jadi suku berikutnya setelah 79530 adalah 85207."
     },
     {
       "id": "LOGIC-0246",
@@ -5660,7 +5905,8 @@
       "aliases": [
         "27009"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 9."
+      "hint": "Tambahan tetapnya 9, sedangkan bagian pangkat tiganya bergerak dari 26 ke 29.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 9, jadi suku berikutnya setelah 24398 adalah 27009."
     },
     {
       "id": "LOGIC-0247",
@@ -5683,7 +5929,8 @@
       "aliases": [
         "1096"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 7."
+      "hint": "Tambahan 7 selalu sama, sedangkan bagian kuadratnya bergerak dari 29 kuadrat ke 32 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 7, jadi suku berikutnya setelah 1031 adalah 1096."
     },
     {
       "id": "LOGIC-0248",
@@ -5706,7 +5953,8 @@
       "aliases": [
         "1632"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 32."
+      "hint": "Langkah berikutnya memakai selisih dua lebih besar daripada 77, sesuai ritme selisih sebelumnya menuju 1553.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 32, jadi suku berikutnya setelah 1553 adalah 1632."
     },
     {
       "id": "LOGIC-0249",
@@ -5729,7 +5977,8 @@
       "aliases": [
         "764"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 35."
+      "hint": "Kenali 660 sebagai 25 kuadrat ditambah 35, lalu naikkan bilangan dasarnya satu untuk suku sesudah 711.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 35, jadi suku berikutnya setelah 711 adalah 764."
     },
     {
       "id": "LOGIC-0250",
@@ -5752,7 +6001,8 @@
       "aliases": [
         "184"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 40."
+      "hint": "Selisihnya 17, 19, lalu 21, jadi selisih berikutnya naik dua lagi sebelum ditambahkan ke 161.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 40, jadi suku berikutnya setelah 161 adalah 184."
     },
     {
       "id": "LOGIC-0251",
@@ -5775,7 +6025,8 @@
       "aliases": [
         "8025"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 25."
+      "hint": "Cocokkan 4938 dengan pangkat tiga terdekat di bawahnya; jarak tetapnya 25 akan muncul lagi.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 25, jadi suku berikutnya setelah 6884 adalah 8025."
     },
     {
       "id": "LOGIC-0252",
@@ -5798,7 +6049,8 @@
       "aliases": [
         "81"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 17."
+      "hint": "Kurangi 17 dari tiap suku dan kamu akan melihat kuadrat berurutan mulai dari 4 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 17, jadi suku berikutnya setelah 66 adalah 81."
     },
     {
       "id": "LOGIC-0253",
@@ -5821,7 +6073,8 @@
       "aliases": [
         "103"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 22."
+      "hint": "47 adalah 5 kuadrat ditambah 22, dan bilangan yang dikuadratkan naik satu tiap suku.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 22, jadi suku berikutnya setelah 86 adalah 103."
     },
     {
       "id": "LOGIC-0254",
@@ -5844,7 +6097,8 @@
       "aliases": [
         "618"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 42."
+      "hint": "Perhatikan kenaikan selisih dari 41 ke 43 pada deret yang berakhir di 571; kenaikan dua itu berlanjut sesudah 45.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 42, jadi suku berikutnya setelah 571 adalah 618."
     },
     {
       "id": "LOGIC-0255",
@@ -5867,7 +6121,8 @@
       "aliases": [
         "32776"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 8."
+      "hint": "Bilangan dasarnya berurutan 28, 29, 30, 31 sebelum dipangkatkan tiga dan ditambah 8.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 8, jadi suku berikutnya setelah 29799 adalah 32776."
     },
     {
       "id": "LOGIC-0256",
@@ -5890,7 +6145,8 @@
       "aliases": [
         "267"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 42."
+      "hint": "Pola selisihnya 23, 25, 27 menuju 238, dan kenaikan dua itu menentukan langkah berikutnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 42, jadi suku berikutnya setelah 238 adalah 267."
     },
     {
       "id": "LOGIC-0257",
@@ -5913,7 +6169,8 @@
       "aliases": [
         "114"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 14."
+      "hint": "Pola kuadratnya tersembunyi oleh tambahan tetap 14, jadi lepaskan tambahan itu dulu dari 50 sampai 95.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 14, jadi suku berikutnya setelah 95 adalah 114."
     },
     {
       "id": "LOGIC-0258",
@@ -5936,7 +6193,8 @@
       "aliases": [
         "9303"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 42."
+      "hint": "Jangan terpaku pada selisih besar 919 sampai 1141; di baliknya ada pangkat tiga berurutan plus 42.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 42, jadi suku berikutnya setelah 8042 adalah 9303."
     },
     {
       "id": "LOGIC-0259",
@@ -5959,7 +6217,8 @@
       "aliases": [
         "410"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 10."
+      "hint": "Selisih antar suku bertambah dua setiap kali, mulai 33 kemudian 35 dan 37 menuju 371.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 10, jadi suku berikutnya setelah 371 adalah 410."
     },
     {
       "id": "LOGIC-0260",
@@ -5982,7 +6241,8 @@
       "aliases": [
         "64033"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 33."
+      "hint": "Uji 46689 dengan mengurangkan 33, kenali pangkat tiganya, lalu naikkan bilangan dasarnya selangkah demi selangkah.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 33, jadi suku berikutnya setelah 59352 adalah 64033."
     },
     {
       "id": "LOGIC-0261",
@@ -6005,7 +6265,8 @@
       "aliases": [
         "1093"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 4."
+      "hint": "Bilangan dasarnya berjalan 29, 30, 31, 32 sebelum dikuadratkan dan ditambah 4.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 4, jadi suku berikutnya setelah 1028 adalah 1093."
     },
     {
       "id": "LOGIC-0262",
@@ -6028,7 +6289,8 @@
       "aliases": [
         "1320"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 24."
+      "hint": "Kalau 1249 dikurangi 24, hasilnya kuadrat dari 35, sehingga suku berikutnya memakai bilangan dasar sesudahnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 24, jadi suku berikutnya setelah 1249 adalah 1320."
     },
     {
       "id": "LOGIC-0263",
@@ -6051,7 +6313,8 @@
       "aliases": [
         "275"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 50."
+      "hint": "Jangan cari pengali tetap; yang teratur di sini adalah selisih 23, 25, 27 yang naik dua-dua sampai 246.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 50, jadi suku berikutnya setelah 246 adalah 275."
     },
     {
       "id": "LOGIC-0264",
@@ -6074,7 +6337,8 @@
       "aliases": [
         "447"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 6."
+      "hint": "Uji suku pertama dengan mengurangkan 6 dari 295, lalu kenali hasil kuadratnya dan lanjutkan urutan bilangan dasarnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 6, jadi suku berikutnya setelah 406 adalah 447."
     },
     {
       "id": "LOGIC-0265",
@@ -6097,7 +6361,8 @@
       "aliases": [
         "43"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 7."
+      "hint": "Tambahan 7 selalu sama, sedangkan bagian kuadratnya bergerak dari 2 kuadrat ke 5 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 7, jadi suku berikutnya setelah 32 adalah 43."
     },
     {
       "id": "LOGIC-0266",
@@ -6120,7 +6385,8 @@
       "aliases": [
         "436"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 36."
+      "hint": "Langkah berikutnya memakai selisih dua lebih besar daripada 37, sesuai ritme selisih sebelumnya menuju 397.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 36, jadi suku berikutnya setelah 397 adalah 436."
     },
     {
       "id": "LOGIC-0267",
@@ -6143,7 +6409,8 @@
       "aliases": [
         "362"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 19."
+      "hint": "Pola pangkat tiganya tersamar oleh tambahan 19 yang sama pada 46, 83, 144, dan 235.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 19, jadi suku berikutnya setelah 235 adalah 362."
     },
     {
       "id": "LOGIC-0268",
@@ -6166,7 +6433,8 @@
       "aliases": [
         "1323"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 27."
+      "hint": "Kenali 1183 sebagai 34 kuadrat ditambah 27, lalu naikkan bilangan dasarnya satu untuk suku sesudah 1252.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 27, jadi suku berikutnya setelah 1252 adalah 1323."
     },
     {
       "id": "LOGIC-0269",
@@ -6189,7 +6457,8 @@
       "aliases": [
         "89"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 25."
+      "hint": "Selisihnya 9, 11, lalu 13, jadi selisih berikutnya naik dua lagi sebelum ditambahkan ke 74.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 25, jadi suku berikutnya setelah 74 adalah 89."
     },
     {
       "id": "LOGIC-0270",
@@ -6212,7 +6481,8 @@
       "aliases": [
         "1634"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 34."
+      "hint": "Kurangi 34 dari tiap suku dan kamu akan melihat kuadrat berurutan mulai dari 36 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 34, jadi suku berikutnya setelah 1555 adalah 1634."
     },
     {
       "id": "LOGIC-0271",
@@ -6235,7 +6505,8 @@
       "aliases": [
         "64022"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 22."
+      "hint": "Kenali 54894 sebagai 38 pangkat tiga ditambah 22, kemudian pakai bilangan dasar sesudah 39 untuk langkah berikutnya.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 22, jadi suku berikutnya setelah 59341 adalah 64022."
     },
     {
       "id": "LOGIC-0272",
@@ -6258,7 +6529,8 @@
       "aliases": [
         "1057"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 33."
+      "hint": "817 adalah 28 kuadrat ditambah 33, dan bilangan yang dikuadratkan naik satu tiap suku.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 33, jadi suku berikutnya setelah 994 adalah 1057."
     },
     {
       "id": "LOGIC-0273",
@@ -6281,7 +6553,8 @@
       "aliases": [
         "450"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 9."
+      "hint": "Perhatikan kenaikan selisih dari 35 ke 37 pada deret yang berakhir di 409; kenaikan dua itu berlanjut sesudah 39.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 9, jadi suku berikutnya setelah 409 adalah 450."
     },
     {
       "id": "LOGIC-0274",
@@ -6304,7 +6577,8 @@
       "aliases": [
         "1069"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 45."
+      "hint": "Coba cocokkan 886 dengan kuadrat terdekat di bawahnya, selisih tetapnya adalah 45.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 45, jadi suku berikutnya setelah 1006 adalah 1069."
     },
     {
       "id": "LOGIC-0275",
@@ -6327,7 +6601,8 @@
       "aliases": [
         "15652"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 27."
+      "hint": "Selisih kedua bertambah enam secara teratur pada selisih 1387, 1519, 1657, petunjuk bahwa suku-sukunya berasal dari pangkat tiga berurutan.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 27, jadi suku berikutnya setelah 13851 adalah 15652."
     },
     {
       "id": "LOGIC-0276",
@@ -6350,7 +6625,8 @@
       "aliases": [
         "1852"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 3."
+      "hint": "Pola kuadratnya tersembunyi oleh tambahan tetap 3, jadi lepaskan tambahan itu dulu dari 1524 sampai 1767.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 3, jadi suku berikutnya setelah 1767 adalah 1852."
     },
     {
       "id": "LOGIC-0277",
@@ -6373,7 +6649,8 @@
       "aliases": [
         "1327"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 31."
+      "hint": "Selisih antar suku bertambah dua setiap kali, mulai 65 kemudian 67 dan 69 menuju 1256.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 31, jadi suku berikutnya setelah 1256 adalah 1327."
     },
     {
       "id": "LOGIC-0278",
@@ -6396,7 +6673,8 @@
       "aliases": [
         "1629"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 29."
+      "hint": "Bilangan dasarnya berjalan 36, 37, 38, 39 sebelum dikuadratkan dan ditambah 29.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 29, jadi suku berikutnya setelah 1550 adalah 1629."
     },
     {
       "id": "LOGIC-0279",
@@ -6419,7 +6697,8 @@
       "aliases": [
         "310"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 21."
+      "hint": "Kalau 277 dikurangi 21, hasilnya kuadrat dari 16, sehingga suku berikutnya memakai bilangan dasar sesudahnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 21, jadi suku berikutnya setelah 277 adalah 310."
     },
     {
       "id": "LOGIC-0280",
@@ -6442,7 +6721,8 @@
       "aliases": [
         "3403"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 28."
+      "hint": "Lepaskan dulu tambahan 28 dari suku terakhir 2772 agar pangkat tiga di dalamnya terlihat jelas.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 28, jadi suku berikutnya setelah 2772 adalah 3403."
     },
     {
       "id": "LOGIC-0281",
@@ -6465,7 +6745,8 @@
       "aliases": [
         "327"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 3."
+      "hint": "Jangan cari pengali tetap; yang teratur di sini adalah selisih 29, 31, 33 yang naik dua-dua sampai 292.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 3, jadi suku berikutnya setelah 292 adalah 327."
     },
     {
       "id": "LOGIC-0282",
@@ -6488,7 +6769,8 @@
       "aliases": [
         "49"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 13."
+      "hint": "Uji suku pertama dengan mengurangkan 13 dari 17, lalu kenali hasil kuadratnya dan lanjutkan urutan bilangan dasarnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 13, jadi suku berikutnya setelah 38 adalah 49."
     },
     {
       "id": "LOGIC-0283",
@@ -6511,7 +6793,8 @@
       "aliases": [
         "1717"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 36."
+      "hint": "Tambahan 36 selalu sama, sedangkan bagian kuadratnya bergerak dari 37 kuadrat ke 40 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 36, jadi suku berikutnya setelah 1636 adalah 1717."
     },
     {
       "id": "LOGIC-0284",
@@ -6534,7 +6817,8 @@
       "aliases": [
         "1850"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 1."
+      "hint": "Langkah berikutnya memakai selisih dua lebih besar daripada 83, sesuai ritme selisih sebelumnya menuju 1765.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 1, jadi suku berikutnya setelah 1765 adalah 1850."
     },
     {
       "id": "LOGIC-0285",
@@ -6557,7 +6841,8 @@
       "aliases": [
         "104"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 4."
+      "hint": "Kenali 68 sebagai 8 kuadrat ditambah 4, lalu naikkan bilangan dasarnya satu untuk suku sesudah 85.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 4, jadi suku berikutnya setelah 85 adalah 104."
     },
     {
       "id": "LOGIC-0286",
@@ -6580,7 +6865,8 @@
       "aliases": [
         "89"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 8."
+      "hint": "Selisihnya 11, 13, lalu 15, jadi selisih berikutnya naik dua lagi sebelum ditambahkan ke 72.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 8, jadi suku berikutnya setelah 72 adalah 89."
     },
     {
       "id": "LOGIC-0287",
@@ -6603,7 +6889,8 @@
       "aliases": [
         "980"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 19."
+      "hint": "Kurangi 19 dari tiap suku dan kamu akan melihat kuadrat berurutan mulai dari 27 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 19, jadi suku berikutnya setelah 919 adalah 980."
     },
     {
       "id": "LOGIC-0288",
@@ -6626,7 +6913,8 @@
       "aliases": [
         "135"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 14."
+      "hint": "63 adalah 7 kuadrat ditambah 14, dan bilangan yang dikuadratkan naik satu tiap suku.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 14, jadi suku berikutnya setelah 114 adalah 135."
     },
     {
       "id": "LOGIC-0289",
@@ -6649,7 +6937,8 @@
       "aliases": [
         "111"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 47."
+      "hint": "Perhatikan kenaikan selisih dari 9 ke 11 pada deret yang berakhir di 96; kenaikan dua itu berlanjut sesudah 13.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 47, jadi suku berikutnya setelah 96 adalah 111."
     },
     {
       "id": "LOGIC-0290",
@@ -6672,7 +6961,8 @@
       "aliases": [
         "95"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 31."
+      "hint": "Selisih 9, 11, lalu 13 dari 47 menuju 80 naik dua-dua, jadi lanjutkan ritme itu satu langkah lagi.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 31, jadi suku berikutnya setelah 80 adalah 95."
     },
     {
       "id": "LOGIC-0291",
@@ -6695,7 +6985,8 @@
       "aliases": [
         "304"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 15."
+      "hint": "Pola kuadratnya tersembunyi oleh tambahan tetap 15, jadi lepaskan tambahan itu dulu dari 184 sampai 271.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 15, jadi suku berikutnya setelah 271 adalah 304."
     },
     {
       "id": "LOGIC-0292",
@@ -6718,7 +7009,8 @@
       "aliases": [
         "1714"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 33."
+      "hint": "Selisih antar suku bertambah dua setiap kali, mulai 75 kemudian 77 dan 79 menuju 1633.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 33, jadi suku berikutnya setelah 1633 adalah 1714."
     },
     {
       "id": "LOGIC-0293",
@@ -6741,7 +7033,8 @@
       "aliases": [
         "311"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 22."
+      "hint": "Bilangan dasarnya berjalan 13, 14, 15, 16 sebelum dikuadratkan dan ditambah 22.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 22, jadi suku berikutnya setelah 278 adalah 311."
     },
     {
       "id": "LOGIC-0294",
@@ -6764,7 +7057,8 @@
       "aliases": [
         "842"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 1."
+      "hint": "Kalau 785 dikurangi 1, hasilnya kuadrat dari 28, sehingga suku berikutnya memakai bilangan dasar sesudahnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 1, jadi suku berikutnya setelah 785 adalah 842."
     },
     {
       "id": "LOGIC-0295",
@@ -6787,7 +7081,8 @@
       "aliases": [
         "1866"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 17."
+      "hint": "Jangan cari pengali tetap; yang teratur di sini adalah selisih 79, 81, 83 yang naik dua-dua sampai 1781.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 17, jadi suku berikutnya setelah 1781 adalah 1866."
     },
     {
       "id": "LOGIC-0296",
@@ -6810,7 +7105,8 @@
       "aliases": [
         "356"
       ],
-      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 13."
+      "hint": "Urutan bilangan dasarnya naik satu-satu dari 3, jadi suku berikutnya tetap memakai tambahan 13 yang sama sesudah 229.",
+      "explanation": "Sukunya adalah bilangan pangkat tiga berurutan ditambah 13, jadi suku berikutnya setelah 229 adalah 356."
     },
     {
       "id": "LOGIC-0297",
@@ -6833,7 +7129,8 @@
       "aliases": [
         "501"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 17."
+      "hint": "Uji suku pertama dengan mengurangkan 17 dari 341, lalu kenali hasil kuadratnya dan lanjutkan urutan bilangan dasarnya.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 17, jadi suku berikutnya setelah 458 adalah 501."
     },
     {
       "id": "LOGIC-0298",
@@ -6856,7 +7153,8 @@
       "aliases": [
         "566"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 37."
+      "hint": "Tambahan 37 selalu sama, sedangkan bagian kuadratnya bergerak dari 19 kuadrat ke 22 kuadrat.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 37, jadi suku berikutnya setelah 521 adalah 566."
     },
     {
       "id": "LOGIC-0299",
@@ -6879,7 +7177,8 @@
       "aliases": [
         "175"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 31."
+      "hint": "Langkah berikutnya memakai selisih dua lebih besar daripada 21, sesuai ritme selisih sebelumnya menuju 152.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 31, jadi suku berikutnya setelah 152 adalah 175."
     },
     {
       "id": "LOGIC-0300",
@@ -6902,7 +7201,8 @@
       "aliases": [
         "844"
       ],
-      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 3."
+      "hint": "Kenali 732 sebagai 27 kuadrat ditambah 3, lalu naikkan bilangan dasarnya satu untuk suku sesudah 787.",
+      "explanation": "Sukunya adalah bilangan kuadrat berurutan ditambah 3, jadi suku berikutnya setelah 787 adalah 844."
     },
     {
       "id": "LOGIC-0301",
@@ -6925,7 +7225,8 @@
       "aliases": [
         "161"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Cek bahwa 22 ditambah 19 menghasilkan 41, lalu pakai cara yang sama pada dua suku terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 60 + 101 = 161."
     },
     {
       "id": "LOGIC-0302",
@@ -6948,7 +7249,8 @@
       "aliases": [
         "332"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Suku 84 adalah gabungan dua suku sebelumnya, dan aturan itu berlanjut sampai sesudah 208.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 124 + 208 = 332."
     },
     {
       "id": "LOGIC-0303",
@@ -6971,7 +7273,8 @@
       "aliases": [
         "182"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Perhatikan 25 ditambah 44 menjadi 69; langkah berikutnya meniru penjumlahan dua suku terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 69 + 113 = 182."
     },
     {
       "id": "LOGIC-0304",
@@ -6994,7 +7297,8 @@
       "aliases": [
         "246"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Pola ini mirip Fibonacci dengan awal 32 dan 30, jadi jumlahkan pasangan terakhir yang tersedia.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 92 + 154 = 246."
     },
     {
       "id": "LOGIC-0305",
@@ -7017,7 +7321,8 @@
       "aliases": [
         "172"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Jangan cari selisih tetap karena 64 lahir dari 20 plus 44, bukan dari tambahan yang sama.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 64 + 108 = 172."
     },
     {
       "id": "LOGIC-0306",
@@ -7040,7 +7345,8 @@
       "aliases": [
         "287"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Uji hubungan 67 plus 110 sama dengan 177, kemudian terapkan hubungan yang sama satu langkah lagi.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 110 + 177 = 287."
     },
     {
       "id": "LOGIC-0307",
@@ -7063,7 +7369,8 @@
       "aliases": [
         "183"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Dua suku pertama 36 dan 15 menentukan sisanya lewat penjumlahan berantai sampai 117 dan seterusnya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 66 + 117 = 183."
     },
     {
       "id": "LOGIC-0308",
@@ -7086,7 +7393,8 @@
       "aliases": [
         "347"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Kalau 34 dan 49 dijumlahkan kamu dapat 83, dan rantai penjumlahan itu tidak berhenti di 215.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 132 + 215 = 347."
     },
     {
       "id": "LOGIC-0309",
@@ -7109,7 +7417,8 @@
       "aliases": [
         "69"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Fokus pada pasangan 25 dan 44 setelah memastikan 44 berasal dari 19 ditambah 25.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 25 + 44 = 69."
     },
     {
       "id": "LOGIC-0310",
@@ -7132,7 +7441,8 @@
       "aliases": [
         "76"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Setiap suku baru menampung jumlah dua pendahulunya, terlihat dari 17, 5, lalu 22.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 27 + 49 = 76."
     },
     {
       "id": "LOGIC-0311",
@@ -7155,7 +7465,8 @@
       "aliases": [
         "159"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Bandingkan 99 dengan jumlah 39 dan 60 untuk menemukan aturan yang dipakai berikutnya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 60 + 99 = 159."
     },
     {
       "id": "LOGIC-0312",
@@ -7178,7 +7489,8 @@
       "aliases": [
         "97"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Deretnya dibangun dengan menambahkan dua angka tepat sebelumnya, mulai dari 19 dan 8.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 35 + 62 = 97."
     },
     {
       "id": "LOGIC-0313",
@@ -7201,7 +7513,8 @@
       "aliases": [
         "341"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Langkah sesudah 212 memakai 129 dan 212 sebagai dua bahan penjumlahan terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 129 + 212 = 341."
     },
     {
       "id": "LOGIC-0314",
@@ -7224,7 +7537,8 @@
       "aliases": [
         "162"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Periksa lompatan ke 58 lewat 12 ditambah 46, bukan lewat pengali atau selisih tetap.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 58 + 104 = 162."
     },
     {
       "id": "LOGIC-0315",
@@ -7247,7 +7561,8 @@
       "aliases": [
         "198"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Aturan jumlah dua suku sebelumnya sudah terbukti pada 48, 75, dan 123 secara berurutan.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 75 + 123 = 198."
     },
     {
       "id": "LOGIC-0316",
@@ -7270,7 +7585,8 @@
       "aliases": [
         "144"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Ambil dua suku paling akhir, 57 dan 87, setelah melihat pola yang sama membentuk 87 dari pendahulunya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 57 + 87 = 144."
     },
     {
       "id": "LOGIC-0317",
@@ -7293,7 +7609,8 @@
       "aliases": [
         "213"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Cek bahwa 31 ditambah 24 menghasilkan 55, lalu pakai cara yang sama pada dua suku terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 79 + 134 = 213."
     },
     {
       "id": "LOGIC-0318",
@@ -7316,7 +7633,8 @@
       "aliases": [
         "256"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Suku 52 adalah gabungan dua suku sebelumnya, dan aturan itu berlanjut sampai sesudah 154.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 102 + 154 = 256."
     },
     {
       "id": "LOGIC-0319",
@@ -7339,7 +7657,8 @@
       "aliases": [
         "334"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Perhatikan 38 ditambah 86 menjadi 124; langkah berikutnya meniru penjumlahan dua suku terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 124 + 210 = 334."
     },
     {
       "id": "LOGIC-0320",
@@ -7362,7 +7681,8 @@
       "aliases": [
         "179"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Pola ini mirip Fibonacci dengan awal 8 dan 31, jadi jumlahkan pasangan terakhir yang tersedia.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 70 + 109 = 179."
     },
     {
       "id": "LOGIC-0321",
@@ -7385,7 +7705,8 @@
       "aliases": [
         "299"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Jangan cari selisih tetap karena 110 lahir dari 31 plus 79, bukan dari tambahan yang sama.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 110 + 189 = 299."
     },
     {
       "id": "LOGIC-0322",
@@ -7408,7 +7729,8 @@
       "aliases": [
         "63"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Uji hubungan 15 plus 24 sama dengan 39, kemudian terapkan hubungan yang sama satu langkah lagi.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 24 + 39 = 63."
     },
     {
       "id": "LOGIC-0323",
@@ -7431,7 +7753,8 @@
       "aliases": [
         "301"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Dua suku pertama 47 dan 32 menentukan sisanya lewat penjumlahan berantai sampai 190 dan seterusnya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 111 + 190 = 301."
     },
     {
       "id": "LOGIC-0324",
@@ -7454,7 +7777,8 @@
       "aliases": [
         "248"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Kalau 1 dan 49 dijumlahkan kamu dapat 50, dan rantai penjumlahan itu tidak berhenti di 149.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 99 + 149 = 248."
     },
     {
       "id": "LOGIC-0325",
@@ -7477,7 +7801,8 @@
       "aliases": [
         "373"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Fokus pada pasangan 141 dan 232 setelah memastikan 232 berasal dari 91 ditambah 141.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 141 + 232 = 373."
     },
     {
       "id": "LOGIC-0326",
@@ -7500,7 +7825,8 @@
       "aliases": [
         "263"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Setiap suku baru menampung jumlah dua pendahulunya, terlihat dari 16, 43, lalu 59.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 102 + 161 = 263."
     },
     {
       "id": "LOGIC-0327",
@@ -7523,7 +7849,8 @@
       "aliases": [
         "272"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Bandingkan 168 dengan jumlah 64 dan 104 untuk menemukan aturan yang dipakai berikutnya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 104 + 168 = 272."
     },
     {
       "id": "LOGIC-0328",
@@ -7546,7 +7873,8 @@
       "aliases": [
         "276"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Deretnya dibangun dengan menambahkan dua angka tepat sebelumnya, mulai dari 22 dan 42.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 106 + 170 = 276."
     },
     {
       "id": "LOGIC-0329",
@@ -7569,7 +7897,8 @@
       "aliases": [
         "346"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Langkah sesudah 215 memakai 131 dan 215 sebagai dua bahan penjumlahan terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 131 + 215 = 346."
     },
     {
       "id": "LOGIC-0330",
@@ -7592,7 +7921,8 @@
       "aliases": [
         "343"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Periksa lompatan ke 128 lewat 41 ditambah 87, bukan lewat pengali atau selisih tetap.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 128 + 215 = 343."
     },
     {
       "id": "LOGIC-0331",
@@ -7615,7 +7945,8 @@
       "aliases": [
         "243"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Aturan jumlah dua suku sebelumnya sudah terbukti pada 49, 97, dan 146 secara berurutan.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 97 + 146 = 243."
     },
     {
       "id": "LOGIC-0332",
@@ -7638,7 +7969,8 @@
       "aliases": [
         "80"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Ambil dua suku paling akhir, 29 dan 51, setelah melihat pola yang sama membentuk 51 dari pendahulunya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 29 + 51 = 80."
     },
     {
       "id": "LOGIC-0333",
@@ -7661,7 +7993,8 @@
       "aliases": [
         "183"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Cek bahwa 6 ditambah 33 menghasilkan 39, lalu pakai cara yang sama pada dua suku terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 72 + 111 = 183."
     },
     {
       "id": "LOGIC-0334",
@@ -7684,7 +8017,8 @@
       "aliases": [
         "195"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Suku 45 adalah gabungan dua suku sebelumnya, dan aturan itu berlanjut sampai sesudah 120.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 75 + 120 = 195."
     },
     {
       "id": "LOGIC-0335",
@@ -7707,7 +8041,8 @@
       "aliases": [
         "270"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Perhatikan 30 ditambah 70 menjadi 100; langkah berikutnya meniru penjumlahan dua suku terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 100 + 170 = 270."
     },
     {
       "id": "LOGIC-0336",
@@ -7730,7 +8065,8 @@
       "aliases": [
         "128"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Pola ini mirip Fibonacci dengan awal 36 dan 4, jadi jumlahkan pasangan terakhir yang tersedia.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 44 + 84 = 128."
     },
     {
       "id": "LOGIC-0337",
@@ -7753,7 +8089,8 @@
       "aliases": [
         "362"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Jangan cari selisih tetap karena 135 lahir dari 43 plus 92, bukan dari tambahan yang sama.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 135 + 227 = 362."
     },
     {
       "id": "LOGIC-0338",
@@ -7776,7 +8113,8 @@
       "aliases": [
         "178"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Uji hubungan 46 plus 66 sama dengan 112, kemudian terapkan hubungan yang sama satu langkah lagi.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 66 + 112 = 178."
     },
     {
       "id": "LOGIC-0339",
@@ -7799,7 +8137,8 @@
       "aliases": [
         "150"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Dua suku pertama 45 dan 3 menentukan sisanya lewat penjumlahan berantai sampai 99 dan seterusnya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 51 + 99 = 150."
     },
     {
       "id": "LOGIC-0340",
@@ -7822,7 +8161,8 @@
       "aliases": [
         "152"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Kalau 34 dan 10 dijumlahkan kamu dapat 44, dan rantai penjumlahan itu tidak berhenti di 98.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 54 + 98 = 152."
     },
     {
       "id": "LOGIC-0341",
@@ -7845,7 +8185,8 @@
       "aliases": [
         "216"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Fokus pada pasangan 85 dan 131 setelah memastikan 131 berasal dari 46 ditambah 85.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 85 + 131 = 216."
     },
     {
       "id": "LOGIC-0342",
@@ -7868,7 +8209,8 @@
       "aliases": [
         "319"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Setiap suku baru menampung jumlah dua pendahulunya, terlihat dari 33, 44, lalu 77.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 121 + 198 = 319."
     },
     {
       "id": "LOGIC-0343",
@@ -7891,7 +8233,8 @@
       "aliases": [
         "246"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Bandingkan 150 dengan jumlah 54 dan 96 untuk menemukan aturan yang dipakai berikutnya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 96 + 150 = 246."
     },
     {
       "id": "LOGIC-0344",
@@ -7914,7 +8257,8 @@
       "aliases": [
         "358"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Deretnya dibangun dengan menambahkan dua angka tepat sebelumnya, mulai dari 46 dan 44.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 134 + 224 = 358."
     },
     {
       "id": "LOGIC-0345",
@@ -7937,7 +8281,8 @@
       "aliases": [
         "80"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Langkah sesudah 53 memakai 27 dan 53 sebagai dua bahan penjumlahan terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 27 + 53 = 80."
     },
     {
       "id": "LOGIC-0346",
@@ -7960,7 +8305,8 @@
       "aliases": [
         "189"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Periksa lompatan ke 67 lewat 12 ditambah 55, bukan lewat pengali atau selisih tetap.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 67 + 122 = 189."
     },
     {
       "id": "LOGIC-0347",
@@ -7983,7 +8329,8 @@
       "aliases": [
         "241"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Aturan jumlah dua suku sebelumnya sudah terbukti pada 63, 89, dan 152 secara berurutan.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 89 + 152 = 241."
     },
     {
       "id": "LOGIC-0348",
@@ -8006,7 +8353,8 @@
       "aliases": [
         "301"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Ambil dua suku paling akhir, 112 dan 189, setelah melihat pola yang sama membentuk 189 dari pendahulunya.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 112 + 189 = 301."
     },
     {
       "id": "LOGIC-0349",
@@ -8029,7 +8377,8 @@
       "aliases": [
         "53"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Cek bahwa 6 ditambah 7 menghasilkan 13, lalu pakai cara yang sama pada dua suku terakhir.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 20 + 33 = 53."
     },
     {
       "id": "LOGIC-0350",
@@ -8052,7 +8401,8 @@
       "aliases": [
         "370"
       ],
-      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya."
+      "hint": "Suku 90 adalah gabungan dua suku sebelumnya, dan aturan itu berlanjut sampai sesudah 230.",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya, jadi 140 + 230 = 370."
     },
     {
       "id": "LOGIC-0351",
@@ -8075,6 +8425,7 @@
       "aliases": [
         "96"
       ],
+      "hint": "Periksa satu per satu: jumlahkan digit berselang-seling lalu cek apakah hasilnya kelipatan sebelas atau nol.",
       "explanation": "Tiga angka lain habis dibagi 11, sedangkan 96 tidak."
     },
     {
@@ -8098,6 +8449,7 @@
       "aliases": [
         "131"
       ],
+      "hint": "Periksa satu per satu: pastikan angkanya genap sekaligus jumlah digitnya kelipatan tiga.",
       "explanation": "Tiga angka lain habis dibagi 6, sedangkan 131 tidak."
     },
     {
@@ -8121,6 +8473,7 @@
       "aliases": [
         "373"
       ],
+      "hint": "Periksa satu per satu: lihat dua digit terakhir dan uji apakah bilangan itu habis dibagi empat.",
       "explanation": "Tiga angka lain habis dibagi 4, sedangkan 373 tidak."
     },
     {
@@ -8144,6 +8497,7 @@
       "aliases": [
         "298"
       ],
+      "hint": "Periksa satu per satu: perhatikan digit terakhir, kelipatan lima hanya berakhir nol atau lima.",
       "explanation": "Tiga angka lain habis dibagi 5, sedangkan 298 tidak."
     },
     {
@@ -8167,6 +8521,7 @@
       "aliases": [
         "283"
       ],
+      "hint": "Periksa satu per satu: ambil tiga digit terakhir dan uji keterbagiannya oleh delapan.",
       "explanation": "Tiga angka lain habis dibagi 8, sedangkan 283 tidak."
     },
     {
@@ -8190,6 +8545,7 @@
       "aliases": [
         "59"
       ],
+      "hint": "Periksa satu per satu: uji keterbagian oleh tiga dan oleh empat sekaligus pada tiap pilihan.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 59 tidak."
     },
     {
@@ -8213,6 +8569,7 @@
       "aliases": [
         "126"
       ],
+      "hint": "Cara paling rapi, bagi dua tiga kali berturut-turut dan pastikan hasilnya selalu bulat.",
       "explanation": "Tiga angka lain habis dibagi 8, sedangkan 126 tidak."
     },
     {
@@ -8236,6 +8593,7 @@
       "aliases": [
         "277"
       ],
+      "hint": "Cara paling rapi, pastikan jumlah digitnya kelipatan tiga dan dua digit terakhirnya habis dibagi empat.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 277 tidak."
     },
     {
@@ -8259,6 +8617,7 @@
       "aliases": [
         "46"
       ],
+      "hint": "Cara paling rapi, saring pilihan yang digit satuannya bukan nol dan bukan lima.",
       "explanation": "Tiga angka lain habis dibagi 5, sedangkan 46 tidak."
     },
     {
@@ -8282,6 +8641,7 @@
       "aliases": [
         "357"
       ],
+      "hint": "Periksa satu per satu: jumlahkan semua digitnya dan pastikan totalnya kelipatan sembilan.",
       "explanation": "Tiga angka lain habis dibagi 9, sedangkan 357 tidak."
     },
     {
@@ -8305,6 +8665,7 @@
       "aliases": [
         "344"
       ],
+      "hint": "Cara paling rapi, bagi tiap pilihan dengan 11 dan tandai yang menyisakan sisa.",
       "explanation": "Tiga angka lain habis dibagi 11, sedangkan 344 tidak."
     },
     {
@@ -8328,6 +8689,7 @@
       "aliases": [
         "309"
       ],
+      "hint": "Cara paling rapi, uji keterbagian oleh dua dan oleh tiga sekaligus pada tiap pilihan.",
       "explanation": "Tiga angka lain habis dibagi 6, sedangkan 309 tidak."
     },
     {
@@ -8351,6 +8713,7 @@
       "aliases": [
         "309"
       ],
+      "hint": "Periksa satu per satu: bagi tiap pilihan dengan 7 dan tandai yang menyisakan sisa.",
       "explanation": "Tiga angka lain habis dibagi 7, sedangkan 309 tidak."
     },
     {
@@ -8374,6 +8737,7 @@
       "aliases": [
         "269"
       ],
+      "hint": "Mulai dari uji keterbagian, bagi tiap pilihan dengan 5 dan cari yang menyisakan sisa.",
       "explanation": "Tiga angka lain habis dibagi 5, sedangkan 269 tidak."
     },
     {
@@ -8397,6 +8761,7 @@
       "aliases": [
         "255"
       ],
+      "hint": "Cara paling rapi, gandakan digit terakhir lalu kurangkan dari sisa bilangan di depannya untuk menguji keterbagian tujuh.",
       "explanation": "Tiga angka lain habis dibagi 7, sedangkan 255 tidak."
     },
     {
@@ -8420,6 +8785,7 @@
       "aliases": [
         "219"
       ],
+      "hint": "Mulai dari uji keterbagian, bagi tiap pilihan dengan 6 dan cari yang tidak habis.",
       "explanation": "Tiga angka lain habis dibagi 6, sedangkan 219 tidak."
     },
     {
@@ -8443,6 +8809,7 @@
       "aliases": [
         "337"
       ],
+      "hint": "Mulai dari uji keterbagian, bandingkan tiap pilihan dengan kelipatan tujuh terdekat di bawah dan di atasnya.",
       "explanation": "Tiga angka lain habis dibagi 7, sedangkan 337 tidak."
     },
     {
@@ -8466,6 +8833,7 @@
       "aliases": [
         "155"
       ],
+      "hint": "Jangan menebak dari besar angkanya; cek faktor dua dan tiga pada tiap pilihan, keduanya harus ada.",
       "explanation": "Tiga angka lain habis dibagi 6, sedangkan 155 tidak."
     },
     {
@@ -8489,6 +8857,7 @@
       "aliases": [
         "179"
       ],
+      "hint": "Cara paling rapi, bagi tiap pilihan dengan 4 dan tandai yang bersisa.",
       "explanation": "Tiga angka lain habis dibagi 4, sedangkan 179 tidak."
     },
     {
@@ -8512,6 +8881,7 @@
       "aliases": [
         "262"
       ],
+      "hint": "Saring keempat pilihan dengan aturan ini: pastikan angkanya genap sekaligus jumlah digitnya kelipatan tiga.",
       "explanation": "Tiga angka lain habis dibagi 6, sedangkan 262 tidak."
     },
     {
@@ -8535,6 +8905,7 @@
       "aliases": [
         "109"
       ],
+      "hint": "Mulai dari uji keterbagian, bagi tiap pilihan dengan 12 dan cari yang tidak habis.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 109 tidak."
     },
     {
@@ -8558,6 +8929,7 @@
       "aliases": [
         "324"
       ],
+      "hint": "Jangan menebak dari besar angkanya; cek apakah tiap pilihan sama dengan tujuh dikali bilangan bulat.",
       "explanation": "Tiga angka lain habis dibagi 7, sedangkan 324 tidak."
     },
     {
@@ -8581,6 +8953,7 @@
       "aliases": [
         "76"
       ],
+      "hint": "Periksa satu per satu: jumlahkan digitnya dan cari yang totalnya bukan kelipatan tiga.",
       "explanation": "Tiga angka lain habis dibagi 3, sedangkan 76 tidak."
     },
     {
@@ -8604,6 +8977,7 @@
       "aliases": [
         "266"
       ],
+      "hint": "Mulai dari uji keterbagian, bagi tiap pilihan dengan 8 dan tandai yang bersisa.",
       "explanation": "Tiga angka lain habis dibagi 8, sedangkan 266 tidak."
     },
     {
@@ -8627,6 +9001,7 @@
       "aliases": [
         "227"
       ],
+      "hint": "Jangan menebak dari besar angkanya; cek ujung angkanya saja karena aturan lima ditentukan digit satuan.",
       "explanation": "Tiga angka lain habis dibagi 5, sedangkan 227 tidak."
     },
     {
@@ -8650,6 +9025,7 @@
       "aliases": [
         "79"
       ],
+      "hint": "Jangan menebak dari besar angkanya; cek apakah tiga digit terakhir tiap pilihan membentuk kelipatan delapan.",
       "explanation": "Tiga angka lain habis dibagi 8, sedangkan 79 tidak."
     },
     {
@@ -8673,6 +9049,7 @@
       "aliases": [
         "193"
       ],
+      "hint": "Mulai dari uji keterbagian, cek apakah tiap pilihan sama dengan 11 dikali bilangan bulat.",
       "explanation": "Tiga angka lain habis dibagi 11, sedangkan 193 tidak."
     },
     {
@@ -8696,6 +9073,7 @@
       "aliases": [
         "221"
       ],
+      "hint": "Jangan menebak dari besar angkanya; cek faktor tiga dan empat pada tiap pilihan, keduanya wajib ada.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 221 tidak."
     },
     {
@@ -8719,6 +9097,7 @@
       "aliases": [
         "337"
       ],
+      "hint": "Cara paling rapi, bagi tiap pilihan dengan 9 dan cari yang bersisa.",
       "explanation": "Tiga angka lain habis dibagi 9, sedangkan 337 tidak."
     },
     {
@@ -8742,6 +9121,7 @@
       "aliases": [
         "372"
       ],
+      "hint": "Saring keempat pilihan dengan aturan ini: perhatikan digit terakhir, kelipatan lima hanya berakhir nol atau lima.",
       "explanation": "Tiga angka lain habis dibagi 5, sedangkan 372 tidak."
     },
     {
@@ -8765,6 +9145,7 @@
       "aliases": [
         "329"
       ],
+      "hint": "Mulai dari uji keterbagian, uji jumlah digitnya, kelipatan sembilan selalu berjumlah digit kelipatan sembilan.",
       "explanation": "Tiga angka lain habis dibagi 9, sedangkan 329 tidak."
     },
     {
@@ -8788,6 +9169,7 @@
       "aliases": [
         "55"
       ],
+      "hint": "Mulai dari uji keterbagian, bagi dua dua kali dan pastikan hasilnya tetap bilangan bulat.",
       "explanation": "Tiga angka lain habis dibagi 4, sedangkan 55 tidak."
     },
     {
@@ -8811,6 +9193,7 @@
       "aliases": [
         "293"
       ],
+      "hint": "Saring keempat pilihan dengan aturan ini: ambil tiga digit terakhir dan uji keterbagiannya oleh delapan.",
       "explanation": "Tiga angka lain habis dibagi 8, sedangkan 293 tidak."
     },
     {
@@ -8834,6 +9217,7 @@
       "aliases": [
         "176"
       ],
+      "hint": "Saring keempat pilihan dengan aturan ini: uji keterbagian oleh tiga dan oleh empat sekaligus pada tiap pilihan.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 176 tidak."
     },
     {
@@ -8857,6 +9241,7 @@
       "aliases": [
         "263"
       ],
+      "hint": "Jangan menebak dari besar angkanya; bandingkan tiap pilihan dengan kelipatan 11 terdekat di bawah dan di atasnya.",
       "explanation": "Tiga angka lain habis dibagi 11, sedangkan 263 tidak."
     },
     {
@@ -8880,6 +9265,7 @@
       "aliases": [
         "302"
       ],
+      "hint": "Fokus pada sisa baginya, uji keterbagian oleh dua dan oleh tiga sekaligus pada tiap pilihan.",
       "explanation": "Tiga angka lain habis dibagi 6, sedangkan 302 tidak."
     },
     {
@@ -8903,6 +9289,7 @@
       "aliases": [
         "303"
       ],
+      "hint": "Jangan menebak dari besar angkanya; cek apakah total digit tiap pilihan bisa dibagi sembilan tanpa sisa.",
       "explanation": "Tiga angka lain habis dibagi 9, sedangkan 303 tidak."
     },
     {
@@ -8926,6 +9313,7 @@
       "aliases": [
         "167"
       ],
+      "hint": "Fokus pada sisa baginya, saring pilihan yang digit satuannya bukan nol dan bukan lima.",
       "explanation": "Tiga angka lain habis dibagi 5, sedangkan 167 tidak."
     },
     {
@@ -8949,6 +9337,7 @@
       "aliases": [
         "139"
       ],
+      "hint": "Uji cepatnya begini: bagi tiap pilihan dengan 5 dan cari yang menyisakan sisa.",
       "explanation": "Tiga angka lain habis dibagi 5, sedangkan 139 tidak."
     },
     {
@@ -8972,6 +9361,7 @@
       "aliases": [
         "397"
       ],
+      "hint": "Fokus pada sisa baginya, pastikan jumlah digitnya kelipatan tiga dan dua digit terakhirnya habis dibagi empat.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 397 tidak."
     },
     {
@@ -8995,6 +9385,7 @@
       "aliases": [
         "376"
       ],
+      "hint": "Uji cepatnya begini: bagi tiap pilihan dengan 12 dan cari yang tidak habis.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 376 tidak."
     },
     {
@@ -9018,6 +9409,7 @@
       "aliases": [
         "393"
       ],
+      "hint": "Fokus pada sisa baginya, bagi dua tiga kali berturut-turut dan pastikan hasilnya selalu bulat.",
       "explanation": "Tiga angka lain habis dibagi 8, sedangkan 393 tidak."
     },
     {
@@ -9041,6 +9433,7 @@
       "aliases": [
         "214"
       ],
+      "hint": "Saring keempat pilihan dengan aturan ini: jumlahkan digit berselang-seling lalu cek apakah hasilnya kelipatan sebelas atau nol.",
       "explanation": "Tiga angka lain habis dibagi 11, sedangkan 214 tidak."
     },
     {
@@ -9064,6 +9457,7 @@
       "aliases": [
         "272"
       ],
+      "hint": "Uji cepatnya begini: bagi tiap pilihan dengan 6 dan cari yang tidak habis.",
       "explanation": "Tiga angka lain habis dibagi 6, sedangkan 272 tidak."
     },
     {
@@ -9087,6 +9481,7 @@
       "aliases": [
         "243"
       ],
+      "hint": "Uji cepatnya begini: bagi tiap pilihan dengan 8 dan tandai yang bersisa.",
       "explanation": "Tiga angka lain habis dibagi 8, sedangkan 243 tidak."
     },
     {
@@ -9110,6 +9505,7 @@
       "aliases": [
         "369"
       ],
+      "hint": "Satu pilihan akan gagal uji ini: cek faktor tiga dan empat pada tiap pilihan, keduanya wajib ada.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 369 tidak."
     },
     {
@@ -9133,6 +9529,7 @@
       "aliases": [
         "29"
       ],
+      "hint": "Fokus pada sisa baginya, bagi tiap pilihan dengan 11 dan tandai yang menyisakan sisa.",
       "explanation": "Tiga angka lain habis dibagi 11, sedangkan 29 tidak."
     },
     {
@@ -9156,6 +9553,7 @@
       "aliases": [
         "233"
       ],
+      "hint": "Kerjakan dari aturan kelipatannya, uji keterbagian oleh tiga dan oleh empat sekaligus pada tiap pilihan.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 233 tidak."
     },
     {
@@ -9179,6 +9577,7 @@
       "aliases": [
         "56"
       ],
+      "hint": "Saring keempat pilihan dengan aturan ini: jumlahkan semua digitnya dan pastikan totalnya kelipatan sembilan.",
       "explanation": "Tiga angka lain habis dibagi 9, sedangkan 56 tidak."
     },
     {
@@ -9202,6 +9601,7 @@
       "aliases": [
         "352"
       ],
+      "hint": "Tandai yang lolos uji, pastikan jumlah digitnya kelipatan tiga dan dua digit terakhirnya habis dibagi empat.",
       "explanation": "Tiga angka lain habis dibagi 12, sedangkan 352 tidak."
     }
   ]

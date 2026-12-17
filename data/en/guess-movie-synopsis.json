@@ -1,8 +1,8 @@
 {
   "locale": "en",
   "category": "guess-movie-synopsis",
-  "version": "1.0.0",
-  "count": 100,
+  "version": "1.1.0",
+  "count": 150,
   "items": [
     {
       "id": "GSYN-0001",
@@ -12,7 +12,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A young man rises through the ranks of a crime family, enjoying the money and status until paranoia and addiction destroy his life.",
       "media": {
@@ -23,8 +25,13 @@
       "aliases": [
         "goodfellas"
       ],
-      "hint": "Released in 1990; crime drama from United States.",
-      "explanation": "That synopsis is the plot of Goodfellas (1990)."
+      "hint": "Martin Scorsese's 1990 American crime drama stars Ray Liotta, Robert De Niro, and Joe Pesci.",
+      "explanation": "Adapted from Henry Hill's story, it uses brisk narration and music-driven montage to show mob status turning into self-destruction.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1990
+      }
     },
     {
       "id": "GSYN-0002",
@@ -34,7 +41,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A death-row prison guard discovers that a gentle giant of a prisoner has miraculous healing powers.",
       "media": {
@@ -46,8 +55,13 @@
         "green mile",
         "the green mile"
       ],
-      "hint": "Released in 1999; fantasy drama from United States.",
-      "explanation": "That synopsis is the plot of The Green Mile (1999)."
+      "hint": "This 1999 American fantasy drama from Frank Darabont pairs Tom Hanks with Michael Clarke Duncan.",
+      "explanation": "This Stephen King adaptation uses miracles on death row to question justice, mercy, and punishments that cannot be undone.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GSYN-0003",
@@ -57,7 +71,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A rebellious patient in a psychiatric ward rallies the other patients against the ward's controlling head nurse.",
       "media": {
@@ -68,8 +84,13 @@
       "aliases": [
         "one flew over the cuckoo's nest"
       ],
-      "hint": "Released in 1975; drama from United States.",
-      "explanation": "That synopsis is the plot of One Flew Over the Cuckoo's Nest (1975)."
+      "hint": "This 1975 American drama by Milos Forman pits Jack Nicholson against Louise Fletcher.",
+      "explanation": "Adapted from Ken Kesey's novel, it reads the psychiatric ward as a mirror of a society that punishes freedom and difference.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
     },
     {
       "id": "GSYN-0004",
@@ -79,7 +100,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "An army captain travels upriver through the Vietnam War on a mission to kill a renegade colonel who has gone mad.",
       "media": {
@@ -90,8 +113,13 @@
       "aliases": [
         "apocalypse now"
       ],
-      "hint": "Released in 1979; war epic from United States.",
-      "explanation": "That synopsis is the plot of Apocalypse Now (1979)."
+      "hint": "This 1979 American war epic by Francis Ford Coppola stars Martin Sheen and Marlon Brando.",
+      "explanation": "Loosely inspired by Heart of Darkness, its river journey turns a military mission into a moral descent about power and wartime madness.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1979
+      }
     },
     {
       "id": "GSYN-0005",
@@ -101,7 +129,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A private detective hired to follow a cheating husband uncovers a conspiracy over water, land, and a dark family secret in 1930s Los Angeles.",
       "media": {
@@ -112,8 +142,13 @@
       "aliases": [
         "chinatown"
       ],
-      "hint": "Released in 1974; neo-noir mystery from United States.",
-      "explanation": "That synopsis is the plot of Chinatown (1974)."
+      "hint": "Roman Polanski's 1974 American neo-noir mystery stars Jack Nicholson and Faye Dunaway.",
+      "explanation": "Robert Towne's screenplay uses Los Angeles water politics to show corruption reaching land, family, and city institutions.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1974
+      }
     },
     {
       "id": "GSYN-0006",
@@ -123,7 +158,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A violent young gang leader undergoes an experimental treatment meant to condition him against violence.",
       "media": {
@@ -134,8 +171,13 @@
       "aliases": [
         "a clockwork orange"
       ],
-      "hint": "Released in 1971; dystopian crime film from United Kingdom.",
-      "explanation": "That synopsis is the plot of A Clockwork Orange (1971)."
+      "hint": "This 1971 British dystopian film by Stanley Kubrick stars Malcolm McDowell and adapts Anthony Burgess's novel.",
+      "explanation": "Its invented slang and classical music frame whether goodness forced by the state can still count as a moral choice.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
     },
     {
       "id": "GSYN-0007",
@@ -145,7 +187,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A writer takes a winter caretaker job at an isolated mountain hotel, where supernatural forces drive him toward murdering his family.",
       "media": {
@@ -157,8 +201,13 @@
         "shining",
         "the shining"
       ],
-      "hint": "Released in 1980; horror from United States.",
-      "explanation": "That synopsis is the plot of The Shining (1980)."
+      "hint": "Stanley Kubrick's 1980 American horror film stars Jack Nicholson and Shelley Duvall.",
+      "explanation": "This loose Stephen King adaptation uses an empty hotel, Steadicam movement, and repeated spaces to make isolation feel psychologically suffocating.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1980
+      }
     },
     {
       "id": "GSYN-0008",
@@ -168,7 +217,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A farmhand turned pirate sets out to rescue his true love from a villainous prince, aided by a swordsman and a giant.",
       "media": {
@@ -180,8 +231,13 @@
         "princess bride",
         "the princess bride"
       ],
-      "hint": "Released in 1987; fantasy adventure from United States.",
-      "explanation": "That synopsis is the plot of The Princess Bride (1987)."
+      "hint": "This 1987 American fantasy adventure by Rob Reiner stars Cary Elwes, Robin Wright, and Mandy Patinkin.",
+      "explanation": "Its grandfather-reading-a-story frame makes it both a parody of and a sincere celebration of classic tales of love and bravery.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
     },
     {
       "id": "GSYN-0009",
@@ -191,7 +247,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Four twelve-year-old friends hike through the Oregon woods to find the body of a missing boy and become local heroes.",
       "media": {
@@ -202,8 +260,13 @@
       "aliases": [
         "stand by me"
       ],
-      "hint": "Released in 1986; coming-of-age drama from United States.",
-      "explanation": "That synopsis is the plot of Stand by Me (1986)."
+      "hint": "Rob Reiner's 1986 American coming-of-age drama stars Wil Wheaton, River Phoenix, Corey Feldman, and Jerry O'Connell.",
+      "explanation": "Adapted from a Stephen King novella, the friends' journey marks a passage from childhood toward awareness of death and changing friendship.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1986
+      }
     },
     {
       "id": "GSYN-0010",
@@ -213,7 +276,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "An unconventional English teacher inspires his boarding-school students to seize the day and think for themselves.",
       "media": {
@@ -224,8 +289,13 @@
       "aliases": [
         "dead poets society"
       ],
-      "hint": "Released in 1989; drama from United States.",
-      "explanation": "That synopsis is the plot of Dead Poets Society (1989)."
+      "hint": "This 1989 American drama by Peter Weir stars Robin Williams as a teacher at a Vermont boarding school.",
+      "explanation": "Poetry and the call of carpe diem become the students' path against family pressure, school tradition, and fear of choosing their own lives.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
     },
     {
       "id": "GSYN-0011",
@@ -235,7 +305,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Two friends fleeing their unhappy lives become fugitives after a violent incident during a weekend road trip.",
       "media": {
@@ -246,8 +318,13 @@
       "aliases": [
         "thelma & louise"
       ],
-      "hint": "Released in 1991; road drama from United States.",
-      "explanation": "That synopsis is the plot of Thelma & Louise (1991)."
+      "hint": "Ridley Scott's 1991 American road drama stars Susan Sarandon and Geena Davis.",
+      "explanation": "Callie Khouri's screenplay turns two friends' escape into a story of female friendship, freedom, and violence born of narrowing choices.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
     },
     {
       "id": "GSYN-0012",
@@ -257,7 +334,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Twin sisters separated as babies meet by chance at summer camp and scheme to reunite their divorced parents.",
       "media": {
@@ -269,8 +348,13 @@
         "parent trap",
         "the parent trap"
       ],
-      "hint": "Released in 1998; family comedy from United States.",
-      "explanation": "That synopsis is the plot of The Parent Trap (1998)."
+      "hint": "This 1998 American family comedy by Nancy Meyers gives Lindsay Lohan a dual role as twin sisters.",
+      "explanation": "This remake of a 1961 Disney film uses an identity swap between London and California to test whether a separated family can be reunited.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0013",
@@ -280,7 +364,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A retired gunfighter and widowed farmer takes one last bounty job that forces him back into the violence he had renounced.",
       "media": {
@@ -291,8 +377,13 @@
       "aliases": [
         "unforgiven"
       ],
-      "hint": "Released in 1992; western from United States.",
-      "explanation": "That synopsis is the plot of Unforgiven (1992)."
+      "hint": "Clint Eastwood directed and stars in this 1992 American western, alongside Gene Hackman and Morgan Freeman.",
+      "explanation": "It dismantles the gunfighter myth by presenting violence as an old wound rather than a path to honor.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1992
+      }
     },
     {
       "id": "GSYN-0014",
@@ -302,7 +393,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A meticulous Los Angeles thief and the obsessive detective hunting him recognize themselves in each other as a final heist approaches.",
       "media": {
@@ -313,8 +406,13 @@
       "aliases": [
         "heat"
       ],
-      "hint": "Released in 1995; crime thriller from United States.",
-      "explanation": "That synopsis is the plot of Heat (1995)."
+      "hint": "This 1995 American crime thriller by Michael Mann brings Al Pacino and Robert De Niro together in Los Angeles.",
+      "explanation": "Two professionals on opposite sides of the law both sacrifice private life to work obsession, making their pursuit feel like a mirror.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0015",
@@ -324,7 +422,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A farm boy joins rebels, a smuggler, and an old knight to rescue a princess and destroy a planet-killing battle station.",
       "media": {
@@ -337,8 +437,13 @@
         "star wars",
         "star wars: episode iv - a new hope"
       ],
-      "hint": "Released in 1977; space opera from United States.",
-      "explanation": "That synopsis is the plot of Star Wars: Episode IV - A New Hope (1977)."
+      "hint": "George Lucas' 1977 American space opera stars Mark Hamill, Harrison Ford, and Carrie Fisher.",
+      "explanation": "Old adventure serials, westerns, and samurai films are fused into a myth of a young hero against a galactic empire.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
     },
     {
       "id": "GSYN-0016",
@@ -348,7 +453,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A laid-back bowler is mistaken for a millionaire with the same name and dragged into a kidnapping scheme over a ruined rug.",
       "media": {
@@ -360,8 +467,13 @@
         "big lebowski",
         "the big lebowski"
       ],
-      "hint": "Released in 1998; comedy from United States.",
-      "explanation": "That synopsis is the plot of The Big Lebowski (1998)."
+      "hint": "This 1998 American comedy by Joel and Ethan Coen stars Jeff Bridges, John Goodman, and Julianne Moore.",
+      "explanation": "Its detective mystery is deliberately tangled, while its laid-back lead becomes an odd moral center amid chaotic Los Angeles.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0017",
@@ -371,7 +483,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A Brooklyn teenager gains spider powers and meets counterparts from other dimensions who must stop a collider from destroying reality.",
       "media": {
@@ -383,8 +497,13 @@
         "into the spider-verse",
         "spider-man: into the spider-verse"
       ],
-      "hint": "Released in 2018; animated superhero film from United States.",
-      "explanation": "That synopsis is the plot of Spider-Man: Into the Spider-Verse (2018)."
+      "hint": "This 2018 American animated superhero film follows Miles Morales and uses a layered printed-comic visual style.",
+      "explanation": "This Sony animation celebrates the idea that anyone can wear the hero's mask, while giving each dimension its own visual language.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0018",
@@ -394,7 +513,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A child psychologist tries to help a young boy who claims he can see and talk to dead people.",
       "media": {
@@ -406,8 +527,13 @@
         "sixth sense",
         "the sixth sense"
       ],
-      "hint": "Released in 1999; supernatural thriller from United States.",
-      "explanation": "That synopsis is the plot of The Sixth Sense (1999)."
+      "hint": "This 1999 American supernatural thriller by Shyamalan stars Bruce Willis and Haley Joel Osment.",
+      "explanation": "The therapist and child patient's relationship is built as a story of grief and redemption, not merely a puzzle with a final twist.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GSYN-0019",
@@ -417,7 +543,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A man who cannot form new memories hunts his wife's killer using notes, Polaroids, and tattoos to track what he keeps forgetting.",
       "media": {
@@ -428,8 +556,13 @@
       "aliases": [
         "memento"
       ],
-      "hint": "Released in 2000; neo-noir thriller from United States.",
-      "explanation": "That synopsis is the plot of Memento (2000)."
+      "hint": "Christopher Nolan's 2000 American neo-noir thriller stars Guy Pearce and Carrie-Anne Moss.",
+      "explanation": "Its backward and forward strands meeting in the middle make viewers share fragile memory and the danger of self-deception.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0020",
@@ -439,7 +572,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A troubled teenager is visited by a figure in a rabbit costume who tells him the world will end in twenty-eight days.",
       "media": {
@@ -450,8 +585,13 @@
       "aliases": [
         "donnie darko"
       ],
-      "hint": "Released in 2001; science fiction drama from United States.",
-      "explanation": "That synopsis is the plot of Donnie Darko (2001)."
+      "hint": "This 2001 American science fiction drama by Richard Kelly stars Jake Gyllenhaal and Jena Malone.",
+      "explanation": "This cult film mixes teenage anxiety, time travel, and satire of late-1980s American suburbia.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GSYN-0021",
@@ -461,7 +601,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An aspiring actress in Los Angeles helps an amnesiac woman discover who she is, in a story where dreams and reality blur.",
       "media": {
@@ -472,8 +614,13 @@
       "aliases": [
         "mulholland drive"
       ],
-      "hint": "Released in 2001; surreal mystery from United States.",
-      "explanation": "That synopsis is the plot of Mulholland Drive (2001)."
+      "hint": "David Lynch's 2001 American surreal mystery stars Naomi Watts and Laura Harring.",
+      "explanation": "First developed as a television pilot, it reads Hollywood as a dream of ambition turning into guilt and shattered identity.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GSYN-0022",
@@ -483,7 +630,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A Jewish classical musician struggles to survive in the ruins of Warsaw during the Nazi occupation.",
       "media": {
@@ -495,8 +644,13 @@
         "pianist",
         "the pianist"
       ],
-      "hint": "Released in 2002; biographical drama from Poland.",
-      "explanation": "That synopsis is the plot of The Pianist (2002)."
+      "hint": "This 2002 Polish biographical drama by Roman Polanski stars Adrien Brody as musician Wladyslaw Szpilman.",
+      "explanation": "Survival in Nazi-occupied Warsaw is told through hunger, hiding, and music that remains a hold on humanity.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
     },
     {
       "id": "GSYN-0023",
@@ -506,7 +660,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "In a world where no child has been born for eighteen years, a disillusioned man must escort the first pregnant woman to safety.",
       "media": {
@@ -517,8 +673,13 @@
       "aliases": [
         "children of men"
       ],
-      "hint": "Released in 2006; dystopian thriller from United Kingdom.",
-      "explanation": "That synopsis is the plot of Children of Men (2006)."
+      "hint": "Alfonso Cuaron's 2006 British dystopian thriller stars Clive Owen and Julianne Moore.",
+      "explanation": "Its long takes place viewers inside an infertile society collapsing under fear, nationalism, and state violence.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GSYN-0024",
@@ -528,7 +689,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An East German secret-police officer spying on a playwright couple slowly begins to protect the people he was ordered to destroy.",
       "media": {
@@ -540,8 +703,13 @@
         "lives of others",
         "the lives of others"
       ],
-      "hint": "Released in 2006; drama from Germany.",
-      "explanation": "That synopsis is the plot of The Lives of Others (2006)."
+      "hint": "This 2006 German drama by Florian Henckel von Donnersmarck stars Ulrich Muhe and Martina Gedeck.",
+      "explanation": "Stasi surveillance in East Germany becomes a way to see how art, love, and guilt can change even the most obedient officer.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
     },
     {
       "id": "GSYN-0025",
@@ -551,7 +719,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A married couple's dispute over leaving Iran spirals into a legal and moral crisis involving their daughter and an elderly father with dementia.",
       "media": {
@@ -562,8 +732,13 @@
       "aliases": [
         "a separation"
       ],
-      "hint": "Released in 2011; drama from Iran.",
-      "explanation": "That synopsis is the plot of A Separation (2011)."
+      "hint": "Asghar Farhadi's 2011 Iranian drama stars Payman Maadi and Leila Hatami.",
+      "explanation": "One domestic incident opens conflicts of class, religion, law, and caring for a parent that offer no easy answers.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
     },
     {
       "id": "GSYN-0026",
@@ -573,7 +748,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A kindergarten teacher's life collapses when a small child's innocent lie turns his whole community against him.",
       "media": {
@@ -585,8 +762,13 @@
         "hunt",
         "the hunt"
       ],
-      "hint": "Released in 2012; drama from Denmark.",
-      "explanation": "That synopsis is the plot of The Hunt (2012)."
+      "hint": "This 2012 Danish drama by Thomas Vinterberg stars Mads Mikkelsen as a kindergarten teacher.",
+      "explanation": "An accusation born of a small child's lie shows how quickly a small community turns suspicion into social punishment.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0027",
@@ -596,7 +778,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A boy grows from age six to eighteen in Texas, filmed with the same cast over twelve real years.",
       "media": {
@@ -607,8 +791,13 @@
       "aliases": [
         "boyhood"
       ],
-      "hint": "Released in 2014; coming-of-age drama from United States.",
-      "explanation": "That synopsis is the plot of Boyhood (2014)."
+      "hint": "Richard Linklater's 2014 American coming-of-age drama stars Ellar Coltrane, Patricia Arquette, and Ethan Hawke.",
+      "explanation": "Filming across twelve years lets growing up, divorce, and changing times show directly on the actors' faces.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSYN-0028",
@@ -618,7 +807,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A legendary concierge and his loyal lobby boy are framed for murder amid the theft of a priceless painting in a fading European resort.",
       "media": {
@@ -630,8 +821,13 @@
         "grand budapest hotel",
         "the grand budapest hotel"
       ],
-      "hint": "Released in 2014; comedy drama from United States.",
-      "explanation": "That synopsis is the plot of The Grand Budapest Hotel (2014)."
+      "hint": "This 2014 American comedy drama by Wes Anderson stars Ralph Fiennes and Tony Revolori.",
+      "explanation": "A fictional Central European hotel stages a concierge and lobby boy's friendship amid the old world's collapse under fascism.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSYN-0029",
@@ -641,7 +837,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A shy Black boy in Miami grows into manhood while grappling with his identity, his mother's addiction, and a formative friendship.",
       "media": {
@@ -652,8 +850,13 @@
       "aliases": [
         "moonlight"
       ],
-      "hint": "Released in 2016; coming-of-age drama from United States.",
-      "explanation": "That synopsis is the plot of Moonlight (2016)."
+      "hint": "Barry Jenkins' 2016 American drama follows Chiron across three chapters of life in Miami.",
+      "explanation": "Three actors for one character reveal masculinity, sexuality, and the need for love shaped by a harsh environment.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0030",
@@ -663,7 +866,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A domestic worker in 1970s Mexico City holds a middle-class family together through personal and political turmoil.",
       "media": {
@@ -674,8 +879,13 @@
       "aliases": [
         "roma"
       ],
-      "hint": "Released in 2018; drama from Mexico.",
-      "explanation": "That synopsis is the plot of Roma (2018)."
+      "hint": "This 2018 Mexican drama by Alfonso Cuaron stars Yalitza Aparicio and was filmed in black and white.",
+      "explanation": "The director's childhood memories spotlight an Indigenous domestic worker amid Mexico's political turmoil of the early 1970s.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0031",
@@ -685,7 +895,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A poor Tokyo family that survives by stealing takes in an abused little girl, until a secret unravels their makeshift household.",
       "media": {
@@ -696,8 +908,13 @@
       "aliases": [
         "shoplifters"
       ],
-      "hint": "Released in 2018; drama from Japan.",
-      "explanation": "That synopsis is the plot of Shoplifters (2018)."
+      "hint": "Hirokazu Koreeda's 2018 Japanese drama stars Lily Franky and Sakura Ando.",
+      "explanation": "A chosen family living by petty crime forces the question of whether blood ties matter more than care and togetherness.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0032",
@@ -707,7 +924,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A painter in eighteenth-century Brittany is commissioned to paint a reluctant bride-to-be in secret, and the two women fall in love.",
       "media": {
@@ -718,8 +937,13 @@
       "aliases": [
         "portrait of a lady on fire"
       ],
-      "hint": "Released in 2019; romantic drama from France.",
-      "explanation": "That synopsis is the plot of Portrait of a Lady on Fire (2019)."
+      "hint": "This 2019 French romantic drama by Celine Sciamma stars Noemie Merlant and Adele Haenel.",
+      "explanation": "Painting a marriage portrait in eighteenth-century Brittany becomes a study of the female gaze, freedom, and love constrained by its era.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSYN-0033",
@@ -729,7 +953,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Childhood sweethearts from Seoul reunite in New York decades after one of them emigrated, and reckon with the future they might have shared.",
       "media": {
@@ -740,8 +966,13 @@
       "aliases": [
         "past lives"
       ],
-      "hint": "Released in 2023; romantic drama from United States.",
-      "explanation": "That synopsis is the plot of Past Lives (2023)."
+      "hint": "Celine Song's 2023 American romantic drama stars Greta Lee, Teo Yoo, and John Magaro.",
+      "explanation": "The Korean concept of in-yun frames two childhood friends' reunion around migration, fate, and the lives not chosen.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
     },
     {
       "id": "GSYN-0034",
@@ -751,7 +982,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Two sisters move to the countryside and befriend gentle forest spirits while their mother recovers in hospital.",
       "media": {
@@ -762,8 +995,13 @@
       "aliases": [
         "my neighbor totoro"
       ],
-      "hint": "Released in 1988; animated fantasy from Japan.",
-      "explanation": "That synopsis is the plot of My Neighbor Totoro (1988)."
+      "hint": "This 1988 Japanese animated fantasy by Hayao Miyazaki follows two sisters who move to the countryside with their father.",
+      "explanation": "Forest spirits and rural quiet explore children's anxiety over their mother's illness without turning it into a noisy adventure.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GSYN-0035",
@@ -773,7 +1011,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A teenage boy struggles to care for his little sister after their home is destroyed in the final months of the Second World War.",
       "media": {
@@ -784,8 +1024,13 @@
       "aliases": [
         "grave of the fireflies"
       ],
-      "hint": "Released in 1988; animated war drama from Japan.",
-      "explanation": "That synopsis is the plot of Grave of the Fireflies (1988)."
+      "hint": "Isao Takahata's 1988 Japanese animated war drama follows Seita and Setsuko in Kobe near the end of World War II.",
+      "explanation": "The orphaned siblings' story criticizes war and a society that lets children starve amid defeat.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GSYN-0036",
@@ -795,7 +1040,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A cursed young warrior travels west and is caught between a mining town and the animal gods defending their forest.",
       "media": {
@@ -806,8 +1053,13 @@
       "aliases": [
         "princess mononoke"
       ],
-      "hint": "Released in 1997; animated fantasy from Japan.",
-      "explanation": "That synopsis is the plot of Princess Mononoke (1997)."
+      "hint": "This 1997 Japanese animated fantasy by Hayao Miyazaki follows Ashitaka and San in a forest guarded by gods.",
+      "explanation": "The conflict between Irontown and the forest is not black and white, since industry offers protection while damaging nature.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GSYN-0037",
@@ -817,7 +1069,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "In a rebuilt Tokyo, a biker gang leader tries to save his friend, whose awakened psychic powers threaten to destroy the city again.",
       "media": {
@@ -828,8 +1082,13 @@
       "aliases": [
         "akira"
       ],
-      "hint": "Released in 1988; animated science fiction from Japan.",
-      "explanation": "That synopsis is the plot of Akira (1988)."
+      "hint": "This 1988 Japanese animated science fiction film by Katsuhiro Otomo is set in Neo-Tokyo among teenage biker gangs.",
+      "explanation": "Otomo's manga adaptation uses Tetsuo's psychic power to address nuclear trauma, military authority, and a body spinning out of control.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1988
+      }
     },
     {
       "id": "GSYN-0038",
@@ -839,7 +1098,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A pop idol who quits singing to become an actress is stalked by an obsessed fan as her grip on reality slips.",
       "media": {
@@ -850,8 +1111,13 @@
       "aliases": [
         "perfect blue"
       ],
-      "hint": "Released in 1997; animated psychological thriller from Japan.",
-      "explanation": "That synopsis is the plot of Perfect Blue (1997)."
+      "hint": "This 1997 Japanese animated psychological thriller by Satoshi Kon follows former pop idol Mima Kirigoe.",
+      "explanation": "The shift from idol singer to actress opens cracks between public image, a stalker, and an identity no longer stable.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GSYN-0039",
@@ -861,7 +1127,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A young hatmaker cursed into an old woman's body seeks help from a vain wizard whose home walks on mechanical legs.",
       "media": {
@@ -872,8 +1140,13 @@
       "aliases": [
         "howl's moving castle"
       ],
-      "hint": "Released in 2004; animated fantasy from Japan.",
-      "explanation": "That synopsis is the plot of Howl's Moving Castle (2004)."
+      "hint": "Hayao Miyazaki's 2004 Japanese animated fantasy features the voices of Chieko Baisho and Takuya Kimura.",
+      "explanation": "This Diana Wynne Jones adaptation uses Sophie's aging curse to address war, courage, and love that sees beyond appearance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
     },
     {
       "id": "GSYN-0040",
@@ -883,7 +1156,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An elderly man with dementia struggles to make sense of his changing surroundings and the people who claim to know him.",
       "media": {
@@ -895,8 +1170,13 @@
         "father",
         "the father"
       ],
-      "hint": "Released in 2020; psychological drama from United Kingdom and France.",
-      "explanation": "That synopsis is the plot of The Father (2020)."
+      "hint": "This 2020 British-French psychological drama by Florian Zeller stars Anthony Hopkins and Olivia Colman.",
+      "explanation": "Zeller's stage adaptation places viewers inside a fracturing memory, so the flat and loved ones' faces keep changing meaning.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSYN-0041",
@@ -906,7 +1186,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Villagers in colonial India challenge British officers to a cricket match to escape an oppressive land tax.",
       "media": {
@@ -917,8 +1199,13 @@
       "aliases": [
         "lagaan"
       ],
-      "hint": "Released in 2001; sports drama from India.",
-      "explanation": "That synopsis is the plot of Lagaan (2001)."
+      "hint": "Ashutosh Gowariker's 2001 Indian sports drama stars Aamir Khan in a village under British colonial rule.",
+      "explanation": "A cricket match against colonial rulers puts taxes and farmers' dignity at stake as they learn their rulers' game.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
     },
     {
       "id": "GSYN-0042",
@@ -928,7 +1215,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Two young Indians living in London fall in love on a trip through Europe, but her family has arranged another marriage.",
       "media": {
@@ -940,8 +1229,13 @@
         "ddlj",
         "dilwale dulhania le jayenge"
       ],
-      "hint": "Released in 1995; romantic drama from India.",
-      "explanation": "That synopsis is the plot of Dilwale Dulhania Le Jayenge (1995)."
+      "hint": "This 1995 Indian romantic drama by Aditya Chopra pairs Shah Rukh Khan and Kajol in Europe and then Punjab.",
+      "explanation": "Love between Indian diaspora children is tested by family honor and an arranged match, a theme behind its very long Mumbai run.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0043",
@@ -951,7 +1245,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A boy who brings origami to life with music sets out on a quest to find his late father's magical armor.",
       "media": {
@@ -962,8 +1258,13 @@
       "aliases": [
         "kubo and the two strings"
       ],
-      "hint": "Released in 2016; animated fantasy from United States.",
-      "explanation": "That synopsis is the plot of Kubo and the Two Strings (2016)."
+      "hint": "Laika's 2016 American stop-motion animation uses a shamisen and origami as weapons and storytelling tools.",
+      "explanation": "Japanese folklore, grief for a mother, and family memory are woven through paper figures and battles against witch aunts.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0044",
@@ -973,7 +1274,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A shipwrecked service machine stranded on an island learns to survive by becoming the adoptive mother of an orphaned gosling.",
       "media": {
@@ -985,8 +1288,13 @@
         "the wild robot",
         "wild robot"
       ],
-      "hint": "Released in 2024; animated science fiction from United States.",
-      "explanation": "That synopsis is the plot of The Wild Robot (2024)."
+      "hint": "This 2024 American animation by Chris Sanders voices Lupita Nyong'o as a stranded Rozzum unit.",
+      "explanation": "This Peter Brown adaptation asks whether kindness is programming, a learned habit, or a choice grown from caring for other creatures.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSYN-0045",
@@ -996,7 +1304,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A solitary cat must cooperate with other animals aboard a boat after a great flood submerges its forest home.",
       "media": {
@@ -1007,8 +1317,13 @@
       "aliases": [
         "flow"
       ],
-      "hint": "Released in 2024; animated adventure from Latvia.",
-      "explanation": "That synopsis is the plot of Flow (2024)."
+      "hint": "Gints Zilbalodis' 2024 Latvian animation follows a black cat without dialogue through a flooded world.",
+      "explanation": "A boat of animals from different species becomes a story of cooperation and trust told only through movement, sound, and water.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSYN-0046",
@@ -1018,7 +1333,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Two lovesick Hong Kong policemen cross paths with mysterious women in stories linked by canned pineapple and a snack bar.",
       "media": {
@@ -1029,8 +1346,13 @@
       "aliases": [
         "chungking express"
       ],
-      "hint": "Released in 1994; romantic drama from Hong Kong.",
-      "explanation": "That synopsis is the plot of Chungking Express (1994)."
+      "hint": "This 1994 Hong Kong romantic drama by Wong Kar-wai stars Takeshi Kaneshiro, Brigitte Lin, Tony Leung, and Faye Wong.",
+      "explanation": "Two heartbroken policemen's stories are linked by fast food, expiration dates, and a city moving too fast for love.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GSYN-0047",
@@ -1040,7 +1362,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A Taipei family faces weddings, illness, first love, and regret across three generations over the course of a year.",
       "media": {
@@ -1051,8 +1375,13 @@
       "aliases": [
         "yi yi"
       ],
-      "hint": "Released in 2000; drama from Taiwan.",
-      "explanation": "That synopsis is the plot of Yi Yi (2000)."
+      "hint": "Edward Yang's 2000 Taiwanese drama follows the Jian family in Taipei across one year.",
+      "explanation": "Three generations face business crisis, first love, and death as the camera patiently observes city and home spaces.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0048",
@@ -1062,7 +1391,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A widowed master chef in Taipei cooks elaborate Sunday banquets for his three adult daughters while each of them hides a changing love life.",
       "media": {
@@ -1073,8 +1404,13 @@
       "aliases": [
         "eat drink man woman"
       ],
-      "hint": "Released in 1994; comedy drama from Taiwan.",
-      "explanation": "That synopsis is the plot of Eat Drink Man Woman (1994)."
+      "hint": "This 1994 Taiwanese comedy drama by Ang Lee centers on widowed chef Chu and his three daughters.",
+      "explanation": "Family dinner rituals become a battleground of tradition, sexuality, and women's independence in a changing Taipei.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1994
+      }
     },
     {
       "id": "GSYN-0049",
@@ -1084,7 +1420,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An Indonesian student in Cairo is torn between love, faith, and a marriage that tests his principles.",
       "media": {
@@ -1096,8 +1434,13 @@
         "ayat ayat cinta",
         "ayat-ayat cinta"
       ],
-      "hint": "Released in 2008; romantic drama from Indonesia.",
-      "explanation": "That synopsis is the plot of Ayat-Ayat Cinta (2008)."
+      "hint": "Hanung Bramantyo's 2008 Indonesian romantic drama stars Fedi Nuril, Rianti Cartwright, and Carissa Putri.",
+      "explanation": "This Habiburrahman El Shirazy adaptation blends study in Egypt, love, and polygamy into a moral debate widely discussed by Indonesian audiences.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GSYN-0050",
@@ -1107,7 +1450,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A young woman in a drought-stricken village claims to have seen the Virgin Mary, drawing crowds of believers and skeptics.",
       "media": {
@@ -1118,8 +1463,13 @@
       "aliases": [
         "himala"
       ],
-      "hint": "Released in 1982; drama from Philippines.",
-      "explanation": "That synopsis is the plot of Himala (1982)."
+      "hint": "This 1982 Filipino drama by Ishmael Bernal stars Nora Aunor as Elsa in the village of Cupang.",
+      "explanation": "A claimed vision of the Virgin Mary turns a poor village into a pilgrimage center, exposing faith, exploitation, and sexual violence.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1982
+      }
     },
     {
       "id": "GSYN-0051",
@@ -1129,7 +1479,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A young professional is asked by his father to take over the family grocery store, straining his career and his brother's feelings.",
       "media": {
@@ -1141,8 +1493,13 @@
         "cek toko sebelah",
         "check the store next door"
       ],
-      "hint": "Released in 2016; comedy drama from Indonesia.",
-      "explanation": "That synopsis is the plot of Check the Store Next Door (2016)."
+      "hint": "Ernest Prakasa's 2016 Indonesian comedy drama stars Ernest, Dion Wiyoko, and Chew Kin Wah.",
+      "explanation": "Rivalry between two Chinese-Indonesian family businesses explores parental expectations, stereotypes, and children's career choices.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0052",
@@ -1152,7 +1509,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A woman judged for her appearance is pressured to change her looks to advance at a cosmetics company.",
       "media": {
@@ -1164,8 +1523,13 @@
         "imperfect",
         "imperfect: karier, cinta & timbangan"
       ],
-      "hint": "Released in 2019; comedy drama from Indonesia.",
-      "explanation": "That synopsis is the plot of Imperfect (2019)."
+      "hint": "This 2019 Indonesian comedy drama by Ernest Prakasa stars Jessica Mila and Reza Rahadian.",
+      "explanation": "Cosmetics industry beauty standards and social media pressure are tested through Rara, who learns to accept her body without surrendering to mockery.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSYN-0053",
@@ -1175,7 +1539,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Three siblings confront long-buried family trauma after a secret from their past surfaces.",
       "media": {
@@ -1188,8 +1554,13 @@
         "nkcthi",
         "one day we'll talk about today"
       ],
-      "hint": "Released in 2020; family drama from Indonesia.",
-      "explanation": "That synopsis is the plot of One Day We'll Talk About Today (2020)."
+      "hint": "Angga Dwimas Sasongko's 2020 Indonesian family drama stars Rio Dewanto, Sheila Dara, and Rachel Amanda.",
+      "explanation": "Beginning as Marchella FP's Instagram project, the Narendra family's secret opens old wounds around grief and how parents protect children.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
     },
     {
       "id": "GSYN-0054",
@@ -1199,7 +1570,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A brilliant scholarship student runs an exam-cheating business that escalates into an international test heist.",
       "media": {
@@ -1210,8 +1583,13 @@
       "aliases": [
         "bad genius"
       ],
-      "hint": "Released in 2017; thriller from Thailand.",
-      "explanation": "That synopsis is the plot of Bad Genius (2017)."
+      "hint": "This 2017 Thai thriller by Nattawut Poonpiriya stars Chutimon Chuengcharoensukying as Lynn.",
+      "explanation": "Cross-border exam cheating is staged like a heist while spotlighting class inequality in an elite Thai school.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
     },
     {
       "id": "GSYN-0055",
@@ -1221,7 +1599,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A directionless young man moves in to care for his terminally ill grandmother, hoping to inherit her house.",
       "media": {
@@ -1232,8 +1612,13 @@
       "aliases": [
         "how to make millions before grandma dies"
       ],
-      "hint": "Released in 2024; drama from Thailand.",
-      "explanation": "That synopsis is the plot of How to Make Millions Before Grandma Dies (2024)."
+      "hint": "Pat Boonnitipat's 2024 Thai drama stars Putthipong Assaratanakul and Usha Seamkhum.",
+      "explanation": "A grandson's inheritance motive for caring for his sick grandmother becomes a portrait of a Thai-Chinese family, elderly loneliness, and belatedly recognized love.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     },
     {
       "id": "GSYN-0056",
@@ -1243,7 +1628,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A poor family in rural Bengal endures hardship and loss while their young son discovers the wonders of the world around him.",
       "media": {
@@ -1254,8 +1641,13 @@
       "aliases": [
         "pather panchali"
       ],
-      "hint": "Released in 1955; drama from India.",
-      "explanation": "That synopsis is the plot of Pather Panchali (1955)."
+      "hint": "This 1955 Indian drama by Satyajit Ray follows Apu and Durga in a Bengal village.",
+      "explanation": "This Bibhutibhushan Bandyopadhyay adaptation uses poverty, rain, and a train to view childhood without excess sentimentality.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1955
+      }
     },
     {
       "id": "GSYN-0057",
@@ -1265,7 +1657,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A woman returns to her ancestral village hoping for an inheritance and finds a curse tied to her family.",
       "media": {
@@ -1277,8 +1671,13 @@
         "impetigore",
         "perempuan tanah jahanam"
       ],
-      "hint": "Released in 2019; horror from Indonesia.",
-      "explanation": "That synopsis is the plot of Impetigore (2019)."
+      "hint": "Joko Anwar's 2019 Indonesian horror film stars Tara Basro and Marissa Anita.",
+      "explanation": "An inherited house in a remote village opens a three-generation curse linking women's trauma, ritual, and family sin.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
     },
     {
       "id": "GSYN-0058",
@@ -1288,7 +1687,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An epidemiologist travels across Indonesia investigating avian flu while reconnecting with old friends through food.",
       "media": {
@@ -1300,8 +1701,13 @@
         "aruna & her palate",
         "aruna dan lidahnya"
       ],
-      "hint": "Released in 2018; romantic drama from Indonesia.",
-      "explanation": "That synopsis is the plot of Aruna & Her Palate (2018)."
+      "hint": "This 2018 Indonesian romantic drama by Edwin stars Dian Sastrowardoyo as epidemiologist Aruna, Nicholas Saputra as chef Bono, and Oka Antara as journalist Farish.",
+      "explanation": "A culinary journey through Surabaya, Pamekasan, Singkawang, and Pontianak reads an old love through taste and memory.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0059",
@@ -1311,7 +1717,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A bankrupt Jakarta family moves to a village and learns to rebuild their life with honesty and togetherness.",
       "media": {
@@ -1323,8 +1731,13 @@
         "cemara's family",
         "keluarga cemara"
       ],
-      "hint": "Released in 2018; family drama from Indonesia.",
-      "explanation": "That synopsis is the plot of Cemara's Family (2018)."
+      "hint": "Yandy Laurens' 2018 Indonesian family drama stars Ringgo Agus Rahman and Nirina Zubir.",
+      "explanation": "This Arswendo Atmowiloto adaptation follows a family falling into poverty and learning a home can stay warm without luxury.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0060",
@@ -1334,7 +1747,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A brave girl and her classmate foil a kidnapping plot at a tea plantation through songs and courage.",
       "media": {
@@ -1346,8 +1761,13 @@
         "petualangan sherina",
         "sherina's adventure"
       ],
-      "hint": "Released in 2000; children's musical adventure from Indonesia.",
-      "explanation": "That synopsis is the plot of Sherina's Adventure (2000)."
+      "hint": "This 2000 Indonesian children's musical adventure by Riri Riza stars Sherina Munaf and Derby Romero.",
+      "explanation": "Elfa Secioria's songs and a kidnapping at a Lembang tea plantation make a city girl and a quiet boy's friendship light yet memorable.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0061",
@@ -1357,7 +1777,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A sheltered Jakarta teenager clashes with, then falls for, the son of her parents' friends who studies in Paris.",
       "media": {
@@ -1369,8 +1791,13 @@
         "eiffel im in love",
         "eiffel... i'm in love"
       ],
-      "hint": "Released in 2003; teen romance from Indonesia.",
-      "explanation": "That synopsis is the plot of Eiffel... I'm in Love (2003)."
+      "hint": "Nasri Cheppy's 2003 Indonesian teen romance stars Samuel Rizal and Shandy Aulia.",
+      "explanation": "An arranged match between two teenagers who dislike each other, in Jakarta and Paris, marked the revival of early-2000s Indonesian teen cinema.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
     },
     {
       "id": "GSYN-0062",
@@ -1380,7 +1807,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "An impoverished village woman raises her sons alone through debt, drought, and a moneylender's cruelty, and must finally judge her own child.",
       "media": {
@@ -1391,8 +1820,13 @@
       "aliases": [
         "mother india"
       ],
-      "hint": "Released in 1957; drama from India.",
-      "explanation": "That synopsis is the plot of Mother India (1957)."
+      "hint": "This 1957 Indian drama by Mehboob Khan stars Nargis as Radha in a farming village.",
+      "explanation": "A mother's sacrifice against a moneylender, floods, and a wayward son makes it an allegory of newly independent India bearing development's burden.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GSYN-0063",
@@ -1402,7 +1836,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Three Belitung teenagers chase their dream of studying in Paris despite poverty and doubt.",
       "media": {
@@ -1414,8 +1850,13 @@
         "sang pemimpi",
         "the dreamer"
       ],
-      "hint": "Released in 2009; drama from Indonesia.",
-      "explanation": "That synopsis is the plot of The Dreamer (2009)."
+      "hint": "Riri Riza's 2009 Indonesian drama stars Vikri Septiawan, Ahmad Syaifullah, and Azwir Fitrianto.",
+      "explanation": "This sequel to the Laskar Pelangi story carries Ikal and Arai from Belitung toward studying in Paris despite every limitation.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
     },
     {
       "id": "GSYN-0064",
@@ -1425,7 +1866,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A boy sent to a boarding school in East Java forms friendships that carry his ambitions across the world.",
       "media": {
@@ -1437,8 +1880,13 @@
         "negeri 5 menara",
         "the land of five towers"
       ],
-      "hint": "Released in 2012; drama from Indonesia.",
-      "explanation": "That synopsis is the plot of The Land of Five Towers (2012)."
+      "hint": "This 2012 Indonesian drama by Affandi Abdul Rachman stars Gazza Zubizareta and Donny Alamsyah.",
+      "explanation": "This Ahmad Fuadi adaptation places Alif at the Pondok Madani boarding school and tests the mantra man jadda wajada in daily discipline.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0065",
@@ -1448,7 +1896,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Five friends reunite after months apart to climb Mount Semeru and test their bond.",
       "media": {
@@ -1460,8 +1910,13 @@
         "5 cm",
         "lima sentimeter"
       ],
-      "hint": "Released in 2012; adventure drama from Indonesia.",
-      "explanation": "That synopsis is the plot of 5 cm (2012)."
+      "hint": "Rizal Mantovani's 2012 Indonesian adventure drama stars Herjunot Ali, Fedi Nuril, and Pevita Pearce.",
+      "explanation": "Five friends climbing Mahameru test friendship, a love triangle, and keeping a dream held just before one's eyes.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0066",
@@ -1471,7 +1926,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A pianist who pretends to be blind witnesses a murder and becomes entangled in a web of blackmail and betrayal.",
       "media": {
@@ -1482,8 +1939,13 @@
       "aliases": [
         "andhadhun"
       ],
-      "hint": "Released in 2018; crime thriller from India.",
-      "explanation": "That synopsis is the plot of Andhadhun (2018)."
+      "hint": "This 2018 Indian crime thriller by Sriram Raghavan stars Ayushmann Khurrana and Tabu.",
+      "explanation": "A blind piano player who witnesses a murder pulls viewers through lies where sight and morality are both uncertain.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0067",
@@ -1493,7 +1955,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Two Indian revolutionaries forge a fierce friendship before discovering they stand on opposite sides of the fight against British rule.",
       "media": {
@@ -1504,8 +1968,13 @@
       "aliases": [
         "rrr"
       ],
-      "hint": "Released in 2022; action drama from India.",
-      "explanation": "That synopsis is the plot of RRR (2022)."
+      "hint": "Rajamouli's 2022 Indian action drama stars N T Rama Rao Jr and Ram Charan.",
+      "explanation": "Two fictional fighters from India's colonial history meet in maximal action about friendship, betrayal, and resistance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSYN-0068",
@@ -1515,7 +1984,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A sheltered young woman whose fiancé calls off their wedding takes their planned honeymoon trip to Paris and Amsterdam alone.",
       "media": {
@@ -1526,8 +1997,13 @@
       "aliases": [
         "queen"
       ],
-      "hint": "Released in 2014; comedy drama from India.",
-      "explanation": "That synopsis is the plot of Queen (2014)."
+      "hint": "This 2014 Indian comedy drama by Vikas Bahl stars Kangana Ranaut as Rani from Delhi.",
+      "explanation": "A solo honeymoon to Paris and Amsterdam transforms a woman left by her fiance into someone finding courage and new friends.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
     },
     {
       "id": "GSYN-0069",
@@ -1537,7 +2013,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A pickpocket hired as a maid to a wealthy Japanese heiress in 1930s Korea becomes part of a con that turns into forbidden love.",
       "media": {
@@ -1549,8 +2027,13 @@
         "handmaiden",
         "the handmaiden"
       ],
-      "hint": "Released in 2016; psychological thriller from South Korea.",
-      "explanation": "That synopsis is the plot of The Handmaiden (2016)."
+      "hint": "Park Chan-wook's 2016 South Korean psychological thriller stars Kim Min-hee and Kim Tae-ri.",
+      "explanation": "Sarah Waters's novel is moved to Japanese-occupied Korea, where an inheritance con becomes women's love and liberation.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
     },
     {
       "id": "GSYN-0070",
@@ -1560,7 +2043,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An aspiring writer reconnects with a former classmate and grows suspicious of her wealthy new boyfriend, who claims to set fire to abandoned greenhouses.",
       "media": {
@@ -1571,8 +2056,13 @@
       "aliases": [
         "burning"
       ],
-      "hint": "Released in 2018; psychological drama from South Korea.",
-      "explanation": "That synopsis is the plot of Burning (2018)."
+      "hint": "This 2018 South Korean psychological drama by Lee Chang-dong stars Yoo Ah-in, Steven Yeun, and Jeon Jong-seo.",
+      "explanation": "A Haruki Murakami short story becomes a mystery of social class, fragile masculinity, and Hae-mi's never-certain disappearance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
     },
     {
       "id": "GSYN-0071",
@@ -1582,7 +2072,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A poor father and his son search Rome for the stolen bicycle he needs to keep his new job.",
       "media": {
@@ -1594,8 +2086,13 @@
         "bicycle thieves",
         "ladri di biciclette"
       ],
-      "hint": "Released in 1948; neorealist drama from Italy.",
-      "explanation": "That synopsis is the plot of Bicycle Thieves (1948)."
+      "hint": "Vittorio De Sica's 1948 Italian neorealist drama stars Lamberto Maggiorani and Enzo Staiola.",
+      "explanation": "The search for a stolen bike in postwar Rome shows poverty forcing a decent father to consider stealing for work.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1948
+      }
     },
     {
       "id": "GSYN-0072",
@@ -1605,7 +2102,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A married detective investigating a man's death from a mountain fall becomes dangerously drawn to the victim's widow.",
       "media": {
@@ -1616,8 +2115,13 @@
       "aliases": [
         "decision to leave"
       ],
-      "hint": "Released in 2022; romantic mystery from South Korea.",
-      "explanation": "That synopsis is the plot of Decision to Leave (2022)."
+      "hint": "This 2022 South Korean romantic mystery by Park Chan-wook stars Park Hae-il and Tang Wei.",
+      "explanation": "An investigation into a husband's death in Busan becomes a forbidden love story told through phones, fog, and restrained glances.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
     },
     {
       "id": "GSYN-0073",
@@ -1627,7 +2131,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An intellectually disabled father wrongly imprisoned for murder wins over his fellow inmates, who smuggle his young daughter inside to see him.",
       "media": {
@@ -1638,8 +2144,13 @@
       "aliases": [
         "miracle in cell no. 7"
       ],
-      "hint": "Released in 2013; comedy drama from South Korea.",
-      "explanation": "That synopsis is the plot of Miracle in Cell No. 7 (2013)."
+      "hint": "Lee Hwan-kyung's 2013 South Korean comedy drama stars Ryu Seung-ryong and Kal So-won.",
+      "explanation": "An intellectually disabled father unjustly imprisoned, and his daughter hidden by fellow inmates, test the legal system's empathy.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
     },
     {
       "id": "GSYN-0074",
@@ -1649,7 +2160,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A shoe-company executive must decide whether to pay a fortune in ransom after kidnappers mistakenly take his chauffeur's son instead of his own.",
       "media": {
@@ -1660,8 +2173,13 @@
       "aliases": [
         "high and low"
       ],
-      "hint": "Released in 1963; crime drama from Japan.",
-      "explanation": "That synopsis is the plot of High and Low (1963)."
+      "hint": "This 1963 Japanese crime drama by Akira Kurosawa stars Toshiro Mifune as shoe executive Gondo.",
+      "explanation": "A chauffeur's child's kidnapping forces a rich man to choose between wealth and a life, exposing Yokohama's class divide.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1963
+      }
     },
     {
       "id": "GSYN-0075",
@@ -1671,7 +2189,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A ronin who asks a clan for permission to die by ritual suicide tells a story that exposes the clan's cruelty and hypocrisy.",
       "media": {
@@ -1682,8 +2202,13 @@
       "aliases": [
         "harakiri"
       ],
-      "hint": "Released in 1962; samurai drama from Japan.",
-      "explanation": "That synopsis is the plot of Harakiri (1962)."
+      "hint": "Masaki Kobayashi's 1962 Japanese samurai drama stars Tatsuya Nakadai as the ronin Tsugumo.",
+      "explanation": "A seppuku request at the Ii clan estate becomes an indictment of samurai honor used to oppress the poor.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1962
+      }
     },
     {
       "id": "GSYN-0076",
@@ -1693,7 +2218,9 @@
       "type": "guess",
       "difficulty": 1,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A class of ninth-grade students is taken to an island and forced by the government to fight until only one survives.",
       "media": {
@@ -1704,8 +2231,13 @@
       "aliases": [
         "battle royale"
       ],
-      "hint": "Released in 2000; dystopian action from Japan.",
-      "explanation": "That synopsis is the plot of Battle Royale (2000)."
+      "hint": "This 2000 Japanese dystopian action film by Kinji Fukasaku stars Tatsuya Fujiwara and Takeshi Kitano.",
+      "explanation": "A class of students is forced by a state fearing its youth to kill one another on a remote island.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0077",
@@ -1715,7 +2247,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An unemployed cellist reluctantly takes a job preparing bodies for funerals and finds unexpected dignity in the work.",
       "media": {
@@ -1726,8 +2260,13 @@
       "aliases": [
         "departures"
       ],
-      "hint": "Released in 2008; drama from Japan.",
-      "explanation": "That synopsis is the plot of Departures (2008)."
+      "hint": "Yojiro Takita's 2008 Japanese drama stars Masahiro Motoki as former cellist Daigo.",
+      "explanation": "Work preparing the dead, seen as shameful, instead teaches Daigo the dignity of death and reconciliation with his father.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
     },
     {
       "id": "GSYN-0078",
@@ -1737,7 +2276,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A medieval knight returning from the Crusades plays a game of chess against Death while plague ravages his homeland.",
       "media": {
@@ -1749,8 +2290,13 @@
         "seventh seal",
         "the seventh seal"
       ],
-      "hint": "Released in 1957; fantasy drama from Sweden.",
-      "explanation": "That synopsis is the plot of The Seventh Seal (1957)."
+      "hint": "This 1957 Swedish fantasy drama by Ingmar Bergman stars Max von Sydow as knight Antonius Block.",
+      "explanation": "A chess game against Death in plague-struck Sweden questions a silent God and the meaning of a brief life.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1957
+      }
     },
     {
       "id": "GSYN-0079",
@@ -1760,7 +2306,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "An actress who has stopped speaking is cared for by a nurse on a remote island, and their identities begin to blur.",
       "media": {
@@ -1771,8 +2319,13 @@
       "aliases": [
         "persona"
       ],
-      "hint": "Released in 1966; psychological drama from Sweden.",
-      "explanation": "That synopsis is the plot of Persona (1966)."
+      "hint": "Ingmar Bergman's 1966 Swedish psychological drama stars Bibi Andersson and Liv Ullmann.",
+      "explanation": "An actress who stops speaking and a nurse who keeps talking on a remote island blur the boundary between their identities.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1966
+      }
     },
     {
       "id": "GSYN-0080",
@@ -1782,7 +2335,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A small-time Philadelphia boxer gets an unlikely shot at the heavyweight championship.",
       "media": {
@@ -1793,8 +2348,13 @@
       "aliases": [
         "rocky"
       ],
-      "hint": "Released in 1976; sports drama from United States.",
-      "explanation": "That synopsis is the plot of Rocky (1976)."
+      "hint": "This 1976 American sports drama by John Avildsen was written by and stars Sylvester Stallone.",
+      "explanation": "A down-and-out Philadelphia boxer given a shot at the champion makes endurance, not victory, the measure of self-worth.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1976
+      }
     },
     {
       "id": "GSYN-0081",
@@ -1804,7 +2364,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A police chief, a marine biologist, and a shark hunter set out to kill a great white terrorizing a beach town.",
       "media": {
@@ -1815,8 +2377,13 @@
       "aliases": [
         "jaws"
       ],
-      "hint": "Released in 1975; thriller from United States.",
-      "explanation": "That synopsis is the plot of Jaws (1975)."
+      "hint": "Steven Spielberg's 1975 American thriller stars Roy Scheider, Robert Shaw, and Richard Dreyfuss.",
+      "explanation": "A shark rarely seen because of mechanical problems builds tension through John Williams's music and a beach town's fear.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
     },
     {
       "id": "GSYN-0082",
@@ -1826,7 +2393,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A summer romance between a leather-jacketed teen and a wholesome new student is tested by high-school cliques in the 1950s.",
       "media": {
@@ -1837,8 +2406,13 @@
       "aliases": [
         "grease"
       ],
-      "hint": "Released in 1978; musical romance from United States.",
-      "explanation": "That synopsis is the plot of Grease (1978)."
+      "hint": "This 1978 American musical romance by Randal Kleiser stars John Travolta and Olivia Newton-John.",
+      "explanation": "This stage musical adaptation turns school gangs, car racing, and 1950s pop songs into hugely popular teenage nostalgia.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1978
+      }
     },
     {
       "id": "GSYN-0083",
@@ -1848,7 +2422,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A spirited governess brings music and warmth to a widowed naval captain's seven children in pre-war Austria.",
       "media": {
@@ -1860,8 +2436,13 @@
         "sound of music",
         "the sound of music"
       ],
-      "hint": "Released in 1965; musical drama from United States.",
-      "explanation": "That synopsis is the plot of The Sound of Music (1965)."
+      "hint": "Robert Wise's 1965 American musical drama stars Julie Andrews and Christopher Plummer in Austria.",
+      "explanation": "The von Trapp family, Rodgers and Hammerstein songs, and escape from the Nazis blend family warmth with historical threat.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1965
+      }
     },
     {
       "id": "GSYN-0084",
@@ -1871,7 +2452,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A magical nanny arrives by umbrella to transform the lives of two children and their distant banker father.",
       "media": {
@@ -1882,8 +2465,13 @@
       "aliases": [
         "mary poppins"
       ],
-      "hint": "Released in 1964; musical fantasy from United States.",
-      "explanation": "That synopsis is the plot of Mary Poppins (1964)."
+      "hint": "This 1964 American musical fantasy by Robert Stevenson stars Julie Andrews and Dick Van Dyke.",
+      "explanation": "A magical nanny in Edwardian London uses songs and mixed animation to return a banker father's attention to his children.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1964
+      }
     },
     {
       "id": "GSYN-0085",
@@ -1893,7 +2481,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A neglected Paris schoolboy drifts from petty mischief into crime and is sent to a reform school by his parents.",
       "media": {
@@ -1905,8 +2495,13 @@
         "400 blows",
         "the 400 blows"
       ],
-      "hint": "Released in 1959; drama from France.",
-      "explanation": "That synopsis is the plot of The 400 Blows (1959)."
+      "hint": "Francois Truffaut's 1959 French drama stars Jean-Pierre Leaud as Antoine Doinel.",
+      "explanation": "This key French New Wave film follows a Paris boy neglected by parents and school until he ends at the seashore.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1959
+      }
     },
     {
       "id": "GSYN-0086",
@@ -1916,7 +2511,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "An elderly Parisian couple's lifelong devotion is tested when the wife suffers a stroke and slowly declines.",
       "media": {
@@ -1927,8 +2524,13 @@
       "aliases": [
         "amour"
       ],
-      "hint": "Released in 2012; romantic drama from Austria.",
-      "explanation": "That synopsis is the plot of Amour (2012)."
+      "hint": "This 2012 Austrian romantic drama by Michael Haneke stars Jean-Louis Trintignant and Emmanuelle Riva.",
+      "explanation": "An elderly musician couple in Paris faces stroke and memory decline in a portrait of love refusing easy sentimentality.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2012
+      }
     },
     {
       "id": "GSYN-0087",
@@ -1938,7 +2540,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A Jewish prince betrayed by a Roman friend endures slavery and seeks redemption through a chariot race.",
       "media": {
@@ -1950,8 +2554,13 @@
         "ben hur",
         "ben-hur"
       ],
-      "hint": "Released in 1959; historical epic from United States.",
-      "explanation": "That synopsis is the plot of Ben-Hur (1959)."
+      "hint": "William Wyler's 1959 American historical epic stars Charlton Heston and Stephen Boyd.",
+      "explanation": "A Jewish prince betrayed by his Roman friend passes through slavery, a chariot race, and revenge in the time of Christ.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1959
+      }
     },
     {
       "id": "GSYN-0088",
@@ -1961,7 +2570,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A British officer unites Arab tribes against the Ottoman Empire during the First World War.",
       "media": {
@@ -1972,8 +2583,13 @@
       "aliases": [
         "lawrence of arabia"
       ],
-      "hint": "Released in 1962; historical epic from United Kingdom.",
-      "explanation": "That synopsis is the plot of Lawrence of Arabia (1962)."
+      "hint": "This 1962 British historical epic by David Lean stars Peter O'Toole and Omar Sharif.",
+      "explanation": "A British officer leading the Arab revolt against the Ottomans is shown as heroic yet trapped by identity and imperial ambition.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1962
+      }
     },
     {
       "id": "GSYN-0089",
@@ -1983,7 +2599,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A court composer consumed by envy recounts his rivalry with a brilliant, vulgar young musical genius.",
       "media": {
@@ -1994,8 +2612,13 @@
       "aliases": [
         "amadeus"
       ],
-      "hint": "Released in 1984; biographical drama from United States.",
-      "explanation": "That synopsis is the plot of Amadeus (1984)."
+      "hint": "Milos Forman's 1984 American biographical drama stars Murray Abraham and Tom Hulce.",
+      "explanation": "This Peter Shaffer adaptation reads Salieri's envy of Mozart as an ordinary man's war against seemingly unjust talent.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
     },
     {
       "id": "GSYN-0090",
@@ -2005,7 +2628,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A Scottish commoner leads a rebellion against English rule after personal tragedy.",
       "media": {
@@ -2016,8 +2641,13 @@
       "aliases": [
         "braveheart"
       ],
-      "hint": "Released in 1995; historical epic from United States.",
-      "explanation": "That synopsis is the plot of Braveheart (1995)."
+      "hint": "This 1995 American historical epic, directed by and starring Mel Gibson, is set in thirteenth-century Scotland.",
+      "explanation": "William Wallace's fight against England takes artistic liberties, yet its speeches and battles shaped Scottish patriotism for global audiences.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0091",
@@ -2027,7 +2657,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "A betrayed Roman general is sold into slavery and fights in the arena to avenge his murdered family.",
       "media": {
@@ -2038,8 +2670,13 @@
       "aliases": [
         "gladiator"
       ],
-      "hint": "Released in 2000; historical action drama from United States.",
-      "explanation": "That synopsis is the plot of Gladiator (2000)."
+      "hint": "Ridley Scott's 2000 American historical action drama stars Russell Crowe and Joaquin Phoenix.",
+      "explanation": "A Roman general betrayed by the new emperor fights in the Colosseum arena for revenge and a lost idea of republic.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
     },
     {
       "id": "GSYN-0092",
@@ -2049,7 +2686,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "After D-Day, a squad crosses Normandy to bring home a paratrooper whose brothers have all been killed.",
       "media": {
@@ -2060,8 +2699,13 @@
       "aliases": [
         "saving private ryan"
       ],
-      "hint": "Released in 1998; war drama from United States.",
-      "explanation": "That synopsis is the plot of Saving Private Ryan (1998)."
+      "hint": "This 1998 American war drama by Steven Spielberg stars Tom Hanks and Matt Damon.",
+      "explanation": "The Normandy landing and a mission to save the last of four brothers question the lives exchanged for a symbol of humanity.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0093",
@@ -2071,7 +2715,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A German businessman uses his factory to shelter Jewish workers from the Holocaust.",
       "media": {
@@ -2082,8 +2728,13 @@
       "aliases": [
         "schindler's list"
       ],
-      "hint": "Released in 1993; historical drama from United States.",
-      "explanation": "That synopsis is the plot of Schindler's List (1993)."
+      "hint": "Steven Spielberg's 1993 American historical drama stars Liam Neeson, Ben Kingsley, and Ralph Fiennes.",
+      "explanation": "German industrialist Oskar Schindler, first seeking war profit, ends up saving more than a thousand Jewish workers.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
     },
     {
       "id": "GSYN-0094",
@@ -2093,7 +2744,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer.",
       "media": {
@@ -2105,8 +2758,13 @@
         "silence of the lambs",
         "the silence of the lambs"
       ],
-      "hint": "Released in 1991; psychological thriller from United States.",
-      "explanation": "That synopsis is the plot of The Silence of the Lambs (1991)."
+      "hint": "This 1991 American psychological thriller by Jonathan Demme stars Jodie Foster and Anthony Hopkins.",
+      "explanation": "Rookie FBI agent Clarice Starling seeks serial killer Hannibal Lecter's help to hunt another murderer.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
     },
     {
       "id": "GSYN-0095",
@@ -2116,7 +2774,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "Two detectives hunt a killer who stages murders around the seven deadly sins.",
       "media": {
@@ -2128,8 +2788,13 @@
         "se7en",
         "seven"
       ],
-      "hint": "Released in 1995; crime thriller from United States.",
-      "explanation": "That synopsis is the plot of Se7en (1995)."
+      "hint": "David Fincher's 1995 American crime thriller stars Morgan Freeman and Brad Pitt.",
+      "explanation": "Two detectives hunt a killer using deadly sins as a pattern, in a rainy city that feels rotten and hopeless.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
     },
     {
       "id": "GSYN-0096",
@@ -2139,7 +2804,9 @@
       "type": "guess",
       "difficulty": 3,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "An insomniac office worker and a charismatic soap maker form an underground club that spirals into chaos.",
       "media": {
@@ -2150,8 +2817,13 @@
       "aliases": [
         "fight club"
       ],
-      "hint": "Released in 1999; psychological drama from United States.",
-      "explanation": "That synopsis is the plot of Fight Club (1999)."
+      "hint": "This 1999 American psychological drama by David Fincher stars Edward Norton, Brad Pitt, and Helena Bonham Carter.",
+      "explanation": "This Chuck Palahniuk adaptation satirizes consumerism and masculinity through an underground boxing club turning into an anarchist movement.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
     },
     {
       "id": "GSYN-0097",
@@ -2161,7 +2833,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A janitor with a genius for mathematics is pushed by a therapist to confront his past and his potential.",
       "media": {
@@ -2172,8 +2846,13 @@
       "aliases": [
         "good will hunting"
       ],
-      "hint": "Released in 1997; drama from United States.",
-      "explanation": "That synopsis is the plot of Good Will Hunting (1997)."
+      "hint": "Gus Van Sant's 1997 American drama stars Matt Damon, Robin Williams, and Ben Affleck.",
+      "explanation": "An MIT janitor with extraordinary mathematical talent must choose between a Boston street past and a frightening future.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
     },
     {
       "id": "GSYN-0098",
@@ -2183,7 +2862,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A man slowly realizes his entire life has been broadcast as a reality television show.",
       "media": {
@@ -2195,8 +2876,13 @@
         "the truman show",
         "truman show"
       ],
-      "hint": "Released in 1998; satirical drama from United States.",
-      "explanation": "That synopsis is the plot of The Truman Show (1998)."
+      "hint": "This 1998 American satirical drama by Peter Weir stars Jim Carrey, Laura Linney, and Ed Harris.",
+      "explanation": "A life broadcast from birth as a television show sharply predicts manufactured reality, product placement, and freedom of choice.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
     },
     {
       "id": "GSYN-0099",
@@ -2206,7 +2892,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "classic"
       ],
       "prompt": "A cynical weatherman relives the same small-town festival day over and over until he changes.",
       "media": {
@@ -2217,8 +2905,13 @@
       "aliases": [
         "groundhog day"
       ],
-      "hint": "Released in 1993; fantasy comedy from United States.",
-      "explanation": "That synopsis is the plot of Groundhog Day (1993)."
+      "hint": "Harold Ramis' 1993 American fantasy comedy stars Bill Murray and Andie MacDowell.",
+      "explanation": "A cynical weatherman repeating the same day in Punxsutawney learns to change only after exhausting ways to exploit his small eternity.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
     },
     {
       "id": "GSYN-0100",
@@ -2228,7 +2921,9 @@
       "type": "guess",
       "difficulty": 2,
       "tags": [
-        "cinema"
+        "cinema",
+        "film",
+        "modern"
       ],
       "prompt": "Four high-school teachers test a theory that keeping a constant level of alcohol in their blood will improve their lives.",
       "media": {
@@ -2239,8 +2934,1495 @@
       "aliases": [
         "another round"
       ],
-      "hint": "Released in 2020; comedy drama from Denmark.",
-      "explanation": "That synopsis is the plot of Another Round (2020)."
+      "hint": "This 2020 Danish comedy drama by Thomas Vinterberg stars Mads Mikkelsen and Thomas Bo Larsen.",
+      "explanation": "Four teachers experimenting with keeping a blood alcohol level find life's joy alongside the destruction that comes with drinking.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
+    },
+    {
+      "id": "GSYN-0101",
+      "no": 101,
+      "concept": "movie-synopsis:brief-encounter",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A married woman and a married doctor meet each week at a railway station and fall in love through short meetings always limited by the train home.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Brief Encounter",
+      "aliases": [
+        "brief encounter"
+      ],
+      "hint": "This 1945 British romance by David Lean was adapted from a Noel Coward stage play and stars Celia Johnson.",
+      "explanation": "David Lean's Brief Encounter (1945) is famed for its restrained station meetings and interior narration rather than big melodrama.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1945
+      }
+    },
+    {
+      "id": "GSYN-0102",
+      "no": 102,
+      "concept": "movie-synopsis:breathless",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A car thief who has killed a policeman hides in Paris with an American student while dreaming of escaping to Italy as the police close in.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Breathless",
+      "aliases": [
+        "breathless",
+        "a bout de souffle",
+        "à bout de souffle"
+      ],
+      "hint": "This 1960 French film by Jean-Luc Godard became a French New Wave landmark for its jump cuts and handheld Paris street shooting.",
+      "explanation": "Breathless (1960) reshaped film language through Godard's improvisational style and the performances of Jean-Paul Belmondo and Jean Seberg.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1960
+      }
+    },
+    {
+      "id": "GSYN-0103",
+      "no": 103,
+      "concept": "movie-synopsis:the-leopard",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "An aging Sicilian prince watches the aristocracy crumble during Italian unification and backs his nephew's marriage to a rich bourgeois daughter to preserve family influence.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Leopard",
+      "aliases": [
+        "the leopard",
+        "il gattopardo"
+      ],
+      "hint": "This 1963 Italian epic by Luchino Visconti stars Burt Lancaster and adapts Giuseppe Tomasi di Lampedusa's novel.",
+      "explanation": "The Leopard (1963) portrays class change in 19th-century Sicily, with its long ball sequence serving as a farewell to the old world.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1963
+      }
+    },
+    {
+      "id": "GSYN-0104",
+      "no": 104,
+      "concept": "movie-synopsis:closely-watched-trains",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A young apprentice at a small station in Nazi-occupied Czechoslovakia worries more about his sexual inexperience until he is drawn into a plan to blow up a German ammunition train.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Closely Watched Trains",
+      "aliases": [
+        "closely watched trains",
+        "ostre sledovane vlaky",
+        "ostře sledované vlaky"
+      ],
+      "hint": "This 1966 Czechoslovak comedy-drama by Jiri Menzel belongs to the Czech New Wave and won the foreign-language Oscar.",
+      "explanation": "Closely Watched Trains (1966) mixes awkward coming-of-age humor with wartime resistance without inflated heroics.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1966
+      }
+    },
+    {
+      "id": "GSYN-0105",
+      "no": 105,
+      "concept": "movie-synopsis:the-graduate",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "An aimless young graduate is drawn into a secret affair with his father's business partner's wife, then falls in love with her daughter.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Graduate",
+      "aliases": [
+        "the graduate"
+      ],
+      "hint": "This 1967 American film by Mike Nichols stars Dustin Hoffman and Anne Bancroft, with Simon and Garfunkel songs closely tied to it.",
+      "explanation": "The Graduate (1967) captured late-1960s American youth drift and brought Dustin Hoffman wide recognition.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1967
+      }
+    },
+    {
+      "id": "GSYN-0106",
+      "no": 106,
+      "concept": "movie-synopsis:butch-cassidy-and-the-sundance-kid",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Two train and bank robbers at the end of the Wild West flee a relentless posse all the way to Bolivia, but their era has already passed.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Butch Cassidy and the Sundance Kid",
+      "aliases": [
+        "butch cassidy and the sundance kid"
+      ],
+      "hint": "This 1969 American western by George Roy Hill pairs Paul Newman with Robert Redford.",
+      "explanation": "Butch Cassidy and the Sundance Kid (1969) blends buddy humor with an elegy for the disappearing frontier.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1969
+      }
+    },
+    {
+      "id": "GSYN-0107",
+      "no": 107,
+      "concept": "movie-synopsis:harold-and-maude",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A wealthy young man obsessed with death who repeatedly stages fake suicides falls for a free-spirited 79-year-old woman who steals cars for fun.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Harold and Maude",
+      "aliases": [
+        "harold and maude"
+      ],
+      "hint": "This 1971 American dark comedy by Hal Ashby is accompanied by songs from Cat Stevens.",
+      "explanation": "Harold and Maude (1971) first failed at the box office, then became a cult film about choosing to live fully.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1971
+      }
+    },
+    {
+      "id": "GSYN-0108",
+      "no": 108,
+      "concept": "movie-synopsis:paper-moon",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A traveling con man in the Great Depression is stuck with an orphaned girl who may be his daughter, and she proves even better at fleecing grieving strangers.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Paper Moon",
+      "aliases": [
+        "paper moon"
+      ],
+      "hint": "This 1973 American black-and-white comedy-drama by Peter Bogdanovich stars father and daughter Ryan and Tatum O'Neal.",
+      "explanation": "Paper Moon (1973) made Tatum O'Neal an Oscar winner at the age of ten.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1973
+      }
+    },
+    {
+      "id": "GSYN-0109",
+      "no": 109,
+      "concept": "movie-synopsis:the-conversation",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A solitary surveillance expert records a young couple's conversation in a park, then is haunted by guilt that his recording will cause a murder.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Conversation",
+      "aliases": [
+        "the conversation"
+      ],
+      "hint": "This 1974 American thriller by Francis Ford Coppola stars Gene Hackman and emerged in the Watergate era.",
+      "explanation": "The Conversation (1974) replays the same recorded fragments to change the meaning of the whole story.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1974
+      }
+    },
+    {
+      "id": "GSYN-0110",
+      "no": 110,
+      "concept": "movie-synopsis:nashville",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Dozens of country musicians, politicians, journalists, and fans cross paths over five days before a campaign concert, until violence erupts on an outdoor stage.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Nashville",
+      "aliases": [
+        "nashville"
+      ],
+      "hint": "This 1975 American ensemble drama by Robert Altman uses many storylines and the director's signature overlapping dialogue.",
+      "explanation": "Nashville (1975) is a satirical portrait of post-Vietnam America through country music and show-business politics.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1975
+      }
+    },
+    {
+      "id": "GSYN-0111",
+      "no": 111,
+      "concept": "movie-synopsis:annie-hall",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A neurotic New York comedian looks back on his relationship with a cheerful Midwestern singer, from awkward dates to a breakup he cannot simply accept.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Annie Hall",
+      "aliases": [
+        "annie hall"
+      ],
+      "hint": "This 1977 American romantic comedy was written, directed by, and stars Woody Allen alongside Diane Keaton.",
+      "explanation": "Annie Hall (1977) won the best picture Oscar and popularized direct-to-camera narration in romantic comedy.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1977
+      }
+    },
+    {
+      "id": "GSYN-0112",
+      "no": 112,
+      "concept": "movie-synopsis:days-of-heaven",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A laborer couple fleeing Chicago pretend to be siblings during the Texas wheat harvest, then the woman marries the rich farmer believed to be dying.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Days of Heaven",
+      "aliases": [
+        "days of heaven"
+      ],
+      "hint": "This 1978 American drama by Terrence Malick is famous for golden-hour photography by Nestor Almendros and Haskell Wexler.",
+      "explanation": "Days of Heaven (1978) is told through a child's voiceover and vast field imagery rather than explanatory dialogue.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1978
+      }
+    },
+    {
+      "id": "GSYN-0113",
+      "no": 113,
+      "concept": "movie-synopsis:paris-texas",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A man who emerges mute from the desert after years missing slowly reconnects with his son, then searches for the wife he once left behind.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Paris, Texas",
+      "aliases": [
+        "paris, texas",
+        "paris texas"
+      ],
+      "hint": "This 1984 road drama by Wim Wenders stars Harry Dean Stanton and Nastassja Kinski with Ry Cooder's slide guitar score.",
+      "explanation": "Paris, Texas (1984) won the Palme d'Or, and its one-way glass booth scene became an icon of confession and regret.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1984
+      }
+    },
+    {
+      "id": "GSYN-0114",
+      "no": 114,
+      "concept": "movie-synopsis:brazil",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A ministry clerk in a dystopian bureaucratic state chases the woman from his dreams after a one-letter typo gets an innocent man arrested as a terrorist.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Brazil",
+      "aliases": [
+        "brazil"
+      ],
+      "hint": "This 1985 British science-fiction satire by Terry Gilliam stars Jonathan Pryce and Robert De Niro.",
+      "explanation": "Brazil (1985) is famous for Gilliam's fight with the studio over its dark ending.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1985
+      }
+    },
+    {
+      "id": "GSYN-0115",
+      "no": 115,
+      "concept": "movie-synopsis:blue-velvet",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A college student finds a severed human ear in a small-town field, then infiltrates the world of a nightclub singer and the sadistic criminal terrorizing her.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Blue Velvet",
+      "aliases": [
+        "blue velvet"
+      ],
+      "hint": "This 1986 American neo-noir thriller by David Lynch stars Kyle MacLachlan, Isabella Rossellini, and Dennis Hopper.",
+      "explanation": "Blue Velvet (1986) exposes the darkness beneath the white picket fences and neat lawns of small-town America.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1986
+      }
+    },
+    {
+      "id": "GSYN-0116",
+      "no": 116,
+      "concept": "movie-synopsis:babettes-feast",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A French refugee working as a plain cook in a pious Danish village wins the lottery and spends it on a lavish banquet for the austere villagers.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Babette's Feast",
+      "aliases": [
+        "babette's feast",
+        "babettes gaestebud",
+        "babettes gæstebud"
+      ],
+      "hint": "This 1987 Danish drama by Gabriel Axel adapts an Isak Dinesen story and won the foreign-language Oscar.",
+      "explanation": "Babette's Feast (1987) makes cooking a language of gratitude and reconciliation without long sermons.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1987
+      }
+    },
+    {
+      "id": "GSYN-0117",
+      "no": 117,
+      "concept": "movie-synopsis:do-the-right-thing",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "On the hottest day of summer in Brooklyn, racial tension around an Italian-American family's pizzeria explodes into a riot after police kill a Black resident.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Do the Right Thing",
+      "aliases": [
+        "do the right thing"
+      ],
+      "hint": "This 1989 American drama was written, directed by, and stars Spike Lee, set in Bedford-Stuyvesant.",
+      "explanation": "Do the Right Thing (1989) is still debated for refusing an easy moral answer about violence and protest.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1989
+      }
+    },
+    {
+      "id": "GSYN-0118",
+      "no": 118,
+      "concept": "movie-synopsis:raise-the-red-lantern",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A student forced to become a wealthy landlord's fourth concubine in 1920s China learns that red lanterns outside a room mark whom the master chooses that night.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Raise the Red Lantern",
+      "aliases": [
+        "raise the red lantern",
+        "da hong deng long gao gao gua"
+      ],
+      "hint": "This 1991 Chinese drama by Zhang Yimou stars Gong Li and adapts a Su Tong novel.",
+      "explanation": "Raise the Red Lantern (1991) uses household ritual and color to show patriarchal power imprisoning the women.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1991
+      }
+    },
+    {
+      "id": "GSYN-0119",
+      "no": 119,
+      "concept": "movie-synopsis:farewell-my-concubine",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "Two friends who perform Peking opera pass through decades of Chinese upheaval, from brutal childhood training to betrayal during the Cultural Revolution.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Farewell My Concubine",
+      "aliases": [
+        "farewell my concubine",
+        "ba wang bie ji"
+      ],
+      "hint": "This 1993 Chinese epic by Chen Kaige stars Leslie Cheung and Gong Li and won the Palme d'Or.",
+      "explanation": "Farewell My Concubine (1993) binds stage identity and private life until the two cannot be separated.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GSYN-0120",
+      "no": 120,
+      "concept": "movie-synopsis:three-colours-blue",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A composer who loses her husband and daughter in a car crash tries to sever every tie, but her husband's final concerto keeps pulling her back to life.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Three Colours: Blue",
+      "aliases": [
+        "three colours: blue",
+        "three colors: blue",
+        "trois couleurs: bleu"
+      ],
+      "hint": "This 1993 French-Polish drama by Krzysztof Kieslowski stars Juliette Binoche and opens the director's colour trilogy.",
+      "explanation": "Three Colours: Blue (1993) processes grief through music, light, and small details rather than melodramatic tears.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1993
+      }
+    },
+    {
+      "id": "GSYN-0121",
+      "no": 121,
+      "concept": "movie-synopsis:before-sunrise",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "An American man and a French woman meet on a train, get off in Vienna, and spend one night walking and talking before parting in the morning.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Before Sunrise",
+      "aliases": [
+        "before sunrise"
+      ],
+      "hint": "This 1995 American-Austrian romance by Richard Linklater stars Ethan Hawke and Julie Delpy.",
+      "explanation": "Before Sunrise (1995) later grew into a trilogy following the same couple every nine years.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1995
+      }
+    },
+    {
+      "id": "GSYN-0122",
+      "no": 122,
+      "concept": "movie-synopsis:taste-of-cherry",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A man drives around the outskirts of Tehran offering money to strangers who will bury him after he ends his life, and each passenger answers differently.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Taste of Cherry",
+      "aliases": [
+        "taste of cherry",
+        "ta'm-e gilas"
+      ],
+      "hint": "This 1997 Iranian drama by Abbas Kiarostami won the Palme d'Or and is known for an ending that breaks the film's illusion.",
+      "explanation": "Taste of Cherry (1997) refuses to explain its protagonist's reasons, making the car conversations the film's core.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1997
+      }
+    },
+    {
+      "id": "GSYN-0123",
+      "no": 123,
+      "concept": "movie-synopsis:central-station",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A retired teacher who writes letters for illiterate people at a Rio station takes a boy whose mother was killed by a bus to find the father he has never met.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Central Station",
+      "aliases": [
+        "central station",
+        "central do brasil"
+      ],
+      "hint": "This 1998 Brazilian drama by Walter Salles stars Fernanda Montenegro and won Berlin's Golden Bear.",
+      "explanation": "Central Station (1998) turns a road journey across Brazil into a slowly formed mother-and-child story.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1998
+      }
+    },
+    {
+      "id": "GSYN-0124",
+      "no": 124,
+      "concept": "movie-synopsis:all-about-my-mother",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "classic"
+      ],
+      "prompt": "A nurse whose teenage son is killed chasing an actress's autograph travels to Barcelona to find the boy's father, then cares for that actress, a trans friend, and a pregnant nun.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "All About My Mother",
+      "aliases": [
+        "all about my mother",
+        "todo sobre mi madre"
+      ],
+      "hint": "This 1999 Spanish melodrama by Pedro Almodovar won the foreign-language Oscar.",
+      "explanation": "All About My Mother (1999) is Almodovar's tribute to women, theatre, and classic films about stage actresses.",
+      "cinema": {
+        "medium": "film",
+        "era": "classic",
+        "year": 1999
+      }
+    },
+    {
+      "id": "GSYN-0125",
+      "no": 125,
+      "concept": "movie-synopsis:the-secret-in-their-eyes",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A retired court investigator writes a novel about an old unresolved murder case while facing the love he never confessed to his superior decades earlier.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Secret in Their Eyes",
+      "aliases": [
+        "the secret in their eyes",
+        "el secreto de sus ojos"
+      ],
+      "hint": "This 2009 Argentine film by Juan Jose Campanella stars Ricardo Darin and Soledad Villamil.",
+      "explanation": "The Secret in Their Eyes (2009) blends a criminal investigation with personal regret and won the Academy Award for Best Foreign Language Film.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GSYN-0126",
+      "no": 126,
+      "concept": "movie-synopsis:in-the-mood-for-love",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Two neighbors in 1960s Hong Kong realize their spouses are cheating with each other, then restrain their own feelings through repeated hallway and noodle-stall encounters.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "In the Mood for Love",
+      "aliases": [
+        "in the mood for love",
+        "fa yeung nin wa"
+      ],
+      "hint": "This 2000 Hong Kong romance by Wong Kar-wai stars Tony Leung Chiu-wai and Maggie Cheung.",
+      "explanation": "In the Mood for Love (2000) is famed for cheongsam dresses, string music, and longing that is almost never spoken.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2000
+      }
+    },
+    {
+      "id": "GSYN-0127",
+      "no": 127,
+      "concept": "movie-synopsis:the-artist",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A Hollywood silent-film star declines as talking pictures take over, while the young actress he once helped rises to fame.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Artist",
+      "aliases": [
+        "the artist"
+      ],
+      "hint": "This 2011 French film by Michel Hazanavicius is almost entirely silent and black and white, starring Jean Dujardin.",
+      "explanation": "The Artist (2011) uses silent-film language to tell a story about Hollywood transition to sound and won the Academy Award for Best Picture.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GSYN-0128",
+      "no": 128,
+      "concept": "movie-synopsis:y-tu-mama-tambien",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Two Mexican teenagers persuade an older Spanish woman to drive to an imaginary beach, and the trip exposes their friendship and social class divide.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Y Tu Mamá También",
+      "aliases": [
+        "y tu mama tambien",
+        "y tu mamá también"
+      ],
+      "hint": "This 2001 Mexican road drama by Alfonso Cuaron stars Gael Garcia Bernal, Diego Luna, and Maribel Verdu.",
+      "explanation": "Y Tu Mamá También (2001) uses interrupting narration to show the Mexico beyond its characters' car.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2001
+      }
+    },
+    {
+      "id": "GSYN-0129",
+      "no": 129,
+      "concept": "movie-synopsis:talk-to-her",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "Two men meet in a hospital because the women they love are both in comas, and one man's devotion turns into a shocking violation.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Talk to Her",
+      "aliases": [
+        "talk to her",
+        "hable con ella"
+      ],
+      "hint": "This 2002 Spanish drama by Pedro Almodovar won the Oscar for best original screenplay.",
+      "explanation": "Talk to Her (2002) deliberately makes viewers uneasy about the boundary between love, care, and consent.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2002
+      }
+    },
+    {
+      "id": "GSYN-0130",
+      "no": 130,
+      "concept": "movie-synopsis:lost-in-translation",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "An aging American actor and a lonely young newlywed meet in a Tokyo hotel and spend sleepless nights wandering a city whose language they do not understand.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Lost in Translation",
+      "aliases": [
+        "lost in translation"
+      ],
+      "hint": "This 2003 American-Japanese drama by Sofia Coppola stars Bill Murray and Scarlett Johansson.",
+      "explanation": "Lost in Translation (2003) is famous for a final whisper deliberately kept inaudible to the audience.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2003
+      }
+    },
+    {
+      "id": "GSYN-0131",
+      "no": 131,
+      "concept": "movie-synopsis:the-motorcycle-diaries",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "An Argentine medical student and his friend tour South America on a battered motorcycle, and the poverty they witness transforms the student's worldview.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Motorcycle Diaries",
+      "aliases": [
+        "the motorcycle diaries",
+        "diarios de motocicleta"
+      ],
+      "hint": "This 2004 biographical drama by Walter Salles stars Gael Garcia Bernal as the young Ernesto Guevara.",
+      "explanation": "The Motorcycle Diaries (2004) adapts Guevara's travel notes from before he became known as a revolutionary.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2004
+      }
+    },
+    {
+      "id": "GSYN-0132",
+      "no": 132,
+      "concept": "movie-synopsis:the-host",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A mutant monster from the Han River snatches a schoolgirl, and her poor family fights government bureaucracy and quarantine to rescue her themselves.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Host",
+      "aliases": [
+        "the host",
+        "gwoemul"
+      ],
+      "hint": "This 2006 South Korean monster film by Bong Joon-ho stars Song Kang-ho.",
+      "explanation": "The Host (2006) mixes monster horror, family comedy, and political satire in one film.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2006
+      }
+    },
+    {
+      "id": "GSYN-0133",
+      "no": 133,
+      "concept": "movie-synopsis:there-will-be-blood",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A silver miner turned oil tycoon buys land in a small California town, then feuds with a young preacher just as ambitious for money and power.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "There Will Be Blood",
+      "aliases": [
+        "there will be blood"
+      ],
+      "hint": "This 2007 American drama by Paul Thomas Anderson won Daniel Day-Lewis the best actor Oscar.",
+      "explanation": "There Will Be Blood (2007) is loosely adapted from Upton Sinclair's novel Oil!.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2007
+      }
+    },
+    {
+      "id": "GSYN-0134",
+      "no": 134,
+      "concept": "movie-synopsis:waltz-with-bashir",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "An Israeli filmmaker who cannot remember his experience as a soldier in Lebanon in 1982 interviews old comrades, and the missing memory leads to a refugee camp massacre.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Waltz with Bashir",
+      "aliases": [
+        "waltz with bashir",
+        "vals im bashir"
+      ],
+      "hint": "This 2008 Israeli animated documentary by Ari Folman uses rotoscoped images for fractured war memory.",
+      "explanation": "Waltz with Bashir (2008) switches to real footage only in its final scene.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2008
+      }
+    },
+    {
+      "id": "GSYN-0135",
+      "no": 135,
+      "concept": "movie-synopsis:a-prophet",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "An illiterate young French-Arab man enters prison and is forced to kill for the Corsican mafia, then learns to read, trade, and seize power from inside.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "A Prophet",
+      "aliases": [
+        "a prophet",
+        "un prophete",
+        "un prophète"
+      ],
+      "hint": "This 2009 French crime drama by Jacques Audiard stars Tahar Rahim and won the Cannes Grand Prix.",
+      "explanation": "A Prophet (2009) turns a rise through crime into a portrait of discrimination in France.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2009
+      }
+    },
+    {
+      "id": "GSYN-0136",
+      "no": 136,
+      "concept": "movie-synopsis:moneyball",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "The manager of cash-poor Oakland's baseball team uses statistics on undervalued players to compete with rich clubs, against his own old scouts' resistance.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Moneyball",
+      "aliases": [
+        "moneyball"
+      ],
+      "hint": "This 2011 American sports drama by Bennett Miller stars Brad Pitt and Jonah Hill, from Michael Lewis's book.",
+      "explanation": "Moneyball (2011) makes data analysis dramatic, and its sabermetric approach later spread to other sports.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2011
+      }
+    },
+    {
+      "id": "GSYN-0137",
+      "no": 137,
+      "concept": "movie-synopsis:the-great-beauty",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A 65-year-old journalist and former novelist drifts through Rome's parties and ruins, reflecting on an empty glamorous life after his lavish birthday.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Great Beauty",
+      "aliases": [
+        "the great beauty",
+        "la grande bellezza"
+      ],
+      "hint": "This 2013 Italian drama by Paolo Sorrentino stars Toni Servillo and won the foreign-language Oscar.",
+      "explanation": "The Great Beauty (2013) is often compared with Fellini's La Dolce Vita for its Rome and party scenes.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2013
+      }
+    },
+    {
+      "id": "GSYN-0138",
+      "no": 138,
+      "concept": "movie-synopsis:leviathan",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A mechanic in a Russian coastal town fights the corrupt mayor trying to seize his land and home, aided by a lawyer friend from Moscow who makes everything worse.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Leviathan",
+      "aliases": [
+        "leviathan",
+        "leviafan"
+      ],
+      "hint": "This 2014 Russian drama by Andrey Zvyagintsev won best screenplay at Cannes.",
+      "explanation": "Leviathan (2014) uses the story of Job and a giant whale skeleton to address state and church power.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2014
+      }
+    },
+    {
+      "id": "GSYN-0139",
+      "no": 139,
+      "concept": "movie-synopsis:spotlight",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A Boston investigative reporting team uncovers child abuse by priests and its systematic cover-up by the archdiocese, by mining years of records and interviewing survivors.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Spotlight",
+      "aliases": [
+        "spotlight"
+      ],
+      "hint": "This 2015 American drama by Tom McCarthy won the best picture Oscar and stars Mark Ruffalo and Rachel McAdams.",
+      "explanation": "Spotlight (2015) dramatizes the real Boston Globe team that won the 2003 Pulitzer Prize.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2015
+      }
+    },
+    {
+      "id": "GSYN-0140",
+      "no": 140,
+      "concept": "movie-synopsis:toni-erdmann",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A prank-loving music teacher father follows his daughter, a rigid business consultant in Bucharest, and keeps appearing in false teeth and a wig as an invented persona.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Toni Erdmann",
+      "aliases": [
+        "toni erdmann"
+      ],
+      "hint": "This 2016 German comedy-drama by Maren Ade stars Peter Simonischek and Sandra Huller.",
+      "explanation": "Toni Erdmann (2016) uses nearly three hours of awkward humor to address corporate work and father-daughter distance.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GSYN-0141",
+      "no": 141,
+      "concept": "movie-synopsis:istirahatlah-kata-kata",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A poet and labor activist hides from city to city after the 1996 unrest, far from his wife and children, still writing amid fear of arrest.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Solo, Solitude",
+      "aliases": [
+        "istirahatlah kata-kata",
+        "solo, solitude",
+        "solo solitude"
+      ],
+      "hint": "This 2016 Indonesian drama by Yosep Anggi Noen depicts poet Wiji Thukul's time in hiding.",
+      "explanation": "Istirahatlah Kata-Kata (2016) chooses silence and the daily routine of hiding over big chase scenes.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2016
+      }
+    },
+    {
+      "id": "GSYN-0142",
+      "no": 142,
+      "concept": "movie-synopsis:lady-bird",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A Sacramento high school senior who has given herself a new name fights with her mother over college on the East Coast while cycling through friends and boyfriends in her final school year.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Lady Bird",
+      "aliases": [
+        "lady bird"
+      ],
+      "hint": "This 2017 American comedy-drama is Greta Gerwig's solo directorial debut and stars Saoirse Ronan.",
+      "explanation": "Lady Bird (2017) draws on Gerwig's Sacramento upbringing, the city addressed in the film's farewell speech.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2017
+      }
+    },
+    {
+      "id": "GSYN-0143",
+      "no": 143,
+      "concept": "movie-synopsis:cold-war",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A Polish musician and the young singer he recruits for a folk ensemble fall in love, are separated by the borders of a divided Europe, and meet again in Paris with the same wounds.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Cold War",
+      "aliases": [
+        "cold war",
+        "zimna wojna"
+      ],
+      "hint": "This 2018 Polish black-and-white romance by Pawel Pawlikowski was inspired by the director's parents.",
+      "explanation": "Cold War (2018) won Pawlikowski best director at Cannes and uses a nearly square image format.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
+    },
+    {
+      "id": "GSYN-0144",
+      "no": 144,
+      "concept": "movie-synopsis:kucumbu-tubuh-indahku",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A Lengger dancer from a Javanese village grows up amid a military father, political violence, and a body constantly judged by others, until dance becomes his way to make peace with himself.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Memories of My Body",
+      "aliases": [
+        "kucumbu tubuh indahku",
+        "memories of my body"
+      ],
+      "hint": "This 2018 Indonesian drama by Garin Nugroho was inspired by dancer Rianto's life.",
+      "explanation": "Kucumbu Tubuh Indahku (2018) was Indonesia's Oscar submission and drew protests from conservative groups at home.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2018
+      }
+    },
+    {
+      "id": "GSYN-0145",
+      "no": 145,
+      "concept": "movie-synopsis:sound-of-metal",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A metal band drummer who suddenly loses his hearing enters a Deaf community to learn to live without sound, while refusing to let go of music and his girlfriend.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Sound of Metal",
+      "aliases": [
+        "sound of metal"
+      ],
+      "hint": "This 2019 American drama by Darius Marder stars Riz Ahmed and won the Oscar for sound.",
+      "explanation": "Sound of Metal (2019) uses subjective sound design so viewers feel the fading hearing themselves.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2019
+      }
+    },
+    {
+      "id": "GSYN-0146",
+      "no": 146,
+      "concept": "movie-synopsis:minari",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A Korean immigrant family moves to an Arkansas farm in the 1980s to grow produce, while the grandmother newly arrived from Korea cares for the children in unconventional ways.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Minari",
+      "aliases": [
+        "minari"
+      ],
+      "hint": "This 2020 American drama by Lee Isaac Chung won Youn Yuh-jung the supporting actress Oscar.",
+      "explanation": "Minari (2020) draws on Chung's Arkansas childhood, and its title refers to a Korean water plant growing by creeks.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2020
+      }
+    },
+    {
+      "id": "GSYN-0147",
+      "no": 147,
+      "concept": "movie-synopsis:drive-my-car",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A theatre director whose wife has died stages a multilingual play in Hiroshima and must use a quiet young driver, who slowly opens both their wounds.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Drive My Car",
+      "aliases": [
+        "drive my car",
+        "doraibu mai ka",
+        "doraibu mai kā"
+      ],
+      "hint": "This 2021 Japanese drama by Ryusuke Hamaguchi adapts a Haruki Murakami short story and won the international feature Oscar.",
+      "explanation": "Drive My Car (2021) uses Chekhov rehearsals as a mirror for grief that cannot be spoken directly.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2021
+      }
+    },
+    {
+      "id": "GSYN-0148",
+      "no": 148,
+      "concept": "movie-synopsis:aftersun",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 3,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "An adult woman watches camcorder footage of a Turkish holiday with her father when she was eleven, searching for signs of his sadness she could not understand then.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Aftersun",
+      "aliases": [
+        "aftersun"
+      ],
+      "hint": "This 2022 British drama is Charlotte Wells's debut and stars Paul Mescal and Frankie Corio.",
+      "explanation": "Aftersun (2022) builds emotion from pauses, dancing, and rough footage rather than explanations of the past.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2022
+      }
+    },
+    {
+      "id": "GSYN-0149",
+      "no": 149,
+      "concept": "movie-synopsis:the-zone-of-interest",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 2,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "The Auschwitz camp commandant and his family live comfortably in a house with a garden wall right beside the camp, while the sounds and smoke of atrocity carry over the wall.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "The Zone of Interest",
+      "aliases": [
+        "the zone of interest"
+      ],
+      "hint": "This 2023 British-Polish drama by Jonathan Glazer is loosely adapted from Martin Amis's novel.",
+      "explanation": "The Zone of Interest (2023) never shows the camp's violence directly and relies instead on its sound design.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2023
+      }
+    },
+    {
+      "id": "GSYN-0150",
+      "no": 150,
+      "concept": "movie-synopsis:anora",
+      "category": "guess-movie-synopsis",
+      "type": "guess",
+      "difficulty": 1,
+      "tags": [
+        "cinema",
+        "film",
+        "modern"
+      ],
+      "prompt": "A Brooklyn nightclub dancer impulsively marries a Russian oligarch's son in Las Vegas, then the young man's parents send men to annul the marriage.",
+      "media": {
+        "kind": "emoji",
+        "emoji": "🎬"
+      },
+      "answer": "Anora",
+      "aliases": [
+        "anora"
+      ],
+      "hint": "This 2024 American comedy-drama by Sean Baker won the Palme d'Or and the best picture Oscar, starring Mikey Madison.",
+      "explanation": "Anora (2024) shifts from glamorous fairy tale to an all-night chaos that tests who truly holds power.",
+      "cinema": {
+        "medium": "film",
+        "era": "modern",
+        "year": 2024
+      }
     }
   ]
 }
